@@ -2,7 +2,6 @@
 id: cejdsd8q
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

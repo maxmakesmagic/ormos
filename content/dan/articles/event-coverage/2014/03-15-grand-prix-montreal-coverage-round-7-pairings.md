@@ -2,7 +2,6 @@
 id: drzt89ac
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-7-pairings
 title: Grand Prix Montreal Coverage Round 7 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r2sqzytg
 kind: event
 lang: en
-path: /en/events/2015/ptbng/mastering-modern
 title: Mastering Modern
 published: '2014-02-21'
 column_slug: null

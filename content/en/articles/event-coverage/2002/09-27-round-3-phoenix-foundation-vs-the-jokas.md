@@ -2,7 +2,6 @@
 id: sarrw431
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-3-phoenix-foundation-vs-the-jokas
 title: 'Round 3: Phoenix Foundation vs. The Jokas'
 published: '2002-09-27'
 column_slug: event-coverage

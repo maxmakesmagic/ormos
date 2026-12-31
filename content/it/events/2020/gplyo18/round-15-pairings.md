@@ -2,7 +2,6 @@
 id: qq4hdb4n
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-02-14'
 column_slug: null

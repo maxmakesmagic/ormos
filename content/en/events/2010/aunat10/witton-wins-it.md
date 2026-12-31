@@ -2,7 +2,6 @@
 id: tay32y51
 kind: event
 lang: en
-path: /en/events/2010/aunat10/witton-wins-it
 title: Witton Wins it!
 published: '2010-07-24'
 column_slug: null

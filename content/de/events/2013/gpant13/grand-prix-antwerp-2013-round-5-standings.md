@@ -2,7 +2,6 @@
 id: a687m008
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-5-standings
 title: Grand Prix Antwerp 2013 Round 5 Standings
 published: '2013-10-26'
 column_slug: null

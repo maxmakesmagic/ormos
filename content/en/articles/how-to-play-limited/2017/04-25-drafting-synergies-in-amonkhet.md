@@ -2,7 +2,6 @@
 id: sj7n2yzy
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/04-25-drafting-synergies-in-amonkhet
 title: Drafting Synergies in Amonkhet
 published: '2017-04-25'
 column_slug: how-to-play-limited

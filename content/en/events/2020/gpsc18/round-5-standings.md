@@ -2,7 +2,6 @@
 id: nqmfrp7a
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/round-5-standings
 title: Round 5 Standings
 published: '2018-01-04'
 column_slug: null

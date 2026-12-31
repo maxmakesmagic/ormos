@@ -2,7 +2,6 @@
 id: k34wjckk
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-18-a-shocking-addition
 title: A Shocking Addition
 published: '2014-04-18'
 column_slug: top-decks

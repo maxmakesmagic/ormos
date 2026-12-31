@@ -2,7 +2,6 @@
 id: 1p23fee9
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-10-25/pauper-event
 title: Pauper Event
 published: '2014-10-25'
 column_slug: null

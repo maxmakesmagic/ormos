@@ -2,7 +2,6 @@
 id: rtcm2w5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-4-results
 title: Round 4 Results
 published: '2002-09-27'
 column_slug: event-coverage

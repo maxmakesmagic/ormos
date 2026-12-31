@@ -2,7 +2,6 @@
 id: yvd85v8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-13-results
 title: ROUND 13 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

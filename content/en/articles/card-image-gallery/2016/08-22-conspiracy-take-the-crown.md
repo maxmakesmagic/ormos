@@ -2,7 +2,6 @@
 id: wnjecmka
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2016/08-22-conspiracy-take-the-crown
 title: 'Conspiracy: Take the Crown'
 published: '2016-08-22'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 0a1aj1xq
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-08-22'
 column_slug: null

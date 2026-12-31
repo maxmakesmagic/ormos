@@ -2,7 +2,6 @@
 id: kyh2e3vz
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-7-william-baby-huey-jensen-vs-rob-dougherty
 title: 'Round 7: William "Baby Huey" Jensen vs. Rob Dougherty'
 published: null
 column_slug: null

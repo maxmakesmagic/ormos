@@ -2,7 +2,6 @@
 id: fbjv7wfj
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-2-green-standings
 title: Grand Prix Prague Round 2 Green Standings
 published: '2011-05-21'
 column_slug: null

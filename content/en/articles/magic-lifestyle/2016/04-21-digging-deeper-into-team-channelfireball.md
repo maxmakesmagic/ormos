@@ -2,7 +2,6 @@
 id: x78pajf6
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/04-21-digging-deeper-into-team-channelfireball
 title: Digging Deeper into Team ChannelFireball
 published: '2016-04-21'
 column_slug: magic-lifestyle

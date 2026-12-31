@@ -2,7 +2,6 @@
 id: d0k9hs8j
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

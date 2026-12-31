@@ -2,7 +2,6 @@
 id: mxv5370e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-2006-magic-invitational-schedule
 title: 2006 Magic Invitational Schedule
 published: '2006-05-10'
 column_slug: event-coverage

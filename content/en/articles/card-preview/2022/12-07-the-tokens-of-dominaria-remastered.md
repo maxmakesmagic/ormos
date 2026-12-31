@@ -2,7 +2,6 @@
 id: bvh5erh5
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/12-07-the-tokens-of-dominaria-remastered
 title: The Tokens of Dominaria Remastered
 published: '2022-12-07'
 column_slug: card-preview

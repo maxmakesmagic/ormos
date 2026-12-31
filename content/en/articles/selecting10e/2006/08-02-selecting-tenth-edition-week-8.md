@@ -2,7 +2,6 @@
 id: 29e4wxvm
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/08-02-selecting-tenth-edition-week-8
 title: Selecting Tenth Edition Week 8
 published: '2006-08-02'
 column_slug: selecting10e

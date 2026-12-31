@@ -2,7 +2,6 @@
 id: dhx487y1
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mp502sp6
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-13-decklist-for-modern-event-deck
 title: Decklist for Modern Event Deck
 published: '2014-05-13'
 column_slug: feature

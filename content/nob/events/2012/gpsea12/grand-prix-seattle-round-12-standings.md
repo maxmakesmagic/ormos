@@ -2,7 +2,6 @@
 id: 0959zqbd
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-12-standings
 title: Grand Prix Seattle Round 12 Standings
 published: '2012-03-04'
 column_slug: null

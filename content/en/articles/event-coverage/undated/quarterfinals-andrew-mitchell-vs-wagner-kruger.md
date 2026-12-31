@@ -2,7 +2,6 @@
 id: zys33yg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-andrew-mitchell-vs-wagner-kruger
 title: 'Quarterfinals: Andrew Mitchell vs. Wagner Kruger'
 published: null
 column_slug: event-coverage

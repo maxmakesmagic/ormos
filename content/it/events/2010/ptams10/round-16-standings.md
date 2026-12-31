@@ -2,7 +2,6 @@
 id: mt2s4h8v
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-16-standings
 title: Round 16 Standings
 published: '2010-09-04'
 column_slug: null

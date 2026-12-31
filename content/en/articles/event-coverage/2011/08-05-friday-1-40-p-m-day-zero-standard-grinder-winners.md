@@ -2,7 +2,6 @@
 id: y58gms3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-friday-1-40-p-m-day-zero-standard-grinder-winners
 title: Friday, 1:40 p.m. – Day Zero Standard Grinder Winners
 published: '2011-08-05'
 column_slug: event-coverage

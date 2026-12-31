@@ -2,7 +2,6 @@
 id: ambqwzty
 kind: article
 lang: en
-path: /en/articles/wallpapers/2006/01-20-wallpaper-of-the-week-niv-mizzet-the-firemind
 title: 'Wallpaper of the Week: Niv-Mizzet, the Firemind'
 published: '2006-01-20'
 column_slug: wallpapers

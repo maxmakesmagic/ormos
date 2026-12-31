@@ -2,7 +2,6 @@
 id: ws82bm6e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-22-grand-prix-shizuoka-day-2-coverage
 title: Grand Prix Shizuoka Day 2 Coverage
 published: '2013-12-22'
 column_slug: daily-deck

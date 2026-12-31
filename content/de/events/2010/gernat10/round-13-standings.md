@@ -2,7 +2,6 @@
 id: n4pyh8sa
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-13-standings
 title: Round 13 Standings
 published: '2010-08-21'
 column_slug: null

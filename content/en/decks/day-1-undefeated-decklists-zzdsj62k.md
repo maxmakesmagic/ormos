@@ -2,7 +2,6 @@
 id: zzdsj62k
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-zzdsj62k
 title: Day 1 Undefeated Decklists
 published: 2015-02-22
 event_code: null

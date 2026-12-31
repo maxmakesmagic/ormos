@@ -2,7 +2,6 @@
 id: 2jwjgs3y
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/02-19-archetype-of-finality
 title: Archetype of Finality
 published: '2014-02-19'
 column_slug: wallpapers

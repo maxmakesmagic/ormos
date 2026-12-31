@@ -2,7 +2,6 @@
 id: 9smhgbq3
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/06-21-the-fall-of-the-house-of-cards
 title: The Fall of the House of Cards
 published: '2005-06-21'
 column_slug: houseofcards

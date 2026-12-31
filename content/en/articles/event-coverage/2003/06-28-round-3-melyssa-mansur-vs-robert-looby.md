@@ -2,7 +2,6 @@
 id: asmnfa12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-3-melyssa-mansur-vs-robert-looby
 title: 'Round 3: Melyssa Mansur vs. Robert Looby'
 published: '2003-06-28'
 column_slug: event-coverage

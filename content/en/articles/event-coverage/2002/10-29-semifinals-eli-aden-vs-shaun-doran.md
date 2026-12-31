@@ -2,7 +2,6 @@
 id: w2rhj7wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-29-semifinals-eli-aden-vs-shaun-doran
 title: 'Semifinals: Eli Aden vs. Shaun Doran'
 published: '2002-10-29'
 column_slug: event-coverage

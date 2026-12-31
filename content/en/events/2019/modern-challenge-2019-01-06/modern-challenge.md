@@ -2,7 +2,6 @@
 id: tm89nt7v
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-01-06/modern-challenge
 title: Modern Challenge
 published: '2019-01-06'
 column_slug: null

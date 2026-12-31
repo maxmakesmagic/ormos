@@ -2,7 +2,6 @@
 id: vvckne3w
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/wacky-draft-rules-and-restrictions
 title: Wacky Draft Rules and Restrictions
 published: '2012-10-25'
 column_slug: null

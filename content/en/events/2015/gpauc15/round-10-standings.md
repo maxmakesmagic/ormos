@@ -2,7 +2,6 @@
 id: xzgeav2q
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-03-14'
 column_slug: null

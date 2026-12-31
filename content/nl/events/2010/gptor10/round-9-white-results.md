@@ -2,7 +2,6 @@
 id: 2k5d1weh
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-9-white-results
 title: Round 9 White Results
 published: '2010-10-23'
 column_slug: null

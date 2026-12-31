@@ -2,7 +2,6 @@
 id: ky5f6a8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-carlos-romao-vs-alex-shvartsman
 title: 'Finals Feature Match: Carlos Romao vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

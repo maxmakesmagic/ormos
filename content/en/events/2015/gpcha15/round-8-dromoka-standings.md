@@ -2,7 +2,6 @@
 id: pegzv9fk
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-8-dromoka-standings
 title: ROUND 8 DROMOKA STANDINGS
 published: '2015-06-13'
 column_slug: null

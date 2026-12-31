@@ -2,7 +2,6 @@
 id: ms2ztzzk
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-13-pairings-2
 title: Round 13 Pairings
 published: null
 column_slug: null

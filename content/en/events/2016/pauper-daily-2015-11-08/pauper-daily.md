@@ -2,7 +2,6 @@
 id: 2na705qx
 kind: event
 lang: en
-path: /en/events/2016/pauper-daily-2015-11-08/pauper-daily
 title: Pauper Daily
 published: '2015-11-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1g2fcb2z
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

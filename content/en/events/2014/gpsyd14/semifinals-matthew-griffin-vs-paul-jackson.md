@@ -2,7 +2,6 @@
 id: ha1dca6j
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/semifinals-matthew-griffin-vs-paul-jackson
 title: 'SEMIFINALS: MATTHEW GRIFFIN VS. PAUL JACKSON'
 published: '2014-08-24'
 column_slug: null

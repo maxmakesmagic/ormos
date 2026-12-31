@@ -2,7 +2,6 @@
 id: vgaq0rcc
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-15-zvi-mowshowitz-vs-steve-omahoney-schwartz
 title: 'Round 15: Zvi Mowshowitz vs. Steve O''Mahoney-Schwartz'
 published: null
 column_slug: null

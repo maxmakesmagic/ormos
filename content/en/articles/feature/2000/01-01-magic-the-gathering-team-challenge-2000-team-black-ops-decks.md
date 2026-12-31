@@ -2,7 +2,6 @@
 id: cfgdtras
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-team-challenge-2000-team-black-ops-decks
 title: 'Magic: The Gathering Team Challenge 2000 Team Black Ops Decks'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xrmpq0n4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-finals-itaru-ishida-vs-tsuyoshi-fujita
 title: 'Finals: Itaru Ishida vs. Tsuyoshi Fujita'
 published: '2003-07-13'
 column_slug: event-coverage

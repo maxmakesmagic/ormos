@@ -2,7 +2,6 @@
 id: 1418akme
 kind: event
 lang: en
-path: /en/events/2017/2017wc/semifinals-11-kelvin-chew-blue-black-control-vs-12-william-jensen-temur-energy
 title: 'Semifinals: (11) Kelvin Chew (Blue-Black Control) vs. (12) William Jensen
   (Temur Energy)'
 published: '2017-10-08'

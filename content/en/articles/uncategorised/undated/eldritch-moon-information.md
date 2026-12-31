@@ -2,7 +2,6 @@
 id: xnhb4np1
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eldritch-moon-information
 title: Eldritch Moon Information
 published: null
 column_slug: uncategorised

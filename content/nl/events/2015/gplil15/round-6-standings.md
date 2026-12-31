@@ -2,7 +2,6 @@
 id: 5r5q3mp4
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-07-04'
 column_slug: null

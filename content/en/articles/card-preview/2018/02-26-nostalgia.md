@@ -2,7 +2,6 @@
 id: 6z2q0d4h
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-26-nostalgia
 title: Nostalgia
 published: '2018-02-26'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: 9ckv6r6z
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-carlos-romao
 title: Carlos Romao
 published: '2000-01-01'
 column_slug: event-coverage

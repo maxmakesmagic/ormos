@@ -2,7 +2,6 @@
 id: 5t3172vg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-07-round-10-pairings
 title: Round 10 Pairings
 published: '2002-04-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 017fpfjz
 kind: event
 lang: en
-path: /en/events/2021/sealed-thb-block-super-qualifier-2020-04-11/sealed-thb-block-super-qualifier
 title: Sealed THB Block Super Qualifier
 published: '2020-04-11'
 column_slug: null

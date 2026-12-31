@@ -2,7 +2,6 @@
 id: 52kftt6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-farid-meraghni-vs-jens-thoren
 title: 'Finals: Farid Meraghni vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

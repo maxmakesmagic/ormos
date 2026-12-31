@@ -2,7 +2,6 @@
 id: q2tnqvj3
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

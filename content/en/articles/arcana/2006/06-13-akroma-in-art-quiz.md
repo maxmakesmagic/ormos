@@ -2,7 +2,6 @@
 id: 60htm0tx
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-13-akroma-in-art-quiz
 title: Akroma-in-Art Quiz
 published: '2006-06-13'
 column_slug: arcana

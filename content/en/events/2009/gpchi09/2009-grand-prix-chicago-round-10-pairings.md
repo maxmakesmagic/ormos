@@ -2,7 +2,6 @@
 id: gm8h3ter
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/2009-grand-prix-chicago-round-10-pairings
 title: '2009 Grand Prix Chicago: Round 10 Pairings'
 published: '2009-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zkrt2dv3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-29-top-25-rankings-may-29-2014
 title: 'Top 25 Rankings: May 29, 2014'
 published: '2014-05-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: jky2f3r8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-06-2003-european-championship-final-standings
 title: 2003 European Championship Final Standings
 published: '2003-07-06'
 column_slug: event-coverage

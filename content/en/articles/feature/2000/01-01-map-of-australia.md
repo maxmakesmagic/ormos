@@ -2,7 +2,6 @@
 id: ewpfgpgr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-map-of-australia
 title: Map of Australia
 published: '2000-01-01'
 column_slug: feature

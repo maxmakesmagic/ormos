@@ -2,7 +2,6 @@
 id: 24f4938e
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-29-kaladesh-rptq-decklists-monroeville
 title: Kaladesh RPTQ Decklists Monroeville
 published: '2016-08-29'
 column_slug: rptq-top-8-decklists

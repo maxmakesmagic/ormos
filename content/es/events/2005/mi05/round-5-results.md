@@ -2,7 +2,6 @@
 id: x6c5g4gm
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

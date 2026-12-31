@@ -2,7 +2,6 @@
 id: 6jjr3cyk
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-31-2005-scottish-nationals-fact-sheet
 title: 2005 Scottish Nationals Fact Sheet
 published: '2004-03-31'
 column_slug: feature

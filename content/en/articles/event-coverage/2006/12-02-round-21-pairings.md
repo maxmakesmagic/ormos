@@ -2,7 +2,6 @@
 id: 1v2whjke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-round-21-pairings
 title: Round 21 Pairings
 published: '2006-12-02'
 column_slug: event-coverage

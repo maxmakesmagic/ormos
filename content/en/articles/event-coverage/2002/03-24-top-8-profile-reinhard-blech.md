@@ -2,7 +2,6 @@
 id: 2j81yt0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-top-8-profile-reinhard-blech
 title: 'Top 8 Profile: Reinhard Blech'
 published: '2002-03-24'
 column_slug: event-coverage

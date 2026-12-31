@@ -2,7 +2,6 @@
 id: hc35nbez
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/semifinals-feel-the-burn
 title: 'Semifinals: Feel the Burn'
 published: null
 column_slug: null

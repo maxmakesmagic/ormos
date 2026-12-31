@@ -2,7 +2,6 @@
 id: d9j2ekce
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-limited-events
 title: Magic Online Limited Events
 published: null
 column_slug: magiconline

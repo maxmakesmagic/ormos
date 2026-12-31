@@ -2,7 +2,6 @@
 id: 035kr8wr
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-10-26'
 column_slug: null

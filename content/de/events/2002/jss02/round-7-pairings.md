@@ -2,7 +2,6 @@
 id: rvjsrv1a
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

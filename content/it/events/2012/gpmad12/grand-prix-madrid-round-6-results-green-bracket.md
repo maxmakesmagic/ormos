@@ -2,7 +2,6 @@
 id: f2qp9tn7
 kind: event
 lang: it
-path: /it/events/2012/gpmad12/grand-prix-madrid-round-6-results-green-bracket
 title: Grand Prix Madrid Round 6 Results Green Bracket
 published: '2012-02-25'
 column_slug: null

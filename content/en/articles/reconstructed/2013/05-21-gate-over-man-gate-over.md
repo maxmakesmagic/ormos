@@ -2,7 +2,6 @@
 id: cd3ct442
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-21-gate-over-man-gate-over
 title: Gate Over Man, Gate Over!
 published: '2013-05-21'
 column_slug: reconstructed

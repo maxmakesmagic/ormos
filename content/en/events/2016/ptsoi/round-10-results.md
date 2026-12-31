@@ -2,7 +2,6 @@
 id: kyncz29e
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-04-23'
 column_slug: null

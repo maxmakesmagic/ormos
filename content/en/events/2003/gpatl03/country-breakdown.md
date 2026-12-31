@@ -2,7 +2,6 @@
 id: 7e086mcp
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

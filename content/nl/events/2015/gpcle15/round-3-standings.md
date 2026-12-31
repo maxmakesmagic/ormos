@@ -2,7 +2,6 @@
 id: f6chwnbv
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-03-15'
 column_slug: null

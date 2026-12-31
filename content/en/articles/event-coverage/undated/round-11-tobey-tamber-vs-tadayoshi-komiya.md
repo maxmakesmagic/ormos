@@ -2,7 +2,6 @@
 id: db5vvs22
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-tobey-tamber-vs-tadayoshi-komiya
 title: 'Round 11: Tobey Tamber vs. Tadayoshi Komiya'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9p8t2gv8
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-10-standings-by-score
 title: Round 10 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

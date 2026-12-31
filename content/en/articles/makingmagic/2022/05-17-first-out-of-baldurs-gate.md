@@ -2,7 +2,6 @@
 id: 645v6v93
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/05-17-first-out-of-baldurs-gate
 title: First Out of Baldur's Gate
 published: '2022-05-17'
 column_slug: makingmagic

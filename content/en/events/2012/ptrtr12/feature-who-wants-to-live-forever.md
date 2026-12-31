@@ -2,7 +2,6 @@
 id: 5brs72cs
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-who-wants-to-live-forever
 title: 'Feature: Who Wants to Live Forever?'
 published: '2012-10-19'
 column_slug: null

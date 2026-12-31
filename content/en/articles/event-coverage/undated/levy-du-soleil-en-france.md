@@ -2,7 +2,6 @@
 id: jkws2ga7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/levy-du-soleil-en-france
 title: Levy du Soleil en France!
 published: null
 column_slug: event-coverage

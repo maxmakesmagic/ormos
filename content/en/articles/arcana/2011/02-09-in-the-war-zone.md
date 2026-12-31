@@ -2,7 +2,6 @@
 id: xp71m55b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-09-in-the-war-zone
 title: In the War Zone
 published: '2011-02-09'
 column_slug: arcana

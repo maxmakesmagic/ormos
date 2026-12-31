@@ -2,7 +2,6 @@
 id: fz9pqz2k
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-1-the-fighting-wellsprings-paulo-vitor-damo-da-rosa-tempered-steel-vs
 title: 'Round 1: The Fighting... Wellsprings? Paulo Vitor Damo da Rosa (Tempered Steel)
   vs. Matthias Hunt (Blue-Black Control)'
 published: '2011-06-10'

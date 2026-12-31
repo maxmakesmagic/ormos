@@ -2,7 +2,6 @@
 id: r0me61fw
 kind: event
 lang: en
-path: /en/events/2017/gphk17/fact-sheet-grand-prix-hong-kong
 title: FACT SHEET GRAND PRIX HONG KONG
 published: null
 column_slug: null

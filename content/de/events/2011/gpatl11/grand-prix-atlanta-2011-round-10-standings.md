@@ -2,7 +2,6 @@
 id: vkmx7bm1
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-round-10-standings
 title: Grand Prix Atlanta 2011 Round 10 Standings
 published: '2011-01-23'
 column_slug: null

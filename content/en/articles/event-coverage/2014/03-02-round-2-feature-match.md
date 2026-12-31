@@ -2,7 +2,6 @@
 id: tt4fcxkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-round-2-feature-match
 title: Round 2 Feature Match
 published: '2014-03-02'
 column_slug: event-coverage

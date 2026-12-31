@@ -2,7 +2,6 @@
 id: pjs1h5f3
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-17-collecting-phyrexia-all-will-be-one
 title: 'Collecting Phyrexia: All Will Be One'
 published: '2023-01-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g8b03gst
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-quarterfinals-conley-wood-vs-conrad-kolos
 title: Quarterfinals – Conley Wood vs. Conrad Kolos
 published: '2010-11-20'
 column_slug: event-coverage

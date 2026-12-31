@@ -2,7 +2,6 @@
 id: tqymh766
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/02-04-kamigawa-neon-dynasty-variants
 title: 'Kamigawa: Neon Dynasty Variants'
 published: '2022-02-04'
 column_slug: card-image-gallery

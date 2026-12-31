@@ -2,7 +2,6 @@
 id: rp30hq1p
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-4-color-breakdown
 title: Draft 4 Color Breakdown
 published: null
 column_slug: null

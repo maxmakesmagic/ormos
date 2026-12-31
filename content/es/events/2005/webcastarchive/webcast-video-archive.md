@@ -2,7 +2,6 @@
 id: 2440ydrf
 kind: event
 lang: es
-path: /es/events/2005/webcastarchive/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mth29347
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/masters-finals-justin-gary-vs-alexander-witt
 title: 'Masters Finals: Justin Gary vs. Alexander Witt'
 published: null
 column_slug: null

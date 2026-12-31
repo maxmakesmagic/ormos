@@ -2,7 +2,6 @@
 id: rr7w9vyg
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-5-pairings-jeskai
 title: ROUND 5 PAIRINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

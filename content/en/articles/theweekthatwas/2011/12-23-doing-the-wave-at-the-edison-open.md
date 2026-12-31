@@ -2,7 +2,6 @@
 id: 05bm4412
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/12-23-doing-the-wave-at-the-edison-open
 title: Doing the Wave at the Edison Open
 published: '2011-12-23'
 column_slug: theweekthatwas

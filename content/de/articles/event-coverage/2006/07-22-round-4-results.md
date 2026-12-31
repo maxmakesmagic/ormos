@@ -2,7 +2,6 @@
 id: fcxe4exc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-4-results
 title: Round 4 Results
 published: '2006-07-22'
 column_slug: event-coverage

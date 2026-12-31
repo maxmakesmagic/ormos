@@ -2,7 +2,6 @@
 id: vsgcerqs
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-12-results
 title: Grand Prix Austin Round 12 Results
 published: '2012-01-07'
 column_slug: null

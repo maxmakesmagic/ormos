@@ -2,7 +2,6 @@
 id: bdzxy4js
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-12-pairings
 title: Grand Prix Seattle Round 12 Pairings
 published: '2012-03-04'
 column_slug: null

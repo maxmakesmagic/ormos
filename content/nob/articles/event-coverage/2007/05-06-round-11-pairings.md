@@ -2,7 +2,6 @@
 id: b379e9e2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/05-06-round-11-pairings
 title: Round 11 Pairings
 published: '2007-05-06'
 column_slug: event-coverage

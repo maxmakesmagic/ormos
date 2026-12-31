@@ -2,7 +2,6 @@
 id: dvv70a2h
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-07-04'
 column_slug: null

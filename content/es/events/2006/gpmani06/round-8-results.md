@@ -2,7 +2,6 @@
 id: qktsd7re
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

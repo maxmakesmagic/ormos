@@ -2,7 +2,6 @@
 id: 0q6vnpwd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-19-goblin-up-some-art-descriptions
 title: Goblin Up Some Art Descriptions
 published: '2014-11-19'
 column_slug: arcana

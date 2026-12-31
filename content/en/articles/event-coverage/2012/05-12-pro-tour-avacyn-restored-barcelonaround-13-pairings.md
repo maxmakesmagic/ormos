@@ -2,7 +2,6 @@
 id: 3sx0qcvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-pro-tour-avacyn-restored-barcelonaround-13-pairings
 title: Pro Tour Avacyn Restored BarcelonaRound 13 Pairings
 published: '2012-05-12'
 column_slug: event-coverage

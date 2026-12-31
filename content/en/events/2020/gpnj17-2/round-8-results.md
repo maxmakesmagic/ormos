@@ -2,7 +2,6 @@
 id: 63q5mwka
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-12-16'
 column_slug: null

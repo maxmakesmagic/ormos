@@ -2,7 +2,6 @@
 id: 8879fzxs
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-6-standings
 title: Round 6 Standings
 published: '2018-01-17'
 column_slug: null

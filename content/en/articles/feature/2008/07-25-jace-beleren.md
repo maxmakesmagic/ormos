@@ -2,7 +2,6 @@
 id: yh90kgxx
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-jace-beleren
 title: Jace Beleren
 published: '2008-07-25'
 column_slug: feature

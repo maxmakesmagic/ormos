@@ -2,7 +2,6 @@
 id: 65978kgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2004-england-national-championship
 title: Live Coverage of 2004 England National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: khavsv10
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-23-magic-online-feedback-resultssurvey-one
 title: Magic Online Feedback Results—Survey One
 published: '2015-11-23'
 column_slug: magiconline

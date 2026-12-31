@@ -2,7 +2,6 @@
 id: bwrwfjwz
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-7-feature-match-mario-pascoli-vs-bas-postema
 title: 'Round 7 Feature Match: Mario Pascoli vs. Bas Postema'
 published: null
 column_slug: null

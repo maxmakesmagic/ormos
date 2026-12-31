@@ -2,7 +2,6 @@
 id: gcv2y3wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-setting-up-the-bombs
 title: Setting up the Bombs
 published: '2002-11-23'
 column_slug: event-coverage

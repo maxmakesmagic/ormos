@@ -2,7 +2,6 @@
 id: j54jmz6s
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-06-reclamation
 title: Reclamation
 published: '2016-01-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t05dm99j
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/current-standings
 title: CURRENT STANDINGS
 published: '2016-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aaepk15h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-saturday-1-31-p-m-conversations-with-team-mtgmintcard
 title: Saturday, 1:31 p.m. – Conversations with Team mtgmintcard
 published: '2014-01-26'
 column_slug: event-coverage

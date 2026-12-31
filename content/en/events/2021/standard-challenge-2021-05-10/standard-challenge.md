@@ -2,7 +2,6 @@
 id: pc29b0cw
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-05-10/standard-challenge
 title: Standard Challenge
 published: '2021-05-10'
 column_slug: null

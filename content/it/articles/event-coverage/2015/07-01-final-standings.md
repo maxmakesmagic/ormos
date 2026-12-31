@@ -2,7 +2,6 @@
 id: 4pd1p911
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/07-01-final-standings
 title: FINAL STANDINGS
 published: '2015-07-01'
 column_slug: event-coverage

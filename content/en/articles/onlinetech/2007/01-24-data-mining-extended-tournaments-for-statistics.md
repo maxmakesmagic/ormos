@@ -2,7 +2,6 @@
 id: 95aytd4m
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/01-24-data-mining-extended-tournaments-for-statistics
 title: Data-Mining Extended Tournaments for Statistics
 published: '2007-01-24'
 column_slug: onlinetech

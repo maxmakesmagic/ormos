@@ -2,7 +2,6 @@
 id: 2vdq199a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-26-vampire-vapors
 title: Vampire Vapors
 published: '2010-05-26'
 column_slug: daily-deck

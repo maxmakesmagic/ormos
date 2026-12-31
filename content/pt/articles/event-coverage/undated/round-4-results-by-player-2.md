@@ -2,7 +2,6 @@
 id: eff04zth
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-4-results-by-player-2
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

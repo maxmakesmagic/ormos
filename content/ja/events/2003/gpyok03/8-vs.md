@@ -2,7 +2,6 @@
 id: f57nz313
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/8-vs
 title: 'ラウンド 8: 藤田修 vs. 川嶋義幸'
 published: null
 column_slug: null

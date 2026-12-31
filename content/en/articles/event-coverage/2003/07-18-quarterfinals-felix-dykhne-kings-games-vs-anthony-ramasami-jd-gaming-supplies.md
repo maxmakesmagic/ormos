@@ -2,7 +2,6 @@
 id: ct4g0h1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-quarterfinals-felix-dykhne-kings-games-vs-anthony-ramasami-jd-gaming-supplies
 title: 'Quarterfinals: Felix Dykhne (Kings Games) vs. Anthony Ramasami (JD Gaming
   Supplies)'
 published: '2003-07-18'

@@ -2,7 +2,6 @@
 id: 6rk5vhpw
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-6-results
 title: Round 6 Results
 published: '2018-05-04'
 column_slug: null

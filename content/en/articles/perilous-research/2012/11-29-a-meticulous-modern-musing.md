@@ -2,7 +2,6 @@
 id: pkqe6e1k
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/11-29-a-meticulous-modern-musing
 title: A Meticulous Modern Musing
 published: '2012-11-29'
 column_slug: perilous-research

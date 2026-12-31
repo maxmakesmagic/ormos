@@ -2,7 +2,6 @@
 id: srd4rjzy
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-deck-tech-spirit-delver-with-jon-finkel
 title: 'Video Deck Tech: Spirit Delver with Jon Finkel'
 published: '2012-02-11'
 column_slug: null

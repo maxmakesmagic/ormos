@@ -2,7 +2,6 @@
 id: 5hfyehwn
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-10-bob-maher-vs-joseph-crosby
 title: 'Round 10: Bob Maher vs. Joseph Crosby'
 published: null
 column_slug: null

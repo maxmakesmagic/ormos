@@ -2,7 +2,6 @@
 id: c9m47gk1
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-26-tongo-nation
 title: Tongo Nation
 published: '2009-06-26'
 column_slug: feature

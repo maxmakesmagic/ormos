@@ -2,7 +2,6 @@
 id: 7ktgtwm7
 kind: event
 lang: en
-path: /en/events/2007/regionals07/2007-regionals-10
 title: 2007 Regionals
 published: null
 column_slug: null

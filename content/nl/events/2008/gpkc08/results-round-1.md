@@ -2,7 +2,6 @@
 id: j5edxpvk
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/results-round-1
 title: Results Round 1
 published: '2008-10-18'
 column_slug: null

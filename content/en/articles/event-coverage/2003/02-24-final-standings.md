@@ -2,7 +2,6 @@
 id: vk93cdsr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-24-final-standings
 title: Final Standings
 published: '2003-02-24'
 column_slug: event-coverage

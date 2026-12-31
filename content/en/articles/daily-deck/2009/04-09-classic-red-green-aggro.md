@@ -2,7 +2,6 @@
 id: m6jybfm4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-09-classic-red-green-aggro
 title: Classic Red-Green Aggro
 published: '2009-04-09'
 column_slug: daily-deck

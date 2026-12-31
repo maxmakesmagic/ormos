@@ -2,7 +2,6 @@
 id: vdn88s88
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-10-23/legacy-daily
 title: Legacy Daily
 published: '2014-10-23'
 column_slug: null

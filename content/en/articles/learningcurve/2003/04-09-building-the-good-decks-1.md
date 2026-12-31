@@ -2,7 +2,6 @@
 id: gzeszx02
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/04-09-building-the-good-decks-1
 title: Building the Good Decks - 1
 published: '2003-04-09'
 column_slug: learningcurve

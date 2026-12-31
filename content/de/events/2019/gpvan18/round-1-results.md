@@ -2,7 +2,6 @@
 id: wapec5g7
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-1-results
 title: Round 1 Results
 published: '2018-12-28'
 column_slug: null

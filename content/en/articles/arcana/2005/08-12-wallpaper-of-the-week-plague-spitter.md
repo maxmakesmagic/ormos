@@ -2,7 +2,6 @@
 id: 07xakp0c
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-12-wallpaper-of-the-week-plague-spitter
 title: 'Wallpaper of the Week: Plague Spitter'
 published: '2005-08-12'
 column_slug: arcana

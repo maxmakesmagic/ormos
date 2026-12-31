@@ -2,7 +2,6 @@
 id: 37wsz0fe
 kind: event
 lang: it
-path: /it/events/2015/ptbng/pods-draft-2
 title: 'Pods: Draft 2'
 published: '2014-02-22'
 column_slug: null

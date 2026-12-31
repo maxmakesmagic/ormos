@@ -21,7 +21,6 @@ def _article(root: Path, body: str) -> Path:
     write_new(
         path,
         "---\nid: example\nlang: en\nkind: article\ncolumn_slug: feature\n"
-        "path: /en/articles/feature/undated/example\n"
         f"title: Example\nsource:\n  url: {_MATCH}\n---\n{body}\n",
     )
     return path

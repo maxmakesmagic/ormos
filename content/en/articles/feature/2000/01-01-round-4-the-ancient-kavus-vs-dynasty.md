@@ -2,7 +2,6 @@
 id: xxjb3rsj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-the-ancient-kavus-vs-dynasty
 title: 'Round 4: The Ancient Kavus vs. Dynasty'
 published: '2000-01-01'
 column_slug: feature

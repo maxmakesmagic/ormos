@@ -2,7 +2,6 @@
 id: 8znj332m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-feature-limited-cards-find-constructed-homes
 title: 'Feature: Limited Cards Find Constructed Homes'
 published: '2006-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9y5njgkw
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-quarterfinals-sherwin-pu-vs-naoki-shimizu
 title: 'QUARTERFINALS: SHERWIN PU VS. NAOKI SHIMIZU'
 published: '2014-03-30'
 column_slug: feature

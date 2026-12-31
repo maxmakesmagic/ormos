@@ -2,7 +2,6 @@
 id: y12d6m6p
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-12-wallpaper-of-the-week-weatherseed-faeries
 title: 'Wallpaper of the Week: Weatherseed Faeries'
 published: '2003-09-12'
 column_slug: arcana

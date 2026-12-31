@@ -2,7 +2,6 @@
 id: rp5ce634
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-06-07'
 column_slug: null

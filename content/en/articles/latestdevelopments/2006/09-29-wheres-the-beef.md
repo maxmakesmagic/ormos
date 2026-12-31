@@ -2,7 +2,6 @@
 id: eredgvjj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/09-29-wheres-the-beef
 title: Where’s the Beef?
 published: '2006-09-29'
 column_slug: latestdevelopments

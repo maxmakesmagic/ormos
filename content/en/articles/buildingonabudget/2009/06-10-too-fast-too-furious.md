@@ -2,7 +2,6 @@
 id: 7yjjdy04
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/06-10-too-fast-too-furious
 title: Too Fast, Too Furious
 published: '2009-06-10'
 column_slug: buildingonabudget

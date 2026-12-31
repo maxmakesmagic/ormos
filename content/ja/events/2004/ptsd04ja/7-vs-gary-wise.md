@@ -2,7 +2,6 @@
 id: tfq6wq43
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/7-vs-gary-wise
 title: ラウンド 7：森田 雅彦 vs. Gary Wise
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r15jgmwp
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/decklists-the-6-0-drafters
 title: 'Decklists: The 6-0 Drafters'
 published: null
 column_slug: null

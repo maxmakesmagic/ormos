@@ -2,7 +2,6 @@
 id: bzs7n310
 kind: event
 lang: en
-path: /en/events/2007/gpkyo07/amateur-wins-in-kyoto
 title: Amateur Wins in Kyoto!
 published: null
 column_slug: null

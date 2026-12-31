@@ -2,7 +2,6 @@
 id: p2pqqc8m
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-17-secret-lair-meets-warhammer-in-these-grim-dark-drops
 title: Secret Lair Meets Warhammer in These Grim-Dark Drops!
 published: '2022-10-17'
 column_slug: feature

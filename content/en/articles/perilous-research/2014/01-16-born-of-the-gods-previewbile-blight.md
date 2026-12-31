@@ -2,7 +2,6 @@
 id: 4nz823kn
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/01-16-born-of-the-gods-previewbile-blight
 title: Born of the Gods Preview—Bile Blight
 published: '2014-01-16'
 column_slug: perilous-research

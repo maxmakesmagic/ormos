@@ -2,7 +2,6 @@
 id: xpvv31nk
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-decklists-top-8-decklists
 title: '2008 Worlds Decklists: Top 8 Decklists'
 published: null
 column_slug: null

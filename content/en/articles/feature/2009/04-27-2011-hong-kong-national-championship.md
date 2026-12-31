@@ -2,7 +2,6 @@
 id: 9dxajw1g
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-27-2011-hong-kong-national-championship
 title: 2011 Hong Kong National Championship
 published: '2009-04-27'
 column_slug: feature

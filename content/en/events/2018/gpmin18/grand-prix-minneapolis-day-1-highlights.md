@@ -2,7 +2,6 @@
 id: t1etapfp
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/grand-prix-minneapolis-day-1-highlights
 title: Grand Prix Minneapolis Day 1 Highlights
 published: '2018-07-29'
 column_slug: null

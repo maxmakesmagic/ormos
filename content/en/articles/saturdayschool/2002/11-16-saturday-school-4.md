@@ -2,7 +2,6 @@
 id: j6pz98yr
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/11-16-saturday-school-4
 title: 'Saturday School #4'
 published: '2002-11-16'
 column_slug: saturdayschool

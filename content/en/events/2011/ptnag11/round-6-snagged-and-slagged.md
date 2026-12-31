@@ -2,7 +2,6 @@
 id: be3c93wh
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-6-snagged-and-slagged
 title: 'Round 6: Snagged and Slagged'
 published: '2011-06-10'
 column_slug: null

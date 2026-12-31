@@ -2,7 +2,6 @@
 id: d2e4jzr8
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-12-dragons-of-tarkir-basically
 title: Dragons of Tarkir, Basically
 published: '2015-03-12'
 column_slug: arcana

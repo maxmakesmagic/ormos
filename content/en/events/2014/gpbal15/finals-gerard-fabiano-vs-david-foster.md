@@ -2,7 +2,6 @@
 id: 0rpa3tcj
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/finals-gerard-fabiano-vs-david-foster
 title: 'FINALS: GERARD FABIANO VS. DAVID FOSTER'
 published: '2014-12-15'
 column_slug: null

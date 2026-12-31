@@ -2,7 +2,6 @@
 id: 8qvn6d30
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/feature-match-round-12-vs
 title: Feature Match Round 12 平林和哉 vs. 阿部和史
 published: '2002-06-01'
 column_slug: null

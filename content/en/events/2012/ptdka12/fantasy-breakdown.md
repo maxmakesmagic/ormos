@@ -2,7 +2,6 @@
 id: cvtac3qy
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/fantasy-breakdown
 title: Fantasy Breakdown
 published: '2012-02-10'
 column_slug: null

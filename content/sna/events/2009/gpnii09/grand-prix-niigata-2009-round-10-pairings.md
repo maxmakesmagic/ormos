@@ -2,7 +2,6 @@
 id: 9b5bc401
 kind: event
 lang: sna
-path: /sna/events/2009/gpnii09/grand-prix-niigata-2009-round-10-pairings
 title: 'Grand Prix Niigata 2009: Round 10 Pairings'
 published: '2009-05-23'
 column_slug: null

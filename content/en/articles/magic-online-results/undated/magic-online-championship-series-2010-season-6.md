@@ -2,7 +2,6 @@
 id: kf9af0yq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-6
 title: Magic Online Championship Series - 2010 Season 6
 published: null
 column_slug: magic-online-results

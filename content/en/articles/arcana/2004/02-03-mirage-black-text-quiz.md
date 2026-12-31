@@ -2,7 +2,6 @@
 id: 1xtx64pb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-03-mirage-black-text-quiz
 title: Mirage black text quiz
 published: '2004-02-03'
 column_slug: arcana

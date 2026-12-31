@@ -2,7 +2,6 @@
 id: 0ms6bmv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-standings-by-player
 title: Round 9 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

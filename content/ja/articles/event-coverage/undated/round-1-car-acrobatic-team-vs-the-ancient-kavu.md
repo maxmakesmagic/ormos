@@ -2,7 +2,6 @@
 id: e7dx4mnx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-1-car-acrobatic-team-vs-the-ancient-kavu
 title: 'Round 1: Car Acrobatic Team vs. The Ancient Kavu'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fwttjzjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-results-round-9-2
 title: Results Round 9
 published: '2008-10-18'
 column_slug: event-coverage

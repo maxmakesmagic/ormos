@@ -2,7 +2,6 @@
 id: 3g61vrsb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-saturday-10-55-a-m-grand-prix-trial-winners
 title: Saturday, 10:55 a.m. – Grand Prix Trial Winners
 published: '2014-02-16'
 column_slug: event-coverage

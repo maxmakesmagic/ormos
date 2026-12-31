@@ -2,7 +2,6 @@
 id: qcbp1nsw
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-18-spotlight-cube-series-classic-cube
 title: Spotlight Cube Series – Classic Cube
 published: '2021-08-18'
 column_slug: magiconline

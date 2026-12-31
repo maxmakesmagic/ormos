@@ -2,7 +2,6 @@
 id: 9g7t703t
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-finals-am-i-dead-now
 title: 'Pro Tour–Berlin Finals: "Am I Dead Now?"'
 published: null
 column_slug: null

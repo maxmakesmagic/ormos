@@ -2,7 +2,6 @@
 id: 8mky4skc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-10-mono-white-flicker
 title: Mono-White Flicker
 published: '2014-09-10'
 column_slug: daily-deck

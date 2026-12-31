@@ -2,7 +2,6 @@
 id: 4hx1rqf7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-15-the-old-switcheroo
 title: The Old Switcheroo
 published: '2002-10-15'
 column_slug: event-coverage

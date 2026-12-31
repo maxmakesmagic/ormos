@@ -2,7 +2,6 @@
 id: xrm1rsjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-2012-pro-tour-dark-ascensionround-2-standings
 title: 2012 Pro Tour Dark AscensionRound 2 Standings
 published: '2012-02-10'
 column_slug: event-coverage

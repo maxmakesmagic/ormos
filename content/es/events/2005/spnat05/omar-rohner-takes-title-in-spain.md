@@ -2,7 +2,6 @@
 id: nmt3wh9b
 kind: event
 lang: es
-path: /es/events/2005/spnat05/omar-rohner-takes-title-in-spain
 title: Omar Rohner Takes Title in Spain
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a71da9sn
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-7
 title: Round 7
 published: '2009-02-27'
 column_slug: null

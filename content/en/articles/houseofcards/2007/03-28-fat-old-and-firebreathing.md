@@ -2,7 +2,6 @@
 id: 6dxf84xj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/03-28-fat-old-and-firebreathing
 title: Fat, Old, and Firebreathing
 published: '2007-03-28'
 column_slug: houseofcards

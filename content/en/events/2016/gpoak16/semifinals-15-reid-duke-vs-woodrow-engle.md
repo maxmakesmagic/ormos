@@ -2,7 +2,6 @@
 id: p8ewdcy2
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/semifinals-15-reid-duke-vs-woodrow-engle
 title: 'Semifinals: (15) Reid Duke vs. Woodrow Engle'
 published: '2016-01-11'
 column_slug: null

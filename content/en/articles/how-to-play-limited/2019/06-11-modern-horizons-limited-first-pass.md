@@ -2,7 +2,6 @@
 id: p9a7wsnf
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/06-11-modern-horizons-limited-first-pass
 title: Modern Horizons Limited First Pass
 published: '2019-06-11'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: jmqwmn6j
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-standings-by-team
 title: Round 1 Standings (by Team)
 published: null
 column_slug: feature

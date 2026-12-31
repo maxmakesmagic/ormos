@@ -2,7 +2,6 @@
 id: 1a5fkhjc
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/phoenix-foundation-vs-slay-pillage-gerard
 title: '準決勝: Phoenix Foundation vs. Slay Pillage Gerard'
 published: null
 column_slug: null

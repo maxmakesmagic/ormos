@@ -2,7 +2,6 @@
 id: xwxwc8eh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-09-round-3-pairings
 title: Round 3 Pairings
 published: '2007-11-09'
 column_slug: event-coverage

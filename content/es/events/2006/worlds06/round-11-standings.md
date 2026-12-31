@@ -2,7 +2,6 @@
 id: 9gt59bt1
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

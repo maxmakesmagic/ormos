@@ -2,7 +2,6 @@
 id: j8typkg1
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-22-vintage-super-league-season-2-semifinal-decklists
 title: 'Vintage Super League Season 2: Semifinal Decklists'
 published: '2015-04-22'
 column_slug: magiconline

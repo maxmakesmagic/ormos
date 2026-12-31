@@ -2,7 +2,6 @@
 id: 6fz99nwk
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/dunking-for-draft-archetypes
 title: Dunking for Draft Archetypes
 published: '2010-05-29'
 column_slug: null

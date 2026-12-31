@@ -2,7 +2,6 @@
 id: zq59gdgk
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-4-pairings
 title: GREEN ROUND 4 PAIRINGS
 published: '2015-05-30'
 column_slug: null

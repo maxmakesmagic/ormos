@@ -2,7 +2,6 @@
 id: q2wc04yx
 kind: event
 lang: it
-path: /it/events/2008/gppar08/day-2-player-list
 title: Day 2 Player List
 published: '2008-10-18'
 column_slug: null

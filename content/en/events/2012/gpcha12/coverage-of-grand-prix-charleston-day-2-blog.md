@@ -2,7 +2,6 @@
 id: c23wqvnt
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/coverage-of-grand-prix-charleston-day-2-blog
 title: Coverage of Grand Prix Charleston Day 2 Blog
 published: '2012-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jgxh54d6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-22-more-than-money-on-the-line
 title: 'Round 22: More than Money on the Line'
 published: '2005-12-03'
 column_slug: event-coverage

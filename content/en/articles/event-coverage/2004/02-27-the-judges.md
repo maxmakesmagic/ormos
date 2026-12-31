@@ -2,7 +2,6 @@
 id: chxp338w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-the-judges
 title: The Judges
 published: '2004-02-27'
 column_slug: event-coverage

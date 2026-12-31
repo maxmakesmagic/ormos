@@ -2,7 +2,6 @@
 id: 36czc6rr
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/03-16-swimming-into-the-aether
 title: Swimming Into the Aether
 published: '2006-03-16'
 column_slug: intotheaether

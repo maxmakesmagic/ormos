@@ -2,7 +2,6 @@
 id: 3vvgqwv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-pairings
 title: Round 5 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

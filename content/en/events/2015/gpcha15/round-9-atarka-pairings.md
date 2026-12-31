@@ -2,7 +2,6 @@
 id: yp82zra6
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-9-atarka-pairings
 title: ROUND 9 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nnpftzwv
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-02-where-to-find-m21-and-jumpstart-previews
 title: Where to Find M21 and Jumpstart Previews
 published: '2020-06-02'
 column_slug: feature

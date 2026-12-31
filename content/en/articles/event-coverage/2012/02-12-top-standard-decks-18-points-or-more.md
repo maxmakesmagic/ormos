@@ -2,7 +2,6 @@
 id: yyd6akyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-12-top-standard-decks-18-points-or-more
 title: Top Standard Decks, 18 Points or More
 published: '2012-02-12'
 column_slug: event-coverage

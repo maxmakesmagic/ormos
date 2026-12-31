@@ -2,7 +2,6 @@
 id: qmfmz9p1
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zr2r8wb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-2000-world-championship
 title: Photo Coverage of 2000 World Championship
 published: '2000-01-01'
 column_slug: feature

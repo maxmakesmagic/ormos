@@ -2,7 +2,6 @@
 id: pdsx3p3y
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

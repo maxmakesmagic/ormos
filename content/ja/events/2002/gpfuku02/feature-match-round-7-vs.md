@@ -2,7 +2,6 @@
 id: e2p6h20n
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-7-vs
 title: 'Feature Match Round 7: 藤田修 vs. 平林一哉'
 published: null
 column_slug: null

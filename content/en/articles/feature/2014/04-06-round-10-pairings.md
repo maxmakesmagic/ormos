@@ -2,7 +2,6 @@
 id: hss11hp7
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-04-06'
 column_slug: feature

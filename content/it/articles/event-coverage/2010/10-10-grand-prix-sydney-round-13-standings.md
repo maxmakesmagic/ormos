@@ -2,7 +2,6 @@
 id: 5ng9aqgm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-10-grand-prix-sydney-round-13-standings
 title: 'Grand-Prix Sydney: Round 13 Standings'
 published: '2010-10-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: naxe8err
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour
 title: Kibler Triumphs in Epic Pro Tour
 published: '2012-02-12'
 column_slug: null

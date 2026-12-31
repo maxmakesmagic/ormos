@@ -2,7 +2,6 @@
 id: 962yxyjm
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-08-remembering-the-legend-of-sheldon-menery
 title: Remembering the Legend of Sheldon Menery
 published: '2023-09-08'
 column_slug: announcements

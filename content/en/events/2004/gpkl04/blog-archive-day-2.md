@@ -2,7 +2,6 @@
 id: qx742jp2
 kind: event
 lang: en
-path: /en/events/2004/gpkl04/blog-archive-day-2
 title: 'Blog Archive: Day 2'
 published: null
 column_slug: null

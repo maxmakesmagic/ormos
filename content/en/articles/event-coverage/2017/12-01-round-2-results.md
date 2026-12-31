@@ -2,7 +2,6 @@
 id: znr9af0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-2-results
 title: ROUND 2 RESULTS
 published: '2017-12-01'
 column_slug: event-coverage

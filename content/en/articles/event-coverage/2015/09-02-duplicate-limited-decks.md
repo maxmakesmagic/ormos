@@ -2,7 +2,6 @@
 id: me69bmjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-duplicate-limited-decks
 title: Duplicate Limited Decks
 published: '2015-09-02'
 column_slug: event-coverage

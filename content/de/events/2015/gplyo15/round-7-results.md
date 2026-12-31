@@ -2,7 +2,6 @@
 id: wbm44151
 kind: event
 lang: de
-path: /de/events/2015/gplyo15/round-7-results
 title: Round 7 Results
 published: '2015-10-31'
 column_slug: null

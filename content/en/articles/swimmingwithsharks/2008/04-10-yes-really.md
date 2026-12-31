@@ -2,7 +2,6 @@
 id: bsn55enc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/04-10-yes-really
 title: '"Yes, Really."'
 published: '2008-04-10'
 column_slug: swimmingwithsharks

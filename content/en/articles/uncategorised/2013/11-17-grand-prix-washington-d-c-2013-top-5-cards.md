@@ -2,7 +2,6 @@
 id: 4r8ty6sb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-17-grand-prix-washington-d-c-2013-top-5-cards
 title: Grand Prix Washington D.C. 2013 - Top 5 Cards
 published: '2013-11-17'
 column_slug: uncategorised

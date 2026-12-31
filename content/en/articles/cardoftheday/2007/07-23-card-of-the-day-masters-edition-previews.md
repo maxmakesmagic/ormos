@@ -2,7 +2,6 @@
 id: abpym2nt
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/07-23-card-of-the-day-masters-edition-previews
 title: Card of the Day - Masters Edition Previews
 published: '2007-07-23'
 column_slug: cardoftheday

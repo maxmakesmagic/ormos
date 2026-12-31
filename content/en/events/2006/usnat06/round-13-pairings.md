@@ -2,7 +2,6 @@
 id: qysjeh74
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: crr8k3k3
 kind: article
 lang: en
-path: /en/articles/announcements/2020/06-23-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2020-06-23'
 column_slug: announcements

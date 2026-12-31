@@ -2,7 +2,6 @@
 id: 4cprm7st
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/10-31-the-verdict-is-in
 title: The Verdict Is In!
 published: '2013-10-31'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: xyvfcrg9
 kind: event
 lang: jav
-path: /jav/events/2003/gpkyo03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ervgvyw7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-04-inside-the-numbers
 title: Inside the Numbers
 published: '2009-06-04'
 column_slug: arcana

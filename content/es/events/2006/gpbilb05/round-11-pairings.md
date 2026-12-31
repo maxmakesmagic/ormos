@@ -2,7 +2,6 @@
 id: w0zd7ttb
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

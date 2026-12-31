@@ -2,7 +2,6 @@
 id: 6jg74za2
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/the-returning-champ-luis-salvatto
 title: 'The Returning Champ: Luis Salvatto'
 published: '2016-01-24'
 column_slug: null

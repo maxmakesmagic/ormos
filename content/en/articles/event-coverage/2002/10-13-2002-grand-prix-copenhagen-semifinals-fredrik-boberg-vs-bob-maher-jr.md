@@ -2,7 +2,6 @@
 id: vcm30sg3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-2002-grand-prix-copenhagen-semifinals-fredrik-boberg-vs-bob-maher-jr
 title: '2002 Grand Prix Copenhagen Semifinals: Fredrik Boberg vs. Bob Maher, Jr.'
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jyp1hyse
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-16-using-the-rulebook
 title: Using the Rulebook
 published: '2001-08-16'
 column_slug: feature

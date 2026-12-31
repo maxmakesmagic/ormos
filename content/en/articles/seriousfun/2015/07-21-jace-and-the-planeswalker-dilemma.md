@@ -2,7 +2,6 @@
 id: 3x34ty5r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/07-21-jace-and-the-planeswalker-dilemma
 title: Jace and the Planeswalker Dilemma
 published: '2015-07-21'
 column_slug: seriousfun

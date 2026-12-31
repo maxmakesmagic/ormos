@@ -2,7 +2,6 @@
 id: yqskc89m
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-21-player-profile-geoffrey-siron
 title: 'Player Profile: Geoffrey Siron'
 published: '2006-03-21'
 column_slug: olivierscorner

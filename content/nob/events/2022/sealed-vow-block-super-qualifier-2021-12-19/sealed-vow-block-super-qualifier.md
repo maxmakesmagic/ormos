@@ -2,7 +2,6 @@
 id: 21jwv318
 kind: event
 lang: nob
-path: /nob/events/2022/sealed-vow-block-super-qualifier-2021-12-19/sealed-vow-block-super-qualifier
 title: Sealed VOW Block Super Qualifier
 published: '2021-12-19'
 column_slug: null

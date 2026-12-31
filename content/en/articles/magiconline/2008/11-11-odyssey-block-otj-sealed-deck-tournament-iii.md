@@ -2,7 +2,6 @@
 id: sac07n47
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-11-odyssey-block-otj-sealed-deck-tournament-iii
 title: Odyssey Block (OTJ) Sealed Deck Tournament III
 published: '2008-11-11'
 column_slug: magiconline

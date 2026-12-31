@@ -2,7 +2,6 @@
 id: af0bnk2k
 kind: event
 lang: cat
-path: /cat/events/2005/gpphi05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 48cfmbtg
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-top-8-team-profiles
 title: 'World Magic Cup 2012: Top 8 Team Profiles'
 published: '2012-08-17'
 column_slug: null

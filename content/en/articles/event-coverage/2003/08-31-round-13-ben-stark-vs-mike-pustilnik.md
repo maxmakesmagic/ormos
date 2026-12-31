@@ -2,7 +2,6 @@
 id: 8a43hn2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-13-ben-stark-vs-mike-pustilnik
 title: 'Round 13: Ben Stark vs. Mike Pustilnik'
 published: '2003-08-31'
 column_slug: event-coverage

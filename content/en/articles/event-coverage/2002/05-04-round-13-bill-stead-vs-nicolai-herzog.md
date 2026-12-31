@@ -2,7 +2,6 @@
 id: yasdb8q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-13-bill-stead-vs-nicolai-herzog
 title: 'Round 13: Bill Stead vs. Nicolai Herzog'
 published: '2002-05-04'
 column_slug: event-coverage

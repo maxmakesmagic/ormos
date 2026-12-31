@@ -2,7 +2,6 @@
 id: xd3ea1ge
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/06-17-saviors-of-kamigawa-release-events
 title: Saviors of Kamigawa Release Events
 published: '2005-06-17'
 column_slug: magiconline

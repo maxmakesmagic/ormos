@@ -2,7 +2,6 @@
 id: 3jd729r4
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-4-results
 title: Grand Prix Atlanta Round 4 Results
 published: '2012-06-30'
 column_slug: null

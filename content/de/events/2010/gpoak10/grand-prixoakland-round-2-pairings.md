@@ -2,7 +2,6 @@
 id: kn12psyp
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-2-pairings
 title: 'Grand Prix–Oakland: Round 2 Pairings'
 published: '2010-02-13'
 column_slug: null

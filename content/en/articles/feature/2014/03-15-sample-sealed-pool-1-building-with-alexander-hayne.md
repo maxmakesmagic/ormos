@@ -2,7 +2,6 @@
 id: tc7ctfyk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-sample-sealed-pool-1-building-with-alexander-hayne
 title: 'SAMPLE SEALED POOL #1 - BUILDING WITH ALEXANDER HAYNE'
 published: '2014-03-15'
 column_slug: feature

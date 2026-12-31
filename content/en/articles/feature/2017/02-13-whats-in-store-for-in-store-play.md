@@ -2,7 +2,6 @@
 id: zs3mzjn6
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-13-whats-in-store-for-in-store-play
 title: What's in Store for In-Store Play
 published: '2017-02-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qvjehqqm
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-03-ask-wizards-october-2005
 title: Ask Wizards - October, 2005
 published: '2005-10-03'
 column_slug: feature

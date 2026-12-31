@@ -2,7 +2,6 @@
 id: k3919274
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-12-pairings
 title: 'Grand Prix–Oakland: Round 12 Pairings'
 published: '2010-02-14'
 column_slug: null

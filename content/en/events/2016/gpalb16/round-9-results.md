@@ -2,7 +2,6 @@
 id: t75889v3
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-04-16'
 column_slug: null

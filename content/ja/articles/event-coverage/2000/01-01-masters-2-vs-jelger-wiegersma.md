@@ -2,7 +2,6 @@
 id: ddzx3wbz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-masters-2-vs-jelger-wiegersma
 title: 'Masters ラウンド 2: 藤田剛史 vs. Jelger Wiegersma'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cb6y6js2
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-15-standings
 title: Round 15 Standings
 published: '2018-08-10'
 column_slug: null

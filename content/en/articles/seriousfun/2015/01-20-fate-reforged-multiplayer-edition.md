@@ -2,7 +2,6 @@
 id: 15v0rfnz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/01-20-fate-reforged-multiplayer-edition
 title: 'Fate Reforged: Multiplayer Edition'
 published: '2015-01-20'
 column_slug: seriousfun

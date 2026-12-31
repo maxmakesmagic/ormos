@@ -2,7 +2,6 @@
 id: w962v8fc
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-12-vincent-boulanger-vs-jeff-fung
 title: 'Round 12: Vincent Boulanger vs. Jeff Fung'
 published: null
 column_slug: null

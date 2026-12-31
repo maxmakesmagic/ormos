@@ -2,7 +2,6 @@
 id: z6jh6mmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-draft-1-report
 title: 'Feature: Draft 1 Report'
 published: null
 column_slug: event-coverage

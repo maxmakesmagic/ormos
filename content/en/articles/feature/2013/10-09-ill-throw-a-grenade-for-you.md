@@ -2,7 +2,6 @@
 id: e65r2s61
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-09-ill-throw-a-grenade-for-you
 title: I'll Throw a Grenade for You
 published: '2013-10-09'
 column_slug: feature

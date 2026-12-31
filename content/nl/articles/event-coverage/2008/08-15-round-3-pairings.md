@@ -2,7 +2,6 @@
 id: z06b90gb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-15-round-3-pairings
 title: Round 3 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

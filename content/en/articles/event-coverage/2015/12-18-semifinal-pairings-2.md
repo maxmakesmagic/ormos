@@ -2,7 +2,6 @@
 id: 4b09cqte
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinal-pairings-2
 title: Semifinal Pairings
 published: '2015-12-18'
 column_slug: event-coverage

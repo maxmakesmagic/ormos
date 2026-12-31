@@ -2,7 +2,6 @@
 id: 6cxdf7wd
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/unmorphing-our-mystery-pro
 title: Unmorphing our Mystery Pro
 published: '2015-03-07'
 column_slug: null

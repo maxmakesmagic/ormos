@@ -2,7 +2,6 @@
 id: z0zhfebq
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/06-19-deconstructing-griffin-canyon
 title: Deconstructing Griffin Canyon
 published: '2002-06-19'
 column_slug: deconstructing-famous-decks

@@ -2,7 +2,6 @@
 id: f70mf4mg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-8-standings
 title: Round 8 Standings
 published: '2007-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nnq5hang
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-09-final-standings
 title: Final Standings
 published: '2018-04-09'
 column_slug: event-coverage

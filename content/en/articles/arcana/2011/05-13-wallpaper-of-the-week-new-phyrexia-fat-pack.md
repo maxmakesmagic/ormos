@@ -2,7 +2,6 @@
 id: 2tcrbedr
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-13-wallpaper-of-the-week-new-phyrexia-fat-pack
 title: 'Wallpaper of the Week: New Phyrexia Fat Pack'
 published: '2011-05-13'
 column_slug: arcana

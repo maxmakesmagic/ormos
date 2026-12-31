@@ -2,7 +2,6 @@
 id: t0bq89nx
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-greensboro
 title: Magic Origins RTPQ Greensboro
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

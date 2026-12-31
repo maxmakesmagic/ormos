@@ -2,7 +2,6 @@
 id: hy8efpmx
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-18-card-redemption-update
 title: Card Redemption Update
 published: '2002-12-18'
 column_slug: magiconline

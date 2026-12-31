@@ -2,7 +2,6 @@
 id: y5mvdcgt
 kind: deck
 lang: en
-path: /en/decks/undefeated-day-1-decklists-y5mvdcgt
 title: Undefeated Day 1 Decklists
 published: 2015-05-03
 event_code: null

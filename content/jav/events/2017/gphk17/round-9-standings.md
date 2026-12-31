@@ -2,7 +2,6 @@
 id: bd7cnd61
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4hfdgb39
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-17-gplyon-champ
 title: GP–Lyon Champ
 published: '2010-05-17'
 column_slug: daily-deck

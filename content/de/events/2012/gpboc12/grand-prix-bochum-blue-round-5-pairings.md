@@ -2,7 +2,6 @@
 id: 4hee3gk1
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-5-pairings
 title: Grand Prix Bochum Blue Round 5 Pairings
 published: '2012-11-17'
 column_slug: null

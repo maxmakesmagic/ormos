@@ -2,7 +2,6 @@
 id: a7h2z64h
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-29-kaladesh-decklists-rptq-littleton
 title: Kaladesh Decklists RPTQ Littleton
 published: '2016-08-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: jga8pvnt
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2020-03-22/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-03-22'
 column_slug: null

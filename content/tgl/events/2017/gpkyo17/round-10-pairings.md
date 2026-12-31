@@ -2,7 +2,6 @@
 id: ck1pnvhv
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-07-23'
 column_slug: null

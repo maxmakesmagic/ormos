@@ -2,7 +2,6 @@
 id: er4yjkyj
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

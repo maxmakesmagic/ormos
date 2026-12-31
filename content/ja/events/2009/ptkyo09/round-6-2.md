@@ -2,7 +2,6 @@
 id: ng9s7936
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-6-2
 title: Round 6
 published: '2009-02-27'
 column_slug: null

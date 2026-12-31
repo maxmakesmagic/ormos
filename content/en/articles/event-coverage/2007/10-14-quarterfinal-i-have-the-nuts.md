@@ -2,7 +2,6 @@
 id: dewmj4t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-quarterfinal-i-have-the-nuts
 title: 'Quarterfinal: "I Have the Nuts"'
 published: '2007-10-14'
 column_slug: event-coverage

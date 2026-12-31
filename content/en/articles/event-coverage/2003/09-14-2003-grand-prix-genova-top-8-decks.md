@@ -2,7 +2,6 @@
 id: rhky64w1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-2003-grand-prix-genova-top-8-decks
 title: 2003 Grand Prix Genova Top 8 Decks
 published: '2003-09-14'
 column_slug: event-coverage

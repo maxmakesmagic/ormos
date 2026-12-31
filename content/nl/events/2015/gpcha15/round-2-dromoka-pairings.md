@@ -2,7 +2,6 @@
 id: sqw9c89y
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-2-dromoka-pairings
 title: ROUND 2 DROMOKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

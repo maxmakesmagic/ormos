@@ -2,7 +2,6 @@
 id: q0z8zg6y
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

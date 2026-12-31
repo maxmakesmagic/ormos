@@ -2,7 +2,6 @@
 id: j9hf1zzt
 kind: event
 lang: en
-path: /en/events/2012/gplyo12/grand-prix-lyon-day-1-coverage
 title: Grand Prix Lyon Day 1 Coverage
 published: '2012-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: af1ath2b
 kind: event
 lang: en
-path: /en/events/2006/gpcard06/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ajav5dp
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/photo-essay-oath-of-the-gatewatch-two-headed-giant-world-premiere
 title: 'Photo Essay: Oath of the Gatewatch Two-Headed Giant World Premiere'
 published: '2016-01-10'
 column_slug: null

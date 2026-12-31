@@ -2,7 +2,6 @@
 id: 3hrjnbcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/a-legacy-champion-descends-from-jupiter
 title: A Legacy Champion Descends from Jupiter
 published: null
 column_slug: event-coverage

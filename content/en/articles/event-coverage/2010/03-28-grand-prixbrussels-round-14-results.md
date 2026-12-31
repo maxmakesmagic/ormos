@@ -2,7 +2,6 @@
 id: 91t22mr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-round-14-results
 title: 'Grand Prix–Brussels: Round 14 Results'
 published: '2010-03-28'
 column_slug: event-coverage

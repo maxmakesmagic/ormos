@@ -2,7 +2,6 @@
 id: wgdfy2jw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-5-results-green
 title: Round 5 Results (Green)
 published: '2007-05-19'
 column_slug: event-coverage

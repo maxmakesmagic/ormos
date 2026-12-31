@@ -2,7 +2,6 @@
 id: 8n3ss0n5
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/01-26-magic-online-announcements-january-26-2021
 title: Magic Online Announcements, January 26, 2021
 published: '2021-01-26'
 column_slug: magiconline

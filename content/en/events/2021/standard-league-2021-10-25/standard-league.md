@@ -2,7 +2,6 @@
 id: 6sa60yak
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-10-25/standard-league
 title: Standard League
 published: '2021-10-25'
 column_slug: null

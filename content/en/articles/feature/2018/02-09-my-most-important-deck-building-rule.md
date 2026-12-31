@@ -2,7 +2,6 @@
 id: e8p4p2f0
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-09-my-most-important-deck-building-rule
 title: My Most Important Deck-Building Rule
 published: '2018-02-09'
 column_slug: feature

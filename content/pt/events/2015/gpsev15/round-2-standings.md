@@ -2,7 +2,6 @@
 id: 2swpdj47
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-02-14'
 column_slug: null

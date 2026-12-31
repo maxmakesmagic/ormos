@@ -2,7 +2,6 @@
 id: cwtpzexk
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

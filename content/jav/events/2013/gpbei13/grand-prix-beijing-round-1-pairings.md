@@ -2,7 +2,6 @@
 id: wj1p3dws
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-1-pairings
 title: Grand Prix Beijing Round 1 Pairings
 published: '2013-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qzssdtnr
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-08-30'
 column_slug: null

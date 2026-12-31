@@ -2,7 +2,6 @@
 id: 4yg4j3x3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/06-15-milk-and-cookies-with-jason-chan
 title: Milk and Cookies with Jason Chan
 published: '2011-06-15'
 column_slug: savortheflavor

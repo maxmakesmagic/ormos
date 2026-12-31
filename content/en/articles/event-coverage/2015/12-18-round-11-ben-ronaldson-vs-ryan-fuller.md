@@ -2,7 +2,6 @@
 id: z4j2t625
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-ben-ronaldson-vs-ryan-fuller
 title: 'Round 11: Ben Ronaldson vs. Ryan Fuller'
 published: '2015-12-18'
 column_slug: event-coverage

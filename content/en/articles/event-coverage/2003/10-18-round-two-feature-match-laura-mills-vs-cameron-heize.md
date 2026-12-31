@@ -2,7 +2,6 @@
 id: xwdnyv27
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-two-feature-match-laura-mills-vs-cameron-heize
 title: 'Round Two Feature Match: Laura Mills vs. Cameron Heize'
 published: '2003-10-18'
 column_slug: event-coverage

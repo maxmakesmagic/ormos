@@ -2,7 +2,6 @@
 id: m70s5v0s
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-2-joost-vollebregt-vs-frederico-bastos
 title: 'Round 2: Joost Vollebregt vs Frederico Bastos'
 published: null
 column_slug: null

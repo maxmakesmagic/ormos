@@ -2,7 +2,6 @@
 id: rm3skb4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-round-8-peter-myrvig-vs-carlos-romao
 title: 'Round 8: Peter Myrvig vs. Carlos Romao'
 published: '2003-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pg5g0012
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/final-standings
 title: FINAL STANDINGS
 published: '2017-03-12'
 column_slug: null

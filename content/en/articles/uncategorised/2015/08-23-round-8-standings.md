@@ -2,7 +2,6 @@
 id: jg5ccycy
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/08-23-round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-08-23'
 column_slug: uncategorised

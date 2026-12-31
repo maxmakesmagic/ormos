@@ -2,7 +2,6 @@
 id: cqsvh5kz
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-04-magic-online-chat-commands-and-symbols
 title: 'MAGIC ONLINE: CHAT COMMANDS AND SYMBOLS'
 published: '2014-02-04'
 column_slug: magiconline

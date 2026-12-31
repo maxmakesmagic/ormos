@@ -2,7 +2,6 @@
 id: 01cmnfgt
 kind: event
 lang: swe
-path: /swe/events/2021/standard-mocs-2018-09-24/standard-mocs
 title: Standard MOCS
 published: '2018-09-24'
 column_slug: null

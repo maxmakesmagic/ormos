@@ -2,7 +2,6 @@
 id: agy1daw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-aether-revolt-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Aether Revolt - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

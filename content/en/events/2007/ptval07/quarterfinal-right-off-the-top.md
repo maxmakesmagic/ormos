@@ -2,7 +2,6 @@
 id: kkv2ff2s
 kind: event
 lang: en
-path: /en/events/2007/ptval07/quarterfinal-right-off-the-top
 title: 'Quarterfinal: Right Off the Top'
 published: null
 column_slug: null

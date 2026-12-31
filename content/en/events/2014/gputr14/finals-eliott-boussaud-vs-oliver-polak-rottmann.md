@@ -2,7 +2,6 @@
 id: 1ev4bn1w
 kind: event
 lang: en
-path: /en/events/2014/gputr14/finals-eliott-boussaud-vs-oliver-polak-rottmann
 title: 'FINALS: ELIOTT BOUSSAUD VS. OLIVER POLAK-ROTTMANN'
 published: '2014-08-10'
 column_slug: null

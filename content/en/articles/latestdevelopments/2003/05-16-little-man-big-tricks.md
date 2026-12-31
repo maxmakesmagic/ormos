@@ -2,7 +2,6 @@
 id: 03v09mz7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/05-16-little-man-big-tricks
 title: Little Man, Big Tricks
 published: '2003-05-16'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 2wfpa2t8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/10-02-the-rematch
 title: The Rematch
 published: '2012-10-02'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: efdrw4kh
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-10-pairings-4
 title: Round 10 Pairings
 published: null
 column_slug: null

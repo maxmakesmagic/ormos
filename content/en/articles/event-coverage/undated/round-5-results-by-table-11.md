@@ -2,7 +2,6 @@
 id: g1xxts50
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-results-by-table-11
 title: Round 5 Results (by Table)
 published: null
 column_slug: event-coverage

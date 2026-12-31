@@ -2,7 +2,6 @@
 id: 577bv5db
 kind: event
 lang: en
-path: /en/events/2003/natcan03/quarterfinals-elijah-pollock-vs-nathon-braymore
 title: 'Quarterfinals: Elijah Pollock vs. Nathon Braymore'
 published: null
 column_slug: null

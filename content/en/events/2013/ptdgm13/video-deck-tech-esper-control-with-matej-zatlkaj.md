@@ -2,7 +2,6 @@
 id: vczaxvag
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/video-deck-tech-esper-control-with-matej-zatlkaj
 title: 'Video Deck Tech: Esper Control with Matej Zatlkaj'
 published: '2013-05-17'
 column_slug: null

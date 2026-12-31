@@ -2,7 +2,6 @@
 id: jremytas
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-3-pairings
 title: Round 3 Pairings
 published: '2018-11-07'
 column_slug: null

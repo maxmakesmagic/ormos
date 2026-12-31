@@ -2,7 +2,6 @@
 id: 523ds3bf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2020/07-22-new-features-and-improvements-in-companion
 title: New Features and Improvements in Companion
 published: '2020-07-22'
 column_slug: uncategorised

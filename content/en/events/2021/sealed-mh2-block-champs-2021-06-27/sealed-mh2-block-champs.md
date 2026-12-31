@@ -2,7 +2,6 @@
 id: ehht0815
 kind: event
 lang: en
-path: /en/events/2021/sealed-mh2-block-champs-2021-06-27/sealed-mh2-block-champs
 title: Sealed MH2 Block Champs
 published: '2021-06-27'
 column_slug: null

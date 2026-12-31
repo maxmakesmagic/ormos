@@ -2,7 +2,6 @@
 id: tqekhxje
 kind: article
 lang: en
-path: /en/articles/polls/undated/captain-hero
 title: Captain Hero!
 published: null
 column_slug: polls

@@ -2,7 +2,6 @@
 id: 4exw4y5p
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

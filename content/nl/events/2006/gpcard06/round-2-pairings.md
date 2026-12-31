@@ -2,7 +2,6 @@
 id: bsr955a0
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

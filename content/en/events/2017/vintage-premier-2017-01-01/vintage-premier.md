@@ -2,7 +2,6 @@
 id: 423asem1
 kind: event
 lang: en
-path: /en/events/2017/vintage-premier-2017-01-01/vintage-premier
 title: Vintage Premier
 published: '2017-01-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 92d4s4ew
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-11-wallpaper-of-the-week-warren-pilferers
 title: 'Wallpaper of the Week: Warren Pilferers'
 published: '2008-01-11'
 column_slug: arcana

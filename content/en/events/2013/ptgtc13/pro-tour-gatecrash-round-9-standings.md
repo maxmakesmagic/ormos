@@ -2,7 +2,6 @@
 id: dnvbaw0k
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-round-9-standings
 title: Pro Tour Gatecrash Round 9 Standings
 published: '2013-02-16'
 column_slug: null

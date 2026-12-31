@@ -2,7 +2,6 @@
 id: pnrsd94s
 kind: event
 lang: ja
-path: /ja/events/2008/gpkob08/japanese-coverage-of-2008-grand-prixkobe
 title: Japanese Coverage of 2008 Grand Prix–Kobe
 published: null
 column_slug: null

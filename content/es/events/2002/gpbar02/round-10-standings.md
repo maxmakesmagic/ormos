@@ -2,7 +2,6 @@
 id: 4vsay0dd
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

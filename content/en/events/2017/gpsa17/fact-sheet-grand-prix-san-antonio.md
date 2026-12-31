@@ -2,7 +2,6 @@
 id: 6m2gdymm
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/fact-sheet-grand-prix-san-antonio
 title: FACT SHEET GRAND PRIX SAN ANTONIO
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1r6vp22f
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/mythic-championship-ii-day-1-highlights
 title: Mythic Championship II Day 1 Highlights
 published: '2019-04-26'
 column_slug: null

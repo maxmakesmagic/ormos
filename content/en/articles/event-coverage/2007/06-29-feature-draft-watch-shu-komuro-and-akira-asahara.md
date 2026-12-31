@@ -2,7 +2,6 @@
 id: knt5qz0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-feature-draft-watch-shu-komuro-and-akira-asahara
 title: 'Feature: Draft Watch – Shu Komuro and Akira Asahara'
 published: '2007-06-29'
 column_slug: event-coverage

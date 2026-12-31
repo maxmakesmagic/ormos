@@ -2,7 +2,6 @@
 id: nepnf41v
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/04-19-solving-limited-with-a-world-champ
 title: Solving Limited with a World Champ
 published: '2016-04-19'
 column_slug: how-to-play-limited

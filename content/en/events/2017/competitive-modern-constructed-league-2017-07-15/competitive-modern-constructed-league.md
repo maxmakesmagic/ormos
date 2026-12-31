@@ -2,7 +2,6 @@
 id: evj48vrw
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-07-15/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-07-15'
 column_slug: null

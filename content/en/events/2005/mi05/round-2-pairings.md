@@ -2,7 +2,6 @@
 id: 5s0396g6
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

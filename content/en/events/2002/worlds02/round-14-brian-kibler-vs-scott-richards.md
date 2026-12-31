@@ -2,7 +2,6 @@
 id: r6fcm4yk
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-14-brian-kibler-vs-scott-richards
 title: 'Round 14: Brian Kibler vs. Scott Richards'
 published: null
 column_slug: null

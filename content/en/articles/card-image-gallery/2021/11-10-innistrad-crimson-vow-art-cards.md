@@ -2,7 +2,6 @@
 id: jc9jz2na
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/11-10-innistrad-crimson-vow-art-cards
 title: 'Innistrad: Crimson Vow Art Cards'
 published: '2021-11-10'
 column_slug: card-image-gallery

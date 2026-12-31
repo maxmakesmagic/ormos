@@ -2,7 +2,6 @@
 id: rg3r4432
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-13-april-2010-update-bulletin-2
 title: April 2010 Update Bulletin
 published: '2010-04-13'
 column_slug: feature

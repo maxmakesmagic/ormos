@@ -2,7 +2,6 @@
 id: j1v05h8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-feature-rules-mayhem
 title: 'Feature: Rules Mayhem!'
 published: '2006-10-21'
 column_slug: event-coverage

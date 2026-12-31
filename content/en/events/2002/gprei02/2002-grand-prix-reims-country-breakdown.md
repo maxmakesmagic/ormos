@@ -2,7 +2,6 @@
 id: v90h8ybr
 kind: event
 lang: en
-path: /en/events/2002/gprei02/2002-grand-prix-reims-country-breakdown
 title: 2002 Grand Prix Reims Country Breakdown
 published: null
 column_slug: null

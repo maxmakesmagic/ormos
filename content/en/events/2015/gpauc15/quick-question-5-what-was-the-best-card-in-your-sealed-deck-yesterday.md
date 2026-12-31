@@ -2,7 +2,6 @@
 id: q8avd0zn
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/quick-question-5-what-was-the-best-card-in-your-sealed-deck-yesterday
 title: 'Quick Question #5: What was the best card in your sealed deck yesterday?'
 published: '2015-03-14'
 column_slug: null

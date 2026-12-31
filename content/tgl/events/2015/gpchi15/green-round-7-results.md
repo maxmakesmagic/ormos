@@ -2,7 +2,6 @@
 id: h3dek8d7
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-7-results
 title: GREEN ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

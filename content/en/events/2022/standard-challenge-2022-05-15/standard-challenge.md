@@ -2,7 +2,6 @@
 id: b16bv87e
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-05-15/standard-challenge
 title: Standard Challenge
 published: '2022-05-15'
 column_slug: null

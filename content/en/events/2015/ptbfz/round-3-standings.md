@@ -2,7 +2,6 @@
 id: c4aswchw
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: faryf8qg
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-19-war-of-the-spark-release-notes
 title: War of the Spark Release Notes
 published: '2019-04-19'
 column_slug: feature

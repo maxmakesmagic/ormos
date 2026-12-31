@@ -2,7 +2,6 @@
 id: mb8ydesr
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/final-match
 title: 'Final Match:'
 published: null
 column_slug: null

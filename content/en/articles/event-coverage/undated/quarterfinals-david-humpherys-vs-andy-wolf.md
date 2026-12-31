@@ -2,7 +2,6 @@
 id: a2b8jkge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-david-humpherys-vs-andy-wolf
 title: Quarterfinals - David Humpherys vs Andy Wolf
 published: null
 column_slug: event-coverage

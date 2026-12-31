@@ -2,7 +2,6 @@
 id: p7sp09yx
 kind: event
 lang: en
-path: /en/events/2003/engnat03/draft-analysis-scott-wills
 title: Draft Analysis – Scott Wills
 published: null
 column_slug: null

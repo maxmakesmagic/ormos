@@ -2,7 +2,6 @@
 id: yfap2t8k
 kind: event
 lang: nob
-path: /nob/events/2016/gppar16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-20'
 column_slug: null

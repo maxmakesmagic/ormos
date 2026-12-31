@@ -2,7 +2,6 @@
 id: 72ydncaj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-10-lacunae-and-the-beacons
 title: Lacunae and the Beacons
 published: '2004-06-10'
 column_slug: arcana

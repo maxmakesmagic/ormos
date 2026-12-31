@@ -2,7 +2,6 @@
 id: 410a0zmc
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-19-scourge-tokens
 title: Scourge tokens
 published: '2003-06-19'
 column_slug: arcana

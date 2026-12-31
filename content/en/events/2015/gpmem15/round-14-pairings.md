@@ -2,7 +2,6 @@
 id: e8bch8z7
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bt39m8wb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/03-03-grand-prix-yokohama-round-17-results
 title: Grand Prix Yokohama Round 17 Results
 published: '2013-03-03'
 column_slug: event-coverage

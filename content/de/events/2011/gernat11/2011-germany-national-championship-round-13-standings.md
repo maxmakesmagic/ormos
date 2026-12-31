@@ -2,7 +2,6 @@
 id: fcj17c64
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-13-standings
 title: 2011 Germany National Championship - Round 13 Standings
 published: '2011-08-13'
 column_slug: null

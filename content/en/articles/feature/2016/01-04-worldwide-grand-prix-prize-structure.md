@@ -2,7 +2,6 @@
 id: 1crcr06e
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-worldwide-grand-prix-prize-structure
 title: Worldwide Grand Prix Prize Structure
 published: '2016-01-04'
 column_slug: feature

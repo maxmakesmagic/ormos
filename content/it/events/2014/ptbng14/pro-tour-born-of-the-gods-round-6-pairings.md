@@ -2,7 +2,6 @@
 id: r8t27ssn
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-6-pairings
 title: Pro Tour Born of the Gods Round 6 Pairings
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s74257tx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-top-8-decklists
 title: Top 8 Decklists
 published: '2003-01-05'
 column_slug: event-coverage

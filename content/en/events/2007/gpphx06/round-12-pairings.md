@@ -2,7 +2,6 @@
 id: 1paes5cg
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

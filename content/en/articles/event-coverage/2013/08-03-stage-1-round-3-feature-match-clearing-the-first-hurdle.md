@@ -2,7 +2,6 @@
 id: a35tw798
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-stage-1-round-3-feature-match-clearing-the-first-hurdle
 title: 'Stage 1 Round 3 Feature Match: Clearing the First Hurdle'
 published: '2013-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rcc7fsj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-10-feature-match-lester-smerling-vs-paul-hollar
 title: 'Round 10 Feature Match: Lester Smerling vs. Paul Hollar'
 published: '2003-07-13'
 column_slug: event-coverage

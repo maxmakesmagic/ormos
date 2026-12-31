@@ -2,7 +2,6 @@
 id: 7fpcrcyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-decklists-top-extended-decklists
 title: '2008 Worlds Decklists: Top Extended Decklists'
 published: '2008-12-14'
 column_slug: event-coverage

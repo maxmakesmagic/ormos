@@ -2,7 +2,6 @@
 id: vr23zj2m
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/feature-iplaysevencreaturesindraft-dec
 title: 'Feature: Iplaysevencreaturesindraft.dec'
 published: null
 column_slug: null

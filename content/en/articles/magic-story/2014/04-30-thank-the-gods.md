@@ -2,7 +2,6 @@
 id: bcmgs2p8
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/04-30-thank-the-gods
 title: Thank the Gods
 published: '2014-04-30'
 column_slug: magic-story

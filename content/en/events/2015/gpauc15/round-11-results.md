@@ -2,7 +2,6 @@
 id: nz4szd1s
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-03-14'
 column_slug: null

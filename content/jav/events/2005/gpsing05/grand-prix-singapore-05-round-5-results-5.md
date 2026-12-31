@@ -2,7 +2,6 @@
 id: sx2hb262
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-5-results-5
 title: Grand Prix Singapore 05 - Round 5 Results
 published: null
 column_slug: null

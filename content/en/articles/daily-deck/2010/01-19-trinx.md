@@ -2,7 +2,6 @@
 id: t2kmp9ej
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-19-trinx
 title: Trinx
 published: '2010-01-19'
 column_slug: daily-deck

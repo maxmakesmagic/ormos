@@ -2,7 +2,6 @@
 id: yfq45p1h
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-01-03'
 column_slug: null

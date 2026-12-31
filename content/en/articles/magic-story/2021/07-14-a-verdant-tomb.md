@@ -2,7 +2,6 @@
 id: 4v8z6zpf
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/07-14-a-verdant-tomb
 title: A Verdant Tomb
 published: '2021-07-14'
 column_slug: magic-story

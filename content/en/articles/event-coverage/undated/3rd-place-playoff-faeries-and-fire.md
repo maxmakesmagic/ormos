@@ -2,7 +2,6 @@
 id: vx73gaeb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/3rd-place-playoff-faeries-and-fire
 title: '3rd Place Playoff: Faeries and Fire'
 published: null
 column_slug: event-coverage

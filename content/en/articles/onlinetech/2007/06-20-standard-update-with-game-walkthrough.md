@@ -2,7 +2,6 @@
 id: vw0q64ww
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/06-20-standard-update-with-game-walkthrough
 title: Standard Update with Game Walkthrough
 published: '2007-06-20'
 column_slug: onlinetech

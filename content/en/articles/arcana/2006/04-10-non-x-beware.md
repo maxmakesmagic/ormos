@@ -2,7 +2,6 @@
 id: nsbknf5n
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-10-non-x-beware
 title: '"Non-X" Beware!'
 published: '2006-04-10'
 column_slug: arcana

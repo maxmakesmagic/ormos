@@ -2,7 +2,6 @@
 id: kx319m9m
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-3-results
 title: Round 3 Results
 published: '2007-10-27'
 column_slug: event-coverage

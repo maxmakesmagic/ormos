@@ -2,7 +2,6 @@
 id: b4q81fek
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/08-09-vampirism-101
 title: Vampirism 101
 published: '2017-08-09'
 column_slug: card-preview

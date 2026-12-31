@@ -2,7 +2,6 @@
 id: ctd6sdve
 kind: event
 lang: en
-path: /en/events/2002/canat02/draft-1-color-breakdown
 title: Draft 1 Color Breakdown
 published: null
 column_slug: null

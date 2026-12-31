@@ -2,7 +2,6 @@
 id: nbr6hmh6
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/02-07-the-principles-of-unnatural-selection
 title: The Principles of Unnatural Selection
 published: '2019-02-07'
 column_slug: magic-story

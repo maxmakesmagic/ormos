@@ -2,7 +2,6 @@
 id: 3mvergbp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-quarterfinals-mike-emmert-vs-adam-racht
 title: 'Quarterfinals: Mike Emmert vs. Adam Racht'
 published: '2002-02-24'
 column_slug: event-coverage

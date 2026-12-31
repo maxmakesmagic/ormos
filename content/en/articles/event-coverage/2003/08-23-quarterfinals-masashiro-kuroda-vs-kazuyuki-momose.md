@@ -2,7 +2,6 @@
 id: q147c0fa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-quarterfinals-masashiro-kuroda-vs-kazuyuki-momose
 title: 'Quarterfinals: Masashiro Kuroda vs. Kazuyuki Momose'
 published: '2003-08-23'
 column_slug: event-coverage

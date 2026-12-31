@@ -2,7 +2,6 @@
 id: ksfh778j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-top-8-profiles
 title: Top 8 Profiles
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cazbx5xp
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-09-25/legacy-challenge
 title: Legacy Challenge
 published: '2022-09-25'
 column_slug: null

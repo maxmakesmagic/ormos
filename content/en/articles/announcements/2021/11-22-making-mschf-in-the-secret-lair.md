@@ -2,7 +2,6 @@
 id: 3z5nksce
 kind: article
 lang: en
-path: /en/articles/announcements/2021/11-22-making-mschf-in-the-secret-lair
 title: Making MSCHF in the Secret Lair
 published: '2021-11-22'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: kb601hwg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-6-results-2
 title: Round 6 Results
 published: '2018-05-11'
 column_slug: event-coverage

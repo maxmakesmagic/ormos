@@ -2,7 +2,6 @@
 id: 93z0nspn
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

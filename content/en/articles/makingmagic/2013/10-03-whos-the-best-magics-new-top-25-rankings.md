@@ -2,7 +2,6 @@
 id: 8xec4nba
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-03-whos-the-best-magics-new-top-25-rankings
 title: Who's the Best? Magic's New Top 25 Rankings
 published: '2013-10-03'
 column_slug: makingmagic

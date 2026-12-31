@@ -2,7 +2,6 @@
 id: 100z8rht
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-10-11'
 column_slug: null

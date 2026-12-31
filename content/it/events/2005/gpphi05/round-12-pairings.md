@@ -2,7 +2,6 @@
 id: jdzwn3t9
 kind: event
 lang: it
-path: /it/events/2005/gpphi05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 36x81w4d
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-5-blue-pairings
 title: Grand Prix Barcelona Round 5 Blue Pairings
 published: '2011-03-26'
 column_slug: null

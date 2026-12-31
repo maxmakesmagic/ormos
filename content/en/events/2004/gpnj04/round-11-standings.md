@@ -2,7 +2,6 @@
 id: 8jspb1zn
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3kes39rm
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-22-team-standings
 title: Round 22 Team Standings
 published: null
 column_slug: null

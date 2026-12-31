@@ -2,7 +2,6 @@
 id: dpn3ee8a
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/04-10-aces-and-events
 title: Aces and Events
 published: '2009-04-10'
 column_slug: theweekthatwas

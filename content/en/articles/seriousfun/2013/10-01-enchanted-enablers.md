@@ -2,7 +2,6 @@
 id: 9p5a601n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/10-01-enchanted-enablers
 title: Enchanted Enablers
 published: '2013-10-01'
 column_slug: seriousfun

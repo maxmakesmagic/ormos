@@ -2,7 +2,6 @@
 id: cfpf4b75
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-07-21/modern-challenge
 title: Modern Challenge
 published: '2019-07-21'
 column_slug: null

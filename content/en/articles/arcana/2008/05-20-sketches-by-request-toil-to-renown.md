@@ -2,7 +2,6 @@
 id: wk48ks2c
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-20-sketches-by-request-toil-to-renown
 title: 'Sketches by Request: Toil to Renown'
 published: '2008-05-20'
 column_slug: arcana

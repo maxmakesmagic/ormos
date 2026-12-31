@@ -2,7 +2,6 @@
 id: 6dkx4zkm
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/final-standings
 title: FINAL STANDINGS
 published: '2017-01-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q8r57w8r
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-03-25'
 column_slug: null

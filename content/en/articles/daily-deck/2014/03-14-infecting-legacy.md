@@ -2,7 +2,6 @@
 id: qv8xr38q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-14-infecting-legacy
 title: Infecting Legacy
 published: '2014-03-14'
 column_slug: daily-deck

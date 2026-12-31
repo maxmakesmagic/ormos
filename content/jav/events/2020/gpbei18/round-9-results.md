@@ -2,7 +2,6 @@
 id: qwfn39bz
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-9-results
 title: Round 9 Results
 published: '2018-05-04'
 column_slug: null

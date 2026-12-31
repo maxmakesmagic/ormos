@@ -2,7 +2,6 @@
 id: 9c6ggqgv
 kind: event
 lang: nl
-path: /nl/events/2011/gpdal11/grand-prix-dallas-round-6-results
 title: Grand Prix Dallas Round 6 Results
 published: '2011-04-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kvhhp2nf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-28-bottom-up-navigator-commander
 title: Bottom-Up Navigator Commander
 published: '2012-06-28'
 column_slug: daily-deck

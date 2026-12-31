@@ -2,7 +2,6 @@
 id: qx7w4ccg
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-11-15'
 column_slug: null

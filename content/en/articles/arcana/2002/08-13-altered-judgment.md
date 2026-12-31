@@ -2,7 +2,6 @@
 id: v52m2zxt
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-13-altered-judgment
 title: Altered Judgment
 published: '2002-08-13'
 column_slug: arcana

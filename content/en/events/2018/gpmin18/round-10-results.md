@@ -2,7 +2,6 @@
 id: h3n53s0h
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-10-results
 title: Round 10 Results
 published: '2018-07-26'
 column_slug: null

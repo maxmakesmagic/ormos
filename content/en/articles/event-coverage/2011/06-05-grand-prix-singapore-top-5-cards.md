@@ -2,7 +2,6 @@
 id: v7gwtj5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-top-5-cards
 title: Grand Prix Singapore - Top 5 Cards
 published: '2011-06-05'
 column_slug: event-coverage

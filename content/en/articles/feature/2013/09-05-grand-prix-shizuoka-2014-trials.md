@@ -2,7 +2,6 @@
 id: 50d30xgc
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-05-grand-prix-shizuoka-2014-trials
 title: Grand Prix Shizuoka 2014 Trials
 published: '2013-09-05'
 column_slug: feature

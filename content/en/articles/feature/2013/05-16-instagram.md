@@ -2,7 +2,6 @@
 id: x37a25aa
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-16-instagram
 title: Instagram
 published: '2013-05-16'
 column_slug: feature

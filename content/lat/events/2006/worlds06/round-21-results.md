@@ -2,7 +2,6 @@
 id: 06twx8vn
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-21-results
 title: Round 21 Results
 published: null
 column_slug: null

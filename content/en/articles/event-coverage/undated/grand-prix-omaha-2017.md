@@ -2,7 +2,6 @@
 id: nypf8jz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-omaha-2017
 title: Grand Prix Omaha 2017
 published: null
 column_slug: event-coverage

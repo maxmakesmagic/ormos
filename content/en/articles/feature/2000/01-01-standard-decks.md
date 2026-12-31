@@ -2,7 +2,6 @@
 id: z6ac85qp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-standard-decks
 title: Standard Decks
 published: '2000-01-01'
 column_slug: feature

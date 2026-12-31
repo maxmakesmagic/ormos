@@ -2,7 +2,6 @@
 id: pzfc61mn
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-04-grand-prix-birmingham-fact-sheet
 title: Grand Prix Birmingham Fact Sheet
 published: '2007-12-04'
 column_slug: feature

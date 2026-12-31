@@ -2,7 +2,6 @@
 id: 21za655b
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/03-22-speak-the-word-the-word-is-all-of-us
 title: Speak the Word, the Word is All of Us
 published: '2007-03-22'
 column_slug: savortheflavor

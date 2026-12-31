@@ -2,7 +2,6 @@
 id: 0bhd9bgz
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

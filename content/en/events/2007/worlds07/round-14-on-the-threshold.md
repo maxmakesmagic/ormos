@@ -2,7 +2,6 @@
 id: mt3pk3dc
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-14-on-the-threshold
 title: 'Round 14: On the Threshold'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 02rc87nr
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-5-blue-pairings
 title: Round 5 Blue Pairings
 published: '2010-05-22'
 column_slug: null

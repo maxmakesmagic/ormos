@@ -2,7 +2,6 @@
 id: 11708fjg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-08-morningtide-posters-2
 title: Morningtide Posters 2
 published: '2008-01-08'
 column_slug: arcana

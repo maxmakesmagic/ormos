@@ -2,7 +2,6 @@
 id: pefaxx8j
 kind: article
 lang: en
-path: /en/articles/announcements/2019/01-16-ravnica-allegiance-guild-kits
 title: Ravnica Allegiance Guild Kits
 published: '2019-01-16'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: zxv008mt
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-09-05/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-09-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 270qbmmz
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

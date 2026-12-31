@@ -2,7 +2,6 @@
 id: jx0frpdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-jens-thoren-vs-kamiel-cornelissen
 title: 'Round 8: Jens Thoren vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

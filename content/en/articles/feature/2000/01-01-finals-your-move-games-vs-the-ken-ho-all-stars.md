@@ -2,7 +2,6 @@
 id: pbev9tcn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-your-move-games-vs-the-ken-ho-all-stars
 title: 'Finals: Your Move Games vs. The Ken Ho All-Stars'
 published: '2000-01-01'
 column_slug: feature

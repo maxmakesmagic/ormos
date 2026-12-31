@@ -2,7 +2,6 @@
 id: kxgb9qpe
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

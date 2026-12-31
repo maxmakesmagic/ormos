@@ -2,7 +2,6 @@
 id: tbcs3ewz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/10-13-david-vs-eldrazi
 title: David vs. Eldrazi
 published: '2015-10-13'
 column_slug: seriousfun

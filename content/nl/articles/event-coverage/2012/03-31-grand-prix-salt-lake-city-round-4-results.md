@@ -2,7 +2,6 @@
 id: kdphsxy9
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/03-31-grand-prix-salt-lake-city-round-4-results
 title: Grand Prix Salt Lake City Round 4 Results
 published: '2012-03-31'
 column_slug: event-coverage

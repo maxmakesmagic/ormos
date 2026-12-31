@@ -2,7 +2,6 @@
 id: mhpwxdrq
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2015-12-31/standard-daily
 title: Standard Daily
 published: '2015-12-31'
 column_slug: null

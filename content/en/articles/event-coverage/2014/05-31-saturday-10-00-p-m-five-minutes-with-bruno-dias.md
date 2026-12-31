@@ -2,7 +2,6 @@
 id: k8sw2r86
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-saturday-10-00-p-m-five-minutes-with-bruno-dias
 title: Saturday, 10:00 p.m. – Five Minutes with Bruno Dias
 published: '2014-05-31'
 column_slug: event-coverage

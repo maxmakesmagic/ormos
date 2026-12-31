@@ -2,7 +2,6 @@
 id: feqz05zz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-choose-your-own-adventure-the-wide-open-state-of-modern
 title: 'Choose Your Own Adventure: The Wide-Open State of Modern'
 published: '2015-09-12'
 column_slug: event-coverage

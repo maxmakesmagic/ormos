@@ -2,7 +2,6 @@
 id: hb6z2hb5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/10-03-wise-words
 title: Wise Words：禁止カード
 published: '2003-10-03'
 column_slug: event-coverage

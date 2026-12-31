@@ -2,7 +2,6 @@
 id: qrszmems
 kind: event
 lang: nl
-path: /nl/events/2003/masterschi03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

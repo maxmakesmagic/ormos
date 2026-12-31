@@ -2,7 +2,6 @@
 id: fecx7brc
 kind: event
 lang: en
-path: /en/events/2022/legacy-premier-2016-12-11/legacy-premier
 title: Legacy Premier
 published: '2016-12-11'
 column_slug: null

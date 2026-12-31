@@ -2,7 +2,6 @@
 id: k3m0n24h
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-16-looking-for-a-souvenir
 title: 'Pro Tour–Austin Round 16: Looking for a Souvenir'
 published: '2009-10-17'
 column_slug: null

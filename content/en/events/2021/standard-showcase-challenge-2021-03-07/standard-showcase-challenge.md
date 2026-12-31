@@ -2,7 +2,6 @@
 id: r8hbv1q4
 kind: event
 lang: en
-path: /en/events/2021/standard-showcase-challenge-2021-03-07/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2021-03-07'
 column_slug: null

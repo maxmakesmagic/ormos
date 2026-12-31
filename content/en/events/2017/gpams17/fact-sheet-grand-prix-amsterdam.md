@@ -2,7 +2,6 @@
 id: qb0dze09
 kind: event
 lang: en
-path: /en/events/2017/gpams17/fact-sheet-grand-prix-amsterdam
 title: FACT SHEET GRAND PRIX AMSTERDAM
 published: null
 column_slug: null

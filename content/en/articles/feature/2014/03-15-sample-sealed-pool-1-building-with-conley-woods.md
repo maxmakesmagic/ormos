@@ -2,7 +2,6 @@
 id: 7cncqjcp
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-sample-sealed-pool-1-building-with-conley-woods
 title: 'SAMPLE SEALED POOL #1 - BUILDING WITH CONLEY WOODS'
 published: '2014-03-15'
 column_slug: feature

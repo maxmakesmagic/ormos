@@ -2,7 +2,6 @@
 id: qqqmakpy
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/07-10-i-challenge-you
 title: I Challenge You!
 published: '2012-07-10'
 column_slug: reconstructed

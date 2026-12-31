@@ -2,7 +2,6 @@
 id: 3dh24fyd
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-02-13/legacy-league
 title: Legacy League
 published: '2021-02-13'
 column_slug: null

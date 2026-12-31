@@ -2,7 +2,6 @@
 id: k1d4kmk9
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-21-frakkin-zounds
 title: Frakkin' Zounds
 published: '2008-05-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y1nhzvdb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-10-results
 title: Pro Tour-New York 2000 Round 10 Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 69a2rrwx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-05-beatdown-in-a-flash
 title: Beatdown in a Flash
 published: '2014-08-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: sz4fmn66
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-3
 title: Pairings Round 3
 published: '2008-11-27'
 column_slug: null

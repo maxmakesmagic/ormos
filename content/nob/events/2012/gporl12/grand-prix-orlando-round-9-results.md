@@ -2,7 +2,6 @@
 id: d7tzk72b
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-9-results
 title: Grand Prix Orlando Round 9 Results
 published: '2012-01-14'
 column_slug: null

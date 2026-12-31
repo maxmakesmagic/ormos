@@ -2,7 +2,6 @@
 id: vf98cw1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-6-albuquerque-isotopes-vs-www-cardshark-com
 title: 'Pro Tour Atlanta Round 6: Albuquerque Isotopes vs. www.cardshark.com'
 published: '2005-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jmcv94jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-10-pairings
 title: 'Round 10: Pairings'
 published: '2006-01-29'
 column_slug: event-coverage

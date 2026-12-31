@@ -2,7 +2,6 @@
 id: m2enkw43
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-03-archenemy-bring-about-the-undead-apocalypse
 title: 'Archenemy: Bring About the Undead Apocalypse'
 published: '2010-06-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: x953jk2h
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/12-05-three-heads-one-leash
 title: Three Heads, One Leash
 published: '2013-12-05'
 column_slug: perilous-research

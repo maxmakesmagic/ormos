@@ -2,7 +2,6 @@
 id: 8b1mpbg5
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/round-7-feature-match-makihito-mihara-vs-shintaro-ishimura
 title: 'Round 7 Feature Match: Makihito Mihara vs. Shintaro Ishimura'
 published: '2016-04-16'
 column_slug: null

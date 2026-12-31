@@ -2,7 +2,6 @@
 id: 8rjeahzv
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-final-standings
 title: 2002 World Championships Final Standings
 published: null
 column_slug: null

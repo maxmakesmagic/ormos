@@ -2,7 +2,6 @@
 id: 0z77hvhs
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2014/02-03-card-of-the-day-february-2014
 title: Card of the Day - February, 2014
 published: '2014-02-03'
 column_slug: cardoftheday

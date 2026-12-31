@@ -2,7 +2,6 @@
 id: 85egznp3
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-thirteen-feature-match-thomas-preyer-aut-vs-alexis-dumay-fra
 title: 'Round Thirteen Feature Match: Thomas Preyer (AUT) vs. Alexis Dumay (FRA)'
 published: null
 column_slug: null

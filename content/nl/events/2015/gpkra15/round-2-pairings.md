@@ -2,7 +2,6 @@
 id: 7dmsxg6m
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-04-19'
 column_slug: null

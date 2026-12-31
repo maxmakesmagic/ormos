@@ -2,7 +2,6 @@
 id: 5wwa7w9j
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

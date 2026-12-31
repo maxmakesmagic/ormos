@@ -2,7 +2,6 @@
 id: bbp60cth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2012-08-17'
 column_slug: event-coverage

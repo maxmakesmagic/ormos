@@ -2,7 +2,6 @@
 id: 9sfkpc9n
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-08-09'
 column_slug: null

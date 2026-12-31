@@ -2,7 +2,6 @@
 id: v3bnzgek
 kind: event
 lang: en
-path: /en/events/2016/modern-daily-2016-02-21/modern-daily
 title: Modern Daily
 published: '2016-02-21'
 column_slug: null

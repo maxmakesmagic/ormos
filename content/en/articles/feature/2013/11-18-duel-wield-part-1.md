@@ -2,7 +2,6 @@
 id: 766dwbth
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-18-duel-wield-part-1
 title: Duel Wield, Part 1
 published: '2013-11-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f5bn8954
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/round-7-results
 title: Round 7 Results
 published: '2018-12-12'
 column_slug: null

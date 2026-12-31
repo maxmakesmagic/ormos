@@ -2,7 +2,6 @@
 id: 0ygr5prn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-3-blue-pairings
 title: Grand Prix London Round 3 Blue Pairings
 published: '2011-04-29'
 column_slug: event-coverage

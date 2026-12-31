@@ -2,7 +2,6 @@
 id: 9bb6kkm7
 kind: article
 lang: en
-path: /en/articles/feature/undated/il-pick-by-pick-di-luca-chiera
 title: Il Pick by Pick di Luca Chiera
 published: null
 column_slug: feature

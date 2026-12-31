@@ -2,7 +2,6 @@
 id: 047x7zg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-pro-tour-nagoya-round-9-pairings
 title: Pro Tour Nagoya Round 9 Pairings
 published: '2011-06-11'
 column_slug: event-coverage

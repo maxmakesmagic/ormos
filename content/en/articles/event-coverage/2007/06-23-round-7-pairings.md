@@ -2,7 +2,6 @@
 id: d47209nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-23-round-7-pairings
 title: Round 7 Pairings
 published: '2007-06-23'
 column_slug: event-coverage

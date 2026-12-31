@@ -2,7 +2,6 @@
 id: 46zdfh6x
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-30-cascaderang
 title: Cascaderang
 published: '2009-06-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gtpcd30t
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-standings-3
 title: Round 11 Standings
 published: null
 column_slug: null

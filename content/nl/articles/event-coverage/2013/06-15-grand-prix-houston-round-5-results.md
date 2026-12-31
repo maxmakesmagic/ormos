@@ -2,7 +2,6 @@
 id: ppmmjn9v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/06-15-grand-prix-houston-round-5-results
 title: Grand Prix Houston Round 5 Results
 published: '2013-06-15'
 column_slug: event-coverage

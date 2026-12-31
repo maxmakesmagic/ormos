@@ -2,7 +2,6 @@
 id: 7f9twzcy
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-09-split-second-visual-cue
 title: Split Second Visual Cue
 published: '2006-10-09'
 column_slug: arcana

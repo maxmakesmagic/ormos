@@ -2,7 +2,6 @@
 id: x5kpx5y9
 kind: event
 lang: nl
-path: /nl/events/2009/gpchi09/2009-grand-prix-chicago-round-13-standings
 title: '2009 Grand Prix Chicago: Round 13 Standings'
 published: '2009-03-07'
 column_slug: null

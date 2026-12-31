@@ -2,7 +2,6 @@
 id: pca98d8t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/01-18-altering-the-environment
 title: Altering the Environment
 published: '2002-01-18'
 column_slug: latestdevelopments

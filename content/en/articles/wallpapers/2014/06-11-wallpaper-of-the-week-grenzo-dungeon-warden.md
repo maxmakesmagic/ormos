@@ -2,7 +2,6 @@
 id: ydq7ncj2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/06-11-wallpaper-of-the-week-grenzo-dungeon-warden
 title: Wallpaper of the Week:Grenzo, Dungeon Warden
 published: '2014-06-11'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: ww1wnahw
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-02-19'
 column_slug: null

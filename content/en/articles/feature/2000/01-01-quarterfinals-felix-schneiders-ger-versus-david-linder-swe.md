@@ -2,7 +2,6 @@
 id: 3bqrn81d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-felix-schneiders-ger-versus-david-linder-swe
 title: Quarterfinals - Felix Schneiders (Ger) versus David Linder (Swe)
 published: '2000-01-01'
 column_slug: feature

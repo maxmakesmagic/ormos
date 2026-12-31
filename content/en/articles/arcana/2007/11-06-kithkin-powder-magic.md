@@ -2,7 +2,6 @@
 id: 43j7v400
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-06-kithkin-powder-magic
 title: Kithkin Powder Magic
 published: '2007-11-06'
 column_slug: arcana

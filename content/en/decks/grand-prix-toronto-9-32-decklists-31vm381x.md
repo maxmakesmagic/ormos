@@ -2,7 +2,6 @@
 id: 31vm381x
 kind: deck
 lang: en
-path: /en/decks/grand-prix-toronto-9-32-decklists-31vm381x
 title: Grand Prix Toronto 9-32 Decklists
 published: 2018-02-12
 event_code: null

@@ -2,7 +2,6 @@
 id: jrc5e2ka
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quarterfinals-li-bo-abzan-control-vs-devsharan-singh-red-green-dragon
 title: 'Quarterfinals: Li Bo (Abzan Control) vs. Devsharan Singh (Red Green Dragon)'
 published: '2015-05-17'
 column_slug: null

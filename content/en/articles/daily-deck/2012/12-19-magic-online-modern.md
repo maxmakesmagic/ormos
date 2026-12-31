@@ -2,7 +2,6 @@
 id: b08yf17r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-19-magic-online-modern
 title: Magic Online Modern
 published: '2012-12-19'
 column_slug: daily-deck

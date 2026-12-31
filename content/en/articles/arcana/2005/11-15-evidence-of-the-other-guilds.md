@@ -2,7 +2,6 @@
 id: g14vj3eg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-15-evidence-of-the-other-guilds
 title: Evidence of the Other Guilds
 published: '2005-11-15'
 column_slug: arcana

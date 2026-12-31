@@ -2,7 +2,6 @@
 id: bwf7sfa0
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-13-pairings
 title: Grand Prix Kuala Lumpur Round 13 Pairings
 published: '2012-03-25'
 column_slug: null

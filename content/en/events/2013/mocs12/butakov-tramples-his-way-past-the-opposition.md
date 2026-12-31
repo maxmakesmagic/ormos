@@ -2,7 +2,6 @@
 id: s9hh4fz1
 kind: event
 lang: en
-path: /en/events/2013/mocs12/butakov-tramples-his-way-past-the-opposition
 title: Butakov Tramples His Way Past the Opposition!
 published: '2013-03-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fz0t66xg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-12-sliver-anatomy
 title: Sliver Anatomy
 published: '2006-12-12'
 column_slug: arcana

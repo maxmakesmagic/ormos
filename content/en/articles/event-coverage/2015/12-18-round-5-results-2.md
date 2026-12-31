@@ -2,7 +2,6 @@
 id: yj93kh0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-results-2
 title: Round 5 Results
 published: '2015-12-18'
 column_slug: event-coverage

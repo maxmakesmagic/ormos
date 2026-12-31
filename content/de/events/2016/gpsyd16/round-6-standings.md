@@ -2,7 +2,6 @@
 id: vftcjmsy
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-07-30'
 column_slug: null

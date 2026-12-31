@@ -2,7 +2,6 @@
 id: tgfejt0f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/07-15-the-bloom-of-the-burrow-part-2
 title: The Bloom of the Burrow, Part 2
 published: '2024-07-15'
 column_slug: makingmagic

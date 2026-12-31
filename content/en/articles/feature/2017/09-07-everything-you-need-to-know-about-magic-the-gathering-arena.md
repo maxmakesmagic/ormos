@@ -2,7 +2,6 @@
 id: vqnvkxhx
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-07-everything-you-need-to-know-about-magic-the-gathering-arena
 title: 'Everything You Need to Know About Magic: The Gathering Arena'
 published: '2017-09-07'
 column_slug: feature

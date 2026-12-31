@@ -2,7 +2,6 @@
 id: 3pnz11tw
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-09-the-hellion-headed-hydra
 title: The Hellion-Headed Hydra
 published: '2006-01-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hwh96zbh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/snapcardster-2017-18-team-series
 title: Snapcardster | 2017-18 Team Series
 published: null
 column_slug: event-coverage

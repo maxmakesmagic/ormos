@@ -2,7 +2,6 @@
 id: 99y2zatm
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-david-humpherys
 title: David Humpherys
 published: '2013-09-19'
 column_slug: feature

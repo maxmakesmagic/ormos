@@ -2,7 +2,6 @@
 id: sk39qys2
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/05-07-magic-online-announcements-may-7-2019
 title: Magic Online Announcements, May 7, 2019
 published: '2019-05-07'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ypv91sv9
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-podcast
 title: Magic Podcast
 published: null
 column_slug: uncategorised

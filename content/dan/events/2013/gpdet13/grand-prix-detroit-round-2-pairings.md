@@ -2,7 +2,6 @@
 id: 87vcfdkm
 kind: event
 lang: dan
-path: /dan/events/2013/gpdet13/grand-prix-detroit-round-2-pairings
 title: Grand Prix Detroit Round 2 Pairings
 published: '2013-09-14'
 column_slug: null

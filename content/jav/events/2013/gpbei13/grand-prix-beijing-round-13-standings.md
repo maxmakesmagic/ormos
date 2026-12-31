@@ -2,7 +2,6 @@
 id: kdj86p85
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-13-standings
 title: Grand Prix Beijing Round 13 Standings
 published: '2013-05-12'
 column_slug: null

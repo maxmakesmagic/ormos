@@ -2,7 +2,6 @@
 id: mhwh54z1
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-5-results
 title: Round 5 Results
 published: '2018-10-31'
 column_slug: null

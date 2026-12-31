@@ -2,7 +2,6 @@
 id: q8cv7jpw
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-the-best-man-not-in-the-field
 title: 'Feature: The Best Man Not in the Field'
 published: '2012-10-19'
 column_slug: null

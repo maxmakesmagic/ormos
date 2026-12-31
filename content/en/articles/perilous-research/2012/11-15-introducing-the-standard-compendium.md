@@ -2,7 +2,6 @@
 id: kmgcyx9t
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/11-15-introducing-the-standard-compendium
 title: Introducing the Standard Compendium
 published: '2012-11-15'
 column_slug: perilous-research

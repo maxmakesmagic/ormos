@@ -2,7 +2,6 @@
 id: epcxvv47
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/05-31-getting-crafty
 title: Getting Crafty
 published: '2011-05-31'
 column_slug: limitedinformation

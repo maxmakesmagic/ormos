@@ -2,7 +2,6 @@
 id: xe0vx4kb
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-09-vintage-masters-championships-and-events
 title: Vintage Masters Championships and Events
 published: '2014-06-09'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 6bhx3x3m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-kai-missing-in-action
 title: 'Kai: Missing In Action'
 published: '2002-03-23'
 column_slug: event-coverage

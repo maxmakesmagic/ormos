@@ -2,7 +2,6 @@
 id: ycsk4a9j
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-02-14'
 column_slug: null

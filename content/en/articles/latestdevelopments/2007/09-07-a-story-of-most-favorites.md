@@ -2,7 +2,6 @@
 id: dx1qfseh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/09-07-a-story-of-most-favorites
 title: A Story of Most Favorites
 published: '2007-09-07'
 column_slug: latestdevelopments

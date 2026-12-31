@@ -2,7 +2,6 @@
 id: 289qjbam
 kind: event
 lang: swe
-path: /swe/events/2006/gpsyd06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v37ek1h0
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-10-magic-origins-rtpq-kyoto
 title: Magic Origins RTPQ Kyoto
 published: '2015-07-10'
 column_slug: rptq-top-8-decklists

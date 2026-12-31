@@ -2,7 +2,6 @@
 id: znr98tbf
 kind: event
 lang: en
-path: /en/events/2002/qmark/znr98tbf
 title: Untitled document
 published: null
 column_slug: null

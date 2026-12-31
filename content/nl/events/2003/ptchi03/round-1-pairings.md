@@ -2,7 +2,6 @@
 id: bj9s7zn4
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

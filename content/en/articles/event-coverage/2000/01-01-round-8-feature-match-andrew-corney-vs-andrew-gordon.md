@@ -2,7 +2,6 @@
 id: 7mw5fkty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-andrew-corney-vs-andrew-gordon
 title: 'Round 8 Feature Match: Andrew Corney vs. Andrew Gordon'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2r05hnax
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

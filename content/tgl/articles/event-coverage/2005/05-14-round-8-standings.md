@@ -2,7 +2,6 @@
 id: gcahesrp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-14-round-8-standings
 title: Round 8 Standings
 published: '2005-05-14'
 column_slug: event-coverage

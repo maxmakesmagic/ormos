@@ -2,7 +2,6 @@
 id: 0qh179ak
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-vs-2
 title: 'Round 8: 石田格 VS. 森田雅彦'
 published: '2000-01-01'
 column_slug: event-coverage

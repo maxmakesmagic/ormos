@@ -2,7 +2,6 @@
 id: q03s0thp
 kind: event
 lang: en
-path: /en/events/2013/gputr13/swedes-sweep-grand-prix-utrecht
 title: Swedes Sweep Grand Prix Utrecht!
 published: '2013-03-17'
 column_slug: null

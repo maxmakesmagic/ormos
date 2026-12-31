@@ -2,7 +2,6 @@
 id: cvwddg2f
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/02-01-final-standings
 title: Final Standings
 published: '2015-02-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4rkqa4y0
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/1-vs
 title: 'ラウンド 1: 藤田 憲一 vs. 加藤 一貴'
 published: null
 column_slug: null

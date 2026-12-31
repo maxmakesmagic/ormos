@@ -2,7 +2,6 @@
 id: wj5m31d8
 kind: event
 lang: en
-path: /en/events/2013/gpveg13/grand-prix-las-vegas-round-15-pairings
 title: Grand Prix Las Vegas Round 15 Pairings
 published: '2013-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a57v8j9z
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

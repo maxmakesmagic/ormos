@@ -2,7 +2,6 @@
 id: qqedsb4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-live-coverage-of-2003-venice-masters
 title: Live Coverage of 2003 Venice Masters
 published: '2003-03-23'
 column_slug: event-coverage

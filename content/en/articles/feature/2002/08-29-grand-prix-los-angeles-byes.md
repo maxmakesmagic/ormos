@@ -2,7 +2,6 @@
 id: 9jg4ep5z
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-29-grand-prix-los-angeles-byes
 title: Grand Prix Los Angeles Byes
 published: '2002-08-29'
 column_slug: feature

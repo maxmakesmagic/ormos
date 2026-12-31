@@ -2,7 +2,6 @@
 id: ehdp1w0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-13-pairings
 title: Round 13 Pairings
 published: '2003-04-13'
 column_slug: event-coverage

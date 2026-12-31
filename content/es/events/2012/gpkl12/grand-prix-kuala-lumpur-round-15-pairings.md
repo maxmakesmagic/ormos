@@ -2,7 +2,6 @@
 id: 4nsznr4g
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-15-pairings
 title: Grand Prix Kuala Lumpur Round 15 Pairings
 published: '2012-03-25'
 column_slug: null

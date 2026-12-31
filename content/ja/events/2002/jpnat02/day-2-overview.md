@@ -2,7 +2,6 @@
 id: 3ztm26je
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/day-2-overview
 title: Day 2 Overview
 published: '2002-06-02'
 column_slug: null

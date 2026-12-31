@@ -2,7 +2,6 @@
 id: 972t0wj9
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-11-21'
 column_slug: null

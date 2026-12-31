@@ -2,7 +2,6 @@
 id: qd3ak9yf
 kind: event
 lang: cat
-path: /cat/events/2005/ptatl05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

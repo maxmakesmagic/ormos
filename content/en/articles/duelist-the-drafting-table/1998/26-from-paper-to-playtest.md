@@ -2,7 +2,6 @@
 id: 1970020d
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/26-from-paper-to-playtest
 title: From Paper to Playtest
 published: '1998'
 column_slug: duelist-the-drafting-table

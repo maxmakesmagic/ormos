@@ -2,7 +2,6 @@
 id: vfkctxhv
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/7-vs
 title: 'ラウンド 7: 森田 雅彦 vs. 信下 淳'
 published: null
 column_slug: null

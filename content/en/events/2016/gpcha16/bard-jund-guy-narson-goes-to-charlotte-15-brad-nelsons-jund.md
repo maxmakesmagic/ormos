@@ -2,7 +2,6 @@
 id: g12e9wgk
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/bard-jund-guy-narson-goes-to-charlotte-15-brad-nelsons-jund
 title: Bard “Jund Guy” Narson Goes To Charlotte ([15] Brad Nelson’s Jund)
 published: '2016-05-21'
 column_slug: null

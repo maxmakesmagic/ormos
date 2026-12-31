@@ -2,7 +2,6 @@
 id: ghf762ht
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/10-23-grand-prix-santiago-2011-round-15-pairings
 title: Grand Prix Santiago 2011 Round 15 Pairings
 published: '2011-10-23'
 column_slug: event-coverage

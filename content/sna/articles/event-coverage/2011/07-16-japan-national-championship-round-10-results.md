@@ -2,7 +2,6 @@
 id: 3g3f11rp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/07-16-japan-national-championship-round-10-results
 title: Japan National Championship Round 10 Results
 published: '2011-07-16'
 column_slug: event-coverage

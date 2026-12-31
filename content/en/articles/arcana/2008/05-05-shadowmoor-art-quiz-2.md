@@ -2,7 +2,6 @@
 id: fawd4qe1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-05-shadowmoor-art-quiz-2
 title: Shadowmoor Art Quiz
 published: '2008-05-05'
 column_slug: arcana

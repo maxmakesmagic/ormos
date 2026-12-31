@@ -2,7 +2,6 @@
 id: t22sahs2
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

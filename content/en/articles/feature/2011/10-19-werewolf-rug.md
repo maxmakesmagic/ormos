@@ -2,7 +2,6 @@
 id: h74hqy6x
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-19-werewolf-rug
 title: Werewolf RUG
 published: '2011-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1eppypc7
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-8-standings
 title: Grand Prix Anaheim Round 8 Standings
 published: '2012-05-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k9ttadp6
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-05-wallpaper-of-the-week-devouring-strossus
 title: 'Wallpaper of the Week: Devouring Strossus'
 published: '2003-12-05'
 column_slug: arcana

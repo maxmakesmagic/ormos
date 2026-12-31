@@ -2,7 +2,6 @@
 id: yze9kecd
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9kxe2mgv
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/grinder-winning-decklists
 title: Grinder Winning Decklists
 published: '2002-05-30'
 column_slug: null

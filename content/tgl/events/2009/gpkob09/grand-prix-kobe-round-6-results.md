@@ -2,7 +2,6 @@
 id: jhx1jyt9
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-6-results
 title: 'Grand-Prix Kobe: Round 6 Results'
 published: '2008-10-18'
 column_slug: null

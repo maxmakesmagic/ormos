@@ -2,7 +2,6 @@
 id: dcwpnarf
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-9-pairings
 title: Grand Prix Quebec City Round 9 Pairings
 published: '2013-02-23'
 column_slug: null

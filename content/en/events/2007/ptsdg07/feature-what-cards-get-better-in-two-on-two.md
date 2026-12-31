@@ -2,7 +2,6 @@
 id: byfcqar3
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-what-cards-get-better-in-two-on-two
 title: 'Feature: What Cards Get Better in Two-on-Two?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hqeyyx1g
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/08-16-august-16-2018-pro-tour-update
 title: August 16, 2018 Pro Tour Update
 published: '2018-08-16'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: g8dr0d6d
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/04-10-you-make-the-card-step-6
 title: You Make The Card - Step 6
 published: '2002-04-10'
 column_slug: youmakethecard

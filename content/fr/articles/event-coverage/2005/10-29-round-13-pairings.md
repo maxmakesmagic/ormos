@@ -2,7 +2,6 @@
 id: 0s7h6cfb
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/10-29-round-13-pairings
 title: Round 13 Pairings
 published: '2005-10-29'
 column_slug: event-coverage

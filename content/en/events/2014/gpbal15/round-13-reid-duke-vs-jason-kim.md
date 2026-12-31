@@ -2,7 +2,6 @@
 id: m37j38hd
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-13-reid-duke-vs-jason-kim
 title: 'ROUND 13: REID DUKE VS. JASON KIM'
 published: '2014-12-14'
 column_slug: null

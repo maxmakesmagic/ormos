@@ -2,7 +2,6 @@
 id: xr6wyy3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-kai-budde-vs-don-gallitz
 title: 'Round 5: Kai Budde vs. Don Gallitz'
 published: '2000-01-01'
 column_slug: event-coverage

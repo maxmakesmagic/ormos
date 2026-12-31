@@ -2,7 +2,6 @@
 id: nefaqff6
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-junk-midrange-with-jake-van-lunen
 title: 'Video Deck Tech: Junk Midrange with Jake Van Lunen'
 published: '2013-10-12'
 column_slug: null

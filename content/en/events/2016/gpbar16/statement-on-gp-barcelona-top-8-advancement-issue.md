@@ -2,7 +2,6 @@
 id: a6d37de1
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/statement-on-gp-barcelona-top-8-advancement-issue
 title: Statement on GP Barcelona Top 8 Advancement Issue
 published: '2016-04-17'
 column_slug: null

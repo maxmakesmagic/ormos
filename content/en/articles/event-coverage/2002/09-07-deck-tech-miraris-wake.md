@@ -2,7 +2,6 @@
 id: 3kdt0697
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-deck-tech-miraris-wake
 title: 'Deck Tech: Mirari''s Wake'
 published: '2002-09-07'
 column_slug: event-coverage

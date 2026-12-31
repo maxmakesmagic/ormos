@@ -2,7 +2,6 @@
 id: 77eyceyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-6-sylvain-lauriol-vs-jordan-berkowitz
 title: 'Round 6: Sylvain Lauriol vs. Jordan Berkowitz'
 published: '2003-08-06'
 column_slug: event-coverage

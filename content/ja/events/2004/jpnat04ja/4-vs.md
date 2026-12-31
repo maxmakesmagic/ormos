@@ -2,7 +2,6 @@
 id: sst9kwxk
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/4-vs
 title: 'ラウンド 4: 浅原 晃 vs. 大塚 高太郎'
 published: null
 column_slug: null

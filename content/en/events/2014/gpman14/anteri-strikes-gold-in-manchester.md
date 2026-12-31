@@ -2,7 +2,6 @@
 id: s323z2ng
 kind: event
 lang: en
-path: /en/events/2014/gpman14/anteri-strikes-gold-in-manchester
 title: Anteri Strikes Gold in Manchester
 published: '2014-06-01'
 column_slug: null

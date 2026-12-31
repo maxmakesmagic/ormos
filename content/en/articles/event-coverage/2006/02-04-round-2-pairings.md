@@ -2,7 +2,6 @@
 id: e60adjtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-2-pairings
 title: 'Round 2: Pairings'
 published: '2006-02-04'
 column_slug: event-coverage

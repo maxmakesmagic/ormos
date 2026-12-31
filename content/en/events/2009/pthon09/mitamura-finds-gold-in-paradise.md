@@ -2,7 +2,6 @@
 id: zge11f99
 kind: event
 lang: en
-path: /en/events/2009/pthon09/mitamura-finds-gold-in-paradise
 title: Mitamura Finds Gold in Paradise
 published: '2009-06-05'
 column_slug: null

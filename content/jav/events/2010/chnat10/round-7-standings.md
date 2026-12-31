@@ -2,7 +2,6 @@
 id: phhgzcce
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-7-standings
 title: Round 7 Standings
 published: '2010-08-14'
 column_slug: null

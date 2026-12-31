@@ -2,7 +2,6 @@
 id: 66krah6x
 kind: event
 lang: en
-path: /en/events/2003/natjp03/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

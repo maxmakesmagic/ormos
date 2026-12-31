@@ -2,7 +2,6 @@
 id: bnw6xgke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-27-gp-london-report-goblins
 title: GP-London Report – Goblins
 published: '2003-08-27'
 column_slug: event-coverage

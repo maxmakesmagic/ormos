@@ -2,7 +2,6 @@
 id: zc06c46j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-mike-bregoli-jumble-vs-scott-johns-potato-nation
 title: 'Round 1: Mike Bregoli (Jumble) vs. Scott Johns (Potato Nation)'
 published: '2000-01-01'
 column_slug: event-coverage

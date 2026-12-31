@@ -2,7 +2,6 @@
 id: 09yskwgz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-23-giant-sized-regionals-primer-blue-green-madness
 title: 'Giant Sized Regionals Primer: Blue-Green Madness!'
 published: '2003-04-23'
 column_slug: event-coverage

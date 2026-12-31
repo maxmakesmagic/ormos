@@ -2,7 +2,6 @@
 id: 1wzx5mbe
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/02-06-a-bakers-dozen-sundays
 title: A Baker's Dozen Sundays
 published: '2015-02-06'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: vk015qy8
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-05-18/pioneer-league
 title: Pioneer League
 published: '2020-05-18'
 column_slug: null

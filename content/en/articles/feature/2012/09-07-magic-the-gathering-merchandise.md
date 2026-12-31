@@ -2,7 +2,6 @@
 id: p4ewtxp0
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-07-magic-the-gathering-merchandise
 title: 'Magic: The Gathering Merchandise'
 published: '2012-09-07'
 column_slug: feature

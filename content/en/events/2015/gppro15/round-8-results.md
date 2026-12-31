@@ -2,7 +2,6 @@
 id: nqzskg4t
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-06-20'
 column_slug: null

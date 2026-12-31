@@ -2,7 +2,6 @@
 id: 5n83fzxg
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/quarterfinals-harry-bradford-vs-tim-wu
 title: 'QUARTERFINALS: HARRY BRADFORD VS. TIM WU'
 published: '2014-12-15'
 column_slug: null

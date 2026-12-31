@@ -2,7 +2,6 @@
 id: 2w96az9e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-13-standings
 title: Round 13 Standings
 published: '2014-02-15'
 column_slug: event-coverage

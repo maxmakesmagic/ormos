@@ -2,7 +2,6 @@
 id: sx4s2xkd
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-29'
 column_slug: null

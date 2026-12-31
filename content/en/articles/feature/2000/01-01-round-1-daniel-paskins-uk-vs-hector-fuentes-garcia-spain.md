@@ -2,7 +2,6 @@
 id: yjrzdxj7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-daniel-paskins-uk-vs-hector-fuentes-garcia-spain
 title: 'Round 1: Daniel Paskins (UK) Vs Hector Fuentes Garcia (Spain)'
 published: '2000-01-01'
 column_slug: feature

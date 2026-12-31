@@ -2,7 +2,6 @@
 id: ryk6m1jf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/12-27-multiplayer-monsters
 title: Multiplayer Monsters
 published: '2005-12-27'
 column_slug: seriousfun

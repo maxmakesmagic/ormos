@@ -2,7 +2,6 @@
 id: '22933248'
 kind: story
 lang: en
-path: /story/planeswalkers/basri-ket
 title: Basri Ket
 published: null
 authors: []

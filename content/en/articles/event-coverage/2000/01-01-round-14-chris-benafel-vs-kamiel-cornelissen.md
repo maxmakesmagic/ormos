@@ -2,7 +2,6 @@
 id: a6n0xf3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-chris-benafel-vs-kamiel-cornelissen
 title: 'Round 14: Chris Benafel vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

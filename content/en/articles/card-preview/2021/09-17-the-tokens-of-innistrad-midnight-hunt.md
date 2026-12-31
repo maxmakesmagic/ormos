@@ -2,7 +2,6 @@
 id: 45rcjwc1
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/09-17-the-tokens-of-innistrad-midnight-hunt
 title: 'The Tokens of Innistrad: Midnight Hunt'
 published: '2021-09-17'
 column_slug: card-preview

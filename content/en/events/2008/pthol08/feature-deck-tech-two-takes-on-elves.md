@@ -2,7 +2,6 @@
 id: 7arpnent
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-deck-tech-two-takes-on-elves
 title: 'Feature: Deck Tech – Two Takes on Elves'
 published: null
 column_slug: null

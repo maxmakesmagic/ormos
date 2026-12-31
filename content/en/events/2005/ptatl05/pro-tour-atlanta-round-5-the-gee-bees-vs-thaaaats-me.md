@@ -2,7 +2,6 @@
 id: daj7dhzz
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-round-5-the-gee-bees-vs-thaaaats-me
 title: 'Pro Tour Atlanta Round 5: The Gee-Bees vs. Thaaaat''s Me'
 published: null
 column_slug: null

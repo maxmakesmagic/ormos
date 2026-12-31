@@ -2,7 +2,6 @@
 id: 6yzqztv1
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-23-the-magic-the-gathering-marvel-collaboration-begins
 title: 'The Magic: The Gathering | Marvel Collaboration Begins'
 published: '2023-10-23'
 column_slug: announcements

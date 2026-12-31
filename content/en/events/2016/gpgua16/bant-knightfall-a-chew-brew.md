@@ -2,7 +2,6 @@
 id: 8yt2y2pw
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/bant-knightfall-a-chew-brew
 title: 'Bant Knightfall: A Chew Brew'
 published: '2016-08-28'
 column_slug: null

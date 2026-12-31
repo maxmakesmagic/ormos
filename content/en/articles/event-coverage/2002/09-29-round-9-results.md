@@ -2,7 +2,6 @@
 id: ysc38g0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-9-results
 title: Round 9 Results
 published: '2002-09-29'
 column_slug: event-coverage

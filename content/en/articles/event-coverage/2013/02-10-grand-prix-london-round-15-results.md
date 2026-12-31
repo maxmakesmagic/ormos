@@ -2,7 +2,6 @@
 id: 57egk4r4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-10-grand-prix-london-round-15-results
 title: Grand Prix London Round 15 Results
 published: '2013-02-10'
 column_slug: event-coverage

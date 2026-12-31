@@ -2,7 +2,6 @@
 id: ttcy2kes
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-23-days-of-core-part-1
 title: Days of Core, Part 1
 published: '2014-06-23'
 column_slug: makingmagic

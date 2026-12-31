@@ -2,7 +2,6 @@
 id: 3357hdnf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semi-finals-report-grand-prix-nagoya
 title: Semi-Finals Report - Grand Prix-Nagoya
 published: '2000-01-01'
 column_slug: feature

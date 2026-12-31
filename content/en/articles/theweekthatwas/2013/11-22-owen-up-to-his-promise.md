@@ -2,7 +2,6 @@
 id: a6bcwtr9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/11-22-owen-up-to-his-promise
 title: Owen Up to His Promise
 published: '2013-11-22'
 column_slug: theweekthatwas

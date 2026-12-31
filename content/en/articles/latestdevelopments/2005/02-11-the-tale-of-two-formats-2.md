@@ -2,7 +2,6 @@
 id: f7t5s8rq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/02-11-the-tale-of-two-formats-2
 title: The Tale of Two Formats
 published: '2005-02-11'
 column_slug: latestdevelopments

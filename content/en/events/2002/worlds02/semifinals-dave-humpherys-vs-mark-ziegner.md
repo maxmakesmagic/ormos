@@ -2,7 +2,6 @@
 id: 7mzs6h5h
 kind: event
 lang: en
-path: /en/events/2002/worlds02/semifinals-dave-humpherys-vs-mark-ziegner
 title: 'Semifinals: Dave Humpherys vs. Mark Ziegner'
 published: null
 column_slug: null

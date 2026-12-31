@@ -2,7 +2,6 @@
 id: z7c20b4g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/03-07-a-more-consistent-extended-rotation
 title: A More Consistent Extended Rotation
 published: '2008-03-07'
 column_slug: latestdevelopments

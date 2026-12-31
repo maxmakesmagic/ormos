@@ -2,7 +2,6 @@
 id: ahtz5wn9
 kind: event
 lang: nl
-path: /nl/events/2011/gpkan11/grand-prix-kansas-city-round-7-results
 title: Grand Prix Kansas City Round 7 Results
 published: '2011-06-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t7vwed30
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/01-16-passing-the-torch
 title: Passing the Torch
 published: '2007-01-16'
 column_slug: seriousfun

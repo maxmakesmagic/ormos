@@ -2,7 +2,6 @@
 id: waxxywdj
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/extended-metagame
 title: Extended Metagame
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eb305agk
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/08-23-round-7-results
 title: Round 7 Results
 published: '2008-08-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8e4zq93j
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

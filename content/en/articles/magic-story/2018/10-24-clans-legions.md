@@ -2,7 +2,6 @@
 id: dv2qtqbc
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/10-24-clans-legions
 title: Clans & Legions
 published: '2018-10-24'
 column_slug: magic-story

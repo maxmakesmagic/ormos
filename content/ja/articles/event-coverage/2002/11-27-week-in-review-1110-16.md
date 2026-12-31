@@ -2,7 +2,6 @@
 id: 25j7ctpg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-27-week-in-review-1110-16
 title: 'Week in Review: １１月１０～１６日'
 published: '2002-11-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9nc4pw9x
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-interesting-teams-and-unlikely-pairings
 title: 'Pro Tour Atlanta Feature: Interesting Teams and Unlikely Pairings'
 published: null
 column_slug: null

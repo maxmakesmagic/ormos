@@ -2,7 +2,6 @@
 id: 2d3j94d0
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/draft-1-masashiro-kuroda
 title: 'Draft 1: Masashiro Kuroda'
 published: null
 column_slug: null

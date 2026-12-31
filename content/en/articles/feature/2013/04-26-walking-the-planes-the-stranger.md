@@ -2,7 +2,6 @@
 id: 5r0d42mb
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-26-walking-the-planes-the-stranger
 title: 'Walking the Planes: The Stranger'
 published: '2013-04-26'
 column_slug: feature

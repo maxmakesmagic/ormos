@@ -2,7 +2,6 @@
 id: aejz5hjd
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-1-robert-dougherty-vs-michael-pustilnik
 title: 'Round 1: Robert Dougherty vs. Michael Pustilnik'
 published: null
 column_slug: null

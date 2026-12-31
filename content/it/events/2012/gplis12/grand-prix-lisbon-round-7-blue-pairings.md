@@ -2,7 +2,6 @@
 id: pq7kt8n4
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-7-blue-pairings
 title: Grand Prix Lisbon Round 7 Blue Pairings
 published: '2012-12-01'
 column_slug: null

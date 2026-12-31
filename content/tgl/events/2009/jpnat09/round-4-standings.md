@@ -2,7 +2,6 @@
 id: k59y4cwe
 kind: event
 lang: tgl
-path: /tgl/events/2009/jpnat09/round-4-standings
 title: Round 4 Standings
 published: '2009-07-17'
 column_slug: null

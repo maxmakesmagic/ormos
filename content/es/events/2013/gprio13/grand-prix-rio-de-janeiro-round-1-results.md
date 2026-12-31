@@ -2,7 +2,6 @@
 id: 4ms5fa4g
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-1-results
 title: Grand Prix Rio De Janeiro Round 1 Results
 published: '2013-03-09'
 column_slug: null

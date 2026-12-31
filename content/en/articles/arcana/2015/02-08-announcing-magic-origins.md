@@ -2,7 +2,6 @@
 id: hzkjw7q3
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-08-announcing-magic-origins
 title: Announcing Magic Origins
 published: '2015-02-08'
 column_slug: arcana

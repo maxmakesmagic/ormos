@@ -2,7 +2,6 @@
 id: kxcjdmq6
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/draft-report-www-toernooicentrum-nl-faal-and-team-mir
 title: 'Draft Report: www.toernooicentrum.nl/faal and Team $MIR'
 published: null
 column_slug: null

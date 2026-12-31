@@ -2,7 +2,6 @@
 id: jrtcss6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-video-deck-tech-frank-karsten
 title: '2008 Worlds Video Deck Tech: Frank Karsten'
 published: '2008-12-12'
 column_slug: event-coverage

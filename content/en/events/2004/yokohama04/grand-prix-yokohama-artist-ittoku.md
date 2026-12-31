@@ -2,7 +2,6 @@
 id: 8k5vn1ar
 kind: event
 lang: en
-path: /en/events/2004/yokohama04/grand-prix-yokohama-artist-ittoku
 title: Grand Prix Yokohama Artist - Ittoku
 published: null
 column_slug: null

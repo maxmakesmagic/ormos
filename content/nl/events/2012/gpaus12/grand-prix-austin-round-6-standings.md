@@ -2,7 +2,6 @@
 id: r3a2cyw7
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-6-standings
 title: Grand Prix Austin Round 6 Standings
 published: '2012-01-07'
 column_slug: null

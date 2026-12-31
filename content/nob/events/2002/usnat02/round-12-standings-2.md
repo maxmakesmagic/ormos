@@ -2,7 +2,6 @@
 id: kpx0jk20
 kind: event
 lang: nob
-path: /nob/events/2002/usnat02/round-12-standings-2
 title: Round 12 Standings
 published: null
 column_slug: null

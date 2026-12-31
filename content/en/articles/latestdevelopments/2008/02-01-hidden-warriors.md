@@ -2,7 +2,6 @@
 id: 02v8p4pq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/02-01-hidden-warriors
 title: Hidden Warriors
 published: '2008-02-01'
 column_slug: latestdevelopments

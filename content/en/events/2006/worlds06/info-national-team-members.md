@@ -2,7 +2,6 @@
 id: 7jasa7cn
 kind: event
 lang: en
-path: /en/events/2006/worlds06/info-national-team-members
 title: 'Info: National Team Members'
 published: null
 column_slug: null

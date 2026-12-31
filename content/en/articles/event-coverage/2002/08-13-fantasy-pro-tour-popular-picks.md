@@ -2,7 +2,6 @@
 id: q8y3smd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-fantasy-pro-tour-popular-picks
 title: 'Fantasy Pro Tour: Popular Picks'
 published: '2002-08-13'
 column_slug: event-coverage

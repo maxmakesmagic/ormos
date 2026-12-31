@@ -2,7 +2,6 @@
 id: edfbfrkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-live-coverage-of-2003-grand-prix-yokohama
 title: Live Coverage of 2003 Grand Prix Yokohama
 published: '2003-08-22'
 column_slug: event-coverage

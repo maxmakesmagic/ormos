@@ -2,7 +2,6 @@
 id: 1ge7g2jn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-13-the-new-enemy
 title: The New Enemy
 published: '2014-05-13'
 column_slug: daily-deck

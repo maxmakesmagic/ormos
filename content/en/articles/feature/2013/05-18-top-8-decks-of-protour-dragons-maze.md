@@ -2,7 +2,6 @@
 id: vhjzf2g5
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-top-8-decks-of-protour-dragons-maze
 title: Top 8 Decks of ProTour Dragon's Maze
 published: '2013-05-18'
 column_slug: feature

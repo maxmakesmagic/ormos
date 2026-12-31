@@ -2,7 +2,6 @@
 id: dv3e277x
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-results-by-player
 title: Round 1 Results by Player
 published: null
 column_slug: feature

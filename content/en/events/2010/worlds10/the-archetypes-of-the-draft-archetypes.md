@@ -2,7 +2,6 @@
 id: nye0b3sx
 kind: event
 lang: en
-path: /en/events/2010/worlds10/the-archetypes-of-the-draft-archetypes
 title: The Archetypes of the Draft Archetypes
 published: '2010-12-09'
 column_slug: null

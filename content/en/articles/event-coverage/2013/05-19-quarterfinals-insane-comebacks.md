@@ -2,7 +2,6 @@
 id: 8av8nqc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-quarterfinals-insane-comebacks
 title: 'Quarterfinals: Insane Comebacks'
 published: '2013-05-19'
 column_slug: event-coverage

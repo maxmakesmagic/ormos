@@ -2,7 +2,6 @@
 id: yqmcp3g1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-5-courtneys-boys-vs-stalking-tiger-hidden-gibbon
 title: 'Round 5: Courtney''s Boys vs. Stalking Tiger, Hidden Gibbon'
 published: '2002-09-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r0g5z4jm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-live-coverage-of-2002-grand-prix-hamburg
 title: Live Coverage of 2002 Grand Prix Hamburg
 published: '2002-09-28'
 column_slug: event-coverage

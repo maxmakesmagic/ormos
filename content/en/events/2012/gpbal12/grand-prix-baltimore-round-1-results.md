@@ -2,7 +2,6 @@
 id: 04tnnj06
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-1-results
 title: Grand Prix Baltimore Round 1 Results
 published: '2012-02-25'
 column_slug: null

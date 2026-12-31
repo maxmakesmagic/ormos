@@ -2,7 +2,6 @@
 id: hdba66wn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-01-gerrards-quest-art-quiz-2
 title: Gerrard’s Quest Art Quiz
 published: '2008-01-01'
 column_slug: arcana

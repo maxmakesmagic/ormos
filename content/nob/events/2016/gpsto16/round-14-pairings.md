@@ -2,7 +2,6 @@
 id: j6aaej2c
 kind: event
 lang: nob
-path: /nob/events/2016/gpsto16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-07-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qjgr0chy
 kind: event
 lang: en
-path: /en/events/2002/losangeles02/grand-prix-los-angeles-byes
 title: Grand Prix Los Angeles Byes
 published: null
 column_slug: null

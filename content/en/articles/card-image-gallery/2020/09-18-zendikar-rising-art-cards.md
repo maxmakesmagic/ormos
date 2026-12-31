@@ -2,7 +2,6 @@
 id: hq3whr96
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/09-18-zendikar-rising-art-cards
 title: Zendikar Rising Art Cards
 published: '2020-09-18'
 column_slug: card-image-gallery

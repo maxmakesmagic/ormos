@@ -2,7 +2,6 @@
 id: hzcma4qq
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-15-where-art-thou-white
 title: Where Art Thou, White?
 published: '2002-02-15'
 column_slug: feature

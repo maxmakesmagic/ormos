@@ -2,7 +2,6 @@
 id: 0se9zz4w
 kind: event
 lang: nl
-path: /nl/events/2007/gpstu07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

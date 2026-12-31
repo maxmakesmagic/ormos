@@ -2,7 +2,6 @@
 id: 229q391t
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

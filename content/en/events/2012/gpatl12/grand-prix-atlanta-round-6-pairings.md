@@ -2,7 +2,6 @@
 id: hssb3t7r
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-6-pairings
 title: Grand Prix Atlanta Round 6 Pairings
 published: '2012-06-30'
 column_slug: null

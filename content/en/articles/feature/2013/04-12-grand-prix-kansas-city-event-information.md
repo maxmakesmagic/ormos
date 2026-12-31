@@ -2,7 +2,6 @@
 id: wh0kw64f
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-12-grand-prix-kansas-city-event-information
 title: Grand Prix Kansas City Event Information
 published: '2013-04-12'
 column_slug: feature

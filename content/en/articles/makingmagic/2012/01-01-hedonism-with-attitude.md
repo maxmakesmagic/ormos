@@ -2,7 +2,6 @@
 id: h6kg5s3q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-hedonism-with-attitude
 title: Hedonism With Attitude
 published: '2012-01-01'
 column_slug: makingmagic

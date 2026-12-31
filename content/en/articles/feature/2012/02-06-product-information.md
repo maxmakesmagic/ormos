@@ -2,7 +2,6 @@
 id: wgbjnnaz
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-06-product-information
 title: Product Information
 published: '2012-02-06'
 column_slug: feature

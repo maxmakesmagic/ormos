@@ -2,7 +2,6 @@
 id: 97hyn7z2
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/metagaming-in-team-sealed
 title: Metagaming in Team Sealed
 published: '2015-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14w1tvtr
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-06-12'
 column_slug: null

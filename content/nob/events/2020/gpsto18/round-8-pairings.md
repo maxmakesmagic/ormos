@@ -2,7 +2,6 @@
 id: s1f19dd8
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-09-11'
 column_slug: null

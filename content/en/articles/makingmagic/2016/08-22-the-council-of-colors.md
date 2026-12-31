@@ -2,7 +2,6 @@
 id: tzajqt3f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/08-22-the-council-of-colors
 title: The Council of Colors
 published: '2016-08-22'
 column_slug: makingmagic

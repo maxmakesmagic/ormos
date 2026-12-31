@@ -2,7 +2,6 @@
 id: af55mjx6
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/vs-elijah-pollock
 title: '決勝: 森田雅彦 vs. Elijah Pollock'
 published: null
 column_slug: null

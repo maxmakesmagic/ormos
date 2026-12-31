@@ -2,7 +2,6 @@
 id: dpep7wq6
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2023/07-31-card-list
 title: 'Magic Online Treasure Chests: July 31, 2023'
 column_slug: treasure-chests
 column: Treasure Chests

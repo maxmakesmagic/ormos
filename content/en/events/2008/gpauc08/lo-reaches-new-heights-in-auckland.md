@@ -2,7 +2,6 @@
 id: ch2n7hjp
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/lo-reaches-new-heights-in-auckland
 title: Lo Reaches New Heights in Auckland
 published: '2008-12-05'
 column_slug: null

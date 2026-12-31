@@ -2,7 +2,6 @@
 id: 7vj1s6ke
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-ten-andrew-wolf-vs-nikolaus-vincent
 title: Feature Match Round Ten - Andrew Wolf vs Nikolaus Vincent
 published: '2000-01-01'
 column_slug: event-coverage

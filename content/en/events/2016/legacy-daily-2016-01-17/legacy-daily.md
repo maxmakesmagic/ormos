@@ -2,7 +2,6 @@
 id: 43sppav1
 kind: event
 lang: en
-path: /en/events/2016/legacy-daily-2016-01-17/legacy-daily
 title: Legacy Daily
 published: '2016-01-17'
 column_slug: null

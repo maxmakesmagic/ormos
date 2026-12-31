@@ -2,7 +2,6 @@
 id: vqhg2kf2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-12-pretty-little-angel-eyes
 title: Pretty Little Angel Eyes
 published: '2006-01-12'
 column_slug: arcana

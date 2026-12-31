@@ -2,7 +2,6 @@
 id: 6p5vsmx7
 kind: event
 lang: en
-path: /en/events/2014/gpla14/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2014-10-18'
 column_slug: null

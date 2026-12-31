@@ -2,7 +2,6 @@
 id: abvnbm2k
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-05-zendikar-art-quiz
 title: Zendikar Art Quiz
 published: '2009-10-05'
 column_slug: arcana

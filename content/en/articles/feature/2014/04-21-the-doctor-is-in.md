@@ -2,7 +2,6 @@
 id: rz4b5z5s
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-21-the-doctor-is-in
 title: The Doctor is In
 published: '2014-04-21'
 column_slug: feature

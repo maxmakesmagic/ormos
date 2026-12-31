@@ -2,7 +2,6 @@
 id: 405v42dp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-round-11-feature-match
 title: GRAND PRIX SHIZUOKA - ROUND 11 FEATURE MATCH
 published: '2013-12-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t6cytjen
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-18-standard-premier-583206613
 title: 'Standard Premier #583206613'
 published: '2013-08-18'
 column_slug: magic-online-results

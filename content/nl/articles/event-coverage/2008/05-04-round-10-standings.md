@@ -2,7 +2,6 @@
 id: rjvyzxjh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-04-round-10-standings
 title: Round 10 Standings
 published: '2008-05-04'
 column_slug: event-coverage

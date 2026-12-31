@@ -2,7 +2,6 @@
 id: xs9zet8p
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/04-11-rogue-decks-in-a-bind
 title: Rogue Decks in a Bind
 published: '2007-04-11'
 column_slug: onlinetech

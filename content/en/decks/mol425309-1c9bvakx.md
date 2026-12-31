@@ -2,7 +2,6 @@
 id: 1c9bvakx
 kind: deck
 lang: en
-path: /en/decks/mol425309-1c9bvakx
 title: Magic Online Premier Event Top 8 Decklists (mol425309)
 published: null
 event_code: null

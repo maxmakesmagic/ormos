@@ -2,7 +2,6 @@
 id: sxcwwkhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-rookie-of-the-year-race-3
 title: 2005 Rookie of the Year Race
 published: null
 column_slug: event-coverage

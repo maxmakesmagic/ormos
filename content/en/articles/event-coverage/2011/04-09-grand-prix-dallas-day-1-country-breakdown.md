@@ -2,7 +2,6 @@
 id: mg3x0hfb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-09-grand-prix-dallas-day-1-country-breakdown
 title: Grand Prix Dallas Day 1 Country Breakdown
 published: '2011-04-09'
 column_slug: event-coverage

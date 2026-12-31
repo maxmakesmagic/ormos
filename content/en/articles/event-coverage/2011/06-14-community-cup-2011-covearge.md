@@ -2,7 +2,6 @@
 id: qbtztbxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-14-community-cup-2011-covearge
 title: Community Cup 2011 Covearge
 published: '2011-06-14'
 column_slug: event-coverage

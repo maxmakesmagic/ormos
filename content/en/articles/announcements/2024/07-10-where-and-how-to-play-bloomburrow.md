@@ -2,7 +2,6 @@
 id: edpj1551
 kind: article
 lang: en
-path: /en/articles/announcements/2024/07-10-where-and-how-to-play-bloomburrow
 title: Where and How to Play Bloomburrow
 published: '2024-07-10'
 column_slug: announcements

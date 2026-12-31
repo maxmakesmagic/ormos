@@ -2,7 +2,6 @@
 id: 5wypfrr0
 kind: event
 lang: en
-path: /en/events/2016/ptogw/quarterfinals-frank-lepore-eldrazi-vs-ivan-floch-eldrazi
 title: 'Quarterfinals: Frank Lepore (Eldrazi) vs. Ivan Floch (Eldrazi)'
 published: '2016-02-07'
 column_slug: null

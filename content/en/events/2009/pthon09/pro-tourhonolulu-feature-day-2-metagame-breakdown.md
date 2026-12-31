@@ -2,7 +2,6 @@
 id: sekgdskt
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-feature-day-2-metagame-breakdown
 title: 'Pro Tour–Honolulu Feature: Day 2 Metagame Breakdown'
 published: '2009-06-06'
 column_slug: null

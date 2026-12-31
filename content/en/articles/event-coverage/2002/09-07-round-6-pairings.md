@@ -2,7 +2,6 @@
 id: t9v54a7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-6-pairings
 title: Round 6 Pairings
 published: '2002-09-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kznbm7q0
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kh1w7176
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/04-01-a-fond-memory-of-madness
 title: A Fond Memory of Madness
 published: '2016-04-01'
 column_slug: latestdevelopments

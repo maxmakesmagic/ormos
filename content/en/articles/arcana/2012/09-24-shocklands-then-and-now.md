@@ -2,7 +2,6 @@
 id: 40b4gbk0
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-24-shocklands-then-and-now
 title: Shocklands Then and Now
 published: '2012-09-24'
 column_slug: arcana

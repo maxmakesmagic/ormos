@@ -2,7 +2,6 @@
 id: z6m17tzt
 kind: event
 lang: it
-path: /it/events/2016/gpla16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-05-21'
 column_slug: null

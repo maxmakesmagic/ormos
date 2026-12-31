@@ -2,7 +2,6 @@
 id: d836gw3h
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-07-time-vs-goblins
 title: Time vs. Goblins
 published: '2007-03-07'
 column_slug: arcana

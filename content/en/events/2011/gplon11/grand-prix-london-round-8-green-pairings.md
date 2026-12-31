@@ -2,7 +2,6 @@
 id: rje54qkx
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-8-green-pairings
 title: Grand Prix London Round 8 Green Pairings
 published: '2011-04-29'
 column_slug: null

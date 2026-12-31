@@ -2,7 +2,6 @@
 id: ks5nec5r
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-29-friday-night-countdown-pro-tour-journey-into-nyx
 title: 'Friday Night Countdown: Pro Tour Journey into Nyx'
 published: '2014-05-29'
 column_slug: feature

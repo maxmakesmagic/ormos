@@ -2,7 +2,6 @@
 id: na6fm2wt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-grand-prix-boston-report-champion
 title: Grand Prix-Boston Report – Champion
 published: '2003-02-28'
 column_slug: event-coverage

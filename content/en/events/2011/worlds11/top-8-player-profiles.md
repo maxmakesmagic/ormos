@@ -2,7 +2,6 @@
 id: ba4taxbz
 kind: event
 lang: en
-path: /en/events/2011/worlds11/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2011-11-19'
 column_slug: null

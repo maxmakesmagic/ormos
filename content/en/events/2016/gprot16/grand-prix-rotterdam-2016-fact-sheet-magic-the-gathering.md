@@ -2,7 +2,6 @@
 id: b706nh85
 kind: event
 lang: en
-path: /en/events/2016/gprot16/grand-prix-rotterdam-2016-fact-sheet-magic-the-gathering
 title: 'GRAND PRIX ROTTERDAM 2016 FACT SHEET MAGIC: THE GATHERING'
 published: null
 column_slug: null

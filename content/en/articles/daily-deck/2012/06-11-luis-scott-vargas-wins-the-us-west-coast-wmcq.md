@@ -2,7 +2,6 @@
 id: cdmpe9wg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-11-luis-scott-vargas-wins-the-us-west-coast-wmcq
 title: Luis Scott-Vargas Wins the US West Coast WMCQ
 published: '2012-06-11'
 column_slug: daily-deck

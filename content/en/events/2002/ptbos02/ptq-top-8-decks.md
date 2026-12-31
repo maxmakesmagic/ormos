@@ -2,7 +2,6 @@
 id: kk7ycn1e
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/ptq-top-8-decks
 title: PTQ Top 8 Decks
 published: null
 column_slug: null

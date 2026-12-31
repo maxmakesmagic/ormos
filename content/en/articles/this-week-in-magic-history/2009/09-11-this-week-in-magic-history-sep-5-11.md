@@ -2,7 +2,6 @@
 id: 2wj8a3ng
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/09-11-this-week-in-magic-history-sep-5-11
 title: 'This Week in Magic History: Sep 5-11'
 published: '2009-09-11'
 column_slug: this-week-in-magic-history

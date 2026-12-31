@@ -2,7 +2,6 @@
 id: 96pqfv3f
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-01-grand-prix-chiba-photo-essay
 title: Grand Prix Chiba Photo Essay
 published: '2015-06-01'
 column_slug: arcana

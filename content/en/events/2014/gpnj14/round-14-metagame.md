@@ -2,7 +2,6 @@
 id: k33m426j
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-14-metagame
 title: ROUND 14 METAGAME
 published: '2014-11-16'
 column_slug: null

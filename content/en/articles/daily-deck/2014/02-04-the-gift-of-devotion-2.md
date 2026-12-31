@@ -2,7 +2,6 @@
 id: qh82bycm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-04-the-gift-of-devotion-2
 title: The Gift of Devotion
 published: '2014-02-04'
 column_slug: daily-deck

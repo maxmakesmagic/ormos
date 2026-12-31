@@ -2,7 +2,6 @@
 id: h51e2pj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-9-picture-perfect
 title: 'Round 9: Picture Perfect'
 published: '2008-02-15'
 column_slug: event-coverage

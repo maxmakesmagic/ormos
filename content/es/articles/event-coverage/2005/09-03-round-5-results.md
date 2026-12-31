@@ -2,7 +2,6 @@
 id: x7njpekd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-5-results
 title: Round 5 Results
 published: '2005-09-03'
 column_slug: event-coverage

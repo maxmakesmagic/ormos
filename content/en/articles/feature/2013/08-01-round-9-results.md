@@ -2,7 +2,6 @@
 id: pbgn484h
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-9-results
 title: ROUND 9 RESULTS
 published: '2013-08-01'
 column_slug: feature

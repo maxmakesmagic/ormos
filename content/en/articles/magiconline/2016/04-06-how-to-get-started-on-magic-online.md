@@ -2,7 +2,6 @@
 id: b65ywvh6
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/04-06-how-to-get-started-on-magic-online
 title: How to Get Started on Magic Online
 published: '2016-04-06'
 column_slug: magiconline

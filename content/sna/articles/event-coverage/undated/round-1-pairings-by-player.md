@@ -2,7 +2,6 @@
 id: 8w4aj69x
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-1-pairings-by-player
 title: Round 1 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gfc78kxg
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2m4263sb
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-22-wallpaper-of-the-week-odric-master-tactician
 title: 'Wallpaper of the Week: Odric, Master Tactician'
 published: '2012-06-22'
 column_slug: feature

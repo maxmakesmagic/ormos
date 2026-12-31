@@ -2,7 +2,6 @@
 id: 783fphnb
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-7-results
 title: Grand Prix Chicago Round 7 Results
 published: '2012-11-10'
 column_slug: null

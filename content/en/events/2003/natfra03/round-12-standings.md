@@ -2,7 +2,6 @@
 id: g3xeee5v
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

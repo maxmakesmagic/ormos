@@ -2,7 +2,6 @@
 id: kgs9pzx9
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-10-feature-match-gary-wise-canada-vs-paco-llopis-martinez-spain
 title: 'Round 10 Feature Match: Gary Wise (Canada) vs. Paco Llopis Martinez (Spain)'
 published: null
 column_slug: event-coverage

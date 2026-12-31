@@ -2,7 +2,6 @@
 id: dfrm4kzt
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-06-26'
 column_slug: null

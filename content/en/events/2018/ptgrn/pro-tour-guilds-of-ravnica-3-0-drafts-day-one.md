@@ -2,7 +2,6 @@
 id: sgv7w21c
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-3-0-drafts-day-one
 title: Pro Tour Guilds of Ravnica 3-0 Drafts – Day One
 published: '2018-11-09'
 column_slug: null

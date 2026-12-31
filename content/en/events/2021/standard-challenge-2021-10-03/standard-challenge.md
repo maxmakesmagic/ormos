@@ -2,7 +2,6 @@
 id: v64hkt8w
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-10-03/standard-challenge
 title: Standard Challenge
 published: '2021-10-03'
 column_slug: null

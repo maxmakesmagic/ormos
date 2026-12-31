@@ -2,7 +2,6 @@
 id: nebeyj8h
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-23-the-first-card-in-the-file
 title: The First Card in the File
 published: '2007-01-23'
 column_slug: arcana

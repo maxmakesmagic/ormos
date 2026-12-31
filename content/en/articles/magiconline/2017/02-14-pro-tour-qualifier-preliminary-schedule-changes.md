@@ -2,7 +2,6 @@
 id: fq2vqvgj
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/02-14-pro-tour-qualifier-preliminary-schedule-changes
 title: Pro Tour Qualifier Preliminary Schedule Changes
 published: '2017-02-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: fnx0gza8
 kind: deck
 lang: en
-path: /en/decks/9-64-decklists-fnx0gza8
 title: 9-64 DECKLISTS
 published: 2016-10-30
 event_code: null

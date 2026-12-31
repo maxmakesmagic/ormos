@@ -2,7 +2,6 @@
 id: 2qwzj5w4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/04-04-the-untold-story-well-until-today
 title: The Untold Story (Well, Until Today)
 published: '2011-04-04'
 column_slug: makingmagic

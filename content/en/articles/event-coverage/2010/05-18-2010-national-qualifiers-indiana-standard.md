@@ -2,7 +2,6 @@
 id: vyt05g85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-indiana-standard
 title: '2010 National Qualifiers: Indiana, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

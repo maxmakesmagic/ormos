@@ -2,7 +2,6 @@
 id: 39gq4x3c
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ht5gknc8
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-01-grand-prix-toronto-2012-trials
 title: Grand Prix Toronto 2012 Trials
 published: '2012-09-01'
 column_slug: feature

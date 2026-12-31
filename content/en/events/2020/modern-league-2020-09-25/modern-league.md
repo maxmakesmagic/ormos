@@ -2,7 +2,6 @@
 id: envkmt54
 kind: event
 lang: en
-path: /en/events/2020/modern-league-2020-09-25/modern-league
 title: Modern League
 published: '2020-09-25'
 column_slug: null

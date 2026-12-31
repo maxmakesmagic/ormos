@@ -2,7 +2,6 @@
 id: 8padw643
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-10-feature-match-paulo-vitor-damo-da-rosa-esper-vs-enzo-real-azorius
 title: ROUND 10 FEATURE MATCH - PAULO VITOR DAMO DA ROSA (ESPER) VS. ENZO REAL (AZORIUS
   MASTER)
 published: '2013-12-09'

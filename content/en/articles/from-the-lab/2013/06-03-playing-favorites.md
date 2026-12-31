@@ -2,7 +2,6 @@
 id: dmhnj7rz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/06-03-playing-favorites
 title: Playing Favorites
 published: '2013-06-03'
 column_slug: from-the-lab

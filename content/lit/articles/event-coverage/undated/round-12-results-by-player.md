@@ -2,7 +2,6 @@
 id: 38y34wsh
 kind: event
 lang: lit
-path: /lit/articles/event-coverage/undated/round-12-results-by-player
 title: Round 12 Results (by Player)
 published: null
 column_slug: event-coverage

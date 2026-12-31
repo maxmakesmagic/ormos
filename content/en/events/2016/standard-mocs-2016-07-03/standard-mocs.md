@@ -2,7 +2,6 @@
 id: 44rtyzhv
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-07-03/standard-mocs
 title: Standard MOCS
 published: '2016-07-03'
 column_slug: null

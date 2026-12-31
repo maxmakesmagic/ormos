@@ -2,7 +2,6 @@
 id: rxxzx506
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

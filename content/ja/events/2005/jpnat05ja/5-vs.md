@@ -2,7 +2,6 @@
 id: cv02gvvp
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/5-vs
 title: 'ラウンド 5: 安藤 玲二 vs. 森田 雅彦'
 published: '2005-09-02'
 column_slug: null

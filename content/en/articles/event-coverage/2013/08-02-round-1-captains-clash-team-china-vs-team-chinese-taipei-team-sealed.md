@@ -2,7 +2,6 @@
 id: k6kbz4sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-1-captains-clash-team-china-vs-team-chinese-taipei-team-sealed
 title: 'Round 1: Captains Clash Team China vs Team Chinese Taipei (Team Sealed)'
 published: '2013-08-02'
 column_slug: event-coverage

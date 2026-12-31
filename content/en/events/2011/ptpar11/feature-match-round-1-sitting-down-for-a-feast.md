@@ -2,7 +2,6 @@
 id: yqqkp6y2
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-match-round-1-sitting-down-for-a-feast
 title: 'Feature Match Round 1: Sitting Down for a Feast'
 published: '2011-02-10'
 column_slug: null

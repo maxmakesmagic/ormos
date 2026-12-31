@@ -2,7 +2,6 @@
 id: qmdg9g3c
 kind: event
 lang: cat
-path: /cat/events/2020/vintage-challenge-2019-04-07/vintage-challenge
 title: Vintage Challenge
 published: '2019-04-07'
 column_slug: null

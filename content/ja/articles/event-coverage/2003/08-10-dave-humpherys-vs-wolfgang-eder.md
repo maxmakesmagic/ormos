@@ -2,7 +2,6 @@
 id: zxwa1q0q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-10-dave-humpherys-vs-wolfgang-eder
 title: '準々決勝: Dave Humpherys vs. Wolfgang Eder'
 published: '2003-08-10'
 column_slug: event-coverage

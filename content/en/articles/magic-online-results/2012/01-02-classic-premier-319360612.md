@@ -2,7 +2,6 @@
 id: cdnnzx29
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/01-02-classic-premier-319360612
 title: 'Classic Premier #319360612'
 published: '2012-01-02'
 column_slug: magic-online-results

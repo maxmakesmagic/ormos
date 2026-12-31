@@ -2,7 +2,6 @@
 id: qfsd65h3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/03-24-shaman-you
 title: Shaman You
 published: '2008-03-24'
 column_slug: makingmagic

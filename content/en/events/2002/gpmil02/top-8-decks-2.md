@@ -2,7 +2,6 @@
 id: rtx081vn
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/top-8-decks-2
 title: Top 8 Decks
 published: null
 column_slug: null

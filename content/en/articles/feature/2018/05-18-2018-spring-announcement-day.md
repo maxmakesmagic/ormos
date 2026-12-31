@@ -2,7 +2,6 @@
 id: bcqg9w2p
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-18-2018-spring-announcement-day
 title: 2018 Spring Announcement Day
 published: '2018-05-18'
 column_slug: feature

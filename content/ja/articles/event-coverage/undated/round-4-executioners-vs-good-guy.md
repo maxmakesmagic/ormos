@@ -2,7 +2,6 @@
 id: 1fdzkfqy
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-4-executioners-vs-good-guy
 title: 'Round 4: Executioners vs. Good Guy'
 published: null
 column_slug: event-coverage

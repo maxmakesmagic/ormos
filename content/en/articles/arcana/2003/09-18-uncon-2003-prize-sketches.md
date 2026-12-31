@@ -2,7 +2,6 @@
 id: ra2ntzs6
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-18-uncon-2003-prize-sketches
 title: Uncon 2003 Prize Sketches
 published: '2003-09-18'
 column_slug: arcana

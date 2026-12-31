@@ -2,7 +2,6 @@
 id: ham92bkt
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-11-magic-2015duels-of-the-planeswalkers
 title: Magic 2015—Duels of the Planeswalkers
 published: '2014-04-11'
 column_slug: arcana

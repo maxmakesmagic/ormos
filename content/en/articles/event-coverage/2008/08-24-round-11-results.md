@@ -2,7 +2,6 @@
 id: nf2yv96v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-round-11-results
 title: Round 11 Results
 published: '2008-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qyft5djv
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-06-29-1/vintage-daily
 title: Vintage Daily
 published: '2015-06-29'
 column_slug: null

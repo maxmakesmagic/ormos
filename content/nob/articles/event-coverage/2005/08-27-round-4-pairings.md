@@ -2,7 +2,6 @@
 id: d7rbt6j7
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-4-pairings
 title: Round 4 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

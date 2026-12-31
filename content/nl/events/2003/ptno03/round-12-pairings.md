@@ -2,7 +2,6 @@
 id: 2at15s0a
 kind: event
 lang: nl
-path: /nl/events/2003/ptno03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

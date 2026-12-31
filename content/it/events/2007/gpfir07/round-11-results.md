@@ -2,7 +2,6 @@
 id: jwj93vfw
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

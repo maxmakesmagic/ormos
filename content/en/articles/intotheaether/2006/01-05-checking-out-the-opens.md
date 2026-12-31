@@ -2,7 +2,6 @@
 id: yart65rp
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/01-05-checking-out-the-opens
 title: Checking Out the Opens
 published: '2006-01-05'
 column_slug: intotheaether

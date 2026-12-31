@@ -2,7 +2,6 @@
 id: 8p3rnzh1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-14-shard-preview-grixis
 title: 'Shard Preview: Grixis'
 published: '2008-08-14'
 column_slug: arcana

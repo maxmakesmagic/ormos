@@ -2,7 +2,6 @@
 id: 5ct76p13
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-7-results
 title: Round 7 Results
 published: '2018-08-10'
 column_slug: null

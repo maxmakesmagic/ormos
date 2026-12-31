@@ -2,7 +2,6 @@
 id: q4j90krn
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-four-feature-match-mark-zajdner-vs-eugene-harvey
 title: 'Round Four Feature Match: Mark Zajdner vs. Eugene Harvey'
 published: null
 column_slug: null

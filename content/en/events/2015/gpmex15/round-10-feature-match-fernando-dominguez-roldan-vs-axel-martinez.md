@@ -2,7 +2,6 @@
 id: xx85m5wk
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/round-10-feature-match-fernando-dominguez-roldan-vs-axel-martinez
 title: 'ROUND 10 FEATURE MATCH: Fernando Dominguez Roldan vs. Axel Martinez'
 published: '2015-02-01'
 column_slug: null

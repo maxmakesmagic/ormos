@@ -2,7 +2,6 @@
 id: 7kqr6r65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-12-on-the-sidelines-at-the-player-of-the-year
 title: On the Sidelines at the Player of the Year
 published: '2012-02-12'
 column_slug: event-coverage

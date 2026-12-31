@@ -2,7 +2,6 @@
 id: mx9p2t4a
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-08-back-in-black-blue-red
 title: Back in Black(Blue/Red)
 published: '2008-01-08'
 column_slug: limitedinformation

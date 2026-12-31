@@ -2,7 +2,6 @@
 id: x8pv7dmw
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-2-standings-3
 title: Round 2 Standings
 published: null
 column_slug: null

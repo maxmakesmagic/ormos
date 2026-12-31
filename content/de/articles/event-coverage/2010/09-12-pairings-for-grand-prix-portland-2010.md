@@ -2,7 +2,6 @@
 id: 8y0kejp8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/09-12-pairings-for-grand-prix-portland-2010
 title: Pairings for Grand Prix Portland 2010
 published: '2010-09-12'
 column_slug: event-coverage

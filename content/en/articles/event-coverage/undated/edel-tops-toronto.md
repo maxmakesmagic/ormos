@@ -2,7 +2,6 @@
 id: bfxak1cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/edel-tops-toronto
 title: Edel Tops Toronto!
 published: null
 column_slug: event-coverage

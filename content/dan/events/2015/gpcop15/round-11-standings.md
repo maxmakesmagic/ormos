@@ -2,7 +2,6 @@
 id: texb2jt4
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-06-21'
 column_slug: null

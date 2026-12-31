@@ -2,7 +2,6 @@
 id: 7dt2trsp
 kind: deck
 lang: en
-path: /en/decks/mol138807-7dt2trsp
 title: Magic Online Premier Event Top 8 Decklists (mol138807)
 published: null
 event_code: null

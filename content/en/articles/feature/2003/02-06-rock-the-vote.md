@@ -2,7 +2,6 @@
 id: 0qb9cb4p
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-06-rock-the-vote
 title: Rock the Vote!
 published: '2003-02-06'
 column_slug: feature

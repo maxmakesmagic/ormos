@@ -2,7 +2,6 @@
 id: x3qesbez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-semi-final-feature-match-bryce-trevilyan-vs-chris-allen
 title: 'Semi Final Feature Match: Bryce Trevilyan vs Chris Allen'
 published: '2003-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: etmprcgk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-15-top-8-draft-decks
 title: Top 8 Draft Decks
 published: '2002-10-15'
 column_slug: event-coverage

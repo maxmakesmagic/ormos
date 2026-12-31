@@ -2,7 +2,6 @@
 id: 9drs9sfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-quarterfinals
 title: 'Quarterfinals:'
 published: '2004-02-22'
 column_slug: event-coverage

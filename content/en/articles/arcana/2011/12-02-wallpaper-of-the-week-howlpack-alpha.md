@@ -2,7 +2,6 @@
 id: kb62mzz0
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-02-wallpaper-of-the-week-howlpack-alpha
 title: 'Wallpaper of the Week: Howlpack Alpha'
 published: '2011-12-02'
 column_slug: arcana

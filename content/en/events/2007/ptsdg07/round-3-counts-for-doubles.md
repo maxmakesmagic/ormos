@@ -2,7 +2,6 @@
 id: 2ptz6gck
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-3-counts-for-doubles
 title: 'Round 3: "Counts for Doubles!"'
 published: null
 column_slug: null

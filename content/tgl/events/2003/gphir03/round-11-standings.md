@@ -2,7 +2,6 @@
 id: 4h196hzt
 kind: event
 lang: tgl
-path: /tgl/events/2003/gphir03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

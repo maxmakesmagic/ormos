@@ -2,7 +2,6 @@
 id: tszxm36n
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-09-02'
 column_slug: null

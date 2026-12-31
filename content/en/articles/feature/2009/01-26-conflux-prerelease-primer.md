@@ -2,7 +2,6 @@
 id: 3y9bqm8t
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-26-conflux-prerelease-primer
 title: Conflux Prerelease Primer
 published: '2009-01-26'
 column_slug: feature

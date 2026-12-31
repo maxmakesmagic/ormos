@@ -2,7 +2,6 @@
 id: w46b3g0n
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/day-1-wrap-up
 title: Day 1 Wrap-Up
 published: null
 column_slug: null

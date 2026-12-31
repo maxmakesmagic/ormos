@@ -2,7 +2,6 @@
 id: wdrnn1en
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-worlds-judge-list
 title: Worlds Judge List
 published: '2000-01-01'
 column_slug: event-coverage

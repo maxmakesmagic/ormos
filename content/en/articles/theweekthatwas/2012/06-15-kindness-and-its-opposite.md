@@ -2,7 +2,6 @@
 id: 1fzyxjkv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/06-15-kindness-and-its-opposite
 title: Kindness and Its Opposite
 published: '2012-06-15'
 column_slug: theweekthatwas

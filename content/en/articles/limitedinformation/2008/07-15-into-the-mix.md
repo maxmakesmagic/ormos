@@ -2,7 +2,6 @@
 id: z6g1cp29
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/07-15-into-the-mix
 title: Into the Mix
 published: '2008-07-15'
 column_slug: limitedinformation

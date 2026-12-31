@@ -2,7 +2,6 @@
 id: 0yetqkre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-odyssey-block-constructed-open-testing-week-4
 title: Odyssey Block Constructed Open Testing - Week 4
 published: '2002-03-14'
 column_slug: event-coverage

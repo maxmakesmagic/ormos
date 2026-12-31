@@ -2,7 +2,6 @@
 id: c1cet3sb
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-09-30'
 column_slug: null

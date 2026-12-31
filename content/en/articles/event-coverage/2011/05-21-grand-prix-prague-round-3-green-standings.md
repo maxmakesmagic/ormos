@@ -2,7 +2,6 @@
 id: epxsgy7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-3-green-standings
 title: Grand Prix Prague Round 3 Green Standings
 published: '2011-05-21'
 column_slug: event-coverage

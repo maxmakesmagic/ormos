@@ -2,7 +2,6 @@
 id: csrtxdqv
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-14-pairings
 title: Round 14 Pairings
 published: '2010-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9e7sga8t
 kind: article
 lang: fr
-path: /fr/articles/arcana/2008/03-28-wallpaper-of-the-week-shadowmoor
 title: 'Fond d''écran de la semaine : Sombrelande'
 published: '2008-03-28'
 column_slug: arcana

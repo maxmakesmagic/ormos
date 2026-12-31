@@ -2,7 +2,6 @@
 id: zc5yp2tg
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-7-raffaele-lo-moro-vs-ed-fear
 title: 'Round 7: Raffaele Lo Moro vs. Ed Fear'
 published: null
 column_slug: null

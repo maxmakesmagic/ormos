@@ -2,7 +2,6 @@
 id: stb8p6pe
 kind: article
 lang: en
-path: /en/articles/academy/2006/09-16-mulligans-island
 title: Mulligan’s Island
 published: '2006-09-16'
 column_slug: academy

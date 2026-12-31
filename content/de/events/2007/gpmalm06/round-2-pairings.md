@@ -2,7 +2,6 @@
 id: trr6nnf4
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

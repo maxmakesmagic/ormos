@@ -2,7 +2,6 @@
 id: v555n7gf
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/04-10-pro-tour-dragons-of-tarkir
 title: Pro Tour Dragons of Tarkir
 published: '2015-04-10'
 column_slug: viewing-guide

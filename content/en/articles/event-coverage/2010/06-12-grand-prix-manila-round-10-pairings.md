@@ -2,7 +2,6 @@
 id: k8tnjk0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-10-pairings
 title: Grand Prix-Manila Round 10 Pairings
 published: '2010-06-12'
 column_slug: event-coverage

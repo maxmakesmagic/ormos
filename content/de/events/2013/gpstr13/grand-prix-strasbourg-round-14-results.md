@@ -2,7 +2,6 @@
 id: z0x9gcef
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-14-results
 title: Grand Prix Strasbourg Round 14 Results
 published: '2013-04-14'
 column_slug: null

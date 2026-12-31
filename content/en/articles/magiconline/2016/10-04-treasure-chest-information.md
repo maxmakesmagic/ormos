@@ -2,7 +2,6 @@
 id: 11x3gjae
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-04-treasure-chest-information
 title: Treasure Chest Information
 published: '2016-10-04'
 column_slug: magiconline

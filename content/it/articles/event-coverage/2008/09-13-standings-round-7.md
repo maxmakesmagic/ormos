@@ -2,7 +2,6 @@
 id: eqjbmrde
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/09-13-standings-round-7
 title: Standings Round 7
 published: '2008-09-13'
 column_slug: event-coverage

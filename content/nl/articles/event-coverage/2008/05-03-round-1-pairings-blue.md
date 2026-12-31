@@ -2,7 +2,6 @@
 id: 5y4b5bkj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-1-pairings-blue
 title: Round 1 Pairings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8je8p2sa
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-20-grand-prix-sydney-round-13-standings
 title: Grand Prix Sydney Round 13 Standings
 published: '2013-01-20'
 column_slug: event-coverage

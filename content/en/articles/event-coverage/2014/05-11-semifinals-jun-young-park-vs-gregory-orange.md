@@ -2,7 +2,6 @@
 id: d0vvwaqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-semifinals-jun-young-park-vs-gregory-orange
 title: Semifinals – Jun Young Park vs. Gregory Orange
 published: '2014-05-11'
 column_slug: event-coverage

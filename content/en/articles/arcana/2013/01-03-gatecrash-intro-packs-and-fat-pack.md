@@ -2,7 +2,6 @@
 id: 69k8a43a
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-03-gatecrash-intro-packs-and-fat-pack
 title: Gatecrash Intro Packs (and Fat Pack)
 published: '2013-01-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3g5gtsek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-feature-rochester-draft-observations
 title: 'Feature: Rochester Draft Observations'
 published: '2006-12-02'
 column_slug: event-coverage

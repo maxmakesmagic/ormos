@@ -2,7 +2,6 @@
 id: xawt29r5
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-10-will-the-undefeated-fall
 title: 'Round 10: Will the Undefeated Fall?'
 published: null
 column_slug: null

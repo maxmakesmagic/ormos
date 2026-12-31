@@ -2,7 +2,6 @@
 id: z5cgxh4d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/12-13-walk-softly-and-carry-a-big-acrostic
 title: Walk Softly And Carry A Big Acrostic
 published: '2004-12-13'
 column_slug: makingmagic

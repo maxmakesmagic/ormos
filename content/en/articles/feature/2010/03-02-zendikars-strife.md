@@ -2,7 +2,6 @@
 id: v1g0t7e4
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-02-zendikars-strife
 title: Zendikar's Strife
 published: '2010-03-02'
 column_slug: feature

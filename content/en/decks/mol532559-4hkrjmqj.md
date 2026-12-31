@@ -2,7 +2,6 @@
 id: 4hkrjmqj
 kind: deck
 lang: en
-path: /en/decks/mol532559-4hkrjmqj
 title: Magic Online Premier Event Top 8 Decklists (mol532559)
 published: null
 event_code: null

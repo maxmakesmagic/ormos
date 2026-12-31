@@ -2,7 +2,6 @@
 id: 8f4kggme
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/12-29-innovate-is-enough-or-is-it
 title: Innovate Is Enough (Or Is It?)
 published: '2008-12-29'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dbshkyt6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/12-30-playing-with-memories
 title: Playing With Memories
 published: '2002-12-30'
 column_slug: makingmagic

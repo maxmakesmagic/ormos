@@ -2,7 +2,6 @@
 id: v33tqqyp
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-02-27'
 column_slug: null

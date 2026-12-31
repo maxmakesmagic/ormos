@@ -2,7 +2,6 @@
 id: 65wxhat9
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-03-wallpaper-of-the-week-suicidal-charge
 title: 'Wallpaper of the Week: Suicidal Charge'
 published: '2009-04-03'
 column_slug: feature

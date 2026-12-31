@@ -2,7 +2,6 @@
 id: q07azaes
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-4-the-book-of-chroniclers
 title: 'Round 4: The Book of Chroniclers'
 published: '2007-04-19'
 column_slug: event-coverage

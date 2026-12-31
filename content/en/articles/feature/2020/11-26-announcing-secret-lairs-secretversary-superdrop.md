@@ -2,7 +2,6 @@
 id: xszmn1hd
 kind: article
 lang: en
-path: /en/articles/feature/2020/11-26-announcing-secret-lairs-secretversary-superdrop
 title: Announcing Secret Lair's Secretversary Superdrop
 published: '2020-11-26'
 column_slug: feature

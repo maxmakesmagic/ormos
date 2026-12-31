@@ -2,7 +2,6 @@
 id: mj565108
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-03-lessons-from-the-magic-online-championship
 title: Lessons from the Magic Online Championship
 published: '2014-04-03'
 column_slug: top-decks

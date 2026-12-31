@@ -2,7 +2,6 @@
 id: pv5j9nf5
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-19-dragons-of-tarkir-update-bulletinoracle-changes
 title: Dragons of Tarkir Update Bulletin—Oracle Changes
 published: '2015-03-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pemwmwj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-28-quarterfinal-nicola-landoni-vs-jorg-unfried
 title: Quarterfinal – Nicola Landoni vs. Jorg Unfried
 published: '2010-11-28'
 column_slug: event-coverage

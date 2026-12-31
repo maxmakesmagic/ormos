@@ -2,7 +2,6 @@
 id: n5nws7my
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/10-05-return-to-ravnica-prerelease-roundtable
 title: Return to Ravnica Prerelease Roundtable
 published: '2012-10-05'
 column_slug: theweekthatwas

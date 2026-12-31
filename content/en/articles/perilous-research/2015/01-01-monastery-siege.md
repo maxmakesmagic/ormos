@@ -2,7 +2,6 @@
 id: pspwde5z
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/01-01-monastery-siege
 title: Monastery Siege
 published: '2015-01-01'
 column_slug: perilous-research

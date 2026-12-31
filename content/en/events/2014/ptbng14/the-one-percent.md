@@ -2,7 +2,6 @@
 id: x1wv3t1x
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/the-one-percent
 title: The One Percent
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ys48c98a
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/day-two-introduction
 title: 'Day Two: Introduction'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vx6dpcc8
 kind: event
 lang: nob
-path: /nob/events/2016/gpsto16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-07-08'
 column_slug: null

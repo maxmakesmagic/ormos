@@ -2,7 +2,6 @@
 id: 296rzfe4
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-of-grand-prix-shizuoka-2018-standard-296rzfe4
 title: 9th - 16th Decklists of Grand Prix Shizuoka 2018 (Standard)
 published: 2018-12-02
 event_code: null

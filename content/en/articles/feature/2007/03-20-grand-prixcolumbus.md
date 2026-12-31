@@ -2,7 +2,6 @@
 id: h8gbc4vb
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-20-grand-prixcolumbus
 title: Grand Prix–Columbus
 published: '2007-03-20'
 column_slug: feature

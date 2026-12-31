@@ -2,7 +2,6 @@
 id: 3ckjv31c
 kind: event
 lang: en
-path: /en/events/2016/competitive-modern-constructed-league-2016-10-08/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2016-10-08'
 column_slug: null

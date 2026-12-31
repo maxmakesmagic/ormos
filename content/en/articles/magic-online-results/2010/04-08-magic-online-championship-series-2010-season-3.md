@@ -2,7 +2,6 @@
 id: 82d18k0t
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-08-magic-online-championship-series-2010-season-3
 title: Magic Online Championship Series - 2010 Season 3
 published: '2010-04-08'
 column_slug: magic-online-results

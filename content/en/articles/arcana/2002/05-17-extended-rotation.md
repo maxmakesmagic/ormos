@@ -2,7 +2,6 @@
 id: 50the0mc
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-17-extended-rotation
 title: Extended Rotation
 published: '2002-05-17'
 column_slug: arcana

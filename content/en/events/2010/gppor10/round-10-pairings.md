@@ -2,7 +2,6 @@
 id: wv9fexnq
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-09-12'
 column_slug: null

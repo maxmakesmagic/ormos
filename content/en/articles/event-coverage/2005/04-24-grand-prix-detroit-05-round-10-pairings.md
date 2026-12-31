@@ -2,7 +2,6 @@
 id: vq1xvv4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-10-pairings
 title: Grand Prix Detroit 05 - Round 10 Pairings
 published: '2005-04-24'
 column_slug: event-coverage

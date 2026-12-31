@@ -2,7 +2,6 @@
 id: vpvrz623
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/08-29-draft-extravagance-part-2
 title: 'Draft Extravagance: Part 2'
 published: '2006-08-29'
 column_slug: limitedinformation

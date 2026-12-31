@@ -2,7 +2,6 @@
 id: v6veg7hn
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/01-24-rules-primer-madness
 title: 'Rules Primer: Madness'
 published: '2002-01-24'
 column_slug: rules-update

@@ -2,7 +2,6 @@
 id: xmef4y8n
 kind: event
 lang: en
-path: /en/events/2014/occ14/ironroot-chef-roundup
 title: IRONROOT CHEF ROUNDUP
 published: '2014-09-13'
 column_slug: null

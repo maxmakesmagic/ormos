@@ -2,7 +2,6 @@
 id: r116f6me
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/03-26-what-we-leave-behind
 title: What We Leave Behind
 published: '2013-03-26'
 column_slug: seriousfun

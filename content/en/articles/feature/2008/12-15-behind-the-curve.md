@@ -2,7 +2,6 @@
 id: gfa2yqp3
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-15-behind-the-curve
 title: Behind the Curve
 published: '2008-12-15'
 column_slug: feature

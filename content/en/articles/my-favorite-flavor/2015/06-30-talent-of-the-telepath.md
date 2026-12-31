@@ -2,7 +2,6 @@
 id: 4vnryzzt
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/06-30-talent-of-the-telepath
 title: Talent of the Telepath
 published: '2015-06-30'
 column_slug: my-favorite-flavor

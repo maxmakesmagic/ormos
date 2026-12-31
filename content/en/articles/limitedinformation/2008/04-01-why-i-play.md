@@ -2,7 +2,6 @@
 id: ybpdcnfq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/04-01-why-i-play
 title: Why I Play
 published: '2008-04-01'
 column_slug: limitedinformation

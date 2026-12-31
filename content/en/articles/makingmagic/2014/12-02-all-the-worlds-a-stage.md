@@ -2,7 +2,6 @@
 id: r5ew9wc1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/12-02-all-the-worlds-a-stage
 title: All The Worlds a Stage
 published: '2014-12-02'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: asdf8pgr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-19-grand-prix-singapore-05-day-1-blog-archive
 title: Grand Prix Singapore 05 - Day 1 Blog Archive
 published: '2005-03-19'
 column_slug: event-coverage

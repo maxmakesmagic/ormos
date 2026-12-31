@@ -2,7 +2,6 @@
 id: ym9s8apm
 kind: event
 lang: nob
-path: /nob/events/2002/mastershou02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

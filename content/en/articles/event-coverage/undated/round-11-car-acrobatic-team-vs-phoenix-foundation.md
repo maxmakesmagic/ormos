@@ -2,7 +2,6 @@
 id: c6npy196
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-car-acrobatic-team-vs-phoenix-foundation
 title: 'Round 11: Car Acrobatic Team vs. Phoenix Foundation'
 published: null
 column_slug: event-coverage

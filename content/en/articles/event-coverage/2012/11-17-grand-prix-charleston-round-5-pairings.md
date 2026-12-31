@@ -2,7 +2,6 @@
 id: bbjn8mxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-17-grand-prix-charleston-round-5-pairings
 title: Grand Prix Charleston Round 5 Pairings
 published: '2012-11-17'
 column_slug: event-coverage

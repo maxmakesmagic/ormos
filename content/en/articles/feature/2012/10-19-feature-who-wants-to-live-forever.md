@@ -2,7 +2,6 @@
 id: vxprna0j
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-who-wants-to-live-forever
 title: 'Feature: Who Wants to Live Forever?'
 published: '2012-10-19'
 column_slug: feature

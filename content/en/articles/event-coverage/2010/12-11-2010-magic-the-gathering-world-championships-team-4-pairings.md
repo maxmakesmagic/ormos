@@ -2,7 +2,6 @@
 id: 43ete1t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-team-4-pairings
 title: '2010 Magic: The Gathering World Championships Team 4 Pairings'
 published: '2010-12-11'
 column_slug: event-coverage

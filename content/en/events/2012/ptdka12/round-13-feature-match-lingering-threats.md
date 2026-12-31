@@ -2,7 +2,6 @@
 id: yrkng461
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-13-feature-match-lingering-threats
 title: 'Round 13 Feature Match: Lingering Threats'
 published: '2012-02-11'
 column_slug: null

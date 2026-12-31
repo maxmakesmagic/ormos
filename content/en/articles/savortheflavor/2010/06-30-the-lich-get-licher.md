@@ -2,7 +2,6 @@
 id: vm22cr23
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/06-30-the-lich-get-licher
 title: The Lich Get Licher
 published: '2010-06-30'
 column_slug: savortheflavor

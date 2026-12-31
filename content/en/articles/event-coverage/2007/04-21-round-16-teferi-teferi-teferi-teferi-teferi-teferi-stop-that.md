@@ -2,7 +2,6 @@
 id: 4ga41s3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-16-teferi-teferi-teferi-teferi-teferi-teferi-stop-that
 title: 'Round 16: Teferi, Teferi, Teferi, Teferi, Teferi, Teferi (Stop That!)'
 published: '2007-04-21'
 column_slug: event-coverage

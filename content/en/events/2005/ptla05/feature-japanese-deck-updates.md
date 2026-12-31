@@ -2,7 +2,6 @@
 id: e6q4e9mt
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-japanese-deck-updates
 title: 'Feature: Japanese Deck Updates'
 published: null
 column_slug: null

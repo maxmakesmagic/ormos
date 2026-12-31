@@ -2,7 +2,6 @@
 id: 4yw8jrx9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/08-08-round-12-results
 title: Round 12 Results
 published: '2010-08-08'
 column_slug: event-coverage

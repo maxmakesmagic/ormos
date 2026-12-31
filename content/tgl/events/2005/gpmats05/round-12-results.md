@@ -2,7 +2,6 @@
 id: z7z2t7ps
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

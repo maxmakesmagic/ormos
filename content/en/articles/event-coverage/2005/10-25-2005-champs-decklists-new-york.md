@@ -2,7 +2,6 @@
 id: tffb8pvb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-25-2005-champs-decklists-new-york
 title: '2005 Champs Decklists: New York'
 published: '2005-10-25'
 column_slug: event-coverage

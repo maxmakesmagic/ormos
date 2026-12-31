@@ -2,7 +2,6 @@
 id: athd7rdv
 kind: deck
 lang: en
-path: /en/decks/mol274456-athd7rdv
 title: Magic Online Premier Event Top 8 Decklists (mol274456)
 published: null
 event_code: null

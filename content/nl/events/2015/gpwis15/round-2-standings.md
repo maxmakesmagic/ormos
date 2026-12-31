@@ -2,7 +2,6 @@
 id: d10vsrvv
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-10-11'
 column_slug: null

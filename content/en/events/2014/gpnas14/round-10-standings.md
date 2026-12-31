@@ -2,7 +2,6 @@
 id: 780sd3y7
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-11-02'
 column_slug: null

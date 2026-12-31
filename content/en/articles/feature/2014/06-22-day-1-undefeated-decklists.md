@@ -2,7 +2,6 @@
 id: 59q8qgf4
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-22-day-1-undefeated-decklists
 title: Day 1 Undefeated Decklists
 published: '2014-06-22'
 column_slug: feature

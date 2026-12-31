@@ -2,7 +2,6 @@
 id: j95jfcnm
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-08-10'
 column_slug: null

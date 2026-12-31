@@ -2,7 +2,6 @@
 id: 18hkrdx9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/schunemann-storms-to-victory-in-ghent
 title: Schünemann Storms to Victory in Ghent!
 published: null
 column_slug: event-coverage

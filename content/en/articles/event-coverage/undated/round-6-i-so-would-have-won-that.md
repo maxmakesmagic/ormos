@@ -2,7 +2,6 @@
 id: e40ythhj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-i-so-would-have-won-that
 title: 'Round 6: “I So Would Have Won That”'
 published: null
 column_slug: event-coverage

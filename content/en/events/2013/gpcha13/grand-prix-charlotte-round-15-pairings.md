@@ -2,7 +2,6 @@
 id: 31hz01ks
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-round-15-pairings
 title: Grand Prix Charlotte Round 15 Pairings
 published: '2013-02-24'
 column_slug: null

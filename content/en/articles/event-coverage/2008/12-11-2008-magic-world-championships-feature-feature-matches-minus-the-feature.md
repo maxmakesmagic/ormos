@@ -2,7 +2,6 @@
 id: 3taz352n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-magic-world-championships-feature-feature-matches-minus-the-feature
 title: '2008 Magic World Championships Feature: Feature Matches, Minus the Feature'
 published: '2008-12-11'
 column_slug: event-coverage

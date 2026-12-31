@@ -2,7 +2,6 @@
 id: qgw3p0a2
 kind: article
 lang: en
-path: /en/articles/player-rewards/2019/01-22-player-rewards
 title: 'Magic Online Player Rewards: January 22, 2019'
 column_slug: player-rewards
 column: Player Rewards

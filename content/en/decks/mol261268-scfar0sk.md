@@ -2,7 +2,6 @@
 id: scfar0sk
 kind: deck
 lang: en
-path: /en/decks/mol261268-scfar0sk
 title: Magic Online Premier Event Top 8 Decklists (mol261268)
 published: null
 event_code: null

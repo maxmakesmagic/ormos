@@ -2,7 +2,6 @@
 id: j49fshhx
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-22-september-2011-update-bulletin-3
 title: September 2011 Update Bulletin
 published: '2011-09-22'
 column_slug: feature

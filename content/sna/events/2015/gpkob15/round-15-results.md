@@ -2,7 +2,6 @@
 id: pjw74nsc
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-11-23'
 column_slug: null

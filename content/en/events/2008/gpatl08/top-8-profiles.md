@@ -2,7 +2,6 @@
 id: amm8t0nk
 kind: event
 lang: en
-path: /en/events/2008/gpatl08/top-8-profiles
 title: Top 8 Profiles
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zvsvqsg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-01-which-came-first
 title: Which came first?
 published: '2002-04-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: xns0y2v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/christensen-breaks-through-in-gothenburg
 title: Christensen Breaks Through in Gothenburg
 published: null
 column_slug: event-coverage

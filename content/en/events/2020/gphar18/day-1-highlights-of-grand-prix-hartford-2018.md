@@ -2,7 +2,6 @@
 id: vnwqnks2
 kind: event
 lang: en
-path: /en/events/2020/gphar18/day-1-highlights-of-grand-prix-hartford-2018
 title: Day 1 Highlights of Grand Prix Hartford 2018
 published: '2018-04-14'
 column_slug: null

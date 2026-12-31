@@ -2,7 +2,6 @@
 id: fqpsk55r
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/what-card-has-moved-up-or-down-the-most-for-you-in-battle-for-zendikar-draft
 title: What card has moved up or down the most for you in Battle for Zendikar draft?
 published: '2015-10-17'
 column_slug: null

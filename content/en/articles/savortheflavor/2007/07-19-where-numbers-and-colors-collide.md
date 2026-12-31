@@ -2,7 +2,6 @@
 id: 94xqfvze
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/07-19-where-numbers-and-colors-collide
 title: Where Numbers and Colors Collide
 published: '2007-07-19'
 column_slug: savortheflavor

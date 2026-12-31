@@ -2,7 +2,6 @@
 id: v26gd9e8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-09-proto-storm
 title: Proto-Storm
 published: '2010-02-09'
 column_slug: daily-deck

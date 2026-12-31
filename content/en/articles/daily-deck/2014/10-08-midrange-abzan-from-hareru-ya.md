@@ -2,7 +2,6 @@
 id: x8zjcpwe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-08-midrange-abzan-from-hareru-ya
 title: Midrange Abzan from Hareru-ya
 published: '2014-10-08'
 column_slug: daily-deck

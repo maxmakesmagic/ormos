@@ -2,7 +2,6 @@
 id: yn3m1s12
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-dominaria
 title: Pro Tour Dominaria
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xn4m2tet
 kind: event
 lang: en
-path: /en/events/2014/sealed-ktk-block-mocs-2014-12-21/sealed-ktk-block-mocs
 title: Sealed KTK Block MOCS
 published: '2014-12-21'
 column_slug: null

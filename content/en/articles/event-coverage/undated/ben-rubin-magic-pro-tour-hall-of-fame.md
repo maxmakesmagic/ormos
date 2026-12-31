@@ -2,7 +2,6 @@
 id: mc6c8zen
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ben-rubin-magic-pro-tour-hall-of-fame
 title: 'Ben Rubin : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

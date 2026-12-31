@@ -2,7 +2,6 @@
 id: 3h0d5e0f
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: null
 column_slug: null

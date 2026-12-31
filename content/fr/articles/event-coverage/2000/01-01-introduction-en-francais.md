@@ -2,7 +2,6 @@
 id: n52fec8y
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-introduction-en-francais
 title: Introduction en Francais
 published: '2000-01-01'
 column_slug: event-coverage

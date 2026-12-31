@@ -2,7 +2,6 @@
 id: qs1zz9fd
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-11-13/legacy-league
 title: Legacy League
 published: '2021-11-13'
 column_slug: null

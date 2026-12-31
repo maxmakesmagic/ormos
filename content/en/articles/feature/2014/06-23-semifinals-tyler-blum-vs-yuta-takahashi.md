@@ -2,7 +2,6 @@
 id: 4e9cqszy
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-semifinals-tyler-blum-vs-yuta-takahashi
 title: 'Semifinals: Tyler Blum vs. Yuta Takahashi'
 published: '2014-06-23'
 column_slug: feature

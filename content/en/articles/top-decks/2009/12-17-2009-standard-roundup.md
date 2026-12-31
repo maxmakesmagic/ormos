@@ -2,7 +2,6 @@
 id: ezb2n81x
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/12-17-2009-standard-roundup
 title: 2009 Standard Roundup
 published: '2009-12-17'
 column_slug: top-decks

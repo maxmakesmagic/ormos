@@ -2,7 +2,6 @@
 id: jkpndkk6
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-8-35-drafting-with-joel-calafell
 title: Sábado, 8:35 - Drafting With Joel Calafell
 published: '2011-08-13'
 column_slug: event-coverage

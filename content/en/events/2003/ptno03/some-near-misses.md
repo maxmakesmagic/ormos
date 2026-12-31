@@ -2,7 +2,6 @@
 id: zj4g0cs9
 kind: event
 lang: en
-path: /en/events/2003/ptno03/some-near-misses
 title: Some Near Misses
 published: null
 column_slug: null

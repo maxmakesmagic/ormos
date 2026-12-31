@@ -2,7 +2,6 @@
 id: 9dx80mkb
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-12-sketches-magma-sliver
 title: 'Sketches: Magma Sliver'
 published: '2003-03-12'
 column_slug: arcana

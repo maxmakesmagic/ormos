@@ -2,7 +2,6 @@
 id: ndy2ap7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bolding-thunders-to-victory-in-charleston
 title: Bolding Thunders to Victory in Charleston
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b56r6c83
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-booster-draft-undefeated-decks
 title: U.S. Nationals Booster Draft – Undefeated Decks
 published: '2011-08-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 72xwax7y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/04-04-magic-online-championship-finalists-roundtable
 title: Magic Online Championship Finalists Roundtable
 published: '2014-04-04'
 column_slug: theweekthatwas

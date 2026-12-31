@@ -2,7 +2,6 @@
 id: tt94vaks
 kind: event
 lang: en
-path: /en/events/2016/modern-mocs-2016-08-14/modern-mocs
 title: Modern MOCS
 published: '2016-08-14'
 column_slug: null

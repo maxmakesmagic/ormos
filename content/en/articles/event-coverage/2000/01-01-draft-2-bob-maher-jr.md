@@ -2,7 +2,6 @@
 id: b08t8dc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-bob-maher-jr
 title: 'Draft 2: Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

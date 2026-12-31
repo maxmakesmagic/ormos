@@ -2,7 +2,6 @@
 id: 80wtk9jv
 kind: article
 lang: es
-path: /es/articles/academy/2007/03-03-seven-steps-to-a-better-mana-base
 title: Siete pasos para mejorar la base de maná
 published: '2007-03-03'
 column_slug: academy

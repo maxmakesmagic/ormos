@@ -2,7 +2,6 @@
 id: 3ysw130a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-7-name-brand
 title: 'Round 7: Name Brand'
 published: '2008-05-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nad51mb0
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-28-release-dates-for-innistrad-double-feature-and-commander-collection-black
 title: 'Release Dates for Innistrad: Double Feature and Commander Collection: Black'
 published: '2021-09-28'
 column_slug: feature

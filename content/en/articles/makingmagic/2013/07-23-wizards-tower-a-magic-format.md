@@ -2,7 +2,6 @@
 id: xbrwkse8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-23-wizards-tower-a-magic-format
 title: 'Wizard''s Tower: A Magic Format'
 published: '2013-07-23'
 column_slug: makingmagic

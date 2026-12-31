@@ -2,7 +2,6 @@
 id: baptrwnv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-23-werewolves
 title: Werewolves!
 published: '2012-03-23'
 column_slug: daily-deck

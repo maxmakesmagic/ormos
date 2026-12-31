@@ -2,7 +2,6 @@
 id: 0ma2ygsa
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 63q55qm5
 kind: article
 lang: en
-path: /en/articles/feature/1999/08-25-sleight-of-hand-sleight-of-mind
 title: Sleight of hand, Sleight of Mind
 published: '1999-08-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: twt2fwf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-photo-gallery
 title: Photo Gallery
 published: '2008-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2t1eybn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-6-dan-paskins-vs-christoph-holzl
 title: 'Feature Match Round 6: Dan Paskins vs. Christoph Hölzl'
 published: '2003-08-23'
 column_slug: event-coverage

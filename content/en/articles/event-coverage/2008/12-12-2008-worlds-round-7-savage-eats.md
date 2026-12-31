@@ -2,7 +2,6 @@
 id: j67gs6r2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-7-savage-eats
 title: '2008 Worlds Round 7: Savage Eats'
 published: '2008-12-12'
 column_slug: event-coverage

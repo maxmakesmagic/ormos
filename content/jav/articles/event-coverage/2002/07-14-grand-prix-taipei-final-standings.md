@@ -2,7 +2,6 @@
 id: 7fjtz49d
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-14-grand-prix-taipei-final-standings
 title: Grand Prix Taipei Final Standings
 published: '2002-07-14'
 column_slug: event-coverage

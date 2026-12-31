@@ -2,7 +2,6 @@
 id: 662fsjv8
 kind: event
 lang: en
-path: /en/events/2015/sealed-c00-block-mocs-2015-09-06/sealed-c00-block-mocs
 title: Sealed C00 Block MOCS
 published: '2015-09-06'
 column_slug: null

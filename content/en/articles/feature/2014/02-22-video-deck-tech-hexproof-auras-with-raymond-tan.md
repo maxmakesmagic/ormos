@@ -2,7 +2,6 @@
 id: j3b6zbas
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-video-deck-tech-hexproof-auras-with-raymond-tan
 title: 'VIDEO DECK TECH: HEXPROOF AURAS WITH RAYMOND TAN'
 published: '2014-02-22'
 column_slug: feature

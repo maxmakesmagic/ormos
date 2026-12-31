@@ -2,7 +2,6 @@
 id: sb1970gz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-15-standard-daily-86777310
 title: 'Standard Daily #86777310'
 published: '2010-01-15'
 column_slug: magic-online-results

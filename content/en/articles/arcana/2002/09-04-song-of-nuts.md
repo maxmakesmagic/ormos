@@ -2,7 +2,6 @@
 id: 9xyefapz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-04-song-of-nuts
 title: Song of Nuts
 published: '2002-09-04'
 column_slug: arcana

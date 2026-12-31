@@ -2,7 +2,6 @@
 id: 21p42ffv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-results
 title: Semifinal Results
 published: '2015-09-02'
 column_slug: event-coverage

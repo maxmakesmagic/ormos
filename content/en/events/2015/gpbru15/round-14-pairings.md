@@ -2,7 +2,6 @@
 id: d7tp78mc
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bpe2bdwt
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-31-wallpaper-of-the-week-archon-of-the-triumvirate
 title: 'Wallpaper of the Week: Archon of the Triumvirate'
 published: '2012-10-31'
 column_slug: wallpapers

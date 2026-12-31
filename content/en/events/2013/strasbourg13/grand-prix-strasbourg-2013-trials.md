@@ -2,7 +2,6 @@
 id: 0gyqn2nm
 kind: event
 lang: en
-path: /en/events/2013/strasbourg13/grand-prix-strasbourg-2013-trials
 title: Grand Prix Strasbourg 2013 Trials
 published: null
 column_slug: null

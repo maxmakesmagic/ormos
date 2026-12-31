@@ -2,7 +2,6 @@
 id: wamancf3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/09-26-political-beat
 title: Political Beat
 published: '2006-09-26'
 column_slug: seriousfun

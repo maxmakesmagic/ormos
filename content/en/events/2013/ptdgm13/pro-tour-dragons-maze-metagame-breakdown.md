@@ -2,7 +2,6 @@
 id: thv5a9a9
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/pro-tour-dragons-maze-metagame-breakdown
 title: Pro Tour Dragon's Maze Metagame Breakdown
 published: '2013-05-17'
 column_slug: null

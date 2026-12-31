@@ -2,7 +2,6 @@
 id: hav3qhrj
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-11-standings-4
 title: Round 11 Standings
 published: null
 column_slug: null

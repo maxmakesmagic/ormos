@@ -2,7 +2,6 @@
 id: gvk9n6bq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-top-8-profile-nicolas-olivieri
 title: 'Top 8 Profile: Nicolas Olivieri'
 published: '2002-03-17'
 column_slug: event-coverage

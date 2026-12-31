@@ -2,7 +2,6 @@
 id: 8v0khcvd
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/grand-prix-event-types-events
 title: GRAND PRIX - EVENT TYPES - EVENTS
 published: null
 column_slug: uncategorised

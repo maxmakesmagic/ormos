@@ -2,7 +2,6 @@
 id: ystkn3m8
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-10-10'
 column_slug: null

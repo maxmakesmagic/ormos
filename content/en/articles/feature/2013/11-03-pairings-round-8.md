@@ -2,7 +2,6 @@
 id: 3qnt1fks
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-pairings-round-8
 title: Pairings Round 8
 published: '2013-11-03'
 column_slug: feature

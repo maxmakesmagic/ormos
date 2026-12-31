@@ -2,7 +2,6 @@
 id: r37542zb
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-10-the-infraction-procedure-guide-and-unsporting-conduct
 title: The Infraction Procedure Guide and Unsporting Conduct
 published: '2009-09-10'
 column_slug: feature

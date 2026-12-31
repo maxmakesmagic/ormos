@@ -2,7 +2,6 @@
 id: cap33589
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lims-fish-the-reel-deal-in-philly
 title: Lim's Fish the Reel Deal in Philly!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 59vfwgmm
 kind: event
 lang: nl
-path: /nl/events/2009/gpla09/grand-prix-los-angeles-round-8-results
 title: 'Grand-Prix Los Angeles: Round 8 Results'
 published: '2008-10-18'
 column_slug: null

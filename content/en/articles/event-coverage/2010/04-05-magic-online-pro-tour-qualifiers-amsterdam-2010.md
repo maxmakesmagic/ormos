@@ -2,7 +2,6 @@
 id: f4ez21aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-05-magic-online-pro-tour-qualifiers-amsterdam-2010
 title: 'Magic Online Pro Tour Qualifiers: Amsterdam 2010'
 published: '2010-04-05'
 column_slug: event-coverage

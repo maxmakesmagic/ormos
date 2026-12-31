@@ -2,7 +2,6 @@
 id: 9mqy5gfe
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/11-23-unstable
 title: Unstable
 published: '2017-11-23'
 column_slug: card-image-gallery

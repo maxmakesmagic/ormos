@@ -2,7 +2,6 @@
 id: a41dax4q
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

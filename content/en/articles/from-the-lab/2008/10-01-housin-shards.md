@@ -2,7 +2,6 @@
 id: 0ak2masn
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/10-01-housin-shards
 title: Housin' Shards
 published: '2008-10-01'
 column_slug: from-the-lab

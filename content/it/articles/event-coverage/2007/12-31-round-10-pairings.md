@@ -2,7 +2,6 @@
 id: snkhk4z6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/12-31-round-10-pairings
 title: Round 10 Pairings
 published: '2007-12-31'
 column_slug: event-coverage

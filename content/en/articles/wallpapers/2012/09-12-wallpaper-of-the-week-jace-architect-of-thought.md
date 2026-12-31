@@ -2,7 +2,6 @@
 id: 8j4xahgy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/09-12-wallpaper-of-the-week-jace-architect-of-thought
 title: 'Wallpaper of the Week: Jace, Architect of Thought'
 published: '2012-09-12'
 column_slug: wallpapers

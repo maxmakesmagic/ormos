@@ -2,7 +2,6 @@
 id: 6zfrg2tx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/08-06-twitstorm
 title: Twitstorm
 published: '2010-08-06'
 column_slug: latestdevelopments

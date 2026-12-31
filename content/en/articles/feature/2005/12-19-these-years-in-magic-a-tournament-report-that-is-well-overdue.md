@@ -2,7 +2,6 @@
 id: py6n45bx
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-19-these-years-in-magic-a-tournament-report-that-is-well-overdue
 title: 'These Years In Magic: A Tournament Report That Is Well Overdue'
 published: '2005-12-19'
 column_slug: feature

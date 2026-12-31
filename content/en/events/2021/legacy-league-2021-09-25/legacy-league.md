@@ -2,7 +2,6 @@
 id: 9syky2wy
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-09-25/legacy-league
 title: Legacy League
 published: '2021-09-25'
 column_slug: null

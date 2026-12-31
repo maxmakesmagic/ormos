@@ -2,7 +2,6 @@
 id: bywqfc9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-zvi-mowshowitz-vs-alex-shvartsman
 title: 'Round 12 Feature Match: Zvi Mowshowitz vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: atgr1z21
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-2-standings
 title: Round 2 Standings
 published: '2002-10-12'
 column_slug: event-coverage

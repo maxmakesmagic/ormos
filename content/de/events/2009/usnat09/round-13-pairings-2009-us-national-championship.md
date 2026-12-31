@@ -2,7 +2,6 @@
 id: 64ac5409
 kind: event
 lang: de
-path: /de/events/2009/usnat09/round-13-pairings-2009-us-national-championship
 title: 'Round 13 Pairings: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

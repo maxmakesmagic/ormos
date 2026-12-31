@@ -2,7 +2,6 @@
 id: m6ycr3rj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-04-magnigoth-treefolk
 title: Magnigoth Treefolk
 published: '2006-10-04'
 column_slug: arcana

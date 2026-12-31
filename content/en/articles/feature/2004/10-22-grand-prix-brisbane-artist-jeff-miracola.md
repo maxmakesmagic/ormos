@@ -2,7 +2,6 @@
 id: rf6jggkj
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-22-grand-prix-brisbane-artist-jeff-miracola
 title: Grand Prix Brisbane Artist - Jeff Miracola
 published: '2004-10-22'
 column_slug: feature

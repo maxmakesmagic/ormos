@@ -2,7 +2,6 @@
 id: 4dhghvje
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-10-10'
 column_slug: null

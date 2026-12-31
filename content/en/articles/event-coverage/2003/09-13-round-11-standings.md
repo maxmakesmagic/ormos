@@ -2,7 +2,6 @@
 id: fnf4swmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-standings
 title: Round 11 Standings
 published: '2003-09-13'
 column_slug: event-coverage

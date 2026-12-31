@@ -2,7 +2,6 @@
 id: 4h26xr54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-1-pairings
 title: Grand Prix Houston Round 1 Pairings
 published: '2013-06-15'
 column_slug: event-coverage

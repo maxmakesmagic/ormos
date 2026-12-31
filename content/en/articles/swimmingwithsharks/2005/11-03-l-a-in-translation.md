@@ -2,7 +2,6 @@
 id: n09f8na2
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/11-03-l-a-in-translation
 title: L.A. in Translation
 published: '2005-11-03'
 column_slug: swimmingwithsharks

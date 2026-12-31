@@ -2,7 +2,6 @@
 id: nvng5d2v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/08-05-ninth-times-a-charm-part-1
 title: 'Ninth Time''s a Charm: Part 1'
 published: '2005-08-05'
 column_slug: latestdevelopments

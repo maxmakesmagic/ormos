@@ -2,7 +2,6 @@
 id: gvnkyd5e
 kind: event
 lang: en
-path: /en/events/2007/worlds07/semifinals-head-in-the-clouds
 title: 'Semifinals: Head in the Clouds'
 published: null
 column_slug: null

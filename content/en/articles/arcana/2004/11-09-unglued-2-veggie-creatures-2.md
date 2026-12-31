@@ -2,7 +2,6 @@
 id: sk31ktrk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-09-unglued-2-veggie-creatures-2
 title: Unglued 2 Veggie Creatures
 published: '2004-11-09'
 column_slug: arcana

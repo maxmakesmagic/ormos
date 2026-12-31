@@ -2,7 +2,6 @@
 id: se6ysfbq
 kind: event
 lang: nob
-path: /nob/events/2006/gpchar06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

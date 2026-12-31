@@ -2,7 +2,6 @@
 id: 2hpc80a8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/12-12-the-point-of-it-all
 title: The Point of It All
 published: '2006-12-12'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: yx0aq12b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tiago-triumphant
 title: Tiago Triumphant
 published: null
 column_slug: event-coverage

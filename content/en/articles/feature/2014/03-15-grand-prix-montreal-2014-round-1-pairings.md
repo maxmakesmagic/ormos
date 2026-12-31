@@ -2,7 +2,6 @@
 id: k2jxfgtb
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-grand-prix-montreal-2014-round-1-pairings
 title: GRAND PRIX MONTREAL 2014 ROUND 1 PAIRINGS
 published: '2014-03-15'
 column_slug: feature

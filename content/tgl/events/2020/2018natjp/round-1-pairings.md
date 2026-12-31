@@ -2,7 +2,6 @@
 id: 8aeg75h0
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-1-pairings
 title: Round 1 Pairings
 published: '2018-09-07'
 column_slug: null

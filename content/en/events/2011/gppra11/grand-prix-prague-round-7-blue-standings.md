@@ -2,7 +2,6 @@
 id: a3fag543
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-7-blue-standings
 title: Grand Prix Prague Round 7 Blue Standings
 published: '2011-05-21'
 column_slug: null

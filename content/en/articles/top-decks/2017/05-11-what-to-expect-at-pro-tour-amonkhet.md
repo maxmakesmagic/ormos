@@ -2,7 +2,6 @@
 id: 9qrn8pa1
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/05-11-what-to-expect-at-pro-tour-amonkhet
 title: What to Expect at Pro Tour Amonkhet
 published: '2017-05-11'
 column_slug: top-decks

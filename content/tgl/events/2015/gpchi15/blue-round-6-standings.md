@@ -2,7 +2,6 @@
 id: qt7sr3qh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-6-standings
 title: BLUE ROUND 6 STANDINGS
 published: '2015-05-30'
 column_slug: null

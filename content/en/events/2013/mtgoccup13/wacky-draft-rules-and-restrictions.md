@@ -2,7 +2,6 @@
 id: mwpzh2h2
 kind: event
 lang: en
-path: /en/events/2013/mtgoccup13/wacky-draft-rules-and-restrictions
 title: Wacky Draft Rules and Restrictions
 published: '2012-08-30'
 column_slug: null

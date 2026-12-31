@@ -2,7 +2,6 @@
 id: xck45ryb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-6-results
 title: Round 6 Results
 published: '2015-12-18'
 column_slug: event-coverage

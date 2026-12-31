@@ -2,7 +2,6 @@
 id: j9th33rq
 kind: event
 lang: en
-path: /en/events/2014/2014wc/first-timers-at-the-world-championship
 title: FIRST TIMERS AT THE WORLD CHAMPIONSHIP
 published: '2014-12-03'
 column_slug: null

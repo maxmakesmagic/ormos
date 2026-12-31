@@ -2,7 +2,6 @@
 id: vc3gx15g
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-1-standings-3
 title: Round 1 Standings
 published: null
 column_slug: null

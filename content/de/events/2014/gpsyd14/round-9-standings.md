@@ -2,7 +2,6 @@
 id: kj07js90
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-08-23'
 column_slug: null

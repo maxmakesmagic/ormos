@@ -2,7 +2,6 @@
 id: 3a541eh3
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-28-the-product-information
 title: The Product Information
 published: '2013-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e1ppfyge
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-03-2006-world-championships-prize-payout
 title: 2006 World Championships Prize Payout
 published: '2006-10-03'
 column_slug: feature

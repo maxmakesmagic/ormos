@@ -2,7 +2,6 @@
 id: 5t0aeztp
 kind: event
 lang: en
-path: /en/events/2003/gpno03/2003-grand-prix-new-orleans-archetype-breakdown
 title: 2003 Grand Prix New Orleans Archetype Breakdown
 published: null
 column_slug: null

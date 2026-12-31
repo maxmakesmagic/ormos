@@ -2,7 +2,6 @@
 id: sp0gv2v4
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/adjustment-to-sunday-viewing-schedule
 title: ADJUSTMENT TO SUNDAY VIEWING SCHEDULE
 published: '2014-12-06'
 column_slug: null

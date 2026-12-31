@@ -2,7 +2,6 @@
 id: 4675k8d4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-10-lorwyn-release-tv-spots-3-of-3
 title: 'Lorwyn Release TV Spots #3 of 3'
 published: '2007-10-10'
 column_slug: arcana

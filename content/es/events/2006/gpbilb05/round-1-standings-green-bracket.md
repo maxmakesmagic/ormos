@@ -2,7 +2,6 @@
 id: 3jh47awg
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-1-standings-green-bracket
 title: Round 1 Standings (Green Bracket)
 published: null
 column_slug: null

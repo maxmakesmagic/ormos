@@ -2,7 +2,6 @@
 id: fs8m8536
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-3-results
 title: Round 3 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8bhqrksa
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-10-04'
 column_slug: null

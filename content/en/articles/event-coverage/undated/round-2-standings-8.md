@@ -2,7 +2,6 @@
 id: wnqyvvd6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-standings-8
 title: Round 2 Standings
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3c480233
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/30-nationals-inside-out
 title: Nationals Inside Out
 published: '1998'
 column_slug: duelist-features

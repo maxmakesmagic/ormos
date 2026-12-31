@@ -2,7 +2,6 @@
 id: qtxd1zv7
 kind: article
 lang: en
-path: /en/articles/pressreleases/2003/05-16-goodbye-to-the-lizards
 title: Goodbye To The Lizards
 published: '2003-05-16'
 column_slug: pressreleases

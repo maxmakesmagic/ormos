@@ -2,7 +2,6 @@
 id: ang2cnvx
 kind: event
 lang: en
-path: /en/events/2015/pauper-daily-2015-08-21/pauper-daily
 title: Pauper Daily
 published: '2015-08-21'
 column_slug: null

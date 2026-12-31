@@ -2,7 +2,6 @@
 id: 5m9kspcq
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-12-11'
 column_slug: null

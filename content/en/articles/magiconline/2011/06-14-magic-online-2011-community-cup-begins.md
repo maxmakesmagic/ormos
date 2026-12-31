@@ -2,7 +2,6 @@
 id: fcyaws1k
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/06-14-magic-online-2011-community-cup-begins
 title: Magic Online 2011 Community Cup Begins!
 published: '2011-06-14'
 column_slug: magiconline

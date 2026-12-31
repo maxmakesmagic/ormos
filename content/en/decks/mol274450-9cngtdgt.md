@@ -2,7 +2,6 @@
 id: 9cngtdgt
 kind: deck
 lang: en
-path: /en/decks/mol274450-9cngtdgt
 title: Magic Online Premier Event Top 8 Decklists (mol274450)
 published: null
 event_code: null

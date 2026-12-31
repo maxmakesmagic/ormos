@@ -2,7 +2,6 @@
 id: 7w7rh3sg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-deck-construction-bergerons
 title: 'Deck Construction: Bergerons'
 published: '2002-06-29'
 column_slug: event-coverage

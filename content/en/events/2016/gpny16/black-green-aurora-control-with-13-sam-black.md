@@ -2,7 +2,6 @@
 id: z9kej7je
 kind: event
 lang: en
-path: /en/events/2016/gpny16/black-green-aurora-control-with-13-sam-black
 title: Black-Green Aurora Control with (13) Sam Black
 published: '2016-05-07'
 column_slug: null

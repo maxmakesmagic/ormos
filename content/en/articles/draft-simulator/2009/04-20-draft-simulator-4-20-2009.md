@@ -2,7 +2,6 @@
 id: d2zz296c
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/04-20-draft-simulator-4-20-2009
 title: 'Draft Simulator: 4/20/2009'
 published: '2009-04-20'
 column_slug: draft-simulator

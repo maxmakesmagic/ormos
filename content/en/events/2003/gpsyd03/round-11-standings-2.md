@@ -2,7 +2,6 @@
 id: 3ds2bdgk
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

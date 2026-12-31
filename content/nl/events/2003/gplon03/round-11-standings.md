@@ -2,7 +2,6 @@
 id: gcv0yh9z
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

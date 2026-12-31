@@ -2,7 +2,6 @@
 id: 38pw89wn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-1-french-persecution
 title: 'Round 1: French Persecution'
 published: '2006-11-29'
 column_slug: event-coverage

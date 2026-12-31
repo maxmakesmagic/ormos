@@ -2,7 +2,6 @@
 id: 0kwn6c70
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-11-results
 title: Grand Prix Lisbon 05 - Round 11 Results
 published: null
 column_slug: null

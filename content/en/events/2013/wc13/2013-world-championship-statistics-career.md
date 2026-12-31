@@ -2,7 +2,6 @@
 id: msk69np7
 kind: event
 lang: en
-path: /en/events/2013/wc13/2013-world-championship-statistics-career
 title: '2013 World Championship Statistics: Career'
 published: null
 column_slug: null

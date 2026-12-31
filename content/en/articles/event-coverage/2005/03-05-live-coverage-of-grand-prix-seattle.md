@@ -2,7 +2,6 @@
 id: 6xffcwy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-05-live-coverage-of-grand-prix-seattle
 title: Live Coverage of Grand Prix Seattle!
 published: '2005-03-05'
 column_slug: event-coverage

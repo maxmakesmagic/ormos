@@ -2,7 +2,6 @@
 id: 67k0r787
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-04-where-to-find-amonkhet-remastered-previews
 title: Where to Find Amonkhet Remastered Previews
 published: '2020-08-04'
 column_slug: feature

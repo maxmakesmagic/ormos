@@ -2,7 +2,6 @@
 id: sb93nvwq
 kind: event
 lang: en
-path: /en/events/2011/gbnat11/2011-great-britain-national-championship-round-1-results
 title: 2011 Great Britain National Championship - Round 1 Results
 published: '2011-08-19'
 column_slug: null

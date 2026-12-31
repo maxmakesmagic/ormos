@@ -2,7 +2,6 @@
 id: mzy6aryg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-draft-andrew-mitchell
 title: 'Top 8 Draft: Andrew Mitchell'
 published: null
 column_slug: event-coverage

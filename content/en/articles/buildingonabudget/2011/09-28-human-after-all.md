@@ -2,7 +2,6 @@
 id: 1qw6t41v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/09-28-human-after-all
 title: Human After All
 published: '2011-09-28'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: rjp7x6qx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/06-10-zedruu-the-greathearted
 title: Zedruu the Greathearted
 published: '2011-06-10'
 column_slug: latestdevelopments

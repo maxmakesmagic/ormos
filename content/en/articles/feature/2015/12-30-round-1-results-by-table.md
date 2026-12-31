@@ -2,7 +2,6 @@
 id: wayckj57
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-1-results-by-table
 title: Round 1 Results (by Table)
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6hk7kj0c
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-09-commander-2013-edition-packaging
 title: Commander (2013 Edition) Packaging
 published: '2013-10-09'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: zpeatsa6
 kind: event
 lang: en
-path: /en/events/2010/madrid10/grand-prixmadrid-event-information
 title: Grand Prix–Madrid Event Information
 published: '2010-01-05'
 column_slug: null

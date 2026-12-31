@@ -2,7 +2,6 @@
 id: g19mmbds
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: null

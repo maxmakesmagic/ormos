@@ -2,7 +2,6 @@
 id: 0kar2725
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-5-standings-green-bracket
 title: Round 5 Standings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

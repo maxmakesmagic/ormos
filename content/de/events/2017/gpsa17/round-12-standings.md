@@ -2,7 +2,6 @@
 id: qhh98zr0
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-04-02'
 column_slug: null

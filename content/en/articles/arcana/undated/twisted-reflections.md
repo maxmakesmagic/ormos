@@ -2,7 +2,6 @@
 id: 4pb814gf
 kind: article
 lang: en
-path: /en/articles/arcana/undated/twisted-reflections
 title: Twisted Reflections
 published: null
 column_slug: arcana

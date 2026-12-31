@@ -2,7 +2,6 @@
 id: kfjgmgvm
 kind: article
 lang: en
-path: /en/articles/event-coverage/2012/12-07-kfjgmgvm
 title: ラストチャンストライアル優勝者デッキリスト（スタンダード）
 published: '2012-12-07'
 column_slug: event-coverage

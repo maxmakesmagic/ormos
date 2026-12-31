@@ -2,7 +2,6 @@
 id: hpc9jfpz
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/finals-mattias-jorstedt-vs-masashi-ooiso
 title: 'Finals: Mattias Jorstedt vs. Masashi Ooiso'
 published: null
 column_slug: null

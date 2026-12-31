@@ -2,7 +2,6 @@
 id: hhvxsbtp
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-5-results
 title: Round 5 Results
 published: '2018-05-24'
 column_slug: null

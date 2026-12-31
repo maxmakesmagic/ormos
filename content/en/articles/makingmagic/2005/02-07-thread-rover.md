@@ -2,7 +2,6 @@
 id: ngenyzv6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/02-07-thread-rover
 title: Thread Rover
 published: '2005-02-07'
 column_slug: makingmagic

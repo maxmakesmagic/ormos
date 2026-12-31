@@ -2,7 +2,6 @@
 id: ayvsech0
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/quick-questions-1-what-common-do-you-most-hope-to-open-in-fate-reforged-limited
 title: 'QUICK QUESTIONS #1 - "What common do you most hope to open in Fate Reforged
   Limited?"'
 published: '2015-01-31'

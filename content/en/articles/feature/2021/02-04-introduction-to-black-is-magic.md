@@ -2,7 +2,6 @@
 id: z6ckavv5
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-04-introduction-to-black-is-magic
 title: Introduction to Black Is Magic
 published: '2021-02-04'
 column_slug: feature

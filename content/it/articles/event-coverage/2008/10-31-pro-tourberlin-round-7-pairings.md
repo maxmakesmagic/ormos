@@ -2,7 +2,6 @@
 id: wc81smzy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-7-pairings
 title: Pro Tour–Berlin Round 7 Pairings
 published: '2008-10-31'
 column_slug: event-coverage

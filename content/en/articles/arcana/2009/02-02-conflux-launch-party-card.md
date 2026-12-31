@@ -2,7 +2,6 @@
 id: 53gq57n3
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-02-conflux-launch-party-card
 title: Conflux Launch Party Card
 published: '2009-02-02'
 column_slug: arcana

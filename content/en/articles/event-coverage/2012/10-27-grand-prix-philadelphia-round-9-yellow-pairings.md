@@ -2,7 +2,6 @@
 id: kqpzvxqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-pairings
 title: Grand Prix Philadelphia Round 9 Yellow Pairings
 published: '2012-10-27'
 column_slug: event-coverage

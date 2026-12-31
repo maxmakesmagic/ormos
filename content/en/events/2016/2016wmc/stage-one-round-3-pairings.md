@@ -2,7 +2,6 @@
 id: xxtp8za0
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-one-round-3-pairings
 title: STAGE ONE ROUND 3 PAIRINGS
 published: '2016-11-19'
 column_slug: null

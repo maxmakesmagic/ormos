@@ -2,7 +2,6 @@
 id: mf0g9fm2
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-3-blue-results
 title: Round 3 Blue Results
 published: '2010-08-28'
 column_slug: null

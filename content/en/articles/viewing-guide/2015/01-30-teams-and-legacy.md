@@ -2,7 +2,6 @@
 id: 4xnjtg4x
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/01-30-teams-and-legacy
 title: Teams and Legacy
 published: '2015-01-30'
 column_slug: viewing-guide

@@ -2,7 +2,6 @@
 id: zjdw6e10
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/04-25-navigating-the-maze
 title: Navigating the Maze
 published: '2013-04-25'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 7dsz988h
 kind: event
 lang: nl
-path: /nl/events/2003/natus03/2003-us-national-championship-final-standings
 title: 2003 US National Championship Final Standings
 published: null
 column_slug: null

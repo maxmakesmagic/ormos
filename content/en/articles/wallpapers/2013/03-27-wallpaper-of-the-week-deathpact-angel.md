@@ -2,7 +2,6 @@
 id: 9z1ykzxv
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/03-27-wallpaper-of-the-week-deathpact-angel
 title: 'Wallpaper of the Week: Deathpact Angel'
 published: '2013-03-27'
 column_slug: wallpapers

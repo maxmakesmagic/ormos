@@ -2,7 +2,6 @@
 id: 4zhpbpka
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/grand-prix-lyons-undefeated-sealed-pools
 title: Grand Prix Lyon's Undefeated Sealed Pools
 published: '2015-10-31'
 column_slug: null

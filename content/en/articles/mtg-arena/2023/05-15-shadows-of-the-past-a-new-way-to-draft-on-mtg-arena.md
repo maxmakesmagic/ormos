@@ -2,7 +2,6 @@
 id: rdky83z3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-15-shadows-of-the-past-a-new-way-to-draft-on-mtg-arena
 title: 'Shadows of the Past: A New Way to Draft on MTG Arena'
 published: '2023-05-15'
 column_slug: mtg-arena

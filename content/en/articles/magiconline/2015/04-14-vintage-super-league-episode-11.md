@@ -2,7 +2,6 @@
 id: d3jjm36z
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-14-vintage-super-league-episode-11
 title: Vintage Super League Episode 11
 published: '2015-04-14'
 column_slug: magiconline

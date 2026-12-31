@@ -2,7 +2,6 @@
 id: d9xfvx63
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/03-03-more-rptq-decklists-plus-melbourne-bologna-and-detroit
 title: More RPTQ Decklists, Plus Melbourne, Bologna, and Detroit
 published: '2016-03-03'
 column_slug: organized-play

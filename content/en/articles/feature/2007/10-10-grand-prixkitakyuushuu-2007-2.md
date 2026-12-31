@@ -2,7 +2,6 @@
 id: kp84zaae
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-10-grand-prixkitakyuushuu-2007-2
 title: GRAND PRIX–KITAKYUUSHUU 2007
 published: '2007-10-10'
 column_slug: feature

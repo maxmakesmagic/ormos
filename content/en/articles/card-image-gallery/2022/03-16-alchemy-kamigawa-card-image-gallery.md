@@ -2,7 +2,6 @@
 id: fc9hf3qz
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/03-16-alchemy-kamigawa-card-image-gallery
 title: 'Alchemy: Kamigawa Card Image Gallery'
 published: '2022-03-16'
 column_slug: card-image-gallery

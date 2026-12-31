@@ -2,7 +2,6 @@
 id: mx1e41ap
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/suspended-dci-memberships
 title: Suspended DCI Memberships
 published: null
 column_slug: event-coverage

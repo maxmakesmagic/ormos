@@ -2,7 +2,6 @@
 id: 9qy9dcpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/saitou-seizes-strasbourg-2
 title: Saitou Seizes Strasbourg!
 published: null
 column_slug: event-coverage

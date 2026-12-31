@@ -2,7 +2,6 @@
 id: mb26kcxm
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-green-white-aggro
 title: 'Video Deck Tech: Green-white Aggro'
 published: '2009-11-19'
 column_slug: null

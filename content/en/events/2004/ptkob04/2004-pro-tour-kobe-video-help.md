@@ -2,7 +2,6 @@
 id: vrze5vy7
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/2004-pro-tour-kobe-video-help
 title: 2004 Pro Tour Kobe Video Help
 published: null
 column_slug: null

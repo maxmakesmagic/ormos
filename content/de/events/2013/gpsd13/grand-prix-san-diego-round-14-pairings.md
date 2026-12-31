@@ -2,7 +2,6 @@
 id: k6twwzg9
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-14-pairings
 title: Grand Prix San Diego Round 14 Pairings
 published: '2013-03-17'
 column_slug: null

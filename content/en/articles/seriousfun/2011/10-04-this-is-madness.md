@@ -2,7 +2,6 @@
 id: 27tt3f6g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/10-04-this-is-madness
 title: This Is Madness!
 published: '2011-10-04'
 column_slug: seriousfun

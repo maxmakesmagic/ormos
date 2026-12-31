@@ -2,7 +2,6 @@
 id: 39bgbg0x
 kind: event
 lang: swe
-path: /swe/events/2007/aunat07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

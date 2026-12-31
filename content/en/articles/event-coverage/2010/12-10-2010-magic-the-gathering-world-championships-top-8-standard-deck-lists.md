@@ -2,7 +2,6 @@
 id: c1fcpd4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-2010-magic-the-gathering-world-championships-top-8-standard-deck-lists
 title: '2010 Magic: The Gathering World Championships: Top 8 Standard Deck Lists'
 published: '2010-12-10'
 column_slug: event-coverage

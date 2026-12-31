@@ -2,7 +2,6 @@
 id: 03ndc064
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

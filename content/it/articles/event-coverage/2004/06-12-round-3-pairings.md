@@ -2,7 +2,6 @@
 id: fzm74324
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-3-pairings
 title: Round 3 Pairings
 published: '2004-06-12'
 column_slug: event-coverage

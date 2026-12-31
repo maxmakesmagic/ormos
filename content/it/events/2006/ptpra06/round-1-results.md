@@ -2,7 +2,6 @@
 id: afhaafz8
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

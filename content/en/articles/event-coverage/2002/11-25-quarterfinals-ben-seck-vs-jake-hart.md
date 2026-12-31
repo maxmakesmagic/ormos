@@ -2,7 +2,6 @@
 id: 8bjkpnm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-quarterfinals-ben-seck-vs-jake-hart
 title: 'Quarterfinals: Ben Seck vs. Jake Hart'
 published: '2002-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zbywem6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-9-phoenix-foundation-vs-3-x-1-1-1
 title: 'Round 9: Phoenix Foundation vs. (3 x 1) -1 + 1'
 published: '2003-09-13'
 column_slug: event-coverage

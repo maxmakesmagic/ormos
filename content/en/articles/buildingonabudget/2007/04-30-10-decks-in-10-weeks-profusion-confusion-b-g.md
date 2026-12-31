@@ -2,7 +2,6 @@
 id: jv39jby9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/04-30-10-decks-in-10-weeks-profusion-confusion-b-g
 title: 10 Decks in 10 Weeks – Profusion Confusion (B/G)
 published: '2007-04-30'
 column_slug: buildingonabudget

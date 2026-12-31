@@ -2,7 +2,6 @@
 id: a9xfzr6p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-22-a-brave-new-world
 title: A Brave New World
 published: '2014-05-22'
 column_slug: daily-deck

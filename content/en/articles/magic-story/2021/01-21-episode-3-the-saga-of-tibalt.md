@@ -2,7 +2,6 @@
 id: ffjmpj7z
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-21-episode-3-the-saga-of-tibalt
 title: 'Episode 3: The Saga of Tibalt'
 published: '2021-01-21'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: nwz6c0gp
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/round-9-results-green
 title: Round 9 Results (Green)
 published: null
 column_slug: null

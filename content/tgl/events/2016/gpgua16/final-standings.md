@@ -2,7 +2,6 @@
 id: 8qh28d37
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/final-standings
 title: Final Standings
 published: '2016-08-29'
 column_slug: null

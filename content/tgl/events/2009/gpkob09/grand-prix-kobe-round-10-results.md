@@ -2,7 +2,6 @@
 id: 1xv2yqva
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-10-results
 title: 'Grand-Prix Kobe: Round 10 Results'
 published: null
 column_slug: null

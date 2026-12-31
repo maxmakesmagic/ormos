@@ -2,7 +2,6 @@
 id: xxds383p
 kind: article
 lang: en
-path: /en/articles/decks/2013/12-23-zorislavs-masks-of-the-dimir-deck
 title: Zorislav's "Masks of the Dimir" Deck
 published: '2013-12-23'
 column_slug: decks

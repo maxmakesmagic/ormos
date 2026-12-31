@@ -2,7 +2,6 @@
 id: 1htq3x7s
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-26-summer-of-magic
 title: Summer of Magic
 published: '2003-06-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6tqx39ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/amateur-czech-collects-the-check
 title: Amateur Czech Collects the Check!
 published: null
 column_slug: event-coverage

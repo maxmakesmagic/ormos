@@ -2,7 +2,6 @@
 id: 06kxg4h8
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-18-building-like-bolas
 title: Building Like Bolas
 published: '2017-07-18'
 column_slug: feature

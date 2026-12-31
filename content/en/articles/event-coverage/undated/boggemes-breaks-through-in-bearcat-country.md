@@ -2,7 +2,6 @@
 id: 6gmby01j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/boggemes-breaks-through-in-bearcat-country
 title: Boggemes Breaks Through in Bearcat Country
 published: null
 column_slug: event-coverage

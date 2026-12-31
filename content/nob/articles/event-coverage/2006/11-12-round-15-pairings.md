@@ -2,7 +2,6 @@
 id: 0fm35qrn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/11-12-round-15-pairings
 title: Round 15 Pairings
 published: '2006-11-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jktev86d
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-10-standings
 title: 2004 Grand Prix Nagoya Round 10 Standings
 published: null
 column_slug: null

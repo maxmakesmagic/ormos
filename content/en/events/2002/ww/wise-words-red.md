@@ -2,7 +2,6 @@
 id: qxw2hbqy
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-red
 title: 'Wise Words: Red'
 published: null
 column_slug: null

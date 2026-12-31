@@ -2,7 +2,6 @@
 id: tfnva5fj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-18-announcing-shards-of-alara-2
 title: Announcing Shards of Alara
 published: '2008-03-18'
 column_slug: arcana

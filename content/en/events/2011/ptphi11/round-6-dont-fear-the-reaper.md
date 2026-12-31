@@ -2,7 +2,6 @@
 id: 11cwd0va
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-6-dont-fear-the-reaper
 title: 'Round 6: Don''t Fear the Reaper'
 published: '2011-09-02'
 column_slug: null

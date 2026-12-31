@@ -2,7 +2,6 @@
 id: 4f9ds1f8
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-28-doug-beyer
 title: Doug Beyer
 published: '2009-01-28'
 column_slug: feature

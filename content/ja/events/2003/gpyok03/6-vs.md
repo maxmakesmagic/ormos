@@ -2,7 +2,6 @@
 id: 5egaxjcd
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03/6-vs
 title: 'ラウンド 6: 堂山剛志 vs. 石田格'
 published: null
 column_slug: null

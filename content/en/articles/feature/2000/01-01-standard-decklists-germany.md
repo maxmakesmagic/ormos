@@ -2,7 +2,6 @@
 id: pt4hp0nj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-standard-decklists-germany
 title: Standard decklists, Germany
 published: '2000-01-01'
 column_slug: feature

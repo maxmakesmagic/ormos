@@ -2,7 +2,6 @@
 id: 0bfk5s7v
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-08-ryoichi-tamada
 title: Ryoichi Tamada
 published: '2014-12-08'
 column_slug: decks

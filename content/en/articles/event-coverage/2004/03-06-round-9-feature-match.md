@@ -2,7 +2,6 @@
 id: h469czhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-06-round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: '2004-03-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sya1x0bc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-4-pairings
 title: Round 4 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

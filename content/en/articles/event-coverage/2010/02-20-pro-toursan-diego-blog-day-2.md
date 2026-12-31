@@ -2,7 +2,6 @@
 id: b6zqcwma
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-20-pro-toursan-diego-blog-day-2
 title: 'Pro Tour–San Diego Blog: Day 2'
 published: '2010-02-20'
 column_slug: event-coverage

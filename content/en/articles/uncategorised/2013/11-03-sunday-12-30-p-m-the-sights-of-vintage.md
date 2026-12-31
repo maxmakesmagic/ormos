@@ -2,7 +2,6 @@
 id: m42mwq1k
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-03-sunday-12-30-p-m-the-sights-of-vintage
 title: Sunday, 12:30 p.m. – The Sights of Vintage
 published: '2013-11-03'
 column_slug: uncategorised

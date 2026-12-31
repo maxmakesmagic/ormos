@@ -2,7 +2,6 @@
 id: k4t45shn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/03-23-a-trivial-pursuit
 title: A Trivial Pursuit
 published: '2020-03-23'
 column_slug: makingmagic

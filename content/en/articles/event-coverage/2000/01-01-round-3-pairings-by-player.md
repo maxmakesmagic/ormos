@@ -2,7 +2,6 @@
 id: cj5ydank
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-pairings-by-player
 title: Round 3 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

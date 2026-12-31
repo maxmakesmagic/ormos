@@ -2,7 +2,6 @@
 id: yjz7vgz8
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/05-03-brazen
 title: Brazen
 published: '2017-05-03'
 column_slug: magic-story

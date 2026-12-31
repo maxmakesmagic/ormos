@@ -2,7 +2,6 @@
 id: 1yveyatj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-14-results
 title: Round 14 Results
 published: '2014-02-15'
 column_slug: event-coverage

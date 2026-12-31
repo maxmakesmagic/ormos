@@ -2,7 +2,6 @@
 id: cyf4hb50
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/10-04-change-for-the-better
 title: Change For the Better
 published: '2004-10-04'
 column_slug: makingmagic

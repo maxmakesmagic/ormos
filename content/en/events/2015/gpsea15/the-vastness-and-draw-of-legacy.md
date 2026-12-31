@@ -2,7 +2,6 @@
 id: 7q5brbxa
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/the-vastness-and-draw-of-legacy
 title: The Vastness and Draw of Legacy
 published: '2015-11-07'
 column_slug: null

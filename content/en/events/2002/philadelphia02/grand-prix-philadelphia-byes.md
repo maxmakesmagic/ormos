@@ -2,7 +2,6 @@
 id: 5xjyebdb
 kind: event
 lang: en
-path: /en/events/2002/philadelphia02/grand-prix-philadelphia-byes
 title: Grand Prix Philadelphia Byes
 published: null
 column_slug: null

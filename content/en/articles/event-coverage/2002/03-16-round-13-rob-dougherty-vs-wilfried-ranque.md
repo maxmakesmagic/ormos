@@ -2,7 +2,6 @@
 id: 9actthaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-13-rob-dougherty-vs-wilfried-ranque
 title: 'Round 13: Rob Dougherty vs, Wilfried Ranque'
 published: '2002-03-16'
 column_slug: event-coverage

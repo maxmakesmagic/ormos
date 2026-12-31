@@ -2,7 +2,6 @@
 id: j3s08dca
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-07-31'
 column_slug: null

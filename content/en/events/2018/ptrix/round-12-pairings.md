@@ -2,7 +2,6 @@
 id: nk3zhkk4
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-12-pairings
 title: Round 12 Pairings
 published: '2018-02-03'
 column_slug: null

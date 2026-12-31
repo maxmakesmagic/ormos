@@ -2,7 +2,6 @@
 id: by3h1g2h
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-28-january-28-2013-dci-banned-restricted-list-announcement
 title: January 28, 2013 DCI Banned & Restricted List Announcement
 published: '2013-01-28'
 column_slug: feature

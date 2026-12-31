@@ -2,7 +2,6 @@
 id: ehynyhrm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-28-100-card-singleton-challenge-106458510
 title: '100 Card Singleton Challenge #106458510'
 published: '2010-03-28'
 column_slug: magic-online-results

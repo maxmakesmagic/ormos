@@ -2,7 +2,6 @@
 id: 6xfjt41m
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-28-round-10-standings
 title: Round 10 Standings
 published: '2005-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s55qg8kt
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-13-raphael-levy-vs-eivind-nitter
 title: 'Round 13: Raphael Levy vs. Eivind Nitter'
 published: null
 column_slug: null

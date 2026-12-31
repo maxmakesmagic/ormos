@@ -2,7 +2,6 @@
 id: 1vse7j77
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-23-sketches-stoneforge-mystic
 title: 'Sketches: Stoneforge Mystic'
 published: '2010-02-23'
 column_slug: arcana

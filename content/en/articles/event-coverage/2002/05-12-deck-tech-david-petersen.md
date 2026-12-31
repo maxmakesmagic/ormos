@@ -2,7 +2,6 @@
 id: 1c3mwtt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-deck-tech-david-petersen
 title: 'Deck Tech: David Petersen'
 published: '2002-05-12'
 column_slug: event-coverage

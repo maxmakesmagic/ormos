@@ -2,7 +2,6 @@
 id: qbjc7nm9
 kind: event
 lang: es
-path: /es/events/2010/gpoak10/grand-prixoakland-round-10-results
 title: 'Grand Prix–Oakland: Round 10 Results'
 published: '2010-02-13'
 column_slug: null

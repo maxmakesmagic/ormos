@@ -2,7 +2,6 @@
 id: cg1x2q8q
 kind: event
 lang: ja
-path: /ja/events/2006/gphiro06ja/live-coverage-of-2006-grand-prix-hiroshima
 title: Live Coverage of 2006 Grand Prix Hiroshima!
 published: null
 column_slug: null

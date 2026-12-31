@@ -2,7 +2,6 @@
 id: 74ghczfm
 kind: event
 lang: dan
-path: /dan/events/2008/prerelease-eu-north/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aj3jg58w
 kind: event
 lang: it
-path: /it/events/2002/gpla02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

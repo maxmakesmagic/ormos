@@ -2,7 +2,6 @@
 id: xf5wt56x
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-11-12'
 column_slug: null

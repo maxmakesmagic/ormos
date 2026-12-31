@@ -2,7 +2,6 @@
 id: ktm7cmas
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-21-zen-block-constructed-daily-78991809
 title: 'ZEN Block Constructed Daily #78991809'
 published: '2009-12-21'
 column_slug: magic-online-results

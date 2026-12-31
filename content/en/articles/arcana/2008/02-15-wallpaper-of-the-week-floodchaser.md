@@ -2,7 +2,6 @@
 id: zz3tc5bw
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-15-wallpaper-of-the-week-floodchaser
 title: 'Wallpaper of the Week: Floodchaser'
 published: '2008-02-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jz8e0tr3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-30-the-lexicon-throwback-edition
 title: 'The Lexicon: Throwback Edition'
 published: '2004-11-30'
 column_slug: arcana

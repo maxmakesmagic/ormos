@@ -2,7 +2,6 @@
 id: z35ab0sg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/03-12-casual-conversations
 title: Casual Conversations
 published: '2002-03-12'
 column_slug: seriousfun

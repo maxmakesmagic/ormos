@@ -2,7 +2,6 @@
 id: wrcaz3fb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-draw-engines-in-the-city-of-guilds
 title: 'Feature: Draw Engines in the City of Guilds'
 published: '2005-10-29'
 column_slug: event-coverage

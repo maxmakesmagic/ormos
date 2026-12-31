@@ -2,7 +2,6 @@
 id: 13femx34
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-20-the-changing-face-of-poison
 title: The Changing Face of Poison
 published: '2011-04-20'
 column_slug: arcana

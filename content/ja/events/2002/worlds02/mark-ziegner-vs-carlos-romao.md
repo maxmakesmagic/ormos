@@ -2,7 +2,6 @@
 id: anwz1qgx
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/mark-ziegner-vs-carlos-romao
 title: '決勝: Mark Ziegner vs Carlos Romao'
 published: null
 column_slug: null

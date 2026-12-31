@@ -2,7 +2,6 @@
 id: 0genvp85
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-19-time-spiral-prerelease-card
 title: Time Spiral Prerelease Card
 published: '2006-09-19'
 column_slug: arcana

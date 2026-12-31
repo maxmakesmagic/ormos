@@ -2,7 +2,6 @@
 id: taavypwt
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/pods-draft-2
 title: 'Pods: Draft 2'
 published: '2015-04-11'
 column_slug: null

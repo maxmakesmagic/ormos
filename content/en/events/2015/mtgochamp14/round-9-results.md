@@ -2,7 +2,6 @@
 id: rdgzery2
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-05-16'
 column_slug: null

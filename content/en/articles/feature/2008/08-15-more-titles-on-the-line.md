@@ -2,7 +2,6 @@
 id: nvpg9mgm
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-15-more-titles-on-the-line
 title: More Titles on the Line
 published: '2008-08-15'
 column_slug: feature

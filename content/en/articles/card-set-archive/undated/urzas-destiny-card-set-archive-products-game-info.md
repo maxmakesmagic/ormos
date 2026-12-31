@@ -2,7 +2,6 @@
 id: 7pnf5ex9
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/urzas-destiny-card-set-archive-products-game-info
 title: URZA'S DESTINY - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

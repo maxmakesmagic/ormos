@@ -2,7 +2,6 @@
 id: ccwkzxaf
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-06-03'
 column_slug: null

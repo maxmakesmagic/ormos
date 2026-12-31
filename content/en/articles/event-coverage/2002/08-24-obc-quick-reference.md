@@ -2,7 +2,6 @@
 id: xdtdjpj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-24-obc-quick-reference
 title: OBC Quick Reference
 published: '2002-08-24'
 column_slug: event-coverage

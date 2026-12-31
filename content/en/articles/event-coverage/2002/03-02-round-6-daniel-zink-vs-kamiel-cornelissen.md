@@ -2,7 +2,6 @@
 id: qt9k0qy9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-6-daniel-zink-vs-kamiel-cornelissen
 title: 'Round 6: Daniel Zink vs. Kamiel Cornelissen'
 published: '2002-03-02'
 column_slug: event-coverage

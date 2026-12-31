@@ -2,7 +2,6 @@
 id: qe1jzk8b
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-brussels-2015
 title: FACT SHEET GRAND PRIX BRUSSELS 2015
 published: null
 column_slug: uncategorised

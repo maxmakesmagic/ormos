@@ -2,7 +2,6 @@
 id: 46wwgazg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-quarterfinals-patrick-sullivan-vs-eli-aden
 title: 'Quarterfinals: Patrick Sullivan vs. Eli Aden'
 published: '2002-10-27'
 column_slug: event-coverage

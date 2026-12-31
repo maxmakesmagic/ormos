@@ -2,7 +2,6 @@
 id: 2fnfy74x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/03-06-full-circle-2
 title: Full Circle
 published: '2007-03-06'
 column_slug: limitedinformation

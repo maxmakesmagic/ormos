@@ -2,7 +2,6 @@
 id: 37z3kvsp
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

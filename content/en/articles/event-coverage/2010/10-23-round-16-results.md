@@ -2,7 +2,6 @@
 id: 7g559m72
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-16-results
 title: Round 16 Results
 published: '2010-10-23'
 column_slug: event-coverage

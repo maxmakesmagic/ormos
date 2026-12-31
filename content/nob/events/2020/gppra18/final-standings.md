@@ -2,7 +2,6 @@
 id: 9t5gc2wt
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/final-standings
 title: Final Standings
 published: '2018-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qp9byap6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-16-canada-nationals-final-standings
 title: Canada Nationals Final Standings
 published: '2002-06-16'
 column_slug: event-coverage

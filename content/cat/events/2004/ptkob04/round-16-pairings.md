@@ -2,7 +2,6 @@
 id: ww3gemx1
 kind: event
 lang: cat
-path: /cat/events/2004/ptkob04/round-16-pairings
 title: Round 16 Pairings
 published: null
 column_slug: null

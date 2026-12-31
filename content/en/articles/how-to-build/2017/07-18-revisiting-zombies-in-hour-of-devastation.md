@@ -2,7 +2,6 @@
 id: bvrwf6wx
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/07-18-revisiting-zombies-in-hour-of-devastation
 title: Revisiting Zombies in Hour of Devastation
 published: '2017-07-18'
 column_slug: how-to-build

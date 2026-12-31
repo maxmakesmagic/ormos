@@ -2,7 +2,6 @@
 id: zztxnw2n
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-3-standings
 title: ROUND 3 STANDINGS
 published: '2013-07-31'
 column_slug: feature

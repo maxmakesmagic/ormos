@@ -2,7 +2,6 @@
 id: 4ny6rh92
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-statistics-lifetime-vs-pro-tour-field
 title: 'Pro Tour Born of the Gods Statistics: Lifetime vs. Pro Tour Field'
 published: null
 column_slug: null

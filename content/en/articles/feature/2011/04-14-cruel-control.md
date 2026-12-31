@@ -2,7 +2,6 @@
 id: tdgh5kmg
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-14-cruel-control
 title: Cruel Control
 published: '2011-04-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: knxczya2
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/03-10-the-secret-life-of-slivers
 title: The Secret Life of Slivers
 published: '2004-03-10'
 column_slug: swimmingwithsharks

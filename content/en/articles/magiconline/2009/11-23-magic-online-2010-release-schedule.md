@@ -2,7 +2,6 @@
 id: p016c12k
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/11-23-magic-online-2010-release-schedule
 title: Magic Online 2010 Release Schedule
 published: '2009-11-23'
 column_slug: magiconline

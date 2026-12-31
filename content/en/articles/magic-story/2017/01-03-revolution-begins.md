@@ -2,7 +2,6 @@
 id: w7pr89sm
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/01-03-revolution-begins
 title: Revolution Begins
 published: '2017-01-03'
 column_slug: magic-story

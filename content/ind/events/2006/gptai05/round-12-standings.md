@@ -2,7 +2,6 @@
 id: g0efqvng
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

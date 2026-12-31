@@ -2,7 +2,6 @@
 id: cqzbc1nt
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/02-09-standard-besieged
 title: Standard Besieged
 published: '2011-02-09'
 column_slug: top-decks

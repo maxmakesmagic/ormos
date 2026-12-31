@@ -2,7 +2,6 @@
 id: sww3mf3p
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-4-brain-davis-vs-zev-gurwitz
 title: Feature Match Round 4 - Brain Davis vs. Zev Gurwitz
 published: null
 column_slug: null

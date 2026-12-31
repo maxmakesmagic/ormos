@@ -2,7 +2,6 @@
 id: 6nwhkbmw
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-20-2010-community-cup-invitees-announced
 title: 2010 Community Cup Invitees Announced!
 published: '2010-04-20'
 column_slug: magiconline

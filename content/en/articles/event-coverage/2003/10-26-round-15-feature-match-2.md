@@ -2,7 +2,6 @@
 id: xe2jp0bz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-15-feature-match-2
 title: 'Round 15 Feature Match:'
 published: '2003-10-26'
 column_slug: event-coverage

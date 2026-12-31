@@ -2,7 +2,6 @@
 id: 9cseka9y
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-27-getting-ready-for-world-magic-cup-qualifiers
 title: Getting Ready for World Magic Cup Qualifiers
 published: '2012-03-27'
 column_slug: feature

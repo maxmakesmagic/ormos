@@ -2,7 +2,6 @@
 id: zmr3tr2m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/02-27-cycling-through-multiverse
 title: Cycling through Multiverse
 published: '2009-02-27'
 column_slug: latestdevelopments

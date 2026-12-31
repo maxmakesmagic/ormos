@@ -2,7 +2,6 @@
 id: pjza8s2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-quarterfinals-will-turner-vs-mike-major
 title: 'Quarterfinals: Will Turner vs Mike Major'
 published: '2003-05-01'
 column_slug: event-coverage

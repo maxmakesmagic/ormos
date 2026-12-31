@@ -2,7 +2,6 @@
 id: kns6waaq
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/feature-match-1-vs
 title: 'Feature Match ラウンド 1: 中村聡 vs. 石田格'
 published: null
 column_slug: null

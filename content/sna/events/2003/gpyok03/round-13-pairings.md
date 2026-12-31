@@ -2,7 +2,6 @@
 id: rw0c8te2
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

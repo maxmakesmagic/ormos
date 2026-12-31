@@ -2,7 +2,6 @@
 id: a6ts31zy
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2015-16-grand-prix-master-standings
 title: 2015-16 Grand Prix Master Standings
 published: null
 column_slug: uncategorised

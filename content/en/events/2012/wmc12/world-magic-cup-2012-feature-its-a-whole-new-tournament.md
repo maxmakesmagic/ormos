@@ -2,7 +2,6 @@
 id: zftht7z4
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-feature-its-a-whole-new-tournament
 title: 'World Magic Cup 2012 Feature: It''s a Whole New Tournament'
 published: '2012-08-17'
 column_slug: null

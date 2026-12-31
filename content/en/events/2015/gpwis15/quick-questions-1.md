@@ -2,7 +2,6 @@
 id: m9ads4r3
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-10-10'
 column_slug: null

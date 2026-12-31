@@ -2,7 +2,6 @@
 id: 5b0wb137
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

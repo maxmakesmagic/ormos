@@ -2,7 +2,6 @@
 id: 3hv365gj
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/white-round-8-pairings
 title: WHITE ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

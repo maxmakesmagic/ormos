@@ -2,7 +2,6 @@
 id: qz6yp95d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events
 title: GRAND PRIX LOS ANGELES 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

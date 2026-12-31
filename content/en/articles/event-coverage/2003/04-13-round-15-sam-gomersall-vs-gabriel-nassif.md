@@ -2,7 +2,6 @@
 id: w7nj3069
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-15-sam-gomersall-vs-gabriel-nassif
 title: 'Round 15: Sam Gomersall vs. Gabriel Nassif'
 published: '2003-04-13'
 column_slug: event-coverage

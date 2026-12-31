@@ -2,7 +2,6 @@
 id: 9dx97wxp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/04-26-heart-in-a-cage
 title: Heart in a Cage
 published: '2011-04-26'
 column_slug: seriousfun

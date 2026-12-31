@@ -2,7 +2,6 @@
 id: zg8d8qcg
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-01-07'
 column_slug: null

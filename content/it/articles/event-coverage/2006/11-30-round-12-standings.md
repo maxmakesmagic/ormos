@@ -2,7 +2,6 @@
 id: em75enzf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-30-round-12-standings
 title: Round 12 Standings
 published: '2006-11-30'
 column_slug: event-coverage

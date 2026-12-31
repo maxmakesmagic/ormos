@@ -2,7 +2,6 @@
 id: 9ds6c82f
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-01-worlds-quiz
 title: Worlds Quiz
 published: '2014-12-01'
 column_slug: arcana

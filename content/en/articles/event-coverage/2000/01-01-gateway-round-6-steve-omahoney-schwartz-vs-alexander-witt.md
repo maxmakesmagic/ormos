@@ -2,7 +2,6 @@
 id: vjagxz28
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-6-steve-omahoney-schwartz-vs-alexander-witt
 title: 'Gateway Round 6: Steve O''Mahoney-Schwartz vs. Alexander Witt'
 published: '2000-01-01'
 column_slug: event-coverage

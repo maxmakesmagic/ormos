@@ -2,7 +2,6 @@
 id: chs2ydkg
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-1-results-blue-bracket
 title: Round 1 Results (Blue Bracket)
 published: null
 column_slug: null

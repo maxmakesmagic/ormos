@@ -2,7 +2,6 @@
 id: f2200bat
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-21-round-12-standings
 title: Round 12 Standings
 published: '2006-10-21'
 column_slug: event-coverage

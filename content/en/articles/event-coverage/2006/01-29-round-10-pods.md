@@ -2,7 +2,6 @@
 id: 96z4qwz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-10-pods
 title: 'Round 10: Pods'
 published: '2006-01-29'
 column_slug: event-coverage

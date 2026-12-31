@@ -2,7 +2,6 @@
 id: mgq8ckdf
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-grand-prix-porto-2000-bye-list
 title: Grand Prix Porto 2000 Bye List
 published: '2015-12-16'
 column_slug: event-coverage

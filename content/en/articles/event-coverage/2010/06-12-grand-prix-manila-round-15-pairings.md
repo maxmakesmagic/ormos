@@ -2,7 +2,6 @@
 id: fxhqm00w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-15-pairings
 title: Grand Prix-Manila Round 15 Pairings
 published: '2010-06-12'
 column_slug: event-coverage

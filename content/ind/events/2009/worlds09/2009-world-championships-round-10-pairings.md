@@ -2,7 +2,6 @@
 id: e992kag3
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-10-pairings
 title: '2009 World Championships: Round 10 Pairings'
 published: '2009-11-20'
 column_slug: null

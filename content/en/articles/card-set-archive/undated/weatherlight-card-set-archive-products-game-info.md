@@ -2,7 +2,6 @@
 id: q8gmngz1
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/weatherlight-card-set-archive-products-game-info
 title: WEATHERLIGHT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

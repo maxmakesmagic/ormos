@@ -2,7 +2,6 @@
 id: 3w3s5qdd
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-17-pauper-rats
 title: Pauper Rats
 published: '2009-07-17'
 column_slug: feature

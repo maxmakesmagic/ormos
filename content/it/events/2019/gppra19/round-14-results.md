@@ -2,7 +2,6 @@
 id: 3h95523c
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-14-results
 title: Round 14 Results
 published: '2019-01-09'
 column_slug: null

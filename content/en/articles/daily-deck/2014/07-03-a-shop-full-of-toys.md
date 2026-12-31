@@ -2,7 +2,6 @@
 id: c8gsnahx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-03-a-shop-full-of-toys
 title: A Shop Full of Toys
 published: '2014-07-03'
 column_slug: daily-deck

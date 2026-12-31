@@ -2,7 +2,6 @@
 id: 0xmmj301
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-2-standings-by-player
 title: Round 2 Standings (by Player)
 published: null
 column_slug: event-coverage

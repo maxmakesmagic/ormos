@@ -2,7 +2,6 @@
 id: sbyp3phn
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/semifinals-alberto-mattioli-w-u-eldrazi-vs-ruben-perez-affinity
 title: 'Semifinals: Alberto Mattioli (W/U Eldrazi) vs. Ruben Perez (Affinity)'
 published: '2016-03-06'
 column_slug: null

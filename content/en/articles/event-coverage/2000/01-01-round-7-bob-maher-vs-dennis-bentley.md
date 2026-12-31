@@ -2,7 +2,6 @@
 id: 7w7acmf1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-bob-maher-vs-dennis-bentley
 title: 'Round 7: Bob Maher vs. Dennis Bentley'
 published: '2000-01-01'
 column_slug: event-coverage

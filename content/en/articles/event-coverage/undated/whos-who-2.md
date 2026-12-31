@@ -2,7 +2,6 @@
 id: g28w1x2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/whos-who-2
 title: Who's Who?
 published: null
 column_slug: event-coverage

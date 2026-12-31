@@ -2,7 +2,6 @@
 id: gdjytrte
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-4-results
 title: Grand Prix-Manila Round 4 Results
 published: '2010-06-12'
 column_slug: null

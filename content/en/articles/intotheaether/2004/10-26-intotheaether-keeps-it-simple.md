@@ -2,7 +2,6 @@
 id: pgjm8jtg
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/10-26-intotheaether-keeps-it-simple
 title: IntoTheAether Keeps It Simple
 published: '2004-10-26'
 column_slug: intotheaether

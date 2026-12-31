@@ -2,7 +2,6 @@
 id: 0bep8fyn
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-decklists-top-extended-decklists
 title: '2008 Worlds Decklists: Top Extended Decklists'
 published: null
 column_slug: null

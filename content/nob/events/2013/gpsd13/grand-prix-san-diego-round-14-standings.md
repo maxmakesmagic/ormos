@@ -2,7 +2,6 @@
 id: fbyc4g6k
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-14-standings
 title: Grand Prix San Diego Round 14 Standings
 published: '2013-03-17'
 column_slug: null

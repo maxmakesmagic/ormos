@@ -2,7 +2,6 @@
 id: ap7m5w13
 kind: article
 lang: en
-path: /en/articles/announcements/2022/09-29-pioneer-challenger-decks-2022-decklists
 title: Pioneer Challenger Decks 2022 Decklists
 published: '2022-09-29'
 column_slug: announcements

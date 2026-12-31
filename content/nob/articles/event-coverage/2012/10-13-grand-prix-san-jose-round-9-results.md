@@ -2,7 +2,6 @@
 id: yy4mxsbd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-9-results
 title: Grand Prix San Jose Round 9 Results
 published: '2012-10-13'
 column_slug: event-coverage

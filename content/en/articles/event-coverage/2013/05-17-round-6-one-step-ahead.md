@@ -2,7 +2,6 @@
 id: yas66057
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-round-6-one-step-ahead
 title: 'Round 6: One Step Ahead'
 published: '2013-05-17'
 column_slug: event-coverage

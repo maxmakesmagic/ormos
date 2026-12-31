@@ -2,7 +2,6 @@
 id: gk3twgdn
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-12-14'
 column_slug: null

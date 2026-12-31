@@ -2,7 +2,6 @@
 id: zm8m9avc
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-13-march-13-2017-banned-and-restricted-announcement
 title: March 13, 2017 Banned and Restricted Announcement
 published: '2017-03-13'
 column_slug: feature

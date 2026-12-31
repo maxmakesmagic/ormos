@@ -2,7 +2,6 @@
 id: h06v0kxq
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-01-23'
 column_slug: null

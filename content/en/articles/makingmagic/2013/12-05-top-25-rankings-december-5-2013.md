@@ -2,7 +2,6 @@
 id: 8zg9cana
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-05-top-25-rankings-december-5-2013
 title: 'Top 25 Rankings: December 5, 2013'
 published: '2013-12-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: mx373g75
 kind: event
 lang: en
-path: /en/events/2017/gputr17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-02-26'
 column_slug: null

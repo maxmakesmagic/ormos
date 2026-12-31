@@ -2,7 +2,6 @@
 id: 1cftn9fn
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

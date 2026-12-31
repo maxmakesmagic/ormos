@@ -2,7 +2,6 @@
 id: kyt85d3x
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-kyt85d3x
 title: TOP 8 DECKLISTS
 published: 2015-11-01
 event_code: null

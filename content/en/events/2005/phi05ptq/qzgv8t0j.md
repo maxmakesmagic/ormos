@@ -2,7 +2,6 @@
 id: qzgv8t0j
 kind: event
 lang: en
-path: /en/events/2005/phi05ptq/qzgv8t0j
 title: Untitled document
 published: null
 column_slug: null

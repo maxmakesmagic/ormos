@@ -2,7 +2,6 @@
 id: q3bzk4pk
 kind: article
 lang: fr
-path: /fr/articles/uncategorised/2008/02-04-lespace-entre-les-notes
 title: L'espace entre les notes
 published: '2008-02-04'
 column_slug: uncategorised

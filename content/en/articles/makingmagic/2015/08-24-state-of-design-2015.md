@@ -2,7 +2,6 @@
 id: 737fc940
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/08-24-state-of-design-2015
 title: State of Design 2015
 published: '2015-08-24'
 column_slug: makingmagic

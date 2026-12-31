@@ -2,7 +2,6 @@
 id: ret7bw9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-draft-trey-van-cleave
 title: 'Top 8 Draft: Trey van Cleave'
 published: '2000-01-01'
 column_slug: event-coverage

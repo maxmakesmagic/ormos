@@ -2,7 +2,6 @@
 id: xec8z9n3
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-28-magic-city-championships-finals-fact-sheet
 title: Magic City Championships Finals Fact Sheet
 published: '2007-03-28'
 column_slug: feature

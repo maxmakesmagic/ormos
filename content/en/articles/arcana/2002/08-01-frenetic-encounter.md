@@ -2,7 +2,6 @@
 id: 1y6r0xn8
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-01-frenetic-encounter
 title: Frenetic Encounter
 published: '2002-08-01'
 column_slug: arcana

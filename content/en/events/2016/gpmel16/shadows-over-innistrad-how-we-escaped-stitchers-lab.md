@@ -2,7 +2,6 @@
 id: p0becqtb
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/shadows-over-innistrad-how-we-escaped-stitchers-lab
 title: Shadows Over Innistrad - How We Escaped Stitcher's Lab
 published: '2016-03-05'
 column_slug: null

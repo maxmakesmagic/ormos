@@ -2,7 +2,6 @@
 id: jc6s9ybc
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-4-blue-standings
 title: 'Grand-Prix Bochum: Round 4 Blue Standings'
 published: '2010-10-30'
 column_slug: null

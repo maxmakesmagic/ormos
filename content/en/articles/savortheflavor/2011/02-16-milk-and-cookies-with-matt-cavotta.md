@@ -2,7 +2,6 @@
 id: hbacahxj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/02-16-milk-and-cookies-with-matt-cavotta
 title: Milk and Cookies with Matt Cavotta
 published: '2011-02-16'
 column_slug: savortheflavor

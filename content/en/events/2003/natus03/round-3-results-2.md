@@ -2,7 +2,6 @@
 id: vty3kzr5
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-3-results-2
 title: Round 3 Results
 published: null
 column_slug: null

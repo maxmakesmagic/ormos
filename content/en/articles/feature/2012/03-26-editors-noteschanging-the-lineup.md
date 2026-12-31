@@ -2,7 +2,6 @@
 id: 2a8e1s0s
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-26-editors-noteschanging-the-lineup
 title: Editor's Notes—Changing the Lineup
 published: '2012-03-26'
 column_slug: feature

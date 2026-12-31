@@ -2,7 +2,6 @@
 id: mj60ywsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-championship-2017-event-information
 title: Magic Online Championship 2017 Event Information
 published: null
 column_slug: event-coverage

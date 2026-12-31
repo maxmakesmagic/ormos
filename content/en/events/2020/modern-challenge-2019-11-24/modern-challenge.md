@@ -2,7 +2,6 @@
 id: pcw7f4mb
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2019-11-24/modern-challenge
 title: Modern Challenge
 published: '2019-11-24'
 column_slug: null

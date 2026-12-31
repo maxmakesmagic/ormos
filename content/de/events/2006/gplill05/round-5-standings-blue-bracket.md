@@ -2,7 +2,6 @@
 id: yrkyvcpm
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-5-standings-blue-bracket
 title: Round 5 Standings (Blue Bracket)
 published: null
 column_slug: null

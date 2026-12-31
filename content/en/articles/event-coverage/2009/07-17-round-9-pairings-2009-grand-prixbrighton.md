@@ -2,7 +2,6 @@
 id: 1x5fwbr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-9-pairings-2009-grand-prixbrighton
 title: 'Round 9 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: event-coverage

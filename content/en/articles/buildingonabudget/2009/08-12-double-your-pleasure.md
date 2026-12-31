@@ -2,7 +2,6 @@
 id: 3qfeabtb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/08-12-double-your-pleasure
 title: Double Your Pleasure
 published: '2009-08-12'
 column_slug: buildingonabudget

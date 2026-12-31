@@ -2,7 +2,6 @@
 id: ytm2d4zj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-13-round-5-results
 title: Round 5 Results
 published: '2002-07-13'
 column_slug: event-coverage

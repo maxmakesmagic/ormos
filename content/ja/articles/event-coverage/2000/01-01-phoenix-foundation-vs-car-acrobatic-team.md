@@ -2,7 +2,6 @@
 id: 6kk2xrqa
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-phoenix-foundation-vs-car-acrobatic-team
 title: '準決勝: Phoenix Foundation vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ayywt69j
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-19-leaderboard-check-in
 title: Leaderboard Check In
 published: '2013-03-19'
 column_slug: arcana

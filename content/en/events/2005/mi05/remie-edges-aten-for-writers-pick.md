@@ -2,7 +2,6 @@
 id: rmj6wxmz
 kind: event
 lang: en
-path: /en/events/2005/mi05/remie-edges-aten-for-writers-pick
 title: Remie Edges Aten for Writers’ Pick
 published: null
 column_slug: null

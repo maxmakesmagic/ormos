@@ -2,7 +2,6 @@
 id: 8nxcc4mw
 kind: deck
 lang: en
-path: /en/decks/mol138791-8nxcc4mw
 title: Magic Online Premier Event Top 8 Decklists (mol138791)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: dtmqwpfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-round-9-pairings-2
 title: Round 9 Pairings
 published: '2004-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ym2mb53f
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

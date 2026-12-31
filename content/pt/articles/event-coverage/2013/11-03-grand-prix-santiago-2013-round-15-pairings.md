@@ -2,7 +2,6 @@
 id: mm637ks7
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2013/11-03-grand-prix-santiago-2013-round-15-pairings
 title: Grand Prix Santiago 2013 Round 15 Pairings
 published: '2013-11-03'
 column_slug: event-coverage

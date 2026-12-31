@@ -2,7 +2,6 @@
 id: 8c8amkwe
 kind: event
 lang: en
-path: /en/events/2016/gpman16/top-5-moments
 title: Top 5 Moments
 published: '2016-05-29'
 column_slug: null

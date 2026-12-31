@@ -2,7 +2,6 @@
 id: aq67k6b9
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/01-06-card-of-the-day-january-2004
 title: Card of the Day - January, 2004
 published: '2004-01-06'
 column_slug: cardoftheday

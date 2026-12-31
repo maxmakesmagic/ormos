@@ -2,7 +2,6 @@
 id: f8s7rak5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-quarterfinals-dave-humpherys-vs-john-larkin
 title: 'Quarterfinals: Dave Humpherys vs. John Larkin'
 published: '2002-08-17'
 column_slug: event-coverage

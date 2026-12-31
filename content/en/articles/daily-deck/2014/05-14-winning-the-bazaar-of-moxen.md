@@ -2,7 +2,6 @@
 id: shhv2msf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-14-winning-the-bazaar-of-moxen
 title: Winning the Bazaar of Moxen
 published: '2014-05-14'
 column_slug: daily-deck

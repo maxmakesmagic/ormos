@@ -2,7 +2,6 @@
 id: cpqa4bwx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/12-10-price-of-progress-simple-fixes
 title: 'Price of Progress: Simple Fixes'
 published: '2012-12-10'
 column_slug: makingmagic

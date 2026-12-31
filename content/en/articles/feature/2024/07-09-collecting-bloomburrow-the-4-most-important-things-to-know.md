@@ -2,7 +2,6 @@
 id: 90pddppm
 kind: article
 lang: en
-path: /en/articles/feature/2024/07-09-collecting-bloomburrow-the-4-most-important-things-to-know
 title: 'Collecting Bloomburrow: The 4 Most Important Things to Know'
 published: '2024-07-09'
 column_slug: feature

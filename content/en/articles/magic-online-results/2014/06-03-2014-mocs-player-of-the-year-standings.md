@@ -2,7 +2,6 @@
 id: 21hksrc6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/06-03-2014-mocs-player-of-the-year-standings
 title: 2014 MOCS Player of the Year Standings
 published: '2014-06-03'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: f165f63p
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-public-event-prize-winners
 title: Pro Tour–San Diego Public Event Prize Winners
 published: '2010-02-21'
 column_slug: null

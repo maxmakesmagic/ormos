@@ -2,7 +2,6 @@
 id: 6q5czwc2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/04-16-happy-shiny-creatures
 title: Happy, Shiny Creatures
 published: '2002-04-16'
 column_slug: seriousfun

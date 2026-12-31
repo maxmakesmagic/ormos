@@ -2,7 +2,6 @@
 id: 1c7n4m0g
 kind: event
 lang: ja
-path: /ja/events/2005/gpnii05ja/gifts-ungiven-keeps-on-giving
 title: Gifts Ungiven Keeps on Giving
 published: null
 column_slug: null

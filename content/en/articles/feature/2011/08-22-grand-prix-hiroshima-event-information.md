@@ -2,7 +2,6 @@
 id: 2bdmkf6x
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-22-grand-prix-hiroshima-event-information
 title: Grand Prix Hiroshima Event Information
 published: '2011-08-22'
 column_slug: feature

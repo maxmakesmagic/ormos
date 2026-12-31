@@ -2,7 +2,6 @@
 id: fdaf4x7q
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-17-round-2-standings-green-bracket
 title: Round 2 Standings (Green Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f0h5hv5v
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-03-round-8-standings
 title: Round 8 Standings
 published: '2008-08-03'
 column_slug: event-coverage

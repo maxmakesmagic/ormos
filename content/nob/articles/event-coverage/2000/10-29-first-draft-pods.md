@@ -2,7 +2,6 @@
 id: cn92hfmq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-first-draft-pods
 title: First Draft Pods
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pewkqd75
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-1-standings-jeskai
 title: ROUND 1 STANDINGS - JESKAI
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bke3342b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/germany-defeats-france-2
 title: Germany Defeats France!
 published: null
 column_slug: event-coverage

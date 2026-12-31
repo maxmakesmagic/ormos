@@ -2,7 +2,6 @@
 id: n18x0wr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-jim-herold-vs-joost-winter
 title: 'Round 5 Feature Match: Jim Herold vs. Joost Winter'
 published: '2000-01-01'
 column_slug: event-coverage

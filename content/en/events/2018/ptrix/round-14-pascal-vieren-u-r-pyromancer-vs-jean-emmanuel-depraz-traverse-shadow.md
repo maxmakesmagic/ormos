@@ -2,7 +2,6 @@
 id: 270dcge9
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-14-pascal-vieren-u-r-pyromancer-vs-jean-emmanuel-depraz-traverse-shadow
 title: 'Round 14: Pascal Vieren (U/R Pyromancer) vs. Jean-Emmanuel Depraz (Traverse
   Shadow)'
 published: '2018-02-03'

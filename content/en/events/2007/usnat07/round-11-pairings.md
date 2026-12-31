@@ -2,7 +2,6 @@
 id: 3erpyfd0
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

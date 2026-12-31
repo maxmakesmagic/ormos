@@ -2,7 +2,6 @@
 id: j7ngh2v8
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-02-the-stern-lecture
 title: The Stern Lecture
 published: '2007-07-02'
 column_slug: feature

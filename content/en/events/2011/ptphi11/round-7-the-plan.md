@@ -2,7 +2,6 @@
 id: py84t6nr
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-7-the-plan
 title: 'Round 7: The Plan'
 published: '2011-09-02'
 column_slug: null

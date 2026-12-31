@@ -2,7 +2,6 @@
 id: x8hq0b8x
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-10-standings
 title: Round 10 Standings
 published: '2018-08-02'
 column_slug: null

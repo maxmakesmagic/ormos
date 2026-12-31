@@ -2,7 +2,6 @@
 id: sf1s3nqx
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/fifth-edition-card-set-archive-products-game-info
 title: FIFTH EDITION - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

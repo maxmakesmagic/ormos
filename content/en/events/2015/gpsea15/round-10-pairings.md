@@ -2,7 +2,6 @@
 id: g0x2xegm
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-11-08'
 column_slug: null

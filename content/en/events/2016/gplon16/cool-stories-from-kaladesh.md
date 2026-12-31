@@ -2,7 +2,6 @@
 id: bxvy0r97
 kind: event
 lang: en
-path: /en/events/2016/gplon16/cool-stories-from-kaladesh
 title: Cool Stories From Kaladesh
 published: '2016-10-09'
 column_slug: null

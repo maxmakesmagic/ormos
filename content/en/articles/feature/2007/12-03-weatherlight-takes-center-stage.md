@@ -2,7 +2,6 @@
 id: gn4ztsz2
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-weatherlight-takes-center-stage
 title: Weatherlight Takes Center Stage
 published: '2007-12-03'
 column_slug: feature

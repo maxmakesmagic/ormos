@@ -2,7 +2,6 @@
 id: gypeef9s
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-day-1-undefeated-decklists
 title: Grand Prix-Nashville Day 1 Undefeated Decklists
 published: '2010-11-20'
 column_slug: null

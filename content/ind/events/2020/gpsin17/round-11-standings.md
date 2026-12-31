@@ -2,7 +2,6 @@
 id: hb7gb8cs
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-12-17'
 column_slug: null

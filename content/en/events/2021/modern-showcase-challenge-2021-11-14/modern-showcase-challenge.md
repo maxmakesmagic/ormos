@@ -2,7 +2,6 @@
 id: 1cbygjz0
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-11-14/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2021-11-14'
 column_slug: null

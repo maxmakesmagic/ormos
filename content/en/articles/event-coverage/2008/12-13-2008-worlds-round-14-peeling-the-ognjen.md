@@ -2,7 +2,6 @@
 id: s49fahkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-14-peeling-the-ognjen
 title: '2008 Worlds Round 14: Peeling the Ognjen'
 published: '2008-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y7sxwcm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-21-jelger-wiegersma-is-the-2007-players-pick
 title: Jelger Wiegersma is the 2007 Players' Pick!
 published: '2007-06-21'
 column_slug: event-coverage

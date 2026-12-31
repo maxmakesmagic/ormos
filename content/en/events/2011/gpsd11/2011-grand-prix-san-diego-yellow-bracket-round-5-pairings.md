@@ -2,7 +2,6 @@
 id: h3kvsxqe
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-5-pairings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 5 Pairings
 published: '2011-11-12'
 column_slug: null

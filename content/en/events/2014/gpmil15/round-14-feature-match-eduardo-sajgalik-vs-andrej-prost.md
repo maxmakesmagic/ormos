@@ -2,7 +2,6 @@
 id: m6358nn4
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-14-feature-match-eduardo-sajgalik-vs-andrej-prost
 title: 'ROUND 14 FEATURE MATCH: EDUARDO SAJGALIK VS. ANDREJ PROST'
 published: '2014-12-14'
 column_slug: null

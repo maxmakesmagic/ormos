@@ -2,7 +2,6 @@
 id: jac7kqp2
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-grand-prix-santiago-2013-trials
 title: Grand Prix Santiago 2013 Trials
 published: '2013-05-24'
 column_slug: feature

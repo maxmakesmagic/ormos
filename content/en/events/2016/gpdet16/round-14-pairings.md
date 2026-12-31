@@ -2,7 +2,6 @@
 id: hm5vr9e4
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a0vdwfhn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/12-05-unstable-scraps-part-2
 title: Unstable Scraps, Part 2
 published: '2017-12-05'
 column_slug: makingmagic

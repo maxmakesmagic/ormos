@@ -2,7 +2,6 @@
 id: 0sc0vjgp
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-grand-prix-montreal-2014-round-3-pairings
 title: GRAND PRIX MONTREAL 2014 ROUND 3 PAIRINGS
 published: '2014-03-15'
 column_slug: feature

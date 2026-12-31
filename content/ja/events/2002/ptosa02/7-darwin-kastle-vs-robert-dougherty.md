@@ -2,7 +2,6 @@
 id: t6m66dw5
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/7-darwin-kastle-vs-robert-dougherty
 title: 'ラウンド 7: Darwin Kastle vs. Robert Dougherty'
 published: null
 column_slug: null

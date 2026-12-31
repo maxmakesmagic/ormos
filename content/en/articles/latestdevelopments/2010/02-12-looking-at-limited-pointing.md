@@ -2,7 +2,6 @@
 id: ny64bw63
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/02-12-looking-at-limited-pointing
 title: Looking at Limited Pointing
 published: '2010-02-12'
 column_slug: latestdevelopments

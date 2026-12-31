@@ -2,7 +2,6 @@
 id: bnspbpd0
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-01-standard-daily-90958810
 title: 'Standard Daily #90958810'
 published: '2010-02-01'
 column_slug: magic-online-results

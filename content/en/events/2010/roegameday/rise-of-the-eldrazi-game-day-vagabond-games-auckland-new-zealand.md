@@ -2,7 +2,6 @@
 id: 24aw046y
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-vagabond-games-auckland-new-zealand
 title: 'Rise of the Eldrazi Game Day: Vagabond Games, Auckland, New Zealand'
 published: null
 column_slug: null

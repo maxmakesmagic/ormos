@@ -2,7 +2,6 @@
 id: pmadtzzx
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-20'
 column_slug: null

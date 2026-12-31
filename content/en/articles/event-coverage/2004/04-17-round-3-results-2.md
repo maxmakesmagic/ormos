@@ -2,7 +2,6 @@
 id: a3am8gze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-3-results-2
 title: Round 3 Results
 published: '2004-04-17'
 column_slug: event-coverage

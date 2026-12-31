@@ -2,7 +2,6 @@
 id: 40prhjsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-9-masters-at-work
 title: 'Round 9: Masters at Work'
 published: '2005-07-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8f84tvzd
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-04-grand-prix-philadelphia-2014-top-8-christian-calcano
 title: GRAND PRIX PHILADELPHIA 2014 TOP 8 - CHRISTIAN CALCANO
 published: '2014-06-04'
 column_slug: decks

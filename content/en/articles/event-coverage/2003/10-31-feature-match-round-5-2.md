@@ -2,7 +2,6 @@
 id: 9ggc4gn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-feature-match-round-5-2
 title: 'Feature Match - Round 5:'
 published: '2003-10-31'
 column_slug: event-coverage

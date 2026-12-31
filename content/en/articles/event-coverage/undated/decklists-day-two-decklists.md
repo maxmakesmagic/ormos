@@ -2,7 +2,6 @@
 id: 0ynsyq2q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/decklists-day-two-decklists
 title: 'Decklists: Day Two Decklists'
 published: null
 column_slug: event-coverage

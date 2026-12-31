@@ -2,7 +2,6 @@
 id: qpmtcap4
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: aypca8kd
 kind: event
 lang: it
-path: /it/events/2009/ptkyo09/2009-pro-tourkyoto-round-14-pairings
 title: '2009 Pro Tour–Kyoto: Round 14 Pairings'
 published: '2009-02-27'
 column_slug: null

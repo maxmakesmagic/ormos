@@ -2,7 +2,6 @@
 id: f5kwp14v
 kind: event
 lang: en
-path: /en/events/2013/wc13/day-1-modern-masters-draft-decks
 title: Day 1 Modern Masters Draft Decks
 published: '2013-07-31'
 column_slug: null

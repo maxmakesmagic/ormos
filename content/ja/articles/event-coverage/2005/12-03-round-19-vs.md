@@ -2,7 +2,6 @@
 id: mg6b49hr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-round-19-vs
 title: 'Round 19: 日本代表 vs. 中国代表'
 published: '2005-12-03'
 column_slug: event-coverage

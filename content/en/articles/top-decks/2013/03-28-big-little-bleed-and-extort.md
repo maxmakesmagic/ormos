@@ -2,7 +2,6 @@
 id: 4r56dpf6
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/03-28-big-little-bleed-and-extort
 title: Big, Little, Bleed, and Extort
 published: '2013-03-28'
 column_slug: top-decks

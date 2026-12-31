@@ -2,7 +2,6 @@
 id: dy5srcba
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/01-22-taken-by-the-hand
 title: Taken by the Hand
 published: '2009-01-22'
 column_slug: buildingonabudget

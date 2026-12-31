@@ -2,7 +2,6 @@
 id: 85zw4782
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-15-results
 title: Round 15 Results
 published: '2018-06-21'
 column_slug: null

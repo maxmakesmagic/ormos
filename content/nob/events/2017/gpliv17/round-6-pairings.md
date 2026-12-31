@@ -2,7 +2,6 @@
 id: j3nvx7cs
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-10-28'
 column_slug: null

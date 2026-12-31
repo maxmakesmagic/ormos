@@ -2,7 +2,6 @@
 id: gaxa12nf
 kind: event
 lang: it
-path: /it/events/2008/gprim08/results-round-4
 title: Results Round 4
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pgeff29b
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-24-fallen-shinobi
 title: Fallen Shinobi
 published: '2019-05-24'
 column_slug: card-preview

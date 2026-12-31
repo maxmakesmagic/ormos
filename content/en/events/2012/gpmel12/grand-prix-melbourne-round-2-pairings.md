@@ -2,7 +2,6 @@
 id: 3tgg946b
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-2-pairings
 title: Grand Prix Melbourne Round 2 Pairings
 published: '2012-03-30'
 column_slug: null

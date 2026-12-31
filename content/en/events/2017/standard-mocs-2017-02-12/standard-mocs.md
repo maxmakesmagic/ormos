@@ -2,7 +2,6 @@
 id: gzsyynd1
 kind: event
 lang: en
-path: /en/events/2017/standard-mocs-2017-02-12/standard-mocs
 title: Standard MOCS
 published: '2017-02-12'
 column_slug: null

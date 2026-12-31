@@ -2,7 +2,6 @@
 id: casxc9b0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-pro-tour-osaka-top-8-decks
 title: Pro Tour Osaka Top 8 Decks
 published: '2002-03-16'
 column_slug: event-coverage

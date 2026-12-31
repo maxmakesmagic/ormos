@@ -2,7 +2,6 @@
 id: mrf1s4ap
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/01-15-kaldheim
 title: Kaldheim
 published: '2021-01-15'
 column_slug: card-image-gallery

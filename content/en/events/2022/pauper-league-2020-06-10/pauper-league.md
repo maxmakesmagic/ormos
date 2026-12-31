@@ -2,7 +2,6 @@
 id: 8k122j8r
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-06-10/pauper-league
 title: Pauper League
 published: '2020-06-10'
 column_slug: null

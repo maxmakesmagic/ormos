@@ -2,7 +2,6 @@
 id: z023610d
 kind: article
 lang: it
-path: /it/articles/feature/2003/07-29-magic-core-game-promotion
 title: Promozione Gioco Principale di Magic!
 published: '2003-07-29'
 column_slug: feature

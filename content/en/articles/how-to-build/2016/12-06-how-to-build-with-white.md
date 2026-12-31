@@ -2,7 +2,6 @@
 id: 8pbb8e4a
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/12-06-how-to-build-with-white
 title: How to Build with White
 published: '2016-12-06'
 column_slug: how-to-build

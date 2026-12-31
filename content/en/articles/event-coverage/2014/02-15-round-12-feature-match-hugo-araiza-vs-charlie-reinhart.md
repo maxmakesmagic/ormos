@@ -2,7 +2,6 @@
 id: 54bb0510
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-12-feature-match-hugo-araiza-vs-charlie-reinhart
 title: Round 12 Feature Match - Hugo Araiza vs. Charlie Reinhart
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0txbj522
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-09-free-association
 title: "Free Association: Merfolk"
 published: '2004-02-09'
 column_slug: makingmagic

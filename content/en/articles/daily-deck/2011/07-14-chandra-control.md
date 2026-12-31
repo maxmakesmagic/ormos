@@ -2,7 +2,6 @@
 id: amek29kp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-14-chandra-control
 title: Chandra Control
 published: '2011-07-14'
 column_slug: daily-deck

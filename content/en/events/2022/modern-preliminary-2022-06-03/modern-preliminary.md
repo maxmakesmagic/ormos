@@ -2,7 +2,6 @@
 id: vwres7pk
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-06-03/modern-preliminary
 title: Modern Preliminary
 published: '2022-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p32mqt3g
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-05-thursday-night-magic-online
 title: Thursday Night Magic Online
 published: '2010-08-05'
 column_slug: arcana

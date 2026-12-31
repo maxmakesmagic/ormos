@@ -2,7 +2,6 @@
 id: tvcbbc2w
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/12-26-kickin-it-old-school
 title: Kickin' It Old School
 published: '2013-12-26'
 column_slug: perilous-research

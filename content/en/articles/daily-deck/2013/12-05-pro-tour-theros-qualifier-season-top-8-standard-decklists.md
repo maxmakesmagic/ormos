@@ -2,7 +2,6 @@
 id: 1wsgeww5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-05-pro-tour-theros-qualifier-season-top-8-standard-decklists
 title: 'Pro Tour Theros Qualifier Season: Top 8 Standard Decklists'
 published: '2013-12-05'
 column_slug: daily-deck

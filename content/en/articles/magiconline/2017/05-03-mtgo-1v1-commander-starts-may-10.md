@@ -2,7 +2,6 @@
 id: kzj02mv0
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-03-mtgo-1v1-commander-starts-may-10
 title: MTGO 1v1 Commander Starts May 10!
 published: '2017-05-03'
 column_slug: magiconline

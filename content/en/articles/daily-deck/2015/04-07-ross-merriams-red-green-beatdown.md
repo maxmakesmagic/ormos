@@ -2,7 +2,6 @@
 id: ex0afm9s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-07-ross-merriams-red-green-beatdown
 title: Ross Merriam's Red-Green Beatdown
 published: '2015-04-07'
 column_slug: daily-deck

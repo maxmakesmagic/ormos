@@ -2,7 +2,6 @@
 id: 1smbnybf
 kind: event
 lang: en
-path: /en/events/2015/modern-premier-2015-12-07/modern-premier
 title: Modern Premier
 published: '2015-12-07'
 column_slug: null

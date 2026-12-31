@@ -2,7 +2,6 @@
 id: xt1ssqfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-4-svend-geertsen-vs-nicolai-herzog
 title: 'Round 4: Svend Geertsen vs. Nicolai Herzog'
 published: '2002-08-13'
 column_slug: event-coverage

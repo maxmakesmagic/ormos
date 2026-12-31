@@ -2,7 +2,6 @@
 id: dw5w8jjd
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-03-2006-scottish-nationals
 title: 2006 Scottish Nationals
 published: '2006-08-03'
 column_slug: feature

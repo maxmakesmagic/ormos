@@ -2,7 +2,6 @@
 id: 3pz2eb82
 kind: event
 lang: en
-path: /en/events/2002/canat02/quarterfinal-sam-lau-vs-ray-weiss
 title: 'Quarterfinal: Sam Lau vs. Ray Weiss'
 published: null
 column_slug: null

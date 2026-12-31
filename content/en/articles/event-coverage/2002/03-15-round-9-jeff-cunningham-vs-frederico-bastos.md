@@ -2,7 +2,6 @@
 id: cjas1ys3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-9-jeff-cunningham-vs-frederico-bastos
 title: 'Round 9: Jeff Cunningham vs. Frederico Bastos'
 published: '2002-03-15'
 column_slug: event-coverage

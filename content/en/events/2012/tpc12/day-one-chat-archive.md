@@ -2,7 +2,6 @@
 id: w8a6t2pc
 kind: event
 lang: en
-path: /en/events/2012/tpc12/day-one-chat-archive
 title: Day One Chat Archive
 published: '2012-08-29'
 column_slug: null

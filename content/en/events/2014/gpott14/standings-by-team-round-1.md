@@ -2,7 +2,6 @@
 id: vc0pz68d
 kind: event
 lang: en
-path: /en/events/2014/gpott14/standings-by-team-round-1
 title: 'Standings by Team: Round 1'
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3zxqsebq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-28-round-8-pairings-blue-bracket
 title: 'Round 8: Pairings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

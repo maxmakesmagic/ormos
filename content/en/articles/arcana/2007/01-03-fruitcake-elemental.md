@@ -2,7 +2,6 @@
 id: gppt0cnf
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-03-fruitcake-elemental
 title: Fruitcake Elemental
 published: '2007-01-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wzsc9vt0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-8-standings
 title: Round 8 Standings
 published: '2004-06-11'
 column_slug: event-coverage

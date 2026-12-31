@@ -2,7 +2,6 @@
 id: 9df021py
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-14-2005-champs-decklists-massachusetts
 title: '2005 Champs Decklists: Massachusetts'
 published: '2005-11-14'
 column_slug: event-coverage

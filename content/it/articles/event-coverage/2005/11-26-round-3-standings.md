@@ -2,7 +2,6 @@
 id: b5122emc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-26-round-3-standings
 title: Round 3 Standings
 published: '2005-11-26'
 column_slug: event-coverage

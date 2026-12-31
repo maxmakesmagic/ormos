@@ -2,7 +2,6 @@
 id: 0fb1jv30
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-22-team-standings
 title: Round 22 Team Standings
 published: null
 column_slug: null

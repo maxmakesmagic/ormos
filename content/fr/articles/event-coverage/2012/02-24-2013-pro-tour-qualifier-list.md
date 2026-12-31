@@ -2,7 +2,6 @@
 id: xd5bdx4k
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2012/02-24-2013-pro-tour-qualifier-list
 title: 2013 Pro Tour Qualifier List
 published: '2012-02-24'
 column_slug: event-coverage

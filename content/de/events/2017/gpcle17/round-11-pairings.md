@@ -2,7 +2,6 @@
 id: q57mpv4z
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-25'
 column_slug: null

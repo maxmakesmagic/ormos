@@ -2,7 +2,6 @@
 id: vrmfnjxc
 kind: event
 lang: en
-path: /en/events/2014/gporl14/semifinals-melissa-detora-vs-sol-malka
 title: 'SEMIFINALS: MELISSA DETORA VS. SOL MALKA'
 published: '2014-10-05'
 column_slug: null

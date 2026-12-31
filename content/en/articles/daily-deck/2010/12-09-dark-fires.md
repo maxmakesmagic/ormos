@@ -2,7 +2,6 @@
 id: dm708a4t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-09-dark-fires
 title: Dark Fires
 published: '2010-12-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: arfcn02m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-3-noah-boeken-vs-jan-doise
 title: 'Round 3: Noah Boeken vs. Jan Doise'
 published: '2002-06-28'
 column_slug: event-coverage

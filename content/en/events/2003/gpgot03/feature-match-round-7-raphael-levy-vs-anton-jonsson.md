@@ -2,7 +2,6 @@
 id: 46e6zp2z
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-7-raphael-levy-vs-anton-jonsson
 title: 'Feature Match Round 7: Raphael Levy vs. Anton Jonsson'
 published: null
 column_slug: null

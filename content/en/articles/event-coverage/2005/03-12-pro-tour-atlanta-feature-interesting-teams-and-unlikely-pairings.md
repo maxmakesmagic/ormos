@@ -2,7 +2,6 @@
 id: 3eq8abr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-feature-interesting-teams-and-unlikely-pairings
 title: 'Pro Tour Atlanta Feature: Interesting Teams and Unlikely Pairings'
 published: '2005-03-12'
 column_slug: event-coverage

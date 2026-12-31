@@ -2,7 +2,6 @@
 id: gkkjksbc
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-6-motion-denied
 title: 'Round 6: Motion Denied'
 published: '2012-10-19'
 column_slug: feature

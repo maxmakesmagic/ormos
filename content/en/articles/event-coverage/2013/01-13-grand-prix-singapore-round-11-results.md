@@ -2,7 +2,6 @@
 id: mk1e052h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-singapore-round-11-results
 title: Grand Prix Singapore Round 11 Results
 published: '2013-01-13'
 column_slug: event-coverage

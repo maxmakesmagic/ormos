@@ -2,7 +2,6 @@
 id: 4pzxv03e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-25-hatred
 title: Hatred
 published: '2009-08-25'
 column_slug: daily-deck

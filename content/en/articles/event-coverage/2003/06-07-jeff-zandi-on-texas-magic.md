@@ -2,7 +2,6 @@
 id: vrjs75tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-jeff-zandi-on-texas-magic
 title: Jeff Zandi on Texas Magic
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bmh5812r
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-06-23/vintage-league
 title: Vintage League
 published: '2019-06-23'
 column_slug: null

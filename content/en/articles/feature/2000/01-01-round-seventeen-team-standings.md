@@ -2,7 +2,6 @@
 id: 9d4hefzr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-seventeen-team-standings
 title: Round Seventeen Team Standings
 published: '2000-01-01'
 column_slug: feature

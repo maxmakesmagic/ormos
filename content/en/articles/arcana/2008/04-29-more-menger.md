@@ -2,7 +2,6 @@
 id: zc0jk3wd
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-29-more-menger
 title: More Menger
 published: '2008-04-29'
 column_slug: arcana

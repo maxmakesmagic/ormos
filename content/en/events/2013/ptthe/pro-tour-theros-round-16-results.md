@@ -2,7 +2,6 @@
 id: 4w2q82tt
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-16-results
 title: Pro Tour Theros Round 16 Results
 published: '2013-10-12'
 column_slug: null

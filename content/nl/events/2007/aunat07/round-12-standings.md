@@ -2,7 +2,6 @@
 id: fazha9x2
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

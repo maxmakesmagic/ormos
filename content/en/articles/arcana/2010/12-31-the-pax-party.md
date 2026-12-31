@@ -2,7 +2,6 @@
 id: yqc1hhz7
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-31-the-pax-party
 title: The PAX Party
 published: '2010-12-31'
 column_slug: arcana

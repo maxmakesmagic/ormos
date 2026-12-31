@@ -2,7 +2,6 @@
 id: 4m5grh6w
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-26-announcing-the-great-strixhaven-college-clash
 title: Announcing The Great Strixhaven College Clash
 published: '2021-04-26'
 column_slug: announcements

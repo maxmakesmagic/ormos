@@ -2,7 +2,6 @@
 id: 8k59kfkn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-23-ears-of-the-elves
 title: Ears of the Elves
 published: '2009-06-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: q67bw3bf
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-22-the-top-50-gold-cards
 title: The Top 50 Gold Cards
 published: '2006-05-22'
 column_slug: feature

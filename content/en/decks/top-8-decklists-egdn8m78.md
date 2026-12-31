@@ -2,7 +2,6 @@
 id: egdn8m78
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-egdn8m78
 title: Top 8 Decklists
 published: 2015-06-01
 event_code: null

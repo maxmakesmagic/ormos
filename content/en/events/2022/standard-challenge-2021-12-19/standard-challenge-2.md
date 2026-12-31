@@ -2,7 +2,6 @@
 id: knwr3xtg
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-12-19/standard-challenge-2
 title: Standard Challenge
 published: '2021-12-19'
 column_slug: null

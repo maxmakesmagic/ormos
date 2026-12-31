@@ -2,7 +2,6 @@
 id: 2hw3kex6
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-28-greek-gods-made-magical
 title: Greek Gods Made Magical
 published: '2014-05-28'
 column_slug: arcana

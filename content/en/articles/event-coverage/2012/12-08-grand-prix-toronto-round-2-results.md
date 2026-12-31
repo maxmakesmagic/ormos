@@ -2,7 +2,6 @@
 id: rstdbtar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-2-results
 title: Grand Prix Toronto Round 2 Results
 published: '2012-12-08'
 column_slug: event-coverage

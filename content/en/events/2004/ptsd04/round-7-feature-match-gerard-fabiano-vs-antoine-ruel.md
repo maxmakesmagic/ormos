@@ -2,7 +2,6 @@
 id: evxmx0p2
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-7-feature-match-gerard-fabiano-vs-antoine-ruel
 title: 'Round 7 Feature Match: Gerard Fabiano vs. Antoine Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e394ssr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-round-1-pairings
 title: '2009 World Championships: Round 1 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

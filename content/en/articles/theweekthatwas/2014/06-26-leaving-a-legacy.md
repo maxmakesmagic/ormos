@@ -2,7 +2,6 @@
 id: j1sc6zmy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/06-26-leaving-a-legacy
 title: Leaving a Legacy
 published: '2014-06-26'
 column_slug: theweekthatwas

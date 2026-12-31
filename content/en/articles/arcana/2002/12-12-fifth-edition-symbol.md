@@ -2,7 +2,6 @@
 id: fp3a8z91
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-12-fifth-edition-symbol
 title: Fifth Edition symbol
 published: '2002-12-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: k3em1afa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-07-magic-pro-tour-hall-of-fame-players-committee
 title: Magic Pro Tour Hall of Fame Players Committee
 published: '2005-06-07'
 column_slug: event-coverage

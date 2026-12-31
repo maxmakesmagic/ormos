@@ -2,7 +2,6 @@
 id: bdw8b6tx
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-8-the-4-3-blues
 title: 'Round 8: The 4-3 Blues'
 published: null
 column_slug: null

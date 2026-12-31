@@ -2,7 +2,6 @@
 id: mm9ph4mc
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

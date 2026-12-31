@@ -2,7 +2,6 @@
 id: pk52decm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/03-09-nuts-bolts-12-part-1-limited-mechanics
 title: 'Nuts & Bolts #12, Part 1: Limited (Mechanics)'
 published: '2020-03-09'
 column_slug: makingmagic

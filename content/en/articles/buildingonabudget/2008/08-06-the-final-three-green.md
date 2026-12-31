@@ -2,7 +2,6 @@
 id: 562yxvc9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/08-06-the-final-three-green
 title: 'The Final Three: Green!'
 published: '2008-08-06'
 column_slug: buildingonabudget

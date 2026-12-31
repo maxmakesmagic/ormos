@@ -2,7 +2,6 @@
 id: 0tcae7rd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/09-20-a-card-is-born
 title: A Card Is Born
 published: '2013-09-20'
 column_slug: latestdevelopments

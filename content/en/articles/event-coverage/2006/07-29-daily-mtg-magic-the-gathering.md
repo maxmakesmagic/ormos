@@ -2,7 +2,6 @@
 id: xsbmnmpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: '2006-07-29'
 column_slug: event-coverage

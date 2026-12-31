@@ -2,7 +2,6 @@
 id: 3n1fewwr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-11-metagames-vs-les-plus-class
 title: 'Round 11: Metagames vs. Les Plus Class'
 published: null
 column_slug: event-coverage

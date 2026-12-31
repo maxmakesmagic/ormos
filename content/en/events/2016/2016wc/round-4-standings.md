@@ -2,7 +2,6 @@
 id: b9kszf5h
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-09-01'
 column_slug: null

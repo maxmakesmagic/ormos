@@ -2,7 +2,6 @@
 id: 9sxdp56g
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-09'
 column_slug: null

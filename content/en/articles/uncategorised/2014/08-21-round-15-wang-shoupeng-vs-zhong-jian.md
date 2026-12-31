@@ -2,7 +2,6 @@
 id: t3m40fqc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-21-round-15-wang-shoupeng-vs-zhong-jian
 title: 'ROUND 15: WANG SHOUPENG VS. ZHONG JIAN'
 published: '2014-08-21'
 column_slug: uncategorised

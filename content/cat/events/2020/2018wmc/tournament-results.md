@@ -2,7 +2,6 @@
 id: g5cv08aq
 kind: event
 lang: cat
-path: /cat/events/2020/2018wmc/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

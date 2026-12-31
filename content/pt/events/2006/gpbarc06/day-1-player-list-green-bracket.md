@@ -2,7 +2,6 @@
 id: b8ykgtwa
 kind: event
 lang: pt
-path: /pt/events/2006/gpbarc06/day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: null
 column_slug: null

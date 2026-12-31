@@ -2,7 +2,6 @@
 id: 4jbd1sq7
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-13-new-zealand-national-championship
 title: New Zealand National Championship
 published: '2003-03-13'
 column_slug: feature

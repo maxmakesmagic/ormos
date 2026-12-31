@@ -2,7 +2,6 @@
 id: n77vvn62
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-1-standings
 title: Round 1 Standings
 published: '2013-11-30'
 column_slug: event-coverage

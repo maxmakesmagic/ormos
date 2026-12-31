@@ -2,7 +2,6 @@
 id: gegrmsq1
 kind: event
 lang: en
-path: /en/events/2020/competitive-standard-constructed-league-2019-04-11/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-04-11'
 column_slug: null

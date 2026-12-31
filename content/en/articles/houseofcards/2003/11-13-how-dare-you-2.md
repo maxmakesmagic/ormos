@@ -2,7 +2,6 @@
 id: k21m9kk7
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/11-13-how-dare-you-2
 title: How Dare You? 2
 published: '2003-11-13'
 column_slug: houseofcards

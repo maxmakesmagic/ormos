@@ -2,7 +2,6 @@
 id: 9gvqth0m
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-3-results
 title: Round 3 Results
 published: '2018-04-13'
 column_slug: null

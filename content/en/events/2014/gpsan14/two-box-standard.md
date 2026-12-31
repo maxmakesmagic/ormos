@@ -2,7 +2,6 @@
 id: frk9hgy8
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/two-box-standard
 title: TWO-BOX STANDARD
 published: '2014-11-01'
 column_slug: null

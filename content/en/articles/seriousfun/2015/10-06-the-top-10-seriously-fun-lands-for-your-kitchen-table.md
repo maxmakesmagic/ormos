@@ -2,7 +2,6 @@
 id: q46vwxcd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/10-06-the-top-10-seriously-fun-lands-for-your-kitchen-table
 title: The Top 10 Seriously Fun Lands for Your Kitchen Table
 published: '2015-10-06'
 column_slug: seriousfun

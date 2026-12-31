@@ -2,7 +2,6 @@
 id: s8egveeq
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-14-benjamin-caumes-vs-anton-jonsson
 title: 'Round 14: Benjamin Caumes vs. Anton Jonsson'
 published: null
 column_slug: null

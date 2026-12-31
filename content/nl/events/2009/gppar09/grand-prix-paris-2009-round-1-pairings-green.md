@@ -2,7 +2,6 @@
 id: p32q6x04
 kind: event
 lang: nl
-path: /nl/events/2009/gppar09/grand-prix-paris-2009-round-1-pairings-green
 title: 'Grand Prix Paris 2009: Round 1 Pairings Green'
 published: '2009-11-07'
 column_slug: null

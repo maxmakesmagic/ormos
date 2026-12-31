@@ -2,7 +2,6 @@
 id: 53ye86gx
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-14-pairings
 title: Japan National Championship Round 14 Pairings
 published: '2011-07-17'
 column_slug: null

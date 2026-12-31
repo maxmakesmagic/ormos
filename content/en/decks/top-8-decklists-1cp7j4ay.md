@@ -2,7 +2,6 @@
 id: 1cp7j4ay
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-1cp7j4ay
 title: Top 8 Decklists
 published: 2017-11-12
 event_code: null

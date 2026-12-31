@@ -2,7 +2,6 @@
 id: mczj39mg
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-7-pairings-4
 title: Round 7 Pairings
 published: null
 column_slug: null

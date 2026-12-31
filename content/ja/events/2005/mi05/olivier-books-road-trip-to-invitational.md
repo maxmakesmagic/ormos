@@ -2,7 +2,6 @@
 id: qwacj2wz
 kind: event
 lang: ja
-path: /ja/events/2005/mi05/olivier-books-road-trip-to-invitational
 title: ロード・ウォリアー部門
 published: null
 column_slug: null

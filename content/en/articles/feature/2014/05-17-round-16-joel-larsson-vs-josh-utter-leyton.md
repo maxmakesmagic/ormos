@@ -2,7 +2,6 @@
 id: 09spb6p1
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-16-joel-larsson-vs-josh-utter-leyton
 title: 'ROUND 16: JOEL LARSSON VS. JOSH UTTER-LEYTON'
 published: '2014-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kywqfqdj
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-30-news-from-the-editor-odds-ends
 title: 'News from the Editor: Odds & Ends'
 published: '2018-04-30'
 column_slug: feature

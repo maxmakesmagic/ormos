@@ -2,7 +2,6 @@
 id: 39kxfke1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-feature-the-game-of-the-year
 title: 'Feature: The Game of the Year'
 published: '2006-07-30'
 column_slug: event-coverage

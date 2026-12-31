@@ -2,7 +2,6 @@
 id: thq7ajeh
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-11-magic-overseas
 title: Magic Overseas
 published: '2004-11-11'
 column_slug: feature

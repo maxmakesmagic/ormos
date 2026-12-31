@@ -2,7 +2,6 @@
 id: r2bgn4yb
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/07-25-drafting-at-pro-tour-hour-of-devastation
 title: Drafting at Pro Tour Hour of Devastation
 published: '2017-07-25'
 column_slug: how-to-play-limited

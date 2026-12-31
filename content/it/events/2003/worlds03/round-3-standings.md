@@ -2,7 +2,6 @@
 id: c2ym3x4s
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

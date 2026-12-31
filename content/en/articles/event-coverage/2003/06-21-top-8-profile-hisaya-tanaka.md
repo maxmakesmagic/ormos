@@ -2,7 +2,6 @@
 id: edgbyd55
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/06-21-top-8-profile-hisaya-tanaka
 title: 'Top 8 Profile: Hisaya Tanaka'
 published: '2003-06-21'
 column_slug: event-coverage

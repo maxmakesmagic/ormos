@@ -2,7 +2,6 @@
 id: vw0nbebx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-finals-rolled-up-aces-vs-alphabetaunlimited-com
 title: 'Gateway Finals: Rolled-Up Aces vs. AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: event-coverage

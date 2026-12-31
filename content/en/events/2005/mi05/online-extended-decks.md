@@ -2,7 +2,6 @@
 id: cmgzpk7h
 kind: event
 lang: en
-path: /en/events/2005/mi05/online-extended-decks
 title: Online Extended Decks
 published: null
 column_slug: null

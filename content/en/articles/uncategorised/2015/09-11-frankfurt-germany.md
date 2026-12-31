@@ -2,7 +2,6 @@
 id: 14z7aq6j
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-11-frankfurt-germany
 title: Frankfurt, Germany
 published: '2015-09-11'
 column_slug: uncategorised

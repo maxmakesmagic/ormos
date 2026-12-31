@@ -2,7 +2,6 @@
 id: v8809g46
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/08-06-hall-monitors
 title: Hall Monitors
 published: '2010-08-06'
 column_slug: theweekthatwas

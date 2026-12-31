@@ -2,7 +2,6 @@
 id: zd4m4eps
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-01-31'
 column_slug: null

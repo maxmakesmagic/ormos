@@ -2,7 +2,6 @@
 id: qkyfrtjv
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-16-top-10-coolest-cards-from-magic-2014
 title: Top 10 Coolest Cards from Magic 2014
 published: '2014-06-16'
 column_slug: feature

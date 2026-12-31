@@ -2,7 +2,6 @@
 id: q3n088ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kamiel-cornelissen-hall-of-fame-top-players
 title: KAMIEL CORNELISSEN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

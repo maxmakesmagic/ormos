@@ -2,7 +2,6 @@
 id: 5hkk9sxm
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-14-july-2010-update-bulletin
 title: July 2010 Update Bulletin
 published: '2010-07-14'
 column_slug: feature

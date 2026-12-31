@@ -2,7 +2,6 @@
 id: 7tz2559d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-15-magic-online-community-cup-mirrodin-draft-results
 title: 'Magic Online Community Cup: Mirrodin Draft Results'
 published: '2011-06-15'
 column_slug: event-coverage

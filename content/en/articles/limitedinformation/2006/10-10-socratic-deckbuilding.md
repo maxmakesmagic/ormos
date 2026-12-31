@@ -2,7 +2,6 @@
 id: 2yqj7fda
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/10-10-socratic-deckbuilding
 title: Socratic Deckbuilding
 published: '2006-10-10'
 column_slug: limitedinformation

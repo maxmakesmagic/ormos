@@ -2,7 +2,6 @@
 id: wts379p9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-round-5-blood-in-the-water
 title: 'Round 5: Blood in the Water'
 published: '2014-02-21'
 column_slug: daily-deck

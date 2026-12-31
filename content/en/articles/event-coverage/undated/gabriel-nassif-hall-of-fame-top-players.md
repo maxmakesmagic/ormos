@@ -2,7 +2,6 @@
 id: ee6w7d0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gabriel-nassif-hall-of-fame-top-players
 title: GABRIEL NASSIF - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

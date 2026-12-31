@@ -2,7 +2,6 @@
 id: wypf4164
 kind: event
 lang: en
-path: /en/events/2020/sealed-grn-block-ptq-2018-10-29/sealed-grn-block-ptq
 title: Sealed GRN Block PTQ
 published: '2018-10-29'
 column_slug: null

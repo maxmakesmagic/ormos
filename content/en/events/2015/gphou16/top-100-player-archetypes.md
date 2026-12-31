@@ -2,7 +2,6 @@
 id: 67xdqbr3
 kind: event
 lang: en
-path: /en/events/2015/gphou16/top-100-player-archetypes
 title: Top 100 Player Archetypes
 published: '2016-02-28'
 column_slug: null

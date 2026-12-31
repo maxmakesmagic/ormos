@@ -2,7 +2,6 @@
 id: xhrgakew
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2000/01-01-australian-nationals-final-standings
 title: Australian Nationals Final Standings
 published: '2000-01-01'
 column_slug: event-coverage

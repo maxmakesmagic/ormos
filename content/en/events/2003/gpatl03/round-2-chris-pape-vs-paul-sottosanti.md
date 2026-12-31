@@ -2,7 +2,6 @@
 id: t8mkh1k9
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-2-chris-pape-vs-paul-sottosanti
 title: 'Round 2: Chris Pape vs. Paul Sottosanti'
 published: null
 column_slug: null

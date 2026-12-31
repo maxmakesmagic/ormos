@@ -2,7 +2,6 @@
 id: h8frk6vv
 kind: event
 lang: jav
-path: /jav/events/2021/gpbangkok19/grand-prix-bangkok-2019-final-standings
 title: Grand Prix Bangkok 2019 Final Standings
 published: '2019-10-14'
 column_slug: null

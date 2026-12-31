@@ -2,7 +2,6 @@
 id: 7vpcn9mw
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-02-eaters-of-worlds
 title: Eaters of Worlds
 published: '2010-03-02'
 column_slug: feature

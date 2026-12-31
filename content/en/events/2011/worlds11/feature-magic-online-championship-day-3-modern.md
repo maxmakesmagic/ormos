@@ -2,7 +2,6 @@
 id: x9e8ctb7
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-magic-online-championship-day-3-modern
 title: 'Feature: Magic Online Championship Day 3 - Modern'
 published: '2011-11-18'
 column_slug: null

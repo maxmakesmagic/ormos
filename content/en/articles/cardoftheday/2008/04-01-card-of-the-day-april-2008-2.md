@@ -2,7 +2,6 @@
 id: cj52ehrm
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/04-01-card-of-the-day-april-2008-2
 title: Card of the Day - April, 2008
 published: '2008-04-01'
 column_slug: cardoftheday

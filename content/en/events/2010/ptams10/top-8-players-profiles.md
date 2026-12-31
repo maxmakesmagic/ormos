@@ -2,7 +2,6 @@
 id: m4p4z8fv
 kind: event
 lang: en
-path: /en/events/2010/ptams10/top-8-players-profiles
 title: Top 8 Players Profiles
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a7x6fv18
 kind: event
 lang: en
-path: /en/events/2014/ptm15/final-standings
 title: FINAL STANDINGS
 published: '2014-08-04'
 column_slug: null

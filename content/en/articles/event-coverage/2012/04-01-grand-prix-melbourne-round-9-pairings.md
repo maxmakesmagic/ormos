@@ -2,7 +2,6 @@
 id: spryw87g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-grand-prix-melbourne-round-9-pairings
 title: Grand Prix Melbourne Round 9 Pairings
 published: '2012-04-01'
 column_slug: event-coverage

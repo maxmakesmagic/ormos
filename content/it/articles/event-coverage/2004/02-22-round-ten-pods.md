@@ -2,7 +2,6 @@
 id: 1yd5svbf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-ten-pods
 title: 'Round Ten: Pods'
 published: '2004-02-22'
 column_slug: event-coverage

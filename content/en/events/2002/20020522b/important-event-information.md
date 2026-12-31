@@ -2,7 +2,6 @@
 id: 1wgaf2eq
 kind: event
 lang: en
-path: /en/events/2002/20020522b/important-event-information
 title: Important Event Information
 published: null
 column_slug: null

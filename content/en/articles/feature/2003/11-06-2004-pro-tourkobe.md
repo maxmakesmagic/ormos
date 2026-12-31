@@ -2,7 +2,6 @@
 id: 6crehnhh
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-06-2004-pro-tourkobe
 title: 2004 Pro Tour–Kobe
 published: '2003-11-06'
 column_slug: feature

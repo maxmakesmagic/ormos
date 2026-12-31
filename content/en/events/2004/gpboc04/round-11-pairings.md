@@ -2,7 +2,6 @@
 id: p9h0pcbd
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

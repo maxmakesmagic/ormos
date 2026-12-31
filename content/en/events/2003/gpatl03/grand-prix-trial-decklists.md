@@ -2,7 +2,6 @@
 id: r4g0h6t8
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/grand-prix-trial-decklists
 title: Grand Prix Trial Decklists
 published: null
 column_slug: null

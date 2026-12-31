@@ -2,7 +2,6 @@
 id: kn2kbgw9
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/vs-2
 title: '準々決勝: 高桑祥広 vs. 石田格'
 published: null
 column_slug: null

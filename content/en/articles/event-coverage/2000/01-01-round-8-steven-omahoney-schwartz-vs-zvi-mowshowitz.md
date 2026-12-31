@@ -2,7 +2,6 @@
 id: cb9hq68w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-steven-omahoney-schwartz-vs-zvi-mowshowitz
 title: 'Round 8: Steven O''Mahoney-Schwartz vs. Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

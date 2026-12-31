@@ -2,7 +2,6 @@
 id: cphdsv78
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-7-black-pairings
 title: ROUND 7 BLACK PAIRINGS
 published: '2014-08-23'
 column_slug: null

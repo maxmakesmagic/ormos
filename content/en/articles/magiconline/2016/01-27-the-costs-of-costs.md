@@ -2,7 +2,6 @@
 id: tdpv80yn
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/01-27-the-costs-of-costs
 title: The Costs of Costs
 published: '2016-01-27'
 column_slug: magiconline

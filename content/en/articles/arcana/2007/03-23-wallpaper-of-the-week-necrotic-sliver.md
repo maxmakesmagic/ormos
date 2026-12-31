@@ -2,7 +2,6 @@
 id: 5nzm04vh
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-23-wallpaper-of-the-week-necrotic-sliver
 title: 'Wallpaper of the Week: Necrotic Sliver'
 published: '2007-03-23'
 column_slug: arcana

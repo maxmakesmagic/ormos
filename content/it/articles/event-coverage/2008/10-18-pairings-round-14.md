@@ -2,7 +2,6 @@
 id: x3rh4b24
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: event-coverage

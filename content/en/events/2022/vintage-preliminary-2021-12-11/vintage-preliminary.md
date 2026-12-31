@@ -2,7 +2,6 @@
 id: 5awfcwnk
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2021-12-11/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-12-11'
 column_slug: null

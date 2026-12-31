@@ -2,7 +2,6 @@
 id: cv7gx4q8
 kind: event
 lang: en
-path: /en/events/2001/mi/magic-invitational-report-dan-clegg
 title: 'Magic Invitational Report: Dan Clegg'
 published: '2001-12-06'
 column_slug: null

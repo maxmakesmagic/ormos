@@ -2,7 +2,6 @@
 id: k2tjk33q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-04-gatecrash-event-deck-decklists
 title: Gatecrash Event Deck Decklists
 published: '2013-02-04'
 column_slug: arcana

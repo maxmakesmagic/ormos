@@ -2,7 +2,6 @@
 id: tsxy2esy
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/10-29-draft-3x-isd-boosters-premier-295396611
 title: 'Draft 3x ISD Boosters Premier #295396611'
 published: '2011-10-29'
 column_slug: magic-online-results

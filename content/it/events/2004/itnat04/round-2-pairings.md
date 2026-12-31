@@ -2,7 +2,6 @@
 id: x58s5k26
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

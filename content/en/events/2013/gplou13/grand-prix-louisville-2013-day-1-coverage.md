@@ -2,7 +2,6 @@
 id: 1tshpsvh
 kind: event
 lang: en
-path: /en/events/2013/gplou13/grand-prix-louisville-2013-day-1-coverage
 title: Grand Prix Louisville 2013 Day 1 Coverage
 published: '2013-10-19'
 column_slug: null

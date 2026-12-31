@@ -2,7 +2,6 @@
 id: 1m9p1t87
 kind: event
 lang: en
-path: /en/events/2016/gppro16/top-8-profiles
 title: Top 8 Profiles
 published: '2016-10-23'
 column_slug: null

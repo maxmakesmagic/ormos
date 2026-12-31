@@ -2,7 +2,6 @@
 id: 3sn47yrk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/11-01-sealed-results
 title: Sealed Results
 published: '2004-11-01'
 column_slug: limitedinformation

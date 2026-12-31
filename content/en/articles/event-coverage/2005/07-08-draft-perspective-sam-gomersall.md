@@ -2,7 +2,6 @@
 id: q6by0jpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-draft-perspective-sam-gomersall
 title: 'Draft Perspective: Sam Gomersall'
 published: '2005-07-08'
 column_slug: event-coverage

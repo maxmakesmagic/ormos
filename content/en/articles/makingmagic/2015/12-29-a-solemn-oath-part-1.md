@@ -2,7 +2,6 @@
 id: wxhxrwpr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/12-29-a-solemn-oath-part-1
 title: A Solemn Oath, Part 1
 published: '2015-12-29'
 column_slug: makingmagic

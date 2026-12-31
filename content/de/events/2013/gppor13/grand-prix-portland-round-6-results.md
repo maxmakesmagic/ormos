@@ -2,7 +2,6 @@
 id: 47qfn60y
 kind: event
 lang: de
-path: /de/events/2013/gppor13/grand-prix-portland-round-6-results
 title: Grand Prix Portland Round 6 Results
 published: '2013-05-11'
 column_slug: null

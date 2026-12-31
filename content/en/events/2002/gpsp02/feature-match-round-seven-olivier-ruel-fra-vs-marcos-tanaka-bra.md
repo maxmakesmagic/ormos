@@ -2,7 +2,6 @@
 id: hfmnv98b
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/feature-match-round-seven-olivier-ruel-fra-vs-marcos-tanaka-bra
 title: 'Feature Match Round Seven: Olivier Ruel (FRA) Vs. Marcos Tanaka (BRA)'
 published: null
 column_slug: null

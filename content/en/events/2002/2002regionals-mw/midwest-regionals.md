@@ -2,7 +2,6 @@
 id: jsg5tmer
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-mw/midwest-regionals
 title: Midwest Regionals
 published: null
 column_slug: null

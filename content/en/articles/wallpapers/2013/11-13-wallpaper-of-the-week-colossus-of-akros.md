@@ -2,7 +2,6 @@
 id: 8wgfd5xt
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/11-13-wallpaper-of-the-week-colossus-of-akros
 title: 'Wallpaper of the Week: Colossus of Akros'
 published: '2013-11-13'
 column_slug: wallpapers

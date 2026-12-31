@@ -2,7 +2,6 @@
 id: ke6kw0xx
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/06-18-open-events-july-2007
 title: Open Events – July 2007
 published: '2007-06-18'
 column_slug: magiconline

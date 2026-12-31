@@ -2,7 +2,6 @@
 id: p83y9ca5
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-5-standings
 title: Round 5 Standings
 published: '2018-01-25'
 column_slug: null

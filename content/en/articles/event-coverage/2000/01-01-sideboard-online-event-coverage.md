@@ -2,7 +2,6 @@
 id: 4zyq0j2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-sideboard-online-event-coverage
 title: Sideboard Online Event Coverage
 published: '2000-01-01'
 column_slug: event-coverage

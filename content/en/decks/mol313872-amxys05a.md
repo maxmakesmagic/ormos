@@ -2,7 +2,6 @@
 id: amxys05a
 kind: deck
 lang: en
-path: /en/decks/mol313872-amxys05a
 title: Magic Online Premier Event Top 8 Decklists (mol313872)
 published: null
 event_code: null

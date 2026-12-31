@@ -2,7 +2,6 @@
 id: q443ygyd
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-5-standings-green-bracket
 title: Round 5 Standings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

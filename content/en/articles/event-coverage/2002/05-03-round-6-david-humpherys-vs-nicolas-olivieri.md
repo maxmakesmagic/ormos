@@ -2,7 +2,6 @@
 id: f1nr58qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-6-david-humpherys-vs-nicolas-olivieri
 title: 'Round 6: David Humpherys vs. Nicolas Olivieri'
 published: '2002-05-03'
 column_slug: event-coverage

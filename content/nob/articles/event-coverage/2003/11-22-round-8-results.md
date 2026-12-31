@@ -2,7 +2,6 @@
 id: p7qx7439
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-22-round-8-results
 title: Round 8 Results
 published: '2003-11-22'
 column_slug: event-coverage

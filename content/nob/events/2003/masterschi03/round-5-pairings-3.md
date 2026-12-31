@@ -2,7 +2,6 @@
 id: 7v3y0nj5
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-5-pairings-3
 title: Round 5 Pairings
 published: null
 column_slug: null

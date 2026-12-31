@@ -2,7 +2,6 @@
 id: v4m5j238
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-05-23/standard-challenge
 title: Standard Challenge
 published: '2022-05-23'
 column_slug: null

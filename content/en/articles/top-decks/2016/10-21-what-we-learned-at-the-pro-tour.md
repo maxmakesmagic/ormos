@@ -2,7 +2,6 @@
 id: 1cgkmb6q
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/10-21-what-we-learned-at-the-pro-tour
 title: What We Learned at the Pro Tour
 published: '2016-10-21'
 column_slug: top-decks

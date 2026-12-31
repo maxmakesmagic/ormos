@@ -2,7 +2,6 @@
 id: crmjnpyk
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-20-july-2022-arena-open-alchemy-horizons-baldurs-gate-limited
 title: 'July 2022 Arena Open: Alchemy Horizons: Baldur''s Gate Limited'
 published: '2022-07-20'
 column_slug: mtg-arena

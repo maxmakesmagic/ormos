@@ -2,7 +2,6 @@
 id: v79vdne1
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

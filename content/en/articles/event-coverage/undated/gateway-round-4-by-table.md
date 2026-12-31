@@ -2,7 +2,6 @@
 id: r4p48z2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-by-table
 title: Gateway Round 4 (By Table)
 published: null
 column_slug: event-coverage

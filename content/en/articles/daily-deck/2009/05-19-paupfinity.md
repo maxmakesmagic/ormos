@@ -2,7 +2,6 @@
 id: ce4h0912
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-19-paupfinity
 title: Paupfinity
 published: '2009-05-19'
 column_slug: daily-deck

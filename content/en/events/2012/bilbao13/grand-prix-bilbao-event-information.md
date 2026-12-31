@@ -2,7 +2,6 @@
 id: 8ht6qjv0
 kind: event
 lang: en
-path: /en/events/2012/bilbao13/grand-prix-bilbao-event-information
 title: Grand Prix Bilbao Event Information
 published: null
 column_slug: null

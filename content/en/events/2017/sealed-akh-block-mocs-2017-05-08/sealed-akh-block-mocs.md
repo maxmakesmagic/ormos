@@ -2,7 +2,6 @@
 id: w47pzqv7
 kind: event
 lang: en
-path: /en/events/2017/sealed-akh-block-mocs-2017-05-08/sealed-akh-block-mocs
 title: Sealed AKH Block MOCS
 published: '2017-05-08'
 column_slug: null

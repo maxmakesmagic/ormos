@@ -2,7 +2,6 @@
 id: 1bw1fn93
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/10-15-shards-of-alara-in-italics
 title: Shards of Alara in Italics
 published: '2008-10-15'
 column_slug: savortheflavor

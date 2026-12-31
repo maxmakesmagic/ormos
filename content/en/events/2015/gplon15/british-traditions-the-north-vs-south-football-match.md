@@ -2,7 +2,6 @@
 id: 7226xhpc
 kind: event
 lang: en
-path: /en/events/2015/gplon15/british-traditions-the-north-vs-south-football-match
 title: 'British Traditions: The North vs. South Football Match'
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zsw8g8ds
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-8-results-by-player-3
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

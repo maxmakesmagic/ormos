@@ -2,7 +2,6 @@
 id: nv0nm9hv
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/05-31-pro-tour-dominaria-faq
 title: Pro Tour Dominaria FAQ
 published: '2018-05-31'
 column_slug: organized-play

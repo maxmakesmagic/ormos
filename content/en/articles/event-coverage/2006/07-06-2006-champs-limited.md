@@ -2,7 +2,6 @@
 id: 91ehwpye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-06-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-07-06'
 column_slug: event-coverage

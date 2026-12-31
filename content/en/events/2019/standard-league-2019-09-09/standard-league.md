@@ -2,7 +2,6 @@
 id: 5wmgpac1
 kind: event
 lang: en
-path: /en/events/2019/standard-league-2019-09-09/standard-league
 title: Standard League
 published: '2019-09-09'
 column_slug: null

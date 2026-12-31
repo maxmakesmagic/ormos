@@ -2,7 +2,6 @@
 id: 3wq14xjz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/01-26-milestones
 title: Milestones
 published: '2015-01-26'
 column_slug: from-the-lab

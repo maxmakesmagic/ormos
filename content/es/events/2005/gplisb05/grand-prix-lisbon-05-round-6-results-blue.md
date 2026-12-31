@@ -2,7 +2,6 @@
 id: m5m257cb
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-6-results-blue
 title: Grand Prix Lisbon 05 - Round 6 Results (Blue)
 published: null
 column_slug: null

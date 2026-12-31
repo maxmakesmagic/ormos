@@ -2,7 +2,6 @@
 id: 7q6qxbcn
 kind: event
 lang: de
-path: /de/events/2010/ptsd10/pro-toursan-diego-day-2-player-list
 title: Pro Tour–San Diego Day 2 Player List
 published: '2010-02-20'
 column_slug: null

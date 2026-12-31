@@ -2,7 +2,6 @@
 id: 1zg3yraf
 kind: event
 lang: nl
-path: /nl/events/2015/gpsd15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d8a67q7w
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-07-learning-on-the-job-part-1
 title: Learning on the Job – Part 1
 published: '2005-03-07'
 column_slug: feature

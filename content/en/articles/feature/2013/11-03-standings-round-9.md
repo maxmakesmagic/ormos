@@ -2,7 +2,6 @@
 id: dn45582y
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-standings-round-9
 title: Standings Round 9
 published: '2013-11-03'
 column_slug: feature

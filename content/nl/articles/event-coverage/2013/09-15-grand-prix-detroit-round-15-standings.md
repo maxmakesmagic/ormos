@@ -2,7 +2,6 @@
 id: 5b4kz10a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-15-grand-prix-detroit-round-15-standings
 title: Grand Prix Detroit Round 15 Standings
 published: '2013-09-15'
 column_slug: event-coverage

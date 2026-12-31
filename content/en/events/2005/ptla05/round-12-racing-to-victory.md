@@ -2,7 +2,6 @@
 id: zsdb8cxc
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-12-racing-to-victory
 title: 'Round 12: Racing to Victory'
 published: null
 column_slug: null

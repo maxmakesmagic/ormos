@@ -2,7 +2,6 @@
 id: a48p3k2m
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

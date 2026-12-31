@@ -2,7 +2,6 @@
 id: p5b80and
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-15-pro-tour-london-coverage
 title: Pro Tour-London Coverage
 published: '1999-10-15'
 column_slug: feature

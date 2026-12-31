@@ -2,7 +2,6 @@
 id: 0yd3g3es
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-8-feature-match-robert-smith-vs-marc-angers
 title: ROUND 8 FEATURE MATCH - ROBERT SMITH VS. MARC ANGERS
 published: '2014-03-15'
 column_slug: feature

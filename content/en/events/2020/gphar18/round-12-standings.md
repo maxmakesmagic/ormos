@@ -2,7 +2,6 @@
 id: c11vqn92
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-12-standings
 title: Round 12 Standings
 published: '2018-04-13'
 column_slug: null

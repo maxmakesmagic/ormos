@@ -2,7 +2,6 @@
 id: d09we96t
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-11-standings
 title: Round 11 Standings
 published: '2018-07-18'
 column_slug: null

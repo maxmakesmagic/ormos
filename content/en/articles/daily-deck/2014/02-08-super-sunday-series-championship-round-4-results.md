@@ -2,7 +2,6 @@
 id: r2vy6bjv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-08-super-sunday-series-championship-round-4-results
 title: Super Sunday Series Championship Round 4 Results
 published: '2014-02-08'
 column_slug: daily-deck

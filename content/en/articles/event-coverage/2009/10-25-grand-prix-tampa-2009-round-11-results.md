@@ -2,7 +2,6 @@
 id: yxt2kstb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-25-grand-prix-tampa-2009-round-11-results
 title: 'Grand Prix Tampa 2009: Round 11 Results'
 published: '2009-10-25'
 column_slug: event-coverage

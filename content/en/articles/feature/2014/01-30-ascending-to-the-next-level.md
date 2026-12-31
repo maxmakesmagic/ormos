@@ -2,7 +2,6 @@
 id: 3bvscm4h
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-30-ascending-to-the-next-level
 title: Ascending to the Next Level
 published: '2014-01-30'
 column_slug: feature

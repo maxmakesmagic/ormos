@@ -2,7 +2,6 @@
 id: 1gv2yhgq
 kind: event
 lang: en
-path: /en/events/2002/euro02/all-night-magic-recap
 title: All Night Magic Recap
 published: null
 column_slug: null

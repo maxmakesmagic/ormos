@@ -2,7 +2,6 @@
 id: m0msq7k7
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/day-1-draft-with-luis-scott-vargas
 title: Day 1 Draft with Luis Scott-Vargas
 published: '2013-05-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r7a42r7s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/10-08-an-angels-eye-view-of-bant
 title: An Angel's Eye View of Bant
 published: '2008-10-08'
 column_slug: savortheflavor

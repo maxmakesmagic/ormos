@@ -2,7 +2,6 @@
 id: nxgxkc1f
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/08-29-extended-education
 title: Extended Education
 published: '2007-08-29'
 column_slug: onlinetech

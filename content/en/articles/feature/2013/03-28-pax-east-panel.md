@@ -2,7 +2,6 @@
 id: cnf50c5q
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-28-pax-east-panel
 title: PAX East Panel
 published: '2013-03-28'
 column_slug: feature

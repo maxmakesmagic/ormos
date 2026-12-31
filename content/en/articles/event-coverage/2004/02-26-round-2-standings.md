@@ -2,7 +2,6 @@
 id: t9kpqcw5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-round-2-standings
 title: Round 2 Standings
 published: '2004-02-26'
 column_slug: event-coverage

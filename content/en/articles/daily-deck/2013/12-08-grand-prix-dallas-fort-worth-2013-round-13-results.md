@@ -2,7 +2,6 @@
 id: 4nwcpqzk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-08-grand-prix-dallas-fort-worth-2013-round-13-results
 title: Grand Prix Dallas-Fort Worth 2013 Round 13 Results
 published: '2013-12-08'
 column_slug: daily-deck

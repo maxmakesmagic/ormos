@@ -2,7 +2,6 @@
 id: 3v2kenp0
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-11-standings
 title: Round 11 Standings
 published: '2002-07-14'
 column_slug: event-coverage

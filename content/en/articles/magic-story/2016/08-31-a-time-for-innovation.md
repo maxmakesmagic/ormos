@@ -2,7 +2,6 @@
 id: 1tfv37dy
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/08-31-a-time-for-innovation
 title: A Time for Innovation
 published: '2016-08-31'
 column_slug: magic-story

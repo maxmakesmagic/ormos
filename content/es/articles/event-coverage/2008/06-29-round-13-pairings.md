@@ -2,7 +2,6 @@
 id: 5x0f3cvc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-13-pairings
 title: Round 13 Pairings
 published: '2008-06-29'
 column_slug: event-coverage

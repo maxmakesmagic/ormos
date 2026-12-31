@@ -2,7 +2,6 @@
 id: dh3ndfkp
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: null
 column_slug: null

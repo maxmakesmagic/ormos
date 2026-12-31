@@ -2,7 +2,6 @@
 id: b2h4ghg9
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-31-wizards-account-faq-update
 title: Wizards Account FAQ update
 published: '2014-10-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zxjtdffy
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-10-14'
 column_slug: null

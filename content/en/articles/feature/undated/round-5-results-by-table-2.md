@@ -2,7 +2,6 @@
 id: 80k9d9pg
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-5-results-by-table-2
 title: Round 5 Results (by Table)
 published: null
 column_slug: feature

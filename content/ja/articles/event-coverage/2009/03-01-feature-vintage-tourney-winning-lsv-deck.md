@@ -2,7 +2,6 @@
 id: sfbeae1v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2009/03-01-feature-vintage-tourney-winning-lsv-deck
 title: 'Feature: Vintage Tourney Winning "LSV" Deck'
 published: '2009-03-01'
 column_slug: event-coverage

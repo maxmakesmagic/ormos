@@ -2,7 +2,6 @@
 id: 32phzg0k
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-8-results-green
 title: Round 8 Results (Green)
 published: '2007-05-19'
 column_slug: event-coverage

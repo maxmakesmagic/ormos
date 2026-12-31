@@ -2,7 +2,6 @@
 id: rm4yycm1
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-03-18'
 column_slug: null

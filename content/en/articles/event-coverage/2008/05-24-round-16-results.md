@@ -2,7 +2,6 @@
 id: q0b3kn8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-16-results
 title: Round 16 Results
 published: '2008-05-24'
 column_slug: event-coverage

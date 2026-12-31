@@ -2,7 +2,6 @@
 id: aw99jhdz
 kind: event
 lang: en
-path: /en/events/2018/competitive-standard-constructed-league-2018-02-15/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-02-15'
 column_slug: null

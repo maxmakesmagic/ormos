@@ -2,7 +2,6 @@
 id: f0jjnfw5
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hs9t74d7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-pro-tour-los-angeles-finals-michael-pustilnik-vs-kamiel-cornelissen
 title: '2001 Pro Tour Los Angeles Finals: Michael Pustilnik vs. Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

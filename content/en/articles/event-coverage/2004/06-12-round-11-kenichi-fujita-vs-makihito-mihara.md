@@ -2,7 +2,6 @@
 id: 9hxpn71n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-11-kenichi-fujita-vs-makihito-mihara
 title: 'Round 11: Ken''ichi Fujita vs. Makihito Mihara'
 published: '2004-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aqjrk5wm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-first-gateway-tournament
 title: The First Gateway Tournament
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y1g7r210
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-08-22'
 column_slug: null

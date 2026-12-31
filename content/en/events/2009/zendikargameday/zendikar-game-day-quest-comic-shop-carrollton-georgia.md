@@ -2,7 +2,6 @@
 id: mzayay3k
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-quest-comic-shop-carrollton-georgia
 title: 'Zendikar Game Day: Quest Comic Shop, Carrollton, Georgia'
 published: null
 column_slug: null

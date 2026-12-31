@@ -2,7 +2,6 @@
 id: zpznx5xk
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-9-results
 title: Round 9 Results
 published: '2010-09-04'
 column_slug: null

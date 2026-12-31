@@ -2,7 +2,6 @@
 id: gv9yqha4
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs-2
 title: '準決勝: 諸藤 拓馬 vs. 大礒 正嗣'
 published: '2005-09-02'
 column_slug: null

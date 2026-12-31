@@ -2,7 +2,6 @@
 id: jkr25her
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2016-11-14/vintage-daily
 title: Vintage Daily
 published: '2016-11-14'
 column_slug: null

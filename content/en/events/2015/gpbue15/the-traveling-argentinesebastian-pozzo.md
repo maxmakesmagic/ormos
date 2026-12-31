@@ -2,7 +2,6 @@
 id: 4d6r55pa
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/the-traveling-argentinesebastian-pozzo
 title: The Traveling Argentine–Sebastian Pozzo
 published: '2015-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2j9k67e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-3rd-place-playoff-zombies-in-the-mirror
 title: '3rd Place Playoff: Zombies in the Mirror'
 published: '2006-07-30'
 column_slug: event-coverage

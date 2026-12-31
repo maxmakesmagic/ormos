@@ -2,7 +2,6 @@
 id: mh1e4d7p
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-8-standings
 title: Grand Prix Detroit Round 8 Standings
 published: '2013-09-14'
 column_slug: null

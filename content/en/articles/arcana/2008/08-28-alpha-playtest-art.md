@@ -2,7 +2,6 @@
 id: ngt2g5wf
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-28-alpha-playtest-art
 title: Alpha Playtest Art
 published: '2008-08-28'
 column_slug: arcana

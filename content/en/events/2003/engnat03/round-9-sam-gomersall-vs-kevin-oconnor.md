@@ -2,7 +2,6 @@
 id: hsg4fdx7
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-9-sam-gomersall-vs-kevin-oconnor
 title: 'Round 9: Sam Gomersall vs Kevin O’Connor'
 published: null
 column_slug: null

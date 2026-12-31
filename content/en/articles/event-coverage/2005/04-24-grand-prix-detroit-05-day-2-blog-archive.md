@@ -2,7 +2,6 @@
 id: tta9krvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-day-2-blog-archive
 title: Grand Prix Detroit 05 - Day 2 Blog Archive
 published: '2005-04-24'
 column_slug: event-coverage

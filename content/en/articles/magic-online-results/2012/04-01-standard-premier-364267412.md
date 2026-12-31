@@ -2,7 +2,6 @@
 id: hy28z42a
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/04-01-standard-premier-364267412
 title: 'Standard Premier #364267412'
 published: '2012-04-01'
 column_slug: magic-online-results

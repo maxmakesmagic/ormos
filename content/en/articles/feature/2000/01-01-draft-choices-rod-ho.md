@@ -2,7 +2,6 @@
 id: a3p254aj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-choices-rod-ho
 title: Draft Choices - Rod Ho
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3fwp98ft
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-18-dominaria-united-product-overview
 title: Dominaria United Product Overview
 published: '2022-08-18'
 column_slug: feature

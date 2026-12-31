@@ -2,7 +2,6 @@
 id: 72kr3nbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-10-my-invitational-votes-3
 title: My Invitational Votes
 published: '2006-03-10'
 column_slug: event-coverage

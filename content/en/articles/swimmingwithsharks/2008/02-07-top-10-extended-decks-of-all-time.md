@@ -2,7 +2,6 @@
 id: fkx9v0n7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/02-07-top-10-extended-decks-of-all-time
 title: Top 10 Extended Decks of All Time
 published: '2008-02-07'
 column_slug: swimmingwithsharks

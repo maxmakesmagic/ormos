@@ -2,7 +2,6 @@
 id: a882gfhg
 kind: event
 lang: est
-path: /est/events/2007/gpkra07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

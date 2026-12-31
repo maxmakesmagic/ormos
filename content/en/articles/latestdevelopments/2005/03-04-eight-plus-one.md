@@ -2,7 +2,6 @@
 id: f9bdmjxd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/03-04-eight-plus-one
 title: Eight Plus One
 published: '2005-03-04'
 column_slug: latestdevelopments

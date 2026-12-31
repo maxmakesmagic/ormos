@@ -2,7 +2,6 @@
 id: ygrejqrw
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/comeback-kid-controls-minneapolis
 title: Comeback Kid Controls Minneapolis!
 published: null
 column_slug: null

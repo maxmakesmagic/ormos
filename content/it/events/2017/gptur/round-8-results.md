@@ -2,7 +2,6 @@
 id: q01jrcwg
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1878b8wg
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-18-something-old-something-new
 title: Something old, something new
 published: '2003-04-18'
 column_slug: arcana

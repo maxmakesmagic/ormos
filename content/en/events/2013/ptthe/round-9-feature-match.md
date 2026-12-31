@@ -2,7 +2,6 @@
 id: n903s4b6
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-9-feature-match
 title: Round 9 Feature Match
 published: '2013-10-12'
 column_slug: null

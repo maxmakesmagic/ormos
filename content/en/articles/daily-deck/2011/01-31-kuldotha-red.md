@@ -2,7 +2,6 @@
 id: ht72y89b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-31-kuldotha-red
 title: Kuldotha Red
 published: '2011-01-31'
 column_slug: daily-deck

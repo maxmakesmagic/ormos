@@ -2,7 +2,6 @@
 id: 69h1n3d2
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-5-electrical-storms
 title: 'Round 5: Electrical Storms'
 published: '2012-10-19'
 column_slug: feature

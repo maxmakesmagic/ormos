@@ -2,7 +2,6 @@
 id: 5qwspbp9
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-10-choosing-to-draw-who-does-that
 title: 'Pro Tour–Austin Round 10: "Choosing to Draw? Who Does That?"'
 published: '2009-10-17'
 column_slug: null

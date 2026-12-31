@@ -2,7 +2,6 @@
 id: nrcwvpwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-13-pairings
 title: 'Grand Prix–Oakland: Round 13 Pairings'
 published: '2010-02-14'
 column_slug: event-coverage

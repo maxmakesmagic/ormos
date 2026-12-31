@@ -2,7 +2,6 @@
 id: 5yqdsy4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-09-video-feature-players-to-watch
 title: 'Video Feature: Players to Watch'
 published: '2011-06-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c61y0g0v
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/day-2-recap
 title: Day 2 Recap
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9t2se2gd
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-20-sealed-theros-block-sealed-champs-700881914
 title: 'Sealed Theros Block Sealed Champs #700881914'
 published: '2014-04-20'
 column_slug: magic-online-results

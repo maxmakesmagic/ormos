@@ -2,7 +2,6 @@
 id: 5nvef48w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/04-19-to-eldrazi-and-back
 title: To Eldrazi and Back
 published: '2010-04-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 9em45nnk
 kind: event
 lang: en
-path: /en/events/2004/brussels04/grand-prix-brussels-byes
 title: Grand Prix Brussels Byes
 published: null
 column_slug: null

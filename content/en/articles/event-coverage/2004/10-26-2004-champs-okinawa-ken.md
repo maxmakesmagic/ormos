@@ -2,7 +2,6 @@
 id: 1zcdg1bv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-okinawa-ken
 title: '2004 Champs: Okinawa-ken'
 published: '2004-10-26'
 column_slug: event-coverage

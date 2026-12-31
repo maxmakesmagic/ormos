@@ -2,7 +2,6 @@
 id: qvdwbad2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/08-27-momir-basic-daily-273911911
 title: 'Momir Basic Daily #273911911'
 published: '2011-08-27'
 column_slug: magic-online-results

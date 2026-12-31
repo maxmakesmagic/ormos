@@ -2,7 +2,6 @@
 id: 6rqqqh2e
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/01-18-breaking-points
 title: Breaking Points
 published: '2017-01-18'
 column_slug: magic-story

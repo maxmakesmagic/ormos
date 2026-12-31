@@ -2,7 +2,6 @@
 id: c633zkq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-8-blue-pairings
 title: Grand Prix-Nashville Round 8 Blue Pairings
 published: '2010-11-20'
 column_slug: event-coverage

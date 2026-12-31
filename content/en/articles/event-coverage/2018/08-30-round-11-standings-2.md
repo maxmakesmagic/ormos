@@ -2,7 +2,6 @@
 id: c3zb3wxe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-11-standings-2
 title: Round 11 Standings
 published: '2018-08-30'
 column_slug: event-coverage

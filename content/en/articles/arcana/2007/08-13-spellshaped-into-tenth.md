@@ -2,7 +2,6 @@
 id: 164mpyse
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-13-spellshaped-into-tenth
 title: Spellshaped into Tenth
 published: '2007-08-13'
 column_slug: arcana

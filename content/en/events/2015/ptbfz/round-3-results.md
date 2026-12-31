@@ -2,7 +2,6 @@
 id: b4e4075c
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-10-16'
 column_slug: null

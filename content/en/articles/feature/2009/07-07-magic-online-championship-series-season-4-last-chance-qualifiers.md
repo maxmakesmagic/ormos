@@ -2,7 +2,6 @@
 id: 4a8qmk7s
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-07-magic-online-championship-series-season-4-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 4 Last Chance Qualifiers
 published: '2009-07-07'
 column_slug: feature

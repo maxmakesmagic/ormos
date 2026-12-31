@@ -2,7 +2,6 @@
 id: 8a029x24
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

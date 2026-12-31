@@ -2,7 +2,6 @@
 id: m2ebyzqe
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/03-27-the-top-ten-best-shamans-in-standard
 title: The Top Ten Best Shamans in Standard
 published: '2008-03-27'
 column_slug: swimmingwithsharks

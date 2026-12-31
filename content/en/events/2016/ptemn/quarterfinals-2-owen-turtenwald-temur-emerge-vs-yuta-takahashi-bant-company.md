@@ -2,7 +2,6 @@
 id: 5d2y7c7s
 kind: event
 lang: en
-path: /en/events/2016/ptemn/quarterfinals-2-owen-turtenwald-temur-emerge-vs-yuta-takahashi-bant-company
 title: 'Quarterfinals: (2) Owen Turtenwald (Temur Emerge) vs. Yuta Takahashi (Bant
   Company)'
 published: '2016-08-07'

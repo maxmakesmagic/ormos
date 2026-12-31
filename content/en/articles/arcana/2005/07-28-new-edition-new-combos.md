@@ -2,7 +2,6 @@
 id: hzk4kjyp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-28-new-edition-new-combos
 title: New Edition, New Combos
 published: '2005-07-28'
 column_slug: arcana

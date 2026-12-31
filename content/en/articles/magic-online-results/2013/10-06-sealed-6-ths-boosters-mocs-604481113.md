@@ -2,7 +2,6 @@
 id: tmn7n8v8
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-06-sealed-6-ths-boosters-mocs-604481113
 title: 'Sealed 6 THS boosters MOCS #604481113'
 published: '2013-10-06'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 93sv8c03
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/10-25-increasing-your-rate-of-return
 title: Increasing Your Rate Of Return
 published: '2005-10-25'
 column_slug: seriousfun

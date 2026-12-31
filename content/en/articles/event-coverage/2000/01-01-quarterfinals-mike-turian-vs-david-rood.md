@@ -2,7 +2,6 @@
 id: 92ypc2xy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-mike-turian-vs-david-rood
 title: Quarterfinals - Mike Turian vs. David Rood
 published: '2000-01-01'
 column_slug: event-coverage

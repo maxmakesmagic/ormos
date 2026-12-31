@@ -2,7 +2,6 @@
 id: 4wkc7e3s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/12-10-what-do-you-know-part-ii
 title: What Do You Know, Part II
 published: '2007-12-10'
 column_slug: makingmagic

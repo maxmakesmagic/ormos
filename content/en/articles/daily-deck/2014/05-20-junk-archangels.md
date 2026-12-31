@@ -2,7 +2,6 @@
 id: 6gcfrmww
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-20-junk-archangels
 title: Junk Archangels
 published: '2014-05-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: rswj7jr0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/09-10-build-around-these
 title: Build-Around-These
 published: '2014-09-10'
 column_slug: limitedinformation

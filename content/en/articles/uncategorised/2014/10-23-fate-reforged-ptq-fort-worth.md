@@ -2,7 +2,6 @@
 id: r4hdp6w6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-23-fate-reforged-ptq-fort-worth
 title: Fate Reforged PTQ Fort Worth
 published: '2014-10-23'
 column_slug: uncategorised

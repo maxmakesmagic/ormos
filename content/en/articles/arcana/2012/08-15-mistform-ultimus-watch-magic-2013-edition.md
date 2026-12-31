@@ -2,7 +2,6 @@
 id: 9gr1cf44
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-15-mistform-ultimus-watch-magic-2013-edition
 title: 'Mistform Ultimus Watch: Magic 2013 Edition'
 published: '2012-08-15'
 column_slug: arcana

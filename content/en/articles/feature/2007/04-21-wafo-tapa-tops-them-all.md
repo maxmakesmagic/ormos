@@ -2,7 +2,6 @@
 id: 1xvwj435
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-21-wafo-tapa-tops-them-all
 title: Wafo-Tapa Tops Them All!
 published: '2007-04-21'
 column_slug: feature

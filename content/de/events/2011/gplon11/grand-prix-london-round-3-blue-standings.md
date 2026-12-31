@@ -2,7 +2,6 @@
 id: exwrwxgh
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-3-blue-standings
 title: Grand Prix London Round 3 Blue Standings
 published: '2011-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jktb21tx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-antoine-ruel-vs-olivier-ruel
 title: 'Round 6: Antoine Ruel vs. Olivier Ruel'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d0yzt6w6
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-7-standings-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 7 Standings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2hcmn0ea
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-09-17'
 column_slug: null

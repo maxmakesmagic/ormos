@@ -2,7 +2,6 @@
 id: bcdqe58z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-16-four-color-vial
 title: Four-Color Vial
 published: '2011-11-16'
 column_slug: daily-deck

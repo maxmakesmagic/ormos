@@ -2,7 +2,6 @@
 id: nca3z4e7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/10-10-mana-zoom
 title: Mana Zoom
 published: '2012-10-10'
 column_slug: limitedinformation

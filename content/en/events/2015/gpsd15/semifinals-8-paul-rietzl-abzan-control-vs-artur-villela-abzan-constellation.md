@@ -2,7 +2,6 @@
 id: tksza1va
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/semifinals-8-paul-rietzl-abzan-control-vs-artur-villela-abzan-constellation
 title: 'Semifinals: (8) Paul Rietzl (Abzan Control) vs. Artur Villela (Abzan Constellation)'
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9x4e7jxf
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-12-feature-match-paulo-vitor-damo-da-rosa-vs-sergio-ramadan
 title: 'ROUND 12 FEATURE MATCH: PAULO VITOR DAMO DA ROSA VS. SERGIO RAMADAN'
 published: '2014-03-16'
 column_slug: feature

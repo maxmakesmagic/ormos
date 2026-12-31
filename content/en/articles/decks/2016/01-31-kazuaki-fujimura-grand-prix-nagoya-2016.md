@@ -2,7 +2,6 @@
 id: 6x197x07
 kind: article
 lang: en
-path: /en/articles/decks/2016/01-31-kazuaki-fujimura-grand-prix-nagoya-2016
 title: Kazuaki Fujimura - Grand Prix Nagoya 2016
 published: '2016-01-31'
 column_slug: decks

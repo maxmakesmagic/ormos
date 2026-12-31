@@ -2,7 +2,6 @@
 id: nzvnmgs7
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-08-magic-online-announcements-december-8-2015
 title: Magic Online Announcements December 8, 2015
 published: '2015-12-08'
 column_slug: magiconline

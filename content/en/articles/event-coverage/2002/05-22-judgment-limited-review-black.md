@@ -2,7 +2,6 @@
 id: kkem4n2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-22-judgment-limited-review-black
 title: 'Judgment Limited Review: Black'
 published: '2002-05-22'
 column_slug: event-coverage

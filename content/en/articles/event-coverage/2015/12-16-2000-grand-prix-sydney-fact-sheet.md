@@ -2,7 +2,6 @@
 id: nen00076
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-sydney-fact-sheet
 title: 2000 Grand Prix Sydney Fact Sheet
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n1g3wndn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-three-cory-ferguson-vs-noah-weil
 title: Feature Match Round Three - Cory Ferguson vs Noah Weil
 published: null
 column_slug: event-coverage

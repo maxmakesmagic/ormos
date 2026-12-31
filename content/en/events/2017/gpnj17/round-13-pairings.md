@@ -2,7 +2,6 @@
 id: yn82c72z
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-03-12'
 column_slug: null

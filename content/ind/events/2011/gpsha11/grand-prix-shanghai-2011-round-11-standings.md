@@ -2,7 +2,6 @@
 id: qj7cf57b
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-11-standings
 title: Grand Prix Shanghai 2011 - Round 11 Standings
 published: '2011-08-21'
 column_slug: null

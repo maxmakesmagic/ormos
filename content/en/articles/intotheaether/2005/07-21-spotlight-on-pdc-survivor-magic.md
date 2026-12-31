@@ -2,7 +2,6 @@
 id: mfw779kn
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/07-21-spotlight-on-pdc-survivor-magic
 title: Spotlight on PDC & Survivor Magic
 published: '2005-07-21'
 column_slug: intotheaether

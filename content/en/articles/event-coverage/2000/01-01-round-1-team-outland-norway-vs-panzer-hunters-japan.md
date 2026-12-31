@@ -2,7 +2,6 @@
 id: njg2y8k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-team-outland-norway-vs-panzer-hunters-japan
 title: 'Round 1: Team Outland (Norway) vs. Panzer Hunters (Japan)'
 published: '2000-01-01'
 column_slug: event-coverage

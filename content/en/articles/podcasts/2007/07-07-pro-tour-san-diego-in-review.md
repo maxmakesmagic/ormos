@@ -2,7 +2,6 @@
 id: 971c5g7g
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/07-07-pro-tour-san-diego-in-review
 title: Pro Tour-San Diego in Review
 published: '2007-07-07'
 column_slug: podcasts

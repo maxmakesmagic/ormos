@@ -2,7 +2,6 @@
 id: 8vn8144t
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-20-why-i-decided-not-to-do-emrakul-and-how-we-shipped-it-anyway
 title: Why I Decided Not to Do Emrakul, and How We Shipped It Anyway
 published: '2023-03-20'
 column_slug: mtg-arena

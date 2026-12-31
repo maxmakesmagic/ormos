@@ -2,7 +2,6 @@
 id: k2y0dd8k
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/03-16-natures-will
 title: Nature's Will
 published: '2005-03-16'
 column_slug: singlecardstrategies

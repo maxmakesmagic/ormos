@@ -2,7 +2,6 @@
 id: fr994sq5
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-10-magic-online-announcements-september-10-2019
 title: Magic Online Announcements, September 10, 2019
 published: '2019-09-10'
 column_slug: magiconline

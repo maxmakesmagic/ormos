@@ -2,7 +2,6 @@
 id: yn7mp3sx
 kind: event
 lang: cs
-path: /cs/events/2002/mastersosa02/yn7mp3sx
 title: Untitled document
 published: null
 column_slug: null

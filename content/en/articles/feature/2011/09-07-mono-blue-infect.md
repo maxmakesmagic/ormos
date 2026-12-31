@@ -2,7 +2,6 @@
 id: w4vpkm8b
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-07-mono-blue-infect
 title: Mono-Blue Infect
 published: '2011-09-07'
 column_slug: feature

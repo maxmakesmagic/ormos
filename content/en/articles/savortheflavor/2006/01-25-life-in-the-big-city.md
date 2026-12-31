@@ -2,7 +2,6 @@
 id: rg0k76ed
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/01-25-life-in-the-big-city
 title: Life in the Big City
 published: '2006-01-25'
 column_slug: savortheflavor

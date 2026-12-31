@@ -2,7 +2,6 @@
 id: ms2b088n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-12-results
 title: 'Grand Prix–Kuala Lumpur: Round 12 Results'
 published: '2010-03-13'
 column_slug: event-coverage

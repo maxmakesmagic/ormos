@@ -2,7 +2,6 @@
 id: 95dv7019
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-27-ad-nauseam
 title: Ad Nauseam
 published: '2013-06-27'
 column_slug: feature

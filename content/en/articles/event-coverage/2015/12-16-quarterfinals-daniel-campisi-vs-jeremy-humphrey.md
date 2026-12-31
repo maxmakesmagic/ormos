@@ -2,7 +2,6 @@
 id: a4c2apg9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-daniel-campisi-vs-jeremy-humphrey
 title: 'Quarterfinals: Daniel Campisi vs. Jeremy Humphrey'
 published: '2015-12-16'
 column_slug: event-coverage

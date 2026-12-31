@@ -2,7 +2,6 @@
 id: mfgzqemf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2007-regionals
 title: 2007 Regionals
 published: null
 column_slug: event-coverage

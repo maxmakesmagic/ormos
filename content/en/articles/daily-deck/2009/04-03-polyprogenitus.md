@@ -2,7 +2,6 @@
 id: ag57gg5q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-03-polyprogenitus
 title: PolyProgenitus
 published: '2009-04-03'
 column_slug: daily-deck

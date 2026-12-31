@@ -2,7 +2,6 @@
 id: 39cfkg6s
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-07-08'
 column_slug: null

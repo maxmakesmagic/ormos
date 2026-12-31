@@ -2,7 +2,6 @@
 id: 9emhz1wc
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-08-tenth-edition-nekrataal-art
 title: Tenth Edition Nekrataal Art
 published: '2007-01-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cw32x9h4
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-19-kamigawa-remix
 title: Kamigawa Remix
 published: '2022-04-19'
 column_slug: magiconline

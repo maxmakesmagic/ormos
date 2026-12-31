@@ -2,7 +2,6 @@
 id: b4wxcrq1
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-01-15/standard-preliminary
 title: Standard Preliminary
 published: '2021-01-15'
 column_slug: null

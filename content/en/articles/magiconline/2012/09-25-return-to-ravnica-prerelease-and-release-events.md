@@ -2,7 +2,6 @@
 id: ww30kwnk
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/09-25-return-to-ravnica-prerelease-and-release-events
 title: Return to Ravnica Prerelease and Release Events
 published: '2012-09-25'
 column_slug: magiconline

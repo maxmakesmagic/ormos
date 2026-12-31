@@ -2,7 +2,6 @@
 id: 5e2v7k84
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-7-green-standings
 title: ROUND 7 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

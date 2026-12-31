@@ -2,7 +2,6 @@
 id: ccxbepek
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-29-conspiracies-abound
 title: Conspiracies Abound
 published: '2014-04-29'
 column_slug: arcana

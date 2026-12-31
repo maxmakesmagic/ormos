@@ -2,7 +2,6 @@
 id: t2ez22yr
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/4-vs
 title: 'ラウンド 4: 大塚 高太郎 vs. 岡本 尋'
 published: null
 column_slug: null

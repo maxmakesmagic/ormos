@@ -2,7 +2,6 @@
 id: p30z54pn
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-01-07'
 column_slug: null

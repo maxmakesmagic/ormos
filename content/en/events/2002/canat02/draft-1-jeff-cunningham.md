@@ -2,7 +2,6 @@
 id: mc6wdrse
 kind: event
 lang: en
-path: /en/events/2002/canat02/draft-1-jeff-cunningham
 title: 'Draft 1: Jeff Cunningham'
 published: null
 column_slug: null

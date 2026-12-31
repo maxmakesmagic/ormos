@@ -2,7 +2,6 @@
 id: s1j8h1pr
 kind: event
 lang: de
-path: /de/events/2007/prereleases-mor/morningtide-worldwide-prerelease-fact-sheet
 title: Morgenluft Prerelease Fact Sheet
 published: null
 column_slug: null

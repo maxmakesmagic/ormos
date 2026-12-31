@@ -2,7 +2,6 @@
 id: w762q3eh
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-17-grand-prix-shanghai-event-information
 title: Grand Prix Shanghai Event Information
 published: '2012-05-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rf0gvdam
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/02-15-act-two-of-three
 title: Act Two of Three
 published: '2007-02-15'
 column_slug: savortheflavor

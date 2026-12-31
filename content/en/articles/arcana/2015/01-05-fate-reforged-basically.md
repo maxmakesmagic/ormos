@@ -2,7 +2,6 @@
 id: x79jh6f7
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-05-fate-reforged-basically
 title: Fate Reforged, Basically
 published: '2015-01-05'
 column_slug: arcana

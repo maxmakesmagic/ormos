@@ -2,7 +2,6 @@
 id: 2yj31qdy
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/09-03-building-on-a-budget-wizards
 title: Building On A Budget - Wizards
 published: '2003-09-03'
 column_slug: buildingonabudget

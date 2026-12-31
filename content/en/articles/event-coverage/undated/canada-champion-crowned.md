@@ -2,7 +2,6 @@
 id: sbxmxq8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/canada-champion-crowned
 title: Canada Champion Crowned
 published: null
 column_slug: event-coverage

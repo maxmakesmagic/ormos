@@ -2,7 +2,6 @@
 id: ct9yj96j
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-07-30'
 column_slug: null

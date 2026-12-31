@@ -2,7 +2,6 @@
 id: zf5tzhgn
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpbei13/grand-prix-beijing-round-15-results
 title: Grand Prix Beijing Round 15 Results
 published: '2013-05-12'
 column_slug: null

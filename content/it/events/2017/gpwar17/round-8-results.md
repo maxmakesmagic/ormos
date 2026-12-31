@@ -2,7 +2,6 @@
 id: hgpadzk0
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-11-11'
 column_slug: null

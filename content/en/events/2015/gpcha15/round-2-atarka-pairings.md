@@ -2,7 +2,6 @@
 id: jyzq0e0b
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-2-atarka-pairings
 title: ROUND 2 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

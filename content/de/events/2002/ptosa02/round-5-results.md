@@ -2,7 +2,6 @@
 id: p50xnh54
 kind: event
 lang: de
-path: /de/events/2002/ptosa02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hkntwehs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-12-results
 title: Grand Prix Singapore 05 - Round 12 Results
 published: '2005-03-19'
 column_slug: event-coverage

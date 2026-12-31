@@ -2,7 +2,6 @@
 id: mb98g745
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/05-17-get-ready-for-historic-anthology-5
 title: Get Ready for Historic Anthology 5
 published: '2021-05-17'
 column_slug: mtg-arena

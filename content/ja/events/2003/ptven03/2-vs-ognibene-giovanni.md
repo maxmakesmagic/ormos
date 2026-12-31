@@ -2,7 +2,6 @@
 id: 3txjmq8z
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/2-vs-ognibene-giovanni
 title: 'ラウンド 2: 藤田修 vs. Ognibene Giovanni'
 published: null
 column_slug: null

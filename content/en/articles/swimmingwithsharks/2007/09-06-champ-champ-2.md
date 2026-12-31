@@ -2,7 +2,6 @@
 id: m62pbsep
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/09-06-champ-champ-2
 title: Champ Champ
 published: '2007-09-06'
 column_slug: swimmingwithsharks

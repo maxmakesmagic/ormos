@@ -2,7 +2,6 @@
 id: naj6w2z4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-16-announcing-gatecrash
 title: Announcing Gatecrash
 published: '2012-07-16'
 column_slug: arcana

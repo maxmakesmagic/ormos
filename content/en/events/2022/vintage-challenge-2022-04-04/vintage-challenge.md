@@ -2,7 +2,6 @@
 id: neb0bt98
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-04-04/vintage-challenge
 title: Vintage Challenge
 published: '2022-04-04'
 column_slug: null

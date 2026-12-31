@@ -2,7 +2,6 @@
 id: y8sq406j
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-good-games-sydney-australia
 title: 'Zendikar Game Day: Good Games, Sydney, Australia'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qepeawc
 kind: event
 lang: it
-path: /it/events/2006/worlds06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

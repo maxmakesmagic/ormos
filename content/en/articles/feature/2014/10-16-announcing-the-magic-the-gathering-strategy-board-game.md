@@ -2,7 +2,6 @@
 id: xr1nr99z
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-16-announcing-the-magic-the-gathering-strategy-board-game
 title: 'Announcing the Magic: The Gathering Strategy Board Game'
 published: '2014-10-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pwttv68c
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-06-kaladesh-drivers-ed
 title: Kaladesh Driver's Ed
 published: '2016-10-06'
 column_slug: feature

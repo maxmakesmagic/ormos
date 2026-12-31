@@ -2,7 +2,6 @@
 id: rd079f37
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-the-long-and-winding-road-the-1995-magic-world-championships
 title: 'The Long and Winding Road: The 1995 Magic World Championships'
 published: '2009-02-16'
 column_slug: feature

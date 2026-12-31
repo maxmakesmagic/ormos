@@ -2,7 +2,6 @@
 id: cdp6126v
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-quarterfinals-rising-to-the-occasion
 title: 'Quarterfinals: Rising to the Occasion'
 published: '2012-05-13'
 column_slug: feature

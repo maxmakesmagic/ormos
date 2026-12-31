@@ -2,7 +2,6 @@
 id: bqqrpsen
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-9-pairings
 title: Round 9 Pairings
 published: '2015-10-31'
 column_slug: null

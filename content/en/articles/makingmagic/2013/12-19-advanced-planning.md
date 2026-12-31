@@ -2,7 +2,6 @@
 id: 8a5g65bq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-19-advanced-planning
 title: Advanced Planning
 published: '2013-12-19'
 column_slug: makingmagic

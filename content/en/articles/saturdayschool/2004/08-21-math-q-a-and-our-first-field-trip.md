@@ -2,7 +2,6 @@
 id: t1etj7s2
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/08-21-math-q-a-and-our-first-field-trip
 title: Math, Q&A, and Our First Field Trip
 published: '2004-08-21'
 column_slug: saturdayschool

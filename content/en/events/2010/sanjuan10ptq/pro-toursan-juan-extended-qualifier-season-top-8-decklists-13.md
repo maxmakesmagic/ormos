@@ -2,7 +2,6 @@
 id: 5mtftmg0
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10ptq/pro-toursan-juan-extended-qualifier-season-top-8-decklists-13
 title: 'Pro Tour–San Juan Extended Qualifier Season: Top 8 Decklists'
 published: null
 column_slug: null

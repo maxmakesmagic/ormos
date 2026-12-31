@@ -2,7 +2,6 @@
 id: 2q3b5nmz
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

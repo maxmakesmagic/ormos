@@ -2,7 +2,6 @@
 id: jne8p953
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-11-02'
 column_slug: null

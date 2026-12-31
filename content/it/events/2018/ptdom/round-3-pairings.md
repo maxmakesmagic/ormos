@@ -2,7 +2,6 @@
 id: gtqjec1v
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-3-pairings
 title: Round 3 Pairings
 published: '2018-05-30'
 column_slug: null

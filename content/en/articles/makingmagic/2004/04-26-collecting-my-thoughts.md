@@ -2,7 +2,6 @@
 id: bry6w037
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/04-26-collecting-my-thoughts
 title: Collecting My Thoughts
 published: '2004-04-26'
 column_slug: makingmagic

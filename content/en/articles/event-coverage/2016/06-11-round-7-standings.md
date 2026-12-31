@@ -2,7 +2,6 @@
 id: zqmtgj0y
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-06-11'
 column_slug: event-coverage

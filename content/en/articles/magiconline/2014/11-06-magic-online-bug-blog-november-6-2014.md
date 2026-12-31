@@ -2,7 +2,6 @@
 id: 73xemygj
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/11-06-magic-online-bug-blog-november-6-2014
 title: Magic Online Bug Blog November 6, 2014
 published: '2014-11-06'
 column_slug: magiconline

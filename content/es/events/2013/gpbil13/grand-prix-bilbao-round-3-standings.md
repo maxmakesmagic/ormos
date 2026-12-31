@@ -2,7 +2,6 @@
 id: 8rwsn6f3
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-3-standings
 title: Grand Prix Bilbao Round 3 Standings
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hq4fg4tn
 kind: deck
 lang: en
-path: /en/decks/mol176892-hq4fg4tn
 title: Magic Online Premier Event Top 8 Decklists (mol176892)
 published: null
 event_code: null

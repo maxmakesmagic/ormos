@@ -2,7 +2,6 @@
 id: 4038bhgn
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-01-07'
 column_slug: null

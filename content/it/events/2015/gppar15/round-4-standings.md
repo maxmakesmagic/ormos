@@ -2,7 +2,6 @@
 id: 80aspx4a
 kind: event
 lang: it
-path: /it/events/2015/gppar15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-05-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3mggkmng
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/03-12-aventuras
 title: Aventuras
 published: '2010-03-12'
 column_slug: latestdevelopments

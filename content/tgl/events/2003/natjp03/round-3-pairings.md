@@ -2,7 +2,6 @@
 id: 8zz7c2q2
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 46pz45vk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/10-29-its-a-process
 title: It's a Process
 published: '2013-10-29'
 column_slug: seriousfun

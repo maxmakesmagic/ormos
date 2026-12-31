@@ -2,7 +2,6 @@
 id: z1rhfdyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-06-live-coverage-of-2002-grand-prix-cleveland
 title: Live Coverage of 2002 Grand Prix Cleveland
 published: '2002-09-06'
 column_slug: event-coverage

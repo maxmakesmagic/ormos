@@ -2,7 +2,6 @@
 id: vrzk4zq9
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-4-feature-match-going-for-the-gold
 title: 'Round 4 Feature Match: Going for the Gold'
 published: '2012-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 478f3bws
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kca24646
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-29-pairings-round-10
 title: Pairings Round 10
 published: '2008-08-29'
 column_slug: event-coverage

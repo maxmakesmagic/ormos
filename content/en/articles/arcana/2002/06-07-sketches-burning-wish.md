@@ -2,7 +2,6 @@
 id: jd2hg5zm
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-07-sketches-burning-wish
 title: 'Sketches: Burning Wish'
 published: '2002-06-07'
 column_slug: arcana

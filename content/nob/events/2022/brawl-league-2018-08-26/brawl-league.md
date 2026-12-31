@@ -2,7 +2,6 @@
 id: z80kvhnj
 kind: event
 lang: nob
-path: /nob/events/2022/brawl-league-2018-08-26/brawl-league
 title: Brawl League
 published: '2018-08-26'
 column_slug: null

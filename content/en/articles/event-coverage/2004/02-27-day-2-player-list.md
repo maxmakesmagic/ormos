@@ -2,7 +2,6 @@
 id: fph39zxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-day-2-player-list
 title: Day 2 Player List
 published: '2004-02-27'
 column_slug: event-coverage

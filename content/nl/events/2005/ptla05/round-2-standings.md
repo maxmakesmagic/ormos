@@ -2,7 +2,6 @@
 id: kb1p6k0v
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

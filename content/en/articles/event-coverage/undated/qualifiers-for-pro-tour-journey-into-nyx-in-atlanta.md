@@ -2,7 +2,6 @@
 id: dhy09cc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/qualifiers-for-pro-tour-journey-into-nyx-in-atlanta
 title: Qualifiers for Pro Tour Journey into Nyx in Atlanta
 published: null
 column_slug: event-coverage

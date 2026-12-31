@@ -2,7 +2,6 @@
 id: hdgf6pt3
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-25-announcing-zendikar
 title: Announcing Zendikar
 published: '2009-03-25'
 column_slug: feature

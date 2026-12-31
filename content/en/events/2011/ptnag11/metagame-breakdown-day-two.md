@@ -2,7 +2,6 @@
 id: vmxvr1db
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/metagame-breakdown-day-two
 title: 'Metagame Breakdown: Day Two'
 published: '2011-06-11'
 column_slug: null

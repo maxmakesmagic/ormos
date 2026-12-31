@@ -2,7 +2,6 @@
 id: 2cv9x145
 kind: event
 lang: est
-path: /est/events/2007/gpkra07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

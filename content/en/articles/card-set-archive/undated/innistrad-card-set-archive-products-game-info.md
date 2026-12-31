@@ -2,7 +2,6 @@
 id: ps4ewp0v
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/innistrad-card-set-archive-products-game-info
 title: INNISTRAD - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: am9ff14m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-stage-2-round-1-feature-match-flashy-finales
 title: 'Stage 2 Round 1 Feature Match: Flashy Finales'
 published: '2013-08-03'
 column_slug: event-coverage

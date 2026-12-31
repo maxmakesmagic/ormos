@@ -2,7 +2,6 @@
 id: 66rdr4gs
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/07-22-first-glances-at-m11
 title: First Glances at M11
 published: '2010-07-22'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: wdr2z407
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2024/06-20-magic-the-gathering-assassins-creed-art-cards
 title: 'Magic: The Gathering® – Assassin''s Creed® Art Cards'
 published: '2024-06-20'
 column_slug: card-image-gallery

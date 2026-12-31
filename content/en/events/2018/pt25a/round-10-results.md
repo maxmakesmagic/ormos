@@ -2,7 +2,6 @@
 id: 54hkc616
 kind: event
 lang: en
-path: /en/events/2018/pt25a/round-10-results
 title: Round 10 Results
 published: '2018-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vnj327bc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-5-feature-match-timo-schunemann-vs-luca-rozza
 title: Round 5 Feature Match - Timo Schünemann vs. Luca Rozza
 published: '2014-02-15'
 column_slug: event-coverage

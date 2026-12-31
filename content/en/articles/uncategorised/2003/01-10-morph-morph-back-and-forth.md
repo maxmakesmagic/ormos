@@ -2,7 +2,6 @@
 id: mw10n1yh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2003/01-10-morph-morph-back-and-forth
 title: Morph, Morph, Back and Forth
 published: '2003-01-10'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 1dt773wd
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-kyoto-2018-1dt773wd
 title: Finals Decklists of Grand Prix Kyoto 2018
 published: 2018-03-25
 event_code: null

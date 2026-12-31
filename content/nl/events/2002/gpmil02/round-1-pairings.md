@@ -2,7 +2,6 @@
 id: 02zy2shz
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

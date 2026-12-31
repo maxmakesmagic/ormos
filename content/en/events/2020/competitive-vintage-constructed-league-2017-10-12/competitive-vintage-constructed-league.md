@@ -2,7 +2,6 @@
 id: 1sf51x6y
 kind: event
 lang: en
-path: /en/events/2020/competitive-vintage-constructed-league-2017-10-12/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-10-12'
 column_slug: null

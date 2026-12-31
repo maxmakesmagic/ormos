@@ -2,7 +2,6 @@
 id: zwdvqtwp
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

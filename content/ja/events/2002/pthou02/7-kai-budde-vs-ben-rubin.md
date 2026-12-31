@@ -2,7 +2,6 @@
 id: 65s5t3f7
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/7-kai-budde-vs-ben-rubin
 title: 'ラウンド 7: Kai Budde vs. Ben Rubin'
 published: null
 column_slug: null

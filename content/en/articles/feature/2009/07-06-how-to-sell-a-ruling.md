@@ -2,7 +2,6 @@
 id: xrrgwjn6
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-06-how-to-sell-a-ruling
 title: How to Sell a Ruling
 published: '2009-07-06'
 column_slug: feature

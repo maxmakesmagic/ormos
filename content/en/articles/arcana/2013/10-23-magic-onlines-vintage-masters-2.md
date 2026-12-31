@@ -2,7 +2,6 @@
 id: xzwct07j
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-23-magic-onlines-vintage-masters-2
 title: Magic Online's Vintage Masters
 published: '2013-10-23'
 column_slug: arcana

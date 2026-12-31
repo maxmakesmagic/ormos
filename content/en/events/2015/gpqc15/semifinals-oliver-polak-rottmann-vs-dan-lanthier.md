@@ -2,7 +2,6 @@
 id: dkfzng65
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/semifinals-oliver-polak-rottmann-vs-dan-lanthier
 title: 'Semifinals: Oliver Polak-Rottmann vs. Dan Lanthier'
 published: '2015-10-25'
 column_slug: null

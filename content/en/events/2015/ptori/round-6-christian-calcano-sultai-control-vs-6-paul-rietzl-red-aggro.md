@@ -2,7 +2,6 @@
 id: frcbsg68
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-6-christian-calcano-sultai-control-vs-6-paul-rietzl-red-aggro
 title: 'Round 6: Christian Calcano (Sultai Control) vs. (6) Paul Rietzl (Red Aggro)'
 published: '2015-07-31'
 column_slug: null

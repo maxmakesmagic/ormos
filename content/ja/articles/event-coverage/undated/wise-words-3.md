@@ -2,7 +2,6 @@
 id: 3ymzqyf2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-3
 title: Wise Words：マスターズ全成績
 published: null
 column_slug: event-coverage

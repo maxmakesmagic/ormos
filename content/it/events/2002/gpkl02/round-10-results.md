@@ -2,7 +2,6 @@
 id: jgashj9t
 kind: event
 lang: it
-path: /it/events/2002/gpkl02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

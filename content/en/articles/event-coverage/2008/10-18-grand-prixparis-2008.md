@@ -2,7 +2,6 @@
 id: rh130b55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prixparis-2008
 title: Grand Prix–Paris 2008
 published: '2008-10-18'
 column_slug: event-coverage

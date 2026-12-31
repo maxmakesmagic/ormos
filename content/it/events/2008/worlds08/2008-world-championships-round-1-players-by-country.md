@@ -2,7 +2,6 @@
 id: y0sh7qdh
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-1-players-by-country
 title: '2008 World Championships: Round 1 Players By Country'
 published: '2008-10-18'
 column_slug: null

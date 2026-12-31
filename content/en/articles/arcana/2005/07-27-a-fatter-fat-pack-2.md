@@ -2,7 +2,6 @@
 id: ejhyzn91
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-27-a-fatter-fat-pack-2
 title: A Fatter Fat Pack
 published: '2005-07-27'
 column_slug: arcana

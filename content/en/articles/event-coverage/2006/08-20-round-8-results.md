@@ -2,7 +2,6 @@
 id: pb3q57h4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-8-results
 title: Round 8 Results
 published: '2006-08-20'
 column_slug: event-coverage

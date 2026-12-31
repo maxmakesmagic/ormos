@@ -2,7 +2,6 @@
 id: cvsr3y4m
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/02-28-amonkhet-rptq-decklists-stockholm
 title: Amonkhet RPTQ Decklists Stockholm
 published: '2017-02-28'
 column_slug: rptq-top-8-decklists

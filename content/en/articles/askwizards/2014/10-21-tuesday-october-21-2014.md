@@ -2,7 +2,6 @@
 id: f0vzrtj2
 kind: article
 lang: en
-path: /en/articles/askwizards/2014/10-21-tuesday-october-21-2014
 title: Tuesday, October 21, 2014
 published: '2014-10-21'
 column_slug: askwizards

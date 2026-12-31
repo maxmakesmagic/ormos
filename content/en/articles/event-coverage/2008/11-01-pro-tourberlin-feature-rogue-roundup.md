@@ -2,7 +2,6 @@
 id: w4z1fqh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-rogue-roundup
 title: 'Pro Tour–Berlin Feature: Rogue Roundup'
 published: '2008-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yrhqw1mh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-saturday-12-50-a-m-reflections-on-theros-part-2
 title: Saturday, 12:50 a.m. – Reflections on Theros, Part 2
 published: '2014-01-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5chy6y1q
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/07-23-double-masters-magic-online-edition-and-gen-con-online
 title: 'Double Masters: Magic Online Edition and Gen Con Online'
 published: '2020-07-23'
 column_slug: magiconline

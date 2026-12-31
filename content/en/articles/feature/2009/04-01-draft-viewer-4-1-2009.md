@@ -2,7 +2,6 @@
 id: gvd2eajc
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-01-draft-viewer-4-1-2009
 title: 'Draft Viewer: 4/1/2009'
 published: '2009-04-01'
 column_slug: feature

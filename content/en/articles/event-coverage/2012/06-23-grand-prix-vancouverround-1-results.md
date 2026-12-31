@@ -2,7 +2,6 @@
 id: 34tvd541
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-1-results
 title: Grand Prix VancouverRound 1 Results
 published: '2012-06-23'
 column_slug: event-coverage

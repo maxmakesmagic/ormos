@@ -2,7 +2,6 @@
 id: sr19qyrv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/06-01-a-boy-and-his-cube-not-the-tom-lapille-version
 title: A Boy and His Cube (Not the Tom LaPille Version)
 published: '2010-06-01'
 column_slug: seriousfun

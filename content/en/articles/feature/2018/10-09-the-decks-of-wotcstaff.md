@@ -2,7 +2,6 @@
 id: jszz7yb0
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-09-the-decks-of-wotcstaff
 title: 'The Decks of #WOTCSTAFF'
 published: '2018-10-09'
 column_slug: feature

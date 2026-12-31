@@ -2,7 +2,6 @@
 id: 2ja5sz2c
 kind: event
 lang: en
-path: /en/events/2021/legacy-premier-2020-01-19/legacy-premier
 title: Legacy Premier
 published: '2020-01-19'
 column_slug: null

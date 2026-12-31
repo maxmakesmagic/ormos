@@ -2,7 +2,6 @@
 id: 6bcamz64
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/top-8-players
 title: TOP 8 PLAYERS
 published: '2015-02-22'
 column_slug: null

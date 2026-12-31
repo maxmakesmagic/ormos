@@ -2,7 +2,6 @@
 id: wdf7ywht
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-feature-match-jon-chan-vs-glenn-shanley
 title: Round 10 Feature Match - Jon Chan vs. Glenn Shanley
 published: '2000-01-01'
 column_slug: feature

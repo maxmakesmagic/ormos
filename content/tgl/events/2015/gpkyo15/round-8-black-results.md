@@ -2,7 +2,6 @@
 id: h6k5vy20
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-8-black-results
 title: ROUND 8 BLACK RESULTS
 published: '2015-04-17'
 column_slug: null

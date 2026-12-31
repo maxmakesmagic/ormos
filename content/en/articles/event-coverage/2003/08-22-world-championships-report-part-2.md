@@ -2,7 +2,6 @@
 id: cwdpvzv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-world-championships-report-part-2
 title: World Championships Report, Part 2
 published: '2003-08-22'
 column_slug: event-coverage

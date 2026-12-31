@@ -2,7 +2,6 @@
 id: qspwsdqz
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-09-magic-online-bug-blog-march-9-2017
 title: Magic Online Bug Blog March 9, 2017
 published: '2017-03-09'
 column_slug: magiconline

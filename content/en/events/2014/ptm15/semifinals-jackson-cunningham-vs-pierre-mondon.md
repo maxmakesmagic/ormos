@@ -2,7 +2,6 @@
 id: 195sgj48
 kind: event
 lang: en
-path: /en/events/2014/ptm15/semifinals-jackson-cunningham-vs-pierre-mondon
 title: 'SEMIFINALS: JACKSON CUNNINGHAM VS. PIERRE MONDON'
 published: '2014-08-04'
 column_slug: null

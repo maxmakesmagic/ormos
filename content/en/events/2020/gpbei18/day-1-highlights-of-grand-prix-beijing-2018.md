@@ -2,7 +2,6 @@
 id: 22radx87
 kind: event
 lang: en
-path: /en/events/2020/gpbei18/day-1-highlights-of-grand-prix-beijing-2018
 title: Day 1 Highlights of Grand Prix Beijing 2018
 published: '2018-05-05'
 column_slug: null

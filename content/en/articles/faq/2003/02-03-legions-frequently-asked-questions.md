@@ -2,7 +2,6 @@
 id: hd6hgwpj
 kind: article
 lang: en
-path: /en/articles/faq/2003/02-03-legions-frequently-asked-questions
 title: Legions Frequently Asked Questions
 published: '2003-02-03'
 column_slug: faq

@@ -2,7 +2,6 @@
 id: k11tqgad
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-14-pairings
 title: Grand Prix Detroit 05 - Round 14 Pairings
 published: '2005-04-24'
 column_slug: event-coverage

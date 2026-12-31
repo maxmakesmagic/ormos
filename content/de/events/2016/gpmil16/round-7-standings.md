@@ -2,7 +2,6 @@
 id: sgrzqc0q
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-12-10'
 column_slug: null

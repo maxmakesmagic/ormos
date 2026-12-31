@@ -2,7 +2,6 @@
 id: 466tr5dg
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-03-13'
 column_slug: null

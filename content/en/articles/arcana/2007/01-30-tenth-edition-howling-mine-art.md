@@ -2,7 +2,6 @@
 id: 473q931a
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-30-tenth-edition-howling-mine-art
 title: Tenth Edition Howling Mine Art
 published: '2007-01-30'
 column_slug: arcana

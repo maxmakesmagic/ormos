@@ -2,7 +2,6 @@
 id: yzjmqhpr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-semifinals-topdeck-of-the-ages
 title: 'Semifinals: Topdeck of the Ages'
 published: '2006-03-05'
 column_slug: event-coverage

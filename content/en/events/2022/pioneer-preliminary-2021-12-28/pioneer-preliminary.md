@@ -2,7 +2,6 @@
 id: gkf4chwv
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2021-12-28/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-12-28'
 column_slug: null

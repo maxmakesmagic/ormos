@@ -2,7 +2,6 @@
 id: 2p7g7tm9
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-7
 title: Pairings Round 7
 published: '2008-10-18'
 column_slug: null

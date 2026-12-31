@@ -2,7 +2,6 @@
 id: p42ew1dt
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/the-hardest-point
 title: The Hardest Point
 published: '2016-07-31'
 column_slug: null

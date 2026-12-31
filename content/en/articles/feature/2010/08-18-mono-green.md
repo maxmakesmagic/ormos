@@ -2,7 +2,6 @@
 id: 97yq2cbt
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-18-mono-green
 title: Mono-Green
 published: '2010-08-18'
 column_slug: feature

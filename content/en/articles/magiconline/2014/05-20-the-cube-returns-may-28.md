@@ -2,7 +2,6 @@
 id: 5gy4abvp
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-20-the-cube-returns-may-28
 title: The Cube Returns May 28
 published: '2014-05-20'
 column_slug: magiconline

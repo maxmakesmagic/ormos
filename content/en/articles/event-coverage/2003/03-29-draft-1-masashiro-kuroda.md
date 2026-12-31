@@ -2,7 +2,6 @@
 id: hcngw5v5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-draft-1-masashiro-kuroda
 title: 'Draft 1: Masashiro Kuroda'
 published: '2003-03-29'
 column_slug: event-coverage

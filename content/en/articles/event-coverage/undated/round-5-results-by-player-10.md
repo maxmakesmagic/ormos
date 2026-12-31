@@ -2,7 +2,6 @@
 id: t5mfdvfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-results-by-player-10
 title: Round 5 Results (by Player)
 published: null
 column_slug: event-coverage

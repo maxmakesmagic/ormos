@@ -2,7 +2,6 @@
 id: 11yjzhsc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-21-grand-prix-columbusround-8-standings
 title: Grand Prix ColumbusRound 8 Standings
 published: '2012-07-21'
 column_slug: event-coverage

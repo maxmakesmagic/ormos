@@ -2,7 +2,6 @@
 id: 5d5nw60b
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-8-vs-antoine-ruel
 title: 'Round 8: 鍛冶 友浩(埼玉) vs. Antoine Ruel(フランス)'
 published: null
 column_slug: null

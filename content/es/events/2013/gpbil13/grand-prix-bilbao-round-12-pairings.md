@@ -2,7 +2,6 @@
 id: 4wnj3fee
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-12-pairings
 title: Grand Prix Bilbao Round 12 Pairings
 published: '2013-01-20'
 column_slug: null

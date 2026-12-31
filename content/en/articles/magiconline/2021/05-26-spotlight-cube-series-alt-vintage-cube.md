@@ -2,7 +2,6 @@
 id: ezygrsdy
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/05-26-spotlight-cube-series-alt-vintage-cube
 title: 'Spotlight Cube Series: Alt-Vintage Cube'
 published: '2021-05-26'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 2qr5wpvs
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/04-06-magic-online-bug-blog-april-6-2017
 title: Magic Online Bug Blog April 6, 2017
 published: '2017-04-06'
 column_slug: magiconline

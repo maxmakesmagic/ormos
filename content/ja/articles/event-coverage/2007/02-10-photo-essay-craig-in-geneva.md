@@ -2,7 +2,6 @@
 id: 4mfqg2e8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2007/02-10-photo-essay-craig-in-geneva
 title: 'Photo Essay: Craig 天才写真館 in Geneva'
 published: '2007-02-10'
 column_slug: event-coverage

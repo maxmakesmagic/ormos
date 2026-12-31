@@ -2,7 +2,6 @@
 id: s0apaqnx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/03-09-chronic-sliverocity
 title: Chronic Sliverocity
 published: '2004-03-09'
 column_slug: seriousfun

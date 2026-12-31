@@ -2,7 +2,6 @@
 id: 3ypd60gq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/05-27-dinosaurs
 title: Dinosaurs!
 published: '2014-05-27'
 column_slug: seriousfun

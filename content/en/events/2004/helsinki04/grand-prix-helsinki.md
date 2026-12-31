@@ -2,7 +2,6 @@
 id: 8mtgdtg7
 kind: event
 lang: en
-path: /en/events/2004/helsinki04/grand-prix-helsinki
 title: Grand Prix - Helsinki
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mykm6wv7
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/magic-online-community-cup-thursday
 title: 'Magic Online Community Cup: Thursday'
 published: '2011-06-16'
 column_slug: null

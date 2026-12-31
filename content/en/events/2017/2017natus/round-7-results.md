@@ -2,7 +2,6 @@
 id: ttftp7x7
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5ndzqycs
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-23-friday-night-countdown-pro-tour-battle-for-zendikar
 title: 'Friday Night Countdown: Pro Tour Battle for Zendikar'
 published: '2015-10-23'
 column_slug: feature

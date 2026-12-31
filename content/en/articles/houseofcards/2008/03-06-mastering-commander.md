@@ -2,7 +2,6 @@
 id: c1cv0pf9
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/03-06-mastering-commander
 title: Mastering Commander
 published: '2008-03-06'
 column_slug: houseofcards

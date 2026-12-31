@@ -2,7 +2,6 @@
 id: 47mq1jbs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/03-20-lording-over-your-draft
 title: Lording Over Your Draft
 published: '2012-03-20'
 column_slug: limitedinformation

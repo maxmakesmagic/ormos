@@ -2,7 +2,6 @@
 id: 4z04edt0
 kind: event
 lang: jav
-path: /jav/events/2009/gpban09/round-7-results-grand-prix-bangkok-2009
 title: 'Round 7 Results: Grand Prix Bangkok 2009'
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sxb6mwhy
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/11-12-survivors
 title: Survivors
 published: '2021-11-12'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: j6pr236r
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/06-09-mtgo-gumbo-a-little-of-this-a-little-of-that
 title: 'MTGO Gumbo: A Little of This, A Little of That'
 published: '2005-06-09'
 column_slug: intotheaether

@@ -2,7 +2,6 @@
 id: b0nrrefv
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-3-big-names-face-early-elimination
 title: 'Round 3: Big Names Face Early Elimination'
 published: null
 column_slug: null

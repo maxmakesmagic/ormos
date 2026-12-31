@@ -2,7 +2,6 @@
 id: kz5q4rt9
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-27-whats-the-story-with-magic-origins
 title: What's the Story with Magic Origins?
 published: '2015-02-27'
 column_slug: feature

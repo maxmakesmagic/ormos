@@ -2,7 +2,6 @@
 id: sahhek3f
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-10-nathan-holiday-vs-allen-sun
 title: 'ROUND 10: NATHAN HOLIDAY VS. ALLEN SUN'
 published: '2014-09-07'
 column_slug: null

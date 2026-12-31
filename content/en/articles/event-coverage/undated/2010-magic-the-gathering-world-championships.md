@@ -2,7 +2,6 @@
 id: djjyfkt4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-magic-the-gathering-world-championships
 title: '2010 Magic: The Gathering World Championships'
 published: null
 column_slug: event-coverage

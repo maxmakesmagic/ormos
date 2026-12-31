@@ -2,7 +2,6 @@
 id: e87p53zk
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-6-results
 title: Grand Prix Taipei Round 6 Results
 published: '2012-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ev3n072y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-pro-tour-nice-masters-gateway-round-6-pairings
 title: Pro Tour Nice Masters Gateway Round 6 Pairings
 published: '2002-05-02'
 column_slug: event-coverage

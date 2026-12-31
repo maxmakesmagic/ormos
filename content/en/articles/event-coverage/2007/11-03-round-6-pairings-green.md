@@ -2,7 +2,6 @@
 id: 99rw6gt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-6-pairings-green
 title: Round 6 Pairings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

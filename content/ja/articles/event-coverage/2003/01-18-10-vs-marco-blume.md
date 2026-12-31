@@ -2,7 +2,6 @@
 id: r0y2nfbg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-18-10-vs-marco-blume
 title: 'ラウンド 10: 石田格 vs. Marco Blume'
 published: '2003-01-18'
 column_slug: event-coverage

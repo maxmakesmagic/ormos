@@ -2,7 +2,6 @@
 id: bh23v8a3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-player-10
 title: Round 11 Results (by Player)
 published: null
 column_slug: event-coverage

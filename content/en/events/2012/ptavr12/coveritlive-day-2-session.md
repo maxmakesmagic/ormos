@@ -2,7 +2,6 @@
 id: mp9wfk8v
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/coveritlive-day-2-session
 title: 'CoverItLive: Day 2 Session'
 published: '2012-05-12'
 column_slug: null

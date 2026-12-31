@@ -2,7 +2,6 @@
 id: fx2b4a16
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-21-team-forsythe-welcomes-new-member
 title: Team Forsythe Welcomes New Member
 published: '2007-02-21'
 column_slug: arcana

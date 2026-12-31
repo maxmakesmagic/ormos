@@ -2,7 +2,6 @@
 id: cq6jv5g1
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-30-wallpaper-of-the-week-master-transmuter
 title: 'Wallpaper of the Week: Master Transmuter'
 published: '2009-01-30'
 column_slug: feature

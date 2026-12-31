@@ -2,7 +2,6 @@
 id: r626j719
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-6-blue-pairings
 title: Grand Prix London Round 6 Blue Pairings
 published: '2011-04-29'
 column_slug: null

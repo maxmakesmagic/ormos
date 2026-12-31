@@ -2,7 +2,6 @@
 id: v9h6g96z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-2-round-11-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 2 Round 11 Standings'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: stjjgkm9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-draft-2-uno-sguardo-qua-e-la
 title: 'Draft 2: Uno sguardo qua e là'
 published: '2004-06-13'
 column_slug: event-coverage

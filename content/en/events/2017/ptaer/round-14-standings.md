@@ -2,7 +2,6 @@
 id: bh7r6k2x
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-02-04'
 column_slug: null

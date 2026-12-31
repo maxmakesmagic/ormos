@@ -2,7 +2,6 @@
 id: wmdxjh2c
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p4b8dq0h
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-02-statement-on-spacegodzilla
 title: Statement on Spacegodzilla
 published: '2020-04-02'
 column_slug: announcements

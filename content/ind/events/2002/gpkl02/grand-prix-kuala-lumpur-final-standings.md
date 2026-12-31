@@ -2,7 +2,6 @@
 id: 70yhmjkr
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/grand-prix-kuala-lumpur-final-standings
 title: Grand Prix Kuala Lumpur Final Standings
 published: null
 column_slug: null

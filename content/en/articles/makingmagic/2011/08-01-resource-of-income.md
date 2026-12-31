@@ -2,7 +2,6 @@
 id: 9f49n5tq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/08-01-resource-of-income
 title: Resource of Income
 published: '2011-08-01'
 column_slug: makingmagic

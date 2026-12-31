@@ -2,7 +2,6 @@
 id: n272scj3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/12-07-mtg-arena-state-of-the-game-december-2020
 title: 'MTG Arena: State of the Game – December 2020'
 published: '2020-12-07'
 column_slug: mtg-arena

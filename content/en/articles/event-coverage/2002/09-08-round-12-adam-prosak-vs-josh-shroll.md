@@ -2,7 +2,6 @@
 id: apdd4n8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-12-adam-prosak-vs-josh-shroll
 title: 'Round 12: Adam Prosak vs. Josh Shroll'
 published: '2002-09-08'
 column_slug: event-coverage

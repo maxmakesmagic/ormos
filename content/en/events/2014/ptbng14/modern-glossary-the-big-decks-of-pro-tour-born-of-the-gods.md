@@ -2,7 +2,6 @@
 id: wrxrf4r7
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/modern-glossary-the-big-decks-of-pro-tour-born-of-the-gods
 title: Modern Glossary – The Big Decks of Pro Tour Born of the Gods
 published: '2014-02-21'
 column_slug: null

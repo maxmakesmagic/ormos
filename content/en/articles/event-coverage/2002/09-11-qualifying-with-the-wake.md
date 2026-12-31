@@ -2,7 +2,6 @@
 id: 3vfbt5gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-11-qualifying-with-the-wake
 title: Qualifying with the Wake
 published: '2002-09-11'
 column_slug: event-coverage

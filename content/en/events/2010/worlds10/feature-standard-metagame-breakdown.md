@@ -2,7 +2,6 @@
 id: qjjbgsps
 kind: event
 lang: en
-path: /en/events/2010/worlds10/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: '2010-12-09'
 column_slug: null

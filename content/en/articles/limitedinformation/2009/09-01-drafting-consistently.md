@@ -2,7 +2,6 @@
 id: 43yrg648
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/09-01-drafting-consistently
 title: Drafting Consistently
 published: '2009-09-01'
 column_slug: limitedinformation

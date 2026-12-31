@@ -2,7 +2,6 @@
 id: r4fpetv5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-2-brian-kibler-vs-dirk-baberowski
 title: 'Round 2: Brian Kibler vs. Dirk Baberowski'
 published: '2002-05-03'
 column_slug: event-coverage

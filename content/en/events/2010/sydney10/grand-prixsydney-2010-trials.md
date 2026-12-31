@@ -2,7 +2,6 @@
 id: 9w98cyjr
 kind: event
 lang: en
-path: /en/events/2010/sydney10/grand-prixsydney-2010-trials
 title: Grand Prix–Sydney 2010 Trials
 published: null
 column_slug: null

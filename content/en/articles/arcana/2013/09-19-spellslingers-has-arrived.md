@@ -2,7 +2,6 @@
 id: haec13eb
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-19-spellslingers-has-arrived
 title: Spellslingers Has Arrived
 published: '2013-09-19'
 column_slug: arcana

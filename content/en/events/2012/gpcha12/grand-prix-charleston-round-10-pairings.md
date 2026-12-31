@@ -2,7 +2,6 @@
 id: 26hjbt3z
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-10-pairings
 title: Grand Prix Charleston Round 10 Pairings
 published: '2012-11-17'
 column_slug: null

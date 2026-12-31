@@ -2,7 +2,6 @@
 id: cqv3d5wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-29-grand-prix-providence-day-1-coverage
 title: Grand Prix Providence Day 1 Coverage
 published: '2011-05-29'
 column_slug: event-coverage

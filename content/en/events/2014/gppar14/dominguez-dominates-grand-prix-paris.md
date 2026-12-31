@@ -2,7 +2,6 @@
 id: wvcv61qn
 kind: event
 lang: en
-path: /en/events/2014/gppar14/dominguez-dominates-grand-prix-paris
 title: Dominguez Dominates Grand Prix Paris
 published: '2014-02-16'
 column_slug: null

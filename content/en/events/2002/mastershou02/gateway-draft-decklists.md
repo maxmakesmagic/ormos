@@ -2,7 +2,6 @@
 id: y94da8bs
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/gateway-draft-decklists
 title: Gateway Draft Decklists
 published: null
 column_slug: null

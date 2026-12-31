@@ -2,7 +2,6 @@
 id: vmtr2tfr
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-25-demon-fire-you
 title: Demon(fire) YOU!!!
 published: '2008-09-25'
 column_slug: feature

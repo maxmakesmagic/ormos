@@ -2,7 +2,6 @@
 id: 3jvrck7m
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-10-28'
 column_slug: null

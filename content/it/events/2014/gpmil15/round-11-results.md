@@ -2,7 +2,6 @@
 id: bz7aa143
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-12-14'
 column_slug: null

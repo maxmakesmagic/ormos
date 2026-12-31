@@ -2,7 +2,6 @@
 id: rys7xskv
 kind: event
 lang: en
-path: /en/events/2012/sdcc12/magic-panel-at-san-diego-comic-con
 title: Magic Panel at San Diego Comic Con
 published: '2012-07-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d3rg2r4s
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-5-gabriel-nassif-vs-victor-van-den-broek
 title: 'Round 5: Gabriel Nassif vs. Victor van Den Broek'
 published: null
 column_slug: null

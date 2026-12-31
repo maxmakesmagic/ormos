@@ -2,7 +2,6 @@
 id: 06czhd8d
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2020-01-03/modern-preliminary
 title: Modern Preliminary
 published: '2020-01-03'
 column_slug: null

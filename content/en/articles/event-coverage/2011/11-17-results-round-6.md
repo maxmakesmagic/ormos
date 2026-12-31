@@ -2,7 +2,6 @@
 id: 8wgmcejf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-results-round-6
 title: Results Round 6
 published: '2011-11-17'
 column_slug: event-coverage

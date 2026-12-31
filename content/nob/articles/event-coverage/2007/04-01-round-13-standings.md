@@ -2,7 +2,6 @@
 id: 072s43d4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-01-round-13-standings
 title: Round 13 Standings
 published: '2007-04-01'
 column_slug: event-coverage

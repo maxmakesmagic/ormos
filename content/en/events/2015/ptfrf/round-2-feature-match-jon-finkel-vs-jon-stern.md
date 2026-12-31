@@ -2,7 +2,6 @@
 id: m3cns7gf
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-2-feature-match-jon-finkel-vs-jon-stern
 title: 'Round 2 Feature Match: Jon Finkel vs. Jon Stern'
 published: '2015-02-06'
 column_slug: null

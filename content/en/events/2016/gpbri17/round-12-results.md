@@ -2,7 +2,6 @@
 id: nj8bb1vx
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-02-19'
 column_slug: null

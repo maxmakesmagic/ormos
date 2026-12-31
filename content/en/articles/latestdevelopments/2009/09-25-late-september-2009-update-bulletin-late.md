@@ -2,7 +2,6 @@
 id: 764kv7vp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/09-25-late-september-2009-update-bulletin-late
 title: Late September 2009 Update Bulletin Late
 published: '2009-09-25'
 column_slug: latestdevelopments

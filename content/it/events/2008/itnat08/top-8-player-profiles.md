@@ -2,7 +2,6 @@
 id: ychav6bh
 kind: event
 lang: it
-path: /it/events/2008/itnat08/top-8-player-profiles
 title: Top 8 Player Profiles
 published: null
 column_slug: null

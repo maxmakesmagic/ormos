@@ -2,7 +2,6 @@
 id: y0j3q4h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-live-coverage-of-2002-grand-prix-copenhagen
 title: Live Coverage of 2002 Grand Prix Copenhagen
 published: '2002-10-12'
 column_slug: event-coverage

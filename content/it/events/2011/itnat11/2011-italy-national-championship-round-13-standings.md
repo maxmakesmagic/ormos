@@ -2,7 +2,6 @@
 id: ef3xmsdt
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-13-standings
 title: 2011 Italy National Championship - Round 13 Standings
 published: '2011-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 53zfsjnf
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-top-8-profiles
 title: '2010 Magic: The Gathering World Championships: Top 8 Profiles'
 published: '2010-12-11'
 column_slug: null

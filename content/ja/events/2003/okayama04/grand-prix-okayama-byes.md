@@ -2,7 +2,6 @@
 id: mm1w83q7
 kind: event
 lang: ja
-path: /ja/events/2003/okayama04/grand-prix-okayama-byes
 title: グランプリ岡山バイリスト
 published: null
 column_slug: null

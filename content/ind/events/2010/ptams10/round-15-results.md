@@ -2,7 +2,6 @@
 id: 70dp8w9x
 kind: event
 lang: ind
-path: /ind/events/2010/ptams10/round-15-results
 title: Round 15 Results
 published: '2010-09-04'
 column_slug: null

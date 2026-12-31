@@ -2,7 +2,6 @@
 id: fvjr61cw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-08-young-electromancer
 title: Young Electromancer
 published: '2013-11-08'
 column_slug: daily-deck

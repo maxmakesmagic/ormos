@@ -2,7 +2,6 @@
 id: eqwzc6kg
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-13-pairings
 title: 'Grand Prix–Houston: Round 13 Pairings'
 published: '2010-04-03'
 column_slug: null

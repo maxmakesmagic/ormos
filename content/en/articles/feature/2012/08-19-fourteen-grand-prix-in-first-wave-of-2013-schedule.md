@@ -2,7 +2,6 @@
 id: d0cggx33
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-19-fourteen-grand-prix-in-first-wave-of-2013-schedule
 title: Fourteen Grand Prix in First Wave of 2013 Schedule
 published: '2012-08-19'
 column_slug: feature

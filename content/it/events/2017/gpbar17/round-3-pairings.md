@@ -2,7 +2,6 @@
 id: f3xpw415
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-03-11'
 column_slug: null

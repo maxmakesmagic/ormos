@@ -2,7 +2,6 @@
 id: ampx05hx
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/01-05-standard-premier-484373813
 title: 'Standard Premier #484373813'
 published: '2013-01-05'
 column_slug: magic-online-results

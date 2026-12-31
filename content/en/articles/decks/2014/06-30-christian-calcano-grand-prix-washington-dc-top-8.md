@@ -2,7 +2,6 @@
 id: hgedeyg0
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-30-christian-calcano-grand-prix-washington-dc-top-8
 title: CHRISTIAN CALCANO - GRAND PRIX WASHINGTON DC TOP 8
 published: '2014-06-30'
 column_slug: decks

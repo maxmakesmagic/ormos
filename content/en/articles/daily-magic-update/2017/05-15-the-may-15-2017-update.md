@@ -2,7 +2,6 @@
 id: 84tp33ad
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-15-the-may-15-2017-update
 title: The May 15, 2017 Update
 published: '2017-05-15'
 column_slug: daily-magic-update

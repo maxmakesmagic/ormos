@@ -2,7 +2,6 @@
 id: bkz2kwfq
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-04-inside-the-throne-of-eldraine-brawl-decks
 title: Inside the Throne of Eldraine Brawl Decks
 published: '2019-09-04'
 column_slug: card-preview

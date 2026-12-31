@@ -2,7 +2,6 @@
 id: r1eb3zng
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-18-friday-night-countdown-pro-tour-fate-reforged
 title: 'Friday Night Countdown: Pro Tour Fate Reforged'
 published: '2015-02-18'
 column_slug: feature

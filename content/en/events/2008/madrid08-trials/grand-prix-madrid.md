@@ -2,7 +2,6 @@
 id: s9vnf25j
 kind: event
 lang: en
-path: /en/events/2008/madrid08-trials/grand-prix-madrid
 title: Grand Prix – Madrid
 published: null
 column_slug: null

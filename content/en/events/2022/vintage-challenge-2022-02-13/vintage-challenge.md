@@ -2,7 +2,6 @@
 id: m30m90n8
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-02-13/vintage-challenge
 title: Vintage Challenge
 published: '2022-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a56k0ge1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-30-harpy-harpy-harpy
 title: Harpy, Harpy, Harpy
 published: '2012-11-30'
 column_slug: daily-deck

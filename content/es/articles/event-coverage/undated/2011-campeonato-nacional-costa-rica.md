@@ -2,7 +2,6 @@
 id: 4c9h4yct
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-costa-rica
 title: 2011 Campeonato Nacional Costa Rica
 published: null
 column_slug: event-coverage

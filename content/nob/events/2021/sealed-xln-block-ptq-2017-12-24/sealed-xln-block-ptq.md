@@ -2,7 +2,6 @@
 id: jp0z9n5h
 kind: event
 lang: nob
-path: /nob/events/2021/sealed-xln-block-ptq-2017-12-24/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2017-12-24'
 column_slug: null

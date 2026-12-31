@@ -2,7 +2,6 @@
 id: gjnxf267
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s60h3hc4
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/01-21-card-list
 title: 'Magic Online Treasure Chests: January 21, 2025 (1)'
 column_slug: treasure-chests
 column: Treasure Chests

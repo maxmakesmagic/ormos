@@ -2,7 +2,6 @@
 id: mgs8c73n
 kind: event
 lang: en
-path: /en/events/2017/ptaer/player-profile-cesar-segovia
 title: 'Player Profile: César Segovia'
 published: '2017-02-04'
 column_slug: null

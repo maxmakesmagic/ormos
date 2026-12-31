@@ -2,7 +2,6 @@
 id: pwn7652b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000-round-12-results-classic
 title: 'Magic: The Gathering Invitational 2000 Round 12 Results (Classic)'
 published: '2000-01-01'
 column_slug: feature

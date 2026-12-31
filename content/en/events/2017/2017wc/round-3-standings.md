@@ -2,7 +2,6 @@
 id: qvjnc5jj
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-10-06'
 column_slug: null

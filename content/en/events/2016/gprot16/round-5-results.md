@@ -2,7 +2,6 @@
 id: trw15sx0
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-11-12'
 column_slug: null

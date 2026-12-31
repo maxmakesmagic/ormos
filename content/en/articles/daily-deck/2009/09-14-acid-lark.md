@@ -2,7 +2,6 @@
 id: nw7mss9z
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-14-acid-lark
 title: Acid Lark
 published: '2009-09-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: a7w9ktyz
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-09-03'
 column_slug: null

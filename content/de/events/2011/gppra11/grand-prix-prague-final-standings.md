@@ -2,7 +2,6 @@
 id: 9dt53ths
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-final-standings
 title: Grand Prix Prague Final Standings
 published: '2011-05-22'
 column_slug: null

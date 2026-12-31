@@ -2,7 +2,6 @@
 id: vjgm810t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-28-duke-jensen-host-deck-building-seminar
 title: DUKE, JENSEN HOST DECK BUILDING SEMINAR
 published: '2014-06-28'
 column_slug: uncategorised

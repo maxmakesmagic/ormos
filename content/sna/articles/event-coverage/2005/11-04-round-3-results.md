@@ -2,7 +2,6 @@
 id: 8y33kst5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-04-round-3-results
 title: Round 3 Results
 published: '2005-11-04'
 column_slug: event-coverage

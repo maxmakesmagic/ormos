@@ -2,7 +2,6 @@
 id: qj4xhg3v
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-29-you-decide-the-top-4
 title: 'You Decide!: The Top 4'
 published: '2006-03-29'
 column_slug: feature

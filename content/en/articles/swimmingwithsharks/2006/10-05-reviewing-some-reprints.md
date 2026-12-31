@@ -2,7 +2,6 @@
 id: 8725d6sk
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/10-05-reviewing-some-reprints
 title: Reviewing Some Reprints
 published: '2006-10-05'
 column_slug: swimmingwithsharks

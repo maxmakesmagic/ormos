@@ -2,7 +2,6 @@
 id: 728j5hd2
 kind: deck
 lang: en
-path: /en/decks/9th-to-16th-decklists-728j5hd2
 title: 9th to 16th Decklists
 published: 2015-11-02
 event_code: null

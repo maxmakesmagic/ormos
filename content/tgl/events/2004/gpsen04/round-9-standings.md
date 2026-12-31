@@ -2,7 +2,6 @@
 id: bcrh9rpc
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rm9svdhz
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-09-war-of-the-spark-mythic-edition-update
 title: War of the Spark Mythic Edition Update
 published: '2019-05-09'
 column_slug: feature

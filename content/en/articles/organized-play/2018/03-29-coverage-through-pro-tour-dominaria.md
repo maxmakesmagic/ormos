@@ -2,7 +2,6 @@
 id: 1hyttav5
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/03-29-coverage-through-pro-tour-dominaria
 title: Coverage through Pro Tour Dominaria
 published: '2018-03-29'
 column_slug: organized-play

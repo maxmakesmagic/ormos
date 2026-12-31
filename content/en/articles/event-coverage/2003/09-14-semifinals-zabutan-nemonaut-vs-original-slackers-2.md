@@ -2,7 +2,6 @@
 id: 63fxjhtd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-14-semifinals-zabutan-nemonaut-vs-original-slackers-2
 title: 'Semifinals: Zabutan Nemonaut vs. Original Slackers'
 published: '2003-09-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2m94tcyj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-list
 title: Player List
 published: null
 column_slug: event-coverage

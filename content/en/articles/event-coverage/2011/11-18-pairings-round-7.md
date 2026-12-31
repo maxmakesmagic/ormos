@@ -2,7 +2,6 @@
 id: gtg5tjmy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-pairings-round-7
 title: Pairings Round 7
 published: '2011-11-18'
 column_slug: event-coverage

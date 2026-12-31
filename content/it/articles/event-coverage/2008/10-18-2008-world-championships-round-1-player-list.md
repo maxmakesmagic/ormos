@@ -2,7 +2,6 @@
 id: 6dd4vk32
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-2008-world-championships-round-1-player-list
 title: '2008 World Championships: Round 1 Player List'
 published: '2008-10-18'
 column_slug: event-coverage

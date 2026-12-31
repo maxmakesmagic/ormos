@@ -2,7 +2,6 @@
 id: 02mrztxj
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-02-feature-dealer-talk-r-u-ready-for-some-modern
 title: 'Feature: Dealer Talk – R U ready for some Modern?'
 published: '2011-09-02'
 column_slug: feature

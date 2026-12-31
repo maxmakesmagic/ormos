@@ -2,7 +2,6 @@
 id: 2bynectk
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2018-10-14/vintage-challenge
 title: Vintage Challenge
 published: '2018-10-14'
 column_slug: null

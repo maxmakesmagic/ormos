@@ -2,7 +2,6 @@
 id: pqyd45nv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-28-grand-architect
 title: Grand Architect
 published: '2010-09-28'
 column_slug: daily-deck

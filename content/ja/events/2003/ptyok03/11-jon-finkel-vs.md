@@ -2,7 +2,6 @@
 id: 82sc8qjm
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/11-jon-finkel-vs
 title: 'ラウンド11: Jon Finkel vs. 田代義明'
 published: null
 column_slug: null

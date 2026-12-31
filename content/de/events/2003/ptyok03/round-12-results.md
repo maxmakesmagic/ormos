@@ -2,7 +2,6 @@
 id: qpce4yj1
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 74ws2hdp
 kind: event
 lang: en
-path: /en/events/2020/standard-champ-qual-2020-09-28/standard-champ-qual
 title: Standard Champ Qual
 published: '2020-09-28'
 column_slug: null

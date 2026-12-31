@@ -2,7 +2,6 @@
 id: 89xxznck
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-03-wallpaper-of-the-week-gelectrode
 title: 'Wallpaper of the Week: Gelectrode'
 published: '2006-03-03'
 column_slug: arcana

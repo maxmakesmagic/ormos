@@ -2,7 +2,6 @@
 id: qav6ezy9
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-4-blue-results
 title: Round 4 Blue Results
 published: '2010-10-23'
 column_slug: null

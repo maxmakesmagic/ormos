@@ -2,7 +2,6 @@
 id: mn184wmy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-01-sultai-control-from-pro-tour-journey-into-nyx
 title: Sultai Control from Pro Tour Journey into Nyx
 published: '2014-10-01'
 column_slug: daily-deck

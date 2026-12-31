@@ -2,7 +2,6 @@
 id: wbdzp8yc
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-23-the-mechanics-of-magic-2012
 title: The Mechanics of Magic 2012
 published: '2011-05-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s83ak75k
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-lynn-abbey
 title: Lynn Abbey
 published: '2009-09-03'
 column_slug: feature

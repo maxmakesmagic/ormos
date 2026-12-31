@@ -2,7 +2,6 @@
 id: s8mwpnk1
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-03-grand-prix-gothenburg-event-information
 title: Grand Prix Gothenburg Event Information
 published: '2013-06-03'
 column_slug: feature

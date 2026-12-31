@@ -2,7 +2,6 @@
 id: sg69t67t
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-05-03/legacy-challenge
 title: Legacy Challenge
 published: '2020-05-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3xzpg2jc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-1-pairings
 title: Round 1 Pairings
 published: '2008-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wznma0t6
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-04-13/pioneer-league
 title: Pioneer League
 published: '2020-04-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d6apfq41
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-23-grand-prix-richmond
 title: Grand Prix - Richmond
 published: '2005-11-23'
 column_slug: feature

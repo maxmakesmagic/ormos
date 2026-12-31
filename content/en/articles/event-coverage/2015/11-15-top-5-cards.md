@@ -2,7 +2,6 @@
 id: z5p4ehd4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/11-15-top-5-cards
 title: Top 5 Cards
 published: '2015-11-15'
 column_slug: event-coverage

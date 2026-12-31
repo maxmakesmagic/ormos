@@ -2,7 +2,6 @@
 id: kxt16pyf
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-los-angeles-2014-trials
 title: Grand Prix Los Angeles 2014 Trials
 published: '2014-05-27'
 column_slug: feature

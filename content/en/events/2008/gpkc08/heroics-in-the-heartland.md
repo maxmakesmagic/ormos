@@ -2,7 +2,6 @@
 id: 63kpja9m
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/heroics-in-the-heartland
 title: Heroics in the Heartland
 published: '2008-10-18'
 column_slug: null

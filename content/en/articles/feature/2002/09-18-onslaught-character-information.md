@@ -2,7 +2,6 @@
 id: vc55n5ts
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-18-onslaught-character-information
 title: Onslaught Character Information
 published: '2002-09-18'
 column_slug: feature

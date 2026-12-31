@@ -2,7 +2,6 @@
 id: rp7g6ye8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-donald-lim-vs-darwin-kastle
 title: Round 4 Feature Match - Donald Lim vs. Darwin Kastle
 published: '2000-01-01'
 column_slug: feature

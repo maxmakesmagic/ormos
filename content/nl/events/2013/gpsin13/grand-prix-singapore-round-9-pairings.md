@@ -2,7 +2,6 @@
 id: b1qj4qm6
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-9-pairings
 title: Grand Prix Singapore Round 9 Pairings
 published: '2013-01-12'
 column_slug: null

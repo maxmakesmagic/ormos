@@ -2,7 +2,6 @@
 id: htasysdq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/08-28-what-characters
 title: What Characters!
 published: '2003-08-28'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: eekw0kg8
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-20-jumping-on-the-bandwagon
 title: Jumping On The Bandwagon
 published: '2003-02-20'
 column_slug: magiconline

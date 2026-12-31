@@ -2,7 +2,6 @@
 id: mdvfxqgj
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-09-02'
 column_slug: null

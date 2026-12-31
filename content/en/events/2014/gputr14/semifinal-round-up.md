@@ -2,7 +2,6 @@
 id: 0pxtn589
 kind: event
 lang: en
-path: /en/events/2014/gputr14/semifinal-round-up
 title: SEMIFINAL ROUND-UP
 published: '2014-08-10'
 column_slug: null

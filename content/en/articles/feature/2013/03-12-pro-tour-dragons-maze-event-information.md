@@ -2,7 +2,6 @@
 id: zh1qjfeh
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-12-pro-tour-dragons-maze-event-information
 title: Pro Tour Dragon's Maze Event Information
 published: '2013-03-12'
 column_slug: feature

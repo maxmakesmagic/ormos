@@ -2,7 +2,6 @@
 id: 3k7mhsme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-11-standings
 title: Round 11 Standings
 published: '2003-12-14'
 column_slug: event-coverage

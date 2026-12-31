@@ -2,7 +2,6 @@
 id: m5c6paap
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-9-pairings
 title: Round 9 Pairings
 published: '2010-07-23'
 column_slug: null

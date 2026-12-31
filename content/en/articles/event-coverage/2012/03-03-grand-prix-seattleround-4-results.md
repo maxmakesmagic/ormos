@@ -2,7 +2,6 @@
 id: z80sd0r2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-seattleround-4-results
 title: Grand Prix SeattleRound 4 Results
 published: '2012-03-03'
 column_slug: event-coverage

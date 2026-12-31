@@ -2,7 +2,6 @@
 id: jgatmvra
 kind: event
 lang: en
-path: /en/events/2016/gpden16/u-b-summonings-with-bobby-fortanely
 title: U/B Summonings with Bobby Fortanely
 published: '2016-12-04'
 column_slug: null

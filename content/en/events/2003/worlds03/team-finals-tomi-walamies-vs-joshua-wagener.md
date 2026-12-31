@@ -2,7 +2,6 @@
 id: 8nhdhjwf
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-finals-tomi-walamies-vs-joshua-wagener
 title: 'Team Finals: Tomi Walamies vs. Joshua Wagener'
 published: null
 column_slug: null

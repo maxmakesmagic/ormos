@@ -2,7 +2,6 @@
 id: etrdrw0b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/02-04-round-8-results
 title: 'Round 8: Results'
 published: '2006-02-04'
 column_slug: event-coverage

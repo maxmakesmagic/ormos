@@ -2,7 +2,6 @@
 id: 40wfwx3f
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-10-11'
 column_slug: null

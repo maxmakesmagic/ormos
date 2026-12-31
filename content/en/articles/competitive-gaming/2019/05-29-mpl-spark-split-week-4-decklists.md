@@ -2,7 +2,6 @@
 id: rkgstjts
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-29-mpl-spark-split-week-4-decklists
 title: MPL Spark Split Week 4 Decklists
 published: '2019-05-29'
 column_slug: competitive-gaming

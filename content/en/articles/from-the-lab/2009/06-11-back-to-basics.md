@@ -2,7 +2,6 @@
 id: 0rkc2d1d
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/06-11-back-to-basics
 title: Back to Basics
 published: '2009-06-11'
 column_slug: from-the-lab

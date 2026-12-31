@@ -2,7 +2,6 @@
 id: sz4bttd9
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/standings-by-format
 title: Standings By Format
 published: '2017-03-05'
 column_slug: null

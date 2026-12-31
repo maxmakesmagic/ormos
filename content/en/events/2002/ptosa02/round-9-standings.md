@@ -2,7 +2,6 @@
 id: 1v04dv7g
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

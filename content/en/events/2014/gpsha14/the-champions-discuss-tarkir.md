@@ -2,7 +2,6 @@
 id: bz6x5crv
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/the-champions-discuss-tarkir
 title: THE CHAMPIONS DISCUSS TARKIR
 published: '2014-10-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wvb08hsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-06-grand-prix-prague-2009-day-2-country-breakdown
 title: 'Grand Prix Prague 2009: Day 2 Country Breakdown'
 published: '2009-09-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6zvarzp4
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/02-11-magic-online-announcements-february-11-2020
 title: Magic Online Announcements, February 11, 2020
 published: '2020-02-11'
 column_slug: magiconline

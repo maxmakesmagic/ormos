@@ -2,7 +2,6 @@
 id: crhz20t8
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-7-black-results
 title: ROUND 7 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

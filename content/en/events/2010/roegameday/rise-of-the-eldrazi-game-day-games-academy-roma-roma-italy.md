@@ -2,7 +2,6 @@
 id: bd7qj281
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-games-academy-roma-roma-italy
 title: 'Rise of the Eldrazi Game Day: Games Academy Roma, Roma, Italy'
 published: null
 column_slug: null

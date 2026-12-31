@@ -2,7 +2,6 @@
 id: f9yfmd64
 kind: event
 lang: en
-path: /en/events/2020/legacy-super-qualifier-2020-04-10/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2020-04-10'
 column_slug: null

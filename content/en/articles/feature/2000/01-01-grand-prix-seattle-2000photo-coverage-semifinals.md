@@ -2,7 +2,6 @@
 id: j2me0k2e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-seattle-2000photo-coverage-semifinals
 title: Grand Prix-Seattle 2000Photo Coverage - Semifinals
 published: '2000-01-01'
 column_slug: feature

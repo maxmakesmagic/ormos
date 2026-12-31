@@ -2,7 +2,6 @@
 id: 5s0cqepr
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-26'
 column_slug: null

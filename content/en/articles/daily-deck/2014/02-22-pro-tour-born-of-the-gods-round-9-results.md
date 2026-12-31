@@ -2,7 +2,6 @@
 id: df3j4z9g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-pro-tour-born-of-the-gods-round-9-results
 title: Pro Tour Born of the Gods Round 9 Results
 published: '2014-02-22'
 column_slug: daily-deck

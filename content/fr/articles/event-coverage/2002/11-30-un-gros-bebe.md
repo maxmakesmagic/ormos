@@ -2,7 +2,6 @@
 id: 0mjbe9p3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-un-gros-bebe
 title: Un gros bébé
 published: '2002-11-30'
 column_slug: event-coverage

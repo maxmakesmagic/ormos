@@ -2,7 +2,6 @@
 id: 5s6stzvk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/08-31-back-to-the-future
 title: Back to the Future
 published: '2010-08-31'
 column_slug: limitedinformation

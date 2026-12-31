@@ -2,7 +2,6 @@
 id: 52j283c8
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-13-pulse-of-the-groffskithur
 title: Pulse of the Groffskithur
 published: '2004-04-13'
 column_slug: arcana

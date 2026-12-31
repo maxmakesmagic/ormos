@@ -2,7 +2,6 @@
 id: z477egqm
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/info-day-one-introduction
 title: 'Info: Day One Introduction'
 published: null
 column_slug: null

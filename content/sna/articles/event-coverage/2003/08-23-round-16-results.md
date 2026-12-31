@@ -2,7 +2,6 @@
 id: zy72mmwr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-23-round-16-results
 title: Round 16 Results
 published: '2003-08-23'
 column_slug: event-coverage

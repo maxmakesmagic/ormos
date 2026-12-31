@@ -2,7 +2,6 @@
 id: be0ykx68
 kind: event
 lang: nob
-path: /nob/events/2021/gpmemphis19/grand-prix-memphis-2019-final-standings
 title: Grand Prix Memphis 2019 Final Standings
 published: '2019-02-18'
 column_slug: null

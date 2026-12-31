@@ -2,7 +2,6 @@
 id: 704w6wpk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-01-lessons-at-the-louvre
 title: Lessons at the Louvre
 published: '2006-12-01'
 column_slug: latestdevelopments

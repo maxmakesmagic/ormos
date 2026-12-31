@@ -2,7 +2,6 @@
 id: mhp4adqr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-19-worldwake-goblins
 title: Worldwake Goblins
 published: '2010-02-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: wm7jtj14
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

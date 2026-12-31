@@ -2,7 +2,6 @@
 id: fs3bc2nd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-nine-philip-freneau-vs-danny-mandel
 title: Feature Match Round Nine - Philip Freneau vs Danny Mandel
 published: '2000-01-01'
 column_slug: event-coverage

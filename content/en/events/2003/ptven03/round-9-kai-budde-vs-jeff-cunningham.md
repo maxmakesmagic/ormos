@@ -2,7 +2,6 @@
 id: z7q7yxdm
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-9-kai-budde-vs-jeff-cunningham
 title: 'Round 9: Kai Budde vs. Jeff Cunningham'
 published: null
 column_slug: null

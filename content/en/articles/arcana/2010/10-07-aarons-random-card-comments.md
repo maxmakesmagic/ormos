@@ -2,7 +2,6 @@
 id: a1ecmyt1
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-07-aarons-random-card-comments
 title: Aaron's Random Card Comments
 published: '2010-10-07'
 column_slug: arcana

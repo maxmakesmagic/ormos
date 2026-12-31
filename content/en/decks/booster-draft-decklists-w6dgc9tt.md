@@ -2,7 +2,6 @@
 id: w6dgc9tt
 kind: deck
 lang: en
-path: /en/decks/booster-draft-decklists-w6dgc9tt
 title: Booster Draft Decklists
 published: 2015-05-16
 event_code: null

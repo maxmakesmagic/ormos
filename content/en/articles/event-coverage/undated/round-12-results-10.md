@@ -2,7 +2,6 @@
 id: tnr525rw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-results-10
 title: Round 12 Results
 published: null
 column_slug: event-coverage

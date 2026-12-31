@@ -2,7 +2,6 @@
 id: 0tydnxtg
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-19-the-spoken-word
 title: The Spoken Word
 published: '2004-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fyv50gbw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-20-round-4-standings
 title: Round 4 Standings
 published: '2006-10-20'
 column_slug: event-coverage

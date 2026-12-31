@@ -2,7 +2,6 @@
 id: t3zef9he
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-pod-3
 title: 'Draft 1: Pod 3'
 published: null
 column_slug: event-coverage

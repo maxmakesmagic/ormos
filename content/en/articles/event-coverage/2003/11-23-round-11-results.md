@@ -2,7 +2,6 @@
 id: bhb7sjtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-round-11-results
 title: Round 11 Results
 published: '2003-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4a6wgeh8
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

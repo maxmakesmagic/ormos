@@ -2,7 +2,6 @@
 id: tza6wjhn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/10-04-green-lights-and-white-knights
 title: Green Lights And White Knights
 published: '2005-10-04'
 column_slug: seriousfun

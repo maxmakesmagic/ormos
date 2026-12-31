@@ -2,7 +2,6 @@
 id: nyvw2x3n
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-beijing-2018-nyvw2x3n
 title: Top 8 Decklists of Grand Prix Beijing 2018
 published: 2018-05-06
 event_code: null

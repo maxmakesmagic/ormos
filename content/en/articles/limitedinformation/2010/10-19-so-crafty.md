@@ -2,7 +2,6 @@
 id: jete6pcg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/10-19-so-crafty
 title: So Crafty
 published: '2010-10-19'
 column_slug: limitedinformation

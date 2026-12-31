@@ -2,7 +2,6 @@
 id: 3bnvdmym
 kind: event
 lang: sna
-path: /sna/events/2016/gptai16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-06-25'
 column_slug: null

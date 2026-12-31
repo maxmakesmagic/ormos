@@ -2,7 +2,6 @@
 id: mwzb71m0
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-07-wallpaper-of-the-week-ink-eyes-servant-of-oni
 title: 'Wallpaper of the Week: Ink-Eyes, Servant of Oni'
 published: '2005-01-07'
 column_slug: arcana

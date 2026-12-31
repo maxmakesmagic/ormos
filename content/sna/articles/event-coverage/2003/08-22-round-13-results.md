@@ -2,7 +2,6 @@
 id: n67xd51r
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-13-results
 title: Round 13 Results
 published: '2003-08-22'
 column_slug: event-coverage

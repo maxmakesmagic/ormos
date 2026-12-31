@@ -2,7 +2,6 @@
 id: t34k72ew
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-30-events-schedule-redesign-test-page
 title: Events Schedule Redesign Test Page
 published: '2015-03-30'
 column_slug: magiconline

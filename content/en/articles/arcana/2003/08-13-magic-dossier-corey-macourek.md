@@ -2,7 +2,6 @@
 id: bgmwk54h
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-13-magic-dossier-corey-macourek
 title: 'Magic Dossier: Corey Macourek'
 published: '2003-08-13'
 column_slug: arcana

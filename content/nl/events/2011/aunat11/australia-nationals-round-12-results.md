@@ -2,7 +2,6 @@
 id: 5wp09yp6
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-12-results
 title: 'Australia Nationals: Round 12 Results'
 published: '2011-07-22'
 column_slug: null

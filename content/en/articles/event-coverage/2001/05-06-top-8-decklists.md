@@ -2,7 +2,6 @@
 id: ge0zr4r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/05-06-top-8-decklists
 title: Top 8 Decklists
 published: '2001-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ra1s381
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/round-9-masashiro-kuroda-vs-akira-asahara
 title: 'Round 9: Masashiro Kuroda vs. Akira Asahara'
 published: null
 column_slug: null

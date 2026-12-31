@@ -2,7 +2,6 @@
 id: j8jfsdy9
 kind: event
 lang: nob
-path: /nob/events/2007/gpnj06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

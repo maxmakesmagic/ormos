@@ -2,7 +2,6 @@
 id: nm155wcg
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/03-07-gds2-finals-coverage
 title: GDS2 Finals Coverage
 published: '2011-03-07'
 column_slug: greatdesignersearch2

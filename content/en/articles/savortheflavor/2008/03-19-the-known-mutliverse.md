@@ -2,7 +2,6 @@
 id: x45qw1v6
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/03-19-the-known-mutliverse
 title: The Known Mutliverse
 published: '2008-03-19'
 column_slug: savortheflavor

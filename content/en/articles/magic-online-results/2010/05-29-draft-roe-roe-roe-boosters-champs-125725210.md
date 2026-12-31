@@ -2,7 +2,6 @@
 id: 5fpwqq5h
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-29-draft-roe-roe-roe-boosters-champs-125725210
 title: 'Draft ROE ROE ROE Boosters Champs #125725210'
 published: '2010-05-29'
 column_slug: magic-online-results

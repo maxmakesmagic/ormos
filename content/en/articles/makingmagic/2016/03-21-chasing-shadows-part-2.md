@@ -2,7 +2,6 @@
 id: 4cnb1x71
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/03-21-chasing-shadows-part-2
 title: Chasing Shadows, Part 2
 published: '2016-03-21'
 column_slug: makingmagic

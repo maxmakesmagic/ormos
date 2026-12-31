@@ -2,7 +2,6 @@
 id: tzpkqv4r
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-9-results-blue
 title: Round 9 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9039tyqk
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2018-04-22/modern-challenge
 title: Modern Challenge
 published: '2018-04-22'
 column_slug: null

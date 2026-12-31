@@ -2,7 +2,6 @@
 id: z4k4hyvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-antoine-ruel-france-vs-paco-llopis-spain
 title: 'Round 12 Feature Match: Antoine Ruel (France) vs. Paco Llopis (Spain)'
 published: '2015-12-16'
 column_slug: event-coverage

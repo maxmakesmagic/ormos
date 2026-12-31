@@ -2,7 +2,6 @@
 id: 0fnsd9ce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-semifinals-tuomo-nieminen-vs-jin-okamoto
 title: 'Semifinals: Tuomo Nieminen vs. Jin Okamoto'
 published: '2003-08-10'
 column_slug: event-coverage

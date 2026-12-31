@@ -2,7 +2,6 @@
 id: psrshbep
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-4-michael-bonde-vs-thoralf-severin
 title: 'Round 4: Michael Bonde vs. Thoralf Severin'
 published: '2015-08-29'
 column_slug: null

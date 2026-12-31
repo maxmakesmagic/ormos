@@ -2,7 +2,6 @@
 id: 7dcbz111
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/05-09-a-standard-prophecy
 title: A Standard Prophecy
 published: '2014-05-09'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: dj5n64y1
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/skarrens-skarrg-rampage-in-charlotte
 title: Skarren’s Skarrg Rampage in Charlotte
 published: '2013-02-24'
 column_slug: null

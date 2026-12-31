@@ -2,7 +2,6 @@
 id: gpc3bbvk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-15-a-different-type-of-affinity-deck
 title: A Different Type of Affinity Deck
 published: '2014-12-15'
 column_slug: daily-deck

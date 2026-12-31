@@ -2,7 +2,6 @@
 id: 36nrb6dg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-23-grab-and-go-event-decks
 title: Grab-and-Go Event Decks
 published: '2010-08-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pqa5d76z
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-12-aleksi-briclots-story-circle
 title: Aleksi Briclot’s Story Circle
 published: '2006-09-12'
 column_slug: arcana

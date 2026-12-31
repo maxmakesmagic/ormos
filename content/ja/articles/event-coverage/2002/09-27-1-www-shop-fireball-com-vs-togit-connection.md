@@ -2,7 +2,6 @@
 id: 2y1b82pp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-27-1-www-shop-fireball-com-vs-togit-connection
 title: 'ラウンド 1: www.shop-fireball.com vs. TOGIT Connection'
 published: '2002-09-27'
 column_slug: event-coverage

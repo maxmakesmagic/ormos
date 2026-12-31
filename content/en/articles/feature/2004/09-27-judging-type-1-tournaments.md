@@ -2,7 +2,6 @@
 id: 8yq18fqz
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-27-judging-type-1-tournaments
 title: Judging Type 1 tournaments
 published: '2004-09-27'
 column_slug: feature

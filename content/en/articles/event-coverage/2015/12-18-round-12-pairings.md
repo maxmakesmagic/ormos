@@ -2,7 +2,6 @@
 id: 26exden4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-pairings
 title: Round 12 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

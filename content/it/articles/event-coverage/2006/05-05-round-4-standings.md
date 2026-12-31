@@ -2,7 +2,6 @@
 id: 1v7va286
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-4-standings
 title: Round 4 Standings
 published: '2006-05-05'
 column_slug: event-coverage

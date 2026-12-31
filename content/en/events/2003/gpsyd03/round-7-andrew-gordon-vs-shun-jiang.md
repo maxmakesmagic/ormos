@@ -2,7 +2,6 @@
 id: 2bd8yvfw
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-andrew-gordon-vs-shun-jiang
 title: 'Round 7: Andrew Gordon vs Shun Jiang'
 published: null
 column_slug: null

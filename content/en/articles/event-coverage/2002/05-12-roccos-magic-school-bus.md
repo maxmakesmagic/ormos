@@ -2,7 +2,6 @@
 id: tagxdjyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-roccos-magic-school-bus
 title: Rocco's Magic School Bus
 published: '2002-05-12'
 column_slug: event-coverage

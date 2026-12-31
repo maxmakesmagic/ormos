@@ -2,7 +2,6 @@
 id: 4mrcfb1y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-20-evolving-reanimator
 title: Evolving Reanimator
 published: '2013-06-20'
 column_slug: daily-deck

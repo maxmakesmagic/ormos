@@ -2,7 +2,6 @@
 id: 4vvvzqae
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/03-30-orzhov-visions
 title: Orzhov Visions
 published: '2006-03-30'
 column_slug: intotheaether

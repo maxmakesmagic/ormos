@@ -2,7 +2,6 @@
 id: 7mkgce2k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-1-standings
 title: Round 1 Standings
 published: '2002-03-02'
 column_slug: event-coverage

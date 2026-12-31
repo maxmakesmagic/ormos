@@ -2,7 +2,6 @@
 id: 0jxabdn0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/04-09-round-10-pods
 title: Round 10 Pods
 published: '2006-04-09'
 column_slug: event-coverage

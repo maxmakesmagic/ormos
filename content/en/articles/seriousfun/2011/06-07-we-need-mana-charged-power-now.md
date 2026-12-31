@@ -2,7 +2,6 @@
 id: e9shmggr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now
 title: We Need Mana-Charged Power, Now!
 published: '2011-06-07'
 column_slug: seriousfun

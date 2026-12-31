@@ -2,7 +2,6 @@
 id: 0y9r8g0j
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-05-2014-world-championship-competitors-paulo-vitor-damo-da-rosa
 title: '2014 World Championship Competitors: Paulo Vitor Damo da Rosa'
 published: '2014-11-05'
 column_slug: feature

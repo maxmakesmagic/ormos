@@ -2,7 +2,6 @@
 id: 6kcat96f
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/07-30-when-they-said-great-they-meant-it
 title: When They Said "Great" ... They Meant It
 published: '2009-07-30'
 column_slug: top-decks

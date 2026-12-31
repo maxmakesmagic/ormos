@@ -2,7 +2,6 @@
 id: 12z3j7bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-goro-matsuo-vs-masayuki-higashino
 title: 'Round 4 Feature Match: Goro Matsuo vs. Masayuki Higashino'
 published: '2000-01-01'
 column_slug: event-coverage

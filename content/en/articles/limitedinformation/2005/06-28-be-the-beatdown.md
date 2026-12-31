@@ -2,7 +2,6 @@
 id: 56ttbhdh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/06-28-be-the-beatdown
 title: Be the Beatdown
 published: '2005-06-28'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ahznrv33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-ryan-fuller-vs-valentin-maestro
 title: Round 5 Ryan Fuller vs. Valentin Maestro
 published: '2000-01-01'
 column_slug: event-coverage

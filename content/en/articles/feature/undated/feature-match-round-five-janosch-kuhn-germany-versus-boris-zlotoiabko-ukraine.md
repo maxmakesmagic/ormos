@@ -2,7 +2,6 @@
 id: jawpcjcs
 kind: article
 lang: en
-path: /en/articles/feature/undated/feature-match-round-five-janosch-kuhn-germany-versus-boris-zlotoiabko-ukraine
 title: Feature Match Round Five - Janosch Kühn (Germany) versus Boris Zlotoiabko (Ukraine)
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pm0hq7g3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-29-wallpaper-of-the-week-halloween-special-2004
 title: 'Wallpaper of the Week: Halloween Special 2004'
 published: '2004-10-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5azjbzyy
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-06-hyalopterous-wha
 title: Hyalopterous Wha..?!
 published: '2003-06-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: tyyzq2jt
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/feature-thoughts-on-the-top-8-draft
 title: 'Feature: Thoughts on the Top 8 Draft'
 published: null
 column_slug: null

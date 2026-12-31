@@ -2,7 +2,6 @@
 id: cfgm3k7n
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2018-01-28/modern-challenge
 title: Modern Challenge
 published: '2018-01-28'
 column_slug: null

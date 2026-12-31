@@ -2,7 +2,6 @@
 id: 8sme9dqq
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-26-wallpaper-of-the-week-rise-of-the-eldrazi
 title: 'Wallpaper of the Week: Rise of the Eldrazi'
 published: '2010-03-26'
 column_slug: feature

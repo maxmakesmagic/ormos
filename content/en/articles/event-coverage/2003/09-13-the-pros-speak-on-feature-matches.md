@@ -2,7 +2,6 @@
 id: 0hwnp6a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-the-pros-speak-on-feature-matches
 title: The Pros Speak on Feature Matches
 published: '2003-09-13'
 column_slug: event-coverage

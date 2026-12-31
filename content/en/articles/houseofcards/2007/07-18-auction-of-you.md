@@ -2,7 +2,6 @@
 id: y9jf2bnz
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/07-18-auction-of-you
 title: Auction of You
 published: '2007-07-18'
 column_slug: houseofcards

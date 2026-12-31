@@ -2,7 +2,6 @@
 id: pdqhh9re
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-04-wallpaper-of-the-week-hells-caretaker
 title: 'Wallpaper of the Week: Hell''s Caretaker'
 published: '2005-11-04'
 column_slug: arcana

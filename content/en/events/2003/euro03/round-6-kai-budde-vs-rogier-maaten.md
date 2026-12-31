@@ -2,7 +2,6 @@
 id: 1qbme2aj
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-6-kai-budde-vs-rogier-maaten
 title: 'Round 6: Kai Budde vs. Rogier Maaten'
 published: null
 column_slug: null

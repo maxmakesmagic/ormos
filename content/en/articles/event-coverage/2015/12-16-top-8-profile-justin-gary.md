@@ -2,7 +2,6 @@
 id: phez9jmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-justin-gary
 title: Top 8 Profile - Justin Gary
 published: '2015-12-16'
 column_slug: event-coverage

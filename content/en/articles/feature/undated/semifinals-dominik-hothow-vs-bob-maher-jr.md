@@ -2,7 +2,6 @@
 id: nxtctexw
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinals-dominik-hothow-vs-bob-maher-jr
 title: Semifinals Dominik Hothow vs. Bob Maher, Jr.
 published: null
 column_slug: feature

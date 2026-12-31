@@ -2,7 +2,6 @@
 id: 880sgef3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-11-radoslaw-gromko-vs-stan-van-der-velden
 title: 'Round 11: Radoslaw Gromko vs. Stan van der Velden'
 published: '2003-04-13'
 column_slug: event-coverage

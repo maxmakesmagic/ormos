@@ -2,7 +2,6 @@
 id: g58czkvq
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q4jx75dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-feature-match-mike-long-vs-eric-kesselman
 title: 'Round 3 Feature Match: Mike Long vs. Eric Kesselman'
 published: '2015-12-18'
 column_slug: event-coverage

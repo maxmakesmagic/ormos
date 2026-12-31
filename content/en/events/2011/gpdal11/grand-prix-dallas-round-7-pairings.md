@@ -2,7 +2,6 @@
 id: 1rtf5pca
 kind: event
 lang: en
-path: /en/events/2011/gpdal11/grand-prix-dallas-round-7-pairings
 title: Grand Prix Dallas Round 7 Pairings
 published: '2011-04-09'
 column_slug: null

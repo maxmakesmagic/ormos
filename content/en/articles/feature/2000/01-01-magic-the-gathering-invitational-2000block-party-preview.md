@@ -2,7 +2,6 @@
 id: j241v7sf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000block-party-preview
 title: 'Magic: The Gathering Invitational 2000Block Party Preview'
 published: '2000-01-01'
 column_slug: feature

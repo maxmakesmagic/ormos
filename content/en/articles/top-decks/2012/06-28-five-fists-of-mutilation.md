@@ -2,7 +2,6 @@
 id: 34h3wrzs
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/06-28-five-fists-of-mutilation
 title: Five Fists of Mutilation
 published: '2012-06-28'
 column_slug: top-decks

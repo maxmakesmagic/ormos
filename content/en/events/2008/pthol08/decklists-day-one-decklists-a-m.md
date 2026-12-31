@@ -2,7 +2,6 @@
 id: ybts5fta
 kind: event
 lang: en
-path: /en/events/2008/pthol08/decklists-day-one-decklists-a-m
 title: 'Decklists: Day One Decklists, A-M'
 published: null
 column_slug: null

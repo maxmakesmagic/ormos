@@ -2,7 +2,6 @@
 id: tbyxrfgy
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/10-28-wallpaper-of-the-week-savra-queen-of-the-golgari
 title: 'Wallpaper of the Week: Savra, Queen of the Golgari'
 published: '2005-10-28'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: rddcy7e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-olivier-ruel-vs-raul-mestre
 title: 'Quarterfinals: Olivier Ruel vs. Raul Mestre'
 published: '2000-01-01'
 column_slug: event-coverage

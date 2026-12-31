@@ -2,7 +2,6 @@
 id: 559dws44
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2010-05-28'
 column_slug: null

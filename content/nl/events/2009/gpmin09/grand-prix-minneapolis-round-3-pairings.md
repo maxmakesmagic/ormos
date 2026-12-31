@@ -2,7 +2,6 @@
 id: a3wz9f2n
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-3-pairings
 title: 'Grand Prix Minneapolis: Round 3 Pairings'
 published: '2009-11-14'
 column_slug: null

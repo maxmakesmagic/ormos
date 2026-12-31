@@ -2,7 +2,6 @@
 id: 7n15cc3g
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/05-21-grand-prix-prague-round-8-blue-results
 title: Grand Prix Prague Round 8 Blue Results
 published: '2011-05-21'
 column_slug: event-coverage

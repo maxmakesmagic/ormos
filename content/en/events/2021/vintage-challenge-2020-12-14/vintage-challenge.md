@@ -2,7 +2,6 @@
 id: hvcm1kez
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2020-12-14/vintage-challenge
 title: Vintage Challenge
 published: '2020-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eweyket1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-draft-report-pod-1
 title: 'Draft Report: Pod 1'
 published: '2007-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r6n3ds6f
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2000/01-01-grand-prix-denver-player-list
 title: Grand Prix Denver Player List
 published: '2000-01-01'
 column_slug: event-coverage

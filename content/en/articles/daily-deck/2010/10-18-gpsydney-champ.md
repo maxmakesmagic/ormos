@@ -2,7 +2,6 @@
 id: 16etmzxv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-18-gpsydney-champ
 title: GP–Sydney Champ
 published: '2010-10-18'
 column_slug: daily-deck

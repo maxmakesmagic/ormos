@@ -2,7 +2,6 @@
 id: 7en3dnh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/star-wars-tcg-championship-2003
 title: Star Wars TCG Championship 2003
 published: null
 column_slug: event-coverage

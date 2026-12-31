@@ -2,7 +2,6 @@
 id: tdpfhpp7
 kind: event
 lang: de
-path: /de/events/2003/gpkc03/grand-prix-kansas-city-player-list
 title: Grand Prix Kansas City Player List
 published: null
 column_slug: null

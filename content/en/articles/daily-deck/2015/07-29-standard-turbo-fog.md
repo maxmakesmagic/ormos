@@ -2,7 +2,6 @@
 id: ff9jn3p1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-29-standard-turbo-fog
 title: Standard Turbo Fog
 published: '2015-07-29'
 column_slug: daily-deck

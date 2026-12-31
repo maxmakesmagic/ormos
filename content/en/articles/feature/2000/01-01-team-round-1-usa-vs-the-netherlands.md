@@ -2,7 +2,6 @@
 id: 2fm6jg78
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-round-1-usa-vs-the-netherlands
 title: 'Team Round 1: USA vs. the Netherlands'
 published: '2000-01-01'
 column_slug: feature

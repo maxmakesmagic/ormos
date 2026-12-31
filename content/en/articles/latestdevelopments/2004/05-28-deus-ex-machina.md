@@ -2,7 +2,6 @@
 id: tzqq6x29
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/05-28-deus-ex-machina
 title: Deus Ex Machina
 published: '2004-05-28'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: tpxxz9ed
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-11-11'
 column_slug: null

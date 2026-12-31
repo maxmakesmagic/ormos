@@ -2,7 +2,6 @@
 id: gegcackd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-24-round-13-vs
 title: 'Round 13: 鷲見 和男(埼玉) vs. 吉田 新太郎(岡山)'
 published: '2012-06-24'
 column_slug: event-coverage

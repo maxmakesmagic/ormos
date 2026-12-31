@@ -2,7 +2,6 @@
 id: nrq06be1
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-04-19'
 column_slug: null

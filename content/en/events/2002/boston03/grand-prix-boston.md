@@ -2,7 +2,6 @@
 id: 25gyfze5
 kind: event
 lang: en
-path: /en/events/2002/boston03/grand-prix-boston
 title: Grand Prix - Boston
 published: null
 column_slug: null

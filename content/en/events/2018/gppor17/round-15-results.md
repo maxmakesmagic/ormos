@@ -2,7 +2,6 @@
 id: 6nbk9jwz
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-11-19'
 column_slug: null

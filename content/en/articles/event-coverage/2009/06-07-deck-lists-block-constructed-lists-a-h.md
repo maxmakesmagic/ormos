@@ -2,7 +2,6 @@
 id: 9nyzeb6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-deck-lists-block-constructed-lists-a-h
 title: 'Deck Lists: Block Constructed Lists A-H'
 published: '2009-06-07'
 column_slug: event-coverage

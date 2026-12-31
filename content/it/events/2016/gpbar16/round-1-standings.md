@@ -2,7 +2,6 @@
 id: 2d2y9gre
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-04-17'
 column_slug: null

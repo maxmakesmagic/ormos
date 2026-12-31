@@ -2,7 +2,6 @@
 id: y3n1zar3
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/pro-tour-guilds-of-ravnica-top-8-profiles
 title: Pro Tour Guilds of Ravnica Top 8 Profiles
 published: '2018-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 75c8ysgp
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-12-zendikar
 title: Zendikar
 published: '2009-08-12'
 column_slug: feature

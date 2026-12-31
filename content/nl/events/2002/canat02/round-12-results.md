@@ -2,7 +2,6 @@
 id: 05c354wf
 kind: event
 lang: nl
-path: /nl/events/2002/canat02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: htzw0tk6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-25-blinded-by-the-light
 title: Blinded by the Light
 published: '2008-09-25'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: bcemszfp
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

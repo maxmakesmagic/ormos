@@ -2,7 +2,6 @@
 id: f51mm87p
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-27-wallpaper-of-the-week-scorch-the-fields
 title: 'Wallpaper of the Week: Scorch the Fields'
 published: '2012-01-27'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 958ekfn6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-20-promise-of-power
 title: ミラディンカードプレヴュー：《力の確約/Promise of Power》
 published: '2003-09-20'
 column_slug: event-coverage

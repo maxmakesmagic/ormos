@@ -2,7 +2,6 @@
 id: mz7xjkbm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-dustin-stern-vs-gary-rush
 title: 'Quarterfinal Feature Match: Dustin Stern vs. Gary Rush'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 71mqygbf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-03-trailer
 title: Trailer
 published: '2012-09-03'
 column_slug: arcana

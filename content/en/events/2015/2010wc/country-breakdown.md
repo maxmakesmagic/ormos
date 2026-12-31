@@ -2,7 +2,6 @@
 id: fd89xhy6
 kind: event
 lang: en
-path: /en/events/2015/2010wc/country-breakdown
 title: Country Breakdown
 published: '2010-12-10'
 column_slug: null

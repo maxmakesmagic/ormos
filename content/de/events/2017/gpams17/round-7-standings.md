@@ -2,7 +2,6 @@
 id: m1r4hfa7
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-03'
 column_slug: null

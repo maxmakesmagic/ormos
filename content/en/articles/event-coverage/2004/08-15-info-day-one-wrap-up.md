@@ -2,7 +2,6 @@
 id: ms3212x3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-info-day-one-wrap-up
 title: 'Info: Day One Wrap-Up'
 published: '2004-08-15'
 column_slug: event-coverage

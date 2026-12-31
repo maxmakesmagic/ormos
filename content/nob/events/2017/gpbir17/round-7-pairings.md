@@ -2,7 +2,6 @@
 id: xy0n11zh
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-08-12'
 column_slug: null

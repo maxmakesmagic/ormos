@@ -2,7 +2,6 @@
 id: fgcbpkhg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-feature-match-fujita-tsuyoshi-japan-vs-satoshi-nakamura-japan
 title: 'Round 4 Feature Match: Fujita Tsuyoshi (Japan) vs. Satoshi Nakamura (Japan)'
 published: '2015-12-16'
 column_slug: event-coverage

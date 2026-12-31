@@ -2,7 +2,6 @@
 id: wwbg180v
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-9-standings-green-bracket
 title: Round 9 Standings (Green Bracket)
 published: null
 column_slug: null

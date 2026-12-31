@@ -2,7 +2,6 @@
 id: kmcc491r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-6-results
 title: Pro Tour Philadelphia Round 6 Results
 published: '2011-09-02'
 column_slug: event-coverage

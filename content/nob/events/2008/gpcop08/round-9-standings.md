@@ -2,7 +2,6 @@
 id: k2njgaj9
 kind: event
 lang: nob
-path: /nob/events/2008/gpcop08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z1zk065y
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-12-white-black-pox
 title: White-Black Pox
 published: '2010-04-12'
 column_slug: feature

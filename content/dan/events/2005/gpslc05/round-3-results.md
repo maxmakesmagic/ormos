@@ -2,7 +2,6 @@
 id: vgfz9hze
 kind: event
 lang: dan
-path: /dan/events/2005/gpslc05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

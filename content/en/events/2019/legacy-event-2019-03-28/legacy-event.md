@@ -2,7 +2,6 @@
 id: 36xwhsxd
 kind: event
 lang: en
-path: /en/events/2019/legacy-event-2019-03-28/legacy-event
 title: Legacy Event
 published: '2019-03-28'
 column_slug: null

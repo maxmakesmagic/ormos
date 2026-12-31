@@ -2,7 +2,6 @@
 id: 1776f524
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

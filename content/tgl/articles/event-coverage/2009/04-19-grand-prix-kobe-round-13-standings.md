@@ -2,7 +2,6 @@
 id: 0kdd2wgg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-19-grand-prix-kobe-round-13-standings
 title: 'Grand-Prix Kobe: Round 13 Standings'
 published: '2009-04-19'
 column_slug: event-coverage

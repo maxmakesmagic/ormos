@@ -2,7 +2,6 @@
 id: 25xb8cna
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-08-sketches-bottle-gnomes-old-and-new
 title: 'Sketches: Bottle Gnomes, Old and New'
 published: '2003-10-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g2xjj4z4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-round-1-results
 title: Round 1 Results
 published: '2006-05-10'
 column_slug: event-coverage

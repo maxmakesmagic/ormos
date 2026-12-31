@@ -2,7 +2,6 @@
 id: rmwsw2x0
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-11-feature-match-gary-wise-vs-jelger-wiegersma
 title: 'Round 11 Feature Match: Gary Wise vs Jelger Wiegersma'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0p8c36xr
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/02-09-setting-the-top-8-table
 title: Setting the Top 8 Table
 published: '2007-02-09'
 column_slug: theweekthatwas

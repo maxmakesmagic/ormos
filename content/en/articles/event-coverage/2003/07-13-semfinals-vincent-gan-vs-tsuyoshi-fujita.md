@@ -2,7 +2,6 @@
 id: 39tbcwt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-semfinals-vincent-gan-vs-tsuyoshi-fujita
 title: 'Semfinals: Vincent Gan vs. Tsuyoshi Fujita'
 published: '2003-07-13'
 column_slug: event-coverage

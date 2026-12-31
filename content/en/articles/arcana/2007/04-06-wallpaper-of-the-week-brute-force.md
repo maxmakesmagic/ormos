@@ -2,7 +2,6 @@
 id: 3dzn626g
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-06-wallpaper-of-the-week-brute-force
 title: 'Wallpaper of the Week: Brute Force'
 published: '2007-04-06'
 column_slug: arcana

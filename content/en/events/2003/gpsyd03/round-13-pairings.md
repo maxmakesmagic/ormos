@@ -2,7 +2,6 @@
 id: rrt1yxxm
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

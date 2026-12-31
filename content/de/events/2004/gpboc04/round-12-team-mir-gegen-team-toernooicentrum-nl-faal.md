@@ -2,7 +2,6 @@
 id: xf5vpchd
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-12-team-mir-gegen-team-toernooicentrum-nl-faal
 title: 'Round 12: Team $MIR gegen Team Toernooicentrum.nl/faal'
 published: null
 column_slug: null

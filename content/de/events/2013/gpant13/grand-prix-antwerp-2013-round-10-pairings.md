@@ -2,7 +2,6 @@
 id: 0v1nb5be
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-10-pairings
 title: Grand Prix Antwerp 2013 Round 10 Pairings
 published: '2013-10-27'
 column_slug: null

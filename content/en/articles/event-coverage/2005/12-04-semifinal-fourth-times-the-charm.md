@@ -2,7 +2,6 @@
 id: wnbehnj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-semifinal-fourth-times-the-charm
 title: 'Semifinal: Fourth Time''s the Charm'
 published: '2005-12-04'
 column_slug: event-coverage

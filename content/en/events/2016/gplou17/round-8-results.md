@@ -2,7 +2,6 @@
 id: 9ksqxtt3
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-01-07'
 column_slug: null

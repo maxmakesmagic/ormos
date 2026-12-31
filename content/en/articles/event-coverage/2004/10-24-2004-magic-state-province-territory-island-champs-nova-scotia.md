@@ -2,7 +2,6 @@
 id: 7qm2sy4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-nova-scotia
 title: '2004 Magic State/Province/ Territory/Island Champs: Nova Scotia'
 published: '2004-10-24'
 column_slug: event-coverage

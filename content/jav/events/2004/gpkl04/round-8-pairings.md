@@ -2,7 +2,6 @@
 id: p5tw0c81
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

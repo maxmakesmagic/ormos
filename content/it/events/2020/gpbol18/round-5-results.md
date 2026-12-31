@@ -2,7 +2,6 @@
 id: b296ccj7
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-5-results
 title: Round 5 Results
 published: '2018-04-24'
 column_slug: null

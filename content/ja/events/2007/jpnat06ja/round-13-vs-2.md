@@ -2,7 +2,6 @@
 id: hf37ft7p
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-13-vs-2
 title: 'Round 13: 森 勝洋（東京） vs. 三田村 和弥（千葉）'
 published: null
 column_slug: null

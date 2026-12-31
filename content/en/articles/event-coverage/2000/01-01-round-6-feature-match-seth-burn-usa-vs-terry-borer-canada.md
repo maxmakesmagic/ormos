@@ -2,7 +2,6 @@
 id: j5zvfcjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-seth-burn-usa-vs-terry-borer-canada
 title: 'Round 6 Feature Match: Seth Burn (USA) vs. Terry Borer (Canada)'
 published: '2000-01-01'
 column_slug: event-coverage

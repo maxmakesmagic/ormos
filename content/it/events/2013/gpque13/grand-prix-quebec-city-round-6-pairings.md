@@ -2,7 +2,6 @@
 id: b3z4a2qp
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-6-pairings
 title: Grand Prix Quebec City Round 6 Pairings
 published: '2013-02-23'
 column_slug: null

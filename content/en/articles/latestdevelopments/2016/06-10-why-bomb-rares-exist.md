@@ -2,7 +2,6 @@
 id: rn8jj3w0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/06-10-why-bomb-rares-exist
 title: Why Bomb Rares Exist
 published: '2016-06-10'
 column_slug: latestdevelopments

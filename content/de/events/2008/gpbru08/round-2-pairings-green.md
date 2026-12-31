@@ -2,7 +2,6 @@
 id: fcg3mgkz
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-2-pairings-green
 title: Round 2 Pairings (Green)
 published: null
 column_slug: null

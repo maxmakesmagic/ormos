@@ -2,7 +2,6 @@
 id: 1n6tec47
 kind: event
 lang: nob
-path: /nob/events/2020/vintage-preliminary-2020-09-10/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-09-10'
 column_slug: null

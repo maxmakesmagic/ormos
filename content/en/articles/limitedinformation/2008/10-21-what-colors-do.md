@@ -2,7 +2,6 @@
 id: 08z4ec2p
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/10-21-what-colors-do
 title: What Colors Do
 published: '2008-10-21'
 column_slug: limitedinformation

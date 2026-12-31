@@ -2,7 +2,6 @@
 id: xv8jdmmt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/02-28-the-new-zoo
 title: The New Zoo
 published: '2013-02-28'
 column_slug: perilous-research

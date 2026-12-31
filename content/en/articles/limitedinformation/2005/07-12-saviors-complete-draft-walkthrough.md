@@ -2,7 +2,6 @@
 id: bandkzhj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/07-12-saviors-complete-draft-walkthrough
 title: Saviors Complete Draft Walkthrough
 published: '2005-07-12'
 column_slug: limitedinformation

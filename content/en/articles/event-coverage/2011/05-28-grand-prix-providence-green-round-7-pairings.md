@@ -2,7 +2,6 @@
 id: sbspr3az
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-green-round-7-pairings
 title: Grand Prix Providence Green Round 7 Pairings
 published: '2011-05-28'
 column_slug: event-coverage

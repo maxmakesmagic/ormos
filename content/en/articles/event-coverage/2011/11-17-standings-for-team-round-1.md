@@ -2,7 +2,6 @@
 id: qqe9q217
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-for-team-round-1
 title: Standings for Team Round 1
 published: '2011-11-17'
 column_slug: event-coverage

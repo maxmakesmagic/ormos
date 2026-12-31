@@ -2,7 +2,6 @@
 id: 3gk6v0z1
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-7-chikara-nakajima-vs-tsuyoshi-fujita
 title: 'Round 7: Chikara Nakajima vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

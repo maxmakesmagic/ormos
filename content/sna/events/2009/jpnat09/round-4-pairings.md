@@ -2,7 +2,6 @@
 id: d1p2knfs
 kind: event
 lang: sna
-path: /sna/events/2009/jpnat09/round-4-pairings
 title: Round 4 Pairings
 published: '2009-07-17'
 column_slug: null

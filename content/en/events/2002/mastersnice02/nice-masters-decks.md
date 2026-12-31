@@ -2,7 +2,6 @@
 id: w8xc4awq
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/nice-masters-decks
 title: Nice Masters Decks
 published: null
 column_slug: null

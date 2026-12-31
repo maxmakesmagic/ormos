@@ -2,7 +2,6 @@
 id: jwh99yrf
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-10-pairings
 title: 2004 Grand Prix Nagoya Round 10 Pairings
 published: '2004-08-28'
 column_slug: event-coverage

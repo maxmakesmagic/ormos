@@ -2,7 +2,6 @@
 id: qpbg5ken
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-16-magic-online-bug-blog-november-16-2017
 title: Magic Online Bug Blog November 16, 2017
 published: '2017-11-16'
 column_slug: magiconline

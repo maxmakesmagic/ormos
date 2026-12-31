@@ -2,7 +2,6 @@
 id: 43dyzfpd
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-7-ari-lax-temur-aetherworks-vs-kentaro-yamamoto-grixis-emerge
 title: 'Round 7: Ari Lax (Temur Aetherworks) vs. Kentaro Yamamoto (Grixis Emerge)'
 published: '2016-10-15'
 column_slug: null

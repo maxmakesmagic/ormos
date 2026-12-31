@@ -2,7 +2,6 @@
 id: zs23b6x9
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-reconstructed
 title: RECONSTRUCTED
 published: '2013-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xfmm2vv1
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-07-converging-on-zendikar
 title: Converging on Zendikar
 published: '2015-09-07'
 column_slug: feature

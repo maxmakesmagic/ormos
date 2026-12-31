@@ -2,7 +2,6 @@
 id: x9abmvbw
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-21-the-brothers-war-chapter-1-stronghold
 title: 'The Brothers'' War | Chapter 1: Stronghold'
 published: '2022-10-21'
 column_slug: magic-story

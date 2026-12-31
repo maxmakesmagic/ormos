@@ -2,7 +2,6 @@
 id: 02n7nsdt
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-6-masahiko-morita-vs-tomohide-sasagawa
 title: 'Round 6: Masahiko Morita vs. Tomohide Sasagawa'
 published: null
 column_slug: null

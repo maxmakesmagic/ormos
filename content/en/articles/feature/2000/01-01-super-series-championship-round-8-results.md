@@ -2,7 +2,6 @@
 id: yta8hmx2
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-round-8-results
 title: Super Series Championship Round 8 Results
 published: '2000-01-01'
 column_slug: feature

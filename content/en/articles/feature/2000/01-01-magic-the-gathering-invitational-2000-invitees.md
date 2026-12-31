@@ -2,7 +2,6 @@
 id: dxbsrz14
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000-invitees
 title: 'Magic: The Gathering Invitational 2000 Invitees'
 published: '2000-01-01'
 column_slug: feature

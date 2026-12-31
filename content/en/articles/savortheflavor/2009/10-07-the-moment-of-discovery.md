@@ -2,7 +2,6 @@
 id: jgke5xqw
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/10-07-the-moment-of-discovery
 title: The Moment of Discovery
 published: '2009-10-07'
 column_slug: savortheflavor

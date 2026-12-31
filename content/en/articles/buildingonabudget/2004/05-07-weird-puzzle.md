@@ -2,7 +2,6 @@
 id: 1cr4ga1x
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/05-07-weird-puzzle
 title: Weird Puzzle
 published: '2004-05-07'
 column_slug: buildingonabudget

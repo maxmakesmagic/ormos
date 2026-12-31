@@ -2,7 +2,6 @@
 id: h8s4srkv
 kind: event
 lang: en
-path: /en/events/2017/gpams17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-06-04'
 column_slug: null

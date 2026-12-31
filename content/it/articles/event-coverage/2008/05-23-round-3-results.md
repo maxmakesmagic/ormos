@@ -2,7 +2,6 @@
 id: m4yqnj8v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-23-round-3-results
 title: Round 3 Results
 published: '2008-05-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: znsfphde
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-03-chilean-navas-shows-off-madcap-skills
 title: Chilean Navas shows off (Madcap) Skills
 published: '2013-11-03'
 column_slug: daily-deck

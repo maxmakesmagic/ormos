@@ -2,7 +2,6 @@
 id: k033eyc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-8-results
 title: Round 8 Results
 published: '2002-11-09'
 column_slug: event-coverage

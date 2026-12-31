@@ -2,7 +2,6 @@
 id: c10n7tax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-new-england-challenge-final-standings
 title: New England Challenge Final Standings
 published: '2002-06-12'
 column_slug: event-coverage

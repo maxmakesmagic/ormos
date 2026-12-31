@@ -2,7 +2,6 @@
 id: bczvs6sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-evolution-store-madrid-spain
 title: 'Magic 2011 Game Day: Evolution Store, Madrid, Spain'
 published: '2010-08-17'
 column_slug: event-coverage

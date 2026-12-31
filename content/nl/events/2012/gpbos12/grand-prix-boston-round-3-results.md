@@ -2,7 +2,6 @@
 id: 5qnat1rz
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-3-results
 title: Grand Prix Boston Round 3 Results
 published: '2012-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mw2z6w3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-finals-zvi-mowshowitz-vs-eugene-harvey
 title: 'Finals: Zvi Mowshowitz vs. Eugene Harvey'
 published: '2003-01-05'
 column_slug: event-coverage

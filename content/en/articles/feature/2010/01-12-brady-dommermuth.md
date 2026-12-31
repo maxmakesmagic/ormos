@@ -2,7 +2,6 @@
 id: 1af51xrj
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-12-brady-dommermuth
 title: Brady Dommermuth
 published: '2010-01-12'
 column_slug: feature

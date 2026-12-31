@@ -2,7 +2,6 @@
 id: 4nhde59m
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-day-2
 title: Grand Prix Paris Day 2
 published: '2011-02-13'
 column_slug: null

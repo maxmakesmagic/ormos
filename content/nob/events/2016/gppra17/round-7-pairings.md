@@ -2,7 +2,6 @@
 id: s8w421ja
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-01-28'
 column_slug: null

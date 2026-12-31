@@ -2,7 +2,6 @@
 id: r48j0qpt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/09-18-release-notes
 title: RELEASE NOTES
 published: '2014-09-18'
 column_slug: uncategorised

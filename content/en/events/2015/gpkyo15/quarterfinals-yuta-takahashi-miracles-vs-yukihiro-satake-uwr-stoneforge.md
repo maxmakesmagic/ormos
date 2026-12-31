@@ -2,7 +2,6 @@
 id: f220tanh
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quarterfinals-yuta-takahashi-miracles-vs-yukihiro-satake-uwr-stoneforge
 title: 'Quarterfinals: Yuta Takahashi (Miracles) vs. Yukihiro Satake (UWR Stoneforge)'
 published: '2015-04-19'
 column_slug: null

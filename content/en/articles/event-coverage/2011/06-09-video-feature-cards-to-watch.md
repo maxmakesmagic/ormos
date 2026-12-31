@@ -2,7 +2,6 @@
 id: f37v25jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-09-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-06-09'
 column_slug: event-coverage

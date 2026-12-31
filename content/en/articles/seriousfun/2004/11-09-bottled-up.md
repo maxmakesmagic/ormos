@@ -2,7 +2,6 @@
 id: 8q0drb8n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/11-09-bottled-up
 title: Bottled Up
 published: '2004-11-09'
 column_slug: seriousfun

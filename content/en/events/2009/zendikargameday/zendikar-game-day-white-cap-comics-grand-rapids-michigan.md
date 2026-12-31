@@ -2,7 +2,6 @@
 id: kezpznaw
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-white-cap-comics-grand-rapids-michigan
 title: 'Zendikar Game Day: White Cap Comics, Grand Rapids, Michigan'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fr55v822
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/08-07-surviving-when-youre-the-threat
 title: Surviving When You're the Threat
 published: '2007-08-07'
 column_slug: seriousfun

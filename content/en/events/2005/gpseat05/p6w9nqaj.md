@@ -2,7 +2,6 @@
 id: p6w9nqaj
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/p6w9nqaj
 title: Untitled document
 published: null
 column_slug: null

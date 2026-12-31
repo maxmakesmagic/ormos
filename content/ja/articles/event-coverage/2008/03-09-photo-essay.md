@@ -2,7 +2,6 @@
 id: wbza4fh5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/03-09-photo-essay
 title: 'Photo Essay : 静岡のサイドイベント'
 published: '2008-03-09'
 column_slug: event-coverage

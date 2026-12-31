@@ -2,7 +2,6 @@
 id: ta8bmhbv
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-23-wallpaper-of-the-week-shadowmoor-lands-widescreen
 title: 'Wallpaper of the Week: Shadowmoor Lands Widescreen!'
 published: '2008-05-23'
 column_slug: arcana

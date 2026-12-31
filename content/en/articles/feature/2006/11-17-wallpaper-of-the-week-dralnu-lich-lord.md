@@ -2,7 +2,6 @@
 id: 54tpd40w
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-17-wallpaper-of-the-week-dralnu-lich-lord
 title: 'Wallpaper of the Week: Dralnu, Lich Lord'
 published: '2006-11-17'
 column_slug: feature

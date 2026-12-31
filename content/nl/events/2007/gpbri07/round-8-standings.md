@@ -2,7 +2,6 @@
 id: e2zwfrtw
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

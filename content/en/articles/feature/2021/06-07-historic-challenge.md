@@ -2,7 +2,6 @@
 id: m7b3gxny
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-07-historic-challenge
 title: Historic Challenge
 published: '2021-06-07'
 column_slug: feature

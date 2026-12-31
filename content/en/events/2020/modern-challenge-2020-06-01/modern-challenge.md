@@ -2,7 +2,6 @@
 id: egerh7pw
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-06-01/modern-challenge
 title: Modern Challenge
 published: '2020-06-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t5w9cjgd
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-14-clerics-goblins-and-elves-oh-my
 title: Clerics, Goblins, And Elves, Oh My!
 published: '2002-11-14'
 column_slug: magiconline

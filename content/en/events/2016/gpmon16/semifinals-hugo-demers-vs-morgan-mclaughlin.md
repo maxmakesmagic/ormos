@@ -2,7 +2,6 @@
 id: phahkjat
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/semifinals-hugo-demers-vs-morgan-mclaughlin
 title: 'Semifinals: Hugo Demers vs. Morgan McLaughlin'
 published: '2016-08-01'
 column_slug: null

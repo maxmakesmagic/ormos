@@ -2,7 +2,6 @@
 id: y6ra0025
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/12-02-grand-transformation
 title: Grand Transformation
 published: '2011-12-02'
 column_slug: theweekthatwas

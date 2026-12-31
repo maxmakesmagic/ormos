@@ -2,7 +2,6 @@
 id: 6errr2tj
 kind: event
 lang: es
-path: /es/events/2011/branat11/brazil-nationals-round-5-standings
 title: Brazil Nationals Round 5 Standings
 published: '2011-09-17'
 column_slug: null

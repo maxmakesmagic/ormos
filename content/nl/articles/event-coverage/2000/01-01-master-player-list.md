@@ -2,7 +2,6 @@
 id: w8r0evcq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2000/01-01-master-player-list
 title: Master Player List
 published: '2000-01-01'
 column_slug: event-coverage

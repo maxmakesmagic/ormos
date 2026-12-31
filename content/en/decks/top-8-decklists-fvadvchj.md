@@ -2,7 +2,6 @@
 id: fvadvchj
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-fvadvchj
 title: Top 8 Decklists
 published: 2015-02-22
 event_code: null

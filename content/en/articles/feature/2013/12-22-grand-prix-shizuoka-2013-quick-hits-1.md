@@ -2,7 +2,6 @@
 id: kttm44gp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-quick-hits-1
 title: 'GRAND PRIX SHIZUOKA 2013 - QUICK HITS #1'
 published: '2013-12-22'
 column_slug: feature

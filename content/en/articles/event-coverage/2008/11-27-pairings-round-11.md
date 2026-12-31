@@ -2,7 +2,6 @@
 id: d3d5g71p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-pairings-round-11
 title: Pairings Round 11
 published: '2008-11-27'
 column_slug: event-coverage

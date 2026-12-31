@@ -2,7 +2,6 @@
 id: b02m0brb
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-16/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-16'
 column_slug: null

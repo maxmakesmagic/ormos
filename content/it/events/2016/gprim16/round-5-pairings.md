@@ -2,7 +2,6 @@
 id: c8fpa1a0
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-08-13'
 column_slug: null

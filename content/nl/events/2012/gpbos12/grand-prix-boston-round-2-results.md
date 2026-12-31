@@ -2,7 +2,6 @@
 id: 4mbaq0ts
 kind: event
 lang: nl
-path: /nl/events/2012/gpbos12/grand-prix-boston-round-2-results
 title: Grand Prix Boston Round 2 Results
 published: '2012-08-25'
 column_slug: null

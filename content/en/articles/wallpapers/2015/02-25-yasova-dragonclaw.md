@@ -2,7 +2,6 @@
 id: b9p1ekv1
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/02-25-yasova-dragonclaw
 title: Yasova Dragonclaw
 published: '2015-02-25'
 column_slug: wallpapers

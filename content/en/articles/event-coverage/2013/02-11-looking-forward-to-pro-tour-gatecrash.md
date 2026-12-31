@@ -2,7 +2,6 @@
 id: c3edha2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-11-looking-forward-to-pro-tour-gatecrash
 title: Looking Forward to Pro Tour Gatecrash
 published: '2013-02-11'
 column_slug: event-coverage

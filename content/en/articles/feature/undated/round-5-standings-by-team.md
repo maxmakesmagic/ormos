@@ -2,7 +2,6 @@
 id: cmbd0pg0
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-5-standings-by-team
 title: Round 5 Standings (by Team)
 published: null
 column_slug: feature

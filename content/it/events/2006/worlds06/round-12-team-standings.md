@@ -2,7 +2,6 @@
 id: t16z3amt
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-12-team-standings
 title: Round 12 Team Standings
 published: null
 column_slug: null

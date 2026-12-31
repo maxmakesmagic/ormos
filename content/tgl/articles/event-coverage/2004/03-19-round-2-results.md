@@ -2,7 +2,6 @@
 id: xx7vzyxy
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-2-results
 title: Round 2 Results
 published: '2004-03-19'
 column_slug: event-coverage

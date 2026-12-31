@@ -2,7 +2,6 @@
 id: a18nm9ay
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-player-list
 title: Player List
 published: '2015-09-02'
 column_slug: event-coverage

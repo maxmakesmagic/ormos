@@ -2,7 +2,6 @@
 id: m0ksvn6c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-7-standings
 title: 2011 Grand Prix San Diego White Bracket Round 7 Standings
 published: '2011-11-12'
 column_slug: event-coverage

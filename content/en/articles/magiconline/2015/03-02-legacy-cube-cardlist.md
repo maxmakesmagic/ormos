@@ -2,7 +2,6 @@
 id: 7h9m4nj4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-02-legacy-cube-cardlist
 title: Legacy Cube Cardlist
 published: '2015-03-02'
 column_slug: magiconline

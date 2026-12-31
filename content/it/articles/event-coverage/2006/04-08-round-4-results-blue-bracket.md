@@ -2,7 +2,6 @@
 id: hxencth8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-4-results-blue-bracket
 title: Round 4 Results (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xtatssx0
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-9-results-2
 title: ROUND 9 RESULTS
 published: '2015-11-08'
 column_slug: null

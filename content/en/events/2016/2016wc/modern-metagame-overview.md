@@ -2,7 +2,6 @@
 id: pys5n0gc
 kind: event
 lang: en
-path: /en/events/2016/2016wc/modern-metagame-overview
 title: Modern Metagame Overview
 published: '2016-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0aezw3zn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-jelger-wiegersma-vs-frederic-courtois
 title: 'Round 12: Jelger Wiegersma vs. Frédéric Courtois'
 published: '2015-12-18'
 column_slug: event-coverage

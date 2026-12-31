@@ -2,7 +2,6 @@
 id: j11enmcp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/11-18-world-s-view
 title: World(s)view
 published: '2011-11-18'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 45d4jc58
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-11'
 column_slug: null

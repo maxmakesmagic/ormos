@@ -2,7 +2,6 @@
 id: xn8gpy8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events
 title: PRO TOUR JOURNEY INTO NYX - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c1xwhyxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-john-ormerod-england-vs-tom-harle-england
 title: 'Round 10 Feature Match: John Ormerod (England) vs. Tom Harle (England)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w537sjhd
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

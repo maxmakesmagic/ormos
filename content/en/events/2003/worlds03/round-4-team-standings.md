@@ -2,7 +2,6 @@
 id: z7jyesa2
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-4-team-standings
 title: Round 4 Team Standings
 published: null
 column_slug: null

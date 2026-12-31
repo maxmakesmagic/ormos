@@ -2,7 +2,6 @@
 id: mht83wkv
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-01-07'
 column_slug: null

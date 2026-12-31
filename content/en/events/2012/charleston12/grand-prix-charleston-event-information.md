@@ -2,7 +2,6 @@
 id: gcdjf8eg
 kind: event
 lang: en
-path: /en/events/2012/charleston12/grand-prix-charleston-event-information
 title: Grand Prix Charleston Event Information
 published: null
 column_slug: null

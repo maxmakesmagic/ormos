@@ -2,7 +2,6 @@
 id: bttfnn5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-5-results
 title: Round 5 Results
 published: '2002-11-08'
 column_slug: event-coverage

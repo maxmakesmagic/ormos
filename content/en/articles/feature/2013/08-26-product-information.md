@@ -2,7 +2,6 @@
 id: anbphjda
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-26-product-information
 title: Product Information
 published: '2013-08-26'
 column_slug: feature

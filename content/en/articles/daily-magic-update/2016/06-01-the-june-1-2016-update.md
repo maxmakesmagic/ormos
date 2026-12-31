@@ -2,7 +2,6 @@
 id: 00vyg4rn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-01-the-june-1-2016-update
 title: The June 1, 2016 Update
 published: '2016-06-01'
 column_slug: daily-magic-update

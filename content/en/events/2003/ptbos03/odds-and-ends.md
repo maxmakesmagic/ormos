@@ -2,7 +2,6 @@
 id: ezgqqg43
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/odds-and-ends
 title: Odds and Ends
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a6906azs
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-3-results
 title: Round 3 Results
 published: '2018-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pv4fdn5z
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

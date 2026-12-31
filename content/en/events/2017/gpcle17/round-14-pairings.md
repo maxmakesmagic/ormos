@@ -2,7 +2,6 @@
 id: kefjq9mr
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-06-25'
 column_slug: null

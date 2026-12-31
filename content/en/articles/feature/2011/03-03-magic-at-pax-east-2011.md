@@ -2,7 +2,6 @@
 id: 4b1ap4qe
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-03-magic-at-pax-east-2011
 title: Magic at PAX East 2011
 published: '2011-03-03'
 column_slug: feature

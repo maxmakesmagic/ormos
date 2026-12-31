@@ -2,7 +2,6 @@
 id: ygcmyd1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-top-8-profiles
 title: Top 8 Profiles
 published: '2002-09-01'
 column_slug: event-coverage

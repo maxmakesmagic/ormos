@@ -2,7 +2,6 @@
 id: y2989nse
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-monroeville
 title: Ixalan RPTQ Decklists Monroeville
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

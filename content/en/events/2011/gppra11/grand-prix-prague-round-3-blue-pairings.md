@@ -2,7 +2,6 @@
 id: rega8xkt
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-3-blue-pairings
 title: Grand Prix Prague Round 3 Blue Pairings
 published: '2011-05-21'
 column_slug: null

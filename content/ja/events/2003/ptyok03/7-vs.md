@@ -2,7 +2,6 @@
 id: hk47dhby
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/7-vs
 title: 'ラウンド 7: 大礒 正嗣 vs.田代 義明'
 published: null
 column_slug: null

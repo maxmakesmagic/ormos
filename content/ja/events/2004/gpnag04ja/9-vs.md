@@ -2,7 +2,6 @@
 id: b2rpq55t
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/9-vs
 title: 'ラウンド 9: 森 勝洋 vs. 玉田 遼一'
 published: null
 column_slug: null

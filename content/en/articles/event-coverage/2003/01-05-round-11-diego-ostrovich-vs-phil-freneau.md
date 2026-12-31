@@ -2,7 +2,6 @@
 id: 90s5kmvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-11-diego-ostrovich-vs-phil-freneau
 title: 'Round 11: Diego Ostrovich vs. Phil Freneau'
 published: '2003-01-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3t02kgnp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/05-23-a-new-pod
 title: A New Pod
 published: '2012-05-23'
 column_slug: buildingonabudget

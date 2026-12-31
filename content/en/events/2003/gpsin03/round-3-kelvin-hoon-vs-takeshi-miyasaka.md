@@ -2,7 +2,6 @@
 id: 0tn473z2
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-3-kelvin-hoon-vs-takeshi-miyasaka
 title: 'Round 3: Kelvin Hoon vs. Takeshi Miyasaka'
 published: null
 column_slug: null

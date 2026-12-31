@@ -2,7 +2,6 @@
 id: 9vcktb1m
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-10-23'
 column_slug: null

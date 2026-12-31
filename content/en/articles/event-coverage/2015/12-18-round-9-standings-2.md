@@ -2,7 +2,6 @@
 id: mxd5x1gg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-standings-2
 title: Round 9 Standings
 published: '2015-12-18'
 column_slug: event-coverage

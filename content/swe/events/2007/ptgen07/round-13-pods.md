@@ -2,7 +2,6 @@
 id: jshcvk1j
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-13-pods
 title: Round 13 Pods
 published: null
 column_slug: null

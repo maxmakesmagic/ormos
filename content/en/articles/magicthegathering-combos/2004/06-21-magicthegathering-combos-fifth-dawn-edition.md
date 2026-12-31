@@ -2,7 +2,6 @@
 id: 20rk4veb
 kind: article
 lang: en
-path: /en/articles/magicthegathering-combos/2004/06-21-magicthegathering-combos-fifth-dawn-edition
 title: Magicthegathering .Combos - Fifth Dawn Edition
 published: '2004-06-21'
 column_slug: magicthegathering-combos

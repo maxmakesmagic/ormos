@@ -2,7 +2,6 @@
 id: wq46zq5y
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-01-11'
 column_slug: null

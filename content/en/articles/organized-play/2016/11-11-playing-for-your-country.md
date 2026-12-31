@@ -2,7 +2,6 @@
 id: 0ypyte5r
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-11-playing-for-your-country
 title: Playing for Your Country
 published: '2016-11-11'
 column_slug: organized-play

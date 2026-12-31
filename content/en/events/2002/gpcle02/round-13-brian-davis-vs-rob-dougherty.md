@@ -2,7 +2,6 @@
 id: e8yxhq6s
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-13-brian-davis-vs-rob-dougherty
 title: 'Round 13: Brian Davis vs. Rob Dougherty'
 published: null
 column_slug: null

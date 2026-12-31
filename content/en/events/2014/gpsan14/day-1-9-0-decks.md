@@ -2,7 +2,6 @@
 id: dxm7rcwc
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/day-1-9-0-decks
 title: DAY 1 9-0 DECKS
 published: '2014-11-02'
 column_slug: null

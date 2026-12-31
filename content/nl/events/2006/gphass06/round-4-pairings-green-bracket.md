@@ -2,7 +2,6 @@
 id: 4g8gqvgc
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-4-pairings-green-bracket
 title: 'Round 4: Pairings (Green Bracket)'
 published: null
 column_slug: null

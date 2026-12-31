@@ -2,7 +2,6 @@
 id: 3c15vh5q
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-13-tiago-chan-vs-bram-snepvangers
 title: 'Round 13: Tiago Chan(ポルトガル) vs. Bram Snepvangers(オランダ)'
 published: null
 column_slug: null

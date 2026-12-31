@@ -2,7 +2,6 @@
 id: frakky4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-chris-kelly
 title: 'Top 8: Chris Kelly'
 published: '2015-12-16'
 column_slug: event-coverage

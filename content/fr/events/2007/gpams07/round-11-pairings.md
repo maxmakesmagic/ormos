@@ -2,7 +2,6 @@
 id: k7pskygv
 kind: event
 lang: fr
-path: /fr/events/2007/gpams07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

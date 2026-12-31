@@ -2,7 +2,6 @@
 id: c9c5s2rr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-04-reader-submission-infinite-retrieval
 title: 'Reader Submission: Infinite Retrieval'
 published: '2013-04-04'
 column_slug: daily-deck

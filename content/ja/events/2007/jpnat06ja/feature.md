@@ -2,7 +2,6 @@
 id: 0vj4ea2n
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature
 title: 'Feature : 日本選手権「までの」スタンダード'
 published: null
 column_slug: null

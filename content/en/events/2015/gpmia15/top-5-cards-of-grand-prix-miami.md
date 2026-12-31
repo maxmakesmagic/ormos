@@ -2,7 +2,6 @@
 id: 2mah7wvw
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/top-5-cards-of-grand-prix-miami
 title: Top 5 Cards of Grand Prix Miami
 published: '2015-03-08'
 column_slug: null

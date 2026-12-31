@@ -2,7 +2,6 @@
 id: tz8p1cnf
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-6-results
 title: Round 6 Results
 published: '2018-04-13'
 column_slug: null

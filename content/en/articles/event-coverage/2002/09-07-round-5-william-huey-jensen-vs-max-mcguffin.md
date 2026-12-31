@@ -2,7 +2,6 @@
 id: smvvga22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-5-william-huey-jensen-vs-max-mcguffin
 title: 'Round 5: William "Huey" Jensen vs. Max McGuffin'
 published: '2002-09-07'
 column_slug: event-coverage

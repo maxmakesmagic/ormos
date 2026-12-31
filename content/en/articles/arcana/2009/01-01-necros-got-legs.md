@@ -2,7 +2,6 @@
 id: asv0q1yv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-01-necros-got-legs
 title: Necro's Got Legs!
 published: '2009-01-01'
 column_slug: arcana

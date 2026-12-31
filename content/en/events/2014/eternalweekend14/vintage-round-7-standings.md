@@ -2,7 +2,6 @@
 id: z2dck4dn
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-7-standings
 title: VINTAGE ROUND 7 STANDINGS
 published: '2014-10-26'
 column_slug: null

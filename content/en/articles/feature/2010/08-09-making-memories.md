@@ -2,7 +2,6 @@
 id: b2wkhdwc
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-09-making-memories
 title: Making Memories
 published: '2010-08-09'
 column_slug: feature

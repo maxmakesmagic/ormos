@@ -2,7 +2,6 @@
 id: cn0m8p0f
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-2-pairings
 title: Grand Prix Kobe Round 2 Pairings
 published: '2012-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dhh1mspf
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-05-01/modern-preliminary
 title: Modern Preliminary
 published: '2020-05-01'
 column_slug: null

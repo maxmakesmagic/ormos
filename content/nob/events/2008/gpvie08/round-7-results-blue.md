@@ -2,7 +2,6 @@
 id: s9k5mvfs
 kind: event
 lang: nob
-path: /nob/events/2008/gpvie08/round-7-results-blue
 title: Round 7 Results (Blue)
 published: null
 column_slug: null

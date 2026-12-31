@@ -2,7 +2,6 @@
 id: j6x26mym
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/04-29-when-the-stars-align
 title: When the Stars Align
 published: '2014-04-29'
 column_slug: seriousfun

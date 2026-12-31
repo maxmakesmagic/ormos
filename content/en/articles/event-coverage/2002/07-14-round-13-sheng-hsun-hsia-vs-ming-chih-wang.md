@@ -2,7 +2,6 @@
 id: 21vy3bkp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-round-13-sheng-hsun-hsia-vs-ming-chih-wang
 title: 'Round 13: Sheng Hsun Hsia vs. Ming-Chih Wang'
 published: '2002-07-14'
 column_slug: event-coverage

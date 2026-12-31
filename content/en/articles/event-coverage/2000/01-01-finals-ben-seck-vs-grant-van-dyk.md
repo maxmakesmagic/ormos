@@ -2,7 +2,6 @@
 id: 7gmyn3np
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-ben-seck-vs-grant-van-dyk
 title: 'Finals: Ben Seck vs. Grant van Dyk'
 published: '2000-01-01'
 column_slug: event-coverage

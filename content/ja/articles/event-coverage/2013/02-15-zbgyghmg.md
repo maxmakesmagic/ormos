@@ -2,7 +2,6 @@
 id: zbgyghmg
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/02-15-zbgyghmg
 title: スタンダード・メタゲームブレイクダウン
 published: '2013-02-15'
 column_slug: event-coverage

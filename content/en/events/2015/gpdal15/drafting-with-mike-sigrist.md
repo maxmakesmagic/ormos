@@ -2,7 +2,6 @@
 id: esybhft3
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/drafting-with-mike-sigrist
 title: Drafting with Mike Sigrist
 published: '2015-07-26'
 column_slug: null

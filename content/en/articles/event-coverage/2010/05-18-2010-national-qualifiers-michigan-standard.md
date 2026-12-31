@@ -2,7 +2,6 @@
 id: gbs3ty92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-michigan-standard
 title: '2010 National Qualifiers: Michigan, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

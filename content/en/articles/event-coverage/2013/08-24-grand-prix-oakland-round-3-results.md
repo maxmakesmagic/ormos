@@ -2,7 +2,6 @@
 id: q7adyy4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-3-results
 title: Grand Prix Oakland Round 3 Results
 published: '2013-08-24'
 column_slug: event-coverage

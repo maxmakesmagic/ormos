@@ -2,7 +2,6 @@
 id: a9ygwfwt
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-27-goblins-with-guns
 title: Goblins with Guns
 published: '2002-12-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4efvfhja
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-10-results
 title: Pro Tour–Berlin Round 10 Results
 published: null
 column_slug: null

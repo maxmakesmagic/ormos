@@ -2,7 +2,6 @@
 id: g50yjnnd
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-01-card-of-the-day-april-2014
 title: Card of the Day - April, 2014
 published: '2014-04-01'
 column_slug: feature

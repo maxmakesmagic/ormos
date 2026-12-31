@@ -2,7 +2,6 @@
 id: fb5rqnjd
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-battle-of-the-undefeated
 title: Battle of the Undefeated
 published: '2014-06-28'
 column_slug: feature

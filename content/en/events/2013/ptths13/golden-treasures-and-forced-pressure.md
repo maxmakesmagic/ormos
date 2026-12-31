@@ -2,7 +2,6 @@
 id: zyraj133
 kind: event
 lang: en
-path: /en/events/2013/ptths13/golden-treasures-and-forced-pressure
 title: Golden Treasures and Forced Pressure
 published: '2013-10-12'
 column_slug: null

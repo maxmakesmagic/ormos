@@ -2,7 +2,6 @@
 id: hxh07dd5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-10-legacy-pox
 title: Legacy Pox
 published: '2015-12-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: k81m18gg
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-5-pairings
 title: '2009 Pro Tour–Austin: Round 5 Pairings'
 published: '2009-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2k2aetwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-you-cant-stop-the-top-understanding-ibc-at-pt-tokyo
 title: '"You Can''t Stop the Top" - Understanding IBC at PT Tokyo'
 published: '2000-01-01'
 column_slug: event-coverage

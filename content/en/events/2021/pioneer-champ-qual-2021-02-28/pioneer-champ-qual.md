@@ -2,7 +2,6 @@
 id: 2ey1mxyn
 kind: event
 lang: en
-path: /en/events/2021/pioneer-champ-qual-2021-02-28/pioneer-champ-qual
 title: Pioneer Champ Qual
 published: '2021-02-28'
 column_slug: null

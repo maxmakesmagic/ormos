@@ -2,7 +2,6 @@
 id: y3rb7g12
 kind: event
 lang: it
-path: /it/events/2009/gptam09/grand-prix-tampa-2009-round-14-results
 title: 'Grand Prix Tampa 2009: Round 14 Results'
 published: '2009-10-25'
 column_slug: null

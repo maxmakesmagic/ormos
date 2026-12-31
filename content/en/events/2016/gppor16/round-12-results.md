@@ -2,7 +2,6 @@
 id: d72kd3vm
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-08-09'
 column_slug: null

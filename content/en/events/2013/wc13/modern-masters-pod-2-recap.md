@@ -2,7 +2,6 @@
 id: b5aq5msx
 kind: event
 lang: en
-path: /en/events/2013/wc13/modern-masters-pod-2-recap
 title: Modern Masters Pod 2 Recap
 published: '2013-07-31'
 column_slug: null

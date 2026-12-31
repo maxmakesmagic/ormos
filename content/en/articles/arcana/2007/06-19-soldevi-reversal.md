@@ -2,7 +2,6 @@
 id: 966wxbpc
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-19-soldevi-reversal
 title: Soldevi Reversal
 published: '2007-06-19'
 column_slug: arcana

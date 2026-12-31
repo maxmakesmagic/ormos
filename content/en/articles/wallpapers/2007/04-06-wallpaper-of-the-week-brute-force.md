@@ -2,7 +2,6 @@
 id: a5k5mn8s
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/04-06-wallpaper-of-the-week-brute-force
 title: 'Wallpaper of the Week: Brute Force'
 published: '2007-04-06'
 column_slug: wallpapers

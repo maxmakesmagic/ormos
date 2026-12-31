@@ -2,7 +2,6 @@
 id: yss3xj73
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tournament-results-3
 title: Tournament Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cfc3k0yq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-15-results
 title: Round 15 Results
 published: '2010-05-22'
 column_slug: event-coverage

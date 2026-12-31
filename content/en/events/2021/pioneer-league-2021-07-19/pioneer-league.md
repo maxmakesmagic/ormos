@@ -2,7 +2,6 @@
 id: expsey0y
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-07-19/pioneer-league
 title: Pioneer League
 published: '2021-07-19'
 column_slug: null

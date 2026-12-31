@@ -2,7 +2,6 @@
 id: wy9zf0z0
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/grand-prix-philadelphia
 title: Grand Prix - Philadelphia
 published: null
 column_slug: null

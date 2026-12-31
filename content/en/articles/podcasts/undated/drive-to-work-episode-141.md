@@ -2,7 +2,6 @@
 id: f3dv14n1
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-141
 title: 'Drive to Work: Episode 141'
 published: null
 column_slug: podcasts

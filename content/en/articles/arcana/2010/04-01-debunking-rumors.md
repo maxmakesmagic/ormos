@@ -2,7 +2,6 @@
 id: nx4b46mh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-01-debunking-rumors
 title: Debunking Rumors
 published: '2010-04-01'
 column_slug: arcana

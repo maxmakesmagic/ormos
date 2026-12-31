@@ -2,7 +2,6 @@
 id: m1f67v5c
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-massive-magic
 title: Pro Tour–San Diego Massive Magic
 published: '2010-02-20'
 column_slug: null

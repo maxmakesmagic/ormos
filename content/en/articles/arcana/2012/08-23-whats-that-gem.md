@@ -2,7 +2,6 @@
 id: e5s7yk7c
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-23-whats-that-gem
 title: What's That Gem?
 published: '2012-08-23'
 column_slug: arcana

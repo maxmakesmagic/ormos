@@ -2,7 +2,6 @@
 id: fh29hc5m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-26-round-15-standings
 title: Round 15 Standings
 published: '2003-10-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7kke2gef
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-09-the-february-9-2016-update
 title: The February 9, 2016 Update
 published: '2016-02-09'
 column_slug: daily-magic-update

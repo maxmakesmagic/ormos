@@ -2,7 +2,6 @@
 id: d49zfad6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-04-grand-prix-seattleround-15-results
 title: Grand Prix SeattleRound 15 Results
 published: '2012-03-04'
 column_slug: event-coverage

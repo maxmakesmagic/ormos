@@ -2,7 +2,6 @@
 id: 7n6h8fm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-04-quarterfinals-dominic-penton-vs-eduardo-sajgalik
 title: Quarterfinals - Dominic Penton vs Eduardo Sajgalik
 published: '2014-12-04'
 column_slug: event-coverage

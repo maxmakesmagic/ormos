@@ -2,7 +2,6 @@
 id: 59q3cqkc
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/round-11-results
 title: Round 11 Results
 published: '2018-11-21'
 column_slug: null

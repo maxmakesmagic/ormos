@@ -2,7 +2,6 @@
 id: fzq51jhq
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/02-28-multicolor-memories
 title: Multicolor Memories
 published: '2017-02-28'
 column_slug: card-preview

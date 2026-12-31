@@ -2,7 +2,6 @@
 id: er0g4dw2
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/07-16-rare-and-last-minute-finds
 title: Rare and Last Minute Finds...
 published: '2003-07-16'
 column_slug: learningcurve

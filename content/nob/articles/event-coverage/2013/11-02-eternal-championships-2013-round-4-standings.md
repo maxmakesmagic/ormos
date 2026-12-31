@@ -2,7 +2,6 @@
 id: g62h76zb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-round-4-standings
 title: Eternal Championships 2013 Round 4 Standings
 published: '2013-11-02'
 column_slug: event-coverage

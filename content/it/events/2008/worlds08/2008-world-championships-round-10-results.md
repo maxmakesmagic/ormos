@@ -2,7 +2,6 @@
 id: 75k7dmgw
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-10-results
 title: '2008 World Championships: Round 10 Results'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zq4h62rt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-semifinals-naoki-nakada-vs-yuuya-watanabe
 title: Semifinals - Naoki Nakada vs Yuuya Watanabe
 published: '2010-07-14'
 column_slug: event-coverage

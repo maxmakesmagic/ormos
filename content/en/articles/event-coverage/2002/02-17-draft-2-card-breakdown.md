@@ -2,7 +2,6 @@
 id: sq06aasa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-draft-2-card-breakdown
 title: Draft 2 Card Breakdown
 published: '2002-02-17'
 column_slug: event-coverage

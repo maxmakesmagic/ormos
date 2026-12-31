@@ -2,7 +2,6 @@
 id: kayk0ht9
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-9-blow-you-out
 title: 'Round 9: "Blow You Out?"'
 published: '2010-09-04'
 column_slug: null

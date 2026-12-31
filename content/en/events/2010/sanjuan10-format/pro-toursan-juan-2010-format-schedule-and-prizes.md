@@ -2,7 +2,6 @@
 id: j0gsndek
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-format/pro-toursan-juan-2010-format-schedule-and-prizes
 title: Pro Tour–San Juan 2010 Format, Schedule, and Prizes
 published: null
 column_slug: null

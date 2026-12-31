@@ -2,7 +2,6 @@
 id: emchchfd
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2014-06-10/modern-premier
 title: Modern Premier
 published: '2014-06-10'
 column_slug: null

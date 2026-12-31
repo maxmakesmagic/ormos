@@ -2,7 +2,6 @@
 id: 01c41vcv
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-06-fate-reforged-ptq-seattle
 title: Fate Reforged PTQ Seattle
 published: '2014-11-06'
 column_slug: feature

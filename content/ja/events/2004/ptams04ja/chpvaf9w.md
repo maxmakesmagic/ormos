@@ -2,7 +2,6 @@
 id: chpvaf9w
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/chpvaf9w
 title: 準決勝
 published: null
 column_slug: null

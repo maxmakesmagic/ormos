@@ -2,7 +2,6 @@
 id: e5dytc17
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-st-louis
 title: GRAND PRIX ST. LOUIS
 published: null
 column_slug: event-coverage

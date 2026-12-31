@@ -2,7 +2,6 @@
 id: csqcy12d
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-4
 title: Standings Round 4
 published: '2008-11-27'
 column_slug: null

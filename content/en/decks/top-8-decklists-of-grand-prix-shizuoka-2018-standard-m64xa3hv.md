@@ -2,7 +2,6 @@
 id: m64xa3hv
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-shizuoka-2018-standard-m64xa3hv
 title: Top 8 Decklists of Grand Prix Shizuoka 2018 (Standard)
 published: 2018-12-02
 event_code: null

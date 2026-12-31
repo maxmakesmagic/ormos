@@ -2,7 +2,6 @@
 id: 9p9yb6xf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/05-18-fresh-meat
 title: Fresh Meat
 published: '2011-05-18'
 column_slug: buildingonabudget

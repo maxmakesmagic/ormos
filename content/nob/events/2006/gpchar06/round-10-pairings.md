@@ -2,7 +2,6 @@
 id: 0wbterr3
 kind: event
 lang: nob
-path: /nob/events/2006/gpchar06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: p6wj79k8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-3-standings
 title: Round 3 Standings
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n1n29d7b
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/12-07-2017-coverage-home-stretch
 title: 2017 Coverage Home Stretch
 published: '2017-12-07'
 column_slug: organized-play

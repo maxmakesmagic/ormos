@@ -2,7 +2,6 @@
 id: h1eya86c
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/top-8-draft-ben-rubin
 title: 'Top 8 Draft: Ben Rubin'
 published: null
 column_slug: null

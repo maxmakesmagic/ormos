@@ -2,7 +2,6 @@
 id: fvktg9gj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen
 title: Feature Match Round Six - Brian Davis vs. William Baby Huey Jensen
 published: null
 column_slug: event-coverage

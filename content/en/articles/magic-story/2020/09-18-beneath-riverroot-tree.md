@@ -2,7 +2,6 @@
 id: jajm45rh
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-18-beneath-riverroot-tree
 title: Beneath Riverroot Tree
 published: '2020-09-18'
 column_slug: magic-story

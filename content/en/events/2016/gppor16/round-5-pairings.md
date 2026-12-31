@@ -2,7 +2,6 @@
 id: qc14g56z
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-08-09'
 column_slug: null

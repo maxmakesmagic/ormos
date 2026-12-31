@@ -2,7 +2,6 @@
 id: 92ynz8g8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-alex-shvartsman-vs-leopoldo-martins
 title: 'Semifinals: Alex Shvartsman vs. Leopoldo Martins'
 published: '2000-01-01'
 column_slug: feature

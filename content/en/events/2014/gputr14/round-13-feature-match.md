@@ -2,7 +2,6 @@
 id: p2tj0b8z
 kind: event
 lang: en
-path: /en/events/2014/gputr14/round-13-feature-match
 title: ROUND 13 FEATURE MATCH
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7v39wvrx
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7e4whvy7
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-7e4whvy7
 title: 9th-32nd Decklists
 published: 2016-05-23
 event_code: null

@@ -2,7 +2,6 @@
 id: dxnqv0bw
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/ein-kurzer-blick-auf-den-grand-prix-wien
 title: Ein kurzer Blick auf den Grand Prix Wien
 published: null
 column_slug: event-coverage

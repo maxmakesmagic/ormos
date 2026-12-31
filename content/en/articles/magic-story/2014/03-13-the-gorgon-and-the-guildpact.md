@@ -2,7 +2,6 @@
 id: qr1xycen
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/03-13-the-gorgon-and-the-guildpact
 title: The Gorgon and the Guildpact
 published: '2014-03-13'
 column_slug: magic-story

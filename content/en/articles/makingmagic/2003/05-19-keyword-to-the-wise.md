@@ -2,7 +2,6 @@
 id: v2j0x6bv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/05-19-keyword-to-the-wise
 title: Keyword to the Wise
 published: '2003-05-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: jkz1jj2g
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-27-super-league-championship-episode-1
 title: Super League Championship Episode 1
 published: '2015-10-27'
 column_slug: magiconline

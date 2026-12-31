@@ -2,7 +2,6 @@
 id: 98m2155x
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004
 title: Card of the Day - November, 2004
 published: '2004-11-01'
 column_slug: cardoftheday

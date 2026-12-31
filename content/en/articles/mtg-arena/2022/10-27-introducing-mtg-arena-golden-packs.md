@@ -2,7 +2,6 @@
 id: nfsp9znf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-27-introducing-mtg-arena-golden-packs
 title: Introducing MTG Arena Golden Packs
 published: '2022-10-27'
 column_slug: mtg-arena

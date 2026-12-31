@@ -2,7 +2,6 @@
 id: zspzbwyc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/01-01-a-boy-and-his-cube
 title: A Boy and his Cube
 published: '2010-01-01'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: pqn2ydpj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-10-vs-julien-nuijten
 title: 'Round 10: 藤田 剛史(大阪) vs. Julien Nuijten(オランダ)'
 published: '2005-12-01'
 column_slug: event-coverage

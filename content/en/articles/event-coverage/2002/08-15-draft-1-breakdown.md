@@ -2,7 +2,6 @@
 id: 50nxnvv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-draft-1-breakdown
 title: Draft 1 Breakdown
 published: '2002-08-15'
 column_slug: event-coverage

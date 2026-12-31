@@ -2,7 +2,6 @@
 id: 11wched4
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-constructed-league-2017-01-29/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-01-29'
 column_slug: null

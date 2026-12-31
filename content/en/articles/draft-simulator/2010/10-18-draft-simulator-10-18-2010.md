@@ -2,7 +2,6 @@
 id: 774bratv
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2010/10-18-draft-simulator-10-18-2010
 title: 'Draft Simulator: 10/18/2010'
 published: '2010-10-18'
 column_slug: draft-simulator

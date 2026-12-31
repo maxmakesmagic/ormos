@@ -2,7 +2,6 @@
 id: f9e6tvvk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/09-24-deck-of-many-things
 title: Deck of Many Things
 published: '2004-09-24'
 column_slug: latestdevelopments

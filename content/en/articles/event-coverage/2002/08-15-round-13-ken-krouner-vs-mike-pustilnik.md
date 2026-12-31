@@ -2,7 +2,6 @@
 id: fphz9jx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-13-ken-krouner-vs-mike-pustilnik
 title: 'Round 13: Ken Krouner vs. Mike Pustilnik'
 published: '2002-08-15'
 column_slug: event-coverage

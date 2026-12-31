@@ -2,7 +2,6 @@
 id: 2bw6dxvm
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-04-2014-world-championship-competitors-josh-utter-leyton
 title: '2014 World Championship Competitors: Josh Utter-Leyton'
 published: '2014-11-04'
 column_slug: feature

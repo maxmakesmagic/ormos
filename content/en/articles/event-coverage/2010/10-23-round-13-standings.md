@@ -2,7 +2,6 @@
 id: pkkezv8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-13-standings
 title: Round 13 Standings
 published: '2010-10-23'
 column_slug: event-coverage

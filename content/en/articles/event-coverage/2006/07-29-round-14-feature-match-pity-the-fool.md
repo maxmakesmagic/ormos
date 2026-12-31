@@ -2,7 +2,6 @@
 id: r8m4tpqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-14-feature-match-pity-the-fool
 title: 'Round 14 Feature Match: Pity the Fool'
 published: '2006-07-29'
 column_slug: event-coverage

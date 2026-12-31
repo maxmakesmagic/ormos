@@ -2,7 +2,6 @@
 id: j2cabs3f
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-3-2
 title: 'Draft Report : 第3ドラフト―斉藤 友晴'
 published: null
 column_slug: null

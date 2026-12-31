@@ -2,7 +2,6 @@
 id: jw4j0krj
 kind: event
 lang: de
-path: /de/events/2018/gpden18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-10-11'
 column_slug: null

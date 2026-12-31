@@ -2,7 +2,6 @@
 id: j7gtt3vm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-day-two-draft-picks-table-one
 title: Day Two - Draft Picks - Table One
 published: '2004-01-17'
 column_slug: event-coverage

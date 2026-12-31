@@ -2,7 +2,6 @@
 id: vpd67as0
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2017-05-12'
 column_slug: null

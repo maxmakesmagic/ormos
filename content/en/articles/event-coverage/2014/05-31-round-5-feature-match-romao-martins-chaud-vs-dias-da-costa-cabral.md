@@ -2,7 +2,6 @@
 id: d87tgnt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-round-5-feature-match-romao-martins-chaud-vs-dias-da-costa-cabral
 title: Round 5 Feature Match – Romao/Martins/Chaud vs. Dias/da Costa/Cabral
 published: '2014-05-31'
 column_slug: event-coverage

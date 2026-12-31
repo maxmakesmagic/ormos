@@ -2,7 +2,6 @@
 id: k700rs7p
 kind: article
 lang: en
-path: /en/articles/level-one/2014/10-20-the-sideboard
 title: The Sideboard
 published: '2014-10-20'
 column_slug: level-one

@@ -2,7 +2,6 @@
 id: 9j8dp2r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-public-events-thursday-legacy
 title: '2010 Magic: The Gathering World Championships Public Events: Thursday Legacy
   Constructed'
 published: '2010-12-09'

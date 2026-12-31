@@ -2,7 +2,6 @@
 id: 3r7rgc17
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/semifinals-belgium-vs-italy
 title: 'Semifinals: Belgium vs. Italy'
 published: '2016-11-20'
 column_slug: null

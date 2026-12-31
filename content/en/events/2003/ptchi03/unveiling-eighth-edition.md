@@ -2,7 +2,6 @@
 id: 382j7jtc
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/unveiling-eighth-edition
 title: Unveiling Eighth Edition
 published: null
 column_slug: null

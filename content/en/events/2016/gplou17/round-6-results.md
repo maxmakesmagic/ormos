@@ -2,7 +2,6 @@
 id: nvt3w6fz
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-01-07'
 column_slug: null

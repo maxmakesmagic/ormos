@@ -2,7 +2,6 @@
 id: 4m2kqkpv
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-6-standings
 title: Round 6 Standings
 published: '2004-01-16'
 column_slug: event-coverage

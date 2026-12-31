@@ -2,7 +2,6 @@
 id: 4p7q6cfy
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-04-friday-nights-packs-on-packs
 title: 'Friday Nights: "Packs on Packs"'
 published: '2013-10-04'
 column_slug: feature

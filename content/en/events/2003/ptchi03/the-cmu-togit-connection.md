@@ -2,7 +2,6 @@
 id: cy35pkpq
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/the-cmu-togit-connection
 title: The CMU / TOGIT Connection
 published: null
 column_slug: null

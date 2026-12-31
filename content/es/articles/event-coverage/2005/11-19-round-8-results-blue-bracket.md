@@ -2,7 +2,6 @@
 id: 4hrva8b7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-8-results-blue-bracket
 title: Round 8 Results (Blue Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pmzga39n
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-1-results
 title: Round 1 Results
 published: '2018-04-24'
 column_slug: null

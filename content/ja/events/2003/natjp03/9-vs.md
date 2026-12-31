@@ -2,7 +2,6 @@
 id: fbxx11sr
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/9-vs
 title: 'ラウンド 9: 真木 孝一郎 vs. 北山 雅也'
 published: null
 column_slug: null

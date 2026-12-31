@@ -2,7 +2,6 @@
 id: arw648ws
 kind: article
 lang: en
-path: /en/articles/announcements/2024/02-05-secret-lair-deceptive-divinations-drop-print-error
 title: Secret Lair Deceptive Divinations Drop Print Error
 published: '2024-02-05'
 column_slug: announcements

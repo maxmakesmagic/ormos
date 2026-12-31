@@ -2,7 +2,6 @@
 id: db3yqcn9
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-30'
 column_slug: null

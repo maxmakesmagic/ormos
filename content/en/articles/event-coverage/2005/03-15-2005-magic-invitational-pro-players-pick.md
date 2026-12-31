@@ -2,7 +2,6 @@
 id: 71887azz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-15-2005-magic-invitational-pro-players-pick
 title: 2005 Magic Invitational Pro Players Pick
 published: '2005-03-15'
 column_slug: event-coverage

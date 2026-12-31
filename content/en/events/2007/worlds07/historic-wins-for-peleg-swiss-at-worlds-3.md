@@ -2,7 +2,6 @@
 id: dps8c2p6
 kind: event
 lang: en
-path: /en/events/2007/worlds07/historic-wins-for-peleg-swiss-at-worlds-3
 title: Historic Wins for Peleg, Swiss at Worlds
 published: null
 column_slug: null

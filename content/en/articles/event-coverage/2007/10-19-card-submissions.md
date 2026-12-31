@@ -2,7 +2,6 @@
 id: zt27x843
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-card-submissions
 title: Card Submissions
 published: '2007-10-19'
 column_slug: event-coverage

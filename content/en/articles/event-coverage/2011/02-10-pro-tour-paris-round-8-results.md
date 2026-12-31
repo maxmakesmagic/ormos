@@ -2,7 +2,6 @@
 id: 6qrhxh59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-pro-tour-paris-round-8-results
 title: Pro Tour Paris Round 8 Results
 published: '2011-02-10'
 column_slug: event-coverage

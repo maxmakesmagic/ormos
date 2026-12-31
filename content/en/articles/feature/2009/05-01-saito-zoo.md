@@ -2,7 +2,6 @@
 id: 2fstd26p
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-01-saito-zoo
 title: Saito Zoo
 published: '2009-05-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gvca7z1y
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-hall-of-fame-induction-ceremony
 title: 'Feature: Hall of Fame Induction Ceremony'
 published: null
 column_slug: null

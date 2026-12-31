@@ -2,7 +2,6 @@
 id: 6gvgrkzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-an-outsider-who-got-in
 title: An Outsider Who Got In
 published: '2000-01-01'
 column_slug: event-coverage

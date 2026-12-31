@@ -2,7 +2,6 @@
 id: jsd9pmza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-10-robert-dougherty-vs-mattias-jorstedt
 title: 'Round 10: Robert Dougherty vs. Mattias Jorstedt'
 published: '2002-11-09'
 column_slug: event-coverage

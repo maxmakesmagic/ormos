@@ -2,7 +2,6 @@
 id: hxdmdjqv
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-09-07/legacy-challenge
 title: Legacy Challenge
 published: '2020-09-07'
 column_slug: null

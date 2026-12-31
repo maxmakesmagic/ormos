@@ -2,7 +2,6 @@
 id: jancmpqt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/05-26-surreal-ascension
 title: Surreal Ascension
 published: '2010-05-26'
 column_slug: buildingonabudget

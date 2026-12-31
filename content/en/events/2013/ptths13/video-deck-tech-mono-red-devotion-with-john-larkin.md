@@ -2,7 +2,6 @@
 id: 4jc1fm48
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-mono-red-devotion-with-john-larkin
 title: 'Video Deck Tech: Mono Red Devotion with John Larkin'
 published: '2013-10-11'
 column_slug: null

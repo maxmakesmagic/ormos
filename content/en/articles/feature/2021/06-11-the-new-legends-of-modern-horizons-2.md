@@ -2,7 +2,6 @@
 id: ysx8w0tj
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-11-the-new-legends-of-modern-horizons-2
 title: The New Legends of Modern Horizons 2
 published: '2021-06-11'
 column_slug: feature

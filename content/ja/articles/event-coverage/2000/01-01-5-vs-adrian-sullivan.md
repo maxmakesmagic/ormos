@@ -2,7 +2,6 @@
 id: 0vb5d27w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-5-vs-adrian-sullivan
 title: 'ラウンド 5: 信下淳 VS Adrian Sullivan'
 published: '2000-01-01'
 column_slug: event-coverage

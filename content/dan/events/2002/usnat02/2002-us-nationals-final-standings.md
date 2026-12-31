@@ -2,7 +2,6 @@
 id: ekcjn9mz
 kind: event
 lang: dan
-path: /dan/events/2002/usnat02/2002-us-nationals-final-standings
 title: 2002 US Nationals Final Standings
 published: null
 column_slug: null

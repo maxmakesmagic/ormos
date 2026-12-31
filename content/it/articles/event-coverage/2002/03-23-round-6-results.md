@@ -2,7 +2,6 @@
 id: ewr2mkep
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-6-results
 title: Round 6 Results
 published: '2002-03-23'
 column_slug: event-coverage

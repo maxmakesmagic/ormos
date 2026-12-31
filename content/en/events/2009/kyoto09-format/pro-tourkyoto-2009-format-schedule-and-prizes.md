@@ -2,7 +2,6 @@
 id: ks54vwpj
 kind: event
 lang: en
-path: /en/events/2009/kyoto09-format/pro-tourkyoto-2009-format-schedule-and-prizes
 title: Pro Tour–Kyoto 2009 Format, Schedule, and Prizes
 published: null
 column_slug: null

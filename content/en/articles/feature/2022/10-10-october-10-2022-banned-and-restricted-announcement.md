@@ -2,7 +2,6 @@
 id: r0mc0c28
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-10-october-10-2022-banned-and-restricted-announcement
 title: October 10, 2022 Banned and Restricted Announcement
 published: '2022-10-10'
 column_slug: feature

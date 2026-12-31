@@ -2,7 +2,6 @@
 id: w987f7f5
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/quarterfinals-carlos-romao-vs-javier-perez-fresnedo
 title: 'Quarterfinals: Carlos Romão vs. Javier Perez Fresnedo'
 published: null
 column_slug: null

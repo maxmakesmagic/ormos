@@ -2,7 +2,6 @@
 id: wjtyy3bt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-11-heartstabber-hurtdown
 title: Heartstabber Hurtdown
 published: '2011-02-11'
 column_slug: daily-deck

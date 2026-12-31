@@ -2,7 +2,6 @@
 id: 46c8rhxj
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-15-alpha-oops-iv
 title: Alpha "Oops…" IV
 published: '2002-05-15'
 column_slug: arcana

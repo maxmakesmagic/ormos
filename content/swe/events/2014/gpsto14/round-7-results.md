@@ -2,7 +2,6 @@
 id: gq69k2ra
 kind: event
 lang: swe
-path: /swe/events/2014/gpsto14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-10-25'
 column_slug: null

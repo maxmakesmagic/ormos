@@ -2,7 +2,6 @@
 id: vk71w6ch
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/final-standings
 title: Final Standings
 published: null
 column_slug: null

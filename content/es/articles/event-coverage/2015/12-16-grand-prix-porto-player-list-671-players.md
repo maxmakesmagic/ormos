@@ -2,7 +2,6 @@
 id: qw9b45hg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-grand-prix-porto-player-list-671-players
 title: Grand Prix Porto Player List (671 players)
 published: '2015-12-16'
 column_slug: event-coverage

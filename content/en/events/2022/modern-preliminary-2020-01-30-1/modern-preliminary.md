@@ -2,7 +2,6 @@
 id: 7ft61v4k
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-01-30-1/modern-preliminary
 title: Modern Preliminary
 published: '2020-01-30'
 column_slug: null

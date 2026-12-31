@@ -2,7 +2,6 @@
 id: pma5pbr6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-01-grand-prix-miami-winning-decklist
 title: Grand Prix Miami Winning Decklist
 published: '2013-07-01'
 column_slug: daily-deck

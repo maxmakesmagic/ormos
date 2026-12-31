@@ -2,7 +2,6 @@
 id: m3qmxm94
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/09-06-kaladesh-rptq-decklists-bellevue
 title: Kaladesh RPTQ Decklists Bellevue
 published: '2016-09-06'
 column_slug: rptq-top-8-decklists

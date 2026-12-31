@@ -2,7 +2,6 @@
 id: qsrgzrqq
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-video-deck-tech-mono-black-control-with-arjan-van-leeuwen
 title: 'VIDEO DECK TECH: MONO-BLACK CONTROL WITH ARJAN VAN LEEUWEN'
 published: '2014-02-22'
 column_slug: feature

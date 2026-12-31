@@ -2,7 +2,6 @@
 id: tn7srgem
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/10-14-duel-decks-oblivion-sower
 title: Duel Decks Oblivion Sower
 published: '2015-10-14'
 column_slug: wallpapers

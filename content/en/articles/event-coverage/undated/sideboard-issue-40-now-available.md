@@ -2,7 +2,6 @@
 id: g8rtvq7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sideboard-issue-40-now-available
 title: 'Sideboard Issue #40 Now Available!'
 published: null
 column_slug: event-coverage

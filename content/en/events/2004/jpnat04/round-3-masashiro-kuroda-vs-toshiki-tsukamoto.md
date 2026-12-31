@@ -2,7 +2,6 @@
 id: n1bb8skw
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-3-masashiro-kuroda-vs-toshiki-tsukamoto
 title: 'Round 3: Masashiro Kuroda vs. Toshiki Tsukamoto'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3gw0fxb
 kind: event
 lang: en
-path: /en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour
 title: Dezani Proclaims Allez les Bleus at Pro Tour!
 published: '2013-10-13'
 column_slug: null

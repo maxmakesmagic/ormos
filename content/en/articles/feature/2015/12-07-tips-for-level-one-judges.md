@@ -2,7 +2,6 @@
 id: 84exm0tq
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-tips-for-level-one-judges
 title: Tips for Level One Judges
 published: '2015-12-07'
 column_slug: feature

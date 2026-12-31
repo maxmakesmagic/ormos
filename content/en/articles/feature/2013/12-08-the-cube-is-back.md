@@ -2,7 +2,6 @@
 id: gv7p7n91
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-the-cube-is-back
 title: The Cube Is Back!
 published: '2013-12-08'
 column_slug: feature

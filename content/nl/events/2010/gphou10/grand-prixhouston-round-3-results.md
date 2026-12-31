@@ -2,7 +2,6 @@
 id: h1swy9p1
 kind: event
 lang: nl
-path: /nl/events/2010/gphou10/grand-prixhouston-round-3-results
 title: 'Grand Prix–Houston: Round 3 Results'
 published: '2010-04-03'
 column_slug: null

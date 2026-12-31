@@ -2,7 +2,6 @@
 id: tm1bdn51
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-9-green-results
 title: Grand Prix Barcelona Round 9 Green Results
 published: '2011-03-26'
 column_slug: null

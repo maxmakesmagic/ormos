@@ -2,7 +2,6 @@
 id: ccc3dew3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-22-good-help-is-hard-to-find
 title: Good Help is Hard to Find
 published: '2013-01-22'
 column_slug: seriousfun

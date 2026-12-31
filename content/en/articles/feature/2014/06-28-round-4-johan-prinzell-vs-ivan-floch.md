@@ -2,7 +2,6 @@
 id: hhdzrtjx
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-4-johan-prinzell-vs-ivan-floch
 title: 'Round 4: Johan Prinzell vs. Ivan Floch'
 published: '2014-06-28'
 column_slug: feature

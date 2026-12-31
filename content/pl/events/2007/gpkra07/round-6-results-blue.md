@@ -2,7 +2,6 @@
 id: vdhpheyt
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-6-results-blue
 title: Round 6 Results (Blue)
 published: null
 column_slug: null

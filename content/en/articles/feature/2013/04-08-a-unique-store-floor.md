@@ -2,7 +2,6 @@
 id: mgjp3r4w
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-08-a-unique-store-floor
 title: A Unique Store Floor
 published: '2013-04-08'
 column_slug: feature

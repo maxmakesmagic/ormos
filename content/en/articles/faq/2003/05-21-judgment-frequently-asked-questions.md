@@ -2,7 +2,6 @@
 id: 3f3pey94
 kind: article
 lang: en
-path: /en/articles/faq/2003/05-21-judgment-frequently-asked-questions
 title: Judgment Frequently Asked Questions
 published: '2003-05-21'
 column_slug: faq

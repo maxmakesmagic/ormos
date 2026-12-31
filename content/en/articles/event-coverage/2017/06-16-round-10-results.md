@@ -2,7 +2,6 @@
 id: ph72qvb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-16-round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

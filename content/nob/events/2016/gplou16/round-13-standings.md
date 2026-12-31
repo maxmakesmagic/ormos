@@ -2,7 +2,6 @@
 id: bytyrexr
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f2rsx5ef
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/08-04-design-a-miragetm-theme-deck-tournament
 title: '"Design a Mirage™ Theme Deck" Tournament'
 published: '2005-08-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3ds4qb7a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-06-limited-information-4
 title: Limited Information 4
 published: '2003-05-06'
 column_slug: event-coverage

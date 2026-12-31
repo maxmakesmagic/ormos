@@ -2,7 +2,6 @@
 id: dtvfkbe4
 kind: article
 lang: en
-path: /en/articles/tournaments/2003/04-28-worlds-qualifier-recap
 title: Worlds Qualifier Recap
 published: '2003-04-28'
 column_slug: tournaments

@@ -2,7 +2,6 @@
 id: kh39tfw6
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-13-tristan-gall-vs-sam-kissajukian
 title: 'Round 13: Tristan Gall vs. Sam Kissajukian'
 published: null
 column_slug: null

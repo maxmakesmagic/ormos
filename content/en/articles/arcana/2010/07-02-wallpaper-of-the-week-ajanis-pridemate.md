@@ -2,7 +2,6 @@
 id: e6p81h5y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-02-wallpaper-of-the-week-ajanis-pridemate
 title: 'Wallpaper of the Week: Ajani''s Pridemate'
 published: '2010-07-02'
 column_slug: arcana

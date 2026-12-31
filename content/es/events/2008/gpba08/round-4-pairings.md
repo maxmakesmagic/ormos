@@ -2,7 +2,6 @@
 id: hfz5zxab
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

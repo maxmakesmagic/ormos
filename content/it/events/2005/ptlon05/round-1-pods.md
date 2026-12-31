@@ -2,7 +2,6 @@
 id: h9sr20v6
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-1-pods
 title: Round 1 Pods
 published: null
 column_slug: null

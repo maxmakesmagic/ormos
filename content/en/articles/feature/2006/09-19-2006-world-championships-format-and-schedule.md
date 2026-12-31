@@ -2,7 +2,6 @@
 id: 8qhm9m2h
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-19-2006-world-championships-format-and-schedule
 title: 2006 World Championships Format and Schedule
 published: '2006-09-19'
 column_slug: feature

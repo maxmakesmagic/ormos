@@ -2,7 +2,6 @@
 id: h919087v
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-13-standings
 title: Round 13 Standings
 published: '2018-02-03'
 column_slug: null

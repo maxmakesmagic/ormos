@@ -2,7 +2,6 @@
 id: 0k893j8s
 kind: event
 lang: de
-path: /de/events/2018/gpmin18/round-3-results
 title: Round 3 Results
 published: '2018-07-26'
 column_slug: null

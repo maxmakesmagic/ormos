@@ -2,7 +2,6 @@
 id: kvxxxw3f
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-05-01'
 column_slug: null

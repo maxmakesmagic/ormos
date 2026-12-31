@@ -2,7 +2,6 @@
 id: sam0szre
 kind: event
 lang: en
-path: /en/events/2013/gpstr13/danes-make-their-mark-in-strasbourg
 title: Danes Make Their Mark in Strasbourg
 published: '2013-04-14'
 column_slug: null

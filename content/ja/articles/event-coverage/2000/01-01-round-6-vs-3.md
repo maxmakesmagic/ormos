@@ -2,7 +2,6 @@
 id: m49yqna6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-6-vs-3
 title: 'Round 6: 佐々木祐介 vs. 塩津龍馬'
 published: '2000-01-01'
 column_slug: event-coverage

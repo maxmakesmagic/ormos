@@ -2,7 +2,6 @@
 id: 7sx3zjd7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-05-grand-prix-oklahoma-city-2013-day-1-coverage
 title: Grand Prix Oklahoma City 2013 Day 1 Coverage
 published: '2013-10-05'
 column_slug: event-coverage

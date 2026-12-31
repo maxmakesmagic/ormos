@@ -2,7 +2,6 @@
 id: 8066hz8w
 kind: event
 lang: en
-path: /en/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-29
 title: Live Coverage of 2004 Grand Prix Paris
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3kppptfr
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

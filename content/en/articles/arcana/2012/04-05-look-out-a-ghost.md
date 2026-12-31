@@ -2,7 +2,6 @@
 id: 25c5jgnx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-05-look-out-a-ghost
 title: Look Out! A Ghost!
 published: '2012-04-05'
 column_slug: arcana

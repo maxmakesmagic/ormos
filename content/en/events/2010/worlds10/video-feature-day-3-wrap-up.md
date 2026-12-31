@@ -2,7 +2,6 @@
 id: ngg00e3j
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-day-3-wrap-up
 title: 'Video Feature: Day 3 Wrap-up'
 published: '2010-12-10'
 column_slug: null

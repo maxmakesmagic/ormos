@@ -2,7 +2,6 @@
 id: mex4mppm
 kind: event
 lang: dan
-path: /dan/events/2003/gpatl03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rkr34057
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-draft-watch-kenji-tsumura-and-yuuta-hirosawa
 title: 'Feature: Draft Watch – Kenji Tsumura and Yuuta Hirosawa'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rkeb8v4z
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/05-04-magic-online-announcements-may-4-2021
 title: Magic Online Announcements, May 4, 2021
 published: '2021-05-04'
 column_slug: magiconline

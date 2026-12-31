@@ -2,7 +2,6 @@
 id: 6mcvhx5x
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/08-10-lux-redux
 title: Lux Redux
 published: '2011-08-10'
 column_slug: buildingonabudget

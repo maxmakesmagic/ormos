@@ -2,7 +2,6 @@
 id: s1cjnde8
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/drafting-with-paul-rietzl
 title: Drafting With… Paul Rietzl
 published: '2015-10-11'
 column_slug: null

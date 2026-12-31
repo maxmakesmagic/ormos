@@ -2,7 +2,6 @@
 id: c91586tg
 kind: event
 lang: en
-path: /en/events/2013/gplon13/simonots-simic-swarm-sweeps-london
 title: Simonot’s Simic Swarm Sweeps London
 published: '2013-02-10'
 column_slug: null

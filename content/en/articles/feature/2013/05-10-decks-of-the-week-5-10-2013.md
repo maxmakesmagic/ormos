@@ -2,7 +2,6 @@
 id: 7r5g79y5
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-10-decks-of-the-week-5-10-2013
 title: 'Decks of the Week: 5/10/2013'
 published: '2013-05-10'
 column_slug: feature

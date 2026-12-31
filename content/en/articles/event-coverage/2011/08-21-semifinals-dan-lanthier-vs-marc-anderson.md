@@ -2,7 +2,6 @@
 id: zqafzqg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-semifinals-dan-lanthier-vs-marc-anderson
 title: Semifinals - Dan Lanthier vs Marc Anderson
 published: '2011-08-21'
 column_slug: event-coverage

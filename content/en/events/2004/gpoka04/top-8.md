@@ -2,7 +2,6 @@
 id: 5kaq4fw6
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/top-8
 title: 'Top 8:'
 published: null
 column_slug: null

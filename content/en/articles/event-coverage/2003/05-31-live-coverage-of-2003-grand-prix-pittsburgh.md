@@ -2,7 +2,6 @@
 id: nwd49cwd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-live-coverage-of-2003-grand-prix-pittsburgh
 title: Live Coverage of 2003 Grand Prix Pittsburgh
 published: '2003-05-31'
 column_slug: event-coverage

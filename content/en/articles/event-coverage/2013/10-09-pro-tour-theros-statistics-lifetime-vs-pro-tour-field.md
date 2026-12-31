@@ -2,7 +2,6 @@
 id: 5ap3shgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-09-pro-tour-theros-statistics-lifetime-vs-pro-tour-field
 title: 'Pro Tour Theros Statistics: Lifetime vs. Pro Tour Field'
 published: '2013-10-09'
 column_slug: event-coverage

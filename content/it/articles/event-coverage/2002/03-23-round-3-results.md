@@ -2,7 +2,6 @@
 id: f0zzmpdw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-3-results
 title: Round 3 Results
 published: '2002-03-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w3hgf3j4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-8-standings
 title: Round 8 Standings
 published: '2003-10-18'
 column_slug: event-coverage

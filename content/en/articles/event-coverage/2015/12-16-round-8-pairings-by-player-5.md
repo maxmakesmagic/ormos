@@ -2,7 +2,6 @@
 id: vz07tjbf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-pairings-by-player-5
 title: Round 8 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

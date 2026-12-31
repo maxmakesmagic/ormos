@@ -2,7 +2,6 @@
 id: 500re3r3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-1-vs-antoine-ruel
 title: 'Round 1: 石田格 VS Antoine Ruel'
 published: null
 column_slug: event-coverage

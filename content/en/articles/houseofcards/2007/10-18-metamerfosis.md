@@ -2,7 +2,6 @@
 id: 1yv7728p
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/10-18-metamerfosis
 title: Metamerfosis
 published: '2007-10-18'
 column_slug: houseofcards

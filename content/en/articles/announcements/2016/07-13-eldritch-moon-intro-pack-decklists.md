@@ -2,7 +2,6 @@
 id: k91dbpmj
 kind: article
 lang: en
-path: /en/articles/announcements/2016/07-13-eldritch-moon-intro-pack-decklists
 title: Eldritch Moon Intro Pack Decklists
 published: '2016-07-13'
 column_slug: announcements

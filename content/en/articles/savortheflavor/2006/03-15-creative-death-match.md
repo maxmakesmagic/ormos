@@ -2,7 +2,6 @@
 id: 7trs2crz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/03-15-creative-death-match
 title: Creative Death Match
 published: '2006-03-15'
 column_slug: savortheflavor

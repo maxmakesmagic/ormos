@@ -2,7 +2,6 @@
 id: yqr75qqs
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-2-results
 title: '2008 World Championships: Round 2 Results'
 published: '2008-10-18'
 column_slug: null

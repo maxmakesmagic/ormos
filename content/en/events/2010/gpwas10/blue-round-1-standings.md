@@ -2,7 +2,6 @@
 id: b4qjtvpd
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/blue-round-1-standings
 title: Blue Round 1 Standings
 published: '2010-05-22'
 column_slug: null

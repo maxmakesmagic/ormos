@@ -2,7 +2,6 @@
 id: w3ch7ep9
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-15-judging-ibc-tournaments
 title: Judging IBC Tournaments
 published: '2001-08-15'
 column_slug: feature

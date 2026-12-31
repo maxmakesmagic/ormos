@@ -2,7 +2,6 @@
 id: 0z20f72h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/09-24-card-days-night
 title: Card Day's Night
 published: '2012-09-24'
 column_slug: makingmagic

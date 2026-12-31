@@ -2,7 +2,6 @@
 id: kfm3dj5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-kai-budde-vs-rene-kraft
 title: 'Quarterfinal: Kai Budde vs. Rene Kraft'
 published: '2000-01-01'
 column_slug: event-coverage

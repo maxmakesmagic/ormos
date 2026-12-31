@@ -2,7 +2,6 @@
 id: r6k7hrmv
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-06-21'
 column_slug: null

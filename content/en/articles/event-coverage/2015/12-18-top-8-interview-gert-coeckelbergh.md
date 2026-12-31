@@ -2,7 +2,6 @@
 id: 3ntfa89w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-gert-coeckelbergh
 title: Top 8 Interview - Gert Coeckelbergh
 published: '2015-12-18'
 column_slug: event-coverage

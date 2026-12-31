@@ -2,7 +2,6 @@
 id: t6f3sfhb
 kind: event
 lang: nl
-path: /nl/events/2004/aunat04/live-coverage-of-2004-australia-nationals-2
 title: Live Coverage of 2004 Australia Nationals
 published: null
 column_slug: null

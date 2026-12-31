@@ -2,7 +2,6 @@
 id: aexak05p
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-03-uniquely-typed
 title: Uniquely Typed
 published: '2013-05-03'
 column_slug: feature

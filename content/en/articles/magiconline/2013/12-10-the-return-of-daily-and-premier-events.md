@@ -2,7 +2,6 @@
 id: dkn00eav
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-10-the-return-of-daily-and-premier-events
 title: The Return of Daily and Premier Events
 published: '2013-12-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 2a5859a8
 kind: article
 lang: en
-path: /en/articles/duelist-odd-man-out/1999/36-odd-man-out
 title: Odd Man Out
 published: '1999'
 column_slug: duelist-odd-man-out

@@ -2,7 +2,6 @@
 id: ac6dr45x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/08-13-letterbox
 title: Letterbox
 published: '2004-08-13'
 column_slug: latestdevelopments

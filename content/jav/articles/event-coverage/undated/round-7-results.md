@@ -2,7 +2,6 @@
 id: 15nk8vxh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-7-results
 title: Round 7 Results
 published: null
 column_slug: event-coverage

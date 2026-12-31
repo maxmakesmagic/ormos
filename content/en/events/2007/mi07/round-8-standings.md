@@ -2,7 +2,6 @@
 id: v3xqm9em
 kind: event
 lang: en
-path: /en/events/2007/mi07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 17wfq1sx
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

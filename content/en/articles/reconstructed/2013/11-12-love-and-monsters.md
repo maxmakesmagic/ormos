@@ -2,7 +2,6 @@
 id: 17g185r8
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/11-12-love-and-monsters
 title: Love and Monsters
 published: '2013-11-12'
 column_slug: reconstructed

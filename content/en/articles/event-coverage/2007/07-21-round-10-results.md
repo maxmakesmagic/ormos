@@ -2,7 +2,6 @@
 id: sxet57jg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-10-results
 title: Round 10 Results
 published: '2007-07-21'
 column_slug: event-coverage

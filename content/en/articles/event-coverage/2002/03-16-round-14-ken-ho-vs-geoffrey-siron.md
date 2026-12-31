@@ -2,7 +2,6 @@
 id: hg608nkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-14-ken-ho-vs-geoffrey-siron
 title: 'Round 14: Ken Ho vs. Geoffrey Siron'
 published: '2002-03-16'
 column_slug: event-coverage

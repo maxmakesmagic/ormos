@@ -2,7 +2,6 @@
 id: yxxjsvax
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-20-alara-reborn-prerelease-primer
 title: Alara Reborn Prerelease Primer
 published: '2009-04-20'
 column_slug: feature

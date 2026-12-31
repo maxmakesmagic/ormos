@@ -2,7 +2,6 @@
 id: 993cx01r
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-23-grand-prix-toulouse
 title: Grand Prix - Toulouse
 published: '2006-05-23'
 column_slug: feature

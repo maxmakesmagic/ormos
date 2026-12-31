@@ -2,7 +2,6 @@
 id: n4n4agmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-pairings-by-team
 title: Round 12 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

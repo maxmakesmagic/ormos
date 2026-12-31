@@ -2,7 +2,6 @@
 id: 5xbe6h5a
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/12-24-the-lens-of-creativity
 title: The Lens of Creativity
 published: '2009-12-24'
 column_slug: from-the-lab

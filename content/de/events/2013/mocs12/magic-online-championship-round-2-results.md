@@ -2,7 +2,6 @@
 id: pjhg69b7
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-2-results
 title: Magic Online Championship Round 2 Results
 published: '2013-02-22'
 column_slug: null

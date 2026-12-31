@@ -2,7 +2,6 @@
 id: j5tqy18r
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-01-wizards-asks-3-1-2011
 title: 'Wizards Asks: 3/1/2011'
 published: '2011-03-01'
 column_slug: feature

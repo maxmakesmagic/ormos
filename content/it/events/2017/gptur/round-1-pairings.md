@@ -2,7 +2,6 @@
 id: 3fwr87tv
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-09-02'
 column_slug: null

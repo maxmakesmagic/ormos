@@ -2,7 +2,6 @@
 id: 042m31ja
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/04-09-10-decks-in-10-weeks-a-blink-in-time
 title: '10 Decks in 10 Weeks: A Blink in Time'
 published: '2007-04-09'
 column_slug: buildingonabudget

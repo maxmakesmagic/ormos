@@ -2,7 +2,6 @@
 id: j4ev7v9w
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-14-standings
 title: 'Grand-Prix Sao Paulo: Round 14 Standings'
 published: '2009-06-13'
 column_slug: event-coverage

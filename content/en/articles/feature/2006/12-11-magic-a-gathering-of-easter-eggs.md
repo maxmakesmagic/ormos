@@ -2,7 +2,6 @@
 id: 44cfxcbx
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-11-magic-a-gathering-of-easter-eggs
 title: 'Magic: A Gathering of Easter Eggs'
 published: '2006-12-11'
 column_slug: feature

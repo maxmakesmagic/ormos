@@ -2,7 +2,6 @@
 id: jyy2w3wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-08-day-two-highlights-of-grand-prix-seattle-2018
 title: Day Two Highlights of Grand Prix Seattle 2018
 published: '2018-04-08'
 column_slug: event-coverage

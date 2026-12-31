@@ -2,7 +2,6 @@
 id: 1s1ndrkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-magic-players-championship-2012-round-9-pairings
 title: Magic Players Championship 2012 Round 9 Pairings
 published: '2012-08-30'
 column_slug: event-coverage

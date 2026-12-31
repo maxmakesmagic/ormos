@@ -2,7 +2,6 @@
 id: m2sdh4gy
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

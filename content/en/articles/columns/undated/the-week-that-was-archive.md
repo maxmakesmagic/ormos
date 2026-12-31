@@ -2,7 +2,6 @@
 id: ef3t9pms
 kind: article
 lang: en
-path: /en/articles/columns/undated/the-week-that-was-archive
 title: The Week That Was Archive
 published: null
 column_slug: columns

@@ -2,7 +2,6 @@
 id: 95pafmnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-interesting-m14-team-sealed-decklists
 title: Interesting M14 Team Sealed Decklists
 published: '2013-08-02'
 column_slug: event-coverage

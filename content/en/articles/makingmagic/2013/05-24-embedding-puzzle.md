@@ -2,7 +2,6 @@
 id: jvk7ng0t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-24-embedding-puzzle
 title: Embedding Puzzle
 published: '2013-05-24'
 column_slug: makingmagic

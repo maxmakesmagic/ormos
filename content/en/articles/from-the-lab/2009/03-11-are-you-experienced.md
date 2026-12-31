@@ -2,7 +2,6 @@
 id: 93dxghw6
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/03-11-are-you-experienced
 title: Are You Experienced?
 published: '2009-03-11'
 column_slug: from-the-lab

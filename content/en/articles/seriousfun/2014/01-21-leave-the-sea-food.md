@@ -2,7 +2,6 @@
 id: 9pcexs53
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/01-21-leave-the-sea-food
 title: Leave the Sea Food
 published: '2014-01-21'
 column_slug: seriousfun

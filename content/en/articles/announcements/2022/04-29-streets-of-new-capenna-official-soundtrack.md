@@ -2,7 +2,6 @@
 id: w3jv3gqz
 kind: article
 lang: en
-path: /en/articles/announcements/2022/04-29-streets-of-new-capenna-official-soundtrack
 title: Streets of New Capenna Official Soundtrack
 published: '2022-04-29'
 column_slug: announcements

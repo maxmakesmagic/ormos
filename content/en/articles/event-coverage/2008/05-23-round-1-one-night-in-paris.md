@@ -2,7 +2,6 @@
 id: bn9kae9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-1-one-night-in-paris
 title: 'Round 1: One Night in Paris'
 published: '2008-05-23'
 column_slug: event-coverage

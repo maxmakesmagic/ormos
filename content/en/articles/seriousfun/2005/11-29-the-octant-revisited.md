@@ -2,7 +2,6 @@
 id: 49p6vdv5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/11-29-the-octant-revisited
 title: The Octant, Revisited
 published: '2005-11-29'
 column_slug: seriousfun

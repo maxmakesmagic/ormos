@@ -2,7 +2,6 @@
 id: 8v8cr9d1
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/9-vs
 title: 'ラウンド 9: 石田格 vs.岡本尋'
 published: null
 column_slug: null

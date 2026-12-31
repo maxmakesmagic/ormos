@@ -2,7 +2,6 @@
 id: g4xt6vfg
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-10-the-sting-of-betrayal
 title: The Sting of Betrayal
 published: '2005-01-10'
 column_slug: feature

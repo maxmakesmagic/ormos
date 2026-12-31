@@ -2,7 +2,6 @@
 id: caa3frn6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/03-14-eminent-domain-for-modern
 title: Eminent Domain for Modern
 published: '2012-03-14'
 column_slug: buildingonabudget

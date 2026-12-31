@@ -2,7 +2,6 @@
 id: 8q6stxyw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/02-19-grand-prix-kobe-round-11-results
 title: Grand Prix Kobe Round 11 Results
 published: '2012-02-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: axmky65e
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/08-18-greater-good-deck-challenge-vote-off-2
 title: Greater Good Deck Challenge Vote-Off!
 published: '2005-08-18'
 column_slug: intotheaether

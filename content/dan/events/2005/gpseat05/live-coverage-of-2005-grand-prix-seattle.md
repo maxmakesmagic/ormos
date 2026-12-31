@@ -2,7 +2,6 @@
 id: 2g7sbh7t
 kind: event
 lang: dan
-path: /dan/events/2005/gpseat05/live-coverage-of-2005-grand-prix-seattle
 title: Live Coverage of 2005 Grand Prix Seattle
 published: null
 column_slug: null

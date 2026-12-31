@@ -2,7 +2,6 @@
 id: cektgam3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-rivals-of-ixalan-event-information
 title: Pro Tour Rivals of Ixalan Event Information
 published: null
 column_slug: event-coverage

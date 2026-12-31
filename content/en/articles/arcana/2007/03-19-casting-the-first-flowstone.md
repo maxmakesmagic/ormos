@@ -2,7 +2,6 @@
 id: 8ptbtp3d
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-19-casting-the-first-flowstone
 title: Casting the First Flowstone
 published: '2007-03-19'
 column_slug: arcana

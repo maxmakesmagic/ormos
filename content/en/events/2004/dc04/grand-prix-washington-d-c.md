@@ -2,7 +2,6 @@
 id: 1x7az502
 kind: event
 lang: en
-path: /en/events/2004/dc04/grand-prix-washington-d-c
 title: Grand Prix - Washington, D.C.
 published: null
 column_slug: null

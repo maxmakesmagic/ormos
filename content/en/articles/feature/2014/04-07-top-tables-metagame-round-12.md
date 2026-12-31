@@ -2,7 +2,6 @@
 id: wpzt86cj
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-top-tables-metagame-round-12
 title: TOP TABLES METAGAME - ROUND 12
 published: '2014-04-07'
 column_slug: feature

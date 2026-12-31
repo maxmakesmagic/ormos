@@ -2,7 +2,6 @@
 id: fpaz47d3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-live-coverage-of-2003-european-championship
 title: Live Coverage of 2003 European Championship
 published: '2003-07-05'
 column_slug: event-coverage

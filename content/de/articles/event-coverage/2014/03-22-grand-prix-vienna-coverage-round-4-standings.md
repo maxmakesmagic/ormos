@@ -2,7 +2,6 @@
 id: me4a7m34
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-4-standings
 title: Grand Prix Vienna Coverage Round 4 Standings
 published: '2014-03-22'
 column_slug: event-coverage

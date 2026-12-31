@@ -2,7 +2,6 @@
 id: 72x6by42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-semifinal-13-tom-martell-vs-eric-pei
 title: Semifinal – (13) Tom Martell vs. Eric Pei
 published: '2014-01-19'
 column_slug: event-coverage

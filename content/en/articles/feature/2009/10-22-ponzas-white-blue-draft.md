@@ -2,7 +2,6 @@
 id: 3wmp8s0f
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-22-ponzas-white-blue-draft
 title: Ponza's White-Blue Draft
 published: '2009-10-22'
 column_slug: feature

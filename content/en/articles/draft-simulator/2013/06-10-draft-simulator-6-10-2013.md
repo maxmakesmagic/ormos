@@ -2,7 +2,6 @@
 id: rwmyhtan
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/06-10-draft-simulator-6-10-2013
 title: 'Draft Simulator: 6/10/2013'
 published: '2013-06-10'
 column_slug: draft-simulator

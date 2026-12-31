@@ -2,7 +2,6 @@
 id: 6ntys05v
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-12-two-ends-of-a-decade-friends-cards-and-lady-myr
 title: 'Two Ends of a Decade: Friends, Cards, and Lady Myr'
 published: '2005-12-12'
 column_slug: feature

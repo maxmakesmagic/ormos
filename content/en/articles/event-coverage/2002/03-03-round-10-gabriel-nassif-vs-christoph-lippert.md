@@ -2,7 +2,6 @@
 id: hymqax75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-10-gabriel-nassif-vs-christoph-lippert
 title: 'Round 10: Gabriel Nassif vs. Christoph Lippert'
 published: '2002-03-03'
 column_slug: event-coverage

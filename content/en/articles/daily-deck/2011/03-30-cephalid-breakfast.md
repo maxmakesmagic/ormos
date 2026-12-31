@@ -2,7 +2,6 @@
 id: 3tyhq1sc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-30-cephalid-breakfast
 title: Cephalid Breakfast
 published: '2011-03-30'
 column_slug: daily-deck

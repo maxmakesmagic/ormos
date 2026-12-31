@@ -2,7 +2,6 @@
 id: aky02q93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-22-grand-prix-manchester-round-14-results
 title: Grand Prix Manchester Round 14 Results
 published: '2012-04-22'
 column_slug: event-coverage

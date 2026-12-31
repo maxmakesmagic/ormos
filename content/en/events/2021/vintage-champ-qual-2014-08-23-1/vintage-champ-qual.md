@@ -2,7 +2,6 @@
 id: z52pysb3
 kind: event
 lang: en
-path: /en/events/2021/vintage-champ-qual-2014-08-23-1/vintage-champ-qual
 title: Vintage Champ Qual
 published: '2014-08-23'
 column_slug: null

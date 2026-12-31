@@ -2,7 +2,6 @@
 id: 0y1gkdvm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp
 title: ～強迫するのも楽じゃない～ 第六回：GP 名古屋
 published: null
 column_slug: event-coverage

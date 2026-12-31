@@ -2,7 +2,6 @@
 id: y0mpeg29
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-25-round-6-standings
 title: Round 6 Standings
 published: '2006-08-25'
 column_slug: event-coverage

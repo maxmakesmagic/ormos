@@ -2,7 +2,6 @@
 id: av2dys4x
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-15-standings
 title: Round 15 Standings
 published: '2018-06-29'
 column_slug: null

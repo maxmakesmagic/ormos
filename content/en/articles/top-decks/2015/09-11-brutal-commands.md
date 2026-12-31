@@ -2,7 +2,6 @@
 id: 43w3jj7v
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/09-11-brutal-commands
 title: Brutal Commands
 published: '2015-09-11'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: z7gxccea
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-31'
 column_slug: null

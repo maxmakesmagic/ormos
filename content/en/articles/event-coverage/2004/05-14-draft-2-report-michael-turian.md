@@ -2,7 +2,6 @@
 id: k3rp56hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-draft-2-report-michael-turian
 title: 'Draft 2 Report: Michael Turian'
 published: '2004-05-14'
 column_slug: event-coverage

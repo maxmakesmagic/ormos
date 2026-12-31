@@ -2,7 +2,6 @@
 id: 5cfnqhzg
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-01-17/legacy-challenge
 title: Legacy Challenge
 published: '2021-01-17'
 column_slug: null

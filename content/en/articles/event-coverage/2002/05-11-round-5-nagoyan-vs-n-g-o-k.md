@@ -2,7 +2,6 @@
 id: j9ddy4hh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-5-nagoyan-vs-n-g-o-k
 title: 'Round 5: Nagoyan vs. N.G.O.K.'
 published: '2002-05-11'
 column_slug: event-coverage

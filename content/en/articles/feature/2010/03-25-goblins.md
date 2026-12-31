@@ -2,7 +2,6 @@
 id: dfxy92bt
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-25-goblins
 title: Goblins
 published: '2010-03-25'
 column_slug: feature

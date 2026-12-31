@@ -2,7 +2,6 @@
 id: kxt0pra7
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-round-16-standings
 title: Grand Prix Nagoya Round 16 Standings
 published: '2012-12-09'
 column_slug: null

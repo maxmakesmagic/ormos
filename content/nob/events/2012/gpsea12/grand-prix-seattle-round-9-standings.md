@@ -2,7 +2,6 @@
 id: dsn2aah4
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-9-standings
 title: Grand Prix Seattle Round 9 Standings
 published: '2012-03-03'
 column_slug: null

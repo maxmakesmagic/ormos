@@ -2,7 +2,6 @@
 id: 7ypkn2t5
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-01'
 column_slug: null

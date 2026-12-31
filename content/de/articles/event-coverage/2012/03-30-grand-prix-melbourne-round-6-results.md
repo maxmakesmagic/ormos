@@ -2,7 +2,6 @@
 id: 8edgect1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-6-results
 title: Grand Prix Melbourne Round 6 Results
 published: '2012-03-30'
 column_slug: event-coverage

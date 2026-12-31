@@ -2,7 +2,6 @@
 id: 34vgy6z2
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/gp-columbus-top-4-player-profiles
 title: GP Columbus Top 4 Player Profiles
 published: '2018-04-29'
 column_slug: null

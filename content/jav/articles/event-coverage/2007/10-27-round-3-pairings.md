@@ -2,7 +2,6 @@
 id: bhnb8bws
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-3-pairings
 title: Round 3 Pairings
 published: '2007-10-27'
 column_slug: event-coverage

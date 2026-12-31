@@ -2,7 +2,6 @@
 id: ms6adj5v
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/12-13-pro-tour-kobe-qualifier-decks
 title: Pro Tour-Kobe Qualifier Decks
 published: '2003-12-13'
 column_slug: event-coverage

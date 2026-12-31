@@ -2,7 +2,6 @@
 id: e2fxj8at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-draft-1-blake-quelle
 title: 'Draft 1: Blake Quelle'
 published: '2002-06-01'
 column_slug: event-coverage

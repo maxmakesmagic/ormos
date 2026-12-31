@@ -2,7 +2,6 @@
 id: dv07nmps
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-every-two-sides-has-a-story
 title: Every Two Sides Has a Story
 published: '2013-11-29'
 column_slug: feature

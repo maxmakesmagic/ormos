@@ -2,7 +2,6 @@
 id: 1jxgjdbj
 kind: event
 lang: cat
-path: /cat/events/2014/sss14/super-sunday-series-championship-round-5-pairings
 title: Super Sunday Series Championship Round 5 Pairings
 published: '2014-02-08'
 column_slug: null

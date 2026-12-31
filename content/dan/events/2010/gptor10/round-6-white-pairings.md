@@ -2,7 +2,6 @@
 id: b0a3g6nt
 kind: event
 lang: dan
-path: /dan/events/2010/gptor10/round-6-white-pairings
 title: Round 6 White Pairings
 published: '2010-10-23'
 column_slug: null

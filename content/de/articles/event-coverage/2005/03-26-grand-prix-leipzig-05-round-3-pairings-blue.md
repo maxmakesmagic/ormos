@@ -2,7 +2,6 @@
 id: edfyeymw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-3-pairings-blue
 title: Grand Prix Leipzig 05 - Round 3 Pairings (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y11m690d
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-draft-recap
 title: 'Video Feature: Draft Recap'
 published: '2013-02-16'
 column_slug: null

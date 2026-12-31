@@ -2,7 +2,6 @@
 id: 51b88c1a
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

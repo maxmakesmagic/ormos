@@ -2,7 +2,6 @@
 id: ja2jwby5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/04-12-grand-prix-nagoya-2014-coverage-round-6-blue-pairings
 title: Grand Prix Nagoya 2014 Coverage Round 6 Blue Pairings
 published: '2014-04-12'
 column_slug: event-coverage

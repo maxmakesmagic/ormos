@@ -2,7 +2,6 @@
 id: t9f980ff
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-12-09'
 column_slug: null

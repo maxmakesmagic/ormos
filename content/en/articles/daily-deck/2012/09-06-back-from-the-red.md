@@ -2,7 +2,6 @@
 id: fk6vwp29
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-06-back-from-the-red
 title: Back From the Red
 published: '2012-09-06'
 column_slug: daily-deck

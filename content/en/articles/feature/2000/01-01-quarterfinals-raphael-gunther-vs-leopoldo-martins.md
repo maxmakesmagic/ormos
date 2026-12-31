@@ -2,7 +2,6 @@
 id: 0qv2c216
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-raphael-gunther-vs-leopoldo-martins
 title: 'Quarterfinals: Raphael Gunther vs. Leopoldo Martins'
 published: '2000-01-01'
 column_slug: feature

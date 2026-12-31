@@ -2,7 +2,6 @@
 id: ssmg9n2s
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-intervista-ad-andrea-redi
 title: Intervista ad Andrea Redi
 published: '2015-12-16'
 column_slug: event-coverage

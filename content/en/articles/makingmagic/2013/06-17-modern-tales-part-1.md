@@ -2,7 +2,6 @@
 id: 3dcm4txh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-17-modern-tales-part-1
 title: Modern Tales, Part 1
 published: '2013-06-17'
 column_slug: makingmagic

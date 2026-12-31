@@ -2,7 +2,6 @@
 id: y30a5e1h
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-4-godzilla-vs-a-little-too-sick
 title: 'Round 4: Godzilla vs. A Little Too Sick'
 published: null
 column_slug: event-coverage

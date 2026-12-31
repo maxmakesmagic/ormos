@@ -2,7 +2,6 @@
 id: 69q05w9a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-14-round-4-patrick-dickmann-vs-alexey-isupov
 title: 'ROUND 4: PATRICK DICKMANN VS. ALEXEY ISUPOV'
 published: '2014-06-14'
 column_slug: uncategorised

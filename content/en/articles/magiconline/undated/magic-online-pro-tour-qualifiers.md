@@ -2,7 +2,6 @@
 id: snphv9p8
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-pro-tour-qualifiers
 title: Magic Online Pro Tour Qualifiers
 published: null
 column_slug: magiconline

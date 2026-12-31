@@ -2,7 +2,6 @@
 id: 86frwbck
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/02-13-gods-of-the-gamepro-tour-born-of-the-gods-modern-preview
 title: Gods of the Game—Pro Tour Born of the Gods Modern Preview
 published: '2014-02-13'
 column_slug: perilous-research

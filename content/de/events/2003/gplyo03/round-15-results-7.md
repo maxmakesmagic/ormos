@@ -2,7 +2,6 @@
 id: wfsk5ybs
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-15-results-7
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rydmvy10
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/09-26-inventive-inventions
 title: Inventive Inventions
 published: '2016-09-26'
 column_slug: the-inkwell

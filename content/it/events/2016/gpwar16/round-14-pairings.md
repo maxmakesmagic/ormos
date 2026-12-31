@@ -2,7 +2,6 @@
 id: 44jz2dqy
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-10-26'
 column_slug: null

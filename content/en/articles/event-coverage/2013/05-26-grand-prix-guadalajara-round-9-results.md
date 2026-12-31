@@ -2,7 +2,6 @@
 id: 48s2g1e8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-26-grand-prix-guadalajara-round-9-results
 title: Grand Prix Guadalajara Round 9 Results
 published: '2013-05-26'
 column_slug: event-coverage

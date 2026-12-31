@@ -2,7 +2,6 @@
 id: czdmrsc3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/02-18-the-creative-side-of-kamigawa
 title: The Creative Side of Kamigawa
 published: '2005-02-18'
 column_slug: latestdevelopments

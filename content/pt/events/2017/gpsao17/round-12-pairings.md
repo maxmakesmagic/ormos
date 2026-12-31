@@ -2,7 +2,6 @@
 id: hrs9a3c3
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-08-13'
 column_slug: null

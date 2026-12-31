@@ -2,7 +2,6 @@
 id: 31325z85
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-11-phoenix-foundation-vs-car-acrobatic-team
 title: 'Round 11: Phoenix Foundation vs. Car Acrobatic Team'
 published: null
 column_slug: event-coverage

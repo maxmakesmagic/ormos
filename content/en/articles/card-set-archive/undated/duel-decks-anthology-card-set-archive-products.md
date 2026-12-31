@@ -2,7 +2,6 @@
 id: mm2q9ses
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-anthology-card-set-archive-products
 title: 'DUEL DECKS: ANTHOLOGY - CARD SET ARCHIVE - PRODUCTS'
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: 0f7ccqh9
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/the-champions-pick-their-teams
 title: The Champions Pick Their Teams
 published: '2015-10-24'
 column_slug: null

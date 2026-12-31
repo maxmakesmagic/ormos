@@ -2,7 +2,6 @@
 id: zdejbw13
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judge-points-playing-competitively
 title: 'JUDGE POINTS: Playing Competitively'
 published: '2015-12-07'
 column_slug: feature

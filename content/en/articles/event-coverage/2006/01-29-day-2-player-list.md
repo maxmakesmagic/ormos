@@ -2,7 +2,6 @@
 id: dvvfh6et
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-day-2-player-list
 title: Day 2 Player List
 published: '2006-01-29'
 column_slug: event-coverage

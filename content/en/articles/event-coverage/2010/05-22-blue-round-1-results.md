@@ -2,7 +2,6 @@
 id: ytvcv3ah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-blue-round-1-results
 title: Blue Round 1 Results
 published: '2010-05-22'
 column_slug: event-coverage

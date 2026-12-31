@@ -2,7 +2,6 @@
 id: h64xb049
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-08-24'
 column_slug: null

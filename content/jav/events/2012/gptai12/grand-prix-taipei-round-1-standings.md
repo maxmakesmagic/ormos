@@ -2,7 +2,6 @@
 id: p258s74r
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-1-standings
 title: Grand Prix Taipei Round 1 Standings
 published: '2012-11-24'
 column_slug: null

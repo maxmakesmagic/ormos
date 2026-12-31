@@ -2,7 +2,6 @@
 id: 0h6yxrjr
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-26-current-wordings
 title: Current wordings
 published: '2002-06-26'
 column_slug: arcana

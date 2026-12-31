@@ -2,7 +2,6 @@
 id: 9k4c219w
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-1-results
 title: Round 1 Results
 published: '2005-08-27'
 column_slug: event-coverage

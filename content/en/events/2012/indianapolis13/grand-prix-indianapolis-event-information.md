@@ -2,7 +2,6 @@
 id: ert18esx
 kind: event
 lang: en
-path: /en/events/2012/indianapolis13/grand-prix-indianapolis-event-information
 title: Grand Prix Indianapolis Event Information
 published: null
 column_slug: null

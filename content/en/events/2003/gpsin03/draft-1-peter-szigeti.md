@@ -2,7 +2,6 @@
 id: m6m87s6b
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/draft-1-peter-szigeti
 title: 'Draft 1: Peter Szigeti'
 published: null
 column_slug: null

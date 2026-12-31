@@ -2,7 +2,6 @@
 id: fgngt3pa
 kind: event
 lang: swe
-path: /swe/events/2014/gpmel14/grand-prix-melbourne-coverage-round-8-pairings
 title: Grand Prix Melbourne Coverage Round 8 Pairings
 published: '2014-03-01'
 column_slug: null

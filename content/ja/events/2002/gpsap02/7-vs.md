@@ -2,7 +2,6 @@
 id: 893xag5f
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/7-vs
 title: 'ラウンド 7: 黒田正城 vs. 湯浅謙太郎'
 published: null
 column_slug: null

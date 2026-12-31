@@ -2,7 +2,6 @@
 id: 3633k9cq
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-2-results-green
 title: Round 2 Results (Green)
 published: null
 column_slug: null

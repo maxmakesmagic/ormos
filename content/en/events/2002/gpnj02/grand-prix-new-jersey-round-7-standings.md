@@ -2,7 +2,6 @@
 id: 3gq4zb47
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-7-standings
 title: Grand Prix New Jersey Round 7 Standings
 published: null
 column_slug: null

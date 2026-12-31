@@ -2,7 +2,6 @@
 id: 2fxt1gv7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-10-results
 title: Grand Prix YokohamaRound 10 Results
 published: '2012-06-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h9cjczm4
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

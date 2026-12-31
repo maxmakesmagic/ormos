@@ -2,7 +2,6 @@
 id: ndjb293t
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-4-zach-parker-vs-marco-blume
 title: 'Round 4: Zach Parker vs. Marco Blume'
 published: null
 column_slug: null

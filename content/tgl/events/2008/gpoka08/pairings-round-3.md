@@ -2,7 +2,6 @@
 id: m007twkm
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/pairings-round-3
 title: Pairings Round 3
 published: '2008-11-21'
 column_slug: null

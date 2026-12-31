@@ -2,7 +2,6 @@
 id: a4949dve
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-1-results-blue
 title: Round 1 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

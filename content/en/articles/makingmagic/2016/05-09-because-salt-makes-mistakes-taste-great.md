@@ -2,7 +2,6 @@
 id: nzf9v3ef
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/05-09-because-salt-makes-mistakes-taste-great
 title: Because Salt Makes Mistakes Taste Great
 published: '2016-05-09'
 column_slug: makingmagic

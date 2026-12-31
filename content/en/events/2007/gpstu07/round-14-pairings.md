@@ -2,7 +2,6 @@
 id: 419xq6g2
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

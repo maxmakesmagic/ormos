@@ -2,7 +2,6 @@
 id: z2c7mv30
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-28-dragons-maze
 title: Dragon's Maze
 published: '2013-03-28'
 column_slug: feature

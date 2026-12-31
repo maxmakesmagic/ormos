@@ -2,7 +2,6 @@
 id: f52qd2k0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-3-standings
 title: Grand Prix ManilaRound 3 Standings
 published: '2012-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 99cv2d7n
 kind: event
 lang: swe
-path: /swe/events/2009/gpbri09/round-15-pairings-2009-grand-prixbrighton
 title: 'Round 15 Pairings: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

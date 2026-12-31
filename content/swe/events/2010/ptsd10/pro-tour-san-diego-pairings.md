@@ -2,7 +2,6 @@
 id: jsrmve3x
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-tour-san-diego-pairings
 title: Pro Tour San Diego Pairings
 published: '2010-02-20'
 column_slug: null

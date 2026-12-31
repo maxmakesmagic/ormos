@@ -2,7 +2,6 @@
 id: rwm4ntte
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search-episode-5-once-more-with-feeling-part-i
 title: 'The Great Designer Search Episode #5 “Once More With Feeling”, Part I'
 published: '2013-12-03'
 column_slug: greatdesignersearch

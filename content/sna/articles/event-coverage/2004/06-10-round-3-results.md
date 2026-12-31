@@ -2,7 +2,6 @@
 id: 3rktg2k5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-3-results
 title: Round 3 Results
 published: '2004-06-10'
 column_slug: event-coverage

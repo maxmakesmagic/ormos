@@ -2,7 +2,6 @@
 id: qgjv4cbg
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-draft-1-elimination-matches
 title: DRAFT 1 ELIMINATION MATCHES
 published: '2014-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vyscxxt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-9-russell-yakupov-vs-thomas-sullivan
 title: 'Round 9: Russell Yakupov vs. Thomas Sullivan'
 published: '2003-06-28'
 column_slug: event-coverage

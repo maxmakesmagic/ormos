@@ -2,7 +2,6 @@
 id: enqnmkk1
 kind: article
 lang: en
-path: /en/articles/academy/2007/06-09-playing-against-aggro
 title: Playing Against Aggro
 published: '2007-06-09'
 column_slug: academy

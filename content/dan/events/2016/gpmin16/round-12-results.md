@@ -2,7 +2,6 @@
 id: 08k63bv2
 kind: event
 lang: dan
-path: /dan/events/2016/gpmin16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-05-30'
 column_slug: null

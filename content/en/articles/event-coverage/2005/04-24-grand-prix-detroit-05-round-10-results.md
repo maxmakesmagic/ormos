@@ -2,7 +2,6 @@
 id: qv6vt0e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-round-10-results
 title: Grand Prix Detroit 05 - Round 10 Results
 published: '2005-04-24'
 column_slug: event-coverage

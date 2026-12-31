@@ -2,7 +2,6 @@
 id: 7qqg75t4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-05-vampires
 title: Vampires
 published: '2011-07-05'
 column_slug: daily-deck

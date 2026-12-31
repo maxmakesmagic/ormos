@@ -2,7 +2,6 @@
 id: 0erad0a3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-day-one-recap
 title: Day One Recap
 published: '2013-05-17'
 column_slug: event-coverage

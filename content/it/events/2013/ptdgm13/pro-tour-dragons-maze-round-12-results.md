@@ -2,7 +2,6 @@
 id: h133dzq0
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-round-12-results
 title: Pro Tour Dragon's Maze Round 12 Results
 published: '2013-05-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x4bs077r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-17-standings
 title: Round 17 Standings
 published: '2005-12-02'
 column_slug: event-coverage

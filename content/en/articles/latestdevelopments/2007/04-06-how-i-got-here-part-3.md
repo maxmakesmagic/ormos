@@ -2,7 +2,6 @@
 id: 0n17cc1c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/04-06-how-i-got-here-part-3
 title: How I Got Here, Part 3
 published: '2007-04-06'
 column_slug: latestdevelopments

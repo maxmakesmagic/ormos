@@ -2,7 +2,6 @@
 id: px6n5c3b
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

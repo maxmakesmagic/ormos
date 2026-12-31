@@ -2,7 +2,6 @@
 id: 1f705c40
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/30-big-names-top-strategies
 title: Big Names, Top Strategies
 published: '1998'
 column_slug: duelist-features

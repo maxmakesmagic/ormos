@@ -2,7 +2,6 @@
 id: k50mcty2
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-09-duels-of-the-planeswalkers-design
 title: Duels of the Planeswalkers Design
 published: '2014-07-09'
 column_slug: feature

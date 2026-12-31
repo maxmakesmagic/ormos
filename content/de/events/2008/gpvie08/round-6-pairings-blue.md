@@ -2,7 +2,6 @@
 id: qh94a89x
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

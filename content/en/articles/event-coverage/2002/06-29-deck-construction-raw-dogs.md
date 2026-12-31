@@ -2,7 +2,6 @@
 id: bfarjds4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-deck-construction-raw-dogs
 title: 'Deck Construction: Raw Dogs'
 published: '2002-06-29'
 column_slug: event-coverage

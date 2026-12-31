@@ -2,7 +2,6 @@
 id: 9p2cmrvn
 kind: event
 lang: en
-path: /en/events/2017/gpbol17/day-1-summary-of-grand-prix-bologna-2017
 title: Day 1 Summary of Grand Prix Bologna 2017
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jdh3hnyv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-14-holiday-gift-box-2013-2
 title: Holiday Gift Box 2013
 published: '2013-11-14'
 column_slug: arcana

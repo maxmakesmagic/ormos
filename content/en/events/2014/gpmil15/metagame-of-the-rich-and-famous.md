@@ -2,7 +2,6 @@
 id: 4s0vjph0
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/metagame-of-the-rich-and-famous
 title: METAGAME OF THE RICH AND FAMOUS
 published: '2014-12-13'
 column_slug: null

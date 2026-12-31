@@ -2,7 +2,6 @@
 id: 1fjk6pj2
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-02-garruk-vs-liliana-theme-decks
 title: Garruk vs. Liliana Theme Decks
 published: '2009-11-02'
 column_slug: feature

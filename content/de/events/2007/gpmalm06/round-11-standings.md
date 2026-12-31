@@ -2,7 +2,6 @@
 id: z4svsj1z
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

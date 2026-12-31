@@ -2,7 +2,6 @@
 id: fa6qt1vx
 kind: event
 lang: tgl
-path: /tgl/events/2003/gphir03/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

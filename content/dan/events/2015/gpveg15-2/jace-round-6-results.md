@@ -2,7 +2,6 @@
 id: 7847pat1
 kind: event
 lang: dan
-path: /dan/events/2015/gpveg15-2/jace-round-6-results
 title: JACE ROUND 6 RESULTS
 published: '2015-05-31'
 column_slug: null

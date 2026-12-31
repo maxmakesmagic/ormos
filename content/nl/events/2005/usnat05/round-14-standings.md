@@ -2,7 +2,6 @@
 id: yqs7x0r7
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4xe1f71f
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/pro-tour-magic-event-types-events
 title: PRO TOUR MAGIC - EVENT TYPES - EVENTS
 published: null
 column_slug: uncategorised

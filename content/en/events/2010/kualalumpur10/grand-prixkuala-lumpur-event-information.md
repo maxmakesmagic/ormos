@@ -2,7 +2,6 @@
 id: vgtvzvjn
 kind: event
 lang: en
-path: /en/events/2010/kualalumpur10/grand-prixkuala-lumpur-event-information
 title: Grand Prix–Kuala Lumpur Event Information
 published: '2010-01-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kgjhw8ak
 kind: event
 lang: en
-path: /en/events/2018/standard-ptq-2017-10-08/standard-ptq
 title: Standard PTQ
 published: '2017-10-08'
 column_slug: null

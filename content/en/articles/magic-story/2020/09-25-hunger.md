@@ -2,7 +2,6 @@
 id: v4zywrsp
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-25-hunger
 title: Hunger
 published: '2020-09-25'
 column_slug: magic-story

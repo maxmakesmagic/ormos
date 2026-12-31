@@ -2,7 +2,6 @@
 id: r46cd35d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-14-results
 title: Round 14 Results
 published: '2007-09-01'
 column_slug: event-coverage

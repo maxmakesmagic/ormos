@@ -2,7 +2,6 @@
 id: 0s9kvfea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-card-by-card
 title: Day 2 Card by Card
 published: '2000-01-01'
 column_slug: event-coverage

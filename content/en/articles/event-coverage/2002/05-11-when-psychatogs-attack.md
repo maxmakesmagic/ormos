@@ -2,7 +2,6 @@
 id: wvcs3fzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-when-psychatogs-attack
 title: When Psychatogs Attack!
 published: '2002-05-11'
 column_slug: event-coverage

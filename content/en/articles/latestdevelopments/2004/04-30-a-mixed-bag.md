@@ -2,7 +2,6 @@
 id: sxhpbhg4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/04-30-a-mixed-bag
 title: A Mixed Bag
 published: '2004-04-30'
 column_slug: latestdevelopments

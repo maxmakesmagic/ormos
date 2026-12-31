@@ -2,7 +2,6 @@
 id: 1z7zn5ec
 kind: event
 lang: en
-path: /en/events/2009/kobe09/grand-prixkobe-event-information
 title: Grand Prix–Kobe Event Information
 published: '2009-03-17'
 column_slug: null

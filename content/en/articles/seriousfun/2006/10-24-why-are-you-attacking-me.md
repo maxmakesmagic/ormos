@@ -2,7 +2,6 @@
 id: nr529hrt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/10-24-why-are-you-attacking-me
 title: Why Are You Attacking Me?
 published: '2006-10-24'
 column_slug: seriousfun

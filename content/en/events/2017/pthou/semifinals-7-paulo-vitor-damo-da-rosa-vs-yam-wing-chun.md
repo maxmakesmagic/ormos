@@ -2,7 +2,6 @@
 id: fenyb0x6
 kind: event
 lang: en
-path: /en/events/2017/pthou/semifinals-7-paulo-vitor-damo-da-rosa-vs-yam-wing-chun
 title: 'Semifinals: (7) Paulo Vitor Damo da Rosa vs. Yam Wing Chun'
 published: '2017-07-30'
 column_slug: null

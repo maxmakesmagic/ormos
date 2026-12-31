@@ -2,7 +2,6 @@
 id: 9zn8m6qb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-16-wallpaper-of-the-week-sarkhan-the-mad-and-gideon-jura
 title: 'Wallpaper of the Week: Sarkhan the Mad and Gideon Jura'
 published: '2010-04-16'
 column_slug: arcana

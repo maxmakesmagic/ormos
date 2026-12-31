@@ -2,7 +2,6 @@
 id: nbveddr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-country-breakdown-day-2
 title: 'Pro Tour–Honolulu Country Breakdown: Day 2'
 published: '2009-06-06'
 column_slug: event-coverage

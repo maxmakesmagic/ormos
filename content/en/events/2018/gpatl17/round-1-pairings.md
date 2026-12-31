@@ -2,7 +2,6 @@
 id: 34j8xkmm
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-11-11'
 column_slug: null

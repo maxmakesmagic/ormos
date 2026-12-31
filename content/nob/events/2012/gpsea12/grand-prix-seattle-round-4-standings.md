@@ -2,7 +2,6 @@
 id: xczkaq65
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-4-standings
 title: Grand Prix Seattle Round 4 Standings
 published: '2012-03-03'
 column_slug: null

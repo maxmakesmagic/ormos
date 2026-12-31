@@ -2,7 +2,6 @@
 id: g20n6nzm
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-frank-karsten
 title: '決勝: 森 勝洋(東京) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

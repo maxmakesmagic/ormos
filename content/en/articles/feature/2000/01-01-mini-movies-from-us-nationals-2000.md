@@ -2,7 +2,6 @@
 id: s700vkk1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-mini-movies-from-us-nationals-2000
 title: Mini-Movies from US Nationals 2000
 published: '2000-01-01'
 column_slug: feature

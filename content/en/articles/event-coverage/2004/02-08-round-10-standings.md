@@ -2,7 +2,6 @@
 id: 4rqybn56
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-10-standings
 title: Round 10 Standings
 published: '2004-02-08'
 column_slug: event-coverage

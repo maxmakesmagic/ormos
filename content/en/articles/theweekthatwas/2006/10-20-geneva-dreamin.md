@@ -2,7 +2,6 @@
 id: 6cwfv93f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/10-20-geneva-dreamin
 title: Geneva Dreamin’
 published: '2006-10-20'
 column_slug: theweekthatwas

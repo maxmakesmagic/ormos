@@ -2,7 +2,6 @@
 id: jmbg6rtq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-4-pairings-green-bracket
 title: 'Round 4: Pairings (Green Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

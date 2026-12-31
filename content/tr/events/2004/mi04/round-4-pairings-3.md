@@ -2,7 +2,6 @@
 id: t9bwq6zc
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-4-pairings-3
 title: Round 4 Pairings
 published: null
 column_slug: null

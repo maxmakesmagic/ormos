@@ -2,7 +2,6 @@
 id: 76ywxsw5
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-reid-duke
 title: 'Player Profile: Reid Duke'
 published: null
 column_slug: null

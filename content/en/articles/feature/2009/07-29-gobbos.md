@@ -2,7 +2,6 @@
 id: 99tj6axv
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-29-gobbos
 title: Gobbos
 published: '2009-07-29'
 column_slug: feature

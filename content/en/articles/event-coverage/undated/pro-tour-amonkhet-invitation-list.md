@@ -2,7 +2,6 @@
 id: tbpd0w43
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-amonkhet-invitation-list
 title: Pro Tour Amonkhet Invitation List
 published: null
 column_slug: event-coverage

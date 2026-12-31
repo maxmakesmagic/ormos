@@ -2,7 +2,6 @@
 id: 5d1v3vyn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-jon-finkel-vs-fabio-reinhardt
 title: '準々決勝: Jon Finkel vs. Fabio Reinhardt'
 published: '2003-01-19'
 column_slug: event-coverage

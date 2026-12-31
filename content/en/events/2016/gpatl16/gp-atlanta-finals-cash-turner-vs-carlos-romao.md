@@ -2,7 +2,6 @@
 id: 4j1ps3sj
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/gp-atlanta-finals-cash-turner-vs-carlos-romao
 title: 'GP Atlanta Finals: Cash Turner vs. Carlos Romao'
 published: '2016-10-10'
 column_slug: null

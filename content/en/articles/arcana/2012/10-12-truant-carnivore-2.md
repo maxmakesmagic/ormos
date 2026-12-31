@@ -2,7 +2,6 @@
 id: mhjwjvgq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-12-truant-carnivore-2
 title: Truant Carnivore
 published: '2012-10-12'
 column_slug: arcana

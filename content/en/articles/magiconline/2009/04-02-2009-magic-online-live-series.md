@@ -2,7 +2,6 @@
 id: 76xanneh
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/04-02-2009-magic-online-live-series
 title: 2009 Magic Online Live Series
 published: '2009-04-02'
 column_slug: magiconline

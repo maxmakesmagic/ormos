@@ -2,7 +2,6 @@
 id: 1djwyedw
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-little-shop-of-magic-las-vegas-nevada
 title: 'Scars of Mirrodin Game Day: Little Shop of Magic, Las Vegas, Nevada'
 published: null
 column_slug: null

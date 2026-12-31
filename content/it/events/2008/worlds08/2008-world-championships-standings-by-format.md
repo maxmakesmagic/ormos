@@ -2,7 +2,6 @@
 id: 10cxfw4w
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-standings-by-format
 title: '2008 World Championships: Standings by Format'
 published: null
 column_slug: null

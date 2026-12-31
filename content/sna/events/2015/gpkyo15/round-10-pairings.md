@@ -2,7 +2,6 @@
 id: a5wt8fs1
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6fj8enqn
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/08-20-seven-days-in-exile
 title: Seven Days in Exile
 published: '2009-08-20'
 column_slug: from-the-lab

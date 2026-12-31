@@ -2,7 +2,6 @@
 id: 2xa9r1p9
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-2-standings
 title: Grand Prix San Diego Round 2 Standings
 published: '2013-03-16'
 column_slug: null

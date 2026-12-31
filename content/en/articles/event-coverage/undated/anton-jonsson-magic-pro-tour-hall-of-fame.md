@@ -2,7 +2,6 @@
 id: w715q2gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/anton-jonsson-magic-pro-tour-hall-of-fame
 title: 'Anton Jonsson : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

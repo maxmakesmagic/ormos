@@ -2,7 +2,6 @@
 id: cxp6tbqa
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-29-adventures-in-the-forgotten-realms-product-overview
 title: Adventures in the Forgotten Realms Product Overview
 published: '2021-06-29'
 column_slug: feature

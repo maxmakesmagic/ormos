@@ -2,7 +2,6 @@
 id: 94vq7745
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-01-07'
 column_slug: null

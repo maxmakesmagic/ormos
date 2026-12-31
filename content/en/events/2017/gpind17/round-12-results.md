@@ -2,7 +2,6 @@
 id: we9m4c8f
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-08-27'
 column_slug: null

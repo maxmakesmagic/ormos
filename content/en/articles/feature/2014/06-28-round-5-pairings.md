@@ -2,7 +2,6 @@
 id: rddynf5h
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-06-28'
 column_slug: feature

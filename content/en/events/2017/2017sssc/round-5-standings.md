@@ -2,7 +2,6 @@
 id: n2et13gf
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-01-07'
 column_slug: null

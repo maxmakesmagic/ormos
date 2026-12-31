@@ -2,7 +2,6 @@
 id: nv2dsmqf
 kind: deck
 lang: en
-path: /en/decks/mol408903-nv2dsmqf
 title: Magic Online Premier Event Top 8 Decklists (mol408903)
 published: null
 event_code: null

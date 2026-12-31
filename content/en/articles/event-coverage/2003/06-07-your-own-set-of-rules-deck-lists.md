@@ -2,7 +2,6 @@
 id: wwc94cr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-your-own-set-of-rules-deck-lists
 title: Your Own Set of Rules Deck Lists
 published: '2003-06-07'
 column_slug: event-coverage

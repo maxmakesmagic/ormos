@@ -2,7 +2,6 @@
 id: d8p9cp86
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/03-15-all-decks-a-f
 title: All Decks A-F
 published: '2002-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 20am9d9z
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/10-18-new-teaching-format-arrives-in-magic-online
 title: New Teaching Format Arrives in Magic Online
 published: '2011-10-18'
 column_slug: magiconline

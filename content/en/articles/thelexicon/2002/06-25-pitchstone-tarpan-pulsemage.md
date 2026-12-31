@@ -2,7 +2,6 @@
 id: nm85jnta
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/06-25-pitchstone-tarpan-pulsemage
 title: pitch•stone, tar•pan, Pulse•mage
 published: '2002-06-25'
 column_slug: thelexicon

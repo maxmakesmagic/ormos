@@ -2,7 +2,6 @@
 id: 87t4w717
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-9-standings
 title: Round 9 Standings
 published: '2019-05-17'
 column_slug: null

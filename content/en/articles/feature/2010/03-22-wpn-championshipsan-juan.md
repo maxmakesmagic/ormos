@@ -2,7 +2,6 @@
 id: 3m30kzeh
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-wpn-championshipsan-juan
 title: WPN Championship–San Juan
 published: '2010-03-22'
 column_slug: feature

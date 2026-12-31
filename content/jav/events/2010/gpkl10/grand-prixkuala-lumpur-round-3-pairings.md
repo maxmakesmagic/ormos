@@ -2,7 +2,6 @@
 id: pgmmz6st
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-3-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 3 Pairings'
 published: '2010-03-13'
 column_slug: null

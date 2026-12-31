@@ -2,7 +2,6 @@
 id: cvwqzj75
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-6-standings
 title: Round 6 Standings
 published: '2018-06-29'
 column_slug: null

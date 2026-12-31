@@ -2,7 +2,6 @@
 id: km14166j
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-4-standings
 title: Round 4 Standings
 published: '2018-12-06'
 column_slug: null

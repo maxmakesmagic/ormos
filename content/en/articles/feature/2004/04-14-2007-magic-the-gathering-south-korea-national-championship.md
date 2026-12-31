@@ -2,7 +2,6 @@
 id: xhq8r6ht
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-14-2007-magic-the-gathering-south-korea-national-championship
 title: '2007 Magic: The Gathering South Korea National Championship'
 published: '2004-04-14'
 column_slug: feature

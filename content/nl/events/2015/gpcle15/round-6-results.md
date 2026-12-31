@@ -2,7 +2,6 @@
 id: vbybn188
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-03-14'
 column_slug: null

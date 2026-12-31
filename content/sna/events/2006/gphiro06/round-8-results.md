@@ -2,7 +2,6 @@
 id: t3xjrn7c
 kind: event
 lang: sna
-path: /sna/events/2006/gphiro06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

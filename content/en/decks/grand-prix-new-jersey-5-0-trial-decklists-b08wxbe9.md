@@ -2,7 +2,6 @@
 id: b08wxbe9
 kind: deck
 lang: en
-path: /en/decks/grand-prix-new-jersey-5-0-trial-decklists-b08wxbe9
 title: Grand Prix New Jersey 5-0 Trial Decklists
 published: 2018-10-27
 event_code: null

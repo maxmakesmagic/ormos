@@ -2,7 +2,6 @@
 id: zsgzydj4
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-04-magic-online-redemption-policies
 title: 'Magic Online: Redemption Policies'
 published: '2014-02-04'
 column_slug: magiconline

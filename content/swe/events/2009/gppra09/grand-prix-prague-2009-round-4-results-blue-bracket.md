@@ -2,7 +2,6 @@
 id: j7sv2fxd
 kind: event
 lang: swe
-path: /swe/events/2009/gppra09/grand-prix-prague-2009-round-4-results-blue-bracket
 title: 'Grand Prix Prague 2009: Round 4 Results, Blue Bracket'
 published: '2009-09-05'
 column_slug: null

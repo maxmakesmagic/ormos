@@ -2,7 +2,6 @@
 id: wp15vsv4
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

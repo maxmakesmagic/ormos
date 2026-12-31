@@ -2,7 +2,6 @@
 id: 46anzf4h
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/11-23-mirage-release-events
 title: Mirage Release Events
 published: '2005-11-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: y8tnagyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-28-feature-standard-by-the-numbers
 title: 'Feature: Standard By The Numbers'
 published: '2008-05-28'
 column_slug: event-coverage

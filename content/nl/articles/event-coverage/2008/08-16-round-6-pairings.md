@@ -2,7 +2,6 @@
 id: hycgs68m
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-6-pairings
 title: Round 6 Pairings
 published: '2008-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e2gfrztk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-1-feature-match-julien-le-loeuff-vs-eivind-nitter
 title: 'Round 1 Feature Match: Julien Le Loeuff vs. Eivind Nitter'
 published: '2000-01-01'
 column_slug: event-coverage

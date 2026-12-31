@@ -2,7 +2,6 @@
 id: dze6zeen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-metagame-bring-your-own-block
 title: 'Metagame: Bring Your Own Block'
 published: '2000-01-01'
 column_slug: event-coverage

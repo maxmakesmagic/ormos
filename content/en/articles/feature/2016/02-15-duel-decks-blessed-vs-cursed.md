@@ -2,7 +2,6 @@
 id: b4smaarf
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-15-duel-decks-blessed-vs-cursed
 title: 'Duel Decks: Blessed vs. Cursed'
 published: '2016-02-15'
 column_slug: feature

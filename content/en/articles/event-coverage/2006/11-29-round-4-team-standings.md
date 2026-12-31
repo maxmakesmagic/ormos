@@ -2,7 +2,6 @@
 id: 0twbrw82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-4-team-standings
 title: Round 4 Team Standings
 published: '2006-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qa5m9evb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/05-23-gold-silver-and-black
 title: Gold, Silver, and Black
 published: '2007-05-23'
 column_slug: houseofcards

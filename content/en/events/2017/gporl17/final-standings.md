@@ -2,7 +2,6 @@
 id: kwn2v4bz
 kind: event
 lang: en
-path: /en/events/2017/gporl17/final-standings
 title: Final Standings
 published: '2017-03-28'
 column_slug: null

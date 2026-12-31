@@ -2,7 +2,6 @@
 id: jckdxvtj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-30-pester-twin
 title: Pester Twin
 published: '2011-08-30'
 column_slug: daily-deck

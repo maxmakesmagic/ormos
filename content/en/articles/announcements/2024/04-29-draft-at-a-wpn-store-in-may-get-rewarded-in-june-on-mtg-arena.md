@@ -2,7 +2,6 @@
 id: jka857tn
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-29-draft-at-a-wpn-store-in-may-get-rewarded-in-june-on-mtg-arena
 title: Draft at a WPN Store in May, Get Rewarded in June on MTG Arena
 published: '2024-04-29'
 column_slug: announcements

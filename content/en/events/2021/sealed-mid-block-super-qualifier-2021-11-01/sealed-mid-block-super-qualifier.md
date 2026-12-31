@@ -2,7 +2,6 @@
 id: ky3wpmbt
 kind: event
 lang: en
-path: /en/events/2021/sealed-mid-block-super-qualifier-2021-11-01/sealed-mid-block-super-qualifier
 title: Sealed MID Block Super Qualifier
 published: '2021-11-01'
 column_slug: null

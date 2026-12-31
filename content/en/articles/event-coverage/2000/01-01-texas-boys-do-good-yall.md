@@ -2,7 +2,6 @@
 id: mdemr08r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-texas-boys-do-good-yall
 title: Texas Boys Do Good, y'all!
 published: '2000-01-01'
 column_slug: event-coverage

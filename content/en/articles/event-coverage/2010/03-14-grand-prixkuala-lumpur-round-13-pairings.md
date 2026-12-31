@@ -2,7 +2,6 @@
 id: v4j3veqm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-14-grand-prixkuala-lumpur-round-13-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 13 Pairings'
 published: '2010-03-14'
 column_slug: event-coverage

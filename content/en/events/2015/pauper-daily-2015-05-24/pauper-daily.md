@@ -2,7 +2,6 @@
 id: 831z5mtx
 kind: event
 lang: en
-path: /en/events/2015/pauper-daily-2015-05-24/pauper-daily
 title: Pauper Daily
 published: '2015-05-24'
 column_slug: null

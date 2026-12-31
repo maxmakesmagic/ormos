@@ -2,7 +2,6 @@
 id: fyd5gy33
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-ccm/central-maritimes-regionals
 title: Central Maritimes Regionals
 published: null
 column_slug: null

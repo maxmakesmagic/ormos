@@ -2,7 +2,6 @@
 id: t5k80ekb
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-21-dominaria-buy-a-box-pre-order-promotion
 title: Dominaria Buy-A-Box Pre-order Promotion
 published: '2018-03-21'
 column_slug: feature

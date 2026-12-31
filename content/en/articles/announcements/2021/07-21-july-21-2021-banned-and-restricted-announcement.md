@@ -2,7 +2,6 @@
 id: r53r3gwf
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-21-july-21-2021-banned-and-restricted-announcement
 title: July 21, 2021 Banned and Restricted Announcement
 published: '2021-07-21'
 column_slug: announcements

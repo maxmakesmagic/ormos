@@ -2,7 +2,6 @@
 id: n3arydas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-10-brian-kibler-vs-osyp-lebedowicz
 title: 'Round 10: Brian Kibler vs. Osyp Lebedowicz'
 published: '2003-05-09'
 column_slug: event-coverage

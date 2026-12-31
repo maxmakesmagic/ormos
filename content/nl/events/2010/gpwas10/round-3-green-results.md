@@ -2,7 +2,6 @@
 id: b1yzp8d4
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-3-green-results
 title: Round 3 Green Results
 published: '2010-05-22'
 column_slug: null

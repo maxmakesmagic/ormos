@@ -2,7 +2,6 @@
 id: ce88fgf9
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-11-master-of-monsters-pack
 title: Master of Monsters Pack
 published: '2015-02-11'
 column_slug: arcana

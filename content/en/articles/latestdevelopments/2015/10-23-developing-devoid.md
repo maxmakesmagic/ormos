@@ -2,7 +2,6 @@
 id: knz58c13
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/10-23-developing-devoid
 title: Developing Devoid
 published: '2015-10-23'
 column_slug: latestdevelopments

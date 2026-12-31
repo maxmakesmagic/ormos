@@ -2,7 +2,6 @@
 id: kw8habpt
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/09-05-choose-your-destiny-2
 title: Choose Your Destiny
 published: '2013-09-05'
 column_slug: command-tower

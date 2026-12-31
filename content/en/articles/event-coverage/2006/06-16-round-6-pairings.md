@@ -2,7 +2,6 @@
 id: ma2daqy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-6-pairings
 title: Round 6 Pairings
 published: '2006-06-16'
 column_slug: event-coverage

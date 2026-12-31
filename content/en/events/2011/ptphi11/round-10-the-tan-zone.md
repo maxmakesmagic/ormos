@@ -2,7 +2,6 @@
 id: wetchvx8
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-10-the-tan-zone
 title: 'Round 10: The Tan Zone'
 published: '2011-09-03'
 column_slug: null

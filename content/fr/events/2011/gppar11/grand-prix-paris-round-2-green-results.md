@@ -2,7 +2,6 @@
 id: 3bpk1x2h
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-2-green-results
 title: Grand Prix Paris Round 2 Green Results
 published: '2011-02-12'
 column_slug: null

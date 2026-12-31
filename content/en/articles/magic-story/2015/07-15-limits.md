@@ -2,7 +2,6 @@
 id: 8nkghn0c
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/07-15-limits
 title: Limits
 published: '2015-07-15'
 column_slug: magic-story

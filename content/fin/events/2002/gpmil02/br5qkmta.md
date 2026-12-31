@@ -2,7 +2,6 @@
 id: br5qkmta
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/br5qkmta
 title: Untitled document
 published: null
 column_slug: null

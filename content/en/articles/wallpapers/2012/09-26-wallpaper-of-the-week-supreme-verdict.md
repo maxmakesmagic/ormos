@@ -2,7 +2,6 @@
 id: 9948fzve
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/09-26-wallpaper-of-the-week-supreme-verdict
 title: 'Wallpaper of the Week: Supreme Verdict'
 published: '2012-09-26'
 column_slug: wallpapers

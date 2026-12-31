@@ -2,7 +2,6 @@
 id: zv5mj24j
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/09-29-taking-a-second-third-fourteenth-look
 title: Taking a Second, Third, Fourteenth Look
 published: '2011-09-29'
 column_slug: top-decks

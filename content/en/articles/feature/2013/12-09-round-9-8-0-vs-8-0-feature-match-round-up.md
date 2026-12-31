@@ -2,7 +2,6 @@
 id: vvve1vt0
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-9-8-0-vs-8-0-feature-match-round-up
 title: 'ROUND 9: 8-0 VS. 8-0 FEATURE MATCH ROUND-UP'
 published: '2013-12-09'
 column_slug: feature

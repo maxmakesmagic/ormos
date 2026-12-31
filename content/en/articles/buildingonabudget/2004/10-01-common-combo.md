@@ -2,7 +2,6 @@
 id: 20sf9w9z
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/10-01-common-combo
 title: Common Combo
 published: '2004-10-01'
 column_slug: buildingonabudget

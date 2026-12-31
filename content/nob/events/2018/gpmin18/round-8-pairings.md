@@ -2,7 +2,6 @@
 id: xh7g8rwz
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-07-26'
 column_slug: null

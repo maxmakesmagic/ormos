@@ -2,7 +2,6 @@
 id: vmqxf8e6
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

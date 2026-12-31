@@ -2,7 +2,6 @@
 id: h2smkcwh
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

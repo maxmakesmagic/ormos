@@ -2,7 +2,6 @@
 id: bsvm3362
 kind: event
 lang: en
-path: /en/events/2012/gpnag12/grand-prix-nagoya-day-1-coverage
 title: Grand Prix Nagoya Day 1 Coverage
 published: '2012-12-08'
 column_slug: null

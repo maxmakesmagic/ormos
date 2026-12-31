@@ -2,7 +2,6 @@
 id: twp5m6zy
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-18-fourth-pro-tour-coming-in-2014
 title: Fourth Pro Tour Coming in 2014
 published: '2013-02-18'
 column_slug: feature

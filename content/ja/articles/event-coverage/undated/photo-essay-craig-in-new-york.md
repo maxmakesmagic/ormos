@@ -2,7 +2,6 @@
 id: 2qs7r0ne
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/photo-essay-craig-in-new-york
 title: 'Photo Essay : 天才 Craig 写真館 in New York'
 published: null
 column_slug: event-coverage

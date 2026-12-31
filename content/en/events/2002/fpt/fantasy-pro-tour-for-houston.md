@@ -2,7 +2,6 @@
 id: frda212p
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-houston
 title: Fantasy Pro Tour for Houston
 published: '2002-11-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4av74baw
 kind: event
 lang: en
-path: /en/events/2007/gpkit07/iyanaga-takes-kitakyuushuu-by-force
 title: Iyanaga Takes Kitakyuushuu by Force
 published: null
 column_slug: null

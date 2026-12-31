@@ -2,7 +2,6 @@
 id: 24zqd3sj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-4-results-blue
 title: Round 4 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

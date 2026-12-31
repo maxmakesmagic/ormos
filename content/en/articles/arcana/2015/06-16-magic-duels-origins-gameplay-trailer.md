@@ -2,7 +2,6 @@
 id: 2kteybgy
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-16-magic-duels-origins-gameplay-trailer
 title: 'Magic Duels: Origins Gameplay Trailer'
 published: '2015-06-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: c8pf855e
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/07-09-a-burning-silence
 title: A Burning Silence
 published: '2009-07-09'
 column_slug: from-the-lab

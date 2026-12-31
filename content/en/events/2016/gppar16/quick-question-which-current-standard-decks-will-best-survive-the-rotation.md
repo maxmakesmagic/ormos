@@ -2,7 +2,6 @@
 id: eg0zes63
 kind: event
 lang: en
-path: /en/events/2016/gppar16/quick-question-which-current-standard-decks-will-best-survive-the-rotation
 title: 'Quick Question: Which Current Standard Decks Will Best Survive the Rotation?'
 published: '2016-03-19'
 column_slug: null

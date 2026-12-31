@@ -2,7 +2,6 @@
 id: ny0af30e
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-05-explorer-anthology-2-arrives-december-13
 title: Explorer Anthology 2 Arrives December 13!
 published: '2022-12-05'
 column_slug: mtg-arena

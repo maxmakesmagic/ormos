@@ -2,7 +2,6 @@
 id: m1dwr2sb
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/gateway-1-dekirukana-vs-unluckys
 title: 'Gateway ラウンド 1: Dekirukana? vs. Unlucky''s'
 published: null
 column_slug: null

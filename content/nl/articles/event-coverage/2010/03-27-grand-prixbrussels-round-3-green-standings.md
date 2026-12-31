@@ -2,7 +2,6 @@
 id: 1222zmb0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-3-green-standings
 title: 'Grand Prix–Brussels: Round 3 Green Standings'
 published: '2010-03-27'
 column_slug: event-coverage

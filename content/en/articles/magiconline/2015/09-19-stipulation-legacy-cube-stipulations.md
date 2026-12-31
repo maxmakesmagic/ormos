@@ -2,7 +2,6 @@
 id: ncbwxhp3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-19-stipulation-legacy-cube-stipulations
 title: 'Stipulation Legacy Cube: Stipulations'
 published: '2015-09-19'
 column_slug: magiconline

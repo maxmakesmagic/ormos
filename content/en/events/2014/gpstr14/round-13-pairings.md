@@ -2,7 +2,6 @@
 id: t2t0dt3m
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-30'
 column_slug: null

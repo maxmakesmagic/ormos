@@ -2,7 +2,6 @@
 id: 0g7z421g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-3-pairings
 title: Round 3 Pairings
 published: '2006-06-24'
 column_slug: event-coverage

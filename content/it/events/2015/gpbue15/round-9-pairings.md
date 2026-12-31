@@ -2,7 +2,6 @@
 id: bns7kd8j
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-06-27'
 column_slug: null

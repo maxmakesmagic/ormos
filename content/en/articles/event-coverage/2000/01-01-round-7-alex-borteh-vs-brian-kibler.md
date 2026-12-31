@@ -2,7 +2,6 @@
 id: 8zhezwta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-alex-borteh-vs-brian-kibler
 title: 'Round 7: Alex Borteh vs. Brian Kibler'
 published: '2000-01-01'
 column_slug: event-coverage

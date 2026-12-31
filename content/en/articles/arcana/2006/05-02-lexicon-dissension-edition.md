@@ -2,7 +2,6 @@
 id: 6jc1ddpe
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-02-lexicon-dissension-edition
 title: 'Lexicon: Dissension Edition'
 published: '2006-05-02'
 column_slug: arcana

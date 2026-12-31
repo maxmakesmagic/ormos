@@ -2,7 +2,6 @@
 id: ybhtpvz4
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

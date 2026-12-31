@@ -2,7 +2,6 @@
 id: w7ek907x
 kind: event
 lang: de
-path: /de/events/2008/gernat08/final-standings
 title: Final Standings
 published: '2008-08-29'
 column_slug: null

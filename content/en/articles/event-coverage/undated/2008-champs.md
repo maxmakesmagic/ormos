@@ -2,7 +2,6 @@
 id: me81tmb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-champs
 title: 2008 Champs
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 659f79dx
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-8-standings-green-bracket
 title: 'Round 8: Standings (Green Bracket)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: etf56sj3
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/round-6-disqualification
 title: Round 6 Disqualification
 published: '2017-12-01'
 column_slug: null

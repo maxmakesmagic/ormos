@@ -2,7 +2,6 @@
 id: jsgezd6g
 kind: event
 lang: en
-path: /en/events/2020/legacy-champ-qual-2020-09-13/legacy-champ-qual
 title: Legacy Champ Qual
 published: '2020-09-13'
 column_slug: null

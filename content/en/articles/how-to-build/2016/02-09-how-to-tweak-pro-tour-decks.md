@@ -2,7 +2,6 @@
 id: ze5xbns0
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/02-09-how-to-tweak-pro-tour-decks
 title: How to Tweak Pro Tour Decks
 published: '2016-02-09'
 column_slug: how-to-build

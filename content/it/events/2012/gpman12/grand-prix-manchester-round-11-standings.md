@@ -2,7 +2,6 @@
 id: 8by5d1as
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-11-standings
 title: Grand Prix Manchester Round 11 Standings
 published: '2012-04-22'
 column_slug: null

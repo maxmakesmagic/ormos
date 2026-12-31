@@ -2,7 +2,6 @@
 id: zm5zzjxv
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-7-results-14
 title: Round 7 Results
 published: null
 column_slug: null

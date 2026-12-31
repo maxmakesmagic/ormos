@@ -2,7 +2,6 @@
 id: x9sxpc2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-phoenix-day-one
 title: 'Grand Prix Phoenix: Day One'
 published: '2015-12-16'
 column_slug: event-coverage

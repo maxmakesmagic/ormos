@@ -2,7 +2,6 @@
 id: 3z4v4qjq
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-mowc-finals-landing-on-top
 title: '2010 Magic: The Gathering World Championships - MOWC Finals: Landing on Top'
 published: '2010-12-12'
 column_slug: null

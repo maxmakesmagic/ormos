@@ -2,7 +2,6 @@
 id: jca7efam
 kind: article
 lang: en
-path: /en/articles/player-rewards/2017/07-31-player-rewards-revised
 title: 'Magic Online Player Rewards: July 31, 2017 (revised)'
 column_slug: player-rewards
 column: Player Rewards

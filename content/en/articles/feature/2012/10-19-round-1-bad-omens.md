@@ -2,7 +2,6 @@
 id: 4y2vgdxc
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-round-1-bad-omens
 title: 'Round 1: Bad Omens'
 published: '2012-10-19'
 column_slug: feature

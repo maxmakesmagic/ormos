@@ -2,7 +2,6 @@
 id: hamxesb2
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/country-breakdown
 title: Country Breakdown
 published: null
 column_slug: null

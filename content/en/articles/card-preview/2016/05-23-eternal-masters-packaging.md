@@ -2,7 +2,6 @@
 id: yqbn20fb
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-23-eternal-masters-packaging
 title: Eternal Masters Packaging
 published: '2016-05-23'
 column_slug: card-preview

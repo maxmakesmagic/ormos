@@ -2,7 +2,6 @@
 id: 7yfys8dx
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-9-pairings-blue
 title: Round 9 Pairings (Blue)
 published: null
 column_slug: null

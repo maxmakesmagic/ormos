@@ -2,7 +2,6 @@
 id: p74fftng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-finals-hes-grafty-but-hes-just-my-type
 title: 'Finals: He''s Grafty, but He''s Just My Type'
 published: '2006-05-07'
 column_slug: event-coverage

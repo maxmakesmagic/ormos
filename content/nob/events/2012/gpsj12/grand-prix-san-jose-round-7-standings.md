@@ -2,7 +2,6 @@
 id: 6c00xvwc
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-7-standings
 title: Grand Prix San Jose Round 7 Standings
 published: '2012-10-13'
 column_slug: null

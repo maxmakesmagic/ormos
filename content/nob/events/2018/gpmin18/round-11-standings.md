@@ -2,7 +2,6 @@
 id: bzn2x0h4
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-11-standings
 title: Round 11 Standings
 published: '2018-07-26'
 column_slug: null

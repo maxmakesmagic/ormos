@@ -2,7 +2,6 @@
 id: nekk0eea
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

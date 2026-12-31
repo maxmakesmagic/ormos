@@ -2,7 +2,6 @@
 id: wkqzp6r6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/12-26-draft-extravagance-part-2
 title: 'Draft Extravagance: Part 2'
 published: '2006-12-26'
 column_slug: limitedinformation

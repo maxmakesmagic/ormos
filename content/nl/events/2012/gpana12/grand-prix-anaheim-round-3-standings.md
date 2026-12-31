@@ -2,7 +2,6 @@
 id: sftrecxd
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-3-standings
 title: Grand Prix Anaheim Round 3 Standings
 published: '2012-05-26'
 column_slug: null

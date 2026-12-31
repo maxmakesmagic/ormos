@@ -2,7 +2,6 @@
 id: mqh7swvh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-06-ur-delver-at-gp-new-jersey
 title: UR Delver at GP New Jersey
 published: '2015-01-06'
 column_slug: daily-deck

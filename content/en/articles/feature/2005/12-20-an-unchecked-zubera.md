@@ -2,7 +2,6 @@
 id: b7zf3ss3
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-20-an-unchecked-zubera
 title: An Unchecked Zubera
 published: '2005-12-20'
 column_slug: feature

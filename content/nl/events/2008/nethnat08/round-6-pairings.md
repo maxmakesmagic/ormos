@@ -2,7 +2,6 @@
 id: d5caw5g2
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

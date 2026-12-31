@@ -2,7 +2,6 @@
 id: 3992879q
 kind: event
 lang: jav
-path: /jav/events/2005/taipei05/grand-prix-taipei-trials
 title: Grand Prix - Taipei Trials
 published: null
 column_slug: null

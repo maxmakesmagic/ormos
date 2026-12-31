@@ -2,7 +2,6 @@
 id: 052bejby
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/02-17-mtgmobile-com-presents-premier-events
 title: MTGMobile.com presents Premier Events
 published: '2006-02-17'
 column_slug: magiconline

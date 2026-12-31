@@ -2,7 +2,6 @@
 id: 0pqmy20v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/04-04-ninjutsu-free-to-be-you-and-me
 title: 'Ninjutsu: Free To Be You And Me'
 published: '2005-04-04'
 column_slug: buildingonabudget

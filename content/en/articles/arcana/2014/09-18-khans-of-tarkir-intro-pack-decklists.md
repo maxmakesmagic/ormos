@@ -2,7 +2,6 @@
 id: d0ffdsrn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-18-khans-of-tarkir-intro-pack-decklists
 title: Khans of Tarkir Intro Pack Decklists
 published: '2014-09-18'
 column_slug: arcana

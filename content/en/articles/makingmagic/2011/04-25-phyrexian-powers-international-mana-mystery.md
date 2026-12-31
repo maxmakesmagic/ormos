@@ -2,7 +2,6 @@
 id: mhqd0xd1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery
 title: 'Phyrexian Powers: International Mana Mystery'
 published: '2011-04-25'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: mnyc13tx
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-18-first-place-smash-face
 title: First Place, Smash Face
 published: '2008-09-18'
 column_slug: feature

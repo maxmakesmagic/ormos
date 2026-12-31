@@ -2,7 +2,6 @@
 id: fywstqmr
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/semifinals-kai-budde-vs-jelger-wiegersma
 title: 'Semifinals: Kai Budde vs. Jelger Wiegersma'
 published: null
 column_slug: null

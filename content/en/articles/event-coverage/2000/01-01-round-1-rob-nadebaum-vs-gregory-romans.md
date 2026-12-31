@@ -2,7 +2,6 @@
 id: pyp6vcd6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-rob-nadebaum-vs-gregory-romans
 title: 'Round 1: Rob Nadebaum vs. Gregory Romans'
 published: '2000-01-01'
 column_slug: event-coverage

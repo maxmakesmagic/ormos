@@ -2,7 +2,6 @@
 id: qzwn69kd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/11-28-days-of-future-future-khans-of-tarkir
 title: 'Days of Future Future: Khans of Tarkir'
 published: '2014-11-28'
 column_slug: latestdevelopments

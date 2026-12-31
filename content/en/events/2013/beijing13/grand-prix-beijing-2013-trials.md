@@ -2,7 +2,6 @@
 id: 97tmx8v7
 kind: event
 lang: en
-path: /en/events/2013/beijing13/grand-prix-beijing-2013-trials
 title: Grand Prix Beijing 2013 Trials
 published: null
 column_slug: null

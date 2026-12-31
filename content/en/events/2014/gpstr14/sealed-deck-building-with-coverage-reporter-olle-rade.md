@@ -2,7 +2,6 @@
 id: 1fed96w4
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/sealed-deck-building-with-coverage-reporter-olle-rade
 title: SEALED DECK BUILDING WITH COVERAGE REPORTER OLLE RÅDE
 published: '2014-11-29'
 column_slug: null

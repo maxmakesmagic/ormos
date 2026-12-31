@@ -2,7 +2,6 @@
 id: hycptfqz
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

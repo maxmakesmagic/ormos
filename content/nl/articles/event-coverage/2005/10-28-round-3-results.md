@@ -2,7 +2,6 @@
 id: 7k6vrxgc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/10-28-round-3-results
 title: Round 3 Results
 published: '2005-10-28'
 column_slug: event-coverage

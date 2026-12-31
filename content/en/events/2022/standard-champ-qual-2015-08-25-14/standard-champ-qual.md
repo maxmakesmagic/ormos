@@ -2,7 +2,6 @@
 id: zgs38z66
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2015-08-25-14/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-25'
 column_slug: null

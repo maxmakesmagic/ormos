@@ -2,7 +2,6 @@
 id: zbzy5rcs
 kind: deck
 lang: en
-path: /en/decks/pro-tour-25th-anniversary-legacy-decklists-zbzy5rcs
 title: Pro Tour 25th Anniversary Legacy Decklists
 published: 2018-08-05
 event_code: null

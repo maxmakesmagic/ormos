@@ -2,7 +2,6 @@
 id: jyw6tc2v
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-2-standings
 title: Round 2 Standings
 published: '2018-04-24'
 column_slug: null

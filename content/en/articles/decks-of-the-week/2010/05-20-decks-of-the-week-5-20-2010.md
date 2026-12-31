@@ -2,7 +2,6 @@
 id: 9s9bvgxr
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/05-20-decks-of-the-week-5-20-2010
 title: 'Decks of the Week: 5/20/2010'
 published: '2010-05-20'
 column_slug: decks-of-the-week

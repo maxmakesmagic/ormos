@@ -2,7 +2,6 @@
 id: nq1471az
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/01-31-morningtide-arrives
 title: Morningtide Arrives
 published: '2008-01-31'
 column_slug: podcasts

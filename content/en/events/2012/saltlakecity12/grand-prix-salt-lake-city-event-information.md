@@ -2,7 +2,6 @@
 id: cs8cfv79
 kind: event
 lang: en
-path: /en/events/2012/saltlakecity12/grand-prix-salt-lake-city-event-information
 title: Grand Prix Salt Lake City Event Information
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zvt13nfb
 kind: article
 lang: fr
-path: /fr/articles/feature/2005/08-13-de-rosa-crowned-u-s-national-champion
 title: De Rosa Crowned U.S. National Champion
 published: '2005-08-13'
 column_slug: feature

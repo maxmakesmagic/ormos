@@ -2,7 +2,6 @@
 id: zdfqgcer
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2015
 title: GRAND PRIX SYDNEY 2015
 published: null
 column_slug: event-coverage

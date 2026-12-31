@@ -2,7 +2,6 @@
 id: rcdhh6v4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-23-round-5-blue-pairings
 title: Round 5 Blue Pairings
 published: '2010-10-23'
 column_slug: event-coverage

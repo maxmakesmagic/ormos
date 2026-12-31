@@ -2,7 +2,6 @@
 id: sb4fvwwp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/10-12-round-5-pairings
 title: Round 5 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

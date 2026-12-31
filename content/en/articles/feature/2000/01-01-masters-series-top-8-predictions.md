@@ -2,7 +2,6 @@
 id: cseneyew
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-series-top-8-predictions
 title: Masters Series Top 8 Predictions
 published: '2000-01-01'
 column_slug: feature

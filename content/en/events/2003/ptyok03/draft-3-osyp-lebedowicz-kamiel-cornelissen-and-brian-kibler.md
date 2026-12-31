@@ -2,7 +2,6 @@
 id: 49bndbkc
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-3-osyp-lebedowicz-kamiel-cornelissen-and-brian-kibler
 title: 'Draft 3: Osyp Lebedowicz, Kamiel Cornelissen, and Brian Kibler'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rrqczv8s
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-12-draft-mbs-som-som-boosters-mocs-215212911
 title: 'Draft MBS SOM SOM Boosters MOCS #215212911'
 published: '2011-03-12'
 column_slug: magic-online-results

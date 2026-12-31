@@ -2,7 +2,6 @@
 id: rr3q8fcn
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-5-pairings
 title: Grand Prix Mexico City Round 5 Pairings
 published: '2012-03-24'
 column_slug: null

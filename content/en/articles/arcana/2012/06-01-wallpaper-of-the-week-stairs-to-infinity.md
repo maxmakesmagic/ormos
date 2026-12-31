@@ -2,7 +2,6 @@
 id: g84pwbk9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-01-wallpaper-of-the-week-stairs-to-infinity
 title: 'Wallpaper of the Week: Stairs to Infinity'
 published: '2012-06-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ahhpewkp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-31-2015-world-championship-winning-decklist
 title: 2015 World Championship Winning Decklist
 published: '2015-08-31'
 column_slug: daily-deck

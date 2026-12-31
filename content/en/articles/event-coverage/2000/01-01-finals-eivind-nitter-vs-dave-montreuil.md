@@ -2,7 +2,6 @@
 id: re0wmpbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-eivind-nitter-vs-dave-montreuil
 title: 'Finals: Eivind Nitter vs. Dave Montreuil'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yqjtv5dm
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/01-01-adamant-flexibility
 title: Adamant Flexibility
 published: '2015-01-01'
 column_slug: command-tower

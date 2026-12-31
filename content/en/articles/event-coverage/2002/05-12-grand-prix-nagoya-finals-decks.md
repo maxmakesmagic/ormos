@@ -2,7 +2,6 @@
 id: ndhsfh54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-grand-prix-nagoya-finals-decks
 title: Grand Prix Nagoya Finals Decks
 published: '2002-05-12'
 column_slug: event-coverage

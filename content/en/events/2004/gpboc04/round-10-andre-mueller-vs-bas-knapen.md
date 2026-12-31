@@ -2,7 +2,6 @@
 id: 0hc8qqk4
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-10-andre-mueller-vs-bas-knapen
 title: 'Round 10: Andre Mueller vs. Bas Knapen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jx3hehz5
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-6-results
 title: Round 6 Results
 published: '2018-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dw8mkd77
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-urzas-legacy-theme-decks
 title: Urza's Legacy Theme Decks
 published: '2008-08-19'
 column_slug: feature

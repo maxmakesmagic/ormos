@@ -2,7 +2,6 @@
 id: tn8ak0tk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-23-wallpaper-of-the-week-flamebreak
 title: 'Wallpaper of the Week: Flamebreak'
 published: '2004-07-23'
 column_slug: arcana

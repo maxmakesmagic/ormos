@@ -2,7 +2,6 @@
 id: fq4n1kng
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-14
 title: Standings Round 14
 published: '2008-08-29'
 column_slug: null

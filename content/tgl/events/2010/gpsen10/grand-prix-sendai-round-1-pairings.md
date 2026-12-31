@@ -2,7 +2,6 @@
 id: drb726n5
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-1-pairings
 title: Grand Prix-Sendai Round 1 Pairings
 published: '2010-06-04'
 column_slug: null

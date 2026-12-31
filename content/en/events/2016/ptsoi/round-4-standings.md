@@ -2,7 +2,6 @@
 id: z14g1ycm
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-04-22'
 column_slug: null

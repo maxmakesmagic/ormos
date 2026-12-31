@@ -2,7 +2,6 @@
 id: fxnedmby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinal-feature-match-joe-connolly-vs-royce-chai
 title: 'Quarterfinal Feature Match: Joe Connolly vs. Royce Chai'
 published: '2015-12-16'
 column_slug: event-coverage

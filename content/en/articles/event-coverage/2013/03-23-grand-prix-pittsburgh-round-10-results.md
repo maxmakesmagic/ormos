@@ -2,7 +2,6 @@
 id: b6ddy7gj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-10-results
 title: Grand Prix Pittsburgh Round 10 Results
 published: '2013-03-23'
 column_slug: event-coverage

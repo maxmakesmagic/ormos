@@ -2,7 +2,6 @@
 id: 76m27p1f
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/2005-pro-tourphiladelphia
 title: 2005 Pro Tour–Philadelphia
 published: null
 column_slug: null

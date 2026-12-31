@@ -2,7 +2,6 @@
 id: 67ksxnr2
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

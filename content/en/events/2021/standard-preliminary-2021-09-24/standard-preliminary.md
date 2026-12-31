@@ -2,7 +2,6 @@
 id: pm41241z
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2021-09-24/standard-preliminary
 title: Standard Preliminary
 published: '2021-09-24'
 column_slug: null

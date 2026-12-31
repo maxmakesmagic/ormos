@@ -2,7 +2,6 @@
 id: b2t2hsm1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-10-grand-prix-chicago-day-1-coverage
 title: Grand Prix Chicago Day 1 Coverage
 published: '2012-11-10'
 column_slug: event-coverage

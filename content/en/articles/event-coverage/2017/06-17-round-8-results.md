@@ -2,7 +2,6 @@
 id: hathhbf4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-8-results
 title: ROUND 8 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

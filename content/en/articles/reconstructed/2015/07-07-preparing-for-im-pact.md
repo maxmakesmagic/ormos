@@ -2,7 +2,6 @@
 id: rc6hsbma
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/07-07-preparing-for-im-pact
 title: Preparing for Im-Pact
 published: '2015-07-07'
 column_slug: reconstructed

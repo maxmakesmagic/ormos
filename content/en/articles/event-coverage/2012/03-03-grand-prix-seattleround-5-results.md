@@ -2,7 +2,6 @@
 id: ncc2v63x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-seattleround-5-results
 title: Grand Prix SeattleRound 5 Results
 published: '2012-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7s290kbq
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-11-15'
 column_slug: null

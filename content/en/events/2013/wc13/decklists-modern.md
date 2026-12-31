@@ -2,7 +2,6 @@
 id: e139ak55
 kind: event
 lang: en
-path: /en/events/2013/wc13/decklists-modern
 title: 'Decklists: Modern'
 published: '2013-08-01'
 column_slug: null

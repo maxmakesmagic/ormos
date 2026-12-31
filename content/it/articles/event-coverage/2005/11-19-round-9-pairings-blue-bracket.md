@@ -2,7 +2,6 @@
 id: aprxtsdj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-19-round-9-pairings-blue-bracket
 title: Round 9 Pairings (Blue Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

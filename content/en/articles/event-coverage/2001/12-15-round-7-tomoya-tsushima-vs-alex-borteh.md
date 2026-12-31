@@ -2,7 +2,6 @@
 id: 9mjb9nhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-15-round-7-tomoya-tsushima-vs-alex-borteh
 title: 'Round 7: Tomoya Tsushima vs. Alex Borteh'
 published: '2001-12-15'
 column_slug: event-coverage

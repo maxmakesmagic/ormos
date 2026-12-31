@@ -2,7 +2,6 @@
 id: c2cf4awd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: '2005-08-13'
 column_slug: event-coverage

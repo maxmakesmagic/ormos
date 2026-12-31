@@ -2,7 +2,6 @@
 id: 1nsj0cgh
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-21'
 column_slug: null

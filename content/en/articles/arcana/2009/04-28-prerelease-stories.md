@@ -2,7 +2,6 @@
 id: gsdkwrcv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-28-prerelease-stories
 title: Prerelease Stories
 published: '2009-04-28'
 column_slug: arcana

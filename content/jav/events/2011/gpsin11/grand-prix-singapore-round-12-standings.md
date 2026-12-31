@@ -2,7 +2,6 @@
 id: 53q8pfwg
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-12-standings
 title: Grand Prix Singapore Round 12 Standings
 published: '2011-06-05'
 column_slug: null

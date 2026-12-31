@@ -2,7 +2,6 @@
 id: 8t4vcdne
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

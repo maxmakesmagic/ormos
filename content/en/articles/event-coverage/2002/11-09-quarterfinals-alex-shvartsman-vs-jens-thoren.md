@@ -2,7 +2,6 @@
 id: z80m2a08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-quarterfinals-alex-shvartsman-vs-jens-thoren
 title: 'Quarterfinals: Alex Shvartsman vs. Jens Thoren'
 published: '2002-11-09'
 column_slug: event-coverage

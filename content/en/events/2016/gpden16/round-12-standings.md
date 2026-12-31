@@ -2,7 +2,6 @@
 id: w6kc6qc7
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-12-04'
 column_slug: null

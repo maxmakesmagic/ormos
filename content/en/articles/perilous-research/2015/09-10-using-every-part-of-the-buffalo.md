@@ -2,7 +2,6 @@
 id: d14eq7qv
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/09-10-using-every-part-of-the-buffalo
 title: Using Every Part of the Buffalo
 published: '2015-09-10'
 column_slug: perilous-research

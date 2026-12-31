@@ -2,7 +2,6 @@
 id: 2y3xsspe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-5-results
 title: Round 5 Results
 published: '2008-03-15'
 column_slug: event-coverage

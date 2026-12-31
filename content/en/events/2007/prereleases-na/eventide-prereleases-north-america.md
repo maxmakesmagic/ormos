@@ -2,7 +2,6 @@
 id: 232b4vc9
 kind: event
 lang: en
-path: /en/events/2007/prereleases-na/eventide-prereleases-north-america
 title: Eventide Prereleases - North America
 published: null
 column_slug: null

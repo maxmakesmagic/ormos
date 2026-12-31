@@ -2,7 +2,6 @@
 id: xhcfvbwc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/11-27-changing-gears
 title: Changing Gears
 published: '2013-11-27'
 column_slug: limitedinformation

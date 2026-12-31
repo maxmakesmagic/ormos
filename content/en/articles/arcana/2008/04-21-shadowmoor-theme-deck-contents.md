@@ -2,7 +2,6 @@
 id: np3e3cq6
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-21-shadowmoor-theme-deck-contents
 title: Shadowmoor Theme Deck Contents
 published: '2008-04-21'
 column_slug: arcana

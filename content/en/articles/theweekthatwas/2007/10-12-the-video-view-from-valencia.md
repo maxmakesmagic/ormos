@@ -2,7 +2,6 @@
 id: 6r03sjka
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/10-12-the-video-view-from-valencia
 title: The Video View from Valencia
 published: '2007-10-12'
 column_slug: theweekthatwas

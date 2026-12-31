@@ -2,7 +2,6 @@
 id: y7k6cjzy
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-10-10'
 column_slug: null

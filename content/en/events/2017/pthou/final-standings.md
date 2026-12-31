@@ -2,7 +2,6 @@
 id: a3q4bsx9
 kind: event
 lang: en
-path: /en/events/2017/pthou/final-standings
 title: Final Standings
 published: '2017-07-30'
 column_slug: null

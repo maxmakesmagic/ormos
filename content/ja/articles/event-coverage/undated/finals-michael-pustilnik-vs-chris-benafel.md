@@ -2,7 +2,6 @@
 id: tx2fggys
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/finals-michael-pustilnik-vs-chris-benafel
 title: 'Finals: Michael Pustilnik vs. Chris Benafel'
 published: null
 column_slug: event-coverage

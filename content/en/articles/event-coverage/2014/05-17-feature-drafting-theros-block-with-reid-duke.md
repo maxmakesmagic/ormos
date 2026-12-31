@@ -2,7 +2,6 @@
 id: se9kh22e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-drafting-theros-block-with-reid-duke
 title: 'Feature: Drafting Theros Block with Reid Duke'
 published: '2014-05-17'
 column_slug: event-coverage

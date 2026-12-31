@@ -2,7 +2,6 @@
 id: e5p12e2k
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-10-25'
 column_slug: null

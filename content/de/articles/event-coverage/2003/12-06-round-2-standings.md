@@ -2,7 +2,6 @@
 id: 7k37nfas
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-2-standings
 title: Round 2 Standings
 published: '2003-12-06'
 column_slug: event-coverage

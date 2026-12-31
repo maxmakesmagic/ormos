@@ -2,7 +2,6 @@
 id: rg7vmsjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-radoslaw-gromko-vs-maurizio-vergendo
 title: 'Round 13: Radoslaw Gromko vs. Maurizio Vergendo'
 published: '2000-01-01'
 column_slug: event-coverage

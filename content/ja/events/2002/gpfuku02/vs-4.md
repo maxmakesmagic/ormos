@@ -2,7 +2,6 @@
 id: e1q6rg7m
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs-4
 title: '準決勝: 石原隼 vs. 黒田正城'
 published: null
 column_slug: null

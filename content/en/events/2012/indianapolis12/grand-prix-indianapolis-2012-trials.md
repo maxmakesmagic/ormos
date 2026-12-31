@@ -2,7 +2,6 @@
 id: 7jqkjx64
 kind: event
 lang: en
-path: /en/events/2012/indianapolis12/grand-prix-indianapolis-2012-trials
 title: Grand Prix Indianapolis 2012 Trials
 published: null
 column_slug: null

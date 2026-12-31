@@ -2,7 +2,6 @@
 id: an01w8xq
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/10-05-fond-decran-de-la-semaine-cendreline-la-pelerine
 title: 'Fond d''écran de la semaine : Cendreline la pèlerine'
 published: '2007-10-05'
 column_slug: arcana

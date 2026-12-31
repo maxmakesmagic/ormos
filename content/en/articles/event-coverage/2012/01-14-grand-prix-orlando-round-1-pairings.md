@@ -2,7 +2,6 @@
 id: 36mapjk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-1-pairings
 title: Grand Prix Orlando Round 1 Pairings
 published: '2012-01-14'
 column_slug: event-coverage

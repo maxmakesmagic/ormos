@@ -2,7 +2,6 @@
 id: h46psmvs
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-08-arena-open-the-lost-caverns-of-ixalan-january-2021
 title: 'Arena Open: The Lost Caverns of Ixalan January 20–21'
 published: '2024-01-08'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: tqmnv7s6
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-9-blue-results
 title: ROUND 9 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

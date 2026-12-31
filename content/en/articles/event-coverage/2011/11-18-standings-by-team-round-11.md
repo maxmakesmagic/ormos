@@ -2,7 +2,6 @@
 id: h30hzfn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-by-team-round-11
 title: 'Standings by Team: Round 11'
 published: '2011-11-18'
 column_slug: event-coverage

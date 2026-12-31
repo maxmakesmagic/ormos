@@ -2,7 +2,6 @@
 id: h44vanh6
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-red-white-aggro-with-paul-rietzl
 title: 'Video Deck Tech: Red-white Aggro with Paul Rietzl'
 published: '2012-05-11'
 column_slug: null

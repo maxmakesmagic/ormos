@@ -2,7 +2,6 @@
 id: e3547rrc
 kind: event
 lang: en
-path: /en/events/2015/cc15/stipulation-cube-the-community-sets-the-pace
 title: Stipulation Cube – The Community Sets the Pace
 published: '2015-09-19'
 column_slug: null

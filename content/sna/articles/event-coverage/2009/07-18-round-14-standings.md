@@ -2,7 +2,6 @@
 id: e9hvjhfa
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/07-18-round-14-standings
 title: Round 14 Standings
 published: '2009-07-18'
 column_slug: event-coverage

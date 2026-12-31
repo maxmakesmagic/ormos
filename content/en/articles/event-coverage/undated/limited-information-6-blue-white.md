@@ -2,7 +2,6 @@
 id: 81ewmcgp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/limited-information-6-blue-white
 title: 'Limited Information 6: Blue-White'
 published: null
 column_slug: event-coverage

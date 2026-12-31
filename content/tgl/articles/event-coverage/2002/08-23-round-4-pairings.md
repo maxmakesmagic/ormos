@@ -2,7 +2,6 @@
 id: 2pe67kha
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-4-pairings
 title: Round 4 Pairings
 published: '2002-08-23'
 column_slug: event-coverage

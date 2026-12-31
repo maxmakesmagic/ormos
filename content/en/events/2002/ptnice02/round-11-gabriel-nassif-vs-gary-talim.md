@@ -2,7 +2,6 @@
 id: e7ydfryc
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-11-gabriel-nassif-vs-gary-talim
 title: 'Round 11: Gabriel Nassif vs. Gary Talim'
 published: null
 column_slug: null

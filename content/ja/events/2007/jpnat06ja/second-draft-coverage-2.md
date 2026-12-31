@@ -2,7 +2,6 @@
 id: c64g0wb4
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/second-draft-coverage-2
 title: 'Second Draft Coverage : 斎藤 友晴'
 published: null
 column_slug: null

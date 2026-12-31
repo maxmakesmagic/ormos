@@ -2,7 +2,6 @@
 id: 4kxjhtvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-the-geist-effect-and-the-variations-of-uwr
 title: The Geist Effect, and the Variations of UWR
 published: '2013-02-16'
 column_slug: event-coverage

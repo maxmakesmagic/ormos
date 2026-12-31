@@ -2,7 +2,6 @@
 id: awkw4emf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/01-20-mirror-gallery-yrellag-rorrim
 title: Mirror Gallery yrellaG rorriM
 published: '2005-01-20'
 column_slug: houseofcards

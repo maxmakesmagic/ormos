@@ -2,7 +2,6 @@
 id: t1pznhx8
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-19-october-2015-event-changes
 title: October 2015 Event Changes
 published: '2015-10-19'
 column_slug: magiconline

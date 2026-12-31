@@ -2,7 +2,6 @@
 id: yxsc29tn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/regionals-deck-analysis-bbb
 title: Regionals Deck Analysis – BBB
 published: null
 column_slug: event-coverage

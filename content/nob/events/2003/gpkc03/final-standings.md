@@ -2,7 +2,6 @@
 id: yyw9j9rk
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/final-standings
 title: Final Standings
 published: null
 column_slug: null

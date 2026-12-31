@@ -2,7 +2,6 @@
 id: 08hhbcec
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2016-02-29/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-29'
 column_slug: null

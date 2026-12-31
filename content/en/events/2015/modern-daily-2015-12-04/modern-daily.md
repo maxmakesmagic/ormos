@@ -2,7 +2,6 @@
 id: raxb0t18
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-12-04/modern-daily
 title: Modern Daily
 published: '2015-12-04'
 column_slug: null

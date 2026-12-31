@@ -2,7 +2,6 @@
 id: txnawqyq
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/quarterfinals-valentin-moskovich-vs-adam-prosak
 title: 'Quarterfinals: Valentin Moskovich vs. Adam Prosak'
 published: null
 column_slug: null

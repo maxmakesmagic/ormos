@@ -2,7 +2,6 @@
 id: a2ywhhz3
 kind: deck
 lang: en
-path: /en/decks/mol300578-a2ywhhz3
 title: Magic Online Premier Event Top 8 Decklists (mol300578)
 published: null
 event_code: null

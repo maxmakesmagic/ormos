@@ -2,7 +2,6 @@
 id: 8eqyw4kz
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/02-09-gds2-episode-6-introductions-please
 title: 'GDS2 Episode 6: "Introductions Please"'
 published: '2011-02-09'
 column_slug: greatdesignersearch2

@@ -2,7 +2,6 @@
 id: 0fv65er3
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-10-15'
 column_slug: null

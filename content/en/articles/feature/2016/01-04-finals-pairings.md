@@ -2,7 +2,6 @@
 id: tjmtazp6
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-finals-pairings
 title: Finals Pairings
 published: '2016-01-04'
 column_slug: feature

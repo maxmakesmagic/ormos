@@ -2,7 +2,6 @@
 id: 173zzvj3
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-20-player-profile-brian-kibler
 title: 'Player Profile: Brian Kibler'
 published: '2012-12-20'
 column_slug: feature

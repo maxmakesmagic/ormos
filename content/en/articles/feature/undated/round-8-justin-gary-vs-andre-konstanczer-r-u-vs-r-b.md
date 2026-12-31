@@ -2,7 +2,6 @@
 id: typbtpxb
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-8-justin-gary-vs-andre-konstanczer-r-u-vs-r-b
 title: 'Round 8: Justin Gary vs. Andre Konstanczer R/U vs. R/B'
 published: null
 column_slug: feature

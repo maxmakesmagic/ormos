@@ -2,7 +2,6 @@
 id: 7dsws4xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2006-event-by-event-results-of-inductees
 title: PRO TOUR HALL OF FAME 2006 EVENT-BY-EVENT RESULTS OF INDUCTEES
 published: null
 column_slug: event-coverage

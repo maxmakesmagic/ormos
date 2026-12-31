@@ -2,7 +2,6 @@
 id: aq2j02zx
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-04-06/pauper-league
 title: Pauper League
 published: '2022-04-06'
 column_slug: null

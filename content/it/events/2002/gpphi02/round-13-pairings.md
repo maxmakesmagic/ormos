@@ -2,7 +2,6 @@
 id: e7vxyjx7
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

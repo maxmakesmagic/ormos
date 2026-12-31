@@ -2,7 +2,6 @@
 id: tbm7g1d1
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

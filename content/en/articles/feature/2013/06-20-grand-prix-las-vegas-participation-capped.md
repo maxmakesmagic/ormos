@@ -2,7 +2,6 @@
 id: 5rkfc1x9
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-20-grand-prix-las-vegas-participation-capped
 title: Grand Prix Las Vegas Participation Capped
 published: '2013-06-20'
 column_slug: feature

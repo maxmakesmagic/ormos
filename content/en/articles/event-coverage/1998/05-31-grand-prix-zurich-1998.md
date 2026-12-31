@@ -2,7 +2,6 @@
 id: 1w3js19e
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/05-31-grand-prix-zurich-1998
 title: Grand Prix Zurich 1998
 published: '1998-05-31'
 column_slug: event-coverage

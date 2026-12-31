@@ -2,7 +2,6 @@
 id: rw6jp45c
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-abzan-rites-with-grzegorz-kowalski
 title: 'Deck Tech: Abzan Rites with Grzegorz Kowalski'
 published: '2016-05-28'
 column_slug: null

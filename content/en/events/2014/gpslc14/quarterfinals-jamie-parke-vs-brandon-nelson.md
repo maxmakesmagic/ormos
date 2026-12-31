@@ -2,7 +2,6 @@
 id: qdcev7b0
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quarterfinals-jamie-parke-vs-brandon-nelson
 title: 'QUARTERFINALS: JAMIE PARKE VS. BRANDON NELSON'
 published: '2014-09-08'
 column_slug: null

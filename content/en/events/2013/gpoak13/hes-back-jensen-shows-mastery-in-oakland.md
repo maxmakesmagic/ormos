@@ -2,7 +2,6 @@
 id: p1m633xe
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/hes-back-jensen-shows-mastery-in-oakland
 title: He’s back! Jensen shows mastery in Oakland
 published: '2013-08-25'
 column_slug: null

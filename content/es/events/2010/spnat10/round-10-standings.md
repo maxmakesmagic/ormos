@@ -2,7 +2,6 @@
 id: f586gf8f
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-10-standings
 title: Round 10 Standings
 published: '2010-08-08'
 column_slug: null

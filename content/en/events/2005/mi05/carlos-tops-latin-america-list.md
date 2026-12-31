@@ -2,7 +2,6 @@
 id: 6rp8x1t7
 kind: event
 lang: en
-path: /en/events/2005/mi05/carlos-tops-latin-america-list
 title: Carlos Tops Latin America List
 published: null
 column_slug: null

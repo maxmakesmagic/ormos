@@ -2,7 +2,6 @@
 id: 35bv6fya
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-02-an-even-handed-tale
 title: An Even-Handed Tale
 published: '2013-09-02'
 column_slug: makingmagic

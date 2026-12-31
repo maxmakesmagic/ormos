@@ -2,7 +2,6 @@
 id: 7fwjftd7
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-9-results
 title: Round 9 Results
 published: '2010-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hbf8e1vz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-25-know-your-flavor-magic-2011
 title: 'Know Your Flavor: Magic 2011'
 published: '2010-08-25'
 column_slug: arcana

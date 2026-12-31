@@ -2,7 +2,6 @@
 id: 6bhzb1xj
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-07-wallpaper-of-the-week-venser-the-sojourner
 title: 'Wallpaper of the Week: Venser, the Sojourner'
 published: '2011-01-07'
 column_slug: arcana

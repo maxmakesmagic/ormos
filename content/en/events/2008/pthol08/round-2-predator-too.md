@@ -2,7 +2,6 @@
 id: 8a169zhx
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-2-predator-too
 title: 'Round 2: Predator, Too'
 published: null
 column_slug: null

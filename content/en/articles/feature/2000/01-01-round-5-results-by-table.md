@@ -2,7 +2,6 @@
 id: 46vhzkxa
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-results-by-table
 title: Round 5 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

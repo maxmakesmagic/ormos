@@ -2,7 +2,6 @@
 id: xwk4jzhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-grand-prix-toronto-2013-round-13-standings
 title: Grand Prix Toronto 2013 Round 13 Standings
 published: '2013-12-01'
 column_slug: event-coverage

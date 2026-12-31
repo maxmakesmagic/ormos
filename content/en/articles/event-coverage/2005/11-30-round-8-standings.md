@@ -2,7 +2,6 @@
 id: mfg7k00b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-8-standings
 title: Round 8 Standings
 published: '2005-11-30'
 column_slug: event-coverage

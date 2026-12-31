@@ -2,7 +2,6 @@
 id: wdbxprsh
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-legacy-championships-lists-2
 title: Legacy Championships Lists
 published: '2010-08-16'
 column_slug: feature

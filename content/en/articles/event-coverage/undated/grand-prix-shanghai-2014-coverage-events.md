@@ -2,7 +2,6 @@
 id: b3r1d62f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shanghai-2014-coverage-events
 title: GRAND PRIX SHANGHAI 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

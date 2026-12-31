@@ -2,7 +2,6 @@
 id: dmqvs1yz
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-05-10/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-05-10'
 column_slug: null

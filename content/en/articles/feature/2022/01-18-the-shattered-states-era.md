@@ -2,7 +2,6 @@
 id: ab6jcmba
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-18-the-shattered-states-era
 title: The Shattered States Era
 published: '2022-01-18'
 column_slug: feature

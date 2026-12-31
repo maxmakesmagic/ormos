@@ -2,7 +2,6 @@
 id: ryj1d8yr
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/04-18-the-concept-of-risk
 title: The Concept of Risk
 published: '2006-04-18'
 column_slug: theplaysthething

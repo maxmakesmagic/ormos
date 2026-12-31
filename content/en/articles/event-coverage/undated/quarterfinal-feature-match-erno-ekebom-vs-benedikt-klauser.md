@@ -2,7 +2,6 @@
 id: c29dq966
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-erno-ekebom-vs-benedikt-klauser
 title: 'Quarterfinal Feature Match: Erno Ekebom vs. Benedikt Klauser'
 published: null
 column_slug: event-coverage

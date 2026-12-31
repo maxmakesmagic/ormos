@@ -2,7 +2,6 @@
 id: wpm42fn8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/10-31-a-scary-card-frame-story
 title: A Scary Card Frame Story
 published: '2003-10-31'
 column_slug: latestdevelopments

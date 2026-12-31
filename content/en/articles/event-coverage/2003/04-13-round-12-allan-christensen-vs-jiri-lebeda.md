@@ -2,7 +2,6 @@
 id: hkdpqrfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-12-allan-christensen-vs-jiri-lebeda
 title: 'Round 12: Allan Christensen vs. Jiri Lebeda'
 published: '2003-04-13'
 column_slug: event-coverage

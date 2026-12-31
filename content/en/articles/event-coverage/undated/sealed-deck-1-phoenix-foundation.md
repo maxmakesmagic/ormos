@@ -2,7 +2,6 @@
 id: jj2ztz97
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sealed-deck-1-phoenix-foundation
 title: 'Sealed Deck #1: Phoenix Foundation'
 published: null
 column_slug: event-coverage

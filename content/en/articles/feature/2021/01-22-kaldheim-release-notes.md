@@ -2,7 +2,6 @@
 id: w0g2rc3z
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-22-kaldheim-release-notes
 title: Kaldheim Release Notes
 published: '2021-01-22'
 column_slug: feature

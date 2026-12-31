@@ -2,7 +2,6 @@
 id: hjzz1bvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-day-two-theros-block-constructed-metagame-breakdown
 title: 'Feature: Day Two Theros Block Constructed Metagame Breakdown'
 published: '2014-05-17'
 column_slug: event-coverage

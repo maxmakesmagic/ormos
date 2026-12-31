@@ -2,7 +2,6 @@
 id: btmzg2s5
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/meet-malta
 title: Meet Malta!
 published: '2015-12-11'
 column_slug: null

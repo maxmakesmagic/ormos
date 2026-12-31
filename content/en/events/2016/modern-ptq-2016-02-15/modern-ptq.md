@@ -2,7 +2,6 @@
 id: 08y0xwth
 kind: event
 lang: en
-path: /en/events/2016/modern-ptq-2016-02-15/modern-ptq
 title: Modern PTQ
 published: '2016-02-15'
 column_slug: null

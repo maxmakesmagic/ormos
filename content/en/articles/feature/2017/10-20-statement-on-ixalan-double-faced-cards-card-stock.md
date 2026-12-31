@@ -2,7 +2,6 @@
 id: d0c8y9hp
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-20-statement-on-ixalan-double-faced-cards-card-stock
 title: Statement on Ixalan Double-Faced Cards Card Stock
 published: '2017-10-20'
 column_slug: feature

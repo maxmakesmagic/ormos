@@ -2,7 +2,6 @@
 id: c7z8mds1
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/09-04-magic-online-manual-patch
 title: Magic Online Manual Patch
 published: '2002-09-04'
 column_slug: magiconline

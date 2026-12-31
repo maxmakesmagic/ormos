@@ -2,7 +2,6 @@
 id: k5knnrb3
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/2003-grand-prix-munich-player-list
 title: 2003 Grand Prix Munich Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4v6htrkn
 kind: deck
 lang: en
-path: /en/decks/mol176874-4v6htrkn
 title: Magic Online Premier Event Top 8 Decklists (mol176874)
 published: null
 event_code: null

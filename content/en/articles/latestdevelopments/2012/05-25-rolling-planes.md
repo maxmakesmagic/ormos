@@ -2,7 +2,6 @@
 id: 4g1sfjqq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/05-25-rolling-planes
 title: Rolling Planes
 published: '2012-05-25'
 column_slug: latestdevelopments

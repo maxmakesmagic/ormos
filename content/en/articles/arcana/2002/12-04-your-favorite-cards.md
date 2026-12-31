@@ -2,7 +2,6 @@
 id: 6j12a337
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-04-your-favorite-cards
 title: Your favorite cards
 published: '2002-12-04'
 column_slug: arcana

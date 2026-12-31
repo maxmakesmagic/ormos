@@ -2,7 +2,6 @@
 id: jbh040kw
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-1/iona-round-6-results
 title: IONA ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

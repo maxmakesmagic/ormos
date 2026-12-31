@@ -2,7 +2,6 @@
 id: q0fasyr6
 kind: event
 lang: nob
-path: /nob/events/2016/gppar16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-03-20'
 column_slug: null

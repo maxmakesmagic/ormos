@@ -2,7 +2,6 @@
 id: s38qbfxn
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-10-feature-match-paul-jackson-vs-patty-robertson
 title: 'Round 10 Feature Match: Paul Jackson vs. Patty Robertson'
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x7xxgg31
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-winners
 title: Scars of Mirrodin Game Day Winners
 published: null
 column_slug: null

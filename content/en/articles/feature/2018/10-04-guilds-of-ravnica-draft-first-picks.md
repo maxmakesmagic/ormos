@@ -2,7 +2,6 @@
 id: f84vyb0a
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-04-guilds-of-ravnica-draft-first-picks
 title: Guilds of Ravnica Draft First Picks
 published: '2018-10-04'
 column_slug: feature

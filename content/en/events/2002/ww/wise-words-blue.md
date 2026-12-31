@@ -2,7 +2,6 @@
 id: fpsrfrdj
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-blue
 title: 'Wise Words: Blue'
 published: '2003-03-12'
 column_slug: null

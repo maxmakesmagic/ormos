@@ -2,7 +2,6 @@
 id: fnyszp76
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-5-standings-blue-bracket
 title: 'Grand-Prix Barcelona: Round 5 Standings (Blue Bracket)'
 published: '2009-05-23'
 column_slug: null

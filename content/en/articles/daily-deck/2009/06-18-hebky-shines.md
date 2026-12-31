@@ -2,7 +2,6 @@
 id: 3nqxbv65
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-18-hebky-shines
 title: Hebky Shines
 published: '2009-06-18'
 column_slug: daily-deck

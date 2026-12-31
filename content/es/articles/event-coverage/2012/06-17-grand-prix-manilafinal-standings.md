@@ -2,7 +2,6 @@
 id: kzpwwc2m
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/06-17-grand-prix-manilafinal-standings
 title: Grand Prix ManilaFinal Standings
 published: '2012-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6ekjxrp3
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/final-standings
 title: Final Standings
 published: null
 column_slug: null

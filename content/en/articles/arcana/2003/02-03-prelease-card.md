@@ -2,7 +2,6 @@
 id: x5g1wf0n
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-03-prelease-card
 title: Prelease card
 published: '2003-02-03'
 column_slug: arcana

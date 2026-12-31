@@ -2,7 +2,6 @@
 id: dw9487cv
 kind: event
 lang: en
-path: /en/events/2014/pauper-daily-2014-10-05/pauper-daily
 title: Pauper Daily
 published: '2014-10-05'
 column_slug: null

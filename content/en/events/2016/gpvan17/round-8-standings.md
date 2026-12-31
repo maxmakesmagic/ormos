@@ -2,7 +2,6 @@
 id: 0zj1s9q0
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-02-18'
 column_slug: null

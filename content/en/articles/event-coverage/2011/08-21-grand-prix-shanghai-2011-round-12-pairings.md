@@ -2,7 +2,6 @@
 id: 9rbkmnz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-grand-prix-shanghai-2011-round-12-pairings
 title: Grand Prix Shanghai 2011 - Round 12 Pairings
 published: '2011-08-21'
 column_slug: event-coverage

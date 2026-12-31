@@ -2,7 +2,6 @@
 id: 2ypqcghp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/09-06-sunburst-revisited
 title: Sunburst Revisited
 published: '2004-09-06'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ha8e0fet
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-11-05/modern-daily
 title: Modern Daily
 published: '2014-11-05'
 column_slug: null

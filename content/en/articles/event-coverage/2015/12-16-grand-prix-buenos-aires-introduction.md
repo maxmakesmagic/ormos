@@ -2,7 +2,6 @@
 id: wft9mjtm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-buenos-aires-introduction
 title: Grand Prix Buenos Aires Introduction
 published: '2015-12-16'
 column_slug: event-coverage

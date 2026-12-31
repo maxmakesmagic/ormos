@@ -2,7 +2,6 @@
 id: aep4bntt
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2019-12-26/standard-preliminary
 title: Standard Preliminary
 published: '2019-12-26'
 column_slug: null

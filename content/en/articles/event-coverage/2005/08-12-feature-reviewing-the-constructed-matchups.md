@@ -2,7 +2,6 @@
 id: n4zxa4a8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-feature-reviewing-the-constructed-matchups
 title: 'Feature: Reviewing the Constructed Matchups'
 published: '2005-08-12'
 column_slug: event-coverage

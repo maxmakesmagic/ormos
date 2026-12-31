@@ -2,7 +2,6 @@
 id: 6pm1n31b
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/quarterfinals-martin-heidemann-ger-vs-stefano-fiore-ita
 title: 'Quarterfinals: Martin Heidemann (GER) vs. Stefano Fiore (ITA)'
 published: null
 column_slug: null

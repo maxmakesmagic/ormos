@@ -2,7 +2,6 @@
 id: bgd6wph7
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-01-magic-the-puzzlingguildpact-solutions
 title: 'Magic: The Puzzling—Guildpact Solutions'
 published: '2006-03-01'
 column_slug: feature

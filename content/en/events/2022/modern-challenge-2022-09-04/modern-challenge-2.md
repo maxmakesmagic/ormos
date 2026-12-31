@@ -2,7 +2,6 @@
 id: x7tydktw
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-09-04/modern-challenge-2
 title: Modern Challenge
 published: '2022-09-04'
 column_slug: null

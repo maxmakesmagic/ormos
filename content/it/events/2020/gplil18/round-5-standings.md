@@ -2,7 +2,6 @@
 id: hr86kbnj
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-5-standings
 title: Round 5 Standings
 published: '2018-10-25'
 column_slug: null

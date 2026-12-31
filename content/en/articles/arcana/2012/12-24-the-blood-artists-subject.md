@@ -2,7 +2,6 @@
 id: 22aqmp74
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-24-the-blood-artists-subject
 title: The Blood Artist's Subject
 published: '2012-12-24'
 column_slug: arcana

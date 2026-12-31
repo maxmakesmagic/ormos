@@ -2,7 +2,6 @@
 id: af87nnz9
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-30-shadows-over-innistrad-release-notes
 title: Shadows over Innistrad Release Notes
 published: '2016-03-30'
 column_slug: feature

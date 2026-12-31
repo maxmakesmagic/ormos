@@ -2,7 +2,6 @@
 id: jtx7hmhk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/04-13-you-are-not-prepared
 title: You Are Not Prepared!
 published: '2010-04-13'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: vkh1esky
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-05-goblins
 title: Goblins
 published: '2009-11-05'
 column_slug: daily-deck

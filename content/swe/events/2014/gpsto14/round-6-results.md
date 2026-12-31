@@ -2,7 +2,6 @@
 id: 29gfr301
 kind: event
 lang: swe
-path: /swe/events/2014/gpsto14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zsm3s9vf
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

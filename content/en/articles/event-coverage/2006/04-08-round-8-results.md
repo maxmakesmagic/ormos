@@ -2,7 +2,6 @@
 id: 25qr2fhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-8-results
 title: Round 8 Results
 published: '2006-04-08'
 column_slug: event-coverage

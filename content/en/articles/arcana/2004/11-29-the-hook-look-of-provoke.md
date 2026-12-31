@@ -2,7 +2,6 @@
 id: az586jre
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-29-the-hook-look-of-provoke
 title: The Hook Look of Provoke
 published: '2004-11-29'
 column_slug: arcana

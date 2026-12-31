@@ -2,7 +2,6 @@
 id: b6qtv54v
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-03-magic-online-deck-series-decklists
 title: Magic Online Deck Series Decklists
 published: '2010-11-03'
 column_slug: magiconline

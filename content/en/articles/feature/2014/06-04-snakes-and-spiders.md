@@ -2,7 +2,6 @@
 id: x07q91zp
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-04-snakes-and-spiders
 title: Snakes and Spiders
 published: '2014-06-04'
 column_slug: feature

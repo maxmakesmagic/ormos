@@ -2,7 +2,6 @@
 id: 3xgna4g6
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-9-picture-perfect
 title: 'Round 9: Picture Perfect'
 published: null
 column_slug: null

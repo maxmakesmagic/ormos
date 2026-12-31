@@ -2,7 +2,6 @@
 id: k2rwxbdc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-recap-duplicate-limited
 title: Finals Recap - Duplicate Limited
 published: '2000-01-01'
 column_slug: feature

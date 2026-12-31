@@ -2,7 +2,6 @@
 id: 8hqrva1p
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-11-raphael-levy-vs-anand-khare
 title: 'ROUND 11: RAPHAEL LEVY VS. ANAND KHARE'
 published: '2014-07-27'
 column_slug: null

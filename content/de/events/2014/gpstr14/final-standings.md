@@ -2,7 +2,6 @@
 id: a6wz4a9v
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/final-standings
 title: FINAL STANDINGS
 published: '2014-12-02'
 column_slug: null

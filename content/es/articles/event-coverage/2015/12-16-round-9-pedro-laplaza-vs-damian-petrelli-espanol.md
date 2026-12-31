@@ -2,7 +2,6 @@
 id: 0axwenqg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-9-pedro-laplaza-vs-damian-petrelli-espanol
 title: 'Round 9: Pedro Laplaza vs. Damian Petrelli (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

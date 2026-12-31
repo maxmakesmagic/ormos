@@ -2,7 +2,6 @@
 id: w3s39kpz
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-14-announcing-battlebond
 title: Announcing Battlebond
 published: '2018-02-14'
 column_slug: feature

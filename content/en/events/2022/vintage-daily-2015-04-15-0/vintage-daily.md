@@ -2,7 +2,6 @@
 id: k39b94d5
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-04-15-0/vintage-daily
 title: Vintage Daily
 published: '2015-04-15'
 column_slug: null

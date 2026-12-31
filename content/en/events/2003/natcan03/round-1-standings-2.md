@@ -2,7 +2,6 @@
 id: qnp0vp4w
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-1-standings-2
 title: Round 1 Standings
 published: null
 column_slug: null

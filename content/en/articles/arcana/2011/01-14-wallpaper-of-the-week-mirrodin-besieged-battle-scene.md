@@ -2,7 +2,6 @@
 id: 6z3nhbxh
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-14-wallpaper-of-the-week-mirrodin-besieged-battle-scene
 title: 'Wallpaper of the Week: Mirrodin Besieged Battle Scene'
 published: '2011-01-14'
 column_slug: arcana

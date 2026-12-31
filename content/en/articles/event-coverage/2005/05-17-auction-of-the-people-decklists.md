@@ -2,7 +2,6 @@
 id: rez0awkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-auction-of-the-people-decklists
 title: Auction of the People Decklists
 published: '2005-05-17'
 column_slug: event-coverage

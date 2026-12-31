@@ -2,7 +2,6 @@
 id: 6ec2wnpq
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-final-standings
 title: Pro Tour Gatecrash Final Standings
 published: '2013-02-17'
 column_slug: null

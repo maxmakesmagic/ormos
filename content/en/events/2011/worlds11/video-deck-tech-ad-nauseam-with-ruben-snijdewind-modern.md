@@ -2,7 +2,6 @@
 id: p494p3a3
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-ad-nauseam-with-ruben-snijdewind-modern
 title: 'Video Deck Tech: Ad Nauseam with Ruben Snijdewind (Modern)'
 published: '2011-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1746qagz
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-03-14'
 column_slug: null

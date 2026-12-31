@@ -2,7 +2,6 @@
 id: q5dza8zq
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-round-7-feature-match-gene-brumby-vs-hao-shan-huang
 title: ROUND 7 FEATURE MATCH - GENE BRUMBY VS. HAO-SHAN HUANG
 published: '2014-03-01'
 column_slug: feature

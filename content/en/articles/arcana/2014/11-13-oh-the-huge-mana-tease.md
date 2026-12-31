@@ -2,7 +2,6 @@
 id: 16knpkhc
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-13-oh-the-huge-mana-tease
 title: Oh the Huge Mana Tease
 published: '2014-11-13'
 column_slug: arcana

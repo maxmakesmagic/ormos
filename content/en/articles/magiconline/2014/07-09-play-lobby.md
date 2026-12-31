@@ -2,7 +2,6 @@
 id: qcyec5dh
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-09-play-lobby
 title: Play Lobby
 published: '2014-07-09'
 column_slug: magiconline

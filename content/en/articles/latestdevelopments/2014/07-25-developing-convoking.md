@@ -2,7 +2,6 @@
 id: 24zjjx6r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/07-25-developing-convoking
 title: Developing Convoking
 published: '2014-07-25'
 column_slug: latestdevelopments

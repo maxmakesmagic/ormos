@@ -2,7 +2,6 @@
 id: eahab7r5
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-05-conquering-the-design-of-ixalan
 title: Conquering the Design of Ixalan
 published: '2017-09-05'
 column_slug: card-preview

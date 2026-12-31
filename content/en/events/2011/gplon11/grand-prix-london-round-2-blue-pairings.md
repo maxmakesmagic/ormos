@@ -2,7 +2,6 @@
 id: 1y44h65r
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-2-blue-pairings
 title: Grand Prix London Round 2 Blue Pairings
 published: '2011-04-29'
 column_slug: null

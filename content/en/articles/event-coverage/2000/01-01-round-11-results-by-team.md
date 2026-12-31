@@ -2,7 +2,6 @@
 id: k4r7k7dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-results-by-team
 title: Round 11 Results (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

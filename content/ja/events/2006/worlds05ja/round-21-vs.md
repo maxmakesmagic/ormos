@@ -2,7 +2,6 @@
 id: cs42a1zj
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-21-vs
 title: 'Round 21: 日本代表 vs. アメリカ代表'
 published: null
 column_slug: null

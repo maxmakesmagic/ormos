@@ -2,7 +2,6 @@
 id: tbjcz382
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-01-31'
 column_slug: null

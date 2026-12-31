@@ -2,7 +2,6 @@
 id: yq44wtk9
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-alabama
 title: '2005 Champs Decklists: Alabama'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 605b0yp0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-23-semifinals-adventures-in-mana
 title: 'Semifinals: Adventures in Mana'
 published: '2014-02-23'
 column_slug: daily-deck

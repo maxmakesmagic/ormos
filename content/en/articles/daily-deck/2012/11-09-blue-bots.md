@@ -2,7 +2,6 @@
 id: crh94c24
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-09-blue-bots
 title: Blue Bots
 published: '2012-11-09'
 column_slug: daily-deck

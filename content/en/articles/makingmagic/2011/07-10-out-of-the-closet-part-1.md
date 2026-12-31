@@ -2,7 +2,6 @@
 id: fctcb9hp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/07-10-out-of-the-closet-part-1
 title: Out of the Closet, Part 1
 published: '2011-07-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0cw5xws7
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-5-results
 title: Grand Prix Moscow Round 5 Results
 published: '2012-09-15'
 column_slug: null

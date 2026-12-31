@@ -2,7 +2,6 @@
 id: dvhnzqtv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/08-03-back-to-the-future-sight
 title: Back to the Future Sight
 published: '2020-08-03'
 column_slug: makingmagic

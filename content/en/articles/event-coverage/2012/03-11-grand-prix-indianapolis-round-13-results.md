@@ -2,7 +2,6 @@
 id: 21xv89mb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-11-grand-prix-indianapolis-round-13-results
 title: Grand Prix Indianapolis Round 13 Results
 published: '2012-03-11'
 column_slug: event-coverage

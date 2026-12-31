@@ -2,7 +2,6 @@
 id: bv8jwzv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/worldwake-booster-box-promotion-locations
 title: Worldwake Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

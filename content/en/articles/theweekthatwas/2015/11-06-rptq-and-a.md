@@ -2,7 +2,6 @@
 id: w18nngqg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/11-06-rptq-and-a
 title: RPTQ and A
 published: '2015-11-06'
 column_slug: theweekthatwas

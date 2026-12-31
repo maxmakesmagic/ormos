@@ -2,7 +2,6 @@
 id: vkmv62ah
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-results-blue-bracket
 title: Round 2 Results (Blue Bracket)
 published: null
 column_slug: null

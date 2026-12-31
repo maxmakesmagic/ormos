@@ -2,7 +2,6 @@
 id: mc9amz2k
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

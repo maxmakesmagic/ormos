@@ -2,7 +2,6 @@
 id: zg5hykkt
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

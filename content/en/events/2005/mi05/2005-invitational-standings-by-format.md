@@ -2,7 +2,6 @@
 id: 1e67zbvy
 kind: event
 lang: en
-path: /en/events/2005/mi05/2005-invitational-standings-by-format
 title: 2005 Invitational Standings by Format
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 37ra4gyy
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-10-two-headed-teaching
 title: Two-Headed Teaching
 published: '2008-03-10'
 column_slug: feature

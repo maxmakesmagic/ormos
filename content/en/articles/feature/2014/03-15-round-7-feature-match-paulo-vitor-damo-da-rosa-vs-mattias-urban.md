@@ -2,7 +2,6 @@
 id: xk880a7s
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-7-feature-match-paulo-vitor-damo-da-rosa-vs-mattias-urban
 title: 'ROUND 7 FEATURE MATCH: PAULO VITOR DAMO DA ROSA VS. MATTIAS URBAN'
 published: '2014-03-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5sxb2knx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-03-ravnica-avon-sketches
 title: Ravnica Avon Sketches
 published: '2005-11-03'
 column_slug: arcana

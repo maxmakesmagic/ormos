@@ -2,7 +2,6 @@
 id: sevk85c0
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/day2-2nd-draft-pod1
 title: ドラフト分析：Day2 2nd Draft Pod1
 published: null
 column_slug: null

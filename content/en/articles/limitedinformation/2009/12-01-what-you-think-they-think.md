@@ -2,7 +2,6 @@
 id: y7zq9z61
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/12-01-what-you-think-they-think
 title: What You Think They Think
 published: '2009-12-01'
 column_slug: limitedinformation

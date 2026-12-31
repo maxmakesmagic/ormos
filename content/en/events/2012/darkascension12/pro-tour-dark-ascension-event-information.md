@@ -2,7 +2,6 @@
 id: a1nz848c
 kind: event
 lang: en
-path: /en/events/2012/darkascension12/pro-tour-dark-ascension-event-information
 title: Pro Tour Dark Ascension Event Information
 published: null
 column_slug: null

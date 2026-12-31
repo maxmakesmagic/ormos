@@ -2,7 +2,6 @@
 id: tc37x27h
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-17-raphael-levy-vs-tom-van-de-logt-mercenaries-vs-control-black
 title: 'Round 17: Raphael Levy vs. Tom Van de Logt Mercenaries vs. Control Black'
 published: null
 column_slug: feature

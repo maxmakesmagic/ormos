@@ -2,7 +2,6 @@
 id: ajrz8bjj
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-04-08'
 column_slug: null

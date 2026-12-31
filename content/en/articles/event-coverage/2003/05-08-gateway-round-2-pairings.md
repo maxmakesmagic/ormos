@@ -2,7 +2,6 @@
 id: negrh176
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-2-pairings
 title: Gateway Round 2 Pairings
 published: '2003-05-08'
 column_slug: event-coverage

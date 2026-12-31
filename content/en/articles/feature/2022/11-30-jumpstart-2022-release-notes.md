@@ -2,7 +2,6 @@
 id: m0jydy4z
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-30-jumpstart-2022-release-notes
 title: Jumpstart 2022 Release Notes
 published: '2022-11-30'
 column_slug: feature

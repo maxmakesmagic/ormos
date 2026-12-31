@@ -2,7 +2,6 @@
 id: xn9ck4v5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/01-06-trigger-happy
 title: Trigger Happy
 published: '2003-01-06'
 column_slug: makingmagic

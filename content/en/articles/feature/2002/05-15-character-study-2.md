@@ -2,7 +2,6 @@
 id: xty11158
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-15-character-study-2
 title: Character Study
 published: '2002-05-15'
 column_slug: feature

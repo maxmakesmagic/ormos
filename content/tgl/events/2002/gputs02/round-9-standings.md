@@ -2,7 +2,6 @@
 id: tw8kb7bx
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

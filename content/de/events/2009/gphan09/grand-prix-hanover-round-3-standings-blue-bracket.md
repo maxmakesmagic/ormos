@@ -2,7 +2,6 @@
 id: eg27hwcv
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-3-standings-blue-bracket
 title: 'Grand-Prix Hanover: Round 3 Standings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

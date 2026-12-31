@@ -2,7 +2,6 @@
 id: 6aqr1835
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-11-commander-2015-edition-release-notes
 title: COMMANDER (2015 Edition) Release Notes
 published: '2015-11-11'
 column_slug: feature

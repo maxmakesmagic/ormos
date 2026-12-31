@@ -2,7 +2,6 @@
 id: 38fz0rsd
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-standings-by-format
 title: '2009 World Championships: Standings by Format'
 published: '2009-11-22'
 column_slug: null

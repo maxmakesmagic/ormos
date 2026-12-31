@@ -2,7 +2,6 @@
 id: tqkj6z2k
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-11-innistrad-2
 title: Innistrad
 published: '2011-08-11'
 column_slug: feature

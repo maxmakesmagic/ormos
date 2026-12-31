@@ -2,7 +2,6 @@
 id: 695sstvv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-08-apostle-hustle
 title: Apostle Hustle
 published: '2013-08-08'
 column_slug: daily-deck

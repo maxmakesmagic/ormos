@@ -2,7 +2,6 @@
 id: sw7kzehb
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

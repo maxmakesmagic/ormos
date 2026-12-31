@@ -2,7 +2,6 @@
 id: 05y9e8r9
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/quarterfinals-eric-blanchet-white-blue-vs-bill-tsang-blue-red
 title: QUARTERFINALS - ERIC BLANCHET (WHITE BLUE) VS BILL TSANG (BLUE RED)
 published: '2015-03-16'
 column_slug: null

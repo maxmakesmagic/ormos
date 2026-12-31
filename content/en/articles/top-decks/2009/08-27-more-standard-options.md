@@ -2,7 +2,6 @@
 id: 443svpgp
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/08-27-more-standard-options
 title: More Standard Options
 published: '2009-08-27'
 column_slug: top-decks

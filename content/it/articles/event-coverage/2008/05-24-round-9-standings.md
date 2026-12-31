@@ -2,7 +2,6 @@
 id: vtgg1bgs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/05-24-round-9-standings
 title: Round 9 Standings
 published: '2008-05-24'
 column_slug: event-coverage

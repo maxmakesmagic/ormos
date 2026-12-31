@@ -2,7 +2,6 @@
 id: vfpz93h2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-15-standard-daily-94687410
 title: 'Standard Daily #94687410'
 published: '2010-02-15'
 column_slug: magic-online-results

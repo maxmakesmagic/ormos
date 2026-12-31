@@ -2,7 +2,6 @@
 id: 7wsrncnj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-14-vanguard-portraits
 title: Vanguard Portraits
 published: '2008-10-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hxbqzzrt
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-1-anton-jonsson-vs-tomi-walamies
 title: 'Round 1: Anton Jonsson vs. Tomi Walamies'
 published: null
 column_slug: null

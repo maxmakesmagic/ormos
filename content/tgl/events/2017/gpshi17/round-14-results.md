@@ -2,7 +2,6 @@
 id: 8c1p47nh
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-03-19'
 column_slug: null

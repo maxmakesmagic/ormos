@@ -2,7 +2,6 @@
 id: agfhbbz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsday-1-round-5-pairings
 title: 1999 Canadian NationalsDay 1 Round 5 Pairings
 published: '2015-09-02'
 column_slug: event-coverage

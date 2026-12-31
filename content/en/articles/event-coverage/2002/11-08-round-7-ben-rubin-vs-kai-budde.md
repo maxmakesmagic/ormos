@@ -2,7 +2,6 @@
 id: rcgwm77q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-7-ben-rubin-vs-kai-budde
 title: 'Round 7: Ben Rubin vs. Kai Budde'
 published: '2002-11-08'
 column_slug: event-coverage

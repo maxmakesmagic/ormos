@@ -2,7 +2,6 @@
 id: pgy7v5v5
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-05-day-9-to-compete-in-pro-tour-dragons-maze
 title: Day[9] to Compete in Pro Tour Dragon's Maze
 published: '2013-04-05'
 column_slug: feature

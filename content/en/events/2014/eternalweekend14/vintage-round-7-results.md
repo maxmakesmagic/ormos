@@ -2,7 +2,6 @@
 id: 5b3cxbtw
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-7-results
 title: VINTAGE ROUND 7 RESULTS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g370z5cr
 kind: event
 lang: es
-path: /es/events/2007/ptval07/ronda-6-emilio-lopez-esp-vs-max-sjoblom-fin
 title: 'Ronda 6: Emilio López (ESP) vs Max Sjoblom (FIN)'
 published: null
 column_slug: null

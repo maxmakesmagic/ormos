@@ -2,7 +2,6 @@
 id: s408z7q2
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/10-12-in-this-very-arena
 title: In This Very Arena
 published: '2016-10-12'
 column_slug: magic-story

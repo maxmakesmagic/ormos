@@ -2,7 +2,6 @@
 id: yvhr61ra
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/top-8-decks
 title: Top 8 Decks
 published: '2014-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bjjztnj6
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-03-01/pauper-challenge
 title: Pauper Challenge
 published: '2021-03-01'
 column_slug: null

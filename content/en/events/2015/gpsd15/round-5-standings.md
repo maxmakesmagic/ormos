@@ -2,7 +2,6 @@
 id: 1x5f1rwv
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-08-08'
 column_slug: null

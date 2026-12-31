@@ -2,7 +2,6 @@
 id: v7t4zmtn
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-03-grand-prixlos-angeles-event-information
 title: Grand Prix–Los Angeles Event Information
 published: '2008-12-03'
 column_slug: feature

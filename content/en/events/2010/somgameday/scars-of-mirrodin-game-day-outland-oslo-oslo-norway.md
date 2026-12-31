@@ -2,7 +2,6 @@
 id: fq031s7k
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-outland-oslo-oslo-norway
 title: 'Scars of Mirrodin Game Day: Outland Oslo, Oslo, Norway'
 published: null
 column_slug: null

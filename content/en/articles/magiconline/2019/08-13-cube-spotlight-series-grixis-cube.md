@@ -2,7 +2,6 @@
 id: agh1qxh8
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/08-13-cube-spotlight-series-grixis-cube
 title: Cube Spotlight Series – Grixis Cube
 published: '2019-08-13'
 column_slug: magiconline

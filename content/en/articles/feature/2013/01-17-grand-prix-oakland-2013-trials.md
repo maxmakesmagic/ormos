@@ -2,7 +2,6 @@
 id: tbqxba71
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-17-grand-prix-oakland-2013-trials
 title: Grand Prix Oakland 2013 Trials
 published: '2013-01-17'
 column_slug: feature

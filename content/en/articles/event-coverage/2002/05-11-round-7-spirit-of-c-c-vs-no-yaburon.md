@@ -2,7 +2,6 @@
 id: 8va5w3t8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-7-spirit-of-c-c-vs-no-yaburon
 title: 'Round 7: Spirit of C.C. vs. No Yaburon'
 published: '2002-05-11'
 column_slug: event-coverage

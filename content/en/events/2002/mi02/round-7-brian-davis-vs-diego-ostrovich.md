@@ -2,7 +2,6 @@
 id: g05h02f2
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-7-brian-davis-vs-diego-ostrovich
 title: 'Round 7: Brian Davis vs. Diego Ostrovich'
 published: null
 column_slug: null

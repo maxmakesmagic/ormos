@@ -2,7 +2,6 @@
 id: 7amk1gsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-pro-tour-qualifier-magic-2011-limited-saturday
 title: 'Pro Tour Qualifier, Magic 2011 Limited: Saturday'
 published: '2010-09-04'
 column_slug: event-coverage

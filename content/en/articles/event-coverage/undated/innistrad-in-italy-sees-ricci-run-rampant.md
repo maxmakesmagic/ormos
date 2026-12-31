@@ -2,7 +2,6 @@
 id: de23ahn0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/innistrad-in-italy-sees-ricci-run-rampant
 title: Innistrad in Italy Sees Ricci Run Rampant
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1r2fjm3x
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-5-courtneys-boys-vs-stalking-tiger-hidden-gibbon
 title: 'Round 5: Courtney''s Boys vs. Stalking Tiger, Hidden Gibbon'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 069w3ek7
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/round-14-results
 title: Round 14 Results
 published: '2018-03-08'
 column_slug: null

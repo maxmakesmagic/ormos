@@ -2,7 +2,6 @@
 id: 2sh28v0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-2-magic-mushrooms-vs-plan-9-from-outland
 title: 'Draft 2: Magic Mushrooms vs. Plan 9 from Outland'
 published: '2002-09-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: txzh6kgb
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-7-pairings
 title: GREEN ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

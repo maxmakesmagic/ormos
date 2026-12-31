@@ -2,7 +2,6 @@
 id: ew06w8gy
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-11-26'
 column_slug: null

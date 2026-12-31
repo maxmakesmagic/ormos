@@ -2,7 +2,6 @@
 id: 62wmtg1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-13-pairings
 title: Round 13 Pairings
 published: '2006-10-07'
 column_slug: event-coverage

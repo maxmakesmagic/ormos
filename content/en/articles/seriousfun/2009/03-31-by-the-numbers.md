@@ -2,7 +2,6 @@
 id: 8xbgx5nh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/03-31-by-the-numbers
 title: By the Numbers
 published: '2009-03-31'
 column_slug: seriousfun

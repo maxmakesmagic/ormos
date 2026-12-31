@@ -2,7 +2,6 @@
 id: 0gxakbje
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-day-1-green-playerlist
 title: Grand Prix-Florence Day 1 Green Playerlist
 published: '2010-11-27'
 column_slug: null

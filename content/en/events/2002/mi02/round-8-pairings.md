@@ -2,7 +2,6 @@
 id: gkg99m13
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

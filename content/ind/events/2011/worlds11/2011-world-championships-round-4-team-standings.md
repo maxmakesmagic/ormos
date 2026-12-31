@@ -2,7 +2,6 @@
 id: dhb1p7mn
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-4-team-standings
 title: 2011 World Championships Round 4 Team Standings
 published: '2011-11-17'
 column_slug: null

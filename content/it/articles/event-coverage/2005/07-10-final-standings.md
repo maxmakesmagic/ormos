@@ -2,7 +2,6 @@
 id: gexenxp2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-10-final-standings
 title: Final Standings
 published: '2005-07-10'
 column_slug: event-coverage

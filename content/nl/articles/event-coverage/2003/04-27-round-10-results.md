@@ -2,7 +2,6 @@
 id: 9hvjhqp8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-10-results
 title: Round 10 Results
 published: '2003-04-27'
 column_slug: event-coverage

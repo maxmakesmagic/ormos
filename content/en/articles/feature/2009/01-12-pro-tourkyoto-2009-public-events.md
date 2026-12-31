@@ -2,7 +2,6 @@
 id: 44pq97e2
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-12-pro-tourkyoto-2009-public-events
 title: Pro Tour–Kyoto 2009 Public Events
 published: '2009-01-12'
 column_slug: feature

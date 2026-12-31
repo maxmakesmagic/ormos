@@ -2,7 +2,6 @@
 id: 6qvfrb16
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-08-pauper-aggro
 title: Pauper Aggro
 published: '2010-04-08'
 column_slug: daily-deck

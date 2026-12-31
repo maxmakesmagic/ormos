@@ -2,7 +2,6 @@
 id: g82syage
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/2002-pro-tour-boston-last-chance-qualifier
 title: 2002 Pro Tour Boston Last Chance Qualifier
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6c4qdd1b
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-29-mana-maze-the-puzzling
 title: 'Mana Maze: The Puzzling'
 published: '2012-08-29'
 column_slug: feature

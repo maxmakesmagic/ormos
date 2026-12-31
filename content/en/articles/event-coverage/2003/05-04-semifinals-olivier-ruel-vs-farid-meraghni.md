@@ -2,7 +2,6 @@
 id: 9krv8za4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-semifinals-olivier-ruel-vs-farid-meraghni
 title: 'Semifinals: Olivier Ruel vs. Farid Meraghni'
 published: '2003-05-04'
 column_slug: event-coverage

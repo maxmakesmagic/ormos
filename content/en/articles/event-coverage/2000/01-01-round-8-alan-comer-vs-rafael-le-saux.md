@@ -2,7 +2,6 @@
 id: athkbs45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-alan-comer-vs-rafael-le-saux
 title: 'Round 8: Alan Comer vs. Rafael Le Saux'
 published: '2000-01-01'
 column_slug: event-coverage

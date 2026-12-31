@@ -2,7 +2,6 @@
 id: b404h8y9
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1yb4ejz0
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/12-15-the-horror-the-horror-put-three-horrors-on-the-stack
 title: The Horror, The Horror... Put Three Horrors on the Stack
 published: '2005-12-15'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 2q6h011j
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-6-standings
 title: Grand Prix Oakland Round 6 Standings
 published: '2013-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rk3ntpj
 kind: event
 lang: en
-path: /en/events/2012/gpind12/grand-prix-indianapolis-round-15-pairings
 title: Grand Prix Indianapolis Round 15 Pairings
 published: '2012-03-11'
 column_slug: null

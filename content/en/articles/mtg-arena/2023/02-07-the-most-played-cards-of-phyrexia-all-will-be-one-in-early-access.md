@@ -2,7 +2,6 @@
 id: yd223tds
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-07-the-most-played-cards-of-phyrexia-all-will-be-one-in-early-access
 title: 'The Most-Played Cards of Phyrexia: All Will Be One in Early Access'
 published: '2023-02-07'
 column_slug: mtg-arena

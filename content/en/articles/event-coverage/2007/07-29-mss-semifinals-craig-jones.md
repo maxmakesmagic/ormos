@@ -2,7 +2,6 @@
 id: cs9484jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-mss-semifinals-craig-jones
 title: 'MSS Semifinals: "CRAIG JONES!"'
 published: '2007-07-29'
 column_slug: event-coverage

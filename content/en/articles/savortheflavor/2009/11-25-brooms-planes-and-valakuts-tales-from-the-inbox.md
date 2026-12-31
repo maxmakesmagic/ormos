@@ -2,7 +2,6 @@
 id: d0qdjf4d
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/11-25-brooms-planes-and-valakuts-tales-from-the-inbox
 title: 'Brooms, Planes, and Valakuts: Tales from the Inbox'
 published: '2009-11-25'
 column_slug: savortheflavor

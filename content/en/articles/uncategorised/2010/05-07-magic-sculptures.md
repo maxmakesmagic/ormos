@@ -2,7 +2,6 @@
 id: 89rkyfa5
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/05-07-magic-sculptures
 title: Magic Sculptures
 published: '2010-05-07'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: snexbvqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-standings-by-player-6
 title: Round 7 Standings (by Player)
 published: null
 column_slug: event-coverage

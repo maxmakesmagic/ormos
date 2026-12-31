@@ -2,7 +2,6 @@
 id: 9v3gw9w5
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/semifinals-jan-doise-bel-vs-andre-mueller-ger
 title: 'Semifinals: Jan Doise (Bel) vs. Andre Mueller (GER)'
 published: null
 column_slug: null

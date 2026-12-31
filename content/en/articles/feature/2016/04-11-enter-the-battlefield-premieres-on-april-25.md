@@ -2,7 +2,6 @@
 id: d0mxgzfr
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-11-enter-the-battlefield-premieres-on-april-25
 title: Enter the Battlefield Premieres on April 25!
 published: '2016-04-11'
 column_slug: feature

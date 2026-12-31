@@ -2,7 +2,6 @@
 id: 3k3kax49
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-live-series-gen-con-2009
 title: Magic Online Live Series - Gen Con 2009
 published: null
 column_slug: event-coverage

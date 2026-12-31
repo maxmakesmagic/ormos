@@ -2,7 +2,6 @@
 id: mm4z7xtt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/04-04-tezzeret-forgemaster
 title: Tezzeret Forgemaster
 published: '2011-04-04'
 column_slug: daily-deck

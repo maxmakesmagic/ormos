@@ -2,7 +2,6 @@
 id: b6jr3bqa
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-09-02'
 column_slug: video

@@ -2,7 +2,6 @@
 id: kx2b7xs4
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/final-draft-antonio-de-rosa
 title: 'Final Draft: Antonio De Rosa'
 published: null
 column_slug: null

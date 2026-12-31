@@ -2,7 +2,6 @@
 id: vy1av3kv
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-5-blue-results
 title: Grand Prix Lisbon Round 5 Blue Results
 published: '2012-12-01'
 column_slug: null

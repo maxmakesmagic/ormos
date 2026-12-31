@@ -2,7 +2,6 @@
 id: d0qzq2r3
 kind: event
 lang: de
-path: /de/events/2009/gppar09/grand-prix-paris-2009-round-10-pairings-green
 title: 'Grand Prix Paris 2009: Round 10 Pairings Green'
 published: '2009-11-07'
 column_slug: null

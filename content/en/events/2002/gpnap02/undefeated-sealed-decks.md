@@ -2,7 +2,6 @@
 id: 8gp1byan
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/undefeated-sealed-decks
 title: Undefeated Sealed Decks
 published: null
 column_slug: null

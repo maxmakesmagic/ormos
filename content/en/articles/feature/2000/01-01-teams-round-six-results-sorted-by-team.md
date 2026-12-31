@@ -2,7 +2,6 @@
 id: r3191aaq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-six-results-sorted-by-team
 title: 'Teams: Round Six Results Sorted By Team'
 published: '2000-01-01'
 column_slug: feature

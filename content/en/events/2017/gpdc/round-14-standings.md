@@ -2,7 +2,6 @@
 id: dy0jwytb
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-09-03'
 column_slug: null

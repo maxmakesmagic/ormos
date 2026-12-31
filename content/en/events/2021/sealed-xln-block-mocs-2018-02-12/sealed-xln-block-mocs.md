@@ -2,7 +2,6 @@
 id: 4vp9gynv
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-mocs-2018-02-12/sealed-xln-block-mocs
 title: Sealed XLN Block MOCS
 published: '2018-02-12'
 column_slug: null

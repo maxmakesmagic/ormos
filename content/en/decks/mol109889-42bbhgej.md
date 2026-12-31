@@ -2,7 +2,6 @@
 id: 42bbhgej
 kind: deck
 lang: en
-path: /en/decks/mol109889-42bbhgej
 title: Magic Online Premier Event Top 8 Decklists (mol109889)
 published: null
 event_code: null

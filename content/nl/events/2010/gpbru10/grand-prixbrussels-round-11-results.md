@@ -2,7 +2,6 @@
 id: 0csextb4
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-11-results
 title: 'Grand Prix–Brussels: Round 11 Results'
 published: '2010-03-28'
 column_slug: null

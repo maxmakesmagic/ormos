@@ -2,7 +2,6 @@
 id: 5yts263x
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-8-pairings-jeskai
 title: ROUND 8 PAIRINGS - JESKAI
 published: '2014-11-16'
 column_slug: null

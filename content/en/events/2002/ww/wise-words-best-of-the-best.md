@@ -2,7 +2,6 @@
 id: f7wgxdt1
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-best-of-the-best
 title: Wise Words - Best of the Best
 published: null
 column_slug: null

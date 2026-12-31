@@ -2,7 +2,6 @@
 id: nc9f2m79
 kind: event
 lang: en
-path: /en/events/2015/gphk15/round-4-featured-match-yuuta-takahashi-blue-black-splash-white-vs-makihito
 title: 'Round 4 Featured Match: Yuuta Takahashi (Blue Black splash White) vs. Makihito
   Mihara (White Green)'
 published: '2015-08-08'

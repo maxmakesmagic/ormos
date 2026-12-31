@@ -2,7 +2,6 @@
 id: 3zwnh98q
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-12-in-the-void
 title: In the Void
 published: '2012-06-12'
 column_slug: arcana

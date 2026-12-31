@@ -2,7 +2,6 @@
 id: d7ew0t6f
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/01-18-rt3000-the-future-of-magic-art
 title: RT3000, The Future of Magic Art
 published: '2006-01-18'
 column_slug: savortheflavor

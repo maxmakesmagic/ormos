@@ -2,7 +2,6 @@
 id: c659d85z
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-05-02'
 column_slug: null

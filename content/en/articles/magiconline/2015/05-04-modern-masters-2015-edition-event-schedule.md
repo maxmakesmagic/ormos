@@ -2,7 +2,6 @@
 id: 6b0hhda7
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-04-modern-masters-2015-edition-event-schedule
 title: Modern Masters 2015 Edition Event Schedule
 published: '2015-05-04'
 column_slug: magiconline

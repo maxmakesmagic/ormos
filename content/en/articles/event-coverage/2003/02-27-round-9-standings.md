@@ -2,7 +2,6 @@
 id: 4fvaz9jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-27-round-9-standings
 title: Round 9 Standings
 published: '2003-02-27'
 column_slug: event-coverage

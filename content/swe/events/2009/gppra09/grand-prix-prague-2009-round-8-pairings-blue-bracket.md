@@ -2,7 +2,6 @@
 id: g5jc7np7
 kind: event
 lang: swe
-path: /swe/events/2009/gppra09/grand-prix-prague-2009-round-8-pairings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 8 Pairings, Blue Bracket'
 published: '2009-09-05'
 column_slug: null

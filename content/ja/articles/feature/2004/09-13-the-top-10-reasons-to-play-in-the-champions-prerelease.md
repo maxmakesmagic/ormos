@@ -2,7 +2,6 @@
 id: 0m1v7xmv
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/09-13-the-top-10-reasons-to-play-in-the-champions-prerelease
 title: 神河物語のプレリリースに参加すべき10の理由
 published: '2004-09-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6fgstk52
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/10-29-odds-ends-guilds-of-ravnica
 title: 'Odds & Ends: Guilds of Ravnica'
 published: '2018-10-29'
 column_slug: makingmagic

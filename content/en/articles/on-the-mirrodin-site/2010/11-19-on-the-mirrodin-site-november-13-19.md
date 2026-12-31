@@ -2,7 +2,6 @@
 id: 2xb41d3d
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/11-19-on-the-mirrodin-site-november-13-19
 title: 'On the Mirrodin Site: November 13-19'
 published: '2010-11-19'
 column_slug: on-the-mirrodin-site

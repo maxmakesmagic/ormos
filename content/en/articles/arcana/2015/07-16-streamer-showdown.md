@@ -2,7 +2,6 @@
 id: 8qja6c5w
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-16-streamer-showdown
 title: Streamer Showdown
 published: '2015-07-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qze0fdy0
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-8-standings
 title: Grand Prix Kobe Round 8 Standings
 published: '2012-02-18'
 column_slug: null

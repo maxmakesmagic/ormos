@@ -2,7 +2,6 @@
 id: ta1w0qsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-results-8
 title: Round 2 Results
 published: null
 column_slug: event-coverage

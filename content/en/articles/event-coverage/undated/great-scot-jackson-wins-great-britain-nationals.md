@@ -2,7 +2,6 @@
 id: z1nb14tq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/great-scot-jackson-wins-great-britain-nationals
 title: Great Scot! Jackson wins Great Britain Nationals
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4ytv71tp
 kind: event
 lang: en
-path: /en/events/2017/gptor17/grand-prix-toronto-day-1-highlights
 title: Grand Prix Toronto Day 1 Highlights
 published: '2017-07-22'
 column_slug: null

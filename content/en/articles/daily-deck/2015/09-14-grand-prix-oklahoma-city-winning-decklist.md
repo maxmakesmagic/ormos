@@ -2,7 +2,6 @@
 id: 66hyjtnn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-14-grand-prix-oklahoma-city-winning-decklist
 title: Grand Prix Oklahoma City Winning Decklist
 published: '2015-09-14'
 column_slug: daily-deck

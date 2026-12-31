@@ -2,7 +2,6 @@
 id: fhm8j4df
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-1-pairings
 title: Round 1 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

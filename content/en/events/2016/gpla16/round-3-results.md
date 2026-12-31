@@ -2,7 +2,6 @@
 id: sr8t31mk
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bbe4he52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-matthew-zbrog-vs-ralph-trapas
 title: 'Round 8 Feature Match: Matthew Zbrog vs. Ralph Trapas'
 published: '2000-01-01'
 column_slug: event-coverage

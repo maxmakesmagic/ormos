@@ -2,7 +2,6 @@
 id: ndzfs6db
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-8-pairings
 title: Grand Prix Atlanta Round 8 Pairings
 published: '2012-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 95tsad6h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/floch-reins-supreme-in-lisbon
 title: Floch Reins Supreme in Lisbon
 published: null
 column_slug: event-coverage

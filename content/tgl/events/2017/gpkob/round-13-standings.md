@@ -2,7 +2,6 @@
 id: 0gnjxz1e
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-05-28'
 column_slug: null

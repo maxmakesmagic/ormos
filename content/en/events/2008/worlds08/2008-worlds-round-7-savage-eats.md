@@ -2,7 +2,6 @@
 id: kr0kdjhe
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-7-savage-eats
 title: '2008 Worlds Round 7: Savage Eats'
 published: null
 column_slug: null

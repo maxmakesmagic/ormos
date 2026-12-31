@@ -2,7 +2,6 @@
 id: b41n1sm8
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-08-27'
 column_slug: null

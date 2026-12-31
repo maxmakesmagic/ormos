@@ -2,7 +2,6 @@
 id: w2ezrbt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-8-results
 title: Round 8 Results
 published: '2005-03-12'
 column_slug: event-coverage

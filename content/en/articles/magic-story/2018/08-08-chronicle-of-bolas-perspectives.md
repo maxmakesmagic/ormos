@@ -2,7 +2,6 @@
 id: 651y1fxp
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/08-08-chronicle-of-bolas-perspectives
 title: 'Chronicle of Bolas: Perspectives'
 published: '2018-08-08'
 column_slug: magic-story

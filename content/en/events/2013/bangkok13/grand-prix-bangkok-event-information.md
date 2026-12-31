@@ -2,7 +2,6 @@
 id: 3p0sgzf9
 kind: event
 lang: en
-path: /en/events/2013/bangkok13/grand-prix-bangkok-event-information
 title: Grand Prix Bangkok Event Information
 published: null
 column_slug: null

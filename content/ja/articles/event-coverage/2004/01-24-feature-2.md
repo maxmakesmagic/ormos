@@ -2,7 +2,6 @@
 id: tmz5z6aw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/01-24-feature-2
 title: 'Feature:'
 published: '2004-01-24'
 column_slug: event-coverage

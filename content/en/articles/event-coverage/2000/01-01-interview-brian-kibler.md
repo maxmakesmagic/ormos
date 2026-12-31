@@ -2,7 +2,6 @@
 id: 4htt9n00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-brian-kibler
 title: 'Interview: Brian Kibler'
 published: '2000-01-01'
 column_slug: event-coverage

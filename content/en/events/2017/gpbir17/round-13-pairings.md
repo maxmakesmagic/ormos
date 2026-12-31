@@ -2,7 +2,6 @@
 id: w8m0bmyy
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2kpm9kd1
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-28-ravnica-style-guide-saprolings
 title: 'Ravnica Style Guide: Saprolings'
 published: '2005-09-28'
 column_slug: arcana

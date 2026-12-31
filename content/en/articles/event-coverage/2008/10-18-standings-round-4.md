@@ -2,7 +2,6 @@
 id: 1t1xc84t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-4
 title: Standings Round 4
 published: '2008-10-18'
 column_slug: event-coverage

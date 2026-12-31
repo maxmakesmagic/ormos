@@ -2,7 +2,6 @@
 id: 9echns6c
 kind: event
 lang: en
-path: /en/events/2020/gpokc/top-stories-of-grand-prix-oklahoma-city
 title: Top Stories of Grand Prix Oklahoma City
 published: '2017-12-10'
 column_slug: null

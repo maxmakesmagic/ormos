@@ -2,7 +2,6 @@
 id: ar7ce5jv
 kind: event
 lang: nob
-path: /nob/events/2017/gpams17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-04'
 column_slug: null

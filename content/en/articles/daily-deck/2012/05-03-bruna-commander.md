@@ -2,7 +2,6 @@
 id: xr858jf9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-03-bruna-commander
 title: Bruna Commander
 published: '2012-05-03'
 column_slug: daily-deck

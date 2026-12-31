@@ -2,7 +2,6 @@
 id: jmspa5dj
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-online-events-announcement
 title: Magic Online Events Announcement
 published: '2013-12-08'
 column_slug: feature

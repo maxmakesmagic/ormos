@@ -2,7 +2,6 @@
 id: ftzfsa1a
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-26-playing-one-drops-in-limited
 title: Playing One-Drops in Limited
 published: '2018-10-26'
 column_slug: feature

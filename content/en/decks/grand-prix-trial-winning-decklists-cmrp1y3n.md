@@ -2,7 +2,6 @@
 id: cmrp1y3n
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-cmrp1y3n
 title: Grand Prix Trial Winning Decklists
 published: 2015-08-08
 event_code: null

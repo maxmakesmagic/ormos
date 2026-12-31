@@ -2,7 +2,6 @@
 id: 0gvyw2rt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2001-grand-prix-columbus
 title: 2001 Grand Prix Columbus
 published: '2000-01-01'
 column_slug: feature

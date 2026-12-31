@@ -2,7 +2,6 @@
 id: nj8xj56b
 kind: event
 lang: en
-path: /en/events/2017/ptakh/quarterfinals-chris-fennell-vs-22-yuuya-watanabe
 title: 'Quarterfinals: Chris Fennell vs. (22) Yuuya Watanabe'
 published: '2017-05-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z58b4dpz
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

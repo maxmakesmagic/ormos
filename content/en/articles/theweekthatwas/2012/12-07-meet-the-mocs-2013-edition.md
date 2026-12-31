@@ -2,7 +2,6 @@
 id: 8nfy6xh1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/12-07-meet-the-mocs-2013-edition
 title: 'Meet the MOCS: 2013 Edition'
 published: '2012-12-07'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: xtk13dd8
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kmygq05g
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

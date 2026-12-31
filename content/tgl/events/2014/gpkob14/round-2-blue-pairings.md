@@ -2,7 +2,6 @@
 id: 0t6xfxet
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-2-blue-pairings
 title: ROUND 2 BLUE PAIRINGS
 published: '2014-08-23'
 column_slug: null

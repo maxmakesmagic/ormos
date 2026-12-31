@@ -2,7 +2,6 @@
 id: 5nbpv58a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-feature-match-justin-west-vs-lenny-collins
 title: Round 7 Feature Match - Justin West vs. Lenny Collins
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jfxm1325
 kind: event
 lang: dan
-path: /dan/events/2012/gpcol12/grand-prix-columbus-round-9-results
 title: Grand Prix Columbus Round 9 Results
 published: '2012-07-21'
 column_slug: null

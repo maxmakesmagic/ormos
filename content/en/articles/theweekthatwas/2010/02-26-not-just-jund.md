@@ -2,7 +2,6 @@
 id: 94g63y07
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/02-26-not-just-jund
 title: Not Just Jund
 published: '2010-02-26'
 column_slug: theweekthatwas

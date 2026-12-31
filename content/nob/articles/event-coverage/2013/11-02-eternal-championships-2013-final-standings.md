@@ -2,7 +2,6 @@
 id: cwrtc9bx
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-final-standings
 title: Eternal Championships 2013 Final Standings
 published: '2013-11-02'
 column_slug: event-coverage

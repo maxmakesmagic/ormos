@@ -2,7 +2,6 @@
 id: ts367wnx
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-saturday-3-30-p-m-legacy-guidebook
 title: Saturday, 3:30 p.m. – Legacy Guidebook
 published: '2013-11-03'
 column_slug: feature

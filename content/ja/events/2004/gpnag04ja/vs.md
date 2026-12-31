@@ -2,7 +2,6 @@
 id: 0pxa72y0
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/vs
 title: '準決勝: 射場本 正巳 vs. 橋本 恵介'
 published: null
 column_slug: null

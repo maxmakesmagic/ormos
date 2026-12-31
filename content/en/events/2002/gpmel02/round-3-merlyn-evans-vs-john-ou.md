@@ -2,7 +2,6 @@
 id: h29rtg3b
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-3-merlyn-evans-vs-john-ou
 title: 'Round 3: Merlyn Evans vs. John Ou'
 published: null
 column_slug: null

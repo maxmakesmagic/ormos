@@ -2,7 +2,6 @@
 id: ne25hb9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-video-deck-tech-caw-go-with-brad-nelson
 title: 'Video Deck Tech: Caw-Go with Brad Nelson'
 published: '2011-02-10'
 column_slug: event-coverage

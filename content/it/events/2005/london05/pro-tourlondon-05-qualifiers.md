@@ -2,7 +2,6 @@
 id: 08pjhw96
 kind: event
 lang: it
-path: /it/events/2005/london05/pro-tourlondon-05-qualifiers
 title: Pro Tour–London 05 Qualifiers
 published: null
 column_slug: null

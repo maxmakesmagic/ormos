@@ -2,7 +2,6 @@
 id: 11y707ky
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-2-standings
 title: Grand Prix Shanghai Round 2 Standings
 published: '2012-07-28'
 column_slug: null

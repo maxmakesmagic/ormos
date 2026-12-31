@@ -2,7 +2,6 @@
 id: qn3ha6mw
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/top-stories-from-grand-prix-montreal
 title: Top Stories from Grand Prix Montreal
 published: '2018-10-08'
 column_slug: null

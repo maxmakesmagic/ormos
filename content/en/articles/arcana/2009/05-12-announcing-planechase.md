@@ -2,7 +2,6 @@
 id: 5h2wfzmp
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-12-announcing-planechase
 title: Announcing Planechase
 published: '2009-05-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 37nf344q
 kind: event
 lang: es
-path: /es/events/2008/pthol08/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

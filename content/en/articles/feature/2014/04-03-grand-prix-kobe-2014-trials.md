@@ -2,7 +2,6 @@
 id: ynphjnk8
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-03-grand-prix-kobe-2014-trials
 title: Grand Prix Kobe 2014 Trials
 published: '2014-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3hcktdg1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/10-04-exploring-ravnica
 title: Exploring Ravnica
 published: '2005-10-04'
 column_slug: limitedinformation

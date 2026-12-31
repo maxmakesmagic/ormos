@@ -2,7 +2,6 @@
 id: k82zxkkj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/07-12-ravnica-guild-bake-off
 title: Ravnica Guild Bake-Off
 published: '2006-07-12'
 column_slug: savortheflavor

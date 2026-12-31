@@ -2,7 +2,6 @@
 id: 56w5xe58
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-magic-world-championships-feature-feature-matches-minus-the-feature
 title: '2008 Magic World Championships Feature: Feature Matches, Minus the Feature'
 published: null
 column_slug: null

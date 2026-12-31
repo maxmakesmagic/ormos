@@ -2,7 +2,6 @@
 id: sy4gc9mv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-round-13-results
 title: Round 13 Results
 published: '2007-11-18'
 column_slug: event-coverage

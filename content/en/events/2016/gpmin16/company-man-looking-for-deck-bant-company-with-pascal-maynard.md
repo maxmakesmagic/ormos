@@ -2,7 +2,6 @@
 id: 31bnhskd
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/company-man-looking-for-deck-bant-company-with-pascal-maynard
 title: Company Man Looking For Deck (Bant Company with Pascal Maynard)
 published: '2016-05-28'
 column_slug: null

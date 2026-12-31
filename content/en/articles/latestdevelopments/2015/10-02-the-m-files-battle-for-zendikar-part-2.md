@@ -2,7 +2,6 @@
 id: 77mjbdj7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/10-02-the-m-files-battle-for-zendikar-part-2
 title: 'The M Files: Battle for Zendikar, Part 2'
 published: '2015-10-02'
 column_slug: latestdevelopments

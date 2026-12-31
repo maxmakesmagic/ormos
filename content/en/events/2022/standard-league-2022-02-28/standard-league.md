@@ -2,7 +2,6 @@
 id: bzfce105
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-02-28/standard-league
 title: Standard League
 published: '2022-02-28'
 column_slug: null

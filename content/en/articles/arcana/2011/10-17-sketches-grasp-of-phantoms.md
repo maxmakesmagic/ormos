@@ -2,7 +2,6 @@
 id: cnje61pt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-17-sketches-grasp-of-phantoms
 title: 'Sketches: Grasp of Phantoms'
 published: '2011-10-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: j225fc55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-10-pairings
 title: Grand Prix Orlando Round 10 Pairings
 published: '2012-01-14'
 column_slug: event-coverage

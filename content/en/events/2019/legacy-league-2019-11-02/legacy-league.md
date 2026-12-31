@@ -2,7 +2,6 @@
 id: 49rkveab
 kind: event
 lang: en
-path: /en/events/2019/legacy-league-2019-11-02/legacy-league
 title: Legacy League
 published: '2019-11-02'
 column_slug: null

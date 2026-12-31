@@ -2,7 +2,6 @@
 id: 8dzf5b7t
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-29-the-all-foil-booster
 title: The All-Foil Booster
 published: '2009-09-29'
 column_slug: arcana

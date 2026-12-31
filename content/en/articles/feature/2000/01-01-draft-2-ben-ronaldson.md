@@ -2,7 +2,6 @@
 id: szdn7xca
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-2-ben-ronaldson
 title: 'Draft 2: Ben Ronaldson'
 published: '2000-01-01'
 column_slug: feature

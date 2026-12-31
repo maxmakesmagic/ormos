@@ -2,7 +2,6 @@
 id: g00z5q60
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-a-quick-chat-with-zheng-jingwei
 title: A QUICK CHAT WITH ZHENG JINGWEI
 published: '2014-03-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d67zn1er
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-standings-by-team
 title: Round 6 Standings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

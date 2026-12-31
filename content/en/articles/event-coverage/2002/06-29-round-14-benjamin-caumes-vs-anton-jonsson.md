@@ -2,7 +2,6 @@
 id: bn630xn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-14-benjamin-caumes-vs-anton-jonsson
 title: 'Round 14: Benjamin Caumes vs. Anton Jonsson'
 published: '2002-06-29'
 column_slug: event-coverage

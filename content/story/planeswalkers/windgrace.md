@@ -2,7 +2,6 @@
 id: 53bc481a
 kind: story
 lang: en
-path: /story/planeswalkers/windgrace
 title: Windgrace
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: j6pk43kc
 kind: event
 lang: en
-path: /en/events/2006/gphass06/day-1-country-breakdown-green-bracket
 title: Day 1 Country Breakdown (Green Bracket)
 published: null
 column_slug: null

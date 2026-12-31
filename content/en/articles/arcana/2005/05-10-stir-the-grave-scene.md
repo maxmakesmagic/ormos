@@ -2,7 +2,6 @@
 id: 6wm0rdw8
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-10-stir-the-grave-scene
 title: Stir the Grave scene
 published: '2005-05-10'
 column_slug: arcana

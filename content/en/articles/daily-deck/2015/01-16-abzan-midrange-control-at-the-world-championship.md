@@ -2,7 +2,6 @@
 id: 8dk0dh23
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-16-abzan-midrange-control-at-the-world-championship
 title: Abzan Midrange/Control at the World Championship
 published: '2015-01-16'
 column_slug: daily-deck

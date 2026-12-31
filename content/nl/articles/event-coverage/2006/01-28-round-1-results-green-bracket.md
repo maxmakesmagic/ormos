@@ -2,7 +2,6 @@
 id: dvrpy96z
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-1-results-green-bracket
 title: 'Round 1: Results (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

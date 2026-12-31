@@ -2,7 +2,6 @@
 id: 6t2h3q3k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-03-comet-storm
 title: Comet Storm
 published: '2010-06-03'
 column_slug: daily-deck

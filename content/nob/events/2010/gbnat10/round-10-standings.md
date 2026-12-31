@@ -2,7 +2,6 @@
 id: bfxgf5hd
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-10-standings
 title: Round 10 Standings
 published: '2010-08-21'
 column_slug: null

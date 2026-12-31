@@ -2,7 +2,6 @@
 id: 7qxc6rpv
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-1-results-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 1 Results (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

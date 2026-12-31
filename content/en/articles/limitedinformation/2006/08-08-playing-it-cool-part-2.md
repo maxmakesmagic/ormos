@@ -2,7 +2,6 @@
 id: 8yntykrt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/08-08-playing-it-cool-part-2
 title: 'Playing It Cool: Part 2'
 published: '2006-08-08'
 column_slug: limitedinformation

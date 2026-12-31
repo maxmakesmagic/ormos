@@ -2,7 +2,6 @@
 id: 2y9hjfqn
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-08-14'
 column_slug: null

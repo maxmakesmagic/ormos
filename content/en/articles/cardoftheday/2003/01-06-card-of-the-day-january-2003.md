@@ -2,7 +2,6 @@
 id: rtnbjh6y
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/01-06-card-of-the-day-january-2003
 title: Card of the Day - January, 2003
 published: '2003-01-06'
 column_slug: cardoftheday

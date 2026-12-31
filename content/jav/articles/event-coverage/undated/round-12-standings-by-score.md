@@ -2,7 +2,6 @@
 id: ecnrfeyw
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-12-standings-by-score
 title: Round 12 Standings by Score
 published: null
 column_slug: event-coverage

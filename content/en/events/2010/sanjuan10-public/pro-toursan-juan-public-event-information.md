@@ -2,7 +2,6 @@
 id: 2d24fqq8
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-public/pro-toursan-juan-public-event-information
 title: Pro Tour–San Juan Public Event Information
 published: '2010-03-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zay58r56
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/07-22-round-1-pairings
 title: Round 1 Pairings
 published: '2005-07-22'
 column_slug: event-coverage

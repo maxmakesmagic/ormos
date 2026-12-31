@@ -2,7 +2,6 @@
 id: dxwz6t9b
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-10-23'
 column_slug: null

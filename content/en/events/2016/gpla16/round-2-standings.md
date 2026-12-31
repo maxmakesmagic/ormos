@@ -2,7 +2,6 @@
 id: q1mmwgdp
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-05-22'
 column_slug: null

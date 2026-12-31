@@ -2,7 +2,6 @@
 id: hxck7wzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-phoenix-coverage
 title: 2000 Grand Prix Phoenix Coverage
 published: null
 column_slug: event-coverage

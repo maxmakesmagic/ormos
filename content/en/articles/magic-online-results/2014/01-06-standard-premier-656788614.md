@@ -2,7 +2,6 @@
 id: xtk8w25b
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/01-06-standard-premier-656788614
 title: 'Standard Premier #656788614'
 published: '2014-01-06'
 column_slug: magic-online-results

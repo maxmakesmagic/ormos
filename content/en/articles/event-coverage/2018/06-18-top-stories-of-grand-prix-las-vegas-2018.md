@@ -2,7 +2,6 @@
 id: 27h5y77y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-18-top-stories-of-grand-prix-las-vegas-2018
 title: Top Stories of Grand Prix Las Vegas 2018
 published: '2018-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: egah4v7f
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-26-how-loaming-shaman-got-his-back-legs
 title: How Loaming Shaman Got his Back Legs
 published: '2006-04-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: x0cxw7r0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-5-pairings
 title: Round 5 Pairings
 published: '2005-09-02'
 column_slug: event-coverage

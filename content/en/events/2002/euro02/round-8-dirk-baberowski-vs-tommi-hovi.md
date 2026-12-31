@@ -2,7 +2,6 @@
 id: 0gmpcgas
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-8-dirk-baberowski-vs-tommi-hovi
 title: 'Round 8: Dirk Baberowski vs. Tommi Hovi'
 published: null
 column_slug: null

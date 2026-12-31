@@ -2,7 +2,6 @@
 id: 2da5r0g4
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-09-working-towards-level-2
 title: Working Towards Level 2
 published: '2008-09-09'
 column_slug: feature

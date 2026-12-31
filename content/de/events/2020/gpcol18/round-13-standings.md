@@ -2,7 +2,6 @@
 id: 7yp3chp4
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-13-standings
 title: Round 13 Standings
 published: '2018-04-24'
 column_slug: null

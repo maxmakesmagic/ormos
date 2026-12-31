@@ -2,7 +2,6 @@
 id: hhmg2tzt
 kind: article
 lang: fr
-path: /fr/articles/uncategorised/2003/10-28-regles-pour-les-equipements
 title: Règles pour les équipements
 published: '2003-10-28'
 column_slug: uncategorised

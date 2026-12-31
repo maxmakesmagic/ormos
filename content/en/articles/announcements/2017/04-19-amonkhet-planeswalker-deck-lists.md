@@ -2,7 +2,6 @@
 id: q3s16hpy
 kind: article
 lang: en
-path: /en/articles/announcements/2017/04-19-amonkhet-planeswalker-deck-lists
 title: Amonkhet Planeswalker Deck Lists
 published: '2017-04-19'
 column_slug: announcements

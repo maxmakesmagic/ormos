@@ -2,7 +2,6 @@
 id: r5t5kx1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-feature-team-mtg-mint-card-the-journey-of-a-lifetime
 title: 'Feature: Team MTG Mint Card – The Journey of a Lifetime'
 published: '2014-05-18'
 column_slug: event-coverage

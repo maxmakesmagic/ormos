@@ -2,7 +2,6 @@
 id: v5x7zdzf
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-06-07'
 column_slug: null

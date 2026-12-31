@@ -2,7 +2,6 @@
 id: 2t9qn1sr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-feature-match-just-for-men-vs-look-out-bello
 title: Round 6 Feature Match - Just For Men vs. Look Out Bello
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rpwahwjv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/06-11-magic-community-labs-update
 title: Magic Community Labs Update
 published: '2010-06-11'
 column_slug: uncategorised

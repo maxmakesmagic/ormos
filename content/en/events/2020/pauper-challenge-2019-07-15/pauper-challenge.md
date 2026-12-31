@@ -2,7 +2,6 @@
 id: dgqys3ep
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-07-15/pauper-challenge
 title: Pauper Challenge
 published: '2019-07-15'
 column_slug: null

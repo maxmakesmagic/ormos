@@ -2,7 +2,6 @@
 id: p4m1fsv2
 kind: event
 lang: en
-path: /en/events/2004/regionals2004/2004-regionals-decklists-3
 title: 2004 Regionals Decklists
 published: '2004-05-03'
 column_slug: null

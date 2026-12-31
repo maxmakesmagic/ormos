@@ -2,7 +2,6 @@
 id: 8x52qkx5
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 74kkaqgz
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/highlights-from-day-one-at-grand-prix-warsaw-2018
 title: Highlights from Day One at Grand Prix Warsaw 2018
 published: '2018-11-24'
 column_slug: null

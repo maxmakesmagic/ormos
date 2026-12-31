@@ -2,7 +2,6 @@
 id: 303b54wj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/10-10-the-unfinity-gauntlet-part-2
 title: The Unfinity Gauntlet, Part 2
 published: '2022-10-10'
 column_slug: makingmagic

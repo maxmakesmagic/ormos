@@ -2,7 +2,6 @@
 id: s3zv7svt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2015-voting-results
 title: HALL OF FAME 2015 VOTING RESULTS
 published: null
 column_slug: event-coverage

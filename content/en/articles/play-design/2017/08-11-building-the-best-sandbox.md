@@ -2,7 +2,6 @@
 id: zv2qznf0
 kind: article
 lang: en
-path: /en/articles/play-design/2017/08-11-building-the-best-sandbox
 title: Building the Best Sandbox
 published: '2017-08-11'
 column_slug: play-design

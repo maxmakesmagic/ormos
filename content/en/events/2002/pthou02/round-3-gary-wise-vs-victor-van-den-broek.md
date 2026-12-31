@@ -2,7 +2,6 @@
 id: m0ma4yvt
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-gary-wise-vs-victor-van-den-broek
 title: 'Round 3: Gary Wise vs. Victor van den Broek'
 published: null
 column_slug: null

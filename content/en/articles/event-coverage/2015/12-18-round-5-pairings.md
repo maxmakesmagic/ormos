@@ -2,7 +2,6 @@
 id: ebcysr7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-pairings
 title: Round 5 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

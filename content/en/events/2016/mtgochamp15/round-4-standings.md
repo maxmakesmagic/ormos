@@ -2,7 +2,6 @@
 id: yb5bq02n
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-05-13'
 column_slug: null

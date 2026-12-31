@@ -2,7 +2,6 @@
 id: 1y57c149
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-5-results
 title: Grand Prix Bochum Blue Round 5 Results
 published: '2012-11-17'
 column_slug: null

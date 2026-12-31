@@ -2,7 +2,6 @@
 id: gdde6a6a
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-9-jens-thoren-vs-tuomo-nieminen
 title: 'Feature Match Round 9: Jens Thoren vs. Tuomo Nieminen'
 published: null
 column_slug: null

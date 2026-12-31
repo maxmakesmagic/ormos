@@ -2,7 +2,6 @@
 id: mp9xnr01
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/closing-the-day-the-undefeated-players
 title: 'Closing the Day: The Undefeated Players'
 published: '2016-10-22'
 column_slug: null

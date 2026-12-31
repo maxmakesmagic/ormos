@@ -2,7 +2,6 @@
 id: pgqa9vge
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-22-born-of-the-gods-release-notes
 title: Born of the Gods Release Notes
 published: '2014-01-22'
 column_slug: feature

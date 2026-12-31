@@ -2,7 +2,6 @@
 id: 72tk0txk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-noah-boeken-vs-alex-shvartsman
 title: 'Round 12: Noah Boeken vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

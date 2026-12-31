@@ -2,7 +2,6 @@
 id: z4wxmj7r
 kind: event
 lang: de
-path: /de/events/2007/gpphx06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

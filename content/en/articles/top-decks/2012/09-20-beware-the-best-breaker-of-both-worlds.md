@@ -2,7 +2,6 @@
 id: 8eqep0gc
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/09-20-beware-the-best-breaker-of-both-worlds
 title: Beware! The Best Breaker of Both Worlds!
 published: '2012-09-20'
 column_slug: top-decks

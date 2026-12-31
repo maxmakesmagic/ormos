@@ -2,7 +2,6 @@
 id: tdepr9c6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-06-round-14-standings
 title: Round 14 Standings
 published: '2006-05-06'
 column_slug: event-coverage

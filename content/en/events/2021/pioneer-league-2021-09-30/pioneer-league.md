@@ -2,7 +2,6 @@
 id: pyw7pebp
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-09-30/pioneer-league
 title: Pioneer League
 published: '2021-09-30'
 column_slug: null

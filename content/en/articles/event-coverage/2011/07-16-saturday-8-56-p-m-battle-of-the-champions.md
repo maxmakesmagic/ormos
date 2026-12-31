@@ -2,7 +2,6 @@
 id: ht47j575
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-saturday-8-56-p-m-battle-of-the-champions
 title: Saturday, 8:56 p.m. – Battle of the Champions
 published: '2011-07-16'
 column_slug: event-coverage

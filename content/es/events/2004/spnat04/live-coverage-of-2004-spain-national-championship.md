@@ -2,7 +2,6 @@
 id: 60rvprbk
 kind: event
 lang: es
-path: /es/events/2004/spnat04/live-coverage-of-2004-spain-national-championship
 title: Live Coverage of 2004 Spain National Championship
 published: null
 column_slug: null

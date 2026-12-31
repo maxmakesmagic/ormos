@@ -2,7 +2,6 @@
 id: e4f6k4sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-coverage-of-grand-prix-pittsburgh-day-2
 title: Coverage of Grand Prix Pittsburgh Day 2
 published: '2013-03-24'
 column_slug: event-coverage

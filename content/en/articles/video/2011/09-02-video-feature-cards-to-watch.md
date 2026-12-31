@@ -2,7 +2,6 @@
 id: prkskw72
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-09-02'
 column_slug: video

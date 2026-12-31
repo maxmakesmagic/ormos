@@ -2,7 +2,6 @@
 id: gnwmptee
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-20-death-and-nettlevine
 title: Death and Nettlevine
 published: '2007-12-20'
 column_slug: arcana

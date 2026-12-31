@@ -2,7 +2,6 @@
 id: w8crnwpk
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-23-eighth-edition-rollout-mirage-2
 title: Eighth Edition Rollout - Mirage
 published: '2003-06-23'
 column_slug: eighthedition

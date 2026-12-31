@@ -2,7 +2,6 @@
 id: ynf4kv99
 kind: article
 lang: en
-path: /en/articles/announcements/2021/04-19-50-000-is-up-for-grabs-playing-mtg-arena-against-mrbeast
 title: $50,000 Is Up for Grabs Playing MTG Arena Against MrBeast
 published: '2021-04-19'
 column_slug: announcements

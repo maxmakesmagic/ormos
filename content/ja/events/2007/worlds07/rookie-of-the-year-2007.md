@@ -2,7 +2,6 @@
 id: kfvc1rb3
 kind: event
 lang: ja
-path: /ja/events/2007/worlds07/rookie-of-the-year-2007
 title: Rookie of the Year 2007 ― 渡辺 雄也(神奈川)
 published: null
 column_slug: null

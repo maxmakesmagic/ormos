@@ -2,7 +2,6 @@
 id: 2bx1k87a
 kind: article
 lang: en
-path: /en/articles/play-design/2019/10-04-m-files-throne-of-eldraine-white-blue-black
 title: 'M-Files: Throne of Eldraine – White, Blue, Black'
 published: '2019-10-04'
 column_slug: play-design

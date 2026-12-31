@@ -2,7 +2,6 @@
 id: 7dgx32zx
 kind: event
 lang: en
-path: /en/events/2004/mi04/feature-pack-draft-wrap-up
 title: 'Feature: Pack Draft Wrap-Up'
 published: null
 column_slug: null

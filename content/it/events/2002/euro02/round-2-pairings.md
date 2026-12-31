@@ -2,7 +2,6 @@
 id: afp6exr5
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

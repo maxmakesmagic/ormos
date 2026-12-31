@@ -2,7 +2,6 @@
 id: 2b6ksy4z
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-6-standings-by-player
 title: Round 6 Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

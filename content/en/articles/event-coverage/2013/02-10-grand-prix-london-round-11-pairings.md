@@ -2,7 +2,6 @@
 id: p28zqtkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-10-grand-prix-london-round-11-pairings
 title: Grand Prix London Round 11 Pairings
 published: '2013-02-10'
 column_slug: event-coverage

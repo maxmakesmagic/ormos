@@ -2,7 +2,6 @@
 id: x548sv4j
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-the-art-of-the-side-draft
 title: The Art of the Side Draft
 published: '2015-12-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fde5btw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-5-nick-eisel-vs-chris-benafel
 title: 'Round 5: Nick Eisel vs. Chris Benafel'
 published: '2003-01-17'
 column_slug: event-coverage

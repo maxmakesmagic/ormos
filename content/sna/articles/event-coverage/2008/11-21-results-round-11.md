@@ -2,7 +2,6 @@
 id: q7e1e303
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-11
 title: Results Round 11
 published: '2008-11-21'
 column_slug: event-coverage

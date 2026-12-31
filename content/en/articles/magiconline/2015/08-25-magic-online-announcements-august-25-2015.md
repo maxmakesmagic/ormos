@@ -2,7 +2,6 @@
 id: 9vtz8t7c
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-25-magic-online-announcements-august-25-2015
 title: Magic Online Announcements August 25, 2015
 published: '2015-08-25'
 column_slug: magiconline

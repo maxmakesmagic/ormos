@@ -2,7 +2,6 @@
 id: mcz3y2tc
 kind: event
 lang: es
-path: /es/events/2008/gpman08/pairings-round-5
 title: Pairings Round 5
 published: '2008-08-29'
 column_slug: null

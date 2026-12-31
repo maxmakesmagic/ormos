@@ -2,7 +2,6 @@
 id: kddj4w0p
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-6-green-results
 title: ROUND 6 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

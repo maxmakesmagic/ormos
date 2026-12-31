@@ -2,7 +2,6 @@
 id: 3x18wbrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-4-a-new-look-for-new-jersey-craig-krempels-vs-alex-lieberman
 title: 'Round 4: A New Look for New Jersey: Craig Krempels vs. Alex Lieberman'
 published: '2005-08-12'
 column_slug: event-coverage

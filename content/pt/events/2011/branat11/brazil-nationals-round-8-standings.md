@@ -2,7 +2,6 @@
 id: t0r94rzb
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-8-standings
 title: Brazil Nationals Round 8 Standings
 published: '2011-09-18'
 column_slug: null

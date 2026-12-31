@@ -2,7 +2,6 @@
 id: ffapjm8b
 kind: event
 lang: en
-path: /en/events/2016/gppit16/top-5-moments-of-grand-prix-pittsburgh
 title: Top 5 Moments of Grand Prix Pittsburgh
 published: '2016-06-27'
 column_slug: null

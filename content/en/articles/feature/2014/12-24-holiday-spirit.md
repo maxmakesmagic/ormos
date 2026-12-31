@@ -2,7 +2,6 @@
 id: 2t3w4xs8
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-24-holiday-spirit
 title: Holiday Spirit
 published: '2014-12-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 932v4hdn
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-15-you-make-the-card-4-sketches
 title: 'You Make the Card 4: Sketches'
 published: '2013-07-15'
 column_slug: feature

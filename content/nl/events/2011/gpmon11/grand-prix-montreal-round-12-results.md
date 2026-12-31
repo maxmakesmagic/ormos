@@ -2,7 +2,6 @@
 id: jc2f66a8
 kind: event
 lang: nl
-path: /nl/events/2011/gpmon11/grand-prix-montreal-round-12-results
 title: Grand Prix Montreal Round 12 Results
 published: '2011-09-18'
 column_slug: null

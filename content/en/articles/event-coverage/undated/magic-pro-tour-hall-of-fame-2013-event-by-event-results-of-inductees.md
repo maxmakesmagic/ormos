@@ -2,7 +2,6 @@
 id: vbxfcqm4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2013-event-by-event-results-of-inductees
 title: MAGIC PRO TOUR HALL OF FAME 2013 EVENT-BY-EVENT RESULTS OF INDUCTEES
 published: null
 column_slug: event-coverage

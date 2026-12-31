@@ -2,7 +2,6 @@
 id: sq9g1hx4
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/11-18-magic-online-premier-event-top-8-decklists-3
 title: Magic Online Premier Event Top 8 Decklists
 published: '2008-11-18'
 column_slug: decks-of-the-week

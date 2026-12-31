@@ -2,7 +2,6 @@
 id: 0n9n7dvs
 kind: article
 lang: en
-path: /en/articles/decks/2015/04-19-paulo-vitor-damo-da-rosa-esper-dragons
 title: Paulo Vitor Damo da Rosa - Esper Dragons
 published: '2015-04-19'
 column_slug: decks

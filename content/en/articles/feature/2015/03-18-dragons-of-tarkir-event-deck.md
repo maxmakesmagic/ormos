@@ -2,7 +2,6 @@
 id: 9t51h1kg
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-18-dragons-of-tarkir-event-deck
 title: Dragons of Tarkir Event Deck
 published: '2015-03-18'
 column_slug: feature

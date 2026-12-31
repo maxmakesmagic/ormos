@@ -2,7 +2,6 @@
 id: 59h0hcpf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-3-feature-match-wong-nicholas-vs-chai-royce
 title: 'Round 3 Feature Match: Wong, Nicholas vs. Chai, Royce'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pphgqw27
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/eventi-di-anteprima-di-magic-the-gathering
 title: 'Eventi di Anteprima di Magic: The Gathering'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8d2fd6d4
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-01-25'
 column_slug: null

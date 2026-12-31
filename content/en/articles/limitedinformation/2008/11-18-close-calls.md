@@ -2,7 +2,6 @@
 id: tzx9s44m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/11-18-close-calls
 title: Close Calls
 published: '2008-11-18'
 column_slug: limitedinformation

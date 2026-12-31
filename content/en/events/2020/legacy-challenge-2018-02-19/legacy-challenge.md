@@ -2,7 +2,6 @@
 id: ggams7zs
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-02-19/legacy-challenge
 title: Legacy Challenge
 published: '2018-02-19'
 column_slug: null

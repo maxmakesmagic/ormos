@@ -2,7 +2,6 @@
 id: s25g3n50
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/semifinal-shattered-and-splintered
 title: 'Semifinal: Shattered and Splintered'
 published: '2011-09-03'
 column_slug: null

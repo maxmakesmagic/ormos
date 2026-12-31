@@ -2,7 +2,6 @@
 id: yv6w6p08
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-7-green-results
 title: Round 7 Green Results
 published: '2010-08-28'
 column_slug: event-coverage

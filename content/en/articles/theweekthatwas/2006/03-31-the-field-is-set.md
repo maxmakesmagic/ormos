@@ -2,7 +2,6 @@
 id: cn9tbpwq
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/03-31-the-field-is-set
 title: The Field is Set
 published: '2006-03-31'
 column_slug: theweekthatwas

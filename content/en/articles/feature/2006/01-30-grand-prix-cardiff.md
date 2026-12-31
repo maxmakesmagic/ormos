@@ -2,7 +2,6 @@
 id: nxe98the
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-30-grand-prix-cardiff
 title: Grand Prix - Cardiff
 published: '2006-01-30'
 column_slug: feature

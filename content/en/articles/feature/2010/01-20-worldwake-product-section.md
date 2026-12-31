@@ -2,7 +2,6 @@
 id: byd814bb
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-20-worldwake-product-section
 title: Worldwake Product Section
 published: '2010-01-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: npe40aym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-12-feature-match-marc-anderson-vs-jon-boutin
 title: 'Round 12: Feature Match - Marc Anderson vs Jon Boutin'
 published: '2011-08-20'
 column_slug: event-coverage

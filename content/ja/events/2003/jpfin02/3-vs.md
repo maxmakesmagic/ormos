@@ -2,7 +2,6 @@
 id: 9gcmqgna
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/3-vs
 title: 'ラウンド 3: 石田格 vs 黒田洋介'
 published: null
 column_slug: null

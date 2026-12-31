@@ -2,7 +2,6 @@
 id: gkga7hmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-eugene-harvey-vs-alan-comer
 title: 'Round 6: Eugene Harvey vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

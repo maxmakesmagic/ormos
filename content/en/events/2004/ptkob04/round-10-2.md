@@ -2,7 +2,6 @@
 id: w9bsk4pa
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-10-2
 title: 'Round 10:'
 published: null
 column_slug: null

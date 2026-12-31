@@ -2,7 +2,6 @@
 id: evjy9g89
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-6-results
 title: Round 6 Results
 published: '2018-01-25'
 column_slug: null

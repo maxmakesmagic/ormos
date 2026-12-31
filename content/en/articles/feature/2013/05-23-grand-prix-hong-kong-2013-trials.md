@@ -2,7 +2,6 @@
 id: j3e39yat
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-23-grand-prix-hong-kong-2013-trials
 title: Grand Prix Hong Kong 2013 Trials
 published: '2013-05-23'
 column_slug: feature

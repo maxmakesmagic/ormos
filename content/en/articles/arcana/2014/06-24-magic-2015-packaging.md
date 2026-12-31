@@ -2,7 +2,6 @@
 id: tycyzts1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-24-magic-2015-packaging
 title: Magic 2015 Packaging
 published: '2014-06-24'
 column_slug: arcana

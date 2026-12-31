@@ -2,7 +2,6 @@
 id: d3kbhm68
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-21-world-championship-standard-decks
 title: World Championship Standard Decks
 published: '2002-11-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9p2wm25x
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-block-constructed-lists-a-h
 title: 'Deck Lists: Block Constructed Lists A-H'
 published: '2009-06-07'
 column_slug: null

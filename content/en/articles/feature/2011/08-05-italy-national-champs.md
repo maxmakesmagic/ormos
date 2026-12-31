@@ -2,7 +2,6 @@
 id: nrn3cm3k
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-05-italy-national-champs
 title: Italy National Champs
 published: '2011-08-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d0ajh3kg
 kind: event
 lang: en
-path: /en/events/2008/release-us-wsc/shards-of-alara-launch-party-schedule
 title: Shards of Alara Launch Party Schedule
 published: null
 column_slug: null

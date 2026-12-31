@@ -2,7 +2,6 @@
 id: 8f8edq0d
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-04-grand-prix-minneapolis-2014-event-information-2
 title: Grand Prix Minneapolis 2014 Event Information
 published: '2014-03-04'
 column_slug: feature

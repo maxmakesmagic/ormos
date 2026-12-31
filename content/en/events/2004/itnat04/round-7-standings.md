@@ -2,7 +2,6 @@
 id: 7f8y3x25
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

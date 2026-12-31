@@ -2,7 +2,6 @@
 id: p4n0ykrc
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

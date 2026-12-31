@@ -2,7 +2,6 @@
 id: 4vq8mkmf
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/semifinals-itaru-ishida-vs-masahiko-morita
 title: 'Semifinals: Itaru Ishida vs. Masahiko Morita'
 published: null
 column_slug: null

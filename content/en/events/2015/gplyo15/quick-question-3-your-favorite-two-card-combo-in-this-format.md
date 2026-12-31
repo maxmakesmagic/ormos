@@ -2,7 +2,6 @@
 id: k7fmbra3
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/quick-question-3-your-favorite-two-card-combo-in-this-format
 title: 'Quick Question #3: Your Favorite Two-Card Combo in This Format?'
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m310ea8z
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/09-09-the-september-9-2016-update
 title: The September 9, 2016 Update
 published: '2016-09-09'
 column_slug: daily-magic-update

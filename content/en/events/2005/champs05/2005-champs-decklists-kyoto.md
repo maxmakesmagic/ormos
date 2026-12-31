@@ -2,7 +2,6 @@
 id: r21dkzxy
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-kyoto
 title: '2005 Champs Decklists: Kyoto'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rh2zs0v7
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4kapfrp3
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-9-pairings-jeskai
 title: ROUND 9 PAIRINGS - JESKAI
 published: '2014-10-05'
 column_slug: null

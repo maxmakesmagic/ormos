@@ -2,7 +2,6 @@
 id: g81rcqqe
 kind: event
 lang: en
-path: /en/events/2003/ptven03/quarterfinals-william-jensen-vs-gabriel-nassif
 title: 'Quarterfinals: William Jensen vs. Gabriel Nassif'
 published: null
 column_slug: null

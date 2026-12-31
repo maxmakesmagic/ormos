@@ -2,7 +2,6 @@
 id: cp6rbjmz
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/pro-tour-nagoya-country-breakdown
 title: Pro Tour Nagoya Country Breakdown
 published: '2011-06-10'
 column_slug: null

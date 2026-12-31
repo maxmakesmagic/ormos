@@ -2,7 +2,6 @@
 id: 66m7z24b
 kind: event
 lang: ron
-path: /ron/events/2021/sealed-dar-block-ptq-2018-04-30/sealed-dar-block-ptq
 title: Sealed DAR Block PTQ
 published: '2018-04-30'
 column_slug: null

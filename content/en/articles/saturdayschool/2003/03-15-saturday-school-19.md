@@ -2,7 +2,6 @@
 id: fyn8eah2
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/03-15-saturday-school-19
 title: 'Saturday School #19'
 published: '2003-03-15'
 column_slug: saturdayschool

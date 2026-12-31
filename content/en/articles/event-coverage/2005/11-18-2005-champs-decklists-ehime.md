@@ -2,7 +2,6 @@
 id: parrtp54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-18-2005-champs-decklists-ehime
 title: '2005 Champs Decklists: Ehime'
 published: '2005-11-18'
 column_slug: event-coverage

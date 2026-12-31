@@ -2,7 +2,6 @@
 id: m6b8x19j
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-4-results-6
 title: Round 4 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q78b5755
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-the-rogues-of-day-2
 title: 'Feature: The Rogues of Day 2'
 published: '2005-10-29'
 column_slug: event-coverage

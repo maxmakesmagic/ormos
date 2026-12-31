@@ -2,7 +2,6 @@
 id: sya4zezg
 kind: event
 lang: it
-path: /it/events/2003/ptven03/2003-pro-tour-venice-final-standings
 title: 2003 Pro Tour Venice Final Standings
 published: null
 column_slug: null

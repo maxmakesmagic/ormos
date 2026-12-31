@@ -2,7 +2,6 @@
 id: e98jt5y2
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

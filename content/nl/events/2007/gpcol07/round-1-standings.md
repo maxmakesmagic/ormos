@@ -2,7 +2,6 @@
 id: ca5s7kap
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

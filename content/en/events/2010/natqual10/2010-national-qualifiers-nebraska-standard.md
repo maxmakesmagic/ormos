@@ -2,7 +2,6 @@
 id: zr7dpqna
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-nebraska-standard
 title: '2010 National Qualifiers: Nebraska, Standard'
 published: null
 column_slug: null

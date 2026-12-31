@@ -2,7 +2,6 @@
 id: 33xej0ms
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-13-team-standings
 title: 2011 World Championships Round 13 Team Standings
 published: '2011-11-18'
 column_slug: null

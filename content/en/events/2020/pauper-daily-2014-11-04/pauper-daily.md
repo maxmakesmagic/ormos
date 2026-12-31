@@ -2,7 +2,6 @@
 id: c3c8b0vx
 kind: event
 lang: en
-path: /en/events/2020/pauper-daily-2014-11-04/pauper-daily
 title: Pauper Daily
 published: '2014-11-04'
 column_slug: null

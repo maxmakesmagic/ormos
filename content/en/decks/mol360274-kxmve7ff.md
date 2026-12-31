@@ -2,7 +2,6 @@
 id: kxmve7ff
 kind: deck
 lang: en
-path: /en/decks/mol360274-kxmve7ff
 title: Magic Online Premier Event Top 8 Decklists (mol360274)
 published: null
 event_code: null

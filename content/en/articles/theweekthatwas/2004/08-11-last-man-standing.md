@@ -2,7 +2,6 @@
 id: xgxwp3kh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/08-11-last-man-standing
 title: Last Man Standing
 published: '2004-08-11'
 column_slug: theweekthatwas

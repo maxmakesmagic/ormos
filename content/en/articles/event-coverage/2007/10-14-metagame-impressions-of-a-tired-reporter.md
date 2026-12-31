@@ -2,7 +2,6 @@
 id: v9kq2tvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-metagame-impressions-of-a-tired-reporter
 title: Metagame Impressions of a Tired Reporter
 published: '2007-10-14'
 column_slug: event-coverage

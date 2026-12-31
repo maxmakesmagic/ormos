@@ -2,7 +2,6 @@
 id: 9y6faap2
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2022-08-29/pioneer-league
 title: Pioneer League
 published: '2022-08-29'
 column_slug: null

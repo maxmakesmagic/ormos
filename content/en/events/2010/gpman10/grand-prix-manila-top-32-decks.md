@@ -2,7 +2,6 @@
 id: st4wyar6
 kind: event
 lang: en
-path: /en/events/2010/gpman10/grand-prix-manila-top-32-decks
 title: Grand Prix-Manila Top 32 Decks
 published: '2010-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dkt6ygze
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-29-magic-online-announcements-may-29-2018
 title: Magic Online Announcements, May 29, 2018
 published: '2018-05-29'
 column_slug: magiconline

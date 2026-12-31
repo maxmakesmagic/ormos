@@ -2,7 +2,6 @@
 id: t648ag44
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-2-sigurd-eskeland-vs-federico-dato
 title: 'Round 2: Sigurd Eskeland vs. Federico Dato'
 published: '2003-07-04'
 column_slug: event-coverage

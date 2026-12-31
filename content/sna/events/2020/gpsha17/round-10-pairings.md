@@ -2,7 +2,6 @@
 id: ddcs97ts
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-11-12'
 column_slug: null

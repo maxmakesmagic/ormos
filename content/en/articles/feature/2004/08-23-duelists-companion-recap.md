@@ -2,7 +2,6 @@
 id: qkxt6ecn
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-duelists-companion-recap
 title: Duelists' Companion Recap
 published: '2004-08-23'
 column_slug: feature

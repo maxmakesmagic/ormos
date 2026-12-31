@@ -2,7 +2,6 @@
 id: tt4yy8tr
 kind: event
 lang: nl
-path: /nl/events/2014/gpsna14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-11-29'
 column_slug: null

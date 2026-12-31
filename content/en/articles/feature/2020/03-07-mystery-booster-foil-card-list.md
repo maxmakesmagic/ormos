@@ -2,7 +2,6 @@
 id: a28xb525
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-07-mystery-booster-foil-card-list
 title: Mystery Booster Foil Card List
 published: '2020-03-07'
 column_slug: feature

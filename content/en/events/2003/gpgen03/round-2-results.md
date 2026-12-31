@@ -2,7 +2,6 @@
 id: 7329x5a4
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

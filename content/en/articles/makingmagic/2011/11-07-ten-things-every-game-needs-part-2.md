@@ -2,7 +2,6 @@
 id: 2n9xprj4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/11-07-ten-things-every-game-needs-part-2
 title: Ten Things Every Game Needs, Part 2
 published: '2011-11-07'
 column_slug: makingmagic

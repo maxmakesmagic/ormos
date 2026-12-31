@@ -2,7 +2,6 @@
 id: j1arz0hy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-benedikt-klauser-vs-marc-hernandez
 title: 'Round 3 Feature Match: Benedikt Klauser vs. Marc Hernandez'
 published: '2000-01-01'
 column_slug: event-coverage

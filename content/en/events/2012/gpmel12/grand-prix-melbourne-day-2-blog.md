@@ -2,7 +2,6 @@
 id: em6egy2f
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-day-2-blog
 title: Grand Prix Melbourne Day 2 Blog
 published: '2012-04-01'
 column_slug: null

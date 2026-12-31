@@ -2,7 +2,6 @@
 id: exrb95fj
 kind: event
 lang: en
-path: /en/events/2013/gpsyd13/grand-prix-sydney-round-12-pairings
 title: Grand Prix Sydney Round 12 Pairings
 published: '2013-01-20'
 column_slug: null

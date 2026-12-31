@@ -2,7 +2,6 @@
 id: v1n1tcjh
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-6-results-blue-bracket-grand-prixboston
 title: Round 6 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

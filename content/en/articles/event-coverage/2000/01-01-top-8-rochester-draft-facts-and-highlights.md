@@ -2,7 +2,6 @@
 id: 44k4bda2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-rochester-draft-facts-and-highlights
 title: 'Top 8 Rochester Draft: Facts and Highlights'
 published: '2000-01-01'
 column_slug: event-coverage

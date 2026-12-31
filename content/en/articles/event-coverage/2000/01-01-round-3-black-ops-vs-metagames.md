@@ -2,7 +2,6 @@
 id: 0wysk02x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-black-ops-vs-metagames
 title: 'Round 3: Black Ops vs. Metagames'
 published: '2000-01-01'
 column_slug: event-coverage

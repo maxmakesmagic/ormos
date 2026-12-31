@@ -2,7 +2,6 @@
 id: h1010mc7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/06-24-round-7-results
 title: Round 7 Results
 published: '2006-06-24'
 column_slug: event-coverage

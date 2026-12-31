@@ -2,7 +2,6 @@
 id: 6s16e37n
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-04-sketches-chromescale-drake
 title: 'Sketches: Chromescale Drake'
 published: '2004-04-04'
 column_slug: arcana

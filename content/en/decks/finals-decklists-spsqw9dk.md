@@ -2,7 +2,6 @@
 id: spsqw9dk
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-spsqw9dk
 title: Finals Decklists
 published: 2016-03-14
 event_code: null

@@ -2,7 +2,6 @@
 id: asg5y4yr
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-03-30/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-03-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nbkf2wzt
 kind: event
 lang: en
-path: /en/events/2011/gpams11/sommen-rides-knights-to-victory
 title: Sommen Rides Knights to Victory
 published: '2011-10-23'
 column_slug: null

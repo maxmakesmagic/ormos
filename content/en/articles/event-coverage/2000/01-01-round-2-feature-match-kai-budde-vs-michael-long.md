@@ -2,7 +2,6 @@
 id: y91rzdzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-kai-budde-vs-michael-long
 title: 'Round 2 Feature Match: Kai Budde vs. Michael Long'
 published: '2000-01-01'
 column_slug: event-coverage

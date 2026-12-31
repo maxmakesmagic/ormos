@@ -2,7 +2,6 @@
 id: cy5h4kzt
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-13-standings
 title: Round 13 Standings
 published: '2018-08-10'
 column_slug: null

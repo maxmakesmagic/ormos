@@ -2,7 +2,6 @@
 id: eray2mgf
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-day-2-top-32-decklists
 title: 'Grand Prix–Houston: Day 2 Top 32 Decklists'
 published: '2010-04-04'
 column_slug: null

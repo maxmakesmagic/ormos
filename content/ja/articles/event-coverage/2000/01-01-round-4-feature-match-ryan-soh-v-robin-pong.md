@@ -2,7 +2,6 @@
 id: yx3cfm1p
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-feature-match-ryan-soh-v-robin-pong
 title: 'Round 4 Feature Match: Ryan Soh v. Robin Pong'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g58ww3gd
 kind: event
 lang: nl
-path: /nl/events/2003/natus03/player-list
 title: Player List
 published: null
 column_slug: null

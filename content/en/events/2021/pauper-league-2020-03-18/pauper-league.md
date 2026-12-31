@@ -2,7 +2,6 @@
 id: z563p2db
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2020-03-18/pauper-league
 title: Pauper League
 published: '2020-03-18'
 column_slug: null

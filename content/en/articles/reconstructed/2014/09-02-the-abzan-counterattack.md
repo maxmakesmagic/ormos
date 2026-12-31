@@ -2,7 +2,6 @@
 id: m6f4yy4c
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/09-02-the-abzan-counterattack
 title: The Abzan Counterattack
 published: '2014-09-02'
 column_slug: reconstructed

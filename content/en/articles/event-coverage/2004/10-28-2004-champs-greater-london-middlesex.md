@@ -2,7 +2,6 @@
 id: xypft6ay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-greater-london-middlesex
 title: '2004 Champs: Greater London/Middlesex'
 published: '2004-10-28'
 column_slug: event-coverage

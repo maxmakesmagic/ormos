@@ -2,7 +2,6 @@
 id: vbpkkktc
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-11-14'
 column_slug: null

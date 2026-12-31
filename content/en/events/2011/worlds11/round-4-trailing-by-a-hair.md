@@ -2,7 +2,6 @@
 id: 0cqpeh02
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-4-trailing-by-a-hair
 title: 'Round 4: Trailing by a Hair'
 published: '2011-11-17'
 column_slug: null

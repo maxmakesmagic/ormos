@@ -2,7 +2,6 @@
 id: cat3kfy2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/03-05-10-decks-in-10-weeks-the-two-ladies-g-w
 title: '10 Decks in 10 Weeks: The Two Ladies (G/W)'
 published: '2007-03-05'
 column_slug: buildingonabudget

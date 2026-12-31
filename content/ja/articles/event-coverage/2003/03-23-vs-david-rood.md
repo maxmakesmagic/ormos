@@ -2,7 +2,6 @@
 id: mk8g1bm3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-23-vs-david-rood
 title: '決勝: 黒田正城 vs. David Rood'
 published: '2003-03-23'
 column_slug: event-coverage

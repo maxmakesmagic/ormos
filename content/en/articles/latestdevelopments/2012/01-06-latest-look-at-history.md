@@ -2,7 +2,6 @@
 id: gyt53k7m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/01-06-latest-look-at-history
 title: Latest Look at History
 published: '2012-01-06'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: mjkyx5aq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-8-results
 title: Round 8 Results
 published: '2014-02-15'
 column_slug: event-coverage

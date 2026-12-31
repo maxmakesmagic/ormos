@@ -2,7 +2,6 @@
 id: ws608471
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-round-14-pairings
 title: Round 14 Pairings
 published: '2003-07-05'
 column_slug: event-coverage

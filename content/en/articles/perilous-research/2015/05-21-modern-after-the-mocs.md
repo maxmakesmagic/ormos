@@ -2,7 +2,6 @@
 id: x06kzxpa
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/05-21-modern-after-the-mocs
 title: Modern after the MOCS
 published: '2015-05-21'
 column_slug: perilous-research

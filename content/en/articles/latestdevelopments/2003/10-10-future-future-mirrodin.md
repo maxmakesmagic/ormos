@@ -2,7 +2,6 @@
 id: r25znzqy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/10-10-future-future-mirrodin
 title: Future Future Mirrodin
 published: '2003-10-10'
 column_slug: latestdevelopments

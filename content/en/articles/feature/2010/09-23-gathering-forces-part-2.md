@@ -2,7 +2,6 @@
 id: 28byksvk
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-23-gathering-forces-part-2
 title: Gathering Forces, Part 2
 published: '2010-09-23'
 column_slug: feature

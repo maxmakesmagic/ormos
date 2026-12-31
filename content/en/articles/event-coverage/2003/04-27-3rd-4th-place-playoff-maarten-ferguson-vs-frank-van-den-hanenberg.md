@@ -2,7 +2,6 @@
 id: 3tqehkxv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-3rd-4th-place-playoff-maarten-ferguson-vs-frank-van-den-hanenberg
 title: '3rd/4th-Place Playoff: Maarten Ferguson vs Frank van den Hanenberg'
 published: '2003-04-27'
 column_slug: event-coverage

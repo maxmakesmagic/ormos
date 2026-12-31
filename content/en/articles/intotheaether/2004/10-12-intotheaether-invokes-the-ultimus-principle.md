@@ -2,7 +2,6 @@
 id: zvwvqyk8
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/10-12-intotheaether-invokes-the-ultimus-principle
 title: IntoTheAether Invokes the Ultimus Principle
 published: '2004-10-12'
 column_slug: intotheaether

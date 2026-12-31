@@ -2,7 +2,6 @@
 id: 9vr0f9nt
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-12-fuel-for-the-fire-part-2
 title: Fuel for the Fire, Part 2
 published: '2008-11-12'
 column_slug: feature

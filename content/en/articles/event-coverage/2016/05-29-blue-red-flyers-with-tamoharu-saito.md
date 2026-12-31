@@ -2,7 +2,6 @@
 id: 5wc5y57f
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/05-29-blue-red-flyers-with-tamoharu-saito
 title: Blue-Red Flyers with Tamoharu Saito
 published: '2016-05-29'
 column_slug: event-coverage

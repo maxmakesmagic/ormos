@@ -2,7 +2,6 @@
 id: 9vspcy9v
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-2-anton-jonsson-and-john-larkin
 title: 'Draft 2: Anton Jonsson and John Larkin'
 published: null
 column_slug: null

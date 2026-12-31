@@ -2,7 +2,6 @@
 id: y1stvxd4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-el-dia-d-la-hora-h-ha-llegado-el-momento
 title: El día D, la hora H, ha llegado el momento
 published: '2000-01-01'
 column_slug: event-coverage

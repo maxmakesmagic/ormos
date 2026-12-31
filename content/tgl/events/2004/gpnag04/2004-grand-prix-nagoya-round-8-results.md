@@ -2,7 +2,6 @@
 id: danzpy0h
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-8-results
 title: 2004 Grand Prix Nagoya Round 8 Results
 published: null
 column_slug: null

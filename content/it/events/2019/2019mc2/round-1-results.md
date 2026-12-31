@@ -2,7 +2,6 @@
 id: nzh8sdzr
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-1-results
 title: Round 1 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bcg3k5zq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-12-katsuhiro-mori-vs-yusuke-osaka
 title: 'Round 12: Katsuhiro Mori vs. Yusuke Osaka'
 published: '2003-08-22'
 column_slug: event-coverage

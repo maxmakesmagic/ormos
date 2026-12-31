@@ -2,7 +2,6 @@
 id: t00smtdk
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-23-magic-online-fate-reforged-championship-winners
 title: Magic Online Fate Reforged Championship Winners
 published: '2015-03-23'
 column_slug: magiconline

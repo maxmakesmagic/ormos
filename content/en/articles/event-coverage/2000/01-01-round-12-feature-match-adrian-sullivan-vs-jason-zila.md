@@ -2,7 +2,6 @@
 id: c13q58q7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-adrian-sullivan-vs-jason-zila
 title: 'Round 12 Feature Match: Adrian Sullivan vs. Jason Zila'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t0d1k3yb
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-8-results
 title: ROUND 8 RESULTS
 published: '2014-05-25'
 column_slug: feature

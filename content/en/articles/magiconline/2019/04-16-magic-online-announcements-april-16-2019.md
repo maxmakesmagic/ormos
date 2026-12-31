@@ -2,7 +2,6 @@
 id: qhxkmmjc
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/04-16-magic-online-announcements-april-16-2019
 title: Magic Online Announcements, April 16, 2019
 published: '2019-04-16'
 column_slug: magiconline

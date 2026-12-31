@@ -2,7 +2,6 @@
 id: cyb7qbhk
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-01-helm-of-volrath-design-notes
 title: '"Helm of Volrath" Design Notes'
 published: '2005-08-01'
 column_slug: arcana

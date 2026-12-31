@@ -2,7 +2,6 @@
 id: hc44kaqf
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

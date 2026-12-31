@@ -2,7 +2,6 @@
 id: fxt1mka2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-boston
 title: Live Coverage of 2003 Pro Tour Boston
 published: null
 column_slug: event-coverage

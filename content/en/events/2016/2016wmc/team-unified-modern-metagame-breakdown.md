@@ -2,7 +2,6 @@
 id: n5cb3qe8
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/team-unified-modern-metagame-breakdown
 title: Team Unified Modern Metagame Breakdown
 published: '2016-11-18'
 column_slug: null

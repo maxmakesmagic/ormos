@@ -2,7 +2,6 @@
 id: 9mv0nnrh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-11-pairings-by-table
 title: Round 11 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mn2c2y5b
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

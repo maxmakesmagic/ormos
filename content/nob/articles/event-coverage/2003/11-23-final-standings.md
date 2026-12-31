@@ -2,7 +2,6 @@
 id: vcr8f05a
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/11-23-final-standings
 title: Final Standings
 published: '2003-11-23'
 column_slug: event-coverage

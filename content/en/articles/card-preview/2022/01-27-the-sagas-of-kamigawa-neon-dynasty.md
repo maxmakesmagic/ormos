@@ -2,7 +2,6 @@
 id: 5fhsy125
 kind: article
 lang: en
-path: /en/articles/card-preview/2022/01-27-the-sagas-of-kamigawa-neon-dynasty
 title: 'The Sagas of Kamigawa: Neon Dynasty'
 published: '2022-01-27'
 column_slug: card-preview

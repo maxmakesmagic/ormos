@@ -2,7 +2,6 @@
 id: x5813sq9
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/fact-sheet-grand-prix-washington-d-c-2016
 title: FACT SHEET GRAND PRIX WASHINGTON, D.C. 2016
 published: null
 column_slug: null

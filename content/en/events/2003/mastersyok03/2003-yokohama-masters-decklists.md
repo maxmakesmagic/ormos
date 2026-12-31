@@ -2,7 +2,6 @@
 id: apswga5p
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/2003-yokohama-masters-decklists
 title: 2003 Yokohama Masters Decklists
 published: null
 column_slug: null

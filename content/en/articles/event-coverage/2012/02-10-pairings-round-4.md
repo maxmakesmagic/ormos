@@ -2,7 +2,6 @@
 id: a0anfvqz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-4
 title: Pairings Round 4
 published: '2012-02-10'
 column_slug: event-coverage

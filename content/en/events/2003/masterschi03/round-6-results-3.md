@@ -2,7 +2,6 @@
 id: v54v9qqw
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

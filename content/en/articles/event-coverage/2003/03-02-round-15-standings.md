@@ -2,7 +2,6 @@
 id: yy76sjdr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-02-round-15-standings
 title: Round 15 Standings
 published: '2003-03-02'
 column_slug: event-coverage

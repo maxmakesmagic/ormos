@@ -2,7 +2,6 @@
 id: 90zyaygf
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/lucio-moratinos-sealed-deck-construction
 title: Lucio Moratinos Sealed Deck Construction
 published: null
 column_slug: null

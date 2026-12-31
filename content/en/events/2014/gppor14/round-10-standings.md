@@ -2,7 +2,6 @@
 id: gxgbmh9d
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-08-10'
 column_slug: null

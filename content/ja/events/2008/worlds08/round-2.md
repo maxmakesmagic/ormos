@@ -2,7 +2,6 @@
 id: 66syksmv
 kind: event
 lang: ja
-path: /ja/events/2008/worlds08/round-2
 title: 'Round 2: 花の蜜は甘いとは限らない'
 published: null
 column_slug: null

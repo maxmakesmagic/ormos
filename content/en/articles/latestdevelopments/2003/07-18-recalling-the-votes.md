@@ -2,7 +2,6 @@
 id: r2n8pvtg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/07-18-recalling-the-votes
 title: Recalling the Votes
 published: '2003-07-18'
 column_slug: latestdevelopments

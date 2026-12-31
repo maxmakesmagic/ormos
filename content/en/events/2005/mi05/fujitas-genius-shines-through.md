@@ -2,7 +2,6 @@
 id: n8vsze7q
 kind: event
 lang: en
-path: /en/events/2005/mi05/fujitas-genius-shines-through
 title: Fujita's Genius Shines Through
 published: null
 column_slug: null

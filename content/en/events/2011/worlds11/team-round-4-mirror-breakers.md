@@ -2,7 +2,6 @@
 id: xvwnx78p
 kind: event
 lang: en
-path: /en/events/2011/worlds11/team-round-4-mirror-breakers
 title: 'Team Round 4: Mirror Breakers'
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3hj8j8s
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-7-olivier-ruel-vs-jens-thoren
 title: 'Round 7: Olivier Ruel vs. Jens Thoren'
 published: null
 column_slug: null

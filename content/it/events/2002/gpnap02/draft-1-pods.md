@@ -2,7 +2,6 @@
 id: n3fy18bq
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

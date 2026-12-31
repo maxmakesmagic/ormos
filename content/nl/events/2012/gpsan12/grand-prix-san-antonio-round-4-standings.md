@@ -2,7 +2,6 @@
 id: cc39n5vy
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-4-standings
 title: Grand Prix San Antonio Round 4 Standings
 published: '2012-11-24'
 column_slug: null

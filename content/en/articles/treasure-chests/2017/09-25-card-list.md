@@ -2,7 +2,6 @@
 id: zf2awjm3
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2017/09-25-card-list
 title: 'Magic Online Treasure Chests: September 25, 2017'
 column_slug: treasure-chests
 column: Treasure Chests

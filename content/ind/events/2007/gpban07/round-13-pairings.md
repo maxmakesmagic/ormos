@@ -2,7 +2,6 @@
 id: tjmea2qd
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

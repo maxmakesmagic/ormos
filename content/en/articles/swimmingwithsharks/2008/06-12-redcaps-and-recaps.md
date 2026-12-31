@@ -2,7 +2,6 @@
 id: n5n1g2c4
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/06-12-redcaps-and-recaps
 title: Redcaps and Recaps
 published: '2008-06-12'
 column_slug: swimmingwithsharks

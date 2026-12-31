@@ -2,7 +2,6 @@
 id: 53cmx15x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-08-round-1-results
 title: Round 1 Results
 published: '2007-09-08'
 column_slug: event-coverage

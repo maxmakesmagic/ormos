@@ -2,7 +2,6 @@
 id: sxre13ej
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-10-magic-online-championship-series-2011-season-3
 title: Magic Online Championship Series - 2011 Season 3
 published: '2011-03-10'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: qe93wk24
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/gp-zombie-prison
 title: チームワークによる勝利 ～GP 仙台 Zombie Prison にいたるまで～
 published: null
 column_slug: event-coverage

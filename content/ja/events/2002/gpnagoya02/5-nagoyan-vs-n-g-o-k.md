@@ -2,7 +2,6 @@
 id: v39710p2
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/5-nagoyan-vs-n-g-o-k
 title: 'ラウンド 5: Nagoyan vs. N.G.O.K'
 published: null
 column_slug: null

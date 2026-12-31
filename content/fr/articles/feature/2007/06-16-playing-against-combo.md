@@ -2,7 +2,6 @@
 id: 671c132a
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/06-16-playing-against-combo
 title: S'opposer à la combo
 published: '2007-06-16'
 column_slug: feature

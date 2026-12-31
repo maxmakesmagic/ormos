@@ -2,7 +2,6 @@
 id: hpvmwy4e
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-1-results
 title: Round 1 Results
 published: '2006-09-09'
 column_slug: event-coverage

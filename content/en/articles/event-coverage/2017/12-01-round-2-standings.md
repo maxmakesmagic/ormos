@@ -2,7 +2,6 @@
 id: bjzp2g2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-12-01'
 column_slug: event-coverage

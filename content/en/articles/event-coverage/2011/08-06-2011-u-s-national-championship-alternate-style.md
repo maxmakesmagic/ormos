@@ -2,7 +2,6 @@
 id: 8z4r2c50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-2011-u-s-national-championship-alternate-style
 title: 2011 U.S. National Championship - Alternate Style
 published: '2011-08-06'
 column_slug: event-coverage

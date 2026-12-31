@@ -2,7 +2,6 @@
 id: wewz0vz5
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-4-standings
 title: Round 4 Standings
 published: '2015-10-31'
 column_slug: null

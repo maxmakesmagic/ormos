@@ -2,7 +2,6 @@
 id: bjhk1hvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-10-scott-wills-vs-kevin-oconnor
 title: 'Round 10: Scott Wills vs Kevin O’Connor'
 published: '2003-05-01'
 column_slug: event-coverage

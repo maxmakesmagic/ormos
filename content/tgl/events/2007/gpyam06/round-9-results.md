@@ -2,7 +2,6 @@
 id: fgt1fvmp
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

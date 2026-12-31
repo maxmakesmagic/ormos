@@ -2,7 +2,6 @@
 id: yk3kgeb3
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-12-february-12-2018-banned-and-restricted-announcement
 title: February 12, 2018 Banned and Restricted Announcement
 published: '2018-02-12'
 column_slug: feature

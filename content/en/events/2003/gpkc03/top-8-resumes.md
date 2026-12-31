@@ -2,7 +2,6 @@
 id: 3a42r8kc
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/top-8-resumes
 title: Top 8 Resumes
 published: null
 column_slug: null

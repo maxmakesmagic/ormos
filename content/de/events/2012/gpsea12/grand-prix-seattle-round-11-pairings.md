@@ -2,7 +2,6 @@
 id: 015sfpbx
 kind: event
 lang: de
-path: /de/events/2012/gpsea12/grand-prix-seattle-round-11-pairings
 title: Grand Prix Seattle Round 11 Pairings
 published: '2012-03-04'
 column_slug: null

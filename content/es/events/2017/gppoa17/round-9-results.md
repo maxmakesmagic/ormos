@@ -2,7 +2,6 @@
 id: 9h69ptka
 kind: event
 lang: es
-path: /es/events/2017/gppoa17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-03-18'
 column_slug: null

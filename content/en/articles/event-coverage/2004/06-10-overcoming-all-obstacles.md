@@ -2,7 +2,6 @@
 id: 6km1y11m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-overcoming-all-obstacles
 title: Overcoming All Obstacles
 published: '2004-06-10'
 column_slug: event-coverage

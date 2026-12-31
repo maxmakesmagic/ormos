@@ -2,7 +2,6 @@
 id: fe314y48
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-28-mirrodin-besieged-sortable-spoiler
 title: Mirrodin Besieged Sortable Spoiler
 published: '2011-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fb8rnjft
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-Up'
 published: '2013-02-17'
 column_slug: feature

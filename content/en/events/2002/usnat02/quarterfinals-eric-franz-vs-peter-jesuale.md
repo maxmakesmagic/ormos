@@ -2,7 +2,6 @@
 id: vdj6xbfv
 kind: event
 lang: en
-path: /en/events/2002/usnat02/quarterfinals-eric-franz-vs-peter-jesuale
 title: 'Quarterfinals: Eric Franz vs. Peter Jesuale'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: krdgz8gp
 kind: event
 lang: en
-path: /en/events/2021/competitive-commander-constructed-league-2018-03-25/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2018-03-25'
 column_slug: null

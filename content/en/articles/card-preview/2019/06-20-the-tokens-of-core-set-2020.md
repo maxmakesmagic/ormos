@@ -2,7 +2,6 @@
 id: q9tnv25y
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-20-the-tokens-of-core-set-2020
 title: The Tokens of Core Set 2020
 published: '2019-06-20'
 column_slug: card-preview

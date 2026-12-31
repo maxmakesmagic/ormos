@@ -2,7 +2,6 @@
 id: nxw13rs5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/03-19-a-proxy-mation
 title: A-Proxy-Mation
 published: '2004-03-19'
 column_slug: latestdevelopments

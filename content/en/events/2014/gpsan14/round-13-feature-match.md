@@ -2,7 +2,6 @@
 id: 69rpej0g
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/round-13-feature-match
 title: ROUND 13 FEATURE MATCH
 published: '2014-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qn2jn12k
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-14-unwrap-the-planar-chaos-theme-decks
 title: Unwrap the Planar Chaos Theme Decks
 published: '2006-12-14'
 column_slug: arcana

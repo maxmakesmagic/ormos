@@ -2,7 +2,6 @@
 id: 5qshqc5b
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-26-playmagic-com-videos
 title: PlayMagic.com Videos
 published: '2007-11-26'
 column_slug: arcana

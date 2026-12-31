@@ -2,7 +2,6 @@
 id: 2yrpp7mr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/09-10-running-wild
 title: Running Wild
 published: '2008-09-10'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 01pvvkah
 kind: event
 lang: en
-path: /en/events/2016/ptemn/pro-tour-eldritch-moon-day-one-archetypes
 title: Pro Tour Eldritch Moon - Day One Archetypes
 published: '2016-08-05'
 column_slug: null

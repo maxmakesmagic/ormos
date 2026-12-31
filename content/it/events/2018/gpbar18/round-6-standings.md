@@ -2,7 +2,6 @@
 id: zbt0zpk0
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-6-standings
 title: Round 6 Standings
 published: '2018-06-29'
 column_slug: null

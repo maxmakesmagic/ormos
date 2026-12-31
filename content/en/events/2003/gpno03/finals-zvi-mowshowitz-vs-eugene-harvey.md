@@ -2,7 +2,6 @@
 id: a34vmcj7
 kind: event
 lang: en
-path: /en/events/2003/gpno03/finals-zvi-mowshowitz-vs-eugene-harvey
 title: 'Finals: Zvi Mowshowitz vs. Eugene Harvey'
 published: null
 column_slug: null

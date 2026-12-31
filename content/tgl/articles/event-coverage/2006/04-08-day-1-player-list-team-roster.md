@@ -2,7 +2,6 @@
 id: 7ybztj95
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/04-08-day-1-player-list-team-roster
 title: Day 1 Player List / Team Roster
 published: '2006-04-08'
 column_slug: event-coverage

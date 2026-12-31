@@ -2,7 +2,6 @@
 id: 876apwkf
 kind: event
 lang: en
-path: /en/events/2016/gppit16/setting-the-scene-day-2-edition
 title: Setting the Scene, Day 2 Edition
 published: '2016-06-26'
 column_slug: null

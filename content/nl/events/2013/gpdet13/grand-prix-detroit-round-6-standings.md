@@ -2,7 +2,6 @@
 id: n05aj1hm
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-6-standings
 title: Grand Prix Detroit Round 6 Standings
 published: '2013-09-14'
 column_slug: null

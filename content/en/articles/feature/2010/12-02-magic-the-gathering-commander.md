@@ -2,7 +2,6 @@
 id: tq2qjdvn
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-02-magic-the-gathering-commander
 title: 'Magic: The Gathering Commander'
 published: '2010-12-02'
 column_slug: feature

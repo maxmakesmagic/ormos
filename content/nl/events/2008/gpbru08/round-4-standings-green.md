@@ -2,7 +2,6 @@
 id: jmfcask8
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-4-standings-green
 title: Round 4 Standings (Green)
 published: null
 column_slug: null

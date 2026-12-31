@@ -2,7 +2,6 @@
 id: rt29jvhw
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-2-pairings
 title: Grand Prix Kobe Round 2 Pairings
 published: '2011-04-23'
 column_slug: null

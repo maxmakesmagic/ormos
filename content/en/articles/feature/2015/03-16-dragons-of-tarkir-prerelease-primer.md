@@ -2,7 +2,6 @@
 id: 5vtk0hs2
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-16-dragons-of-tarkir-prerelease-primer
 title: Dragons of Tarkir Prerelease Primer
 published: '2015-03-16'
 column_slug: feature

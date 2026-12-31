@@ -2,7 +2,6 @@
 id: 192y9bmg
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-10-ikoria-lair-of-behemoths-update-bulletin
 title: 'Ikoria: Lair of Behemoths Update Bulletin'
 published: '2020-04-10'
 column_slug: feature

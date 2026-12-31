@@ -2,7 +2,6 @@
 id: sf6n4dr9
 kind: event
 lang: nl
-path: /nl/events/2011/gpdal11/grand-prix-dallas-round-2-results
 title: Grand Prix Dallas Round 2 Results
 published: '2011-04-09'
 column_slug: null

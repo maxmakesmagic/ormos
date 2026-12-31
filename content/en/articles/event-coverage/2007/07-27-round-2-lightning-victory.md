@@ -2,7 +2,6 @@
 id: dd5df1qh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-2-lightning-victory
 title: 'Round 2: Lightning Victory'
 published: '2007-07-27'
 column_slug: event-coverage

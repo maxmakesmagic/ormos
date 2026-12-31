@@ -2,7 +2,6 @@
 id: 8rpe8qk5
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 54qt0rvw
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

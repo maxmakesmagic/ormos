@@ -2,7 +2,6 @@
 id: dt65qfam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-8-pairings
 title: Round 8 Pairings
 published: '2005-07-16'
 column_slug: event-coverage

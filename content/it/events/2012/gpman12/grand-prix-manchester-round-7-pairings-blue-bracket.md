@@ -2,7 +2,6 @@
 id: 90zh84zd
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-7-pairings-blue-bracket
 title: Grand Prix Manchester Round 7 Pairings Blue Bracket
 published: '2012-04-21'
 column_slug: null

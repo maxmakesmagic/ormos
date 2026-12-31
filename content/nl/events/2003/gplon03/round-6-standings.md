@@ -2,7 +2,6 @@
 id: 3nrxp4r5
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7jgyc4rz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/12-28-sfmtpart-2-the-present-future-past
 title: 'SFMT—Part 2: The Present Future Past'
 published: '2010-12-28'
 column_slug: seriousfun

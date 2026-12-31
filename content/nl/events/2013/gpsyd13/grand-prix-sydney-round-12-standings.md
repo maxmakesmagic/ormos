@@ -2,7 +2,6 @@
 id: 5gnvmwr9
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-12-standings
 title: Grand Prix Sydney Round 12 Standings
 published: '2013-01-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k4dcabxp
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/09-01-arcanis-the-omnipotent
 title: Arcanis the Omnipotent
 published: '2004-09-01'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: kssw1685
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/03-09-germ-warfare-the-flavor-of-living-weapon
 title: 'Germ Warfare: The Flavor of Living Weapon'
 published: '2011-03-09'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: rgnfp5hf
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-09-shortcuts-understand-the-philosophy-of-pg-section-51
 title: Shortcuts – Understand the philosophy of PG section 51
 published: '2007-11-09'
 column_slug: feature

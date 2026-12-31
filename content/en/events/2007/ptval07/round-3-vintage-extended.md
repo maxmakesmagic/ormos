@@ -2,7 +2,6 @@
 id: h1d48chh
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-3-vintage-extended
 title: 'Round 3: Vintage Extended'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rs5h2mrs
 kind: event
 lang: en
-path: /en/events/2003/gplon03/gp-london-top-8-profiles
 title: 'GP London: Top 8 Profiles'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2t72q82h
 kind: event
 lang: en
-path: /en/events/2015/ptori/day-two-standard-metagame-breakdown
 title: Day Two Standard Metagame Breakdown
 published: '2015-08-01'
 column_slug: null

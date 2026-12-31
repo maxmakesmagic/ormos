@@ -2,7 +2,6 @@
 id: ct20e2e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-grand-prix-toronto-2013-round-11-standings
 title: Grand Prix Toronto 2013 Round 11 Standings
 published: '2013-12-01'
 column_slug: event-coverage

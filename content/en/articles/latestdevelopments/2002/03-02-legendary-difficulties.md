@@ -2,7 +2,6 @@
 id: tcjgnyz2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/03-02-legendary-difficulties
 title: Legendary Difficulties
 published: '2002-03-02'
 column_slug: latestdevelopments

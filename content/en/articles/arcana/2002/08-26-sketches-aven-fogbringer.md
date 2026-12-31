@@ -2,7 +2,6 @@
 id: 74skwzky
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-26-sketches-aven-fogbringer
 title: 'Sketches: Aven Fogbringer'
 published: '2002-08-26'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: dezjyr1d
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/05-11-cloudhoof-kirin
 title: Cloudhoof Kirin
 published: '2005-05-11'
 column_slug: singlecardstrategies

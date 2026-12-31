@@ -2,7 +2,6 @@
 id: a8j23smh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-pro-tour-player-of-the-year-standings
 title: 2010 Pro Tour Player of the Year Standings
 published: null
 column_slug: event-coverage

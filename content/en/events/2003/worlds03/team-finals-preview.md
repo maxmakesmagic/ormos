@@ -2,7 +2,6 @@
 id: prfcgtzj
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-finals-preview
 title: Team Finals Preview
 published: null
 column_slug: null

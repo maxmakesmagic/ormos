@@ -2,7 +2,6 @@
 id: jg8b156z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-round-8-razor-thin-margins
 title: 'Round 8: Razor-Thin Margins'
 published: '2013-05-17'
 column_slug: event-coverage

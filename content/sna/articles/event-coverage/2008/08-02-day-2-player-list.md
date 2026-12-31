@@ -2,7 +2,6 @@
 id: 5nexwbma
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-day-2-player-list
 title: Day 2 Player List
 published: '2008-08-02'
 column_slug: event-coverage

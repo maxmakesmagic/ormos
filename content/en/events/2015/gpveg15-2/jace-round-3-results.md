@@ -2,7 +2,6 @@
 id: xwj6n0ke
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-3-results
 title: JACE ROUND 3 RESULTS
 published: '2015-05-31'
 column_slug: null

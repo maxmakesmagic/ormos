@@ -2,7 +2,6 @@
 id: mv9h7jwp
 kind: event
 lang: en
-path: /en/events/2017/ptakh/lingering-souls-revenge-of-the-last-picks
 title: 'Lingering Souls: Revenge of the "Last Picks"'
 published: '2017-05-13'
 column_slug: null

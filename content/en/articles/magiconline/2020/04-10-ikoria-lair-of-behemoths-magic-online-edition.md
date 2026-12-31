@@ -2,7 +2,6 @@
 id: h4dqynbv
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/04-10-ikoria-lair-of-behemoths-magic-online-edition
 title: 'Ikoria: Lair of Behemoths: Magic Online Edition'
 published: '2020-04-10'
 column_slug: magiconline

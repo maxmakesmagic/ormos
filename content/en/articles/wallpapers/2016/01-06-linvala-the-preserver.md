@@ -2,7 +2,6 @@
 id: dgbcn3zz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/01-06-linvala-the-preserver
 title: Linvala, the Preserver
 published: '2016-01-06'
 column_slug: wallpapers

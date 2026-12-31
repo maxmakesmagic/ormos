@@ -2,7 +2,6 @@
 id: qemrzm3t
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2002-2003-rookie-of-the-year-race
 title: 2002-2003 Rookie of the Year Race
 published: null
 column_slug: event-coverage

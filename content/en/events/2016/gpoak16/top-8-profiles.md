@@ -2,7 +2,6 @@
 id: vm13bf0v
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-01-10'
 column_slug: null

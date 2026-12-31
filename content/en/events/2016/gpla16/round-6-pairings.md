@@ -2,7 +2,6 @@
 id: 6qya45e6
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-05-21'
 column_slug: null

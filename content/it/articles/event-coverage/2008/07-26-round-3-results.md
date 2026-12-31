@@ -2,7 +2,6 @@
 id: yz7y21vs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-3-results
 title: Round 3 Results
 published: '2008-07-26'
 column_slug: event-coverage

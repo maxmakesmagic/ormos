@@ -2,7 +2,6 @@
 id: 40marmxq
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-18-july-18-2016-banned-and-restricted-announcement
 title: July 18, 2016 Banned and Restricted Announcement
 published: '2016-07-18'
 column_slug: feature

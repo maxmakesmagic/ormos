@@ -2,7 +2,6 @@
 id: n572qq5w
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-10-seeing-red
 title: 'Round 10: Seeing Red'
 published: '2014-02-22'
 column_slug: null

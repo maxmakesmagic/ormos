@@ -2,7 +2,6 @@
 id: dcqg5bw8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-monlevade-monstrous-in-buenos-aires
 title: Monlevade Monstrous in Buenos Aires
 published: '2014-03-16'
 column_slug: daily-deck

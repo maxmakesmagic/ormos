@@ -2,7 +2,6 @@
 id: w0p663jn
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-21-single-card-strategies
 title: Single-Card Strategies
 published: '2018-06-21'
 column_slug: card-preview

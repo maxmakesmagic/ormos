@@ -2,7 +2,6 @@
 id: 5mjhch2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-noah-boeken-vs-olivier-ruel
 title: 'Semifinals: Noah Boeken vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

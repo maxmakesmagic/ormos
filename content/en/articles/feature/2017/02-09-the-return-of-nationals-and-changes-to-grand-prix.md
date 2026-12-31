@@ -2,7 +2,6 @@
 id: gftxzjab
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-09-the-return-of-nationals-and-changes-to-grand-prix
 title: The Return of Nationals and Changes to Grand Prix
 published: '2017-02-09'
 column_slug: feature

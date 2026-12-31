@@ -2,7 +2,6 @@
 id: j01cc8tt
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/player-disqualified-from-pro-tour-dragons-of-tarkir
 title: Player Disqualified from Pro Tour Dragons of Tarkir
 published: '2015-04-11'
 column_slug: null

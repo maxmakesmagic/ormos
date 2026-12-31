@@ -2,7 +2,6 @@
 id: b11x32pg
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-04-braincat
 title: Braincat
 published: '2008-03-04'
 column_slug: arcana

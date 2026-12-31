@@ -2,7 +2,6 @@
 id: gqq16f8r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-dan-omahoney-schwartz-vs-matt-vienneau
 title: 'Round 4 Feature Match: Dan O''Mahoney-Schwartz vs. Matt Vienneau'
 published: null
 column_slug: event-coverage

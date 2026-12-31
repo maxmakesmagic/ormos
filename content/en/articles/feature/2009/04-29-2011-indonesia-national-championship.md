@@ -2,7 +2,6 @@
 id: sp87v3dk
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-29-2011-indonesia-national-championship
 title: 2011 Indonesia National Championship
 published: '2009-04-29'
 column_slug: feature

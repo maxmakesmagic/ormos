@@ -2,7 +2,6 @@
 id: m999mv6j
 kind: event
 lang: en
-path: /en/events/2002/deckclinic/the-deck-clinic-scrambled-eggs
 title: 'The Deck Clinic: Scrambled Eggs'
 published: '2002-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vqdsqet7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-final-standings
 title: Grand Prix Montreal Coverage Final Standings
 published: '2014-03-16'
 column_slug: event-coverage

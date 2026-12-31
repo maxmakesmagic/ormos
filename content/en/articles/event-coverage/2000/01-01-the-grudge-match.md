@@ -2,7 +2,6 @@
 id: p97wvg4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-grudge-match
 title: The Grudge Match
 published: '2000-01-01'
 column_slug: event-coverage

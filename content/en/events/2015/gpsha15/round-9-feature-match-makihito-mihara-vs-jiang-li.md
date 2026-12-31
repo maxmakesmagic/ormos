@@ -2,7 +2,6 @@
 id: 0hcfyd3g
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/round-9-feature-match-makihito-mihara-vs-jiang-li
 title: 'Round 9 Feature Match: Makihito Mihara vs. Jiang Li'
 published: '2015-05-16'
 column_slug: null

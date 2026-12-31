@@ -2,7 +2,6 @@
 id: w16vp8fe
 kind: event
 lang: dan
-path: /dan/events/2017/team-draft-super-league-2017-08-29-0/team-draft-super-league
 title: Team Draft Super League
 published: '2017-08-29'
 column_slug: null

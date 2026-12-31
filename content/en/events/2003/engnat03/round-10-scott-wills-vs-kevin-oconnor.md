@@ -2,7 +2,6 @@
 id: hjxepdca
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-10-scott-wills-vs-kevin-oconnor
 title: 'Round 10: Scott Wills vs Kevin O’Connor'
 published: null
 column_slug: null

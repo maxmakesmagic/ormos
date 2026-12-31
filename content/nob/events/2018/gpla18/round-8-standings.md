@@ -2,7 +2,6 @@
 id: zqzfa3tz
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-8-standings
 title: Round 8 Standings
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mqfarrp7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-leveling-up
 title: LEVELING UP
 published: '2014-06-15'
 column_slug: uncategorised

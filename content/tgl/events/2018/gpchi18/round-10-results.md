@@ -2,7 +2,6 @@
 id: w98x4vrb
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-10-results
 title: Round 10 Results
 published: '2018-07-18'
 column_slug: null

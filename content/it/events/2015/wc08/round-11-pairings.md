@@ -2,7 +2,6 @@
 id: tqgtyda2
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2008-12-13'
 column_slug: null

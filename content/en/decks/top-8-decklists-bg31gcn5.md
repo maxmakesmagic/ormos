@@ -2,7 +2,6 @@
 id: bg31gcn5
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-bg31gcn5
 title: 2017 England National Championship Tournament Results & Decklists
 published: null
 event_code: null

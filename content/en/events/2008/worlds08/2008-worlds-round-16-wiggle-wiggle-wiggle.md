@@ -2,7 +2,6 @@
 id: cngt95tv
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-16-wiggle-wiggle-wiggle
 title: '2008 Worlds Round 16: Wiggle, Wiggle, Wiggle!'
 published: null
 column_slug: null

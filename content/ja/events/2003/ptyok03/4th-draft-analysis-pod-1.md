@@ -2,7 +2,6 @@
 id: mrhrfq8g
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/4th-draft-analysis-pod-1
 title: 4th Draft Analysis：Pod 1
 published: null
 column_slug: null

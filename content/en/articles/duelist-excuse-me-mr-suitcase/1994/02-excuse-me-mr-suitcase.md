@@ -2,7 +2,6 @@
 id: 3a07e943
 kind: article
 lang: en
-path: /en/articles/duelist-excuse-me-mr-suitcase/1994/02-excuse-me-mr-suitcase
 title: Excuse Me, Mr. Suitcase?
 published: '1994'
 column_slug: duelist-excuse-me-mr-suitcase

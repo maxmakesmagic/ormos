@@ -2,7 +2,6 @@
 id: zchs8qew
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

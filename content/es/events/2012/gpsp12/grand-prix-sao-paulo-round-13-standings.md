@@ -2,7 +2,6 @@
 id: n1ws9xgc
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-13-standings
 title: Grand Prix São Paulo Round 13 Standings
 published: '2012-07-22'
 column_slug: null

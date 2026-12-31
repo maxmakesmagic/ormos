@@ -2,7 +2,6 @@
 id: r5knga43
 kind: event
 lang: en
-path: /en/events/2013/gpstr13/coverage-of-grand-prix-strasbourg-day-2-2
 title: Coverage of Grand Prix Strasbourg Day 2
 published: '2013-04-14'
 column_slug: null

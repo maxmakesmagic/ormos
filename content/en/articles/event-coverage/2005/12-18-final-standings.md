@@ -2,7 +2,6 @@
 id: j1ydtyt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-final-standings
 title: Final Standings
 published: '2005-12-18'
 column_slug: event-coverage

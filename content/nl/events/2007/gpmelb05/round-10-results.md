@@ -2,7 +2,6 @@
 id: raj9jx2e
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: khxr0qxd
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-01-07'
 column_slug: null

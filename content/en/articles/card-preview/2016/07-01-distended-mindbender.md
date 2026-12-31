@@ -2,7 +2,6 @@
 id: g0ppvwne
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/07-01-distended-mindbender
 title: Distended Mindbender
 published: '2016-07-01'
 column_slug: card-preview

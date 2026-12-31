@@ -2,7 +2,6 @@
 id: 2dmfp8qa
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/06-09-auratouched-magery
 title: Auratouched Magery
 published: '2010-06-09'
 column_slug: savortheflavor

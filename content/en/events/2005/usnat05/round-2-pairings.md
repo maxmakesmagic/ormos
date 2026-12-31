@@ -2,7 +2,6 @@
 id: mgtxjgya
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

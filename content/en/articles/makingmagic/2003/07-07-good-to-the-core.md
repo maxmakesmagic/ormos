@@ -2,7 +2,6 @@
 id: vm5k71e0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/07-07-good-to-the-core
 title: Good to the Core
 published: '2003-07-07'
 column_slug: makingmagic

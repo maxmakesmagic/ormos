@@ -2,7 +2,6 @@
 id: nqwdcm24
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/07-13-open-events-july-2006
 title: Open Events – July 2006
 published: '2006-07-13'
 column_slug: magiconline

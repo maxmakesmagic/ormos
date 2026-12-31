@@ -2,7 +2,6 @@
 id: xxjhc3m6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-6-standings-by-score-4
 title: Round 6 Standings (by Score)
 published: null
 column_slug: event-coverage

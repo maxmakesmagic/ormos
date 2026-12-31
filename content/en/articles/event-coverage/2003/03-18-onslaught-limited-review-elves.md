@@ -2,7 +2,6 @@
 id: 1yn46334
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-18-onslaught-limited-review-elves
 title: 'Onslaught Limited Review: Elves'
 published: '2003-03-18'
 column_slug: event-coverage

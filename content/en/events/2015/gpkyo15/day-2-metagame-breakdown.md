@@ -2,7 +2,6 @@
 id: q6anr0n1
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-04-18'
 column_slug: null

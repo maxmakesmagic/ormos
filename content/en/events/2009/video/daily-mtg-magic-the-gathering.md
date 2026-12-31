@@ -2,7 +2,6 @@
 id: 47tshzk8
 kind: event
 lang: en
-path: /en/events/2009/video/daily-mtg-magic-the-gathering
 title: 'Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

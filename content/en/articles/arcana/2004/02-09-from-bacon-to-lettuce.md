@@ -2,7 +2,6 @@
 id: da6radjc
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-09-from-bacon-to-lettuce
 title: From "Bacon" to "Lettuce"
 published: '2004-02-09'
 column_slug: arcana

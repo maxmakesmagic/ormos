@@ -2,7 +2,6 @@
 id: 8cwc68fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-06-grand-prix-kansas-city-round-8-results
 title: Grand Prix Kansas City Round 8 Results
 published: '2013-07-06'
 column_slug: event-coverage

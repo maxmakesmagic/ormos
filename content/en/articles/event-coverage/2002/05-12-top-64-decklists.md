@@ -2,7 +2,6 @@
 id: wp532ydg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-top-64-decklists
 title: Top 64 Decklists
 published: '2002-05-12'
 column_slug: event-coverage

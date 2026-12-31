@@ -2,7 +2,6 @@
 id: 0jhp033n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-orlando-2018
 title: Grand Prix Orlando 2018
 published: null
 column_slug: event-coverage

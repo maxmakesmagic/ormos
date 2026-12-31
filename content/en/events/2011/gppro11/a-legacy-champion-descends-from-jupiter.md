@@ -2,7 +2,6 @@
 id: fwphg9xf
 kind: event
 lang: en
-path: /en/events/2011/gppro11/a-legacy-champion-descends-from-jupiter
 title: A Legacy Champion Descends from Jupiter
 published: '2011-05-29'
 column_slug: null

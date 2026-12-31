@@ -2,7 +2,6 @@
 id: k8m3b1n6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-feature-match-kenny-hsiung-vs-mauro-bongiovanni
 title: 'Round 12 Feature Match: Kenny Hsiung vs. Mauro Bongiovanni'
 published: '2015-12-18'
 column_slug: event-coverage

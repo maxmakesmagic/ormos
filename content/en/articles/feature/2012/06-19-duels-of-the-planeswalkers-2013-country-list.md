@@ -2,7 +2,6 @@
 id: nbzqd2ry
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-19-duels-of-the-planeswalkers-2013-country-list
 title: Duels of the Planeswalkers 2013 Country List
 published: '2012-06-19'
 column_slug: feature

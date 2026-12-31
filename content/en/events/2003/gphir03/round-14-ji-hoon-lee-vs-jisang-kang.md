@@ -2,7 +2,6 @@
 id: 5yg9dsez
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-14-ji-hoon-lee-vs-jisang-kang
 title: 'Round 14: Ji-Hoon Lee vs. Jisang Kang'
 published: null
 column_slug: null

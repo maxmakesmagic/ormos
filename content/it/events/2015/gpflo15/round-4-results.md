@@ -2,7 +2,6 @@
 id: z5bjdkw6
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-4-results
 title: ROUND 4 Results
 published: '2015-05-16'
 column_slug: null

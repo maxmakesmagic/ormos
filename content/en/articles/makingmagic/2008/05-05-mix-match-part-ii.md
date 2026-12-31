@@ -2,7 +2,6 @@
 id: 439t3n8w
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/05-05-mix-match-part-ii
 title: Mix & Match, Part II
 published: '2008-05-05'
 column_slug: makingmagic

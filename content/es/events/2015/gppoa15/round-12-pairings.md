@@ -2,7 +2,6 @@
 id: 1csjty4g
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-11-01'
 column_slug: null

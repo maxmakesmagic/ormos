@@ -2,7 +2,6 @@
 id: r3yrdq99
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-02-07'
 column_slug: null

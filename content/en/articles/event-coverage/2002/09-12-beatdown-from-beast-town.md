@@ -2,7 +2,6 @@
 id: hf8c4sjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-12-beatdown-from-beast-town
 title: Beatdown from Beast Town
 published: '2002-09-12'
 column_slug: event-coverage

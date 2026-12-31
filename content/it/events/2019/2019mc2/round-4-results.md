@@ -2,7 +2,6 @@
 id: 020ybb8a
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-4-results
 title: Round 4 Results
 published: '2019-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7bqxb74b
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-30-ravnica-theme-deck-1
 title: 'Ravnica Theme Deck #1'
 published: '2005-08-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ydkwg9b9
 kind: event
 lang: jav
-path: /jav/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-9-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 9 Pairings
 published: '2014-01-25'
 column_slug: null

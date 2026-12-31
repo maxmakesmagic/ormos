@@ -2,7 +2,6 @@
 id: 518txn0d
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

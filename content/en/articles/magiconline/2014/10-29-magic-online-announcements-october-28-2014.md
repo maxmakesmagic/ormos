@@ -2,7 +2,6 @@
 id: nrz7436f
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-29-magic-online-announcements-october-28-2014
 title: Magic Online Announcements October 28, 2014
 published: '2014-10-29'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: aymt2edt
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/04-07-phyrexian-ponderings
 title: Phyrexian Ponderings
 published: '2011-04-07'
 column_slug: from-the-lab

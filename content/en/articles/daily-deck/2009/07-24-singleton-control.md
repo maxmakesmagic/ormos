@@ -2,7 +2,6 @@
 id: fdvy530a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-24-singleton-control
 title: Singleton Control
 published: '2009-07-24'
 column_slug: daily-deck

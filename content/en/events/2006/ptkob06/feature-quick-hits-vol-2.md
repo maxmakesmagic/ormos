@@ -2,7 +2,6 @@
 id: p61ted7x
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/feature-quick-hits-vol-2
 title: 'Feature: Quick Hits, vol. 2'
 published: null
 column_slug: null

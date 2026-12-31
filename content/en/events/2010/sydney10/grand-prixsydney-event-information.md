@@ -2,7 +2,6 @@
 id: f5gc2s99
 kind: event
 lang: en
-path: /en/events/2010/sydney10/grand-prixsydney-event-information
 title: Grand Prix–Sydney Event Information
 published: '2010-08-04'
 column_slug: null

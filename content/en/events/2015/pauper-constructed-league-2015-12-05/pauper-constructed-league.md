@@ -2,7 +2,6 @@
 id: vtscvvtx
 kind: event
 lang: en
-path: /en/events/2015/pauper-constructed-league-2015-12-05/pauper-constructed-league
 title: Pauper Constructed League
 published: '2015-12-05'
 column_slug: null

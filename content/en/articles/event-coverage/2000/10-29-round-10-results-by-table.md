@@ -2,7 +2,6 @@
 id: 207p16sf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-10-results-by-table
 title: Round 10 Results (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

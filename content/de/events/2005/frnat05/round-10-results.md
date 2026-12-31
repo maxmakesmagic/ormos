@@ -2,7 +2,6 @@
 id: 31gtxazq
 kind: event
 lang: de
-path: /de/events/2005/frnat05/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

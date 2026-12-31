@@ -2,7 +2,6 @@
 id: rth4ep97
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-japan
 title: 'Wise Words: Japan'
 published: '2003-06-13'
 column_slug: null

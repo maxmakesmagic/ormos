@@ -2,7 +2,6 @@
 id: nt6156pp
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-7-who-is-the-feature-match
 title: 'Round 7: Who is the Feature Match?'
 published: '2010-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 66dkdrvv
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

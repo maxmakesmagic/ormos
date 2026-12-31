@@ -2,7 +2,6 @@
 id: 8qffp96m
 kind: event
 lang: en
-path: /en/events/2014/2014wc/semifinals-patrick-chapin-vs-kentaro-yamamoto
 title: 'SEMIFINALS: PATRICK CHAPIN VS. KENTARO YAMAMOTO'
 published: '2014-12-07'
 column_slug: null

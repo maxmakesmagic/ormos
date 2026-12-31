@@ -2,7 +2,6 @@
 id: pta2bs4a
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-1-results-blue-bracket
 title: 'Grand-Prix Hanover: Round 1 Results (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

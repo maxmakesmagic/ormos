@@ -2,7 +2,6 @@
 id: bag55kds
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-06-greetings-and-exertations
 title: Greetings and Exertations
 published: '2017-04-06'
 column_slug: feature

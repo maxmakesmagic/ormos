@@ -2,7 +2,6 @@
 id: ar3z5b8m
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-24-april-magic-tournament-rules-release-notes
 title: April Magic Tournament Rules Release Notes
 published: '2017-04-24'
 column_slug: feature

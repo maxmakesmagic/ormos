@@ -2,7 +2,6 @@
 id: kgs0rzvb
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-stage-1-round-3-feature-match-clearing-the-first-hurdle
 title: 'Stage 1 Round 3 Feature Match: Clearing the First Hurdle'
 published: '2013-08-03'
 column_slug: feature

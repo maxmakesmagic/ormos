@@ -2,7 +2,6 @@
 id: 8j64pfph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-round-5-feature-match-something-wicked-this-way-comers-2
 title: 'Round 5 Feature Match: Something Wicked This Way Comers'
 published: '2012-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6zbx822j
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2022-03-06/vintage-league
 title: Vintage League
 published: '2022-03-06'
 column_slug: null

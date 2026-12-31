@@ -2,7 +2,6 @@
 id: zxdvx1q2
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-03-guild-riddles-2
 title: Guild Riddles
 published: '2012-10-03'
 column_slug: arcana

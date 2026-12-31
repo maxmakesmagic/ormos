@@ -2,7 +2,6 @@
 id: pknwhfvk
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/08-14-burninate-the-commander-side
 title: Burninate the Commander Side
 published: '2014-08-14'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: fsksqpv3
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/vs
 title: '団体戦決勝: ドイツ vs アメリカ'
 published: null
 column_slug: null

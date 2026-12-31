@@ -2,7 +2,6 @@
 id: 7d7nwt7k
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/03-24-budget-elves
 title: Budget Elves
 published: '2010-03-24'
 column_slug: buildingonabudget

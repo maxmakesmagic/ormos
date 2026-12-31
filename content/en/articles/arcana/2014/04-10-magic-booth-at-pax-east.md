@@ -2,7 +2,6 @@
 id: 6d68hzd6
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-10-magic-booth-at-pax-east
 title: Magic Booth at PAX East
 published: '2014-04-10'
 column_slug: arcana

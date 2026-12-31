@@ -2,7 +2,6 @@
 id: xpyw74vr
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-04-11'
 column_slug: null

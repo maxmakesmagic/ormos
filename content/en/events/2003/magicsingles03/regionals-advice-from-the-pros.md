@@ -2,7 +2,6 @@
 id: jq5n34tf
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/regionals-advice-from-the-pros
 title: Regionals Advice from the Pros
 published: null
 column_slug: null

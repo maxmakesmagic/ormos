@@ -2,7 +2,6 @@
 id: 9av25pfz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/02-10-pairings-round-8
 title: Pairings Round 8
 published: '2012-02-10'
 column_slug: event-coverage

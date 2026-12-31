@@ -2,7 +2,6 @@
 id: j0ennz84
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-01-25'
 column_slug: null

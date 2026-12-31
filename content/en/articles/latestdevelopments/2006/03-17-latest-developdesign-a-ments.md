@@ -2,7 +2,6 @@
 id: vw92hsva
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/03-17-latest-developdesign-a-ments
 title: Latest DevelopDesign-a-ments
 published: '2006-03-17'
 column_slug: latestdevelopments

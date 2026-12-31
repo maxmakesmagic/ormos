@@ -2,7 +2,6 @@
 id: mbyqxdc0
 kind: event
 lang: en
-path: /en/events/2015/gppoa15/round-11-feature-match-marcos-paulo-de-jesus-freitas-naya-zoo-vs-caua-roca
 title: 'Round 11 Feature Match: Marcos Paulo De Jesus Freitas (Naya Zoo) VS Caua Roca
   (Pyromancer Ascension)'
 published: '2015-11-01'

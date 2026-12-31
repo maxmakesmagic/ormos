@@ -2,7 +2,6 @@
 id: wghdated
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-5-results
 title: Round 5 Results
 published: '2010-08-07'
 column_slug: null

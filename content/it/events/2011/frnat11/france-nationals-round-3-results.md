@@ -2,7 +2,6 @@
 id: t3x9ky5d
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-3-results
 title: 'France Nationals: Round 3 Results'
 published: '2011-07-22'
 column_slug: null

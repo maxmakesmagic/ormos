@@ -2,7 +2,6 @@
 id: 8a2v5xm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-4-pairings
 title: Round 4 Pairings
 published: '2003-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1bqzkq6y
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/round-9-results
 title: Round 9 Results
 published: '2010-08-21'
 column_slug: null

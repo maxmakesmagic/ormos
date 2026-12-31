@@ -2,7 +2,6 @@
 id: 8mp42za5
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-blog-day-1
 title: '2008 Worlds Blog: Day 1'
 published: '2008-12-11'
 column_slug: null

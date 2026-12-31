@@ -2,7 +2,6 @@
 id: jrnq1th0
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-08-09'
 column_slug: null

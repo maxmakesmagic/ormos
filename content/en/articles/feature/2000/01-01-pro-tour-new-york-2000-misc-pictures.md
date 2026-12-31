@@ -2,7 +2,6 @@
 id: k9wjz9ft
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-misc-pictures
 title: Pro Tour-New York 2000 Misc. Pictures
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: yg7k7t8p
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/05-15-round-12-standings
 title: Round 12 Standings
 published: '2005-05-15'
 column_slug: event-coverage

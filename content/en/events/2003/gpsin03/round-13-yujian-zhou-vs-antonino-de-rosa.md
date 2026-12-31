@@ -2,7 +2,6 @@
 id: wdnxs41p
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-13-yujian-zhou-vs-antonino-de-rosa
 title: 'Round 13: Yujian Zhou vs. Antonino De Rosa'
 published: null
 column_slug: null

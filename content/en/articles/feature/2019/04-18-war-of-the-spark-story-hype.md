@@ -2,7 +2,6 @@
 id: wqyp5vjd
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-18-war-of-the-spark-story-hype
 title: War of the Spark Story Hype
 published: '2019-04-18'
 column_slug: feature

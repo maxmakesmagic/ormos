@@ -2,7 +2,6 @@
 id: nzwska3s
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/08-28-answering-a-burning-question
 title: Answering A Burning Question
 published: '2003-08-28'
 column_slug: magiconline

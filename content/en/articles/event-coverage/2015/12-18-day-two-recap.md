@@ -2,7 +2,6 @@
 id: 0cn6dngk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-day-two-recap
 title: Day Two Recap
 published: '2015-12-18'
 column_slug: event-coverage

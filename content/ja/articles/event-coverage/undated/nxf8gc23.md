@@ -2,7 +2,6 @@
 id: nxf8gc23
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/nxf8gc23
 title: ～強迫するのも楽じゃない～ 第三回：トーメントプレリリースとか
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g590jwhr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-22-som-block-constructed-daily-178393510
 title: 'SOM Block Constructed Daily #178393510'
 published: '2010-11-22'
 column_slug: magic-online-results

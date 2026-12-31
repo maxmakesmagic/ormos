@@ -2,7 +2,6 @@
 id: akfjkfcy
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-archetype-breakdown-for-pro-tour-avacyn-restored
 title: 'Feature: Archetype Breakdown for Pro Tour Avacyn Restored'
 published: '2012-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0wzqhttj
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-04-18'
 column_slug: null

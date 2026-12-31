@@ -2,7 +2,6 @@
 id: h9xn07se
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-draft-2-pods
 title: Draft 2 Pods
 published: '2002-02-24'
 column_slug: event-coverage

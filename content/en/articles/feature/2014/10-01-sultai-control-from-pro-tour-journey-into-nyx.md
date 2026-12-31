@@ -2,7 +2,6 @@
 id: vx9wcz6z
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-01-sultai-control-from-pro-tour-journey-into-nyx
 title: Sultai Control from Pro Tour Journey into Nyx
 published: '2014-10-01'
 column_slug: feature

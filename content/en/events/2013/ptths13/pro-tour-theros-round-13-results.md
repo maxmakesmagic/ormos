@@ -2,7 +2,6 @@
 id: h9ve6ehp
 kind: event
 lang: en
-path: /en/events/2013/ptths13/pro-tour-theros-round-13-results
 title: Pro Tour Theros Round 13 Results
 published: '2013-10-12'
 column_slug: null

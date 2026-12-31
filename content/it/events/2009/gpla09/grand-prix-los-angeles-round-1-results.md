@@ -2,7 +2,6 @@
 id: 0kv6rxgc
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-1-results
 title: 'Grand-Prix Los Angeles: Round 1 Results'
 published: '2008-10-18'
 column_slug: null

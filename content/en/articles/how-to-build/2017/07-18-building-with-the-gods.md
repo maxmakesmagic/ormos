@@ -2,7 +2,6 @@
 id: ysztm61t
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/07-18-building-with-the-gods
 title: Building with the Gods
 published: '2017-07-18'
 column_slug: how-to-build

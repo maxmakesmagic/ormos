@@ -2,7 +2,6 @@
 id: 1pq6q8dw
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/4-vs
 title: 'ラウンド 4: 桧垣貴生 vs. 渡辺仁人'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 66nwxych
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-final-pairing
 title: Final Pairing
 published: '2000-01-01'
 column_slug: feature

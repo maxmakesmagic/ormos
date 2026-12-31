@@ -2,7 +2,6 @@
 id: 2enzt8j0
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-1-results
 title: Grand Prix Singapore 05 - Round 1 Results
 published: null
 column_slug: null

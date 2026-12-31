@@ -2,7 +2,6 @@
 id: kgr1gwst
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-20-guilds-of-ravnica-release-notes
 title: Guilds of Ravnica Release Notes
 published: '2018-09-20'
 column_slug: feature

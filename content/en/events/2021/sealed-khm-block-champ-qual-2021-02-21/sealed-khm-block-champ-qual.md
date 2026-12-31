@@ -2,7 +2,6 @@
 id: z3wswr28
 kind: event
 lang: en
-path: /en/events/2021/sealed-khm-block-champ-qual-2021-02-21/sealed-khm-block-champ-qual
 title: Sealed KHM Block Champ Qual
 published: '2021-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 39jbfta2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-sunday-1-24-p-m-around-the-world-with-five-things
 title: Sunday, 1:24 p.m. - Around the World with five...Things
 published: '2011-09-18'
 column_slug: event-coverage

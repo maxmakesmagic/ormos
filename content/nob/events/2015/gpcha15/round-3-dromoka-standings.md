@@ -2,7 +2,6 @@
 id: ykfqe3sc
 kind: event
 lang: nob
-path: /nob/events/2015/gpcha15/round-3-dromoka-standings
 title: ROUND 3 DROMOKA STANDINGS
 published: '2015-06-13'
 column_slug: null

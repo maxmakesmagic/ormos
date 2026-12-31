@@ -2,7 +2,6 @@
 id: 9gnyqv13
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-11-murders-at-karlov-manor-episode-5-chains-of-expectation
 title: 'Murders at Karlov Manor | Episode 5: Chains of Expectation'
 published: '2024-01-11'
 column_slug: magic-story

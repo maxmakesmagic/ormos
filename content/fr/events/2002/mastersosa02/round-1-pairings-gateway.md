@@ -2,7 +2,6 @@
 id: 54bmhfhw
 kind: event
 lang: fr
-path: /fr/events/2002/mastersosa02/round-1-pairings-gateway
 title: Round 1 Pairings - Gateway
 published: null
 column_slug: null

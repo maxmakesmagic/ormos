@@ -2,7 +2,6 @@
 id: zzpj6qmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghairound-11-results
 title: Grand Prix ShanghaiRound 11 Results
 published: '2012-07-29'
 column_slug: event-coverage

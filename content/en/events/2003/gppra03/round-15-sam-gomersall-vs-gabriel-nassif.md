@@ -2,7 +2,6 @@
 id: gyah818k
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-15-sam-gomersall-vs-gabriel-nassif
 title: 'Round 15: Sam Gomersall vs. Gabriel Nassif'
 published: null
 column_slug: null

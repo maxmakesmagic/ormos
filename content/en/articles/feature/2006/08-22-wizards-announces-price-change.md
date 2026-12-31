@@ -2,7 +2,6 @@
 id: jrf3xjap
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-22-wizards-announces-price-change
 title: Wizards Announces Price Change
 published: '2006-08-22'
 column_slug: feature

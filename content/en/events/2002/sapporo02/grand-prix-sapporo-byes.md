@@ -2,7 +2,6 @@
 id: 1q9hkn6h
 kind: event
 lang: en
-path: /en/events/2002/sapporo02/grand-prix-sapporo-byes
 title: Grand Prix Sapporo Byes
 published: null
 column_slug: null

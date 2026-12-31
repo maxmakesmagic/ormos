@@ -2,7 +2,6 @@
 id: 61qrvba2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-12-pairings-by-player
 title: Round 12 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

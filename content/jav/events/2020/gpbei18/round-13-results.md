@@ -2,7 +2,6 @@
 id: 0hjq6srp
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-13-results
 title: Round 13 Results
 published: '2018-05-04'
 column_slug: null

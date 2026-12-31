@@ -2,7 +2,6 @@
 id: 4trkspfg
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-17-round-2-pairings
 title: Round 2 Pairings
 published: '2006-03-17'
 column_slug: event-coverage

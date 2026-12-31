@@ -2,7 +2,6 @@
 id: r2p0d251
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-11-posts-at-the-border
 title: Posts at the Border
 published: '2009-05-11'
 column_slug: arcana

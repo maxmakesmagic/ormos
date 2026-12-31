@@ -6,9 +6,11 @@ The archive stores article and event pages as Markdown files in [`content/`](../
 
 From the root of a full checkout, run `uv run --locked python -m ormos.check_paths`. The command reads every Markdown file under `content/` and reports files whose locations disagree with their YAML headers. The archive build on GitHub also [checks download links](#media-links).
 
-The file for an article with `path: /en/articles/wallpapers/2003/08-29-ancient-tomb` belongs at `content/en/articles/wallpapers/2003/08-29-ancient-tomb.md`. Use the language, `column_slug` and publication year for the directories. Use `undated` if the publication date is unknown.
+The file location gives the page its URL. For example, `content/en/articles/wallpapers/2003/08-29-ancient-tomb.md` publishes at `/en/articles/wallpapers/2003/08-29-ancient-tomb`. Omit the top-level `path` from the header. Keep paths to other pages in `reprint_of` and `associated_pages`.
 
-When you move a file, update its `path`, internal links, Wizards URL mappings and search plan. Redirect the old URL in `data/redirects.jsonl` and update any earlier redirects to point directly to the new URL. Keep the article ID.
+For articles, use the language, `column_slug` and publication year for the directories. Use `undated` if the publication date is unknown. For coverage under `content/<language>/events/<year>/<event-code>/`, use the year of the event, even if Wizards published the coverage the following year.
+
+When you move a file, keep its ID. Update internal links and Wizards URL mappings. Replace the old URL in its existing position in `data/search-plan.json`. Redirect the old URL in `data/redirects.jsonl` and update any earlier redirects to point directly to the new URL.
 
 ## Add an archivist's note
 
@@ -179,7 +181,7 @@ For a Gatherer `Image.ashx` URL, match the scan to the printing shown on the pag
 
 The builder lists each story directory under `/minisites`. Register a new directory under `story_directories` in [config.toml](../src/ormos/config.toml). Use its public path as the key and the text of the return link as the value. Put the directory and its children in `content/story/`, for example `multiverse.md` and `multiverse/faq.md`.
 
-Use `kind: story` and omit the article column. Put plane profiles in `content/story/planes/` and Planeswalker profiles in `content/story/planeswalkers/`. Match the `path` to the file and set `image` to the portrait on `i.ormos.uk`. Link each new profile from [Planes](../content/story/planes.md) or [Planeswalkers](../content/story/planeswalkers.md).
+Use `kind: story` and omit the article column. Put plane profiles in `content/story/planes/` and Planeswalker profiles in `content/story/planeswalkers/`. Set `image` to the portrait on `i.ormos.uk`. Link each new profile from [Planes](../content/story/planes.md) or [Planeswalkers](../content/story/planeswalkers.md).
 
 Keep the original capture details and list other verified Wizards addresses under `source_aliases`. Include the full query string for addresses such as `default.asp?x=magic/products/storylineFAQ`. The builder recognizes Drupal nodes with or without the English prefix.
 

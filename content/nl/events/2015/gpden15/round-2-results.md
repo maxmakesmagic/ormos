@@ -2,7 +2,6 @@
 id: e6aj5hsq
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-01-03'
 column_slug: null

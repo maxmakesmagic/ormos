@@ -2,7 +2,6 @@
 id: 7cvfj9zw
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/phoenix-foundation-vs-2020
 title: '決勝: Phoenix Foundation vs. 2020'
 published: null
 column_slug: null

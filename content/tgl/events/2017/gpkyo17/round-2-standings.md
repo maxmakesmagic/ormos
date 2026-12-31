@@ -2,7 +2,6 @@
 id: 2jjx9vx2
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-07-22'
 column_slug: null

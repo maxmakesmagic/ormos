@@ -2,7 +2,6 @@
 id: kt151xdj
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/video-feature-day-3-wrap-up
 title: 'Video Feature: Day 3 Wrap-up'
 published: '2012-02-12'
 column_slug: null

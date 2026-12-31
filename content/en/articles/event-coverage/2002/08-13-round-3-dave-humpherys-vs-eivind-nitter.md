@@ -2,7 +2,6 @@
 id: jct9qzhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-3-dave-humpherys-vs-eivind-nitter
 title: 'Round 3: Dave Humpherys vs. Eivind Nitter'
 published: '2002-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 65btmkec
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-06-announcing-magic-2011
 title: Announcing Magic 2011
 published: '2010-01-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3pbgfrdq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/03-08-beg-borrow-steal
 title: Beg, Borrow, Steal
 published: '2006-03-08'
 column_slug: houseofcards

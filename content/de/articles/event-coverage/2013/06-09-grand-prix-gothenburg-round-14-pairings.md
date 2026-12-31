@@ -2,7 +2,6 @@
 id: grmfbvv6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-14-pairings
 title: Grand Prix Gothenburg Round 14 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

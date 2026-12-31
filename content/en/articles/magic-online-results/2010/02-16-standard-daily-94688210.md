@@ -2,7 +2,6 @@
 id: rvsxa59d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-16-standard-daily-94688210
 title: 'Standard Daily #94688210'
 published: '2010-02-16'
 column_slug: magic-online-results

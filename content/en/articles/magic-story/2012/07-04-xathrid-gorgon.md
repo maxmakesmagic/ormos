@@ -2,7 +2,6 @@
 id: 2ykzw599
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/07-04-xathrid-gorgon
 title: Xathrid Gorgon
 published: '2012-07-04'
 column_slug: magic-story

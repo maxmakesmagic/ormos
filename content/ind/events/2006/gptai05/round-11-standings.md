@@ -2,7 +2,6 @@
 id: weby66n3
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

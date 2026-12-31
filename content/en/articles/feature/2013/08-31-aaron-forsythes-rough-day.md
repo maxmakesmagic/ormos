@@ -2,7 +2,6 @@
 id: r864jcgn
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-aaron-forsythes-rough-day
 title: Aaron Forsythe's Rough Day
 published: '2013-08-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qbnd13ht
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-07-introducing-oliviers-corner
 title: Introducing Olivier's Corner
 published: '2006-03-07'
 column_slug: olivierscorner

@@ -2,7 +2,6 @@
 id: rewr386q
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-02-27/pioneer-league
 title: Pioneer League
 published: '2020-02-27'
 column_slug: null

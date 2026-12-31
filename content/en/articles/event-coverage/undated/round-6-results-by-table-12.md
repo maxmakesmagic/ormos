@@ -2,7 +2,6 @@
 id: qaxddrw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-table-12
 title: Round 6 Results (by Table)
 published: null
 column_slug: event-coverage

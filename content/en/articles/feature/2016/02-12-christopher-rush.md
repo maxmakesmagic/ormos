@@ -2,7 +2,6 @@
 id: xybxd32z
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-12-christopher-rush
 title: Christopher Rush
 published: '2016-02-12'
 column_slug: feature

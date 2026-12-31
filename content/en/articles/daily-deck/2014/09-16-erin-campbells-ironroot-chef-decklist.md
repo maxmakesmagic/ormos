@@ -2,7 +2,6 @@
 id: stak4enm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-16-erin-campbells-ironroot-chef-decklist
 title: Erin Campbell’s Ironroot Chef Decklist
 published: '2014-09-16'
 column_slug: daily-deck

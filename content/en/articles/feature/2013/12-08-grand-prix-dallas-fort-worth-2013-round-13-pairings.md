@@ -2,7 +2,6 @@
 id: 83d5qqfy
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-grand-prix-dallas-fort-worth-2013-round-13-pairings
 title: Grand Prix Dallas-Fort Worth 2013 Round 13 Pairings
 published: '2013-12-08'
 column_slug: feature

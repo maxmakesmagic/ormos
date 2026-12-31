@@ -2,7 +2,6 @@
 id: 6mq10pwx
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-20-a-new-coat-of-paint-for-modern-masters-2015-edition
 title: A New Coat of Paint for Modern Masters 2015 Edition
 published: '2015-05-20'
 column_slug: arcana

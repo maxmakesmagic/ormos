@@ -2,7 +2,6 @@
 id: da9y3y4j
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-27-announcement-pro-tour-amsterdam-changes
 title: 'Announcement: Pro Tour Amsterdam Changes'
 published: '2003-11-27'
 column_slug: arcana

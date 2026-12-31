@@ -2,7 +2,6 @@
 id: kgje40q5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1
 title: Twenty Years, Twenty Lessons—Part 1
 published: '2016-05-30'
 column_slug: makingmagic

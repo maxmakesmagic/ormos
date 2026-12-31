@@ -2,7 +2,6 @@
 id: j8zr29w9
 kind: article
 lang: en
-path: /en/articles/draft-viewer/2011/07-06-draft-viewer-7-6-2011
 title: 'Draft Viewer: 7/6/2011'
 published: '2011-07-06'
 column_slug: draft-viewer

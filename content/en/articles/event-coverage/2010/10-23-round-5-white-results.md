@@ -2,7 +2,6 @@
 id: 8cw6vvsg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-5-white-results
 title: Round 5 White Results
 published: '2010-10-23'
 column_slug: event-coverage

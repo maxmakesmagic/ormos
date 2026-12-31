@@ -2,7 +2,6 @@
 id: pk9y3tjg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-finals-zac-elsik-lantern-control-vs-brian-braun-duin-blue-red-splinter-twin
 title: 'Finals: Zac Elsik (Lantern Control) vs. Brian Braun-Duin (Blue-Red Splinter
   Twin)'
 published: '2015-09-13'

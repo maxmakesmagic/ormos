@@ -2,7 +2,6 @@
 id: m6v6mgcw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/05-16-round-4-pairings
 title: Round 4 Pairings
 published: '2018-05-16'
 column_slug: event-coverage

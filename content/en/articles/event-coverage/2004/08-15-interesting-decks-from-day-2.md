@@ -2,7 +2,6 @@
 id: yxamnb32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-interesting-decks-from-day-2
 title: Interesting Decks from Day 2
 published: '2004-08-15'
 column_slug: event-coverage

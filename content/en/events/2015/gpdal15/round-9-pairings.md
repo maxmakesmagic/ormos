@@ -2,7 +2,6 @@
 id: 7jbe02ke
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-07-25'
 column_slug: null

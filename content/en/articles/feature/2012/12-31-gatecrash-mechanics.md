@@ -2,7 +2,6 @@
 id: 5vw6brmh
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-31-gatecrash-mechanics
 title: Gatecrash Mechanics
 published: '2012-12-31'
 column_slug: feature

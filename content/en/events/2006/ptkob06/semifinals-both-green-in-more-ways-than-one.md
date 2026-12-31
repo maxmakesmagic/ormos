@@ -2,7 +2,6 @@
 id: q7kgb7qe
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/semifinals-both-green-in-more-ways-than-one
 title: 'Semifinals: Both Green – In More Ways Than One'
 published: null
 column_slug: null

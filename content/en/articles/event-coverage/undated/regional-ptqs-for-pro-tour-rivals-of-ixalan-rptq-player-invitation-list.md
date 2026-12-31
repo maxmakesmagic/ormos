@@ -2,7 +2,6 @@
 id: sgjzb14n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-rivals-of-ixalan-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Rivals of Ixalan - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

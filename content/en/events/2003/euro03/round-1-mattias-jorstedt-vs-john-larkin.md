@@ -2,7 +2,6 @@
 id: p5gmvrpa
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-1-mattias-jorstedt-vs-john-larkin
 title: 'Round 1: Mattias Jorstedt vs. John Larkin'
 published: null
 column_slug: null

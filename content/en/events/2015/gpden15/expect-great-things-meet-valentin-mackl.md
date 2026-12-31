@@ -2,7 +2,6 @@
 id: 7m1d1z74
 kind: event
 lang: en
-path: /en/events/2015/gpden15/expect-great-things-meet-valentin-mackl
 title: EXPECT GREAT THINGS - MEET VALENTIN MACKL
 published: '2015-01-04'
 column_slug: null

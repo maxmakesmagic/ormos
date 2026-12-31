@@ -2,7 +2,6 @@
 id: ve841fnd
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-6
 title: 'Green Bracket: Standings Round 6'
 published: '2008-10-18'
 column_slug: null

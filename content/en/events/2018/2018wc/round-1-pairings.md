@@ -2,7 +2,6 @@
 id: jcvr3tqr
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-1-pairings
 title: Round 1 Pairings
 published: '2018-09-19'
 column_slug: null

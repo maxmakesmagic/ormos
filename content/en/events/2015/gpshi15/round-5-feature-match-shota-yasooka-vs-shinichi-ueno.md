@@ -2,7 +2,6 @@
 id: nxpbha4y
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/round-5-feature-match-shota-yasooka-vs-shinichi-ueno
 title: 'ROUND 5 FEATURE MATCH: SHOTA YASOOKA VS. SHINICHI UENO'
 published: '2015-01-10'
 column_slug: null

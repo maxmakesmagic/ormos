@@ -2,7 +2,6 @@
 id: 71fymp87
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/03-15-card-advantage-a-brief-overview
 title: 'Card Advantage: A Brief Overview'
 published: '2011-03-15'
 column_slug: limitedinformation

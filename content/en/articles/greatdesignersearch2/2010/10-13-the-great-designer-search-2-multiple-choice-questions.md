@@ -2,7 +2,6 @@
 id: w9k2ae65
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-13-the-great-designer-search-2-multiple-choice-questions
 title: 'The Great Designer Search 2: Multiple Choice Questions'
 published: '2010-10-13'
 column_slug: greatdesignersearch2

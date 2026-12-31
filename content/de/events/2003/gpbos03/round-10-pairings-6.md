@@ -2,7 +2,6 @@
 id: pxra4ssm
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-10-pairings-6
 title: Round 10 Pairings
 published: null
 column_slug: null

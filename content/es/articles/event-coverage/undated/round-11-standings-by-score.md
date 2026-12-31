@@ -2,7 +2,6 @@
 id: hwbx720c
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-11-standings-by-score
 title: Round 11 Standings (by Score)
 published: null
 column_slug: event-coverage

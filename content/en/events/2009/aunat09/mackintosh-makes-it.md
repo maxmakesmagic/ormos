@@ -2,7 +2,6 @@
 id: j581144k
 kind: event
 lang: en
-path: /en/events/2009/aunat09/mackintosh-makes-it
 title: Mackintosh Makes It!
 published: '2009-07-17'
 column_slug: null

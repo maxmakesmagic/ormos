@@ -2,7 +2,6 @@
 id: 5gx49wtw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-2011-united-states-national-championship-pairings-results-and-standings
 title: 2011 United States National Championship - Pairings, Results, and Standings
 published: '2011-08-05'
 column_slug: event-coverage

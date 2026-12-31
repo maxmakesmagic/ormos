@@ -2,7 +2,6 @@
 id: qczy4qy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-best-of-five
 title: Best of Five
 published: '2013-08-01'
 column_slug: event-coverage

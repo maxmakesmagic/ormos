@@ -2,7 +2,6 @@
 id: 6j29e7h1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-24-early-lifegain
 title: Early lifegain
 published: '2002-06-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: aqjk23nt
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-02-21/vintage-challenge
 title: Vintage Challenge
 published: '2022-02-21'
 column_slug: null

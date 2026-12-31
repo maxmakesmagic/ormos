@@ -2,7 +2,6 @@
 id: 6r6m8wjq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-2-results
 title: Round 2 Results
 published: '2003-10-18'
 column_slug: event-coverage

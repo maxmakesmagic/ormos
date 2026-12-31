@@ -2,7 +2,6 @@
 id: sh4rv50t
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-03-grandprix-shizuoka03-trials
 title: grandprix_shizuoka03_trials
 published: '2003-09-03'
 column_slug: feature

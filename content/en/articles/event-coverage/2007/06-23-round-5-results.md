@@ -2,7 +2,6 @@
 id: jz3apbd5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-23-round-5-results
 title: Round 5 Results
 published: '2007-06-23'
 column_slug: event-coverage

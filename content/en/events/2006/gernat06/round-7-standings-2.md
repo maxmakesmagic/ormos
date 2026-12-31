@@ -2,7 +2,6 @@
 id: cjqtdxcp
 kind: event
 lang: en
-path: /en/events/2006/gernat06/round-7-standings-2
 title: Round 7 Standings
 published: null
 column_slug: null

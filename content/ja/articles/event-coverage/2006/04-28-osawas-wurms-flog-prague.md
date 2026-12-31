@@ -2,7 +2,6 @@
 id: c7py0ar1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2006/04-28-osawas-wurms-flog-prague
 title: Osawa’s Wurms Flog Prague!
 published: '2006-04-28'
 column_slug: event-coverage

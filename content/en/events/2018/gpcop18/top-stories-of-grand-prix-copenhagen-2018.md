@@ -2,7 +2,6 @@
 id: argymg2q
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/top-stories-of-grand-prix-copenhagen-2018
 title: Top Stories of Grand Prix Copenhagen 2018
 published: '2018-06-10'
 column_slug: null

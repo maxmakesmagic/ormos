@@ -2,7 +2,6 @@
 id: 6gxhvsgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-pairings-by-table-2
 title: Round 6 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

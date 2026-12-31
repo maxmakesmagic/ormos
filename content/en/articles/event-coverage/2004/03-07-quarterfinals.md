@@ -2,7 +2,6 @@
 id: df5p1mx0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-07-quarterfinals
 title: 'Quarterfinals:'
 published: '2004-03-07'
 column_slug: event-coverage

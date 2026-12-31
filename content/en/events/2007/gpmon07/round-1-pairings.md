@@ -2,7 +2,6 @@
 id: f77250nf
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

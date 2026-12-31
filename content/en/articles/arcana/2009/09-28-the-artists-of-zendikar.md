@@ -2,7 +2,6 @@
 id: 8qc2nbr0
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-28-the-artists-of-zendikar
 title: The Artists of Zendikar
 published: '2009-09-28'
 column_slug: arcana

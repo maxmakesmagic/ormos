@@ -2,7 +2,6 @@
 id: dngtn325
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-decklists-complete-decklists-a-d
 title: 'Decklists: Complete Decklists A - D'
 published: '2006-03-05'
 column_slug: event-coverage

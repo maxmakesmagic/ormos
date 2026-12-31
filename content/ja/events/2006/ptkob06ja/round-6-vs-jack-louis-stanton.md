@@ -2,7 +2,6 @@
 id: qc835dwg
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-6-vs-jack-louis-stanton
 title: 'Round 6: 浅原 晃(神奈川) vs. Jack Louis Stanton(アメリカ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9vjk2vh9
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-round-14-feature-match-running-rampant
 title: 'Round 14 Feature Match: Running Rampant'
 published: '2012-02-11'
 column_slug: organized-play

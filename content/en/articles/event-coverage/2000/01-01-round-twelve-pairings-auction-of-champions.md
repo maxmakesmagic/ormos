@@ -2,7 +2,6 @@
 id: rcqjj67f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-twelve-pairings-auction-of-champions
 title: Round Twelve Pairings (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

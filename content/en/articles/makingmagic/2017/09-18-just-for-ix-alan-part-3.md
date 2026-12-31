@@ -2,7 +2,6 @@
 id: hccp6ghg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/09-18-just-for-ix-alan-part-3
 title: Just for Ix(alan), Part 3
 published: '2017-09-18'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: c8w108gb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-7-pods
 title: Round 7 Pods
 published: '2005-09-10'
 column_slug: event-coverage

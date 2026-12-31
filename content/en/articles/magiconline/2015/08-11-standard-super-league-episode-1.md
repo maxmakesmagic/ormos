@@ -2,7 +2,6 @@
 id: 0gmpv41b
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-11-standard-super-league-episode-1
 title: Standard Super League Episode 1
 published: '2015-08-11'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: wve10sm3
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-round-12-results
 title: ROUND 12 RESULTS
 published: '2014-04-06'
 column_slug: feature

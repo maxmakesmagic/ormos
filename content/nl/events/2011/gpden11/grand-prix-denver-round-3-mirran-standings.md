@@ -2,7 +2,6 @@
 id: d7ysrw95
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-3-mirran-standings
 title: Grand Prix Denver Round 3 Mirran Standings
 published: '2011-02-19'
 column_slug: null

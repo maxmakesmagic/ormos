@@ -2,7 +2,6 @@
 id: 9gyw1kq3
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-9-pairings
 title: Grand Prix New Jersey Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ajx405pk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-17-naya-aggro-at-gp-miami
 title: Naya Aggro at GP Miami
 published: '2015-03-17'
 column_slug: daily-deck

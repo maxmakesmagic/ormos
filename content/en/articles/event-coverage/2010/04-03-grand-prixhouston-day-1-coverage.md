@@ -2,7 +2,6 @@
 id: 9awyfdvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-03-grand-prixhouston-day-1-coverage
 title: 'Grand Prix–Houston: Day 1 Coverage'
 published: '2010-04-03'
 column_slug: event-coverage

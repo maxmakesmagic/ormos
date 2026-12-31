@@ -2,7 +2,6 @@
 id: f5fjvbxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-20-day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-20'
 column_slug: event-coverage

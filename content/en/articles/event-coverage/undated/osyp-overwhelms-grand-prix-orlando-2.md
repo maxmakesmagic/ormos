@@ -2,7 +2,6 @@
 id: atcs9rsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/osyp-overwhelms-grand-prix-orlando-2
 title: Osyp Overwhelms Grand Prix Orlando
 published: null
 column_slug: event-coverage

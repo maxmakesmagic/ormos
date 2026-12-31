@@ -2,7 +2,6 @@
 id: 6wjv0seg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-gabor-papp-vs-matthias-kunzler
 title: 'Quarterfinals: Gabor Papp vs. Matthias Künzler'
 published: null
 column_slug: event-coverage

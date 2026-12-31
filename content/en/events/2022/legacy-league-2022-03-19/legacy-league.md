@@ -2,7 +2,6 @@
 id: 8aqkheaa
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-03-19/legacy-league
 title: Legacy League
 published: '2022-03-19'
 column_slug: null

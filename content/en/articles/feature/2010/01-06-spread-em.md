@@ -2,7 +2,6 @@
 id: sb09fky1
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-06-spread-em
 title: Spread 'Em
 published: '2010-01-06'
 column_slug: feature

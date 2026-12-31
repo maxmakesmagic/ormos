@@ -2,7 +2,6 @@
 id: 0xps8159
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-13-drafting-with-antonio-del-moral-leon
 title: Drafting with Antonio Del Moral León
 published: '2015-09-13'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qkmdsq28
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-10-pairings
 title: Grand Prix Malmo Round 10 Pairings
 published: '2012-05-20'
 column_slug: null

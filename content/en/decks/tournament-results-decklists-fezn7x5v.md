@@ -2,7 +2,6 @@
 id: fezn7x5v
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-fezn7x5v
 title: Top 8 Decklists of Grand Prix Birmingham 2017
 published: 2017-08-13
 event_code: null

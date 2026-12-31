@@ -2,7 +2,6 @@
 id: cggsjmq5
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/pro-tour-yokohama-blog
 title: Pro Tour Yokohama Blog
 published: null
 column_slug: null

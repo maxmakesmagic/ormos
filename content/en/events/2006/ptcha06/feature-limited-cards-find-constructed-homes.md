@@ -2,7 +2,6 @@
 id: mc01x5ax
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/feature-limited-cards-find-constructed-homes
 title: 'Feature: Limited Cards Find Constructed Homes'
 published: null
 column_slug: null

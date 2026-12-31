@@ -2,7 +2,6 @@
 id: avz90p21
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-03-07'
 column_slug: null

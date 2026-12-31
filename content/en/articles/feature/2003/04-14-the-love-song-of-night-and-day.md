@@ -2,7 +2,6 @@
 id: b4ffrxxe
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-14-the-love-song-of-night-and-day
 title: The Love Song of Night and Day
 published: '2003-04-14'
 column_slug: feature

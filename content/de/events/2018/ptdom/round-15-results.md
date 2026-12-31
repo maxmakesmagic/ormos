@@ -2,7 +2,6 @@
 id: gee7zq78
 kind: event
 lang: de
-path: /de/events/2018/ptdom/round-15-results
 title: Round 15 Results
 published: '2018-05-30'
 column_slug: null

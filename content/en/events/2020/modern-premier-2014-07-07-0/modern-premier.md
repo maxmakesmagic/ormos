@@ -2,7 +2,6 @@
 id: 8j38d7nt
 kind: event
 lang: en
-path: /en/events/2020/modern-premier-2014-07-07-0/modern-premier
 title: Modern Premier
 published: '2014-07-07'
 column_slug: null

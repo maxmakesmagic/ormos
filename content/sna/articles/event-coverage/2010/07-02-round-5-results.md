@@ -2,7 +2,6 @@
 id: tf2ysz9g
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-5-results
 title: Round 5 Results
 published: '2010-07-02'
 column_slug: event-coverage

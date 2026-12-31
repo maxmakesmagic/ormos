@@ -2,7 +2,6 @@
 id: hee6t7x9
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-final-standings
 title: Grand Prix Yokohama Final Standings
 published: '2013-03-03'
 column_slug: null

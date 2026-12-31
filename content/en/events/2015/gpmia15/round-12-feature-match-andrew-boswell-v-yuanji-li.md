@@ -2,7 +2,6 @@
 id: bmh0spae
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/round-12-feature-match-andrew-boswell-v-yuanji-li
 title: 'Round 12 Feature Match: Andrew Boswell v. Yuanji Li'
 published: '2015-03-08'
 column_slug: null

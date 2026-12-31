@@ -2,7 +2,6 @@
 id: nv96cz7d
 kind: event
 lang: en
-path: /en/events/2013/ptths13/the-standard-expectations
 title: The Standard Expectations
 published: '2013-10-11'
 column_slug: null

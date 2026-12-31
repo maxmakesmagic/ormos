@@ -2,7 +2,6 @@
 id: vfdvffa7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/back-to-back-for-lsv
 title: Back to Back for LSV
 published: null
 column_slug: event-coverage

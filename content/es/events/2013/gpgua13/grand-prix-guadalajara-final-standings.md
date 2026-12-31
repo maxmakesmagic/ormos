@@ -2,7 +2,6 @@
 id: dzbct2wm
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-final-standings
 title: Grand Prix Guadalajara Final Standings
 published: '2013-05-26'
 column_slug: null

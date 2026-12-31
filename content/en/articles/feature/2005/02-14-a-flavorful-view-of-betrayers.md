@@ -2,7 +2,6 @@
 id: frh3469k
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-14-a-flavorful-view-of-betrayers
 title: A Flavorful View of Betrayers
 published: '2005-02-14'
 column_slug: feature

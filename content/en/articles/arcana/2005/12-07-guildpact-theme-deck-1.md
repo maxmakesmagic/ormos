@@ -2,7 +2,6 @@
 id: 3c5121kx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-07-guildpact-theme-deck-1
 title: 'Guildpact Theme Deck #1'
 published: '2005-12-07'
 column_slug: arcana

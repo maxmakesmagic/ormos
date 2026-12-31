@@ -2,7 +2,6 @@
 id: mqkc4drd
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-16-teferi-teferi-teferi-teferi-teferi-teferi-stop-that
 title: 'Round 16: Teferi, Teferi, Teferi, Teferi, Teferi, Teferi (Stop That!)'
 published: null
 column_slug: null

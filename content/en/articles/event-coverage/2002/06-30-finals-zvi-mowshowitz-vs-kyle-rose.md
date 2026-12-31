@@ -2,7 +2,6 @@
 id: jpgyyyq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-finals-zvi-mowshowitz-vs-kyle-rose
 title: 'Finals: Zvi Mowshowitz vs. Kyle Rose'
 published: '2002-06-30'
 column_slug: event-coverage

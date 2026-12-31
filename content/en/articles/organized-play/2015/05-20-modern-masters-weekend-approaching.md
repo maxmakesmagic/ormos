@@ -2,7 +2,6 @@
 id: 1nn95yyh
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/05-20-modern-masters-weekend-approaching
 title: Modern Masters Weekend Approaching
 published: '2015-05-20'
 column_slug: organized-play

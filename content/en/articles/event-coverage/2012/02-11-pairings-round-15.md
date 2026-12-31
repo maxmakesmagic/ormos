@@ -2,7 +2,6 @@
 id: 57fh5nn7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-pairings-round-15
 title: Pairings Round 15
 published: '2012-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0caftegh
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-16-storyboarding-bob
 title: Storyboarding Bob
 published: '2010-03-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: p6ff8mfe
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-6-wen-jien-hwang-vs-kang-nien-chiang
 title: 'Round 6: Wen Jien Hwang vs. Kang Nien Chiang'
 published: null
 column_slug: null

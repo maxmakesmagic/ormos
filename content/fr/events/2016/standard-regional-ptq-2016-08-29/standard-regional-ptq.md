@@ -2,7 +2,6 @@
 id: anzwdg2a
 kind: event
 lang: fr
-path: /fr/events/2016/standard-regional-ptq-2016-08-29/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2016-08-29'
 column_slug: null

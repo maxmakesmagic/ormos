@@ -2,7 +2,6 @@
 id: w0p57b90
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-maniladay-2-coverage
 title: Grand Prix ManilaDay 2 Coverage
 published: '2012-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qpwcfmd5
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/my-accounts-welcome
 title: MY ACCOUNTS | WELCOME!
 published: null
 column_slug: uncategorised

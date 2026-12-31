@@ -2,7 +2,6 @@
 id: bt3r5qrp
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/02-10-from-the-vault-awesome
 title: 'From the Vault: Awesome'
 published: '2010-02-10'
 column_slug: buildingonabudget

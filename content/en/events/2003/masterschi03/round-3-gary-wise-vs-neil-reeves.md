@@ -2,7 +2,6 @@
 id: r72scvt4
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-3-gary-wise-vs-neil-reeves
 title: 'Round 3: Gary Wise vs. Neil Reeves'
 published: null
 column_slug: null

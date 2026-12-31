@@ -2,7 +2,6 @@
 id: tdm6mzht
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-26/standard-daily
 title: Standard Daily
 published: '2015-09-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gm8x7jeg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-08-one-land-belcher
 title: One-Land Belcher
 published: '2009-05-08'
 column_slug: daily-deck

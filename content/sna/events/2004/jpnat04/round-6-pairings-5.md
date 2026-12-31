@@ -2,7 +2,6 @@
 id: zh16mp0y
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-6-pairings-5
 title: Round 6 Pairings
 published: null
 column_slug: null

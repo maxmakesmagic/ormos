@@ -2,7 +2,6 @@
 id: qbmjg2bz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-3-results
 title: Round 3 Results
 published: '2006-07-22'
 column_slug: event-coverage

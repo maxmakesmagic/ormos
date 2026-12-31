@@ -2,7 +2,6 @@
 id: 3sqk7tey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-22-grand-prix-prague-round-12-pairings
 title: Grand Prix Prague Round 12 Pairings
 published: '2011-05-22'
 column_slug: event-coverage

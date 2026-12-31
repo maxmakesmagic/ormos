@@ -2,7 +2,6 @@
 id: 3fjg8zm7
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-01-30'
 column_slug: null

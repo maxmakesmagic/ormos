@@ -2,7 +2,6 @@
 id: 69n8wbbk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/01-19-grand-prix-bilbao-round-6-pairings
 title: Grand Prix Bilbao Round 6 Pairings
 published: '2013-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jw8z45ca
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-dci-errata-for-worlds
 title: DCI Errata for Worlds
 published: '2000-01-01'
 column_slug: event-coverage

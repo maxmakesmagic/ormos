@@ -2,7 +2,6 @@
 id: d1bh3ejy
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-4-standings-2
 title: Round 4 Standings
 published: null
 column_slug: null

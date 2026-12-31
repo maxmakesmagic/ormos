@@ -2,7 +2,6 @@
 id: evt8pp9f
 kind: article
 lang: en
-path: /en/articles/decks/2015/09-13-andrew-sullanos-elves
 title: Andrew Sullano's Elves
 published: '2015-09-13'
 column_slug: decks

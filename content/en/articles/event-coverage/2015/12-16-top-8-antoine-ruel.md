@@ -2,7 +2,6 @@
 id: c61xcgsc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-antoine-ruel
 title: 'Top 8: Antoine Ruel'
 published: '2015-12-16'
 column_slug: event-coverage

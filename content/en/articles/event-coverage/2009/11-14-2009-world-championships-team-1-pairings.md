@@ -2,7 +2,6 @@
 id: sj8ht756
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-team-1-pairings
 title: '2009 World Championships: Team 1 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

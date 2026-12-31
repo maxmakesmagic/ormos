@@ -2,7 +2,6 @@
 id: c3dwdka5
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-14-team-standings
 title: Round 14 Team Standings
 published: null
 column_slug: null

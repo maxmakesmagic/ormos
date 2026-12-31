@@ -2,7 +2,6 @@
 id: 1f6ww3mf
 kind: event
 lang: en
-path: /en/events/2004/ptams04/finals
 title: 'Finals:'
 published: null
 column_slug: null

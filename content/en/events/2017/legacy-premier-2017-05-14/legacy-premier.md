@@ -2,7 +2,6 @@
 id: zj20f7q7
 kind: event
 lang: en
-path: /en/events/2017/legacy-premier-2017-05-14/legacy-premier
 title: Legacy Premier
 published: '2017-05-14'
 column_slug: null

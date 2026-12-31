@@ -2,7 +2,6 @@
 id: xwtb00h4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/10-02-ornery-ornithopters
 title: Ornery Ornithopters
 published: '2003-10-02'
 column_slug: houseofcards

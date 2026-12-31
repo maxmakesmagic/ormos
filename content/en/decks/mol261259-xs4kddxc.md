@@ -2,7 +2,6 @@
 id: xs4kddxc
 kind: deck
 lang: en
-path: /en/decks/mol261259-xs4kddxc
 title: Magic Online Premier Event Top 8 Decklists (mol261259)
 published: null
 event_code: null

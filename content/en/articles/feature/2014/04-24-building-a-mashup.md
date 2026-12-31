@@ -2,7 +2,6 @@
 id: vm7r452w
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-24-building-a-mashup
 title: Building a Mashup
 published: '2014-04-24'
 column_slug: feature

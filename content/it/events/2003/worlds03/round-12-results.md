@@ -2,7 +2,6 @@
 id: 86v0qsvx
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: em6scwa3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/01-19-pairings-results-standings-rounds-11-15
 title: Pairings, Results & Standings (Rounds 11-15)
 published: '2014-01-19'
 column_slug: event-coverage

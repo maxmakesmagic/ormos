@@ -2,7 +2,6 @@
 id: fkmqbmfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-1-results
 title: Grand Prix Toronto Round 1 Results
 published: '2012-12-08'
 column_slug: event-coverage

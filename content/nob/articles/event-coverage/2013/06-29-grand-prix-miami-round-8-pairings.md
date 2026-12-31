@@ -2,7 +2,6 @@
 id: 1zpyf6f3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-29-grand-prix-miami-round-8-pairings
 title: Grand Prix Miami Round 8 Pairings
 published: '2013-06-29'
 column_slug: event-coverage

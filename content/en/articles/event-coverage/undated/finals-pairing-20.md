@@ -2,7 +2,6 @@
 id: hrasc4mx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-20
 title: Finals Pairing
 published: null
 column_slug: event-coverage

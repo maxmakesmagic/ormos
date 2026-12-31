@@ -2,7 +2,6 @@
 id: f7hs7z54
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-5-standings
 title: Round 5 Standings
 published: '2010-08-14'
 column_slug: null

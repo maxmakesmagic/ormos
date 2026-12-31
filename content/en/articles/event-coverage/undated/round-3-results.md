@@ -2,7 +2,6 @@
 id: 36ckppj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-results
 title: Round 3 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 306pfm7v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/06-24-so-what-have-we-learned
 title: So What Have We Learned?
 published: '2008-06-24'
 column_slug: seriousfun

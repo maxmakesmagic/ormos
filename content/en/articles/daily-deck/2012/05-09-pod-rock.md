@@ -2,7 +2,6 @@
 id: y7q20mf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-09-pod-rock
 title: Pod Rock
 published: '2012-05-09'
 column_slug: daily-deck

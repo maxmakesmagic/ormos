@@ -2,7 +2,6 @@
 id: brb04w8r
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-11-07/vintage-league
 title: Vintage League
 published: '2021-11-07'
 column_slug: null

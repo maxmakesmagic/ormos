@@ -2,7 +2,6 @@
 id: ghea98se
 kind: event
 lang: en
-path: /en/events/2022/modern-constructed-league-2016-03-16-0/modern-constructed-league
 title: Modern Constructed League
 published: '2016-03-16'
 column_slug: null

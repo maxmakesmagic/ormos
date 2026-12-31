@@ -2,7 +2,6 @@
 id: cxy1v8hp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1dxf8b2j
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/10-09-blue-snow-aggro
 title: Blue Snow Aggro
 published: '2006-10-09'
 column_slug: buildingonabudget

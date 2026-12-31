@@ -2,7 +2,6 @@
 id: geqjtb0d
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/01-11-whos-that-girl
 title: Who’s That Girl?
 published: '2007-01-11'
 column_slug: savortheflavor

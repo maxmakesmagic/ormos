@@ -2,7 +2,6 @@
 id: y46e4tx8
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-16-you-make-the-card-step-10
 title: You Make The Card - Step 10
 published: '2002-05-16'
 column_slug: feature

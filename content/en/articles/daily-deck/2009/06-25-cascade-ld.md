@@ -2,7 +2,6 @@
 id: ycm42gq0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-25-cascade-ld
 title: Cascade LD
 published: '2009-06-25'
 column_slug: daily-deck

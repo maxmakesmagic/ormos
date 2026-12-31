@@ -2,7 +2,6 @@
 id: tzpydmc5
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/undated/tzpydmc5
 title: 変化の年
 published: null
 column_slug: makingmagic

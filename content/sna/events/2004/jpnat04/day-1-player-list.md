@@ -2,7 +2,6 @@
 id: 3c3b234j
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

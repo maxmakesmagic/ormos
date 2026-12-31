@@ -2,7 +2,6 @@
 id: j3ck71nc
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-13-standings
 title: Round 13 Standings
 published: '2010-08-21'
 column_slug: null

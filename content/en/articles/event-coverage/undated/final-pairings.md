@@ -2,7 +2,6 @@
 id: tj5yf21c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-pairings
 title: Final Pairings
 published: null
 column_slug: event-coverage

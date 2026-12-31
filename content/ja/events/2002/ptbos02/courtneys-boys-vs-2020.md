@@ -2,7 +2,6 @@
 id: 7qxhe88x
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/courtneys-boys-vs-2020
 title: '準決勝: Courtney''s Boys vs. 2020'
 published: null
 column_slug: null

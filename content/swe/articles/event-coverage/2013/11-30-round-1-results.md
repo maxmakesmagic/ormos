@@ -2,7 +2,6 @@
 id: yw72rw87
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-1-results
 title: Round 1 Results
 published: '2013-11-30'
 column_slug: event-coverage

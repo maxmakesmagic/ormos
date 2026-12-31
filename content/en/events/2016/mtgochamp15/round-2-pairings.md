@@ -2,7 +2,6 @@
 id: 05rvbgq1
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-05-13'
 column_slug: null

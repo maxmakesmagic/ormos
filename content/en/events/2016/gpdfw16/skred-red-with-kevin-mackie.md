@@ -2,7 +2,6 @@
 id: ayzx31kf
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/skred-red-with-kevin-mackie
 title: Skred Red with Kevin Mackie
 published: '2016-11-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hh70320c
 kind: event
 lang: en
-path: /en/events/2016/gplon16/drafting-with-marcio-carvalho
 title: Drafting with Márcio Carvalho
 published: '2016-10-09'
 column_slug: null

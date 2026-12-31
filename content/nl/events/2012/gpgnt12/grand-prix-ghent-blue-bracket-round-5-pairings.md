@@ -2,7 +2,6 @@
 id: d6a1zyhh
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-5-pairings
 title: Grand Prix Ghent Blue Bracket Round 5 Pairings
 published: '2012-07-21'
 column_slug: null

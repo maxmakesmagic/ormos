@@ -2,7 +2,6 @@
 id: qqx5rmty
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-6-pairings
 title: Grand Prix Orlando Round 6 Pairings
 published: '2012-01-14'
 column_slug: null

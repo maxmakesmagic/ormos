@@ -2,7 +2,6 @@
 id: p079d4mj
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-kai-budde-v-s-eivind-nitter
 title: 第五局焦点对战：Kai Budde（德国） v.s. Eivind Nitter（挪威）
 published: '2000-01-01'
 column_slug: event-coverage

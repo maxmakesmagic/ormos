@@ -2,7 +2,6 @@
 id: c69rexb4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-chicago
 title: MY PRO TOUR -Chicago-
 published: null
 column_slug: event-coverage

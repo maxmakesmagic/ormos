@@ -2,7 +2,6 @@
 id: m7s44ygt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-13-resolutely-green
 title: Resolutely Green
 published: '2015-05-13'
 column_slug: daily-deck

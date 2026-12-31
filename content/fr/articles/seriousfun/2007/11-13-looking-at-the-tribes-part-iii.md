@@ -2,7 +2,6 @@
 id: mf6x881d
 kind: article
 lang: fr
-path: /fr/articles/seriousfun/2007/11-13-looking-at-the-tribes-part-iii
 title: Point de vue sur les tribus, troisième partie
 published: '2007-11-13'
 column_slug: seriousfun

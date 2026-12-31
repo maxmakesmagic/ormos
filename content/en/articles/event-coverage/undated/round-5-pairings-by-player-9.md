@@ -2,7 +2,6 @@
 id: ndp3phs1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-pairings-by-player-9
 title: Round 5 Pairings (by Player)
 published: null
 column_slug: event-coverage

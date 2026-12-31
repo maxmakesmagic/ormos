@@ -2,7 +2,6 @@
 id: 336kbggm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/07-17-what-a-limited-playtest-looks-like
 title: What a Limited Playtest Looks Like
 published: '2015-07-17'
 column_slug: latestdevelopments

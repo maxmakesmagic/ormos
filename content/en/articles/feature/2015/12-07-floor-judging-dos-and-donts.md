@@ -2,7 +2,6 @@
 id: c4zjwbqr
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-floor-judging-dos-and-donts
 title: Floor Judging Do's and Don'ts
 published: '2015-12-07'
 column_slug: feature

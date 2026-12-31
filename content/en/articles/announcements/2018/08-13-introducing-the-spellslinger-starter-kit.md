@@ -2,7 +2,6 @@
 id: brqp760n
 kind: article
 lang: en
-path: /en/articles/announcements/2018/08-13-introducing-the-spellslinger-starter-kit
 title: Introducing the Spellslinger Starter Kit
 published: '2018-08-13'
 column_slug: announcements

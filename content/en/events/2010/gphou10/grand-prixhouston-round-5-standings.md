@@ -2,7 +2,6 @@
 id: 05phzf02
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-5-standings
 title: 'Grand Prix–Houston: Round 5 Standings'
 published: '2010-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bq0fgmfk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/03-11-what-is-the-deal-with-wellwisher
 title: What Is the Deal with Wellwisher?
 published: '2003-03-11'
 column_slug: seriousfun

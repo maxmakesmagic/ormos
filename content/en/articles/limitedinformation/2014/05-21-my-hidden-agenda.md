@@ -2,7 +2,6 @@
 id: tbchbrjx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/05-21-my-hidden-agenda
 title: My Hidden Agenda
 published: '2014-05-21'
 column_slug: limitedinformation

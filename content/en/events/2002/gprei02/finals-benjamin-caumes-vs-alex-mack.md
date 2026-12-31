@@ -2,7 +2,6 @@
 id: n2557sn6
 kind: event
 lang: en
-path: /en/events/2002/gprei02/finals-benjamin-caumes-vs-alex-mack
 title: 'Finals: Benjamin Caumes vs. Alex Mack'
 published: null
 column_slug: null

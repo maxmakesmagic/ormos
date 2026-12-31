@@ -2,7 +2,6 @@
 id: dcvkemw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-9-antoine-menard-vs-olivier-ruel
 title: 'Round 9: Antoine Menard vs. Olivier Ruel'
 published: '2003-05-04'
 column_slug: event-coverage

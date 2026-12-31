@@ -2,7 +2,6 @@
 id: e3w13170
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-06-12/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-06-12'
 column_slug: null

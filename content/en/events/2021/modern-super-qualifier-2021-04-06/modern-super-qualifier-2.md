@@ -2,7 +2,6 @@
 id: frgc654t
 kind: event
 lang: en
-path: /en/events/2021/modern-super-qualifier-2021-04-06/modern-super-qualifier-2
 title: Modern Super Qualifier
 published: '2021-04-06'
 column_slug: null

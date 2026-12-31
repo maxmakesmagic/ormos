@@ -2,7 +2,6 @@
 id: ve3j7bmd
 kind: event
 lang: en
-path: /en/events/2015/2015wc/theres-always-a-first-time
 title: There's Always a First Time
 published: '2015-08-28'
 column_slug: null

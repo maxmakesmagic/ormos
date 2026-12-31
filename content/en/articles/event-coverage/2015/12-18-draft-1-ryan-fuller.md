@@ -2,7 +2,6 @@
 id: 5bn6tsmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-1-ryan-fuller
 title: 'Draft 1: Ryan Fuller'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6yjx258w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-final-standings
 title: Final Standings
 published: '2004-03-28'
 column_slug: event-coverage

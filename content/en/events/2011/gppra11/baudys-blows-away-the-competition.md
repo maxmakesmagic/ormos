@@ -2,7 +2,6 @@
 id: rcn5n0ng
 kind: event
 lang: en
-path: /en/events/2011/gppra11/baudys-blows-away-the-competition
 title: Baudys Blows Away the Competition
 published: '2011-05-22'
 column_slug: null

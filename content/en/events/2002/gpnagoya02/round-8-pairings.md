@@ -2,7 +2,6 @@
 id: 5418a8bc
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

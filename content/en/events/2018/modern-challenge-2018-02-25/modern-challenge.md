@@ -2,7 +2,6 @@
 id: fgk1c1ny
 kind: event
 lang: en
-path: /en/events/2018/modern-challenge-2018-02-25/modern-challenge
 title: Modern Challenge
 published: '2018-02-25'
 column_slug: null

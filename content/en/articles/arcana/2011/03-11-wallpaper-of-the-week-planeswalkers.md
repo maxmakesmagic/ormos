@@ -2,7 +2,6 @@
 id: p5qctv8z
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-11-wallpaper-of-the-week-planeswalkers
 title: 'Wallpaper of the Week: Planeswalkers!'
 published: '2011-03-11'
 column_slug: arcana

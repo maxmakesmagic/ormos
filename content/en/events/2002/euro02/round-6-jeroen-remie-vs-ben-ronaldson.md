@@ -2,7 +2,6 @@
 id: kdb2y24c
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-6-jeroen-remie-vs-ben-ronaldson
 title: 'Round 6: Jeroen Remie vs. Ben Ronaldson'
 published: null
 column_slug: null

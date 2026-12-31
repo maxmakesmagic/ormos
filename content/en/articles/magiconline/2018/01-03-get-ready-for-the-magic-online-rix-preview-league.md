@@ -2,7 +2,6 @@
 id: hhmh3tw3
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/01-03-get-ready-for-the-magic-online-rix-preview-league
 title: Get Ready for the Magic Online RIX Preview League
 published: '2018-01-03'
 column_slug: magiconline

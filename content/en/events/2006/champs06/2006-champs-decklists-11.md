@@ -2,7 +2,6 @@
 id: 7ttfvrad
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-decklists-11
 title: 2006 Champs Decklists
 published: null
 column_slug: null

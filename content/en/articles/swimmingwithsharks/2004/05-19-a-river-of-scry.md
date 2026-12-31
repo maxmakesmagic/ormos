@@ -2,7 +2,6 @@
 id: 3x8yffjr
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/05-19-a-river-of-scry
 title: A River of Scry
 published: '2004-05-19'
 column_slug: swimmingwithsharks

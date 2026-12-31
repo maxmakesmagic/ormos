@@ -2,7 +2,6 @@
 id: wxk17jx1
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/01-03-through-the-stygian-waters
 title: Through the Stygian Waters
 published: '2020-01-03'
 column_slug: card-preview

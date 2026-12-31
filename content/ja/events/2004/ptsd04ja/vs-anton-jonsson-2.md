@@ -2,7 +2,6 @@
 id: tya9d6xw
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/vs-anton-jonsson-2
 title: 準々決勝：大礒 正嗣 vs. Anton Jonsson
 published: null
 column_slug: null

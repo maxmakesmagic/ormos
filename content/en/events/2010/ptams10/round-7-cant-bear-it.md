@@ -2,7 +2,6 @@
 id: sg3q79yj
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-7-cant-bear-it
 title: 'Round 7: Can''t Bear It'
 published: '2010-09-03'
 column_slug: null

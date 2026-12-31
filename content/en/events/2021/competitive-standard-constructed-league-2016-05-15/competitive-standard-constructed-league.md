@@ -2,7 +2,6 @@
 id: hmsk14v6
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2016-05-15/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-05-15'
 column_slug: null

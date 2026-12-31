@@ -2,7 +2,6 @@
 id: dz2tmmd0
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

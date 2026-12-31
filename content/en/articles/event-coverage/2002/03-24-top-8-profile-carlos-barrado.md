@@ -2,7 +2,6 @@
 id: p8cg5eyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-top-8-profile-carlos-barrado
 title: 'Top 8 Profile: Carlos Barrado'
 published: '2002-03-24'
 column_slug: event-coverage

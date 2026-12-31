@@ -2,7 +2,6 @@
 id: 4arkj43m
 kind: event
 lang: en
-path: /en/events/2017/pthou/draft-master-final-leg-and-winners-interview
 title: Draft Master Final Leg and Winner's Interview
 published: '2017-07-29'
 column_slug: null

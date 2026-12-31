@@ -2,7 +2,6 @@
 id: 1vx29ahx
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-15-innistrad-midnight-hunt-release-notes
 title: 'Innistrad: Midnight Hunt Release Notes'
 published: '2021-09-15'
 column_slug: feature

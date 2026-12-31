@@ -2,7 +2,6 @@
 id: 75pmj36z
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-13-mono-white
 title: Mono-white
 published: '2009-11-13'
 column_slug: feature

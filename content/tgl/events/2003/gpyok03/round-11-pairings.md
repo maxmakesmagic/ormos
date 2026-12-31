@@ -2,7 +2,6 @@
 id: fdn3evc6
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

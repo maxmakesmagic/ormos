@@ -2,7 +2,6 @@
 id: wser1c3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-champion-interview-kai-budde
 title: Champion Interview Kai Budde
 published: '2000-01-01'
 column_slug: event-coverage

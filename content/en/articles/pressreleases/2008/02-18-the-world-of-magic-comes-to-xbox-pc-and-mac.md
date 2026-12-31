@@ -2,7 +2,6 @@
 id: w0qwjk49
 kind: article
 lang: en
-path: /en/articles/pressreleases/2008/02-18-the-world-of-magic-comes-to-xbox-pc-and-mac
 title: The world of Magic comes to Xbox, PC, and Mac
 published: '2008-02-18'
 column_slug: pressreleases

@@ -2,7 +2,6 @@
 id: qaeep7rc
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-day-2-coverage
 title: 2011 Italy National Championship - Day 2 Coverage
 published: '2011-07-30'
 column_slug: null

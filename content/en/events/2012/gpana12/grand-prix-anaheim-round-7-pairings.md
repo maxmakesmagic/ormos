@@ -2,7 +2,6 @@
 id: vxskqeeq
 kind: event
 lang: en
-path: /en/events/2012/gpana12/grand-prix-anaheim-round-7-pairings
 title: Grand Prix Anaheim Round 7 Pairings
 published: '2012-05-26'
 column_slug: null

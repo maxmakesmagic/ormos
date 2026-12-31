@@ -2,7 +2,6 @@
 id: evjt907z
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-09-10'
 column_slug: null

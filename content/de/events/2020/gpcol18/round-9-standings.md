@@ -2,7 +2,6 @@
 id: c8x8fnct
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-9-standings
 title: Round 9 Standings
 published: '2018-04-24'
 column_slug: null

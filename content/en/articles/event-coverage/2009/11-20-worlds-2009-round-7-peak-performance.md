@@ -2,7 +2,6 @@
 id: rxtq4scw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-worlds-2009-round-7-peak-performance
 title: 'Worlds 2009 Round 7: Peak Performance'
 published: '2009-11-20'
 column_slug: event-coverage

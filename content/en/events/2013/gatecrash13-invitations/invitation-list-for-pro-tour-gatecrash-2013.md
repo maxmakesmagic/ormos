@@ -2,7 +2,6 @@
 id: zs7q4dzh
 kind: event
 lang: en
-path: /en/events/2013/gatecrash13-invitations/invitation-list-for-pro-tour-gatecrash-2013
 title: Invitation List for Pro Tour Gatecrash 2013
 published: null
 column_slug: null

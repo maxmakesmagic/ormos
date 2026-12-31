@@ -2,7 +2,6 @@
 id: dcma3teg
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-6-peter-szigeti-vs-mike-pustilnik
 title: 'Round 6: Peter Szigeti vs. Mike Pustilnik'
 published: null
 column_slug: null

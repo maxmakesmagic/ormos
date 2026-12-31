@@ -2,7 +2,6 @@
 id: b9er3s7j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/10-28-previewing-los-angeles-via-london
 title: Previewing Los Angeles via London
 published: '2005-10-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 1c1wxhks
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-06-03'
 column_slug: null

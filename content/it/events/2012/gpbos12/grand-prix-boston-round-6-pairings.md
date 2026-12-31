@@ -2,7 +2,6 @@
 id: g6950mb8
 kind: event
 lang: it
-path: /it/events/2012/gpbos12/grand-prix-boston-round-6-pairings
 title: Grand Prix Boston Round 6 Pairings
 published: '2012-08-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zps1tqy4
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-12-nam-sung-wook-vs-darwin-kastle
 title: 'ROUND 12: NAM SUNG WOOK VS. DARWIN KASTLE'
 published: '2014-05-17'
 column_slug: feature

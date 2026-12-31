@@ -2,7 +2,6 @@
 id: 0gytx0ty
 kind: event
 lang: it
-path: /it/events/2016/gpny16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-05-08'
 column_slug: null

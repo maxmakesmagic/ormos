@@ -2,7 +2,6 @@
 id: abrem1fn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-15-results
 title: 'Grand Prix–Oakland: Round 15 Results'
 published: '2010-02-14'
 column_slug: event-coverage

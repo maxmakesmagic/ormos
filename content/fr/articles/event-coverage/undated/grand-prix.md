@@ -2,7 +2,6 @@
 id: sx6tk433
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/grand-prix
 title: Grand Prix
 published: null
 column_slug: event-coverage

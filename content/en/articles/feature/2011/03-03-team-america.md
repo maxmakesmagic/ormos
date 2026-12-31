@@ -2,7 +2,6 @@
 id: 23z4psvr
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-03-team-america
 title: Team America
 published: '2011-03-03'
 column_slug: feature

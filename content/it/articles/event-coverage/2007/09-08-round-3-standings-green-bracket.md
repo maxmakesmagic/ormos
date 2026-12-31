@@ -2,7 +2,6 @@
 id: yyhjp43e
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-3-standings-green-bracket
 title: Round 3 Standings (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

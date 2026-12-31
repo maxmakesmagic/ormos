@@ -2,7 +2,6 @@
 id: 50n57m5y
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-13-doubling-viashino
 title: Doubling Viashino
 published: '2005-12-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ps1asqm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-quarterfinals-youre-very-unlucky
 title: 'Pro Tour–Berlin Quarterfinals: "You''re Very Unlucky"'
 published: '2008-11-02'
 column_slug: event-coverage

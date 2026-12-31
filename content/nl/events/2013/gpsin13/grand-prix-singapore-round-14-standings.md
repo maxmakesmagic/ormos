@@ -2,7 +2,6 @@
 id: 8msd7zjf
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-14-standings
 title: Grand Prix Singapore Round 14 Standings
 published: '2013-01-13'
 column_slug: null

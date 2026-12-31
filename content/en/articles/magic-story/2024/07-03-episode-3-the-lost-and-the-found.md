@@ -2,7 +2,6 @@
 id: k48jn8dv
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/07-03-episode-3-the-lost-and-the-found
 title: 'Episode 3: The Lost and the Found'
 published: '2024-07-03'
 column_slug: magic-story

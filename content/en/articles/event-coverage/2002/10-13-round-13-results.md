@@ -2,7 +2,6 @@
 id: dq014mck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-13-results
 title: Round 13 Results
 published: '2002-10-13'
 column_slug: event-coverage

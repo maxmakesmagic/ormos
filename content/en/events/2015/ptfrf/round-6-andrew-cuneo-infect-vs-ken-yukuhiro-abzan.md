@@ -2,7 +2,6 @@
 id: nksz1y5y
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-6-andrew-cuneo-infect-vs-ken-yukuhiro-abzan
 title: 'Round 6: Andrew Cuneo (Infect) vs. Ken Yukuhiro (Abzan)'
 published: '2015-02-06'
 column_slug: null

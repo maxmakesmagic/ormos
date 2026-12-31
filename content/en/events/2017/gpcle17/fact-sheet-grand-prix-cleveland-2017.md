@@ -2,7 +2,6 @@
 id: a8beqqn2
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/fact-sheet-grand-prix-cleveland-2017
 title: FACT SHEET GRAND PRIX CLEVELAND 2017
 published: null
 column_slug: null

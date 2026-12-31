@@ -2,7 +2,6 @@
 id: zv8539mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-11-feature-match-shouta-yasooka-r-g-vs-jack-teo-u-w
 title: Round 11 Feature Match – Shouta Yasooka (R/G) vs Jack Teo (U/W)
 published: '2014-01-25'
 column_slug: event-coverage

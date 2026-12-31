@@ -2,7 +2,6 @@
 id: djd7wejg
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-9-standings-blue-bracket
 title: Round 9 Standings (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ah291sn
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/the-most-important-part
 title: The Most Important Part
 published: '2015-02-22'
 column_slug: null

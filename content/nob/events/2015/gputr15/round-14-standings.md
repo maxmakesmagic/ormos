@@ -2,7 +2,6 @@
 id: ggrr051t
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2adjcv72
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/11-02-eternal-championships-2013-round-3-pairings
 title: Eternal Championships 2013 Round 3 Pairings
 published: '2013-11-02'
 column_slug: event-coverage

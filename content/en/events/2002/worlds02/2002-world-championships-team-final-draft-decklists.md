@@ -2,7 +2,6 @@
 id: 7ps5bvj1
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-team-final-draft-decklists
 title: 2002 World Championships Team Final Draft Decklists
 published: null
 column_slug: null

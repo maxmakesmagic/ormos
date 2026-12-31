@@ -2,7 +2,6 @@
 id: wt26azkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-18-last-chance-qualifier-round-4-don-lippincott-academy-games-vs-creed-allen-tj
 title: Last Chance Qualifier - Round 4 - Don Lippincott (Academy Games) vs. Creed
   Allen (TJ Collectibles)
 published: '2003-07-18'

@@ -2,7 +2,6 @@
 id: 6r0cmtry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-02-round-7-feature-match-jia-bin-blue-white-vs-li-chen-red-white
 title: 'Round 7: Feature Match – Jia Bin (Blue-White) vs. Li Chen (Red-White)'
 published: '2011-07-02'
 column_slug: event-coverage

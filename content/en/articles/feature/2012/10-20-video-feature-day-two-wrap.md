@@ -2,7 +2,6 @@
 id: 9pfrkcwq
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2012-10-20'
 column_slug: feature

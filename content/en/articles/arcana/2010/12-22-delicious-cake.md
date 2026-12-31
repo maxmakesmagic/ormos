@@ -2,7 +2,6 @@
 id: 0fzg834p
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-22-delicious-cake
 title: Delicious Cake!
 published: '2010-12-22'
 column_slug: arcana

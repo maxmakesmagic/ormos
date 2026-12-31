@@ -2,7 +2,6 @@
 id: swz7cjr6
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-11-standings
 title: Grand Prix Orlando Round 11 Standings
 published: '2012-01-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cxpt3c6f
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-14-grand-prix-hong-kong-event-information
 title: Grand Prix Hong Kong Event Information
 published: '2013-08-14'
 column_slug: feature

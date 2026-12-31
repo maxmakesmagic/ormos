@@ -2,7 +2,6 @@
 id: 0zs26tmc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/02-02-lets-do-that-again-besieged-edition
 title: 'Let''s Do That Again: Besieged Edition'
 published: '2011-02-02'
 column_slug: buildingonabudget

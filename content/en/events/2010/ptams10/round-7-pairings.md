@@ -2,7 +2,6 @@
 id: 76g69sx9
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-7-pairings
 title: Round 7 Pairings
 published: '2010-09-03'
 column_slug: null

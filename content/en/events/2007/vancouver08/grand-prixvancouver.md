@@ -2,7 +2,6 @@
 id: vnv6sbn6
 kind: event
 lang: en
-path: /en/events/2007/vancouver08/grand-prixvancouver
 title: Grand Prix–Vancouver
 published: null
 column_slug: null

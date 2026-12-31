@@ -2,7 +2,6 @@
 id: pa1wbts0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-the-new-metagame
 title: The New Metagame
 published: '2003-06-21'
 column_slug: event-coverage

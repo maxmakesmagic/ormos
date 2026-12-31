@@ -2,7 +2,6 @@
 id: 69j8qp43
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-04-24'
 column_slug: null

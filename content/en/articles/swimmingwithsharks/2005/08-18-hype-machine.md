@@ -2,7 +2,6 @@
 id: qexphchz
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/08-18-hype-machine
 title: Hype Machine
 published: '2005-08-18'
 column_slug: swimmingwithsharks

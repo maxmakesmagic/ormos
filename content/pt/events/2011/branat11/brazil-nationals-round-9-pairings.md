@@ -2,7 +2,6 @@
 id: ddaz5s09
 kind: event
 lang: pt
-path: /pt/events/2011/branat11/brazil-nationals-round-9-pairings
 title: Brazil Nationals Round 9 Pairings
 published: '2011-09-18'
 column_slug: null

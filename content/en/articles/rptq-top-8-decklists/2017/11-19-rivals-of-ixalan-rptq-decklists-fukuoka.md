@@ -2,7 +2,6 @@
 id: nd89pjhg
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-19-rivals-of-ixalan-rptq-decklists-fukuoka
 title: Rivals of Ixalan RPTQ Decklists Fukuoka
 published: '2017-11-19'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: vw465ey9
 kind: event
 lang: en
-path: /en/events/2003/natus03/2003-us-national-championship-photo-coverage-3
 title: 2003 US National Championship Photo Coverage
 published: null
 column_slug: null

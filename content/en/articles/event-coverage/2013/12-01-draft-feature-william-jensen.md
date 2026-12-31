@@ -2,7 +2,6 @@
 id: 9jk4r7eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-draft-feature-william-jensen
 title: Draft Feature - William Jensen
 published: '2013-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whfntf44
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-hong-kong-2017
 title: Grand Prix Hong Kong 2017
 published: null
 column_slug: event-coverage

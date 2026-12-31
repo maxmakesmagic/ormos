@@ -2,7 +2,6 @@
 id: k29t7sxn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/super-grow
 title: メタゲーム解析：Super Grow
 published: null
 column_slug: event-coverage

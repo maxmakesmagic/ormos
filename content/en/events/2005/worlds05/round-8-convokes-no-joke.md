@@ -2,7 +2,6 @@
 id: trn45c2z
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-8-convokes-no-joke
 title: 'Round 8: Convoke''s No Joke'
 published: null
 column_slug: null

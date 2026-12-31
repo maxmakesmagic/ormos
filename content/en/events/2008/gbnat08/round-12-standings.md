@@ -2,7 +2,6 @@
 id: w7rdzm12
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

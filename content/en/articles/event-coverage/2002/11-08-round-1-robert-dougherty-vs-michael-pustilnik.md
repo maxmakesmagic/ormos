@@ -2,7 +2,6 @@
 id: 147ry9fq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-1-robert-dougherty-vs-michael-pustilnik
 title: 'Round 1: Robert Dougherty vs. Michael Pustilnik'
 published: '2002-11-08'
 column_slug: event-coverage

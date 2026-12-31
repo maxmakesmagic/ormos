@@ -2,7 +2,6 @@
 id: nfm6wsym
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

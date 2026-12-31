@@ -2,7 +2,6 @@
 id: m4vtt121
 kind: event
 lang: en
-path: /en/events/2010/gpflo10/grand-prix-florence-day-2-coverage
 title: Grand Prix-Florence Day 2 Coverage
 published: '2010-11-27'
 column_slug: null

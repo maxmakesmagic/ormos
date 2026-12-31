@@ -2,7 +2,6 @@
 id: 8k14m9av
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champs-2016-08-29/sealed-soi-block-champs
 title: Sealed SOI Block Champs
 published: '2016-08-29'
 column_slug: null

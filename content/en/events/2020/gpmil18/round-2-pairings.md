@@ -2,7 +2,6 @@
 id: 838rekxv
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-11-15'
 column_slug: null

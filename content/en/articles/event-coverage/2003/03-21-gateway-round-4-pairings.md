@@ -2,7 +2,6 @@
 id: yjn7cr8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-round-4-pairings
 title: Gateway Round 4 Pairings
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m1kv860q
 kind: article
 lang: en
-path: /en/articles/feature/2006/02-02-grand-prix-richmond
 title: Grand Prix - Richmond
 published: '2006-02-02'
 column_slug: feature

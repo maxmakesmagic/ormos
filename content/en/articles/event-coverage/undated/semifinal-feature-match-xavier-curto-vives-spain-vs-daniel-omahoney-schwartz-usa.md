@@ -2,7 +2,6 @@
 id: 7nj532mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-xavier-curto-vives-spain-vs-daniel-omahoney-schwartz-usa
 title: 'Semifinal Feature Match: Xavier Curto Vives (Spain) vs. Daniel O''Mahoney-Schwartz
   (USA)'
 published: null

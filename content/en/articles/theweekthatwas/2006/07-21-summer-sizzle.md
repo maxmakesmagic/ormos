@@ -2,7 +2,6 @@
 id: qmd27rmd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/07-21-summer-sizzle
 title: Summer Sizzle
 published: '2006-07-21'
 column_slug: theweekthatwas

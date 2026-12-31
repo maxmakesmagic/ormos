@@ -2,7 +2,6 @@
 id: kzcta7dq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/02-27-interview-review
 title: Interview Review
 published: '2013-02-27'
 column_slug: limitedinformation

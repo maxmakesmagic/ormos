@@ -2,7 +2,6 @@
 id: adjr2ppq
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/round-14-results
 title: Round 14 Results
 published: '2018-09-07'
 column_slug: null

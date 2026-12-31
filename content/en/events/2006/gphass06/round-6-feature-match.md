@@ -2,7 +2,6 @@
 id: hkmeqr00
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-6-feature-match
 title: 'Round 6 Feature Match:'
 published: null
 column_slug: null

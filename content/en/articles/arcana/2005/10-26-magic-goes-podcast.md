@@ -2,7 +2,6 @@
 id: agrc7kzc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-26-magic-goes-podcast
 title: Magic Goes Podcast!
 published: '2005-10-26'
 column_slug: arcana

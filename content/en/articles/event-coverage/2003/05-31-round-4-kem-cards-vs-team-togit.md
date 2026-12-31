@@ -2,7 +2,6 @@
 id: 52jfpyve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-4-kem-cards-vs-team-togit
 title: 'Round 4: Kem Cards vs. Team TOGIT'
 published: '2003-05-31'
 column_slug: event-coverage

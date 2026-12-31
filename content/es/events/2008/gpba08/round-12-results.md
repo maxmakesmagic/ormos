@@ -2,7 +2,6 @@
 id: 2trnbnss
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

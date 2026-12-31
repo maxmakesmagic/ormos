@@ -2,7 +2,6 @@
 id: wx29pz1x
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-01-ixalan-promos-planeswalker-decks-packaging-and-fnm-tokens
 title: Ixalan Promos, Planeswalker Decks, Packaging, and FNM Tokens!
 published: '2017-09-01'
 column_slug: card-preview

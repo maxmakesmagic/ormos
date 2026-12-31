@@ -2,7 +2,6 @@
 id: rme5xmds
 kind: event
 lang: en
-path: /en/events/2005/mi05/final-spot-goes-to-soh
 title: Final Spot Goes to Soh
 published: null
 column_slug: null

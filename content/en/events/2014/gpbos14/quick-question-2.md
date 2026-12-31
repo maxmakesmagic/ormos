@@ -2,7 +2,6 @@
 id: 5h4f7yzm
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quick-question-2
 title: 'QUICK QUESTION #2'
 published: '2014-07-26'
 column_slug: null

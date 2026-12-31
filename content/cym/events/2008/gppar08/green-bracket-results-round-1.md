@@ -2,7 +2,6 @@
 id: 23evxv6k
 kind: event
 lang: cym
-path: /cym/events/2008/gppar08/green-bracket-results-round-1
 title: 'Green Bracket: Results Round 1'
 published: '2008-10-18'
 column_slug: null

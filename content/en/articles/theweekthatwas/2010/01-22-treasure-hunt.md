@@ -2,7 +2,6 @@
 id: 05h2e9t2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/01-22-treasure-hunt
 title: Treasure Hunt
 published: '2010-01-22'
 column_slug: theweekthatwas

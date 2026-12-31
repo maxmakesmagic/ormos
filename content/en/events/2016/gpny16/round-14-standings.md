@@ -2,7 +2,6 @@
 id: w3rtk8em
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-07'
 column_slug: null

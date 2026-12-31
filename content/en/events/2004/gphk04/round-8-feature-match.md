@@ -2,7 +2,6 @@
 id: xb922vyn
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-8-feature-match
 title: 'Round 8 Feature Match:'
 published: null
 column_slug: null

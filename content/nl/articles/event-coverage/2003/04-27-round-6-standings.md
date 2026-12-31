@@ -2,7 +2,6 @@
 id: qh4d4w1b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-6-standings
 title: Round 6 Standings
 published: '2003-04-27'
 column_slug: event-coverage

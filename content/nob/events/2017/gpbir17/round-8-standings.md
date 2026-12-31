@@ -2,7 +2,6 @@
 id: 4jt2xdnm
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-08-12'
 column_slug: null

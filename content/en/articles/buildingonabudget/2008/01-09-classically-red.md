@@ -2,7 +2,6 @@
 id: k0kv3b5g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/01-09-classically-red
 title: Classically Red
 published: '2008-01-09'
 column_slug: buildingonabudget

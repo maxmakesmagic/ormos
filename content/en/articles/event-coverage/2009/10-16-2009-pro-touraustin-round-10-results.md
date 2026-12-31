@@ -2,7 +2,6 @@
 id: 1khb4vc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-2009-pro-touraustin-round-10-results
 title: '2009 Pro Tour–Austin: Round 10 Results'
 published: '2009-10-16'
 column_slug: event-coverage

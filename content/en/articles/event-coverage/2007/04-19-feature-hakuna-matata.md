@@ -2,7 +2,6 @@
 id: rtvk7mnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-feature-hakuna-matata
 title: 'Feature: Hakuna Matata!'
 published: '2007-04-19'
 column_slug: event-coverage

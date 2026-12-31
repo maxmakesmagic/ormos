@@ -2,7 +2,6 @@
 id: mt2nzrn7
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-the-gamemasters-realm-aliquippa-pennsylvania
 title: 'Scars of Mirrodin Game Day: The Gamemasters Realm, Aliquippa, Pennsylvania'
 published: null
 column_slug: null

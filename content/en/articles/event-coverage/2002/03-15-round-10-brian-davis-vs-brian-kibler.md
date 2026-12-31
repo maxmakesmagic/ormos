@@ -2,7 +2,6 @@
 id: gzjbhnw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-10-brian-davis-vs-brian-kibler
 title: 'Round 10: Brian Davis vs. Brian Kibler'
 published: '2002-03-15'
 column_slug: event-coverage

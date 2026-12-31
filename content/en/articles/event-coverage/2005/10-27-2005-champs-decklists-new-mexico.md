@@ -2,7 +2,6 @@
 id: ms54zta3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-27-2005-champs-decklists-new-mexico
 title: '2005 Champs Decklists: New Mexico'
 published: '2005-10-27'
 column_slug: event-coverage

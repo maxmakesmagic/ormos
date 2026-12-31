@@ -2,7 +2,6 @@
 id: cby2jwgd
 kind: deck
 lang: en
-path: /en/decks/top-8-team-decklists-cby2jwgd
 title: TOP 8 TEAM DECKLISTS
 published: 2016-11-19
 event_code: null

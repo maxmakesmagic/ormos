@@ -2,7 +2,6 @@
 id: 5trqh4xt
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 23xy5pks
 kind: event
 lang: nl
-path: /nl/events/2015/gppar15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-10'
 column_slug: null

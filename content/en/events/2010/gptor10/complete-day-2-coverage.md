@@ -2,7 +2,6 @@
 id: 3yvm8pm5
 kind: event
 lang: en
-path: /en/events/2010/gptor10/complete-day-2-coverage
 title: Complete Day 2 Coverage
 published: '2010-10-24'
 column_slug: null

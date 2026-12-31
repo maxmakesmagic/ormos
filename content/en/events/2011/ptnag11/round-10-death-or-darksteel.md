@@ -2,7 +2,6 @@
 id: hnd7yhhh
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-10-death-or-darksteel
 title: 'Round 10: Death or Darksteel?'
 published: '2011-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 520fds3w
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-8-feature-match-sam-gomersall-vs-farid-meraghni
 title: 'Round 8 Feature Match: Sam Gomersall vs Farid Meraghni'
 published: null
 column_slug: null

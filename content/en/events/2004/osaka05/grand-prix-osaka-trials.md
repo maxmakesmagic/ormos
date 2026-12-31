@@ -2,7 +2,6 @@
 id: 6nfk7y7d
 kind: event
 lang: en
-path: /en/events/2004/osaka05/grand-prix-osaka-trials
 title: Grand Prix - Osaka Trials
 published: null
 column_slug: null

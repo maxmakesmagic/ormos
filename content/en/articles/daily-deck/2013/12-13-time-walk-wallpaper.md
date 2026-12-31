@@ -2,7 +2,6 @@
 id: bp69hkbg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-13-time-walk-wallpaper
 title: Time Walk Wallpaper
 published: '2013-12-13'
 column_slug: daily-deck

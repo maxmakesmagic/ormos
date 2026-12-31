@@ -2,7 +2,6 @@
 id: gmr73evv
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-05-community-spotlight-worldwake-set-reviews
 title: 'Community Spotlight: Worldwake Set Reviews'
 published: '2010-02-05'
 column_slug: feature

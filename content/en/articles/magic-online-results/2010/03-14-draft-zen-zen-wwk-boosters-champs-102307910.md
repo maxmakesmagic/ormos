@@ -2,7 +2,6 @@
 id: ej9xrajt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-14-draft-zen-zen-wwk-boosters-champs-102307910
 title: 'Draft ZEN ZEN WWK Boosters Champs #102307910'
 published: '2010-03-14'
 column_slug: magic-online-results

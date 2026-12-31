@@ -2,7 +2,6 @@
 id: wnek2mp6
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-11-13'
 column_slug: null

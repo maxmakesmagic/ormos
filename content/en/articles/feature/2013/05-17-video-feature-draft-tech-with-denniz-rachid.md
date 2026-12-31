@@ -2,7 +2,6 @@
 id: szr3q72x
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-video-feature-draft-tech-with-denniz-rachid
 title: 'Video Feature: Draft Tech with Denniz Rachid'
 published: '2013-05-17'
 column_slug: feature

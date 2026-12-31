@@ -2,7 +2,6 @@
 id: yw0m9qh3
 kind: event
 lang: nl
-path: /nl/events/2003/magicsingles03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

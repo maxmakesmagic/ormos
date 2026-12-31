@@ -2,7 +2,6 @@
 id: 6jejc72y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/11-10-12-vs-justin-gary
 title: 'ラウンド 12: 石原準 vs. Justin Gary'
 published: '2002-11-10'
 column_slug: event-coverage

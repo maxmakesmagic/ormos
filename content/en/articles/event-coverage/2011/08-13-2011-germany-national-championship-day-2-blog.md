@@ -2,7 +2,6 @@
 id: azdy7ctq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-13-2011-germany-national-championship-day-2-blog
 title: 2011 Germany National Championship - Day 2 Blog
 published: '2011-08-13'
 column_slug: event-coverage

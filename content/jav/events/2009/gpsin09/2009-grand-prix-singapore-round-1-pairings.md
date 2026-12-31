@@ -2,7 +2,6 @@
 id: fpx5gh25
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round-1-pairings
 title: '2009 Grand Prix Singapore: Round 1 Pairings'
 published: '2009-03-20'
 column_slug: null

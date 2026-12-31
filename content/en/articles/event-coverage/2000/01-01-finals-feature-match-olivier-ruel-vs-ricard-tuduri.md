@@ -2,7 +2,6 @@
 id: twc9drt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-olivier-ruel-vs-ricard-tuduri
 title: 'Finals Feature Match: Olivier Ruel vs. Ricard Tuduri'
 published: '2000-01-01'
 column_slug: event-coverage

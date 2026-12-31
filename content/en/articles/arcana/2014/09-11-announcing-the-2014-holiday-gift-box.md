@@ -2,7 +2,6 @@
 id: c1trdyad
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-11-announcing-the-2014-holiday-gift-box
 title: Announcing the 2014 Holiday Gift Box
 published: '2014-09-11'
 column_slug: arcana

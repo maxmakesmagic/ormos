@@ -2,7 +2,6 @@
 id: 66nyem71
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-8-pairings
 title: Round 8 Pairings
 published: '2019-01-09'
 column_slug: null

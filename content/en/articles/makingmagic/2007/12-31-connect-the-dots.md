@@ -2,7 +2,6 @@
 id: rr904vpm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/12-31-connect-the-dots
 title: Connect The Dots
 published: '2007-12-31'
 column_slug: makingmagic

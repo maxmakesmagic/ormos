@@ -2,7 +2,6 @@
 id: e66j7j7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-11-top-8-decklists
 title: 'Top 8: Decklists'
 published: '2011-02-11'
 column_slug: event-coverage

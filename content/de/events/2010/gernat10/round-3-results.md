@@ -2,7 +2,6 @@
 id: 0hfd6xk8
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-3-results
 title: Round 3 Results
 published: '2010-08-20'
 column_slug: null

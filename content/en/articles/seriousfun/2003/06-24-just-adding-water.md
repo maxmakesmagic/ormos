@@ -2,7 +2,6 @@
 id: dnaavmxj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/06-24-just-adding-water
 title: Just Adding Water
 published: '2003-06-24'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 8zveacgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-6-green-results
 title: Grand Prix Prague Round 6 Green Results
 published: '2011-05-21'
 column_slug: event-coverage

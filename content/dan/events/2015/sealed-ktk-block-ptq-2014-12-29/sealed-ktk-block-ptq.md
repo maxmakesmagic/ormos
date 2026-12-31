@@ -2,7 +2,6 @@
 id: mejndhbp
 kind: event
 lang: dan
-path: /dan/events/2015/sealed-ktk-block-ptq-2014-12-29/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2014-12-29'
 column_slug: null

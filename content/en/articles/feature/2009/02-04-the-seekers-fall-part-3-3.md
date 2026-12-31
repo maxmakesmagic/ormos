@@ -2,7 +2,6 @@
 id: v98q3vyk
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-04-the-seekers-fall-part-3-3
 title: The Seeker's Fall, Part 3
 published: '2009-02-04'
 column_slug: feature

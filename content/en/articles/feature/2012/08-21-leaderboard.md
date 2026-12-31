@@ -2,7 +2,6 @@
 id: qkgqpnx4
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-21-leaderboard
 title: Leaderboard
 published: '2012-08-21'
 column_slug: feature

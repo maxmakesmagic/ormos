@@ -2,7 +2,6 @@
 id: vet1frsm
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-19-team-results
 title: Round 19 (Team) Results
 published: null
 column_slug: null

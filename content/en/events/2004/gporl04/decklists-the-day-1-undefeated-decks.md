@@ -2,7 +2,6 @@
 id: 2agn4sc0
 kind: event
 lang: en
-path: /en/events/2004/gporl04/decklists-the-day-1-undefeated-decks
 title: 'Decklists: The Day 1 Undefeated Decks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gj5pazqz
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/04-14-slipping-into-the-future
 title: Slipping into the Future
 published: '2007-04-14'
 column_slug: podcasts

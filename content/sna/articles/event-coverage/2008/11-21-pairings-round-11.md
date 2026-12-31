@@ -2,7 +2,6 @@
 id: j1vs2bdm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-11
 title: Pairings Round 11
 published: '2008-11-21'
 column_slug: event-coverage

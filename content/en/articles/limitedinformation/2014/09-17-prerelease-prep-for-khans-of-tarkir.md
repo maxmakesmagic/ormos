@@ -2,7 +2,6 @@
 id: 61nr146s
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/09-17-prerelease-prep-for-khans-of-tarkir
 title: Prerelease Prep for Khans of Tarkir
 published: '2014-09-17'
 column_slug: limitedinformation

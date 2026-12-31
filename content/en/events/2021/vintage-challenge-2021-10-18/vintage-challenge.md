@@ -2,7 +2,6 @@
 id: w9mh8chm
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-10-18/vintage-challenge
 title: Vintage Challenge
 published: '2021-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9tt4xtss
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-9-standings-blue-bracket
 title: Round 9 Standings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

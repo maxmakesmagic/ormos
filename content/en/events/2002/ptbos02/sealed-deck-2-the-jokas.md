@@ -2,7 +2,6 @@
 id: 6ymkfc8w
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/sealed-deck-2-the-jokas
 title: 'Sealed Deck 2: The Jokas'
 published: null
 column_slug: null

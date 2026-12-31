@@ -2,7 +2,6 @@
 id: 83nrkjy3
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-9-results
 title: Round 9 Results
 published: '2018-06-07'
 column_slug: null

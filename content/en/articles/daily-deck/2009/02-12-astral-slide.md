@@ -2,7 +2,6 @@
 id: btvz65ve
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-12-astral-slide
 title: Astral Slide
 published: '2009-02-12'
 column_slug: daily-deck

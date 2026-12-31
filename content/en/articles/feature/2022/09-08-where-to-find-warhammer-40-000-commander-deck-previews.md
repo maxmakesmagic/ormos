@@ -2,7 +2,6 @@
 id: 0fyhtx10
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-08-where-to-find-warhammer-40-000-commander-deck-previews
 title: Where to Find Warhammer 40,000 Commander Deck Previews
 published: '2022-09-08'
 column_slug: feature

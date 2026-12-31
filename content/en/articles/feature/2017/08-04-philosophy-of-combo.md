@@ -2,7 +2,6 @@
 id: h1hrf9ms
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-04-philosophy-of-combo
 title: Philosophy of Combo
 published: '2017-08-04'
 column_slug: feature

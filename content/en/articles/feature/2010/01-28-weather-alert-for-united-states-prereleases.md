@@ -2,7 +2,6 @@
 id: j04v5fzj
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-28-weather-alert-for-united-states-prereleases
 title: Weather Alert for United States Prereleases
 published: '2010-01-28'
 column_slug: feature

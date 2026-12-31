@@ -2,7 +2,6 @@
 id: bkj6szec
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-day-two-wrap-up-2
 title: 'Video: Day Two Wrap-up'
 published: '2009-10-17'
 column_slug: null

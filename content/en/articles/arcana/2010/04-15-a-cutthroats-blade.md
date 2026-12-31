@@ -2,7 +2,6 @@
 id: aft8wp8b
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-15-a-cutthroats-blade
 title: A Cutthroat's Blade
 published: '2010-04-15'
 column_slug: arcana

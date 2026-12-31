@@ -2,7 +2,6 @@
 id: jzm55e7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-day-2-decklists-a-j
 title: 'Pro Tour–Berlin Day 2 Decklists: A-J'
 published: '2008-11-02'
 column_slug: event-coverage

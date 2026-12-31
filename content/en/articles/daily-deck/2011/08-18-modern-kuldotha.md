@@ -2,7 +2,6 @@
 id: c8ztywa5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-18-modern-kuldotha
 title: Modern Kuldotha
 published: '2011-08-18'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 7bwmmjsv
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-21-standard-at-mythic-championship-i
 title: Standard at Mythic Championship I
 published: '2019-02-21'
 column_slug: competitive-gaming

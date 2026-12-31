@@ -2,7 +2,6 @@
 id: hmmafwgt
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-14-echoing-art
 title: Echoing Art
 published: '2007-03-14'
 column_slug: arcana

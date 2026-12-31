@@ -2,7 +2,6 @@
 id: v910xvaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverday-2-blog
 title: Grand Prix VancouverDay 2 Blog
 published: '2012-06-24'
 column_slug: event-coverage

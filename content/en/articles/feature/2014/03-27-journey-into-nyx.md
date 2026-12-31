@@ -2,7 +2,6 @@
 id: 15cv7ne5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-27-journey-into-nyx
 title: Journey Into Nyx
 published: '2014-03-27'
 column_slug: feature

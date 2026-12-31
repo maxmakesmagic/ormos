@@ -2,7 +2,6 @@
 id: rft99bj6
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-02-draft-simulator-8-02-2010
 title: 'Draft Simulator: 8/02/2010'
 published: '2010-08-02'
 column_slug: feature

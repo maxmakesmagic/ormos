@@ -2,7 +2,6 @@
 id: 7pe4vyqk
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-08-introducing-marath
 title: Introducing Marath!
 published: '2013-10-08'
 column_slug: arcana

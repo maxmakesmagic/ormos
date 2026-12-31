@@ -2,7 +2,6 @@
 id: tmw6nzb9
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/04-14-episode-4-put-to-the-test
 title: 'Episode 4: Put to the Test'
 published: '2021-04-14'
 column_slug: magic-story

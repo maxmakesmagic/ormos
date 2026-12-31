@@ -2,7 +2,6 @@
 id: jn7780zn
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-11-standings
 title: Round 11 Standings
 published: '2010-08-08'
 column_slug: null

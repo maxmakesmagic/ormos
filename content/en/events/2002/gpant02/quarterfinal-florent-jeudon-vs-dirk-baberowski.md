@@ -2,7 +2,6 @@
 id: hkc5tx31
 kind: event
 lang: en
-path: /en/events/2002/gpant02/quarterfinal-florent-jeudon-vs-dirk-baberowski
 title: 'Quarterfinal: Florent Jeudon vs. Dirk Baberowski'
 published: null
 column_slug: null

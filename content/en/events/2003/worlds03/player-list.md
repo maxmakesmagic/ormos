@@ -2,7 +2,6 @@
 id: 4wwme8n3
 kind: event
 lang: en
-path: /en/events/2003/worlds03/player-list
 title: Player List
 published: null
 column_slug: null

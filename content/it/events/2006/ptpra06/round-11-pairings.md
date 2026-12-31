@@ -2,7 +2,6 @@
 id: f5rk4vk8
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

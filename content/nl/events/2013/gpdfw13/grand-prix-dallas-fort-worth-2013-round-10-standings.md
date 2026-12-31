@@ -2,7 +2,6 @@
 id: 8vmh01wt
 kind: event
 lang: nl
-path: /nl/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-10-standings
 title: Grand Prix Dallas-Fort Worth 2013 Round 10 Standings
 published: '2013-12-08'
 column_slug: null

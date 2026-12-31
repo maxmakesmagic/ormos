@@ -2,7 +2,6 @@
 id: y4n7f24k
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-02-zendikar-rising-product-overview
 title: Zendikar Rising Product Overview
 published: '2020-09-02'
 column_slug: feature

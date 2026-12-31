@@ -2,7 +2,6 @@
 id: 099pex12
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-14-a-flash-bash
 title: 'Round 14: A Flash Bash'
 published: '2014-02-22'
 column_slug: null

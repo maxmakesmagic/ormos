@@ -2,7 +2,6 @@
 id: 03amx1y9
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-12-results
 title: Grand Prix Sacramento 2014 Round 12 Results
 published: '2014-01-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q19h8f0n
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: null
 column_slug: null

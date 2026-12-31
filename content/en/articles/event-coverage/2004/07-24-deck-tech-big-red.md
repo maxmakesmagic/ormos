@@ -2,7 +2,6 @@
 id: 7hfe0ckj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-deck-tech-big-red
 title: 'Deck Tech: Big Red'
 published: '2004-07-24'
 column_slug: event-coverage

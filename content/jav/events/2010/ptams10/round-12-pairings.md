@@ -2,7 +2,6 @@
 id: 7kk10323
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-09-04'
 column_slug: null

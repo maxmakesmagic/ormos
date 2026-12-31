@@ -2,7 +2,6 @@
 id: 5cnr180j
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/day-2-coverage
 title: Day 2 Coverage
 published: null
 column_slug: null

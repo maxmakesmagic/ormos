@@ -2,7 +2,6 @@
 id: 5mtsscwp
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-6-you-keep-giggling
 title: 'Teams Round 6: "You Keep Giggling..."'
 published: null
 column_slug: null

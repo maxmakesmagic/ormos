@@ -2,7 +2,6 @@
 id: v4a80426
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-12-28/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-12-28'
 column_slug: null

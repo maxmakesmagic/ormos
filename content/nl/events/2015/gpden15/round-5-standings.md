@@ -2,7 +2,6 @@
 id: wz7m5c3q
 kind: event
 lang: nl
-path: /nl/events/2015/gpden15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-01-03'
 column_slug: null

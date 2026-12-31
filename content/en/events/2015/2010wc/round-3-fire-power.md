@@ -2,7 +2,6 @@
 id: p7yp12dp
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-3-fire-power
 title: 'Round 3: Fire Power'
 published: '2010-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: znxxh942
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-04-22'
 column_slug: null

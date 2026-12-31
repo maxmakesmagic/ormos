@@ -2,7 +2,6 @@
 id: 0wtj3mam
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-17-commanders-arsenal
 title: Commander's Arsenal
 published: '2012-10-17'
 column_slug: feature

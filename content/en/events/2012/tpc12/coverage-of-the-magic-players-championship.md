@@ -2,7 +2,6 @@
 id: y17v3jqt
 kind: event
 lang: en
-path: /en/events/2012/tpc12/coverage-of-the-magic-players-championship
 title: Coverage of the Magic Players Championship
 published: '2012-08-29'
 column_slug: null

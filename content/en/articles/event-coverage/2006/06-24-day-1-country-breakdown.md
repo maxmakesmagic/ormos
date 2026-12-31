@@ -2,7 +2,6 @@
 id: 272z2wb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-24-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2006-06-24'
 column_slug: event-coverage

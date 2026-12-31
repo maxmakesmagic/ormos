@@ -2,7 +2,6 @@
 id: eznktk2b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/04-22-cup-of-coffee-runneth-over
 title: Cup of Coffee Runneth Over
 published: '2011-04-22'
 column_slug: theweekthatwas

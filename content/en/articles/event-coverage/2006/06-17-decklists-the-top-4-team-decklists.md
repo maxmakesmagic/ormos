@@ -2,7 +2,6 @@
 id: cnw9jtvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-decklists-the-top-4-team-decklists
 title: 'Decklists: The Top 4 Team Decklists'
 published: '2006-06-17'
 column_slug: event-coverage

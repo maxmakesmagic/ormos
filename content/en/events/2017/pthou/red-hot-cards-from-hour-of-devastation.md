@@ -2,7 +2,6 @@
 id: aw2s4w3d
 kind: event
 lang: en
-path: /en/events/2017/pthou/red-hot-cards-from-hour-of-devastation
 title: Red Hot Cards from Hour of Devastation
 published: '2017-07-28'
 column_slug: null

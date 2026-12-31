@@ -2,7 +2,6 @@
 id: 266ca3ac
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-11-playing-checkers-with-superman
 title: Playing Checkers with Superman
 published: '2002-07-11'
 column_slug: feature

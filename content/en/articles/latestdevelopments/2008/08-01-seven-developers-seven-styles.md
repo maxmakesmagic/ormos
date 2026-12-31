@@ -2,7 +2,6 @@
 id: tt37y8kn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/08-01-seven-developers-seven-styles
 title: Seven Developers, Seven Styles
 published: '2008-08-01'
 column_slug: latestdevelopments

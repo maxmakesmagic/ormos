@@ -2,7 +2,6 @@
 id: c5etpfdm
 kind: deck
 lang: en
-path: /en/decks/18-20-point-standard-deck-lists-c5etpfdm
 title: 18-20 Point Standard Deck Lists
 published: 2017-07-30
 event_code: null

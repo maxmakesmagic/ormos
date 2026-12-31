@@ -2,7 +2,6 @@
 id: ze6585ab
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-20-grand-prix-lincoln-winning-decklist
 title: Grand Prix Lincoln Winning Decklist
 published: '2012-02-20'
 column_slug: daily-deck

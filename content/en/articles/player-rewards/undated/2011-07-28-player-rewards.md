@@ -2,7 +2,6 @@
 id: nppfj4yx
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2011-07-28-player-rewards
 title: 'Magic Online Player Rewards: first seen July 28, 2011'
 column_slug: player-rewards
 column: Player Rewards

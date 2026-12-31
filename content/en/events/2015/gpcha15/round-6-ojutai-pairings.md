@@ -2,7 +2,6 @@
 id: 0aczs6a6
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-6-ojutai-pairings
 title: ROUND 6 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

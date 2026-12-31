@@ -2,7 +2,6 @@
 id: 0n197qzh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-feature-match-king-yim-kingston-tong-hong-kong-vs-hon-ming-au
 title: 'Quarterfinals Feature Match: King Yim Kingston Tong (Hong Kong) vs. Hon Ming
   Au Yeung (Hong Kong)'
 published: null

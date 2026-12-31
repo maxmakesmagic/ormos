@@ -2,7 +2,6 @@
 id: xhq5sdcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-standings-by-player-9
 title: Round 1 Standings (by Player)
 published: null
 column_slug: event-coverage

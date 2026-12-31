@@ -2,7 +2,6 @@
 id: y3mfbj2a
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/2002-grand-prix-cleveland-day-2-decks
 title: 2002 Grand Prix Cleveland Day 2 Decks
 published: null
 column_slug: null

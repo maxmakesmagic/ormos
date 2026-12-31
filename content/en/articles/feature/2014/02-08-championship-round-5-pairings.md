@@ -2,7 +2,6 @@
 id: 6kw0qet4
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-5-pairings
 title: Championship Round 5 Pairings
 published: '2014-02-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5v8gwr5t
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-12-frederic-courtois-vs-jelger-wiegersma
 title: 'Round 12: Frederic Courtois vs. Jelger Wiegersma'
 published: null
 column_slug: null

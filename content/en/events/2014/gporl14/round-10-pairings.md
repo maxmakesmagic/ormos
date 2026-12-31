@@ -2,7 +2,6 @@
 id: 3cw9dgj3
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-10-05'
 column_slug: null

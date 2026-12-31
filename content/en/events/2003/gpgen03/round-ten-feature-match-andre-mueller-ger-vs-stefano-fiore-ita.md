@@ -2,7 +2,6 @@
 id: 7tr50r9p
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-ten-feature-match-andre-mueller-ger-vs-stefano-fiore-ita
 title: 'Round Ten Feature Match: Andre Mueller (GER) vs. Stefano Fiore (ITA)'
 published: null
 column_slug: null

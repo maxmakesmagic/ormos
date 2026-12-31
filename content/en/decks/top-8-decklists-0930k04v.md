@@ -2,7 +2,6 @@
 id: 0930k04v
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-0930k04v
 title: Top 8 Decklists
 published: 2015-10-18
 event_code: null

@@ -2,7 +2,6 @@
 id: ye2njhh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-nicolas-labarre-vs-alexander-witt
 title: 'Quarterfinals: Nicolas Labarre vs. Alexander Witt'
 published: '2015-12-18'
 column_slug: event-coverage

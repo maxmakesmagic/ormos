@@ -2,7 +2,6 @@
 id: 294vnhbb
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/bottling-it-up
 title: Bottling It Up
 published: '2016-08-28'
 column_slug: null

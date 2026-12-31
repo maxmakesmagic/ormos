@@ -2,7 +2,6 @@
 id: q9p1kb9z
 kind: event
 lang: es
-path: /es/events/2002/chicago02/2002-pro-tourchicago-qualifiers-5
 title: 2002 Pro Tour–Chicago Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xh4jbc68
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/extended-deck-analysis
 title: Extended Deck Analysis - グランプリ広島直前に
 published: null
 column_slug: event-coverage

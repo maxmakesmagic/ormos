@@ -2,7 +2,6 @@
 id: c6b8r3n3
 kind: event
 lang: en
-path: /en/events/2020/sealed-m19-block-ptq-2018-08-27/sealed-m19-block-ptq
 title: Sealed M19 Block PTQ
 published: '2018-08-27'
 column_slug: null

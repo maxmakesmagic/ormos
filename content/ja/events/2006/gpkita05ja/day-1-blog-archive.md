@@ -2,7 +2,6 @@
 id: t61mqfs7
 kind: event
 lang: ja
-path: /ja/events/2006/gpkita05ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

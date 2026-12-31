@@ -2,7 +2,6 @@
 id: jerdsb02
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/12-04-jund-its-magically-delicious
 title: 'Jund: It''s Magically Delicious'
 published: '2008-12-04'
 column_slug: top-decks

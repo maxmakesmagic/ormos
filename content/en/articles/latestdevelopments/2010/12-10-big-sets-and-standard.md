@@ -2,7 +2,6 @@
 id: b6zjj050
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/12-10-big-sets-and-standard
 title: Big Sets and Standard
 published: '2010-12-10'
 column_slug: latestdevelopments

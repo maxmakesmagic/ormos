@@ -2,7 +2,6 @@
 id: znf32z56
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-08-09'
 column_slug: null

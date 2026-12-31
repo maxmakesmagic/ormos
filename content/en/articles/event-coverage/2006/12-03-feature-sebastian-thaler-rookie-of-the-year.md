@@ -2,7 +2,6 @@
 id: 3jwt21k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-feature-sebastian-thaler-rookie-of-the-year
 title: 'Feature: Sebastian Thaler, Rookie of the Year'
 published: '2006-12-03'
 column_slug: event-coverage

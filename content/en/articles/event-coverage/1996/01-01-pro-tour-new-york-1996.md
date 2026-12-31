@@ -2,7 +2,6 @@
 id: 9sad6px4
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/01-01-pro-tour-new-york-1996
 title: Pro Tour-New York 1996
 published: '1996-01-01'
 column_slug: event-coverage

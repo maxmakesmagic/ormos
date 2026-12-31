@@ -2,7 +2,6 @@
 id: pd7pvnnx
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-18-commanding-the-guilds-of-ravnica
 title: Commanding the Guilds of Ravnica
 published: '2018-10-18'
 column_slug: feature

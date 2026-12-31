@@ -2,7 +2,6 @@
 id: 08h84pvf
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-13-results
 title: Round 13 Results
 published: '2018-10-04'
 column_slug: null

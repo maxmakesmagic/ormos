@@ -2,7 +2,6 @@
 id: 1cvdns1z
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/12-08-magic-online-announcements-december-8-2020
 title: Magic Online Announcements, December 8, 2020
 published: '2020-12-08'
 column_slug: magiconline

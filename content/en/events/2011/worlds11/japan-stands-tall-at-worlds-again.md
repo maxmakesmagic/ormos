@@ -2,7 +2,6 @@
 id: c225ceav
 kind: event
 lang: en
-path: /en/events/2011/worlds11/japan-stands-tall-at-worlds-again
 title: Japan Stands Tall at Worlds Again
 published: '2011-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qh7he16w
 kind: event
 lang: en
-path: /en/events/2018/gpsan18/day-1-highlights-of-grand-prix-santiago-2018
 title: Day 1 Highlights of Grand Prix Santiago 2018
 published: '2018-03-11'
 column_slug: null

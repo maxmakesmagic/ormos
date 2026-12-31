@@ -2,7 +2,6 @@
 id: mdzf1gf4
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: event-coverage

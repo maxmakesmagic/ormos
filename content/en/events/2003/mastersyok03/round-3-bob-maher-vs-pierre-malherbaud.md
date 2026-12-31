@@ -2,7 +2,6 @@
 id: 3xdps1xz
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-3-bob-maher-vs-pierre-malherbaud
 title: 'Round 3: Bob Maher vs. Pierre Malherbaud'
 published: null
 column_slug: null

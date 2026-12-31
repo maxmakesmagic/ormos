@@ -2,7 +2,6 @@
 id: w7esw59r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-individual-quarterfinals-results
 title: Individual Quarterfinals Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s1tfc41e
 kind: event
 lang: en
-path: /en/events/2017/gpshi17-2/top-4-profiles
 title: Top 4 Profiles
 published: '2017-10-01'
 column_slug: null

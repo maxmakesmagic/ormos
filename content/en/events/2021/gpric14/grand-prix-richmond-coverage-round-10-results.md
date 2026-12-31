@@ -2,7 +2,6 @@
 id: 7exmpwwy
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-10-results
 title: Grand Prix Richmond Coverage Round 10 Results
 published: '2014-03-09'
 column_slug: null

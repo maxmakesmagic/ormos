@@ -2,7 +2,6 @@
 id: cjb2m4h1
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-5-steve-omahoney-schwartz-vs-alex-shvartsman
 title: 'Round 5: Steve O''Mahoney-Schwartz vs. Alex Shvartsman'
 published: null
 column_slug: null

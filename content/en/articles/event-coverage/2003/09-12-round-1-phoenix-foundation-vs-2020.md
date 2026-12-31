@@ -2,7 +2,6 @@
 id: d63tebk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-1-phoenix-foundation-vs-2020
 title: 'Round 1: Phoenix Foundation vs. 2020'
 published: '2003-09-12'
 column_slug: event-coverage

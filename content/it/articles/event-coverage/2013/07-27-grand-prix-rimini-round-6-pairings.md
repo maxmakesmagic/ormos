@@ -2,7 +2,6 @@
 id: 3arsa9hs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-6-pairings
 title: Grand Prix Rimini Round 6 Pairings
 published: '2013-07-27'
 column_slug: event-coverage

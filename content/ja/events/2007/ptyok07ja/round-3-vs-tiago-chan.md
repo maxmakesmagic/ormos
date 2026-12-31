@@ -2,7 +2,6 @@
 id: xy9gkw7h
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-3-vs-tiago-chan
 title: 'Round 3 : 大澤 拓也（神奈川） vs. Tiago Chan（ポルトガル）'
 published: null
 column_slug: null

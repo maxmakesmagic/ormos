@@ -2,7 +2,6 @@
 id: fs0d6ykp
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-10-standings
 title: Grand Prix Lisbon Round 10 Standings
 published: '2012-12-02'
 column_slug: null

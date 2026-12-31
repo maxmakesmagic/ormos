@@ -2,7 +2,6 @@
 id: xt2dvww6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-round-6-feature-match-3
 title: 'Round 6 Feature Match:'
 published: '2003-10-25'
 column_slug: event-coverage

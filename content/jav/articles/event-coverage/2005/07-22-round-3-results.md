@@ -2,7 +2,6 @@
 id: tcjbqxsy
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/07-22-round-3-results
 title: Round 3 Results
 published: '2005-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b0e3h297
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-19-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-02-19'
 column_slug: event-coverage

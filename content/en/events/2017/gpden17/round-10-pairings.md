@@ -2,7 +2,6 @@
 id: a4q57tdf
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-08-20'
 column_slug: null

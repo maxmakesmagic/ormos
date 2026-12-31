@@ -2,7 +2,6 @@
 id: 6261wy96
 kind: deck
 lang: en
-path: /en/decks/archetype-exemplar-decklists-6261wy96
 title: Archetype Exemplar Decklists
 published: 2015-06-21
 event_code: null

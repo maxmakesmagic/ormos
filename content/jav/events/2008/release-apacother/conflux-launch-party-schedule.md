@@ -2,7 +2,6 @@
 id: k8y0gzjt
 kind: event
 lang: jav
-path: /jav/events/2008/release-apacother/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

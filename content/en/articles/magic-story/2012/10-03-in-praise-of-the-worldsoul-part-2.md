@@ -2,7 +2,6 @@
 id: gdes2k6x
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/10-03-in-praise-of-the-worldsoul-part-2
 title: In Praise of the Worldsoul, Part 2
 published: '2012-10-03'
 column_slug: magic-story

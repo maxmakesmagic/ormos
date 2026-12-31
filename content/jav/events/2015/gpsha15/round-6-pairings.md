@@ -2,7 +2,6 @@
 id: ht87qsbg
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-05-16'
 column_slug: null

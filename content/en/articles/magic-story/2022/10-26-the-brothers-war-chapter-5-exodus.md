@@ -2,7 +2,6 @@
 id: 6mkp0d7c
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-26-the-brothers-war-chapter-5-exodus
 title: 'The Brothers'' War | Chapter 5: Exodus'
 published: '2022-10-26'
 column_slug: magic-story

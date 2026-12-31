@@ -2,7 +2,6 @@
 id: s0fxw6ad
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-22-khans-of-tarkir-ptq-toronto-on
 title: Khans of Tarkir PTQ Toronto, ON
 published: '2014-08-22'
 column_slug: feature

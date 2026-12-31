@@ -2,7 +2,6 @@
 id: v2jae3bf
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-9-standings-by-player
 title: Round 9 Standings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

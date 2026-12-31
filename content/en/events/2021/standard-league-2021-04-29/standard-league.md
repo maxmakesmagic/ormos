@@ -2,7 +2,6 @@
 id: n7zazt9t
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-04-29/standard-league
 title: Standard League
 published: '2021-04-29'
 column_slug: null

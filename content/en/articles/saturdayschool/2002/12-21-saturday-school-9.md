@@ -2,7 +2,6 @@
 id: q46efdxq
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/12-21-saturday-school-9
 title: 'Saturday School #9'
 published: '2002-12-21'
 column_slug: saturdayschool

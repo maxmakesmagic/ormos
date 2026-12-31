@@ -2,7 +2,6 @@
 id: skk4g916
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-02-magic-2014-event-deck-packaging
 title: Magic 2014 Event Deck Packaging
 published: '2013-07-02'
 column_slug: arcana

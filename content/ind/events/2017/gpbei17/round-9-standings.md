@@ -2,7 +2,6 @@
 id: zs2cq2gc
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-04-21'
 column_slug: null

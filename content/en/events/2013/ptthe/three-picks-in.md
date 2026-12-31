@@ -2,7 +2,6 @@
 id: btzs50ma
 kind: event
 lang: en
-path: /en/events/2013/ptthe/three-picks-in
 title: Three Picks In
 published: '2013-10-11'
 column_slug: null

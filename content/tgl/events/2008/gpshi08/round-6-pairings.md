@@ -2,7 +2,6 @@
 id: 7rgtr5ns
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

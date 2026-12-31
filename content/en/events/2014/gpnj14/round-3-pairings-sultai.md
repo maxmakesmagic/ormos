@@ -2,7 +2,6 @@
 id: 6rf3k4ny
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-3-pairings-sultai
 title: ROUND 3 PAIRINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

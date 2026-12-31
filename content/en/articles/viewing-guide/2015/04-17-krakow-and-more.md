@@ -2,7 +2,6 @@
 id: ze9d4d0c
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/04-17-krakow-and-more
 title: Krakow and More
 published: '2015-04-17'
 column_slug: viewing-guide

@@ -2,7 +2,6 @@
 id: a35yy51f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-2011-u-s-national-championship-day-2-blog
 title: 2011 U.S. National Championship - Day 2 Blog
 published: '2011-08-06'
 column_slug: event-coverage

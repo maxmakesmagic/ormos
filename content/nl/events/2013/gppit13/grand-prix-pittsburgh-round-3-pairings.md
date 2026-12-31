@@ -2,7 +2,6 @@
 id: aq51jvte
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-3-pairings
 title: Grand Prix Pittsburgh Round 3 Pairings
 published: '2013-03-23'
 column_slug: null

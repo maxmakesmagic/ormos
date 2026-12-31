@@ -2,7 +2,6 @@
 id: wkbp06dc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lo-reaches-new-heights-in-auckland
 title: Lo Reaches New Heights in Auckland
 published: null
 column_slug: event-coverage

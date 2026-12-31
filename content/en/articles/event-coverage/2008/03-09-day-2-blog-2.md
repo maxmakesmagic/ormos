@@ -2,7 +2,6 @@
 id: 6eejdf5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-09-day-2-blog-2
 title: Day 2 Blog
 published: '2008-03-09'
 column_slug: event-coverage

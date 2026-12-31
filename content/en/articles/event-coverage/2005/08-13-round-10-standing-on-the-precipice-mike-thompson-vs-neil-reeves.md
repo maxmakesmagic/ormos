@@ -2,7 +2,6 @@
 id: 69zn19bv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-10-standing-on-the-precipice-mike-thompson-vs-neil-reeves
 title: 'Round 10: Standing on the Precipice: Mike Thompson vs. Neil Reeves'
 published: '2005-08-13'
 column_slug: event-coverage

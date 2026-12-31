@@ -2,7 +2,6 @@
 id: ygmaatcm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-11-swimming-to-venice-week-one
 title: 'Swimming to Venice: Week One'
 published: '2002-12-11'
 column_slug: event-coverage

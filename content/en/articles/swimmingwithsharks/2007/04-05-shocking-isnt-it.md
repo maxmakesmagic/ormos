@@ -2,7 +2,6 @@
 id: sz1cfkdg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/04-05-shocking-isnt-it
 title: Shocking, Isn't It?
 published: '2007-04-05'
 column_slug: swimmingwithsharks

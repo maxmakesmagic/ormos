@@ -2,7 +2,6 @@
 id: c9nvn5yt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-grand-prix-minneapolis-round-3-pairings
 title: 'Grand Prix Minneapolis: Round 3 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

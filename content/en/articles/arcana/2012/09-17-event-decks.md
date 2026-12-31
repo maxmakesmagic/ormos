@@ -2,7 +2,6 @@
 id: jfwfph87
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-17-event-decks
 title: Event Decks
 published: '2012-09-17'
 column_slug: arcana

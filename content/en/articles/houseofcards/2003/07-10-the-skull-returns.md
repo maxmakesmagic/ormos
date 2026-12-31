@@ -2,7 +2,6 @@
 id: 509kp4yf
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/07-10-the-skull-returns
 title: The Skull Returns
 published: '2003-07-10'
 column_slug: houseofcards

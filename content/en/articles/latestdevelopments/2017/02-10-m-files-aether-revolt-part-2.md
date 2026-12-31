@@ -2,7 +2,6 @@
 id: 6044jsgc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/02-10-m-files-aether-revolt-part-2
 title: 'M-Files: Aether Revolt, Part 2'
 published: '2017-02-10'
 column_slug: latestdevelopments

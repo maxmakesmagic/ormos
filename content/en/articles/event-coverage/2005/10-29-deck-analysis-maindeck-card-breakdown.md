@@ -2,7 +2,6 @@
 id: p8adkvjk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-deck-analysis-maindeck-card-breakdown
 title: 'Deck Analysis: Maindeck Card Breakdown'
 published: '2005-10-29'
 column_slug: event-coverage

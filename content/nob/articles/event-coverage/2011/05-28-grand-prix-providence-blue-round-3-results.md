@@ -2,7 +2,6 @@
 id: q2t11ahj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-3-results
 title: Grand Prix Providence Blue Round 3 Results
 published: '2011-05-28'
 column_slug: event-coverage

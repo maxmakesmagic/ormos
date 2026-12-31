@@ -2,7 +2,6 @@
 id: xxet0qxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-13-christophe-haim-vs-raphael-levy
 title: 'Round 13: Christophe Haim vs. Raphael Levy'
 published: '2002-12-01'
 column_slug: event-coverage

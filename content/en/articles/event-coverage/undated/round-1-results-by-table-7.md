@@ -2,7 +2,6 @@
 id: nxcmkyfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-results-by-table-7
 title: Round 1 Results (by Table)
 published: null
 column_slug: event-coverage

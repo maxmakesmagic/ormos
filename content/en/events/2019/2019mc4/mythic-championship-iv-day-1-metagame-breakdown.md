@@ -2,7 +2,6 @@
 id: fmkx6gve
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/mythic-championship-iv-day-1-metagame-breakdown
 title: Mythic Championship IV Day 1 Metagame Breakdown
 published: '2019-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f5svaa5t
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-12-10'
 column_slug: null

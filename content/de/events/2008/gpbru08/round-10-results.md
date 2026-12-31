@@ -2,7 +2,6 @@
 id: hc991dm0
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

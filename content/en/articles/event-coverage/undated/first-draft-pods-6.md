@@ -2,7 +2,6 @@
 id: shydaddx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-draft-pods-6
 title: First Draft Pods
 published: null
 column_slug: event-coverage

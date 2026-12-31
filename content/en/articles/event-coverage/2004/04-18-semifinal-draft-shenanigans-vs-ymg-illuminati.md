@@ -2,7 +2,6 @@
 id: 6yh43668
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-semifinal-draft-shenanigans-vs-ymg-illuminati
 title: 'Semifinal Draft: Shenanigans vs. YMG/Illuminati'
 published: '2004-04-18'
 column_slug: event-coverage

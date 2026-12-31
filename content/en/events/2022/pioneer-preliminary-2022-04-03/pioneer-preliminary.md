@@ -2,7 +2,6 @@
 id: cztt18zy
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-04-03/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2k0721k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-fate-reforged
 title: PRO TOUR FATE REFORGED
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3jtsc6th
 kind: deck
 lang: en
-path: /en/decks/mol408911-3jtsc6th
 title: Magic Online Premier Event Top 8 Decklists (mol408911)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 4h1tbdzj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-10-magic-dossier-emi
 title: 'Magic Dossier: Emi'
 published: '2009-03-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 48nj25ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sam-black-crosses-the-finish-line
 title: Sam Black Crosses the Finish Line
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tjq1e5bx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/03-10-hulk-smash
 title: Hulk Smash!
 published: '2010-03-10'
 column_slug: buildingonabudget

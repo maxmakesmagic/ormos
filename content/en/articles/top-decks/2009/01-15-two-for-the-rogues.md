@@ -2,7 +2,6 @@
 id: 7807gc7v
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/01-15-two-for-the-rogues
 title: Two for the Rogues
 published: '2009-01-15'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: nef8k4bk
 kind: event
 lang: en
-path: /en/events/2010/florence10/grand-prixflorence-event-information
 title: Grand Prix–Florence Event Information
 published: '2010-10-04'
 column_slug: null

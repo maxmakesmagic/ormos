@@ -2,7 +2,6 @@
 id: qcfzwmx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-semifinals-your-move-games-vs-dark-side-of-the-moon
 title: 'Semifinals: Your Move Games vs. Dark Side of the Moon'
 published: '2015-12-18'
 column_slug: event-coverage

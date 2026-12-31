@@ -2,7 +2,6 @@
 id: hk5sdw8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-28-video-deck-tech-black-white-tokens-with-luis-scott-vargas
 title: 'Video Deck Tech: Black-White Tokens with Luis Scott-Vargas'
 published: '2009-02-28'
 column_slug: event-coverage

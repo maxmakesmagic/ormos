@@ -2,7 +2,6 @@
 id: mxwfbjpf
 kind: event
 lang: en
-path: /en/events/2020/ptbrussels2020/players-tour-brussels-day-2-pioneer-metagame
 title: Players Tour Brussels Day 2 Pioneer Metagame
 published: '2020-02-01'
 column_slug: null

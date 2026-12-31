@@ -2,7 +2,6 @@
 id: 4beehqzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-2013-rookie-of-the-year-felipe-tapia-becerra
 title: '2013 Rookie of the Year: Felipe Tapia Becerra'
 published: '2013-05-19'
 column_slug: event-coverage

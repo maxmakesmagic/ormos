@@ -2,7 +2,6 @@
 id: rephc850
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/12-02-tempest-release-events
 title: Tempest Release Events
 published: '2008-12-02'
 column_slug: magiconline

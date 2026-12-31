@@ -2,7 +2,6 @@
 id: mqhe4jhn
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-3-results-by-player
 title: Round 3 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

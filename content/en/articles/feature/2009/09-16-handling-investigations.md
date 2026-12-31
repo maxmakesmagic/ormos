@@ -2,7 +2,6 @@
 id: 9q41chx0
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-16-handling-investigations
 title: Handling Investigations
 published: '2009-09-16'
 column_slug: feature

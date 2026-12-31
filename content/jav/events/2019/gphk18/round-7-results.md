@@ -2,7 +2,6 @@
 id: k6wr835n
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-7-results
 title: Round 7 Results
 published: '2018-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zwwaqg6e
 kind: article
 lang: en
-path: /en/articles/announcements/2021/10-06-join-wizards-of-the-coast-for-extra-life-2021
 title: Join Wizards of the Coast for Extra Life 2021
 published: '2021-10-06'
 column_slug: announcements

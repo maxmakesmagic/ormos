@@ -2,7 +2,6 @@
 id: 5x4zfadj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-grand-prix-sendai-top-8-decks
 title: Grand Prix-Sendai Top 8 Decks
 published: '2010-06-04'
 column_slug: event-coverage

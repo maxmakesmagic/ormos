@@ -2,7 +2,6 @@
 id: sk860ytp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-round-14-results
 title: Pro Tour–Berlin Round 14 Results
 published: '2008-11-01'
 column_slug: event-coverage

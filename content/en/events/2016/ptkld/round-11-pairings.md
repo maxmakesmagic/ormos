@@ -2,7 +2,6 @@
 id: pbz610qr
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vc1zecpt
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-4-results
 title: Grand Prix Atlantic City Round 4 Results
 published: '2013-01-12'
 column_slug: null

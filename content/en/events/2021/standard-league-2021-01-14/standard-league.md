@@ -2,7 +2,6 @@
 id: z369addc
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-01-14/standard-league
 title: Standard League
 published: '2021-01-14'
 column_slug: null

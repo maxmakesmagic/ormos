@@ -2,7 +2,6 @@
 id: 0heg3y10
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-10-19'
 column_slug: null

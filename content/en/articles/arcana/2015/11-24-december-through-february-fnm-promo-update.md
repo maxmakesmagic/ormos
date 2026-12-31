@@ -2,7 +2,6 @@
 id: bbvn9ewa
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-24-december-through-february-fnm-promo-update
 title: December Through February FNM Promo Update
 published: '2015-11-24'
 column_slug: arcana

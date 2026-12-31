@@ -2,7 +2,6 @@
 id: fjt5170b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-magic-players-championship-2012-final-standings
 title: Magic Players Championship 2012 Final Standings
 published: '2012-08-30'
 column_slug: event-coverage

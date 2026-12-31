@@ -2,7 +2,6 @@
 id: c4va6m9e
 kind: event
 lang: en
-path: /en/events/2014/2014wc/final-standings
 title: FINAL STANDINGS
 published: '2014-12-07'
 column_slug: null

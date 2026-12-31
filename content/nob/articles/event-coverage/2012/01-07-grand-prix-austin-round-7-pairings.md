@@ -2,7 +2,6 @@
 id: 5th4m5th
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/01-07-grand-prix-austin-round-7-pairings
 title: Grand Prix Austin Round 7 Pairings
 published: '2012-01-07'
 column_slug: event-coverage

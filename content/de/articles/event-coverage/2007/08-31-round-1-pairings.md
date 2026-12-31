@@ -2,7 +2,6 @@
 id: xy5ybag2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/08-31-round-1-pairings
 title: Round 1 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1feaqgy3
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/12-16-set-and-theme-booster-additional-cards-in-kaldheim
 title: Set and Theme Booster Additional Cards in Kaldheim
 published: '2020-12-16'
 column_slug: card-preview

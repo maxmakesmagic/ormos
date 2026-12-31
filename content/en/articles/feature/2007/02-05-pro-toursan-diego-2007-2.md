@@ -2,7 +2,6 @@
 id: scbhyqpj
 kind: article
 lang: en
-path: /en/articles/feature/2007/02-05-pro-toursan-diego-2007-2
 title: Pro Tour–San Diego 2007
 published: '2007-02-05'
 column_slug: feature

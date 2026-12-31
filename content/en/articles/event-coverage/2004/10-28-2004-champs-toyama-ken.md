@@ -2,7 +2,6 @@
 id: ajpckmyp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-toyama-ken
 title: '2004 Champs: Toyama-ken'
 published: '2004-10-28'
 column_slug: event-coverage

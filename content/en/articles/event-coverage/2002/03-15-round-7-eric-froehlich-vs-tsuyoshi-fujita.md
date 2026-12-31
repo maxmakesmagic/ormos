@@ -2,7 +2,6 @@
 id: cd684904
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-7-eric-froehlich-vs-tsuyoshi-fujita
 title: 'Round 7: Eric Froehlich vs. Tsuyoshi Fujita'
 published: '2002-03-15'
 column_slug: event-coverage

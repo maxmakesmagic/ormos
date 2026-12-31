@@ -2,7 +2,6 @@
 id: a503rq2m
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-sitting-in-singapore
 title: Wise Words – Sitting in Singapore
 published: '2002-08-19'
 column_slug: null

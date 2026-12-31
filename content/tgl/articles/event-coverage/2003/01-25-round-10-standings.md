@@ -2,7 +2,6 @@
 id: x92rfwfd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/01-25-round-10-standings
 title: Round 10 Standings
 published: '2003-01-25'
 column_slug: event-coverage

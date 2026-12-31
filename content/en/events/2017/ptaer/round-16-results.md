@@ -2,7 +2,6 @@
 id: rp8qj86t
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-16-results
 title: ROUND 16 RESULTS
 published: '2017-02-04'
 column_slug: null

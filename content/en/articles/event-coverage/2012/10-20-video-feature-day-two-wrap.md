@@ -2,7 +2,6 @@
 id: 6e3am578
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-feature-day-two-wrap
 title: 'Video Feature: Day Two Wrap'
 published: '2012-10-20'
 column_slug: event-coverage

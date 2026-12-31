@@ -2,7 +2,6 @@
 id: 9mjd4eq5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-06-mono-black-beatdown-at-starcitygames-invitational
 title: Mono-Black Beatdown at StarCityGames Invitational
 published: '2014-11-06'
 column_slug: daily-deck

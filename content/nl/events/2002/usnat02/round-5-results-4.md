@@ -2,7 +2,6 @@
 id: d3wdv5vm
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-5-results-4
 title: Round 5 Results
 published: null
 column_slug: null

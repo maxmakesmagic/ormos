@@ -2,7 +2,6 @@
 id: f0fa00qn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-01-furystoken
 title: Furystoken
 published: '2008-10-01'
 column_slug: daily-deck

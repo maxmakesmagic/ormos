@@ -2,7 +2,6 @@
 id: b7tc1qr5
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quick-questions-2-who-is-the-best-standard-player-in-the-room-today-and-why
 title: 'Quick Questions 2: Who is the best Standard player in the room today, and
   why?'
 published: '2015-05-16'

@@ -2,7 +2,6 @@
 id: 8b6v8cgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-jakub-slemr-vs-konstantin-firsov
 title: 'Round 9 Feature Match: Jakub Slemr vs. Konstantin Firsov'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: th8p94zs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-25-pikulas-bw-brew
 title: Pikula's BW Brew
 published: '2009-02-25'
 column_slug: daily-deck

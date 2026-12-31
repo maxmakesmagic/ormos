@@ -2,7 +2,6 @@
 id: xnahjjt7
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/10-24-heroes-we-deserve
 title: Heroes We Deserve
 published: '2013-10-24'
 column_slug: perilous-research

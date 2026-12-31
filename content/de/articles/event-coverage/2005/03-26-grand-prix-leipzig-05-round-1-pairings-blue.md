@@ -2,7 +2,6 @@
 id: nmw57gwe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-1-pairings-blue
 title: Grand Prix Leipzig 05 - Round 1 Pairings (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

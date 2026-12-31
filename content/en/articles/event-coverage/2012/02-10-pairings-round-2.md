@@ -2,7 +2,6 @@
 id: f22bxh2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pairings-round-2
 title: Pairings Round 2
 published: '2012-02-10'
 column_slug: event-coverage

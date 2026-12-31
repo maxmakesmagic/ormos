@@ -2,7 +2,6 @@
 id: qfnep0r3
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-17-zendikar-booster-packs-2
 title: Zendikar Booster Packs
 published: '2009-08-17'
 column_slug: arcana

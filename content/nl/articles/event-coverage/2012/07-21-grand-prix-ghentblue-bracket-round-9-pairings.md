@@ -2,7 +2,6 @@
 id: 5r20wycj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-9-pairings
 title: Grand Prix GhentBlue Bracket Round 9 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

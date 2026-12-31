@@ -2,7 +2,6 @@
 id: s67sv9tb
 kind: event
 lang: de
-path: /de/events/2021/gptor19/round-8-standings
 title: Round 8 Standings
 published: '2019-02-07'
 column_slug: null

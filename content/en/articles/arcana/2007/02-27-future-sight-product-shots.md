@@ -2,7 +2,6 @@
 id: 922w7w1p
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-27-future-sight-product-shots
 title: Future Sight Product Shots
 published: '2007-02-27'
 column_slug: arcana

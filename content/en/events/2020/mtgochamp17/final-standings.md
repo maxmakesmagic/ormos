@@ -2,7 +2,6 @@
 id: d6svhqrw
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/final-standings
 title: Final Standings
 published: '2018-03-04'
 column_slug: null

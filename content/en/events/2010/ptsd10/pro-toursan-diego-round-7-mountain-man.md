@@ -2,7 +2,6 @@
 id: pzyayrm0
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-7-mountain-man
 title: 'Pro Tour–San Diego Round 7: Mountain Man'
 published: '2010-02-19'
 column_slug: null

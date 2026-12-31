@@ -2,7 +2,6 @@
 id: ds2g15tc
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-15-doran-rock
 title: Doran Rock
 published: '2010-09-15'
 column_slug: feature

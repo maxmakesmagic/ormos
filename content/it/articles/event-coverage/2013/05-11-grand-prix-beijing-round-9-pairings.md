@@ -2,7 +2,6 @@
 id: 51vs734h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-11-grand-prix-beijing-round-9-pairings
 title: Grand Prix Beijing Round 9 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

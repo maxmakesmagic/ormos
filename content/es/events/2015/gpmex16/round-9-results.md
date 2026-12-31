@@ -2,7 +2,6 @@
 id: qry0vawy
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-01-31'
 column_slug: null

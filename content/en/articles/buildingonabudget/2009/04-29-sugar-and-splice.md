@@ -2,7 +2,6 @@
 id: 51jnwk37
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-29-sugar-and-splice
 title: Sugar and Splice
 published: '2009-04-29'
 column_slug: buildingonabudget

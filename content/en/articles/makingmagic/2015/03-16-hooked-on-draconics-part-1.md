@@ -2,7 +2,6 @@
 id: p5wxy42t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/03-16-hooked-on-draconics-part-1
 title: Hooked on Draconics, Part 1
 published: '2015-03-16'
 column_slug: makingmagic

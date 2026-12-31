@@ -2,7 +2,6 @@
 id: taj4p6ej
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-01-31'
 column_slug: null

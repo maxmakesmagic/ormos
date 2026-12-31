@@ -2,7 +2,6 @@
 id: mxcsp9ha
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-29-magic-online-bug-blog-november-29-2018
 title: Magic Online Bug Blog November 29, 2018
 published: '2018-11-29'
 column_slug: magiconline

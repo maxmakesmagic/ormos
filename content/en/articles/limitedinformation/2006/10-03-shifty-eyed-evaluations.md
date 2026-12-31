@@ -2,7 +2,6 @@
 id: hfnxtehx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/10-03-shifty-eyed-evaluations
 title: Shifty-Eyed Evaluations
 published: '2006-10-03'
 column_slug: limitedinformation

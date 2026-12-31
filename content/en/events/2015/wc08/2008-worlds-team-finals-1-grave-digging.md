@@ -2,7 +2,6 @@
 id: 5v7cmzxk
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-team-finals-1-grave-digging
 title: '2008 WORLDS TEAM FINALS 1: GRAVE DIGGING'
 published: '2014-12-15'
 column_slug: null

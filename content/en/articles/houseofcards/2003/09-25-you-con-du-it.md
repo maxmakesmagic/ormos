@@ -2,7 +2,6 @@
 id: brd0camt
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/09-25-you-con-du-it
 title: You Con Du It!
 published: '2003-09-25'
 column_slug: houseofcards

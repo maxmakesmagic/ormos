@@ -2,7 +2,6 @@
 id: 3j395wr0
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/01-18-membership-has-its-privileges
 title: Membership Has Its Privileges
 published: '2006-01-18'
 column_slug: theplaysthething

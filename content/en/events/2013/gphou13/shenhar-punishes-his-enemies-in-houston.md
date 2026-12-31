@@ -2,7 +2,6 @@
 id: 4pt57k05
 kind: event
 lang: en
-path: /en/events/2013/gphou13/shenhar-punishes-his-enemies-in-houston
 title: Shenhar Punishes his Enemies in Houston!
 published: '2013-06-16'
 column_slug: null

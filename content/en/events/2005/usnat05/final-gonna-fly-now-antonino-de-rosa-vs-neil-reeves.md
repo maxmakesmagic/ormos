@@ -2,7 +2,6 @@
 id: hpyqrwj3
 kind: event
 lang: en
-path: /en/events/2005/usnat05/final-gonna-fly-now-antonino-de-rosa-vs-neil-reeves
 title: 'Final: Gonna Fly Now: Antonino De Rosa vs. Neil Reeves'
 published: null
 column_slug: null

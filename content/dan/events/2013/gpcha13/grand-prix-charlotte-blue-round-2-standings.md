@@ -2,7 +2,6 @@
 id: 0dysy2r6
 kind: event
 lang: dan
-path: /dan/events/2013/gpcha13/grand-prix-charlotte-blue-round-2-standings
 title: Grand Prix Charlotte Blue Round 2 Standings
 published: '2013-02-23'
 column_slug: null

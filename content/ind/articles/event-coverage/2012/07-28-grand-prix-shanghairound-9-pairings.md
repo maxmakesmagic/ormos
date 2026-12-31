@@ -2,7 +2,6 @@
 id: kt09c6cy
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-9-pairings
 title: Grand Prix ShanghaiRound 9 Pairings
 published: '2012-07-28'
 column_slug: event-coverage

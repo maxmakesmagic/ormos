@@ -2,7 +2,6 @@
 id: h48j95qn
 kind: event
 lang: en
-path: /en/events/2014/ptm15/end-of-swiss-open-forum
 title: END OF SWISS OPEN FORUM
 published: '2014-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ehc62ys
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/03-29-control-freak
 title: Control Freak
 published: '2005-03-29'
 column_slug: houseofcards

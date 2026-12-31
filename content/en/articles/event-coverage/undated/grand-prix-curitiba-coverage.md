@@ -2,7 +2,6 @@
 id: z90a75sc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-curitiba-coverage
 title: Grand Prix Curitiba Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gc7mqns5
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-07-31'
 column_slug: null

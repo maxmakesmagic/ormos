@@ -2,7 +2,6 @@
 id: reekm4rj
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-2-france-vs-china
 title: 'Round 2: France vs. China'
 published: null
 column_slug: null

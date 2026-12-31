@@ -2,7 +2,6 @@
 id: qfsq4yvz
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-10-standings
 title: Grand Prix YokohamaRound 10 Standings
 published: '2012-06-24'
 column_slug: event-coverage

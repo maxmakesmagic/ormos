@@ -2,7 +2,6 @@
 id: 3ay48vwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-grand-prix-miami-round-4-results
 title: Grand Prix Miami Round 4 Results
 published: '2013-06-29'
 column_slug: event-coverage

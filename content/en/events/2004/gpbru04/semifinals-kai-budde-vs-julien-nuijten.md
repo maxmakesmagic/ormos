@@ -2,7 +2,6 @@
 id: jwrmtdhd
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/semifinals-kai-budde-vs-julien-nuijten
 title: 'Semifinals: Kai Budde vs. Julien Nuijten'
 published: null
 column_slug: null

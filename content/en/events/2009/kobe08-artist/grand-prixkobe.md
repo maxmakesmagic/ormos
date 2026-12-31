@@ -2,7 +2,6 @@
 id: s72edaah
 kind: event
 lang: en
-path: /en/events/2009/kobe08-artist/grand-prixkobe
 title: Grand Prix–Kobe
 published: null
 column_slug: null

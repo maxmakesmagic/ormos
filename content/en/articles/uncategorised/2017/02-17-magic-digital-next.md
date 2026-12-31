@@ -2,7 +2,6 @@
 id: stp9zc0a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-17-magic-digital-next
 title: Magic Digital Next
 published: '2017-02-17'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: phg7rhjj
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-australian-nationals-round-7-standings
 title: Australian Nationals Round 7 Standings
 published: '2000-01-01'
 column_slug: feature

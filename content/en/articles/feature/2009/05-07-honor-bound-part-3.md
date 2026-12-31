@@ -2,7 +2,6 @@
 id: dd0x194d
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-07-honor-bound-part-3
 title: Honor Bound, Part 3
 published: '2009-05-07'
 column_slug: feature

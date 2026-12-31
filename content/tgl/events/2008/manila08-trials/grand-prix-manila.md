@@ -2,7 +2,6 @@
 id: rzaxdsp9
 kind: event
 lang: tgl
-path: /tgl/events/2008/manila08-trials/grand-prix-manila
 title: Grand Prix – Manila
 published: null
 column_slug: null

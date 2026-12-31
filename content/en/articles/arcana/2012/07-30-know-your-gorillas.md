@@ -2,7 +2,6 @@
 id: 7xs224kp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-30-know-your-gorillas
 title: Know Your Gorillas
 published: '2012-07-30'
 column_slug: arcana

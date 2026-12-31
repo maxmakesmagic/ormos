@@ -2,7 +2,6 @@
 id: nabc50ps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-11-zendikar-game-day-amazing-discoveries-tucson-arizona
 title: 'Zendikar Game Day: Amazing Discoveries, Tucson, Arizona'
 published: '2009-11-11'
 column_slug: event-coverage

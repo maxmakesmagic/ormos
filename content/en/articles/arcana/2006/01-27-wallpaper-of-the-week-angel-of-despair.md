@@ -2,7 +2,6 @@
 id: bzr39zx6
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-27-wallpaper-of-the-week-angel-of-despair
 title: 'Wallpaper of the Week: Angel of Despair'
 published: '2006-01-27'
 column_slug: arcana

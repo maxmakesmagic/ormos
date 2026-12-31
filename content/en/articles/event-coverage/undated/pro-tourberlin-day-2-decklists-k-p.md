@@ -2,7 +2,6 @@
 id: qw72p9t8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-2-decklists-k-p
 title: 'Pro Tour–Berlin Day 2 Decklists: K-P'
 published: null
 column_slug: event-coverage

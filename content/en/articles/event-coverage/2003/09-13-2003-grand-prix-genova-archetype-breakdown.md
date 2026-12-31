@@ -2,7 +2,6 @@
 id: jb6vknn2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-2003-grand-prix-genova-archetype-breakdown
 title: 2003 Grand Prix Genova Archetype Breakdown
 published: '2003-09-13'
 column_slug: event-coverage

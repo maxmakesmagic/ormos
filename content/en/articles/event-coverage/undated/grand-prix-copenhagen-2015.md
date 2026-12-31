@@ -2,7 +2,6 @@
 id: ksc932qb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-copenhagen-2015
 title: GRAND PRIX COPENHAGEN 2015
 published: null
 column_slug: event-coverage

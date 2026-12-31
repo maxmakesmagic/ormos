@@ -2,7 +2,6 @@
 id: ncr05z88
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-1-undefeated-decks-3
 title: Day 1 Undefeated Decks
 published: null
 column_slug: event-coverage

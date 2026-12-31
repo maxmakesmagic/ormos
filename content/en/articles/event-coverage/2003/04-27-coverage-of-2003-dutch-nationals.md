@@ -2,7 +2,6 @@
 id: eetbay3f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-coverage-of-2003-dutch-nationals
 title: Coverage of 2003 Dutch Nationals
 published: '2003-04-27'
 column_slug: event-coverage

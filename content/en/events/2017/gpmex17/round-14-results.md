@@ -2,7 +2,6 @@
 id: 979hese1
 kind: event
 lang: en
-path: /en/events/2017/gpmex17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-04-08'
 column_slug: null

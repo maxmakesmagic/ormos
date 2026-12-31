@@ -2,7 +2,6 @@
 id: bmjp9s9j
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-23-decks-of-the-week-6-23-2011
 title: 'Decks of the Week: 6/23/2011'
 published: '2011-06-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dpybnk1b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurtop-8-decks
 title: Grand Prix-Kuala LumpurTop 8 Decks
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3k3nmspy
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-02-fowl-play-on-magic-online
 title: Fowl Play on Magic Online
 published: '2013-12-02'
 column_slug: feature

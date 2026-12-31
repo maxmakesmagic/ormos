@@ -2,7 +2,6 @@
 id: dtrh69x2
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-6-results-green-bracket
 title: 'Round 6: Results (Green Bracket)'
 published: null
 column_slug: null

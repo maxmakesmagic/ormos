@@ -2,7 +2,6 @@
 id: 6avj0aae
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/09-19-updates-bans-betas-and-adepts
 title: Updates, Bans, Betas, And Adepts
 published: '2003-09-19'
 column_slug: magiconline

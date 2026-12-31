@@ -2,7 +2,6 @@
 id: a583bb60
 kind: article
 lang: en
-path: /en/articles/duelist-straight-from-the-start/1998/25-the-power-of-the-blue-side
 title: The Power of the Blue Side
 published: '1998'
 column_slug: duelist-straight-from-the-start

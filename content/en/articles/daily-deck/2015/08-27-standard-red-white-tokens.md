@@ -2,7 +2,6 @@
 id: r1bybt54
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-27-standard-red-white-tokens
 title: Standard Red-White Tokens
 published: '2015-08-27'
 column_slug: daily-deck

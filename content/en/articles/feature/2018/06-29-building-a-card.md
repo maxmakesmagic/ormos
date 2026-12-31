@@ -2,7 +2,6 @@
 id: 69p6r4vg
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-29-building-a-card
 title: Building a Card
 published: '2018-06-29'
 column_slug: feature

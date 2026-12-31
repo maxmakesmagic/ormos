@@ -2,7 +2,6 @@
 id: avnw633h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-10-feature-day-1-photo-essay
 title: 'Feature: Day 1 Photo Essay'
 published: '2009-06-10'
 column_slug: event-coverage

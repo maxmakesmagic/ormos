@@ -2,7 +2,6 @@
 id: w538y5c4
 kind: event
 lang: de
-path: /de/events/2009/gptam09/grand-prix-tampa-2009-round-15-standings
 title: 'Grand Prix Tampa 2009: Round 15 Standings'
 published: '2009-10-25'
 column_slug: null

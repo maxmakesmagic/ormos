@@ -2,7 +2,6 @@
 id: 544z15e5
 kind: event
 lang: nl
-path: /nl/events/2015/gpsd15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-08-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0rf4jxgk
 kind: event
 lang: en
-path: /en/events/2022/vintage-league-2019-12-22/vintage-league
 title: Vintage League
 published: '2019-12-22'
 column_slug: null

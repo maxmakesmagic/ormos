@@ -2,7 +2,6 @@
 id: 621vtnre
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-17-the-duelist-companion
 title: The Duelist Companion
 published: '2010-08-17'
 column_slug: arcana

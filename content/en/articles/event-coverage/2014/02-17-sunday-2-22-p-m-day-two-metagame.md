@@ -2,7 +2,6 @@
 id: m5kfqnmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-17-sunday-2-22-p-m-day-two-metagame
 title: Sunday, 2:22 p.m. – Day Two Metagame
 published: '2014-02-17'
 column_slug: event-coverage

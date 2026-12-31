@@ -2,7 +2,6 @@
 id: 5zmzhhyt
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/the-more-things-change
 title: THE MORE THINGS CHANGE
 published: '2014-07-26'
 column_slug: null

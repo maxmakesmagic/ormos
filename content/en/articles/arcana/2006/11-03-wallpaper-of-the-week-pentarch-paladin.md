@@ -2,7 +2,6 @@
 id: 74zc9n1n
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-03-wallpaper-of-the-week-pentarch-paladin
 title: 'Wallpaper of the Week: Pentarch Paladin'
 published: '2006-11-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fcp1bsya
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-07'
 column_slug: null

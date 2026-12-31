@@ -2,7 +2,6 @@
 id: swe6nrem
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-3-florent-jeudon-vs-ben-ronaldson
 title: 'Round 3: Florent Jeudon vs. Ben Ronaldson'
 published: '2002-06-28'
 column_slug: event-coverage

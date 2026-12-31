@@ -2,7 +2,6 @@
 id: nkkq0ad5
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 81bfz8gm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/07-10-opening-day-for-magic-2010
 title: Opening Day for Magic 2010
 published: '2009-07-10'
 column_slug: theweekthatwas

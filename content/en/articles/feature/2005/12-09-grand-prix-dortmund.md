@@ -2,7 +2,6 @@
 id: 76tmmabj
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-09-grand-prix-dortmund
 title: Grand Prix - Dortmund
 published: '2005-12-09'
 column_slug: feature

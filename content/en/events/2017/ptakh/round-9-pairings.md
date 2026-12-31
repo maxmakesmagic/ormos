@@ -2,7 +2,6 @@
 id: azr7sb3a
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-05-12'
 column_slug: null

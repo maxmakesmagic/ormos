@@ -2,7 +2,6 @@
 id: 44zs2gfb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-02-grand-prix-melbourne-coverage-round-12-standings
 title: Grand Prix Melbourne Coverage Round 12 Standings
 published: '2014-03-02'
 column_slug: daily-deck

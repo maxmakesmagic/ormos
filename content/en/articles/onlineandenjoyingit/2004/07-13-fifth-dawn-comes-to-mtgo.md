@@ -2,7 +2,6 @@
 id: qnwfn5z4
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/07-13-fifth-dawn-comes-to-mtgo
 title: Fifth Dawn Comes to MTGO
 published: '2004-07-13'
 column_slug: onlineandenjoyingit

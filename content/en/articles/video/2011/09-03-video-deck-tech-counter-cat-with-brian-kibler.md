@@ -2,7 +2,6 @@
 id: x5h3mkf8
 kind: article
 lang: en
-path: /en/articles/video/2011/09-03-video-deck-tech-counter-cat-with-brian-kibler
 title: 'Video Deck Tech: Counter-Cat with Brian Kibler'
 published: '2011-09-03'
 column_slug: video

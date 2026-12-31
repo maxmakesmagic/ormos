@@ -2,7 +2,6 @@
 id: p1vk7e9y
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-11-results
 title: ROUND 11 RESULTS
 published: '2008-12-12'
 column_slug: null

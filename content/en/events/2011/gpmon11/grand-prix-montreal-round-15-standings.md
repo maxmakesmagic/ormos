@@ -2,7 +2,6 @@
 id: 6q8d9akp
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-15-standings
 title: Grand Prix Montreal Round 15 Standings
 published: '2011-09-18'
 column_slug: null

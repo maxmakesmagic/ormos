@@ -2,7 +2,6 @@
 id: kjpeayc9
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-8-atarka-pairings
 title: ROUND 8 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

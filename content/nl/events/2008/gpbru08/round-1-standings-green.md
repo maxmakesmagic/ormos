@@ -2,7 +2,6 @@
 id: png7xwff
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

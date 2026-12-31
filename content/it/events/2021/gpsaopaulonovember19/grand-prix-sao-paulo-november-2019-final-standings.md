@@ -2,7 +2,6 @@
 id: w7ve1xy8
 kind: event
 lang: it
-path: /it/events/2021/gpsaopaulonovember19/grand-prix-sao-paulo-november-2019-final-standings
 title: Grand Prix São Paulo (November) 2019 - Final Standings
 published: '2019-11-21'
 column_slug: null

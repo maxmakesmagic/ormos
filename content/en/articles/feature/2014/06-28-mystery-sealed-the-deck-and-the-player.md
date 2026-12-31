@@ -2,7 +2,6 @@
 id: 90q2dbxm
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-mystery-sealed-the-deck-and-the-player
 title: 'Mystery Sealed: The Deck and the Player'
 published: '2014-06-28'
 column_slug: feature

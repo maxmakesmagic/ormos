@@ -2,7 +2,6 @@
 id: 64w97g8q
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/final-standings
 title: Final Standings
 published: null
 column_slug: null

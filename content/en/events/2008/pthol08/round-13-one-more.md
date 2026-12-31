@@ -2,7 +2,6 @@
 id: te6th2z4
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-13-one-more
 title: 'Round 13: "One More!"'
 published: null
 column_slug: null

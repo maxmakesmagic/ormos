@@ -2,7 +2,6 @@
 id: ekc09049
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-3-results
 title: 'Grand-Prix Sydney: Round 3 Results'
 published: '2010-10-09'
 column_slug: null

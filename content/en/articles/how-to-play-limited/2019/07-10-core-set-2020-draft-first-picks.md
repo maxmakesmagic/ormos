@@ -2,7 +2,6 @@
 id: zt2ashr2
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/07-10-core-set-2020-draft-first-picks
 title: Core Set 2020 Draft First Picks
 published: '2019-07-10'
 column_slug: how-to-play-limited

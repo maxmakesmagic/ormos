@@ -2,7 +2,6 @@
 id: 33n3tfrh
 kind: event
 lang: en
-path: /en/events/2009/gpmin09/dont-mess-with-the-zohar
 title: Don't Mess with the Zohar!
 published: '2009-11-14'
 column_slug: null

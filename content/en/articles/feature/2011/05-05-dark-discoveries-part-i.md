@@ -2,7 +2,6 @@
 id: 1cdbv4f1
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-05-dark-discoveries-part-i
 title: Dark Discoveries, Part I
 published: '2011-05-05'
 column_slug: feature

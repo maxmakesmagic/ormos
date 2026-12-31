@@ -2,7 +2,6 @@
 id: m05w2pn3
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-26-amonkhet-rptq-decklists-bellevue
 title: Amonkhet RPTQ Decklists Bellevue
 published: '2017-03-26'
 column_slug: rptq-top-8-decklists

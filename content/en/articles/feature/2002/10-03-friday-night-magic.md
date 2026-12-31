@@ -2,7 +2,6 @@
 id: abpft7a2
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-03-friday-night-magic
 title: Friday Night Magic
 published: '2002-10-03'
 column_slug: feature

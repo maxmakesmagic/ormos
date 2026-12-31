@@ -2,7 +2,6 @@
 id: bnsjbj2m
 kind: article
 lang: en
-path: /en/articles/video/2011/09-02-video-deck-tech-breach-post-with-travis-woo
 title: 'Video Deck Tech: Breach-Post with Travis Woo'
 published: '2011-09-02'
 column_slug: video

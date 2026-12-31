@@ -2,7 +2,6 @@
 id: 1vm1j39y
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-09-22/vintage-challenge
 title: Vintage Challenge
 published: '2019-09-22'
 column_slug: null

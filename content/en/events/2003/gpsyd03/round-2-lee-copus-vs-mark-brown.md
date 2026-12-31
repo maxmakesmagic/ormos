@@ -2,7 +2,6 @@
 id: 68zf0hhm
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-2-lee-copus-vs-mark-brown
 title: 'Round 2: Lee Copus vs. Mark Brown'
 published: null
 column_slug: null

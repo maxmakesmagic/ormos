@@ -2,7 +2,6 @@
 id: y6hjf0tr
 kind: event
 lang: en
-path: /en/events/2016/gpny16/clash-of-titans-jon-finkel-four-color-cryptolith-vs-brad-nelson-bant-company
 title: Clash of Titans - Jon Finkel (Four Color Cryptolith) vs. Brad Nelson (Bant
   Company)
 published: '2016-05-07'

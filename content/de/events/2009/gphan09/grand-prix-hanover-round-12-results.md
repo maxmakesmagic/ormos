@@ -2,7 +2,6 @@
 id: 9xxxd58k
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-12-results
 title: 'Grand-Prix Hanover: Round 12 Results'
 published: '2009-02-21'
 column_slug: null

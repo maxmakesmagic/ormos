@@ -2,7 +2,6 @@
 id: 6ptgb3v7
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qyr57add
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/10-20-the-lost-caverns-of-ixalan-pawns
 title: The Lost Caverns of Ixalan | Pawns
 published: '2023-10-20'
 column_slug: magic-story

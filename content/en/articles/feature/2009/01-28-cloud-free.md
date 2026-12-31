@@ -2,7 +2,6 @@
 id: dwxm1raz
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-28-cloud-free
 title: Cloud Free
 published: '2009-01-28'
 column_slug: feature

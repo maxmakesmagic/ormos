@@ -2,7 +2,6 @@
 id: c9zewbjx
 kind: event
 lang: en
-path: /en/events/2017/gpsao17/top-stories-of-grand-prix-sao-paulo-2017
 title: Top Stories of Grand Prix São Paulo 2017
 published: '2017-08-13'
 column_slug: null

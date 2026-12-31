@@ -2,7 +2,6 @@
 id: 8gs399qj
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-04-18'
 column_slug: null

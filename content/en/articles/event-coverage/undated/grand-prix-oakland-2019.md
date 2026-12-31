@@ -2,7 +2,6 @@
 id: thzw3jdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-oakland-2019
 title: Grand Prix Oakland 2019
 published: null
 column_slug: event-coverage

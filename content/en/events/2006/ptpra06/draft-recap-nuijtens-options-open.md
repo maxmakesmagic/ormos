@@ -2,7 +2,6 @@
 id: kmnjpxtt
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-nuijtens-options-open
 title: 'Draft Recap: Nuijten''s Options Open'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: c286370j
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-5-blue-results
 title: Grand Prix Prague Round 5 Blue Results
 published: '2011-05-21'
 column_slug: null

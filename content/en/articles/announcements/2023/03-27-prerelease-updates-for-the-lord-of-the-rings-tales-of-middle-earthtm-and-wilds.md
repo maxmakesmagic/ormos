@@ -2,7 +2,6 @@
 id: r90c699v
 kind: article
 lang: en
-path: /en/articles/announcements/2023/03-27-prerelease-updates-for-the-lord-of-the-rings-tales-of-middle-earthtm-and-wilds
 title: 'Prerelease Updates for The Lord of the Rings: Tales of Middle-earth™ and Wilds
   of Eldraine'
 published: '2023-03-27'

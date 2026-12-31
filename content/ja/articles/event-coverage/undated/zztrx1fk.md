@@ -2,7 +2,6 @@
 id: zztrx1fk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/zztrx1fk
 title: スタンダードデッキ解説：アストラルリフト
 published: null
 column_slug: event-coverage

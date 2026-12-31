@@ -2,7 +2,6 @@
 id: gd6f6kp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-quarterfinals-roundup-marc-lalague-vs-derek-woloshyn-and-miguel-rodriguez-vs
 title: Quarterfinals Roundup – Marc Lalague vs. Derek Woloshyn and Miguel Rodriguez
   vs. Hugo Daniel Araiza
 published: '2014-02-15'

@@ -2,7 +2,6 @@
 id: w9w31keh
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

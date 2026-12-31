@@ -2,7 +2,6 @@
 id: hg4r8w4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-06-round-4-feature-match
 title: 'Round 4 Feature Match:'
 published: '2004-03-06'
 column_slug: event-coverage

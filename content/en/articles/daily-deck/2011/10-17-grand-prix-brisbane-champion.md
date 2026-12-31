@@ -2,7 +2,6 @@
 id: yhsx8cb2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/10-17-grand-prix-brisbane-champion
 title: Grand Prix Brisbane Champion
 published: '2011-10-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: v0d82dy0
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-14-pairings
 title: Grand Prix Vancouver Round 14 Pairings
 published: '2012-06-24'
 column_slug: null

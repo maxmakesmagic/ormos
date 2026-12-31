@@ -2,7 +2,6 @@
 id: sh2d77kb
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-preview-cards-to-watch
 title: 'Video Preview: Cards to Watch'
 published: '2012-10-19'
 column_slug: null

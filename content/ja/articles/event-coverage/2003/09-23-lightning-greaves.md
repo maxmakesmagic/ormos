@@ -2,7 +2,6 @@
 id: r62w6vx2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-23-lightning-greaves
 title: ミラディンカードプレヴュー：《稲妻のすね当て/Lightning Greaves》
 published: '2003-09-23'
 column_slug: event-coverage

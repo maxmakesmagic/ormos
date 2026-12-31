@@ -2,7 +2,6 @@
 id: p0dnjgn7
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-1-pairings-blue-bracket
 title: 'Grand-Prix Rotterdam: Round 1 Pairings (Blue Bracket)'
 published: '2009-02-21'
 column_slug: null

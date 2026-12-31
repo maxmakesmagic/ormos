@@ -2,7 +2,6 @@
 id: rda5zgqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-pairings-by-player-8
 title: Round 2 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vffcfr75
 kind: event
 lang: en
-path: /en/events/2021/vintage-event-2019-04-03/vintage-event
 title: Vintage Event
 published: '2019-04-03'
 column_slug: null

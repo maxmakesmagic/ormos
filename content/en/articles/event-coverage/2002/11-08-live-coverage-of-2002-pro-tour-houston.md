@@ -2,7 +2,6 @@
 id: 7833cb4z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-live-coverage-of-2002-pro-tour-houston
 title: Live Coverage of 2002 Pro Tour Houston
 published: '2002-11-08'
 column_slug: event-coverage

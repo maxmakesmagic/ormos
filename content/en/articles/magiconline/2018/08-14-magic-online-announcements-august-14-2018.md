@@ -2,7 +2,6 @@
 id: 2tdhn9e8
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-14-magic-online-announcements-august-14-2018
 title: Magic Online Announcements, August 14, 2018
 published: '2018-08-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 79snbabj
 kind: event
 lang: en
-path: /en/events/2012/gplin12/grand-prix-lincoln-2012-round-14-pairings
 title: Grand Prix Lincoln 2012 - Round 14 Pairings
 published: '2012-02-19'
 column_slug: null

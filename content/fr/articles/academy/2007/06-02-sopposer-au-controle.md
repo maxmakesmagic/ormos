@@ -2,7 +2,6 @@
 id: kbj9qzc2
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/06-02-sopposer-au-controle
 title: S'opposer au contrôle
 published: '2007-06-02'
 column_slug: academy

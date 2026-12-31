@@ -2,7 +2,6 @@
 id: syphmtwy
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-11-results
 title: 'Grand Prix–Kuala Lumpur: Round 11 Results'
 published: '2010-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1grjcggr
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-10-whats-changed
 title: What's Changed?
 published: '2008-11-10'
 column_slug: feature

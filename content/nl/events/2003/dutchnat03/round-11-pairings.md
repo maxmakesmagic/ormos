@@ -2,7 +2,6 @@
 id: 3et13esw
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

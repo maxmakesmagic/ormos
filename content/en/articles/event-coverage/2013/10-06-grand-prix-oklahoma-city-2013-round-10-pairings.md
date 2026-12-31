@@ -2,7 +2,6 @@
 id: x81r6e9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-06-grand-prix-oklahoma-city-2013-round-10-pairings
 title: Grand Prix Oklahoma City 2013 Round 10 Pairings
 published: '2013-10-06'
 column_slug: event-coverage

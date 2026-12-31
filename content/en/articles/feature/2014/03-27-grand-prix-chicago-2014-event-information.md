@@ -2,7 +2,6 @@
 id: nn2c00rb
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-27-grand-prix-chicago-2014-event-information
 title: Grand Prix Chicago 2014 Event Information
 published: '2014-03-27'
 column_slug: feature

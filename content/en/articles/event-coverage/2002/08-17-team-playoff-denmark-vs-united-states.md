@@ -2,7 +2,6 @@
 id: jr9g6kyr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-playoff-denmark-vs-united-states
 title: 'Team Playoff: Denmark vs. United States'
 published: '2002-08-17'
 column_slug: event-coverage

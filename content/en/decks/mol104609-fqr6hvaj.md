@@ -2,7 +2,6 @@
 id: fqr6hvaj
 kind: deck
 lang: en
-path: /en/decks/mol104609-fqr6hvaj
 title: Magic Online Premier Event Top 8 Decklists (mol104609)
 published: null
 event_code: null

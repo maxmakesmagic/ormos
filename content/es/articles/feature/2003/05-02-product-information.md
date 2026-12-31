@@ -2,7 +2,6 @@
 id: f6w6gmd9
 kind: article
 lang: es
-path: /es/articles/feature/2003/05-02-product-information
 title: Información del producto
 published: '2003-05-02'
 column_slug: feature

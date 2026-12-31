@@ -2,7 +2,6 @@
 id: p4hhyjfy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/06-29-not-a-matter-of-ther-or
 title: Not a Matter of Æther Or
 published: '2010-06-29'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ywqcexmt
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bfdjhjf1
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-02-16-1/modern-daily
 title: Modern Daily
 published: '2015-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pycv162q
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-12-results
 title: Round 12 Results
 published: '2018-01-25'
 column_slug: null

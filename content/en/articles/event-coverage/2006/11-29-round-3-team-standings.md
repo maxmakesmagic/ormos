@@ -2,7 +2,6 @@
 id: dd7expg6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-3-team-standings
 title: Round 3 Team Standings
 published: '2006-11-29'
 column_slug: event-coverage

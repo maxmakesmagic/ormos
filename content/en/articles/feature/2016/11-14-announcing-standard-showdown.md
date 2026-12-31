@@ -2,7 +2,6 @@
 id: sfaj4h9w
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-14-announcing-standard-showdown
 title: Announcing Standard Showdown
 published: '2016-11-14'
 column_slug: feature

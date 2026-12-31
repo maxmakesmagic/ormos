@@ -2,7 +2,6 @@
 id: 6gpkk46d
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-03-pro-tour-gauntlet-comes-to-magic-online
 title: Pro Tour Gauntlet Comes to Magic Online
 published: '2016-02-03'
 column_slug: magiconline

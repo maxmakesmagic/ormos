@@ -2,7 +2,6 @@
 id: xb15vprg
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-08-ravnica-city-of-guilds-preview-card-promotion-store-list
 title: Ravnica:City of Guilds Preview Card Promotion Store List
 published: '2005-09-08'
 column_slug: feature

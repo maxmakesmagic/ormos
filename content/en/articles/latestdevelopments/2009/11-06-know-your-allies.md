@@ -2,7 +2,6 @@
 id: yvjqq4ym
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/11-06-know-your-allies
 title: Know Your Allies
 published: '2009-11-06'
 column_slug: latestdevelopments

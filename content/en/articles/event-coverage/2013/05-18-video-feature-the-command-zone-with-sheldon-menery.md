@@ -2,7 +2,6 @@
 id: knb2dx2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-feature-the-command-zone-with-sheldon-menery
 title: 'Video Feature: The Command Zone with Sheldon Menery'
 published: '2013-05-18'
 column_slug: event-coverage

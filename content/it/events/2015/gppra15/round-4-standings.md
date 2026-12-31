@@ -2,7 +2,6 @@
 id: r728ewfx
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3cqx0p82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-kenichi-fujita-talks-sealed-deck
 title: Ken'ichi Fujita Talks Sealed Deck
 published: '2000-01-01'
 column_slug: event-coverage

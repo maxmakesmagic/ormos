@@ -2,7 +2,6 @@
 id: 2x0st5mc
 kind: event
 lang: es
-path: /es/events/2013/ptgtc13/pro-tour-gatecrash-round-12-results
 title: Pro Tour Gatecrash Round 12 Results
 published: '2013-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fh3ne10n
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-rise-of-the-eldrazi-intro-pack-decklists
 title: Rise of the Eldrazi Intro Pack Decklists
 published: '2012-01-01'
 column_slug: arcana

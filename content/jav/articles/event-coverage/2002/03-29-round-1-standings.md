@@ -2,7 +2,6 @@
 id: 28qeaehq
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/03-29-round-1-standings
 title: Round 1 Standings
 published: '2002-03-29'
 column_slug: event-coverage

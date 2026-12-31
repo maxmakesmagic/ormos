@@ -2,7 +2,6 @@
 id: 9kr429zm
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: az76qjex
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-01-08'
 column_slug: null

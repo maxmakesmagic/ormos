@@ -2,7 +2,6 @@
 id: 8mr4ap3b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/08-19-high-hopes
 title: High Hopes
 published: '2005-08-19'
 column_slug: theweekthatwas

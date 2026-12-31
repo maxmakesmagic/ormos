@@ -2,7 +2,6 @@
 id: q2xszdwy
 kind: event
 lang: nob
-path: /nob/events/2006/gpsyd06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tcrs4pb4
 kind: event
 lang: de
-path: /de/events/2008/gbnat08/round-8-playerlist
 title: Round 8 Playerlist
 published: null
 column_slug: null

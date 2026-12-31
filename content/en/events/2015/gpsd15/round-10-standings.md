@@ -2,7 +2,6 @@
 id: jwm2mgaj
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-09'
 column_slug: null

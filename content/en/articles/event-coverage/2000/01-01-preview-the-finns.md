@@ -2,7 +2,6 @@
 id: a7qndvjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-preview-the-finns
 title: 'Preview: the Finns'
 published: '2000-01-01'
 column_slug: event-coverage

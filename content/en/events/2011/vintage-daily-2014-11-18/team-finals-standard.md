@@ -2,7 +2,6 @@
 id: 7z15vvwb
 kind: event
 lang: en
-path: /en/events/2011/vintage-daily-2014-11-18/team-finals-standard
 title: Team Finals – Standard
 published: '2011-11-19'
 column_slug: null

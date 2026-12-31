@@ -2,7 +2,6 @@
 id: c56djtc6
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/01-26-mtgo-tournament-pack-nix-tix-events
 title: MTGO Tournament Pack Nix Tix Events
 published: '2009-01-26'
 column_slug: magiconline

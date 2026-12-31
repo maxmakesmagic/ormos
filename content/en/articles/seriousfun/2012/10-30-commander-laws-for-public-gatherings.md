@@ -2,7 +2,6 @@
 id: 0faegf2g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/10-30-commander-laws-for-public-gatherings
 title: Commander Laws for Public Gatherings
 published: '2012-10-30'
 column_slug: seriousfun

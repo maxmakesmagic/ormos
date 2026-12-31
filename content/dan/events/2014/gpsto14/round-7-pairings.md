@@ -2,7 +2,6 @@
 id: g7jvp2ah
 kind: event
 lang: dan
-path: /dan/events/2014/gpsto14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-10-25'
 column_slug: null

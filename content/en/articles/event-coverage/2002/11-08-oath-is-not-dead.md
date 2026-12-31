@@ -2,7 +2,6 @@
 id: vbhta43c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-oath-is-not-dead
 title: Oath is Not Dead
 published: '2002-11-08'
 column_slug: event-coverage

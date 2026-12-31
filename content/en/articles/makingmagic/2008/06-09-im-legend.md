@@ -2,7 +2,6 @@
 id: f7gnvfhk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/06-09-im-legend
 title: IM Legend
 published: '2008-06-09'
 column_slug: makingmagic

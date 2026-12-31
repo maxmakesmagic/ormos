@@ -2,7 +2,6 @@
 id: 26ar6j5x
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-28-guilds-of-ravnica-oracle-changes
 title: Guilds of Ravnica Oracle Changes
 published: '2018-09-28'
 column_slug: feature

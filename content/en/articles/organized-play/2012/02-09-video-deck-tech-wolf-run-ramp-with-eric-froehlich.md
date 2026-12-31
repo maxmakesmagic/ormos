@@ -2,7 +2,6 @@
 id: 8p64jpft
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-09-video-deck-tech-wolf-run-ramp-with-eric-froehlich
 title: 'Video Deck Tech: Wolf-Run Ramp with Eric Froehlich'
 published: '2012-02-09'
 column_slug: organized-play

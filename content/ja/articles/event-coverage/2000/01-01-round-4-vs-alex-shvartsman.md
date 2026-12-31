@@ -2,7 +2,6 @@
 id: 43r1gh4b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-vs-alex-shvartsman
 title: 'Round 4: 藤田修 vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

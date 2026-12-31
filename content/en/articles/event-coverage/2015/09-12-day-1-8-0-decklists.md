@@ -2,7 +2,6 @@
 id: r07w1hcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-day-1-8-0-decklists
 title: Day 1 8-0 Decklists
 published: '2015-09-12'
 column_slug: event-coverage

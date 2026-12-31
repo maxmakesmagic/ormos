@@ -2,7 +2,6 @@
 id: jt0k2372
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-08-worldwake-game-day-zuran-gaming-center-binan-philippines
 title: 'Worldwake Game Day: Zuran Gaming Center, Binan, Philippines'
 published: '2010-03-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ng593gtv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-08-white-blue-control
 title: White-Blue Control
 published: '2010-10-08'
 column_slug: daily-deck

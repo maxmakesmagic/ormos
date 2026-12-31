@@ -2,7 +2,6 @@
 id: az0anpb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-mike-pustilnik-vs-bob-maher
 title: 'Round 12 Feature Match: Mike Pustilnik vs. Bob Maher'
 published: '2000-01-01'
 column_slug: event-coverage

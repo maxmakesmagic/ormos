@@ -2,7 +2,6 @@
 id: 2zjcsh9z
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/04-09-scorpion-foundry
 title: Scorpion Foundry
 published: '2004-04-09'
 column_slug: buildingonabudget

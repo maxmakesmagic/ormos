@@ -2,7 +2,6 @@
 id: 3hc9m371
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/05-19-cowardice
 title: Cowardice
 published: '2004-05-19'
 column_slug: singlecardstrategies

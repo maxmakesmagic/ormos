@@ -2,7 +2,6 @@
 id: xnchdvd3
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/3-ben-rubin-vs-jay-elarar
 title: 'ラウンド 3: Ben Rubin vs. Jay Elarar'
 published: null
 column_slug: null

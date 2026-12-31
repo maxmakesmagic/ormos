@@ -2,7 +2,6 @@
 id: vhpfy4mp
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-day-1-undefeated-decklists
 title: DAY 1 UNDEFEATED DECKLISTS
 published: '2014-06-29'
 column_slug: feature

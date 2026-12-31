@@ -2,7 +2,6 @@
 id: tt21d7v4
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2018-03-19/legacy-challenge
 title: Legacy Challenge
 published: '2018-03-19'
 column_slug: null

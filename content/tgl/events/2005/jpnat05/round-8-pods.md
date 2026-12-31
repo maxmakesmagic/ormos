@@ -2,7 +2,6 @@
 id: teagbgaf
 kind: event
 lang: tgl
-path: /tgl/events/2005/jpnat05/round-8-pods
 title: Round 8 Pods
 published: null
 column_slug: null

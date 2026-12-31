@@ -2,7 +2,6 @@
 id: redv8w7s
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-06-podcasting-from-the-world-championships
 title: Podcasting from the World Championships
 published: '2007-12-06'
 column_slug: feature

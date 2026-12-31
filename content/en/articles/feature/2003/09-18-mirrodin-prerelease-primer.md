@@ -2,7 +2,6 @@
 id: 8whzyfcc
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-18-mirrodin-prerelease-primer
 title: Mirrodin Prerelease Primer
 published: '2003-09-18'
 column_slug: feature

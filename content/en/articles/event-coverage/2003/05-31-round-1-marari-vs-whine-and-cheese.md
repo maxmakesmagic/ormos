@@ -2,7 +2,6 @@
 id: w03gbbqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-1-marari-vs-whine-and-cheese
 title: 'Round 1: Marari vs. Whine and Cheese'
 published: '2003-05-31'
 column_slug: event-coverage

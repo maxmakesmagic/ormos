@@ -2,7 +2,6 @@
 id: 5529bewy
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-09-05/vintage-challenge
 title: Vintage Challenge
 published: '2021-09-05'
 column_slug: null

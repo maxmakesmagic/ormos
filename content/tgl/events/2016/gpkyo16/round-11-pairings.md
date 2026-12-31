@@ -2,7 +2,6 @@
 id: rknmgghw
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-09-11'
 column_slug: null

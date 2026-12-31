@@ -2,7 +2,6 @@
 id: dvvycnv9
 kind: event
 lang: en
-path: /en/events/2007/gpams07/amateurs-annihilate-amsterdam
 title: Amateurs Annihilate Amsterdam!
 published: null
 column_slug: null

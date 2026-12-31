@@ -2,7 +2,6 @@
 id: 92t2wzcy
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-8-pairings
 title: 2004 Grand Prix Nagoya Round 8 Pairings
 published: null
 column_slug: null

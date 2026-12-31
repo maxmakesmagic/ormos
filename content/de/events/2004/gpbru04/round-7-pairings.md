@@ -2,7 +2,6 @@
 id: ms0c7jxs
 kind: event
 lang: de
-path: /de/events/2004/gpbru04/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

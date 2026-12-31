@@ -2,7 +2,6 @@
 id: ne11cst3
 kind: event
 lang: en
-path: /en/events/2013/invitations2013/2013-world-magic-cup-invitation-list
 title: 2013 World Magic Cup Invitation List
 published: null
 column_slug: null

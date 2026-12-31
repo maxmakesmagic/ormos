@@ -2,7 +2,6 @@
 id: b470r6g2
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-18-players-profiles
 title: 'Players Profiles:'
 published: '2006-04-18'
 column_slug: olivierscorner

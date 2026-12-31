@@ -2,7 +2,6 @@
 id: vbamgnfa
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

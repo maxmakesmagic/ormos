@@ -2,7 +2,6 @@
 id: pw3xsh6h
 kind: event
 lang: en
-path: /en/events/2012/gpsea12/grand-prix-seattle-round-5-pairings
 title: Grand Prix Seattle Round 5 Pairings
 published: '2012-03-03'
 column_slug: null

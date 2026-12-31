@@ -2,7 +2,6 @@
 id: 1x5zjq26
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-19-grand-prix-primer
 title: Grand Prix Primer
 published: '2004-03-19'
 column_slug: feature

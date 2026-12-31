@@ -2,7 +2,6 @@
 id: ytycarnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-the-lighter-side-of-the-grand-prix
 title: The Lighter Side of the Grand Prix
 published: '2014-11-29'
 column_slug: event-coverage

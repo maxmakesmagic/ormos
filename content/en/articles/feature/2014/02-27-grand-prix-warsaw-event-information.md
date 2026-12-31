@@ -2,7 +2,6 @@
 id: 0s41y74c
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-27-grand-prix-warsaw-event-information
 title: Grand Prix Warsaw Event Information
 published: '2014-02-27'
 column_slug: feature

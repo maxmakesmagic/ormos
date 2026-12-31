@@ -2,7 +2,6 @@
 id: 9z79saqe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-24-kill-it-with-fire
 title: Kill it with Fire
 published: '2013-01-24'
 column_slug: daily-deck

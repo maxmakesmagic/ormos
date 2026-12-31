@@ -2,7 +2,6 @@
 id: j0g73s00
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/09-26-post-development-digest
 title: Post-Development Digest
 published: '2003-09-26'
 column_slug: latestdevelopments

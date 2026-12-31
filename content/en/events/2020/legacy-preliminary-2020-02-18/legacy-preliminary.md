@@ -2,7 +2,6 @@
 id: dpdstkfa
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-02-18/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gd8kxtpn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-2-results
 title: ROUND 2 RESULTS
 published: '2015-09-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3se860b2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-03-david-longs-lands-scg-premier-iqbaltimore
 title: David Long's Lands SCG Premier IQ—Baltimore
 published: '2015-04-03'
 column_slug: daily-deck

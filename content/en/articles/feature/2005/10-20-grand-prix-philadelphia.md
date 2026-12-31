@@ -2,7 +2,6 @@
 id: 9j04jhqk
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-20-grand-prix-philadelphia
 title: Grand Prix - Philadelphia
 published: '2005-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qnnv4jje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-15-grand-prix-moscow-2014-coverage-round-10-results
 title: Grand Prix Moscow 2014 Coverage Round 10 Results
 published: '2014-06-15'
 column_slug: event-coverage

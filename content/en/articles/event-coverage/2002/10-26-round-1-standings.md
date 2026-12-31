@@ -2,7 +2,6 @@
 id: hn5re80a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-1-standings
 title: Round 1 Standings
 published: '2002-10-26'
 column_slug: event-coverage

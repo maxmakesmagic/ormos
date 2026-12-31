@@ -2,7 +2,6 @@
 id: fk1cfczz
 kind: event
 lang: en
-path: /en/events/2017/ptaer/single-card-spotlight-heart-of-kiran
 title: 'Single Card Spotlight: Heart of Kiran'
 published: '2017-02-03'
 column_slug: null

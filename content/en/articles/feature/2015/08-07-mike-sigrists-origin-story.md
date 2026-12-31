@@ -2,7 +2,6 @@
 id: ak4dqr4g
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-07-mike-sigrists-origin-story
 title: Mike Sigrist's Origin Story
 published: '2015-08-07'
 column_slug: feature

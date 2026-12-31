@@ -2,7 +2,6 @@
 id: gwh53ngh
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-reeves-still-in-control
 title: 'Draft Recap: Reeves Still in Control'
 published: null
 column_slug: null

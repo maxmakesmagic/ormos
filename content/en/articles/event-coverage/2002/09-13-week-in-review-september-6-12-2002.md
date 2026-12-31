@@ -2,7 +2,6 @@
 id: 126vg4bz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-13-week-in-review-september-6-12-2002
 title: 'Week in Review: September 6 - 12, 2002'
 published: '2002-09-13'
 column_slug: event-coverage

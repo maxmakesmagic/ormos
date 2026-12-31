@@ -2,7 +2,6 @@
 id: w2trqg4j
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-6-pairing
 title: 'Grand-Prix Sao Paulo: Round 6 Pairing'
 published: '2009-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m0tvgd8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-phoenix-foundation-vs-cosmopolitan
 title: 'Round 4: Phoenix Foundation vs. Cosmopolitan'
 published: '2000-01-01'
 column_slug: event-coverage

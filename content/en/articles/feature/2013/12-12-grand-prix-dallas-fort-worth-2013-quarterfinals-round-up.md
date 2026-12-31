@@ -2,7 +2,6 @@
 id: cbgtxvzn
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-12-grand-prix-dallas-fort-worth-2013-quarterfinals-round-up
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - QUARTERFINALS ROUND-UP
 published: '2013-12-12'
 column_slug: feature

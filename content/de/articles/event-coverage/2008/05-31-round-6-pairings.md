@@ -2,7 +2,6 @@
 id: 54jdzm25
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-31-round-6-pairings
 title: Round 6 Pairings
 published: '2008-05-31'
 column_slug: event-coverage

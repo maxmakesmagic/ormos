@@ -2,7 +2,6 @@
 id: dbtr3mz6
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-01-magic-the-puzzling
 title: 'Magic: The Puzzling'
 published: '2002-11-01'
 column_slug: arcana

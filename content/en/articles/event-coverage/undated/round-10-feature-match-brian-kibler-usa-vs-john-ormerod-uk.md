@@ -2,7 +2,6 @@
 id: 5y74w8v1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-brian-kibler-usa-vs-john-ormerod-uk
 title: 'Round 10 Feature Match: Brian Kibler (USA) vs. John Ormerod (UK)'
 published: null
 column_slug: event-coverage

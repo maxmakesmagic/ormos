@@ -2,7 +2,6 @@
 id: 0tcf44sn
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-13-results
 title: 'Grand Prix–Lyon: Round 13 Results'
 published: '2010-05-09'
 column_slug: null

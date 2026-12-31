@@ -2,7 +2,6 @@
 id: ka2rg68q
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-10-whats-that-symbol
 title: What's That Symbol?
 published: '2009-06-10'
 column_slug: arcana

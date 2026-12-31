@@ -2,7 +2,6 @@
 id: v9n4m9yy
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/final-standings
 title: Final Standings
 published: null
 column_slug: null

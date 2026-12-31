@@ -2,7 +2,6 @@
 id: 5nrr3pve
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-1-blue-results
 title: Round 1 Blue Results
 published: '2010-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f8050d62
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-02-episode-1-the-witch-of-the-woods
 title: 'Episode 1: The Witch of the Woods'
 published: '2021-09-02'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: b7d9bvt0
 kind: event
 lang: en
-path: /en/events/2003/gpban03/two-new-decks
 title: Two New Decks
 published: null
 column_slug: null

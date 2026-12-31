@@ -2,7 +2,6 @@
 id: xv3wzqv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-eduardo-simao-texeira
 title: Eduardo Simao Texeira
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m16ke1ng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-2-standings
 title: Round 2 Standings
 published: '2006-04-08'
 column_slug: event-coverage

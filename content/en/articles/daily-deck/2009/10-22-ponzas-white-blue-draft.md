@@ -2,7 +2,6 @@
 id: 2r7hw4b9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-22-ponzas-white-blue-draft
 title: Ponza's White-Blue Draft
 published: '2009-10-22'
 column_slug: daily-deck

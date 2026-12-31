@@ -2,7 +2,6 @@
 id: yd43w929
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-8-results
 title: 'Australia Nationals: Round 8 Results'
 published: '2011-07-22'
 column_slug: null

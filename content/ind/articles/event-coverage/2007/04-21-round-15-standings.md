@@ -2,7 +2,6 @@
 id: a1jct6zr
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-21-round-15-standings
 title: Round 15 Standings
 published: '2007-04-21'
 column_slug: event-coverage

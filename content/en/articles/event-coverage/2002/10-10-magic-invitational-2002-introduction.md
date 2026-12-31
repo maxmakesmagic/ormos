@@ -2,7 +2,6 @@
 id: 37xtnwdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-10-magic-invitational-2002-introduction
 title: Magic Invitational 2002 Introduction
 published: '2002-10-10'
 column_slug: event-coverage

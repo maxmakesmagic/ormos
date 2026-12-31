@@ -2,7 +2,6 @@
 id: dphtm0y1
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-draft-round-3-usa-vs-scotland
 title: 'Team Draft Round 3: USA vs. Scotland'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2m16v8nn
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-28-its-for-charity
 title: It's for Charity!
 published: '2009-01-28'
 column_slug: arcana

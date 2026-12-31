@@ -2,7 +2,6 @@
 id: txgxqv8v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-14-standings-by-score-2
 title: Round 14 Standings (by Score)
 published: null
 column_slug: event-coverage

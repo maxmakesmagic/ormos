@@ -2,7 +2,6 @@
 id: ffzexfmn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-21-round-13-results
 title: Round 13 Results
 published: '2004-03-21'
 column_slug: event-coverage

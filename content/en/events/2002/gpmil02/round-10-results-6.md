@@ -2,7 +2,6 @@
 id: zr4sth9v
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-10-results-6
 title: Round 10 Results
 published: null
 column_slug: null

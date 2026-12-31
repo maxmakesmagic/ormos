@@ -2,7 +2,6 @@
 id: fsj2f31b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-new-phyrexia-intro-packs
 title: New Phyrexia Intro Packs
 published: '2012-01-01'
 column_slug: arcana

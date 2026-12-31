@@ -2,7 +2,6 @@
 id: jtp035bq
 kind: event
 lang: en
-path: /en/events/2017/2017wc/the-last-100-yards-to-a-6-0-draft-record
 title: The Last 100 Yards to a 6-0 Draft Record
 published: '2017-10-07'
 column_slug: null

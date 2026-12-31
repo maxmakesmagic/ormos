@@ -2,7 +2,6 @@
 id: 65mstt72
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

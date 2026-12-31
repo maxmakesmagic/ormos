@@ -2,7 +2,6 @@
 id: genkn19q
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-walking-the-planes-episode-37-all-for-one
 title: 'Walking the Planes, Episode 37: "All for One"'
 published: '2015-12-29'
 column_slug: feature

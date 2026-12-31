@@ -2,7 +2,6 @@
 id: 8bdt0t6s
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-round-7-standings-blue-bracket
 title: Grand Prix Malmo Round 7 Standings Blue Bracket
 published: '2012-05-19'
 column_slug: null

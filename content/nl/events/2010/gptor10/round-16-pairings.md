@@ -2,7 +2,6 @@
 id: 6d86rvjx
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-16-pairings
 title: Round 16 Pairings
 published: '2010-10-23'
 column_slug: null

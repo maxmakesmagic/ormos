@@ -2,7 +2,6 @@
 id: 1e2emgdk
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-11-zendikar-islands
 title: Zendikar Islands
 published: '2009-08-11'
 column_slug: arcana

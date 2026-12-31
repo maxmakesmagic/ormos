@@ -2,7 +2,6 @@
 id: cyg77vsk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/12-20-unleash-the-fury
 title: Unleash the Fury!
 published: '2011-12-20'
 column_slug: seriousfun

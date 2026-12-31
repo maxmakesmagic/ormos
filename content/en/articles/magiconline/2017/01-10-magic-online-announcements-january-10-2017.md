@@ -2,7 +2,6 @@
 id: ps4ax7n9
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-10-magic-online-announcements-january-10-2017
 title: Magic Online Announcements January 10, 2017
 published: '2017-01-10'
 column_slug: magiconline

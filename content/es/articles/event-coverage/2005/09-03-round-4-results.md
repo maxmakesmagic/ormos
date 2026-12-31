@@ -2,7 +2,6 @@
 id: x2686jx0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-4-results
 title: Round 4 Results
 published: '2005-09-03'
 column_slug: event-coverage

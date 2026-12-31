@@ -2,7 +2,6 @@
 id: 2cjbkp2t
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-9-standings-green-bracket
 title: 'Grand-Prix Hanover: Round 9 Standings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mpw2xawv
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-finals-arho-toikka-vs-justin-gary
 title: 'Team Finals: Arho Toikka vs. Justin Gary'
 published: null
 column_slug: null

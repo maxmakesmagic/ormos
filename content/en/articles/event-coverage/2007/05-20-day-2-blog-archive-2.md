@@ -2,7 +2,6 @@
 id: px7zyzba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-day-2-blog-archive-2
 title: Day 2 Blog Archive
 published: '2007-05-20'
 column_slug: event-coverage

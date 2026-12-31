@@ -2,7 +2,6 @@
 id: ejdf66j1
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-02-21'
 column_slug: null

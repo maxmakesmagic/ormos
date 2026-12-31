@@ -2,7 +2,6 @@
 id: gvhgj3nr
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-06-26'
 column_slug: null

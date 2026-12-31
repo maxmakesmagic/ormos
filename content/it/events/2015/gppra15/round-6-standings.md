@@ -2,7 +2,6 @@
 id: 6j89nzb2
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-08-29'
 column_slug: null

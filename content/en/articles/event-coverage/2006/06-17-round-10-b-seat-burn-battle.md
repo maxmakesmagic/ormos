@@ -2,7 +2,6 @@
 id: w6rmk1y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-10-b-seat-burn-battle
 title: 'Round 10: B-Seat Burn Battle'
 published: '2006-06-17'
 column_slug: event-coverage

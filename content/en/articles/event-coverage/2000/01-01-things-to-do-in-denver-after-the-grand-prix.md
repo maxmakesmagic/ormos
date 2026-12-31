@@ -2,7 +2,6 @@
 id: syee5817
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-things-to-do-in-denver-after-the-grand-prix
 title: Things to Do in Denver (after the Grand Prix!)
 published: '2000-01-01'
 column_slug: event-coverage

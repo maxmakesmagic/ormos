@@ -2,7 +2,6 @@
 id: c4w6afev
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-14-good-start-poor-finish
 title: 'Round 14: Good Start, Poor Finish'
 published: null
 column_slug: null

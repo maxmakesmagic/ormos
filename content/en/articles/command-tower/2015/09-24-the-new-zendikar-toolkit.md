@@ -2,7 +2,6 @@
 id: mkqpzmdv
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/09-24-the-new-zendikar-toolkit
 title: The New Zendikar Toolkit
 published: '2015-09-24'
 column_slug: command-tower

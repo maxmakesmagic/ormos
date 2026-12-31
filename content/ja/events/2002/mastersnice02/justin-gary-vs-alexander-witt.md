@@ -2,7 +2,6 @@
 id: gfwcp3gv
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/justin-gary-vs-alexander-witt
 title: '決勝: Justin Gary vs Alexander Witt'
 published: null
 column_slug: null

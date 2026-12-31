@@ -2,7 +2,6 @@
 id: sd93mr29
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-2001-pro-tour-new-york-invitation-list
 title: 2000-2001 Pro Tour - New York Invitation List
 published: '2000-01-01'
 column_slug: event-coverage

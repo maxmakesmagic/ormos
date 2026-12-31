@@ -2,7 +2,6 @@
 id: xn3ppfr9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-final-standings
 title: FINAL STANDINGS
 published: '2014-06-30'
 column_slug: feature

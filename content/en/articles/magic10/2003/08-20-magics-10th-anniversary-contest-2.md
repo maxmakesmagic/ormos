@@ -2,7 +2,6 @@
 id: g30kpka1
 kind: article
 lang: en
-path: /en/articles/magic10/2003/08-20-magics-10th-anniversary-contest-2
 title: Magic's 10th Anniversary Contest
 published: '2003-08-20'
 column_slug: magic10

@@ -2,7 +2,6 @@
 id: 1ftmwjfk
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-29-pro-tour-dragons-of-tarkir-investigations-update
 title: Pro Tour Dragons of Tarkir Investigations Update
 published: '2015-04-29'
 column_slug: feature

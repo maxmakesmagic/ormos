@@ -2,7 +2,6 @@
 id: t8sqkqvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-draft-feature-potato-nation-vs-draften-und-spielen
 title: 'Semifinal Draft Feature: Potato Nation vs. Draften und Spielen'
 published: null
 column_slug: event-coverage

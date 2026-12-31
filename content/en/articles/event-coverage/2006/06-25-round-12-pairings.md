@@ -2,7 +2,6 @@
 id: 7mh86n5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-12-pairings
 title: Round 12 Pairings
 published: '2006-06-25'
 column_slug: event-coverage

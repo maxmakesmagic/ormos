@@ -2,7 +2,6 @@
 id: 8pvq0qv4
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-05-28'
 column_slug: null

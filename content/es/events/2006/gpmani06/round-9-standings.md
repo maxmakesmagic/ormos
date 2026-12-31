@@ -2,7 +2,6 @@
 id: yc2v838z
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

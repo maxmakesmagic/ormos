@@ -2,7 +2,6 @@
 id: nf6966fm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/07-17-live-coverage-of-2004-spain-nationals-16
 title: Live Coverage of 2004 Spain Nationals
 published: '2004-07-17'
 column_slug: event-coverage

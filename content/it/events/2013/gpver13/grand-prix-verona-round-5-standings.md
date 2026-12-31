@@ -2,7 +2,6 @@
 id: e0vmq8fh
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-5-standings
 title: Grand Prix Verona Round 5 Standings
 published: '2013-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xw2yp5rs
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-10-feature-match-illusions-of-defeat
 title: 'Round 10 Feature Match: Illusions of Defeat'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r3kh50x3
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/05-07-absolutely-nothing-clever
 title: Absolutely Nothing Clever
 published: '2009-05-07'
 column_slug: top-decks

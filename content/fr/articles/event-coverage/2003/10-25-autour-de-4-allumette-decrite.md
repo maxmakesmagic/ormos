@@ -2,7 +2,6 @@
 id: 4s1hejbd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/10-25-autour-de-4-allumette-decrite
 title: 'Autour de 4: Allumette Décrite'
 published: '2003-10-25'
 column_slug: event-coverage

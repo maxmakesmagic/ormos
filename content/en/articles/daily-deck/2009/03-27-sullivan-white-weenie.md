@@ -2,7 +2,6 @@
 id: 8jbhps9h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-27-sullivan-white-weenie
 title: Sullivan "White" Weenie
 published: '2009-03-27'
 column_slug: daily-deck

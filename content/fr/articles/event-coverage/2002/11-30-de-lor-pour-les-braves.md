@@ -2,7 +2,6 @@
 id: a5vgqw1t
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/11-30-de-lor-pour-les-braves
 title: De l’or pour les braves
 published: '2002-11-30'
 column_slug: event-coverage

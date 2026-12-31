@@ -2,7 +2,6 @@
 id: 7zsv9ece
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/10-01-scars-standard-and-sealed-for-5k
 title: Scars, Standard, and Sealed for 5K
 published: '2010-10-01'
 column_slug: theweekthatwas

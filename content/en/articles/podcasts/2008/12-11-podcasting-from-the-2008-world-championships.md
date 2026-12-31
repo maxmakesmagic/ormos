@@ -2,7 +2,6 @@
 id: 33ejr6p0
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/12-11-podcasting-from-the-2008-world-championships
 title: Podcasting from the 2008 World Championships
 published: '2008-12-11'
 column_slug: podcasts

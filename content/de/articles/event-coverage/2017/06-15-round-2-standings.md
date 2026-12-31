@@ -2,7 +2,6 @@
 id: kktf4hte
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

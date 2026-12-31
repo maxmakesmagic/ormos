@@ -2,7 +2,6 @@
 id: tcqsqpe9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-radoslaw-gromko-vs-federico-dato
 title: 'Round 6: Radoslaw Gromko vs. Federico Dato'
 published: null
 column_slug: event-coverage

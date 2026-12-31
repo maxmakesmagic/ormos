@@ -2,7 +2,6 @@
 id: sgxzspgq
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-montreal-2014-trials
 title: Grand Prix Montreal 2014 Trials
 published: '2013-11-13'
 column_slug: feature

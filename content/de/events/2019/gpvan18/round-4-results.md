@@ -2,7 +2,6 @@
 id: xp5ha4dp
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-4-results
 title: Round 4 Results
 published: '2018-12-28'
 column_slug: null

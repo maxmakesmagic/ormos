@@ -2,7 +2,6 @@
 id: 8nxa0bht
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-20-magic-online-banned-and-restricted-list-august-2009
 title: Magic Online Banned and Restricted List - August 2009
 published: '2009-08-20'
 column_slug: magiconline

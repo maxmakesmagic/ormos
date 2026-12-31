@@ -2,7 +2,6 @@
 id: tmf43z2z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/12-11-the-list-for-merfolk-and-elves
 title: '"The List" for Merfolk and Elves'
 published: '2007-12-11'
 column_slug: limitedinformation

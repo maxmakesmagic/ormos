@@ -2,7 +2,6 @@
 id: 49jn4gfx
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-12-yue-wei-yang-vs-bruce-pai
 title: 'Round 12: Yue-Wei Yang vs. Bruce Pai'
 published: null
 column_slug: null

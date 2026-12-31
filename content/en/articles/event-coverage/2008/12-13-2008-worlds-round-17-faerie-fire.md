@@ -2,7 +2,6 @@
 id: aagf8p2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-round-17-faerie-fire
 title: '2008 Worlds Round 17: Faerie Fire'
 published: '2008-12-13'
 column_slug: event-coverage

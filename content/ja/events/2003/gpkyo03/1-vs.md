@@ -2,7 +2,6 @@
 id: tzjw86g3
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/1-vs
 title: 'ラウンド 1: 浅利 浩三 vs. 笹沼 希予志'
 published: null
 column_slug: null

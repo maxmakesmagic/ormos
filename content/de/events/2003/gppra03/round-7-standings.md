@@ -2,7 +2,6 @@
 id: btfnzzjt
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8311x2h2
 kind: event
 lang: nl
-path: /nl/events/2015/gpkra15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-04-18'
 column_slug: null

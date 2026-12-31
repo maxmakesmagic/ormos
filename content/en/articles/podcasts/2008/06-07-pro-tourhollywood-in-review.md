@@ -2,7 +2,6 @@
 id: 712yrbfe
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/06-07-pro-tourhollywood-in-review
 title: Pro Tour–Hollywood in Review
 published: '2008-06-07'
 column_slug: podcasts

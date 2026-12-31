@@ -2,7 +2,6 @@
 id: ev9fev3v
 kind: event
 lang: en
-path: /en/events/2021/sealed-ori-block-champ-qual-2015-08-14-5/sealed-ori-block-champ-qual
 title: Sealed ORI Block Champ Qual
 published: '2015-08-14'
 column_slug: null

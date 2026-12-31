@@ -2,7 +2,6 @@
 id: m1scsqah
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-03-five-color-nassif
 title: Five-Color Nassif
 published: '2009-03-03'
 column_slug: daily-deck

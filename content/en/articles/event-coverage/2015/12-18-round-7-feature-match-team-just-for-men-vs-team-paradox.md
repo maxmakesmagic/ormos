@@ -2,7 +2,6 @@
 id: 3bn8ph02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-feature-match-team-just-for-men-vs-team-paradox
 title: Round 7 Feature Match - Team Just For Men vs. Team Paradox
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qft8b4mx
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-1-vs
 title: 'Round 1 : 中村 修平（大阪） vs. 齋藤 友晴（東京）'
 published: null
 column_slug: null

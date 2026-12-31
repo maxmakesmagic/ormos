@@ -2,7 +2,6 @@
 id: fetf3e5m
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-team-sealed-exercise-the-8-0-decks
 title: 'TEAM SEALED EXERCISE: THE 8-0 DECKS'
 published: '2014-05-31'
 column_slug: feature

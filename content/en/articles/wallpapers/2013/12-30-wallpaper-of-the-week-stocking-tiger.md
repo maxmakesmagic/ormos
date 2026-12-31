@@ -2,7 +2,6 @@
 id: afc7z242
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/12-30-wallpaper-of-the-week-stocking-tiger
 title: 'Wallpaper of the Week: Stocking Tiger'
 published: '2013-12-30'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: czb9tb50
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-draft-1-pods
 title: Draft 1 Pods
 published: '2003-06-20'
 column_slug: event-coverage

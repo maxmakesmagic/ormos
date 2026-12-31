@@ -2,7 +2,6 @@
 id: 7qseftmy
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/12-23-draft-rtr-rtr-rtr-mocs-lcq-477639012
 title: 'Draft RTR RTR RTR MOCS LCQ #477639012'
 published: '2012-12-23'
 column_slug: magic-online-results

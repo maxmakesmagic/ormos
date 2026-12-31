@@ -2,7 +2,6 @@
 id: v1db811w
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2013-07-31'
 column_slug: feature

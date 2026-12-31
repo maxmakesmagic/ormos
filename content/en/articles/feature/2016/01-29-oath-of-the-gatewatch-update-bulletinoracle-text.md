@@ -2,7 +2,6 @@
 id: tv7qp044
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-29-oath-of-the-gatewatch-update-bulletinoracle-text
 title: Oath of the Gatewatch Update Bulletin—Oracle Text
 published: '2016-01-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dhy3zjeq
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2014-07-13/legacy-daily
 title: Legacy Daily
 published: '2014-07-13'
 column_slug: null

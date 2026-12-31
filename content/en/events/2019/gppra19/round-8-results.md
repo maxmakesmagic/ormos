@@ -2,7 +2,6 @@
 id: 0x52m4gw
 kind: event
 lang: en
-path: /en/events/2019/gppra19/round-8-results
 title: Round 8 Results
 published: '2019-01-09'
 column_slug: null

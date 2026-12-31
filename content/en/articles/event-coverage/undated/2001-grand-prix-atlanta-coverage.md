@@ -2,7 +2,6 @@
 id: a2kpq06f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-atlanta-coverage
 title: 2001 Grand Prix Atlanta Coverage
 published: null
 column_slug: event-coverage

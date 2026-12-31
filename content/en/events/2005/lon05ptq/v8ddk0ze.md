@@ -2,7 +2,6 @@
 id: v8ddk0ze
 kind: event
 lang: en
-path: /en/events/2005/lon05ptq/v8ddk0ze
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: seyb6vza
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-05-04'
 column_slug: null

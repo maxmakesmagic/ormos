@@ -2,7 +2,6 @@
 id: yp4a8mrc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-10-standings
 title: Round 10 Standings
 published: '2003-05-29'
 column_slug: event-coverage

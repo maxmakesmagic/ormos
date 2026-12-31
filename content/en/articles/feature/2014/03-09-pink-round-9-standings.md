@@ -2,7 +2,6 @@
 id: pz84178f
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-9-standings
 title: PINK ROUND 9 STANDINGS
 published: '2014-03-09'
 column_slug: feature

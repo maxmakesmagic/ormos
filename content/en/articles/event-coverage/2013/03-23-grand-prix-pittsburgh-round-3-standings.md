@@ -2,7 +2,6 @@
 id: rsk24sa2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-grand-prix-pittsburgh-round-3-standings
 title: Grand Prix Pittsburgh Round 3 Standings
 published: '2013-03-23'
 column_slug: event-coverage

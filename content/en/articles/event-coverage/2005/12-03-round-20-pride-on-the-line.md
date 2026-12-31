@@ -2,7 +2,6 @@
 id: v69ew9kd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-20-pride-on-the-line
 title: 'Round 20: Pride on the Line'
 published: '2005-12-03'
 column_slug: event-coverage

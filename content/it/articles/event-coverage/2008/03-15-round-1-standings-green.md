@@ -2,7 +2,6 @@
 id: fbqp00fq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/03-15-round-1-standings-green
 title: Round 1 Standings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

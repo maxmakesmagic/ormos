@@ -2,7 +2,6 @@
 id: pg1br0zw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-23-fate-reforged-ptq-mount-holly
 title: Fate Reforged PTQ Mount Holly
 published: '2014-10-23'
 column_slug: uncategorised

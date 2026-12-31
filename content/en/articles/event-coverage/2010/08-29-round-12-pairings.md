@@ -2,7 +2,6 @@
 id: nag45zzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-29'
 column_slug: event-coverage

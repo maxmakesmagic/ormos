@@ -2,7 +2,6 @@
 id: 8d9krqgp
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

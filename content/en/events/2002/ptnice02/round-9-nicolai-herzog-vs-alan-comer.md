@@ -2,7 +2,6 @@
 id: 6q70c58y
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-9-nicolai-herzog-vs-alan-comer
 title: 'Round 9: Nicolai Herzog vs. Alan Comer'
 published: null
 column_slug: null

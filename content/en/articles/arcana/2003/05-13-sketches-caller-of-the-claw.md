@@ -2,7 +2,6 @@
 id: 2nkh5zv9
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-13-sketches-caller-of-the-claw
 title: 'Sketches: Caller of the Claw'
 published: '2003-05-13'
 column_slug: arcana

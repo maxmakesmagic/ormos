@@ -2,7 +2,6 @@
 id: jxne6yp7
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-06-26'
 column_slug: null

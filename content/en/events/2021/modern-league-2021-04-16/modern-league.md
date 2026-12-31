@@ -2,7 +2,6 @@
 id: 9e3myacp
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-04-16/modern-league
 title: Modern League
 published: '2021-04-16'
 column_slug: null

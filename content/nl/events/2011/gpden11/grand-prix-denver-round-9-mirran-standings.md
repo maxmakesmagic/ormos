@@ -2,7 +2,6 @@
 id: jc297yn9
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-9-mirran-standings
 title: Grand Prix Denver Round 9 Mirran Standings
 published: '2011-02-19'
 column_slug: null

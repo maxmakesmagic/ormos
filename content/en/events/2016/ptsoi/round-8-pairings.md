@@ -2,7 +2,6 @@
 id: rqwzp6a0
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-04-22'
 column_slug: null

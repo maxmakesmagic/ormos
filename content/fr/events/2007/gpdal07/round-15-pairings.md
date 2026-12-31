@@ -2,7 +2,6 @@
 id: bye4vvf9
 kind: event
 lang: fr
-path: /fr/events/2007/gpdal07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: msdgk3x4
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-7-pairings
 title: Grand Prix Ghent Green Bracket Round 7 Pairings
 published: '2012-07-21'
 column_slug: null

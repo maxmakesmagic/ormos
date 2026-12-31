@@ -2,7 +2,6 @@
 id: 7gdzeqxc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-08-pax-prime-spellslinging-landfall
 title: PAX Prime Spellslinging Landfall
 published: '2015-09-08'
 column_slug: daily-deck

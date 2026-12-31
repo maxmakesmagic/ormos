@@ -2,7 +2,6 @@
 id: zmpgkd5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-xtreme-games-lindenhurst-illinois
 title: 'Scars of Mirrodin Game Day: Xtreme Games, Lindenhurst, Illinois'
 published: '2010-11-01'
 column_slug: event-coverage

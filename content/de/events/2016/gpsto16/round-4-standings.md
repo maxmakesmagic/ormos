@@ -2,7 +2,6 @@
 id: xer7xfzn
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-07-08'
 column_slug: null

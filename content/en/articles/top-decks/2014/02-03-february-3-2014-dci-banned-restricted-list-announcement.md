@@ -2,7 +2,6 @@
 id: e7dqmc5e
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-03-february-3-2014-dci-banned-restricted-list-announcement
 title: February 3, 2014, DCI Banned & Restricted List Announcement
 published: '2014-02-03'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 0h0p1ytz
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-29-this-week-in-magic-history-may-23-29
 title: 'This Week in Magic History: May 23-29'
 published: '2009-05-29'
 column_slug: feature

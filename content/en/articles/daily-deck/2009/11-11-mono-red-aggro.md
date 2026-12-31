@@ -2,7 +2,6 @@
 id: 72hxb9y5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-11-mono-red-aggro
 title: Mono-red Aggro
 published: '2009-11-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: z6y21xw4
 kind: event
 lang: en
-path: /en/events/2003/regionals2003decks/2003-regionals-decklists-42
 title: 2003 Regionals Decklists
 published: null
 column_slug: null

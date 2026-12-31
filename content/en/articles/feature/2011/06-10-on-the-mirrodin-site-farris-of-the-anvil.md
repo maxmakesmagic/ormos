@@ -2,7 +2,6 @@
 id: zdr924p8
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-10-on-the-mirrodin-site-farris-of-the-anvil
 title: 'On the Mirrodin Site: Farris of the Anvil'
 published: '2011-06-10'
 column_slug: feature

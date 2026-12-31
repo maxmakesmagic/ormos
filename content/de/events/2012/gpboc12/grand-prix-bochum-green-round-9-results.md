@@ -2,7 +2,6 @@
 id: g3sybr4p
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-green-round-9-results
 title: Grand Prix Bochum Green Round 9 Results
 published: '2012-11-17'
 column_slug: null

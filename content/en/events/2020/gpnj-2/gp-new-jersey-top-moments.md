@@ -2,7 +2,6 @@
 id: w8fkjw4d
 kind: event
 lang: en
-path: /en/events/2020/gpnj-2/gp-new-jersey-top-moments
 title: GP New Jersey Top Moments
 published: '2017-12-17'
 column_slug: null

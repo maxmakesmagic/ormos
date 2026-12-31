@@ -2,7 +2,6 @@
 id: w0bdw3nb
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-12-feature-match
 title: 'Round 12 Feature Match:'
 published: null
 column_slug: null

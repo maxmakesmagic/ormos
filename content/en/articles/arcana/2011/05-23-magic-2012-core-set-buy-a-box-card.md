@@ -2,7 +2,6 @@
 id: 929cvbq4
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-23-magic-2012-core-set-buy-a-box-card
 title: Magic 2012 Core Set Buy-a-Box Card
 published: '2011-05-23'
 column_slug: arcana

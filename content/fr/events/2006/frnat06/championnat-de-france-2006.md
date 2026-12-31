@@ -2,7 +2,6 @@
 id: yr9t5wfj
 kind: event
 lang: fr
-path: /fr/events/2006/frnat06/championnat-de-france-2006
 title: Championnat de France 2006
 published: null
 column_slug: null

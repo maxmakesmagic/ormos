@@ -2,7 +2,6 @@
 id: 1wcg5nw0
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-8-masahiko-morita-vs-jordan-berkowitz
 title: 'Round 8: Masahiko Morita vs. Jordan Berkowitz'
 published: null
 column_slug: null

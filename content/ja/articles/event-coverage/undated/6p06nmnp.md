@@ -2,7 +2,6 @@
 id: 6p06nmnp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/6p06nmnp
 title: スカージ談義 第一回 白
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cxw2g5vf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-12-feature-match-tomohide-sasagawa-vs-satoshi-harada
 title: 'Round 12 Feature Match: Tomohide Sasagawa vs. Satoshi Harada'
 published: '2003-11-08'
 column_slug: event-coverage

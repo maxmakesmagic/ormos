@@ -2,7 +2,6 @@
 id: 8sx8rygc
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-31-standard-monoblack
 title: Standard Monoblack
 published: '2009-08-31'
 column_slug: feature

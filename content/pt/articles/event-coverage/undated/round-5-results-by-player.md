@@ -2,7 +2,6 @@
 id: nmd2p0wn
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-5-results-by-player
 title: Round 5 Results (by Player)
 published: null
 column_slug: event-coverage

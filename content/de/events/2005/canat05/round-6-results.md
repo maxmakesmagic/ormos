@@ -2,7 +2,6 @@
 id: 79n1pqn8
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

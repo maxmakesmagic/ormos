@@ -2,7 +2,6 @@
 id: q2fsfd63
 kind: article
 lang: en
-path: /en/articles/feature/2022/02-09-statement-on-saiba-trespassers-cards
 title: Statement on Saiba Trespassers Cards
 published: '2022-02-09'
 column_slug: feature

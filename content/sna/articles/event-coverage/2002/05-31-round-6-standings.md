@@ -2,7 +2,6 @@
 id: hme2zas4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/05-31-round-6-standings
 title: Round 6 Standings
 published: '2002-05-31'
 column_slug: event-coverage

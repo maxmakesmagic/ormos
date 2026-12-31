@@ -2,7 +2,6 @@
 id: m5j7f8ah
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/08-24-fight-to-the-finish
 title: Fight to the Finish
 published: '2010-08-24'
 column_slug: limitedinformation

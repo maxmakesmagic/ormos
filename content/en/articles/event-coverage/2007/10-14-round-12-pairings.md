@@ -2,7 +2,6 @@
 id: 5n9h9pgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-12-pairings
 title: Round 12 Pairings
 published: '2007-10-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z9yykf80
 kind: event
 lang: en
-path: /en/events/2015/ptbng/theres-no-team-in-i
 title: There's No "Team" in "I"
 published: '2014-02-21'
 column_slug: null

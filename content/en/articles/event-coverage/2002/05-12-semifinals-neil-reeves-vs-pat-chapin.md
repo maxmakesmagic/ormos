@@ -2,7 +2,6 @@
 id: qeyqnmgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-semifinals-neil-reeves-vs-pat-chapin
 title: Semifinals - Neil Reeves vs. Pat Chapin
 published: '2002-05-12'
 column_slug: event-coverage

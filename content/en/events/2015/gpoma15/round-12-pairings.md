@@ -2,7 +2,6 @@
 id: 3arh7txm
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-01-11'
 column_slug: null

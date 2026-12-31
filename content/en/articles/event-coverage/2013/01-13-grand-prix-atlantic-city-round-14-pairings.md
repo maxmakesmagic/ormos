@@ -2,7 +2,6 @@
 id: 63tvgw5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-13-grand-prix-atlantic-city-round-14-pairings
 title: Grand Prix Atlantic City Round 14 Pairings
 published: '2013-01-13'
 column_slug: event-coverage

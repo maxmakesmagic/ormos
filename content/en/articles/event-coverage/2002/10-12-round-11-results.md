@@ -2,7 +2,6 @@
 id: 2wbgbamn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-11-results
 title: Round 11 Results
 published: '2002-10-12'
 column_slug: event-coverage

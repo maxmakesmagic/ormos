@@ -2,7 +2,6 @@
 id: cjg0x0gn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-14-standings
 title: Round 14 Standings
 published: '2002-06-29'
 column_slug: event-coverage

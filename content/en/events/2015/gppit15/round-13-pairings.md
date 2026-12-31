@@ -2,7 +2,6 @@
 id: 36x6ma9p
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-11-22'
 column_slug: null

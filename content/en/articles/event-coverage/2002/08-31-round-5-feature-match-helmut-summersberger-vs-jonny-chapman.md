@@ -2,7 +2,6 @@
 id: q9y0n9qh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-5-feature-match-helmut-summersberger-vs-jonny-chapman
 title: 'Round 5 Feature Match: Helmut Summersberger vs Jonny Chapman'
 published: '2002-08-31'
 column_slug: event-coverage

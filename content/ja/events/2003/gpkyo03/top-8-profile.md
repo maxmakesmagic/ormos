@@ -2,7 +2,6 @@
 id: 0g84rrz1
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/top-8-profile
 title: Top 8 Profile
 published: null
 column_slug: null

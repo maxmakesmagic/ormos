@@ -2,7 +2,6 @@
 id: zkxxxtvf
 kind: article
 lang: en
-path: /en/articles/rules-update/2002/09-06-morph-s-new-ability
 title: 'Morph: ’s New Ability'
 published: '2002-09-06'
 column_slug: rules-update

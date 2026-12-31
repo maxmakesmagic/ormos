@@ -2,7 +2,6 @@
 id: nqj9rrjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/01-02-instructions-for-pro-tour-qualifier-deck-entry-form
 title: Instructions for Pro Tour Qualifier Deck Entry Form
 published: '2008-01-02'
 column_slug: event-coverage

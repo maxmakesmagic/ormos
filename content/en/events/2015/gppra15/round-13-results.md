@@ -2,7 +2,6 @@
 id: wagg1mp9
 kind: event
 lang: en
-path: /en/events/2015/gppra15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-08-31'
 column_slug: null

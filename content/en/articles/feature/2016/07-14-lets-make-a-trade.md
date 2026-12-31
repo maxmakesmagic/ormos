@@ -2,7 +2,6 @@
 id: 22dxhdvh
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-14-lets-make-a-trade
 title: Let's Make a Trade
 published: '2016-07-14'
 column_slug: feature

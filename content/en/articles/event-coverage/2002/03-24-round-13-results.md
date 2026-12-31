@@ -2,7 +2,6 @@
 id: ppw5pj0c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-13-results
 title: Round 13 Results
 published: '2002-03-24'
 column_slug: event-coverage

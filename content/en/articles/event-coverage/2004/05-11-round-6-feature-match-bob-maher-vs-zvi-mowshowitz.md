@@ -2,7 +2,6 @@
 id: r6znfas0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-6-feature-match-bob-maher-vs-zvi-mowshowitz
 title: 'Round 6 Feature Match: Bob Maher vs. Zvi Mowshowitz'
 published: '2004-05-11'
 column_slug: event-coverage

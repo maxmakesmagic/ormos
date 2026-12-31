@@ -2,7 +2,6 @@
 id: 23xsbwbx
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-9-results
 title: Round 9 Results
 published: '2018-06-29'
 column_slug: null

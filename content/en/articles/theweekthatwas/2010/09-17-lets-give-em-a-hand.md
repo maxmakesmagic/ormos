@@ -2,7 +2,6 @@
 id: anmtr01f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/09-17-lets-give-em-a-hand
 title: Let's Give 'Em a Hand
 published: '2010-09-17'
 column_slug: theweekthatwas

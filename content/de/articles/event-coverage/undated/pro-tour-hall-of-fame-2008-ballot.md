@@ -2,7 +2,6 @@
 id: g6v1qrvs
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/pro-tour-hall-of-fame-2008-ballot
 title: PRO TOUR HALL OF FAME 2008 BALLOT
 published: null
 column_slug: event-coverage

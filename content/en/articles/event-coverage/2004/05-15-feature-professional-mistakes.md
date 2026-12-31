@@ -2,7 +2,6 @@
 id: c970k6ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-feature-professional-mistakes
 title: 'Feature: Professional Mistakes'
 published: '2004-05-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xnnxmjc6
 kind: event
 lang: en
-path: /en/events/2003/natus03/vintage-draft
 title: Vintage Draft
 published: null
 column_slug: null

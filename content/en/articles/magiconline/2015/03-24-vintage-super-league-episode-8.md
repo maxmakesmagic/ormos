@@ -2,7 +2,6 @@
 id: 3vtpnh6y
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-24-vintage-super-league-episode-8
 title: Vintage Super League Episode 8
 published: '2015-03-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hnsabgnj
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-23-in-store-play-suspended-in-na-eu-and-latam
 title: In-Store Play Suspended in NA, EU, and LATAM
 published: '2020-03-23'
 column_slug: feature

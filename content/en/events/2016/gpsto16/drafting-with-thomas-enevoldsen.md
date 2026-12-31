@@ -2,7 +2,6 @@
 id: 0k6r3tyf
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/drafting-with-thomas-enevoldsen
 title: Drafting with Thomas Enevoldsen
 published: '2016-07-31'
 column_slug: null

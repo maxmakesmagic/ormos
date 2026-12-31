@@ -2,7 +2,6 @@
 id: mkdg1mfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-deck-tech-caw-go-with-brad-nelson
 title: 'Video Deck Tech: Caw-Go with Brad Nelson'
 published: '2012-02-10'
 column_slug: event-coverage

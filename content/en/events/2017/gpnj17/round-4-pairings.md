@@ -2,7 +2,6 @@
 id: swg0je61
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-03-11'
 column_slug: null

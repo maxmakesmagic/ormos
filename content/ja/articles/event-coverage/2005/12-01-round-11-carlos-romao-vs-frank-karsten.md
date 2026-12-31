@@ -2,7 +2,6 @@
 id: hyf2mnr5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-11-carlos-romao-vs-frank-karsten
 title: 'Round 11: Carlos Romao(ブラジル) vs. Frank Karsten(オランダ)'
 published: '2005-12-01'
 column_slug: event-coverage

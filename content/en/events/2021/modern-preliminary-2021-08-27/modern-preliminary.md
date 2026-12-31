@@ -2,7 +2,6 @@
 id: fbsny3gj
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-08-27/modern-preliminary
 title: Modern Preliminary
 published: '2021-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v92zewe5
 kind: event
 lang: en
-path: /en/events/2012/wmc12/decklists-top-standard-decks
 title: 'Decklists: Top Standard Decks'
 published: '2012-08-19'
 column_slug: null

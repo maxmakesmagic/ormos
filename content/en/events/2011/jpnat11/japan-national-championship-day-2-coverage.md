@@ -2,7 +2,6 @@
 id: yyj39rzk
 kind: event
 lang: en
-path: /en/events/2011/jpnat11/japan-national-championship-day-2-coverage
 title: Japan National Championship - Day 2 Coverage
 published: '2011-07-17'
 column_slug: null

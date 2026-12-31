@@ -2,7 +2,6 @@
 id: 15xxy5a7
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-7-results-by-player
 title: Round 7 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

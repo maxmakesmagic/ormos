@@ -2,7 +2,6 @@
 id: wpp0xd77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-6-feature-match-3
 title: 'Round 6 Feature Match:'
 published: '2004-01-16'
 column_slug: event-coverage

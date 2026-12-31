@@ -2,7 +2,6 @@
 id: 3nrq7776
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-10-round-12-results
 title: ROUND 12 RESULTS
 published: '2014-03-10'
 column_slug: feature

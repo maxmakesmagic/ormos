@@ -2,7 +2,6 @@
 id: epp3p143
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-24-time-spiral-block-tpf-sealed-deck-tournament-i
 title: Time Spiral Block (TPF) Sealed Deck Tournament I
 published: '2009-03-24'
 column_slug: magiconline

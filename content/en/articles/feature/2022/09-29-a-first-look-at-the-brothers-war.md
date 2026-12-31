@@ -2,7 +2,6 @@
 id: 7457jm82
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-29-a-first-look-at-the-brothers-war
 title: A First Look at The Brothers' War
 published: '2022-09-29'
 column_slug: feature

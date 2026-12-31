@@ -2,7 +2,6 @@
 id: 86k58mv9
 kind: event
 lang: en
-path: /en/events/2009/gppra09/grand-prix-prague-2009-round-2-pairings-blue-bracket
 title: 'Grand Prix Prague 2009: Round 2 Pairings, Blue Bracket'
 published: '2009-09-05'
 column_slug: null

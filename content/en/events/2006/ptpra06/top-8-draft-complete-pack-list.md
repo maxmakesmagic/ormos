@@ -2,7 +2,6 @@
 id: n1nbr5f2
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/top-8-draft-complete-pack-list
 title: 'Top 8 Draft: Complete Pack List'
 published: null
 column_slug: null

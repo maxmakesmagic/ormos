@@ -2,7 +2,6 @@
 id: dgq3j26d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/04-08-a-seriously-fun-school-of-magic
 title: A Seriously Fun School of Magic
 published: '2003-04-08'
 column_slug: seriousfun

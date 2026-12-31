@@ -2,7 +2,6 @@
 id: 11x003zx
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/12-02-imprint-insanity
 title: Imprint Insanity
 published: '2010-12-02'
 column_slug: from-the-lab

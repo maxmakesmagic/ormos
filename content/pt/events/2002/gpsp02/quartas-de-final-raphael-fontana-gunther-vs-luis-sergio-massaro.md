@@ -2,7 +2,6 @@
 id: 4h6rwqcy
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/quartas-de-final-raphael-fontana-gunther-vs-luis-sergio-massaro
 title: 'Quartas de Final: Raphael Fontana Günther vs. Luis Sérgio Massaro'
 published: null
 column_slug: null

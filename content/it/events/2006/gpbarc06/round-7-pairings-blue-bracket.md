@@ -2,7 +2,6 @@
 id: nfwyc5rc
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-7-pairings-blue-bracket
 title: Round 7 Pairings (Blue Bracket)
 published: null
 column_slug: null

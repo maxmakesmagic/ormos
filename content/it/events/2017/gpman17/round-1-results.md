@@ -2,7 +2,6 @@
 id: 6pnc8y3m
 kind: event
 lang: it
-path: /it/events/2017/gpman17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-06-03'
 column_slug: null

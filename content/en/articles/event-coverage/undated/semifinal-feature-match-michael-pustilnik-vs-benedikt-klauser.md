@@ -2,7 +2,6 @@
 id: kwa0gejp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-michael-pustilnik-vs-benedikt-klauser
 title: 'Semifinal Feature Match: Michael Pustilnik vs. Benedikt Klauser'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w5rqmg70
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/02-01-week-in-review-14-7
 title: Week In Review： １月４日～７日
 published: '2003-02-01'
 column_slug: event-coverage

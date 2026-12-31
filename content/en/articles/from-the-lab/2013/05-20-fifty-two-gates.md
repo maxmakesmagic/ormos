@@ -2,7 +2,6 @@
 id: 5t0cd4s2
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/05-20-fifty-two-gates
 title: Fifty-Two Gates
 published: '2013-05-20'
 column_slug: from-the-lab

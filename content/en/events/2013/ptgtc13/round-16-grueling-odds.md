@@ -2,7 +2,6 @@
 id: 73drdev7
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-16-grueling-odds
 title: 'Round 16: Grueling Odds'
 published: '2013-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pzjg2p80
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-3-standings
 title: Round 3 Standings
 published: '2002-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qqxejzw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-guangzhou-2016
 title: GRAND PRIX GUANGZHOU 2016
 published: null
 column_slug: event-coverage

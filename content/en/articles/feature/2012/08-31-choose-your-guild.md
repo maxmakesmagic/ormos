@@ -2,7 +2,6 @@
 id: df8d81bz
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-31-choose-your-guild
 title: Choose your Guild!
 published: '2012-08-31'
 column_slug: feature

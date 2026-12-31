@@ -2,7 +2,6 @@
 id: 6cgc9vnc
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-day-3-extended-deck-breakdown
 title: 'Feature: Day 3 Extended Deck Breakdown'
 published: null
 column_slug: null

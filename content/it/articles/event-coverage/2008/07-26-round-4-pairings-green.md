@@ -2,7 +2,6 @@
 id: sex06r2z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

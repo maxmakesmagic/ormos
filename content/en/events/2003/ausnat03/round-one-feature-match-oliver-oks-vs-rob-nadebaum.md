@@ -2,7 +2,6 @@
 id: 5ay9rawh
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-one-feature-match-oliver-oks-vs-rob-nadebaum
 title: 'Round One Feature Match: Oliver Oks vs Rob Nadebaum'
 published: null
 column_slug: null

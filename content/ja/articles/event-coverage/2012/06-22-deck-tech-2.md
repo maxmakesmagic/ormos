@@ -2,7 +2,6 @@
 id: yzk74abz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-deck-tech-2
 title: Deck Tech:十文字 諒のグリセルシュート
 published: '2012-06-22'
 column_slug: event-coverage

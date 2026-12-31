@@ -2,7 +2,6 @@
 id: qenjs2m0
 kind: deck
 lang: en
-path: /en/decks/mol336725-qenjs2m0
 title: Magic Online Premier Event Top 8 Decklists (mol336725)
 published: null
 event_code: null

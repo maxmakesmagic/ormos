@@ -2,7 +2,6 @@
 id: kh3kbr6k
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/day-1-wrap-up
 title: Day 1 Wrap-Up
 published: null
 column_slug: null

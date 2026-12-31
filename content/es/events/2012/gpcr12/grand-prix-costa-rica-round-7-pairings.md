@@ -2,7 +2,6 @@
 id: 2w1rsaz5
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-round-7-pairings
 title: Grand Prix Costa Rica Round 7 Pairings
 published: '2012-09-15'
 column_slug: null

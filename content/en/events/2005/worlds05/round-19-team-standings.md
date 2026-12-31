@@ -2,7 +2,6 @@
 id: 26dwg6ke
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-19-team-standings
 title: Round 19 Team Standings
 published: null
 column_slug: null

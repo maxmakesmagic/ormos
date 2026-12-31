@@ -2,7 +2,6 @@
 id: zb43y8tp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-11-final-draft-analysis-mattias-jorstedt
 title: Final Draft Analysis：Mattias Jorstedt
 published: '2003-05-11'
 column_slug: event-coverage

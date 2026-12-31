@@ -2,7 +2,6 @@
 id: ffvzp73z
 kind: article
 lang: it
-path: /it/articles/academy/2007/03-17-il-tuo-primo-mazzo-controllo
 title: Il tuo primo mazzo controllo
 published: '2007-03-17'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: 248845py
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/04-20-teaming-up
 title: Teaming Up
 published: '2006-04-20'
 column_slug: intotheaether

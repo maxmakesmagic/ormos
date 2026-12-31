@@ -2,7 +2,6 @@
 id: 74ce5ptn
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-1-pairings
 title: GIDEON ROUND 1 PAIRINGS
 published: '2015-05-30'
 column_slug: null

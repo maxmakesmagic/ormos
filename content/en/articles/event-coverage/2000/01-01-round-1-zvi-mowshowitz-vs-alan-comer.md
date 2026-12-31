@@ -2,7 +2,6 @@
 id: pawr3bsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-zvi-mowshowitz-vs-alan-comer
 title: 'Round 1: Zvi Mowshowitz vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

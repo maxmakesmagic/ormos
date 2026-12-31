@@ -2,7 +2,6 @@
 id: 93gpj7ms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-semfinals-mattias-jorstedt-vs-jon-finkel
 title: 'Semfinals: Mattias Jorstedt vs. Jon Finkel'
 published: '2003-05-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hd2102w8
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-16-strixhaven-school-of-mages-and-commander-2021-edition-release-notes
 title: 'Strixhaven: School of Mages and Commander (2021 Edition) Release Notes'
 published: '2021-04-16'
 column_slug: feature

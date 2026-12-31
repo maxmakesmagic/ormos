@@ -2,7 +2,6 @@
 id: y602wxgy
 kind: event
 lang: en
-path: /en/events/2016/gpny16/finals-1-seth-manfield-white-black-control-vs-louis-samuel-deltour-4c-cryptolith
 title: 'Finals: (1) Seth Manfield (White-Black Control) vs. Louis-Samuel Deltour (4C
   Cryptolith Rite)'
 published: '2016-05-09'

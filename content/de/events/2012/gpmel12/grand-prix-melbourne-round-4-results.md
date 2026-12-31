@@ -2,7 +2,6 @@
 id: x77m1vb0
 kind: event
 lang: de
-path: /de/events/2012/gpmel12/grand-prix-melbourne-round-4-results
 title: Grand Prix Melbourne Round 4 Results
 published: '2012-03-30'
 column_slug: null

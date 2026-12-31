@@ -2,7 +2,6 @@
 id: 2dtsx06y
 kind: article
 lang: en
-path: /en/articles/arcana/2004/01-22-the-rosewaters-design-a-new-split-card
 title: The Rosewaters design a new split card
 published: '2004-01-22'
 column_slug: arcana

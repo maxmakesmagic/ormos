@@ -2,7 +2,6 @@
 id: n63x41mq
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/11-20-onslaughttm-block-ols-sealed-deck-tournament-xi
 title: Onslaught™ Block (OLS) Sealed Deck Tournament XI
 published: '2007-11-20'
 column_slug: magiconline

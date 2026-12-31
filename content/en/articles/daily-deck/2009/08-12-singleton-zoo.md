@@ -2,7 +2,6 @@
 id: by9a6xgf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-12-singleton-zoo
 title: Singleton Zoo
 published: '2009-08-12'
 column_slug: daily-deck

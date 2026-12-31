@@ -2,7 +2,6 @@
 id: xwhwmh23
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-william-baby-huey-jensen-vs-chris-benafel
 title: 'Round 8: William "Baby Huey" Jensen vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

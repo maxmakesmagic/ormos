@@ -2,7 +2,6 @@
 id: a0d3986g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-day-2-player-list
 title: Day 2 Player List
 published: '2007-03-03'
 column_slug: event-coverage

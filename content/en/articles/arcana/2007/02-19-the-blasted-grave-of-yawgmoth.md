@@ -2,7 +2,6 @@
 id: 31msg1gw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-19-the-blasted-grave-of-yawgmoth
 title: The Blasted Grave of Yawgmoth
 published: '2007-02-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8qwn5e76
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-12-pairings
 title: 'Grand Prix–Yokohama: Round 12 Pairings'
 published: '2010-03-21'
 column_slug: event-coverage

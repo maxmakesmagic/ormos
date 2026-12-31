@@ -2,7 +2,6 @@
 id: k5ntheya
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2018-02-28'
 column_slug: null

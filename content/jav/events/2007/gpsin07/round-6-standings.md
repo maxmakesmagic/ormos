@@ -2,7 +2,6 @@
 id: 439jxjqb
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

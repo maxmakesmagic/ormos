@@ -2,7 +2,6 @@
 id: e40jvw5s
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/12-14-excellent-and-anthonys-part-two-puzzle-jay
 title: Excellent And Anthony’s (Part Two) Puzzle Jay
 published: '2004-12-14'
 column_slug: intotheaether

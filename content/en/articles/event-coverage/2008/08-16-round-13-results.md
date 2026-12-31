@@ -2,7 +2,6 @@
 id: 2bk7gscp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-13-results
 title: Round 13 Results
 published: '2008-08-16'
 column_slug: event-coverage

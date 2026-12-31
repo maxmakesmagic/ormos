@@ -2,7 +2,6 @@
 id: afe3zxgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-build-a-better-mousetrap-deck-lists
 title: Build a Better Mousetrap Deck Lists
 published: '2003-06-07'
 column_slug: event-coverage

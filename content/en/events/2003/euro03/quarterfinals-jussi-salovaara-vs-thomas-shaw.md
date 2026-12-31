@@ -2,7 +2,6 @@
 id: 21ktffck
 kind: event
 lang: en
-path: /en/events/2003/euro03/quarterfinals-jussi-salovaara-vs-thomas-shaw
 title: 'Quarterfinals: Jussi Salovaara vs. Thomas Shaw'
 published: null
 column_slug: null

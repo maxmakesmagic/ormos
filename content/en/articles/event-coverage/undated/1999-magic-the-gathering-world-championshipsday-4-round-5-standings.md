@@ -2,7 +2,6 @@
 id: f1dw6156
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-4-round-5-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 4 Round 5 Standings'
 published: null
 column_slug: event-coverage

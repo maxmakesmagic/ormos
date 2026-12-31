@@ -2,7 +2,6 @@
 id: mhbv7n5g
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-3-green-standings
 title: 'Grand Prix–Brussels: Round 3 Green Standings'
 published: '2010-03-27'
 column_slug: null

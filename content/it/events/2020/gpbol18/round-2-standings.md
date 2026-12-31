@@ -2,7 +2,6 @@
 id: f4gtmdrn
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-2-standings
 title: Round 2 Standings
 published: '2018-04-24'
 column_slug: null

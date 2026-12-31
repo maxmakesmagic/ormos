@@ -2,7 +2,6 @@
 id: xac14x82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-dirk-baberowski-vs-gabriel-nassif
 title: 'Finals: Dirk Baberowski vs. Gabriel Nassif'
 published: '2000-01-01'
 column_slug: event-coverage

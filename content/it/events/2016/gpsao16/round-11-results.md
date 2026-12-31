@@ -2,7 +2,6 @@
 id: fn8dcqt2
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-07-03'
 column_slug: null

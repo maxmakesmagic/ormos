@@ -2,7 +2,6 @@
 id: gw8mfjnh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-10-stairway-to-compleation-2
 title: Stairway to Compleation
 published: '2011-05-10'
 column_slug: seriousfun

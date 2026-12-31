@@ -2,7 +2,6 @@
 id: r9thf9h3
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/07-07-life-after-caw-blade-but-before-m12
 title: Life After Caw-Blade (But Before M12)
 published: '2011-07-07'
 column_slug: top-decks

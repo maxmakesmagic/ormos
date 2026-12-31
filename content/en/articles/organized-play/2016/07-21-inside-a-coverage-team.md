@@ -2,7 +2,6 @@
 id: 7p071n5j
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/07-21-inside-a-coverage-team
 title: Inside a Coverage Team
 published: '2016-07-21'
 column_slug: organized-play

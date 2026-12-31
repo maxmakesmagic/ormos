@@ -2,7 +2,6 @@
 id: ry2crznt
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/live-coverage-of-the-2005-italy-national-championship-2
 title: Live Coverage of the 2005 Italy National Championship
 published: null
 column_slug: event-coverage

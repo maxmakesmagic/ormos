@@ -2,7 +2,6 @@
 id: fcva4s38
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-24-battle-for-zendikar-event-deck-and-intro-packs
 title: Battle for Zendikar Event Deck and Intro Packs
 published: '2015-09-24'
 column_slug: feature

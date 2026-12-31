@@ -2,7 +2,6 @@
 id: r0mbseza
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-miracle-grow
 title: Miracle Grow
 published: '2008-09-01'
 column_slug: feature

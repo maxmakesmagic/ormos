@@ -2,7 +2,6 @@
 id: f9hswr15
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/01-19-pairings-results-standings-rounds-6-10
 title: Pairings, Results & Standings (Rounds 6-10)
 published: '2014-01-19'
 column_slug: event-coverage

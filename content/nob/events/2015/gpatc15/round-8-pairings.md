@@ -2,7 +2,6 @@
 id: y9p5dsnp
 kind: event
 lang: nob
-path: /nob/events/2015/gpatc15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-05-09'
 column_slug: null

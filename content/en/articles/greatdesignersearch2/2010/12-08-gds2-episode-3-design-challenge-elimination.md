@@ -2,7 +2,6 @@
 id: 3h2bjd27
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-08-gds2-episode-3-design-challenge-elimination
 title: 'GDS2, Episode 3: Design Challenge Elimination'
 published: '2010-12-08'
 column_slug: greatdesignersearch2

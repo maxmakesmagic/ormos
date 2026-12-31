@@ -2,7 +2,6 @@
 id: cmjsrmn5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-09-picture-this-dragons-on-the-pro-tour
 title: 'Picture This: Dragons on the Pro Tour'
 published: '2015-04-09'
 column_slug: arcana

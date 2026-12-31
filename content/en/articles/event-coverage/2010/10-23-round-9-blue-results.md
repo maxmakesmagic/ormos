@@ -2,7 +2,6 @@
 id: 2pp16x62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-9-blue-results
 title: Round 9 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

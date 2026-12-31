@@ -2,7 +2,6 @@
 id: mscjkhrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-401-games-toronto-ontario
 title: 'Magic 2011 Game Day: 401 Games, Toronto, Ontario'
 published: '2010-08-17'
 column_slug: event-coverage

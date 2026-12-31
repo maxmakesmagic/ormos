@@ -2,7 +2,6 @@
 id: w9sra3p4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-15-scourge-preview-eternal-dragon
 title: 'Scourge Preview: Eternal Dragon'
 published: '2003-05-15'
 column_slug: event-coverage

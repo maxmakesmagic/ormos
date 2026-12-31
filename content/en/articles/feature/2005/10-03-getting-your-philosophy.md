@@ -2,7 +2,6 @@
 id: zxhen7a3
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-03-getting-your-philosophy
 title: Getting Your Philosophy
 published: '2005-10-03'
 column_slug: feature

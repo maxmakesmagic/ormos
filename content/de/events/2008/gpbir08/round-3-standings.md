@@ -2,7 +2,6 @@
 id: 4fk1m4n2
 kind: event
 lang: de
-path: /de/events/2008/gpbir08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ttbhkenh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-09-i-didnt-know-they-piled-it-that-high
 title: I Didn't Know They Piled It That High!
 published: '2010-11-09'
 column_slug: seriousfun

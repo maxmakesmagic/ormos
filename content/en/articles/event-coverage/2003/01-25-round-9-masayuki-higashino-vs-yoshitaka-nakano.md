@@ -2,7 +2,6 @@
 id: we207pcd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-9-masayuki-higashino-vs-yoshitaka-nakano
 title: 'Round 9: Masayuki Higashino vs. Yoshitaka Nakano'
 published: '2003-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mt2ts7wd
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/grand-prix-top-8-lists-2
 title: Grand Prix Top 8 Lists
 published: null
 column_slug: event-coverage

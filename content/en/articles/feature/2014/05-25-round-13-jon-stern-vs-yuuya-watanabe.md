@@ -2,7 +2,6 @@
 id: nx91e01j
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-13-jon-stern-vs-yuuya-watanabe
 title: 'ROUND 13: JON STERN VS. YUUYA WATANABE'
 published: '2014-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vwn29f67
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-09-15/pauper-league
 title: Pauper League
 published: '2021-09-15'
 column_slug: null

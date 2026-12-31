@@ -2,7 +2,6 @@
 id: m3besmk8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-semifinals-veerapat-sirilertvorakul-vs-ding-yuen-akuma-leong
 title: 'Semifinals: Veerapat Sirilertvorakul vs. Ding Yuen Akuma Leong'
 published: '2002-03-31'
 column_slug: event-coverage

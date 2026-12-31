@@ -2,7 +2,6 @@
 id: smwdz4ex
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-10-round-1-pods
 title: Round 1 Pods
 published: '2007-02-10'
 column_slug: event-coverage

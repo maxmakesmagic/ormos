@@ -2,7 +2,6 @@
 id: dc5v35zw
 kind: event
 lang: en
-path: /en/events/2020/pioneer-preliminary-2019-12-24/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2019-12-24'
 column_slug: null

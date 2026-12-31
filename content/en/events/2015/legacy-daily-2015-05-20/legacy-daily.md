@@ -2,7 +2,6 @@
 id: 43djg40v
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-05-20/legacy-daily
 title: Legacy Daily
 published: '2015-05-20'
 column_slug: null

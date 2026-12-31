@@ -2,7 +2,6 @@
 id: c0wk85v8
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/grand-prix-cleveland-finals-bill-tsang-vs-jacob-mondello
 title: Grand Prix Cleveland - Finals - Bill Tsang vs. Jacob Mondello
 published: '2015-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n0grr5yz
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/08-18-seven-on-the-seven
 title: Seven on the Seven
 published: '2010-08-18'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: r5txvqpz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-05-dougherty-kastle-pictures
 title: Dougherty/Kastle Pictures
 published: '2003-09-05'
 column_slug: event-coverage

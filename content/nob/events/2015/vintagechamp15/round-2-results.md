@@ -2,7 +2,6 @@
 id: b3mxevsj
 kind: event
 lang: nob
-path: /nob/events/2015/vintagechamp15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-08-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dbx2a3td
 kind: event
 lang: en
-path: /en/events/2022/sealed-akh-block-ptq-2017-06-26/sealed-akh-block-ptq
 title: Sealed AKH Block PTQ
 published: '2017-06-26'
 column_slug: null

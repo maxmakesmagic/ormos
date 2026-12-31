@@ -2,7 +2,6 @@
 id: ac2x5s75
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-22-the-april-22-2016-update
 title: The April 22, 2016 Update
 published: '2016-04-22'
 column_slug: daily-magic-update

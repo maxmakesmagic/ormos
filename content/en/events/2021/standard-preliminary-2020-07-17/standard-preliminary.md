@@ -2,7 +2,6 @@
 id: 0ceg37rz
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-07-17/standard-preliminary
 title: Standard Preliminary
 published: '2020-07-17'
 column_slug: null

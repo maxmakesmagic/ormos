@@ -2,7 +2,6 @@
 id: 30cppnch
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/07-09-the-final-five-black
 title: 'The Final Five: Black!'
 published: '2008-07-09'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 8stattmt
 kind: event
 lang: en
-path: /en/events/2003/ptven03/tiny-monsters-infest-venice
 title: Tiny Monsters Infest Venice
 published: null
 column_slug: null

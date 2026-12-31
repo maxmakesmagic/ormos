@@ -2,7 +2,6 @@
 id: j8gq8rqs
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/11-02-card-of-the-day-november-2009
 title: Card of the Day - November, 2009
 published: '2009-11-02'
 column_slug: cardoftheday

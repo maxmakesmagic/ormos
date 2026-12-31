@@ -2,7 +2,6 @@
 id: aqn87bcd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-04-the-art-of-worlds
 title: The Art of Worlds
 published: '2014-12-04'
 column_slug: arcana

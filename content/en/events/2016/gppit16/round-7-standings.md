@@ -2,7 +2,6 @@
 id: 8zdxqvj9
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-06-25'
 column_slug: null

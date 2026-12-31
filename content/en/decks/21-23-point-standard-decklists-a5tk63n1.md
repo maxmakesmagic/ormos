@@ -2,7 +2,6 @@
 id: a5tk63n1
 kind: deck
 lang: en
-path: /en/decks/21-23-point-standard-decklists-a5tk63n1
 title: 21-23 Point Standard Decklists
 published: 2016-04-24
 event_code: null

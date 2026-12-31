@@ -2,7 +2,6 @@
 id: vs897fc4
 kind: event
 lang: en
-path: /en/events/2010/tweetmtg2010/tweetmtg-chaos-magic-for-the-wired-player
 title: 'TweetMTG: Chaos Magic for the Wired Player'
 published: null
 column_slug: null

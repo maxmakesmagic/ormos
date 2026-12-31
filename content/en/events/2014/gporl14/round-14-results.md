@@ -2,7 +2,6 @@
 id: r1exg5d5
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-05'
 column_slug: null

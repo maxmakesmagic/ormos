@@ -2,7 +2,6 @@
 id: b6445ex9
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-10-zendikar-plains
 title: Zendikar Plains
 published: '2009-08-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ej3td5pq
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/02-19-how-to-attack-for-4-194-302-damage
 title: How to Attack for 4,194,302 Damage
 published: '2013-02-19'
 column_slug: reconstructed

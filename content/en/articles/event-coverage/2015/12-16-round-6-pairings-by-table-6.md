@@ -2,7 +2,6 @@
 id: w3xsv4az
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-pairings-by-table-6
 title: Round 6 Pairings by Table
 published: '2015-12-16'
 column_slug: event-coverage

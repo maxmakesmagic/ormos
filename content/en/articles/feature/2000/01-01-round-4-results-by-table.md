@@ -2,7 +2,6 @@
 id: 1w4h1hye
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-results-by-table
 title: Round 4 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

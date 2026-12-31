@@ -2,7 +2,6 @@
 id: knhhndan
 kind: deck
 lang: en
-path: /en/decks/tournaments-results-decklists-knhhndan
 title: Finals Decklists of Grand Prix Lyon 2017
 published: 2017-11-26
 event_code: null

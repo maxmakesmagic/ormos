@@ -2,7 +2,6 @@
 id: 3v0z4nr5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/10-11-live-coverage-of-the-2004-grand-prix-vienna
 title: Live Coverage of the 2004 Grand Prix Vienna
 published: '2004-10-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1cybd4m9
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

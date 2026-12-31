@@ -2,7 +2,6 @@
 id: 937njr65
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/09-23-eldraine-check-part-1
 title: Eldraine Check, Part 1
 published: '2019-09-23'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 70x30rc5
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-08-25'
 column_slug: null

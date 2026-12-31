@@ -2,7 +2,6 @@
 id: 9ka834m5
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-9-pairings-green
 title: Grand Prix Leipzig 05 - Round 9 Pairings (Green)
 published: null
 column_slug: null

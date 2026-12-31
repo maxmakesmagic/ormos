@@ -2,7 +2,6 @@
 id: gx6jwktj
 kind: deck
 lang: en
-path: /en/decks/mol274455-gx6jwktj
 title: Magic Online Premier Event Top 8 Decklists (mol274455)
 published: null
 event_code: null

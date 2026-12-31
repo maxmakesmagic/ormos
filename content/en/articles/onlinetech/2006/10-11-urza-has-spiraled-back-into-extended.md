@@ -2,7 +2,6 @@
 id: 9jq8s2g2
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/10-11-urza-has-spiraled-back-into-extended
 title: Urza Has Spiraled Back into Extended
 published: '2006-10-11'
 column_slug: onlinetech

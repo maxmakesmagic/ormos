@@ -2,7 +2,6 @@
 id: wvhq3qc1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-29-round-1-results
 title: Round 1 Results
 published: '2005-11-29'
 column_slug: event-coverage

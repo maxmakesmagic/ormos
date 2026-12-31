@@ -2,7 +2,6 @@
 id: qe6ah1x4
 kind: event
 lang: en
-path: /en/events/2002/gptam02/sealed-deck-mike-turian
 title: 'Sealed Deck: Mike Turian'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9yy6v3k4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-1-results-blue-bracket
 title: 'Grand Prix Prague 2009: Round 1 Results, Blue Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

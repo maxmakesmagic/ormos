@@ -2,7 +2,6 @@
 id: 5wdc4n3e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-01-hallelujah
 title: Hallelujah
 published: '2013-01-01'
 column_slug: daily-deck

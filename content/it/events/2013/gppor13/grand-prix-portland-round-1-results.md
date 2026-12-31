@@ -2,7 +2,6 @@
 id: zpgxzvms
 kind: event
 lang: it
-path: /it/events/2013/gppor13/grand-prix-portland-round-1-results
 title: Grand Prix Portland Round 1 Results
 published: '2013-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: znj9f6ck
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-01-branded-play
 title: Branded Play
 published: '2015-09-01'
 column_slug: feature

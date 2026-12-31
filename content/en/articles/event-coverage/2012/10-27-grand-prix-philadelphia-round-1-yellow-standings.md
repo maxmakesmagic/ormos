@@ -2,7 +2,6 @@
 id: b6jjcpdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-yellow-standings
 title: Grand Prix Philadelphia Round 1 Yellow Standings
 published: '2012-10-27'
 column_slug: event-coverage

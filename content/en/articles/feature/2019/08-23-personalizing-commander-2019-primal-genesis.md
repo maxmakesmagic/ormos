@@ -2,7 +2,6 @@
 id: efwkhxz9
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-23-personalizing-commander-2019-primal-genesis
 title: 'Personalizing Commander 2019: Primal Genesis'
 published: '2019-08-23'
 column_slug: feature

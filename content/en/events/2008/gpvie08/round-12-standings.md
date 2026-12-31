@@ -2,7 +2,6 @@
 id: b9xra78m
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

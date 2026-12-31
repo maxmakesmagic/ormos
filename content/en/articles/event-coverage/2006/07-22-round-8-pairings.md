@@ -2,7 +2,6 @@
 id: rzn71wec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-22-round-8-pairings
 title: Round 8 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

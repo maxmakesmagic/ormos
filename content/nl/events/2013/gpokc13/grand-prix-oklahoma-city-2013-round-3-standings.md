@@ -2,7 +2,6 @@
 id: q7jhae1c
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-3-standings
 title: Grand Prix Oklahoma City 2013 Round 3 Standings
 published: '2013-10-05'
 column_slug: null

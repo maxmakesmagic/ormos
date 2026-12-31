@@ -2,7 +2,6 @@
 id: 9ff3533y
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/06-10-decks-of-the-week-6-10-2010
 title: 'Decks of the Week: 6/10/2010'
 published: '2010-06-10'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: q14wfvsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-15-pairings
 title: Round 15 Pairings
 published: '2018-08-30'
 column_slug: event-coverage

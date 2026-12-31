@@ -2,7 +2,6 @@
 id: 5y05mv32
 kind: event
 lang: en
-path: /en/events/2017/2017natus/final-standings
 title: Final Standings
 published: '2017-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 28jycb95
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-7-pairings
 title: Magic Online Championship Round 7 Pairings
 published: '2013-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8w6gbx9c
 kind: event
 lang: en
-path: /en/events/2003/ptno03/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

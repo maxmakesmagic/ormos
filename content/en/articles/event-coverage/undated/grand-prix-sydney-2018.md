@@ -2,7 +2,6 @@
 id: sfahs130
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2018
 title: Grand Prix Sydney 2018
 published: null
 column_slug: event-coverage

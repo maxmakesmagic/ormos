@@ -2,7 +2,6 @@
 id: ztm0hbgz
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/06-02-magic-online-announcements-june-2-2020
 title: Magic Online Announcements, June 2, 2020
 published: '2020-06-02'
 column_slug: magiconline

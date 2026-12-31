@@ -2,7 +2,6 @@
 id: qbv0zzde
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-11-rob-nadebaum-vs-wei-san-ng
 title: 'Round 11: Rob Nadebaum vs. Wei San Ng'
 published: null
 column_slug: null

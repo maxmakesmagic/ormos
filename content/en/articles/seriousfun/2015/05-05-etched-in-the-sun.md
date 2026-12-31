@@ -2,7 +2,6 @@
 id: wfcpwndz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/05-05-etched-in-the-sun
 title: Etched in the Sun
 published: '2015-05-05'
 column_slug: seriousfun

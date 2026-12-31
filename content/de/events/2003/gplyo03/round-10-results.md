@@ -2,7 +2,6 @@
 id: p26wqkdp
 kind: event
 lang: de
-path: /de/events/2003/gplyo03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

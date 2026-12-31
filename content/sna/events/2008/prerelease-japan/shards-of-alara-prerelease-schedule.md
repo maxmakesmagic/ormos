@@ -2,7 +2,6 @@
 id: 3900rxjw
 kind: event
 lang: sna
-path: /sna/events/2008/prerelease-japan/shards-of-alara-prerelease-schedule
 title: Shards of Alara Prerelease Schedule
 published: null
 column_slug: null

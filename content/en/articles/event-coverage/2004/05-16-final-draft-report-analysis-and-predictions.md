@@ -2,7 +2,6 @@
 id: rdveqws7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-final-draft-report-analysis-and-predictions
 title: 'Final Draft Report: Analysis and Predictions'
 published: '2004-05-16'
 column_slug: event-coverage

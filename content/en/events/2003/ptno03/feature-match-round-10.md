@@ -2,7 +2,6 @@
 id: w4b10ys8
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-10
 title: 'Feature Match - Round 10:'
 published: null
 column_slug: null

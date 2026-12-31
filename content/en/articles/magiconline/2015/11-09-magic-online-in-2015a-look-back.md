@@ -2,7 +2,6 @@
 id: 5mgbcgrp
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-09-magic-online-in-2015a-look-back
 title: Magic Online in 2015—A Look Back
 published: '2015-11-09'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: dyhpzc68
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-03-dungrove-green
 title: Dungrove Green
 published: '2012-07-03'
 column_slug: daily-deck

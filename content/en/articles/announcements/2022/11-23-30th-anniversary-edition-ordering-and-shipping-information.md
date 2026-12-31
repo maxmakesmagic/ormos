@@ -2,7 +2,6 @@
 id: mc3yqdv7
 kind: article
 lang: en
-path: /en/articles/announcements/2022/11-23-30th-anniversary-edition-ordering-and-shipping-information
 title: 30th Anniversary Edition Ordering and Shipping Information
 published: '2022-11-23'
 column_slug: announcements

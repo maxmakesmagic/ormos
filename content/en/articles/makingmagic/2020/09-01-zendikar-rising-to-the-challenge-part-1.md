@@ -2,7 +2,6 @@
 id: zbhgh1px
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/09-01-zendikar-rising-to-the-challenge-part-1
 title: Zendikar Rising to the Challenge, Part 1
 published: '2020-09-01'
 column_slug: makingmagic

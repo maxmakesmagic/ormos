@@ -2,7 +2,6 @@
 id: h5savrn9
 kind: event
 lang: en
-path: /en/events/2009/gptam09/grand-prix-tampa-2009-round-11-pairings
 title: 'Grand Prix Tampa 2009: Round 11 Pairings'
 published: '2009-10-25'
 column_slug: null

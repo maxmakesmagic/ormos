@@ -2,7 +2,6 @@
 id: bm2vw25s
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/04-08-streets-of-new-capenna-commander-card-image-gallery
 title: Streets of New Capenna Commander Card Image Gallery
 published: '2022-04-08'
 column_slug: card-image-gallery

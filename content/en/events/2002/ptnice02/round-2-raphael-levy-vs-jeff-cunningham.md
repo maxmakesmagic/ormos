@@ -2,7 +2,6 @@
 id: n71pnp6w
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-2-raphael-levy-vs-jeff-cunningham
 title: 'Round 2: Raphael Levy vs Jeff Cunningham'
 published: null
 column_slug: null

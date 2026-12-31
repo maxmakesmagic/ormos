@@ -2,7 +2,6 @@
 id: 71pk5x55
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-29-hatsune-miku-comes-to-secret-lair
 title: Hatsune Miku Comes to Secret Lair
 published: '2024-04-29'
 column_slug: announcements

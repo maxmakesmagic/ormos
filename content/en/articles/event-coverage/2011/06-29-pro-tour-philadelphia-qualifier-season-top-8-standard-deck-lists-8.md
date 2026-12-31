@@ -2,7 +2,6 @@
 id: s7egfhj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-29-pro-tour-philadelphia-qualifier-season-top-8-standard-deck-lists-8
 title: 'Pro Tour Philadelphia Qualifier Season: Top 8 Standard Deck Lists'
 published: '2011-06-29'
 column_slug: event-coverage

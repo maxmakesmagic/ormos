@@ -2,7 +2,6 @@
 id: 7kxc6fg1
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-23-sketches-skywing-aven
 title: 'Sketches: Skywing Aven'
 published: '2002-04-23'
 column_slug: arcana

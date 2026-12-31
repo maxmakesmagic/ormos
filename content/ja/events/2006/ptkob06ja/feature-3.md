@@ -2,7 +2,6 @@
 id: vy20xz7v
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/feature-3
 title: 'Feature: 「時のらせん」ドラフトの基礎'
 published: null
 column_slug: null

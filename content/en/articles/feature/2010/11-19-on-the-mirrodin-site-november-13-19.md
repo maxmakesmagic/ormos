@@ -2,7 +2,6 @@
 id: 97mk22t5
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-19-on-the-mirrodin-site-november-13-19
 title: 'On the Mirrodin Site: November 13-19'
 published: '2010-11-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g490deew
 kind: event
 lang: fr
-path: /fr/events/2017/competitive-modern-constructed-league-2017-07-21/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-07-21'
 column_slug: null

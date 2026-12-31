@@ -2,7 +2,6 @@
 id: 4yz3aq5s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-3-eric-froehlich
 title: 'Draft 3: Eric Froehlich'
 published: '2002-05-04'
 column_slug: event-coverage

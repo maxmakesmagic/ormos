@@ -2,7 +2,6 @@
 id: bajw9t8g
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/03-16-coverage-updates-and-february-rptq-decks
 title: Coverage Updates and February RPTQ Decks
 published: '2017-03-16'
 column_slug: organized-play

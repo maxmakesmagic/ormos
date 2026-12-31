@@ -2,7 +2,6 @@
 id: b3d73c2d
 kind: story
 lang: en
-path: /story/planeswalkers/niko-aris
 title: Niko Aris
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: ybqrk7r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-live-coverage-of-2003-grand-prix-london
 title: Live Coverage of 2003 Grand Prix London
 published: '2003-08-23'
 column_slug: event-coverage

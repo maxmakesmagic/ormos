@@ -2,7 +2,6 @@
 id: 3xf8e0pr
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/2012-2013-pro-players-club-standings
 title: 2012-2013 Pro Players Club Standings
 published: null
 column_slug: event-coverage

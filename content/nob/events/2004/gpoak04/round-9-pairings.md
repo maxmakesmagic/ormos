@@ -2,7 +2,6 @@
 id: 7573506z
 kind: event
 lang: nob
-path: /nob/events/2004/gpoak04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

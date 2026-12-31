@@ -2,7 +2,6 @@
 id: d84kfxrt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-15-dark-depths
 title: Dark Depths
 published: '2010-04-15'
 column_slug: daily-deck

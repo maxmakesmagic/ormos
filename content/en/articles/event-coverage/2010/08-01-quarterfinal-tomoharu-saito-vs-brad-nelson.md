@@ -2,7 +2,6 @@
 id: 34at7mm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-quarterfinal-tomoharu-saito-vs-brad-nelson
 title: Quarterfinal - Tomoharu Saito vs. Brad Nelson
 published: '2010-08-01'
 column_slug: event-coverage

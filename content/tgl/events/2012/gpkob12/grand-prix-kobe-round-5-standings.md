@@ -2,7 +2,6 @@
 id: 58tysdte
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-5-standings
 title: Grand Prix Kobe Round 5 Standings
 published: '2012-02-18'
 column_slug: null

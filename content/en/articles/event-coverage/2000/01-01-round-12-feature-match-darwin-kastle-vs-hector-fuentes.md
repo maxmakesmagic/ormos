@@ -2,7 +2,6 @@
 id: 36a4955x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-darwin-kastle-vs-hector-fuentes
 title: 'Round 12 Feature Match: Darwin Kastle vs. Hector Fuentes'
 published: '2000-01-01'
 column_slug: event-coverage

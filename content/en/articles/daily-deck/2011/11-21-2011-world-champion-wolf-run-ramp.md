@@ -2,7 +2,6 @@
 id: vjx8y3ps
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-21-2011-world-champion-wolf-run-ramp
 title: '2011 World Champion: Wolf Run Ramp'
 published: '2011-11-21'
 column_slug: daily-deck

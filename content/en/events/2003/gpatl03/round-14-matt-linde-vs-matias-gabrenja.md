@@ -2,7 +2,6 @@
 id: bkdxtccs
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-14-matt-linde-vs-matias-gabrenja
 title: 'Round 14: Matt Linde vs. Matias Gabrenja'
 published: null
 column_slug: null

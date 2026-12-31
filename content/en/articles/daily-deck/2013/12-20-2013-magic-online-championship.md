@@ -2,7 +2,6 @@
 id: ff4e7scp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-20-2013-magic-online-championship
 title: 2013 Magic Online Championship
 published: '2013-12-20'
 column_slug: daily-deck

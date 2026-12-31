@@ -2,7 +2,6 @@
 id: z17av2fp
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/06-14-a-good-man-goes-to-war
 title: A Good Man Goes to War
 published: '2012-06-14'
 column_slug: top-decks

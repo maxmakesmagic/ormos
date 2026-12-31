@@ -2,7 +2,6 @@
 id: enerjaxm
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-06-12'
 column_slug: null

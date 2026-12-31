@@ -2,7 +2,6 @@
 id: 785j6cmx
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-14-rend-renderings
 title: '"Rend" Renderings'
 published: '2004-10-14'
 column_slug: arcana

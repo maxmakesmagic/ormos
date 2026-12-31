@@ -2,7 +2,6 @@
 id: eb9kngsy
 kind: event
 lang: en
-path: /en/events/2015/gplil15/from-kyoto-to-lille
 title: From Kyoto to Lille
 published: '2015-07-05'
 column_slug: null

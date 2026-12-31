@@ -2,7 +2,6 @@
 id: 566z5c4s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/07-30-celebrity
 title: Celebrity
 published: '2012-07-30'
 column_slug: makingmagic

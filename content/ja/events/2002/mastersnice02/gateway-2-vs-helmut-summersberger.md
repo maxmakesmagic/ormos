@@ -2,7 +2,6 @@
 id: n6ednbq7
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/gateway-2-vs-helmut-summersberger
 title: 'Gateway ラウンド 2: 森勝洋 vs. Helmut Summersberger'
 published: null
 column_slug: null

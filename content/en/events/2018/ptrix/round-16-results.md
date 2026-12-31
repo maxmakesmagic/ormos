@@ -2,7 +2,6 @@
 id: x3b5q1nz
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-16-results
 title: Round 16 Results
 published: '2018-02-03'
 column_slug: null

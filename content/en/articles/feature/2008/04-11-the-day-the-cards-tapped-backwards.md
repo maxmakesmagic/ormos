@@ -2,7 +2,6 @@
 id: 7mepcc24
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-11-the-day-the-cards-tapped-backwards
 title: The Day the Cards Tapped Backwards
 published: '2008-04-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aa8wh2az
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-8-standings-sultai
 title: ROUND 8 STANDINGS - SULTAI
 published: '2014-11-16'
 column_slug: null

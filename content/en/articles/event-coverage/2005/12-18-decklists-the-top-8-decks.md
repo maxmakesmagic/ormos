@@ -2,7 +2,6 @@
 id: 5sme8jhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2005-12-18'
 column_slug: event-coverage

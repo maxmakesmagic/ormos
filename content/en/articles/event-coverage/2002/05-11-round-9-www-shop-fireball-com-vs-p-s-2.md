@@ -2,7 +2,6 @@
 id: 6xv195p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-9-www-shop-fireball-com-vs-p-s-2
 title: 'Round 9: www.shop-fireball.com vs. P.S.2'
 published: '2002-05-11'
 column_slug: event-coverage

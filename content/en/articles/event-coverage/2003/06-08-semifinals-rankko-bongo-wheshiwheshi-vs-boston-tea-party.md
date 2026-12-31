@@ -2,7 +2,6 @@
 id: 8sz1x9ps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-semifinals-rankko-bongo-wheshiwheshi-vs-boston-tea-party
 title: 'Semifinals: Rankko Bongo Wheshiwheshi vs. Boston Tea Party'
 published: '2003-06-08'
 column_slug: event-coverage

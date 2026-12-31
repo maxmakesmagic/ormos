@@ -2,7 +2,6 @@
 id: 1955mvem
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-05-ravnica-block-rgd-sealed-deck-tournament-i
 title: Ravnica Block (RGD) Sealed Deck Tournament I
 published: '2008-11-05'
 column_slug: magiconline

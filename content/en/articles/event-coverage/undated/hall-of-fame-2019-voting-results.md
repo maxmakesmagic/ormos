@@ -2,7 +2,6 @@
 id: nx7767hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-2019-voting-results
 title: Hall of Fame 2019 Voting Results
 published: null
 column_slug: event-coverage

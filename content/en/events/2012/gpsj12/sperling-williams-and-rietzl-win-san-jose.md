@@ -2,7 +2,6 @@
 id: znsrc9yj
 kind: event
 lang: en
-path: /en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose
 title: Sperling, Williams, and Rietzl Win San Jose
 published: '2012-10-14'
 column_slug: null

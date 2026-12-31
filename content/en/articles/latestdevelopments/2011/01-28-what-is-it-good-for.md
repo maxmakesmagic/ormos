@@ -2,7 +2,6 @@
 id: pd2ttngw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/01-28-what-is-it-good-for
 title: What is it Good For?
 published: '2011-01-28'
 column_slug: latestdevelopments

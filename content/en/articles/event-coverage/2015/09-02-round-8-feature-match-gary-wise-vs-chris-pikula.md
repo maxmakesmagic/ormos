@@ -2,7 +2,6 @@
 id: 17ev3ggx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-feature-match-gary-wise-vs-chris-pikula
 title: 'Round 8 Feature Match: Gary Wise vs. Chris Pikula'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: spnbjanr
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-10-14'
 column_slug: null

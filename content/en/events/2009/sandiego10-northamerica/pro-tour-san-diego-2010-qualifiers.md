@@ -2,7 +2,6 @@
 id: pqa7cz16
 kind: event
 lang: en
-path: /en/events/2009/sandiego10-northamerica/pro-tour-san-diego-2010-qualifiers
 title: Pro Tour San Diego 2010 - Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 99nxv5zk
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-4-feature-match
 title: ROUND 4 FEATURE MATCH
 published: '2014-10-10'
 column_slug: null

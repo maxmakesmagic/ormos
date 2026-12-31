@@ -2,7 +2,6 @@
 id: ttgf00xc
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-3-results
 title: Pro Tour Nagoya Round 3 Results
 published: '2011-06-10'
 column_slug: null

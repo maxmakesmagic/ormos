@@ -2,7 +2,6 @@
 id: ww80ajvw
 kind: event
 lang: nob
-path: /nob/events/2013/gplou13/grand-prix-louisville-2013-round-12-pairings
 title: Grand Prix Louisville 2013 Round 12 Pairings
 published: '2013-10-20'
 column_slug: null

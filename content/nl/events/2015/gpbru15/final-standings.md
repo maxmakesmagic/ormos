@@ -2,7 +2,6 @@
 id: 7bpnmtpk
 kind: event
 lang: nl
-path: /nl/events/2015/gpbru15/final-standings
 title: Final Standings
 published: '2015-11-17'
 column_slug: null

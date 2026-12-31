@@ -2,7 +2,6 @@
 id: epqk5zxs
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-08-06'
 column_slug: null

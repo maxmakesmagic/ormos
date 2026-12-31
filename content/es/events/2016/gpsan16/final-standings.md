@@ -2,7 +2,6 @@
 id: 8c05phbq
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/final-standings
 title: FINAL STANDINGS
 published: '2016-10-30'
 column_slug: null

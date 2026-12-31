@@ -2,7 +2,6 @@
 id: 6a0sbqyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-white-bracket-round-2-pairings
 title: 2011 Grand Prix San Diego White Bracket Round 2 Pairings
 published: '2011-11-12'
 column_slug: event-coverage

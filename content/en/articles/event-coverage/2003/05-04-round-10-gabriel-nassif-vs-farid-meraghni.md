@@ -2,7 +2,6 @@
 id: fqmjbwnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-round-10-gabriel-nassif-vs-farid-meraghni
 title: 'Round 10: Gabriel Nassif vs. Farid Meraghni'
 published: '2003-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2nj4ym9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-quarterfinals-michael-krumb-vs-antonio-de-rosa
 title: 'Quarterfinals: Michael Krumb vs. Antonio De Rosa'
 published: '2003-10-19'
 column_slug: event-coverage

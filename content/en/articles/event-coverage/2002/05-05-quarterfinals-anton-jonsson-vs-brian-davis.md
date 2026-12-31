@@ -2,7 +2,6 @@
 id: f9tprp3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-quarterfinals-anton-jonsson-vs-brian-davis
 title: 'Quarterfinals: Anton Jonsson vs. Brian Davis'
 published: '2002-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rg629da9
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2020-05-24/modern-challenge
 title: Modern Challenge
 published: '2020-05-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xn4ad01r
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

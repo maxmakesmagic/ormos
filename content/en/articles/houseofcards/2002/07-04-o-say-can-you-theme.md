@@ -2,7 +2,6 @@
 id: dp8dy2af
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/07-04-o-say-can-you-theme
 title: O Say Can You Theme?
 published: '2002-07-04'
 column_slug: houseofcards

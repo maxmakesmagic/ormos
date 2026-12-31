@@ -2,7 +2,6 @@
 id: 5adx48df
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-4-brazil-vs-denmark
 title: 'Round 4: Brazil vs. Denmark'
 published: '2015-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0mtxk36j
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-04-decks-of-the-week-8-04-2011
 title: 'Decks of the Week: 8/04/2011'
 published: '2011-08-04'
 column_slug: feature

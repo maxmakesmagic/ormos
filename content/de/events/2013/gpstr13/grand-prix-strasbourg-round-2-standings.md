@@ -2,7 +2,6 @@
 id: 8n57jdad
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-2-standings
 title: Grand Prix Strasbourg Round 2 Standings
 published: '2013-04-13'
 column_slug: null

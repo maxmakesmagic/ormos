@@ -2,7 +2,6 @@
 id: 5dvbwdbx
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-final-standings
 title: Grand Prix Charleston Final Standings
 published: '2012-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qths56zx
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-2-pairings
 title: Grand Prix-Sendai Round 2 Pairings
 published: '2010-06-04'
 column_slug: null

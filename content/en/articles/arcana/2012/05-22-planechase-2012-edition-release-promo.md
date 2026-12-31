@@ -2,7 +2,6 @@
 id: d62bd2c6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-22-planechase-2012-edition-release-promo
 title: Planechase (2012 Edition) Release Promo
 published: '2012-05-22'
 column_slug: arcana

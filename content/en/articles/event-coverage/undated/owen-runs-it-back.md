@@ -2,7 +2,6 @@
 id: vbcs7rjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/owen-runs-it-back
 title: Owen Runs it Back!
 published: null
 column_slug: event-coverage

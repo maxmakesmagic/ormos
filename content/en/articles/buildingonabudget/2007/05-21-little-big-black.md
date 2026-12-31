@@ -2,7 +2,6 @@
 id: brysst59
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/05-21-little-big-black
 title: Little Big Black
 published: '2007-05-21'
 column_slug: buildingonabudget

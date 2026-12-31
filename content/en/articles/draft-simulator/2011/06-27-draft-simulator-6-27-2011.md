@@ -2,7 +2,6 @@
 id: gvejqq42
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2011/06-27-draft-simulator-6-27-2011
 title: 'Draft Simulator: 6/27/2011'
 published: '2011-06-27'
 column_slug: draft-simulator

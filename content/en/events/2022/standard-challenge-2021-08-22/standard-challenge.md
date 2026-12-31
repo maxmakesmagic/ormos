@@ -2,7 +2,6 @@
 id: bz72vz1y
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2021-08-22/standard-challenge
 title: Standard Challenge
 published: '2021-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qz6ckk08
 kind: event
 lang: en
-path: /en/events/2014/ptktk/abzan-the-rhinoceros-in-the-room
 title: ABZAN – THE RHINOCEROS IN THE ROOM
 published: '2014-10-11'
 column_slug: null

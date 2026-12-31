@@ -2,7 +2,6 @@
 id: 6cqvgxxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/japan-strikes-again-sort-of-2
 title: Japan Strikes Again! Sort of.
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rn3a7cv9
 kind: article
 lang: en
-path: /en/articles/feature/undated/standard-decks
 title: Standard Decks
 published: null
 column_slug: feature

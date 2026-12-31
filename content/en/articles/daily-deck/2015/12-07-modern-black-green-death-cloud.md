@@ -2,7 +2,6 @@
 id: grmnmz4c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/12-07-modern-black-green-death-cloud
 title: Modern Black-Green Death Cloud
 published: '2015-12-07'
 column_slug: daily-deck

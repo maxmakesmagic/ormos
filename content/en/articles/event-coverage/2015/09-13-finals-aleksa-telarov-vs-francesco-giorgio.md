@@ -2,7 +2,6 @@
 id: 5kbcg9n1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-finals-aleksa-telarov-vs-francesco-giorgio
 title: 'Finals: Aleksa Telarov vs. Francesco Giorgio'
 published: '2015-09-13'
 column_slug: event-coverage

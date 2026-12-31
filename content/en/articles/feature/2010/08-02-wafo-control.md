@@ -2,7 +2,6 @@
 id: ybznhj62
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-02-wafo-control
 title: Wafo Control
 published: '2010-08-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 21w519gq
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1je3yk32
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round11-pairings
 title: 'Grand Prix–Madrid: Round11 Pairings'
 published: '2010-02-28'
 column_slug: null

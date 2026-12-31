@@ -2,7 +2,6 @@
 id: e0at4rzk
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-31'
 column_slug: null

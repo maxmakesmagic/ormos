@@ -2,7 +2,6 @@
 id: b7j6dd0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-15-standings-2
 title: Round 15 Standings
 published: '2018-08-30'
 column_slug: event-coverage

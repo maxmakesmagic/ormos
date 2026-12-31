@@ -2,7 +2,6 @@
 id: 8pm0784t
 kind: event
 lang: en
-path: /en/events/2002/usnat02/quarterfinals-andrew-ranks-vs-blake-quelle
 title: 'Quarterfinals: Andrew Ranks vs. Blake Quelle'
 published: null
 column_slug: null

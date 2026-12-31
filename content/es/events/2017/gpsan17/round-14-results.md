@@ -2,7 +2,6 @@
 id: 591472yp
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-05-21'
 column_slug: null

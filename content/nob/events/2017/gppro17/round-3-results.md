@@ -2,7 +2,6 @@
 id: 9962t0bv
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-09-30'
 column_slug: null

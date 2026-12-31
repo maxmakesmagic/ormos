@@ -2,7 +2,6 @@
 id: mwbyvddv
 kind: deck
 lang: en
-path: /en/decks/mol138898-mwbyvddv
 title: Magic Online Premier Event Top 8 Decklists (mol138898)
 published: null
 event_code: null

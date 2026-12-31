@@ -2,7 +2,6 @@
 id: m2hr44pp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-hiroto-watanabe-vs-masaya-mori
 title: 'Finals: Hiroto Watanabe vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1ck71r3e
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-05-25'
 column_slug: feature

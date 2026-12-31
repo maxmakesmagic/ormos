@@ -2,7 +2,6 @@
 id: 39hb8sxv
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/pro-tour-oath-of-the-gatewatch-appetizer
 title: Pro Tour Oath of the Gatewatch Appetizer
 published: '2016-01-31'
 column_slug: null

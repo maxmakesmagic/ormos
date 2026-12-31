@@ -2,7 +2,6 @@
 id: vtksnmz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-semifinals-keep-digging
 title: 'Semifinals: Keep Digging'
 published: '2009-06-07'
 column_slug: event-coverage

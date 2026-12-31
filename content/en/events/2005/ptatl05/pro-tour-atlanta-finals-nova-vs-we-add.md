@@ -2,7 +2,6 @@
 id: 52kqjxmd
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-finals-nova-vs-we-add
 title: 'Pro Tour Atlanta Finals: Nova vs. We Add'
 published: null
 column_slug: null

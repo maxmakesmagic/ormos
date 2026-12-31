@@ -2,7 +2,6 @@
 id: sa3qhsmm
 kind: event
 lang: ja
-path: /ja/events/2004/seattle04/2004-pro-tourseattle-qualifiers
 title: 2004 Pro Tour–Seattle Qualifiers
 published: null
 column_slug: null

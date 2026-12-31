@@ -2,7 +2,6 @@
 id: eqgpmpmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-coverage-archive
 title: Event Coverage Archive
 published: null
 column_slug: event-coverage

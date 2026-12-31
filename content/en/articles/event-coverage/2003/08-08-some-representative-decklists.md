@@ -2,7 +2,6 @@
 id: db15t52x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-some-representative-decklists
 title: Some Representative Decklists
 published: '2003-08-08'
 column_slug: event-coverage

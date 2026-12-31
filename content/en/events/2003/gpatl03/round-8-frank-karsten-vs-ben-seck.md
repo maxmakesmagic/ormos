@@ -2,7 +2,6 @@
 id: vs4hwnjd
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-8-frank-karsten-vs-ben-seck
 title: 'Round 8: Frank Karsten vs. Ben Seck'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vnee1m6s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-10-modern-greater-gifts
 title: Modern Greater Gifts
 published: '2015-06-10'
 column_slug: daily-deck

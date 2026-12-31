@@ -2,7 +2,6 @@
 id: era83geg
 kind: event
 lang: de
-path: /de/events/2018/gpind18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a57tvmy6
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-6-jon-finkel-vs-franck-canu
 title: 'Round 6: Jon Finkel vs. Franck Canu'
 published: null
 column_slug: null

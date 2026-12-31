@@ -2,7 +2,6 @@
 id: xbq0hn5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-semifinals-ken-ho-vs-neil-reeves
 title: 'Semifinals: Ken Ho vs. Neil Reeves'
 published: '2003-01-18'
 column_slug: event-coverage

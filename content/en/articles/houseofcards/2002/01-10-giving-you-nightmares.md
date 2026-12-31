@@ -2,7 +2,6 @@
 id: ff3ba9j7
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/01-10-giving-you-nightmares
 title: Giving You Nightmares...
 published: '2002-01-10'
 column_slug: houseofcards

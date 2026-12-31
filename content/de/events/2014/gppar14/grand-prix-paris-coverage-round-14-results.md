@@ -2,7 +2,6 @@
 id: 2hz4h7tm
 kind: event
 lang: de
-path: /de/events/2014/gppar14/grand-prix-paris-coverage-round-14-results
 title: Grand Prix Paris Coverage Round 14 Results
 published: '2014-02-16'
 column_slug: null

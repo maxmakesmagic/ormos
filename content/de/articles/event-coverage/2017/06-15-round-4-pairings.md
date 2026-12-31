@@ -2,7 +2,6 @@
 id: 14y93v7e
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

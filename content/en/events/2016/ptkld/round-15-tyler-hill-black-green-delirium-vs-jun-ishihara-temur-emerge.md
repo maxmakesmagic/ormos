@@ -2,7 +2,6 @@
 id: awjgqje4
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-15-tyler-hill-black-green-delirium-vs-jun-ishihara-temur-emerge
 title: 'Round 15: Tyler Hill (Black-Green Delirium) vs. Jun Ishihara (Temur Emerge)'
 published: '2016-10-15'
 column_slug: null

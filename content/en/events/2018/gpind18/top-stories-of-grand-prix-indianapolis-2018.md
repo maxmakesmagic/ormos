@@ -2,7 +2,6 @@
 id: msg27pjd
 kind: event
 lang: en
-path: /en/events/2018/gpind18/top-stories-of-grand-prix-indianapolis-2018
 title: Top Stories of Grand Prix Indianapolis 2018
 published: '2018-01-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3h3vx8jv
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q7grb6zj
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-semifinals-les-baltringues-de-ludipia-vs-we-add
 title: 'Pro Tour Atlanta Semifinals: Les Baltringues de Ludipia vs. We Add'
 published: null
 column_slug: null

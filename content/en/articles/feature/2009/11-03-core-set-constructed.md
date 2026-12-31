@@ -2,7 +2,6 @@
 id: 9j6wtd7x
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-03-core-set-constructed
 title: Core Set Constructed
 published: '2009-11-03'
 column_slug: feature

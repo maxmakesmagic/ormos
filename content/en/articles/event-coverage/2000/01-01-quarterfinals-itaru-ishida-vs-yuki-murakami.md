@@ -2,7 +2,6 @@
 id: npdtnj0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-itaru-ishida-vs-yuki-murakami
 title: 'Quarterfinals: Itaru Ishida vs. Yuki Murakami'
 published: '2000-01-01'
 column_slug: event-coverage

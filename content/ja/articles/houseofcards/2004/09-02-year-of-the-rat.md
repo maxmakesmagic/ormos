@@ -2,7 +2,6 @@
 id: 80eeqhb2
 kind: article
 lang: ja
-path: /ja/articles/houseofcards/2004/09-02-year-of-the-rat
 title: ネズミの年
 published: '2004-09-02'
 column_slug: houseofcards

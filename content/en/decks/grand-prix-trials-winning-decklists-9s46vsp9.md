@@ -2,7 +2,6 @@
 id: 9s46vsp9
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trials-winning-decklists-9s46vsp9
 title: GRAND PRIX TRIALS WINNING DECKLISTS
 published: 2014-10-04
 event_code: null

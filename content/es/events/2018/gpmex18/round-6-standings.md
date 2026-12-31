@@ -2,7 +2,6 @@
 id: nrstc422
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-6-standings
 title: Round 6 Standings
 published: '2018-10-04'
 column_slug: null

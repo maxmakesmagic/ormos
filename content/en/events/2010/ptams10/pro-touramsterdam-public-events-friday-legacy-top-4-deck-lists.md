@@ -2,7 +2,6 @@
 id: gmtcd5d1
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-touramsterdam-public-events-friday-legacy-top-4-deck-lists
 title: 'Pro Tour–Amsterdam Public Events: Friday Legacy Top 4 Deck Lists'
 published: '2010-09-03'
 column_slug: null

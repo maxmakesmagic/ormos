@@ -2,7 +2,6 @@
 id: 0rvhz11f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-22-final-standings
 title: Final Standings
 published: '2007-07-22'
 column_slug: event-coverage

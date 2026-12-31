@@ -2,7 +2,6 @@
 id: 72vmc8bt
 kind: event
 lang: it
-path: /it/events/2010/gpmad10/grand-prixmadrid-round-11-results
 title: 'Grand Prix–Madrid: Round 11 Results'
 published: '2010-02-28'
 column_slug: null

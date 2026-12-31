@@ -2,7 +2,6 @@
 id: gb51jkza
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-1-results
 title: Grand Prix Pittsburgh Round 1 Results
 published: '2013-03-23'
 column_slug: null

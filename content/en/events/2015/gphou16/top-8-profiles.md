@@ -2,7 +2,6 @@
 id: 7jq2qkzk
 kind: event
 lang: en
-path: /en/events/2015/gphou16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-02-28'
 column_slug: null

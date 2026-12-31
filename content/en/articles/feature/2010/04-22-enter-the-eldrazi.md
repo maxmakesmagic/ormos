@@ -2,7 +2,6 @@
 id: 8e44b9dr
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-22-enter-the-eldrazi
 title: Enter the Eldrazi
 published: '2010-04-22'
 column_slug: feature

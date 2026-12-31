@@ -2,7 +2,6 @@
 id: hxqstvcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-2003-pro-tour-chicago-photo-coverage
 title: 2003 Pro Tour Chicago Photo Coverage
 published: '2003-01-18'
 column_slug: event-coverage

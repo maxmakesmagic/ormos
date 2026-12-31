@@ -2,7 +2,6 @@
 id: vcyfs6qd
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-19-results
 title: Round 19 Results
 published: null
 column_slug: null

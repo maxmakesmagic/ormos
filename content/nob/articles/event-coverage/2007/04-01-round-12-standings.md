@@ -2,7 +2,6 @@
 id: 349jjftv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/04-01-round-12-standings
 title: Round 12 Standings
 published: '2007-04-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1a625nat
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-6-pairings
 title: Pro Tour Return to Ravnica Round 6 Pairings
 published: '2012-10-19'
 column_slug: null

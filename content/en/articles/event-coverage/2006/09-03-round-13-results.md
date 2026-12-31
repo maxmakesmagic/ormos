@@ -2,7 +2,6 @@
 id: a3bv92bk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-13-results
 title: Round 13 Results
 published: '2006-09-03'
 column_slug: event-coverage

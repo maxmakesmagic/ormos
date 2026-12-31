@@ -2,7 +2,6 @@
 id: 6g7vm4m4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-feature-match-sigurd-eskeland-vs-mattias-jorstedt
 title: 'Round 10 Feature Match: Sigurd Eskeland vs. Mattias Jorstedt'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dgr20bxd
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/top-8-draft-graphical-overview
 title: TOP 8 DRAFT GRAPHICAL OVERVIEW
 published: '2015-01-11'
 column_slug: null

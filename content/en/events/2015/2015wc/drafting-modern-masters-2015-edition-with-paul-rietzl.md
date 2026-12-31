@@ -2,7 +2,6 @@
 id: s5zevhks
 kind: event
 lang: en
-path: /en/events/2015/2015wc/drafting-modern-masters-2015-edition-with-paul-rietzl
 title: Drafting Modern Masters 2015 Edition with Paul Rietzl
 published: '2015-08-27'
 column_slug: null

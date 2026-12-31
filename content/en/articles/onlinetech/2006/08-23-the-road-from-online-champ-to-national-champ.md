@@ -2,7 +2,6 @@
 id: j0xtrrze
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/08-23-the-road-from-online-champ-to-national-champ
 title: The Road from Online Champ to National Champ
 published: '2006-08-23'
 column_slug: onlinetech

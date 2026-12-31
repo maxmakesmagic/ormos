@@ -2,7 +2,6 @@
 id: yw7n704n
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-15-decks-of-the-week-12-15-2011
 title: 'Decks of the Week: 12/15/2011'
 published: '2011-12-15'
 column_slug: feature

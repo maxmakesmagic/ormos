@@ -2,7 +2,6 @@
 id: dp97m97h
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/08-11-mtg-arena-announcements-august-11-2021
 title: MTG Arena Announcements, August 11, 2021
 published: '2021-08-11'
 column_slug: mtg-arena

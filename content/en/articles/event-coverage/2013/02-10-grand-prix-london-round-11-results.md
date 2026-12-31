@@ -2,7 +2,6 @@
 id: qjb456zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-10-grand-prix-london-round-11-results
 title: Grand Prix London Round 11 Results
 published: '2013-02-10'
 column_slug: event-coverage

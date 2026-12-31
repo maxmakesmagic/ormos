@@ -2,7 +2,6 @@
 id: et0rzned
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-4-ojutai-results
 title: ROUND 4 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

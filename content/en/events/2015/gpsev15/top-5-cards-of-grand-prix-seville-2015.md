@@ -2,7 +2,6 @@
 id: w0mw55z2
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/top-5-cards-of-grand-prix-seville-2015
 title: Top 5 Cards of Grand Prix Seville 2015
 published: '2015-02-15'
 column_slug: null

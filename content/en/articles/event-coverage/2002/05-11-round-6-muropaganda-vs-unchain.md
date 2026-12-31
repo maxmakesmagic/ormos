@@ -2,7 +2,6 @@
 id: 82zcr6w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-6-muropaganda-vs-unchain
 title: 'Round 6: Muropaganda vs. Unchain'
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4z9y2t6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-marc-hernandez
 title: Top 8 Profile - Marc Hernandez
 published: '2015-12-16'
 column_slug: event-coverage

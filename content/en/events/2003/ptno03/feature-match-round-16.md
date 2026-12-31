@@ -2,7 +2,6 @@
 id: cnqxvez7
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-16
 title: 'Feature Match - Round 16:'
 published: null
 column_slug: null

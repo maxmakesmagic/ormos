@@ -2,7 +2,6 @@
 id: meygsrdw
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-the-fourth-color
 title: 'Wise Words: The Fourth Color'
 published: '2002-12-30'
 column_slug: null

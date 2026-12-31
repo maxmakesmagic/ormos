@@ -2,7 +2,6 @@
 id: 8z8yx8t4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/03-03-politics-as-usual
 title: Politics as Usual
 published: '2009-03-03'
 column_slug: seriousfun

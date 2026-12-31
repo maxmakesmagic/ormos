@@ -2,7 +2,6 @@
 id: bqzx31an
 kind: deck
 lang: en
-path: /en/decks/mol336743-bqzx31an
 title: Magic Online Premier Event Top 8 Decklists (mol336743)
 published: null
 event_code: null

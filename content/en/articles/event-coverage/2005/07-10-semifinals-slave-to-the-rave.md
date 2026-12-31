@@ -2,7 +2,6 @@
 id: p2zp50xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-semifinals-slave-to-the-rave
 title: 'Semifinals: Slave to the Rave'
 published: '2005-07-10'
 column_slug: event-coverage

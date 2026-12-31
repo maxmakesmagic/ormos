@@ -2,7 +2,6 @@
 id: m9w6edwg
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-09-06/vintage-league
 title: Vintage League
 published: '2020-09-06'
 column_slug: null

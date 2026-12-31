@@ -2,7 +2,6 @@
 id: stfqxxbe
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-23-striking-first
 title: Striking First
 published: '2017-03-23'
 column_slug: feature

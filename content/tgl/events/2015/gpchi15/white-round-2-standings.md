@@ -2,7 +2,6 @@
 id: jd3bcr45
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-2-standings
 title: WHITE ROUND 2 STANDINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wpw7c6w0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/amateur-wins-in-kyoto
 title: Amateur Wins in Kyoto!
 published: null
 column_slug: event-coverage

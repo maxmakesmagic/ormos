@@ -2,7 +2,6 @@
 id: v9vp68q6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-25-torment-card-preview-nostalgic-dreams
 title: 'Torment Card Preview: Nostalgic Dreams'
 published: '2002-01-25'
 column_slug: event-coverage

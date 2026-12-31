@@ -2,7 +2,6 @@
 id: h7ttj6yb
 kind: event
 lang: en
-path: /en/events/2008/release-facts/worldwide-launch-parties
 title: Worldwide Launch Parties
 published: null
 column_slug: null

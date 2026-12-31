@@ -2,7 +2,6 @@
 id: cd5qqqj1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/09-14-grand-prix-detroit-round-8-pairings
 title: Grand Prix Detroit Round 8 Pairings
 published: '2013-09-14'
 column_slug: event-coverage

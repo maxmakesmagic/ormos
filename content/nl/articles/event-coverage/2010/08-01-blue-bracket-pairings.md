@@ -2,7 +2,6 @@
 id: z9hn01fk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/08-01-blue-bracket-pairings
 title: Blue Bracket - Pairings
 published: '2010-08-01'
 column_slug: event-coverage

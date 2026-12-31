@@ -2,7 +2,6 @@
 id: km3mgqy7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/team-stage-1-round-2-old-rivalries-die-hard
 title: Team Stage 1 Round 2:Old Rivalries Die Hard
 published: '2012-08-18'
 column_slug: null

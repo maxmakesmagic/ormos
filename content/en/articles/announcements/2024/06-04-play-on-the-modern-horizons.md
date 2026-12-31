@@ -2,7 +2,6 @@
 id: ckfj233c
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-04-play-on-the-modern-horizons
 title: Play on the (Modern) Horizons
 published: '2024-06-04'
 column_slug: announcements

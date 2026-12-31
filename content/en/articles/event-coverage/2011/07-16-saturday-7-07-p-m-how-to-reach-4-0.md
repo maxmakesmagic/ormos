@@ -2,7 +2,6 @@
 id: 2vj97zcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-saturday-7-07-p-m-how-to-reach-4-0
 title: Saturday, 7:07 p.m. – How to reach 4-0
 published: '2011-07-16'
 column_slug: event-coverage

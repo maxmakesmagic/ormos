@@ -2,7 +2,6 @@
 id: pc7yte26
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/04-29-decks-of-the-week-4-29-2010
 title: 'Decks of the Week: 4/29/2010'
 published: '2010-04-29'
 column_slug: decks-of-the-week

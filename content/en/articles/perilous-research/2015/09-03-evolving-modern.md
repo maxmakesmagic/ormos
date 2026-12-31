@@ -2,7 +2,6 @@
 id: b9w93t9s
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/09-03-evolving-modern
 title: Evolving Modern
 published: '2015-09-03'
 column_slug: perilous-research

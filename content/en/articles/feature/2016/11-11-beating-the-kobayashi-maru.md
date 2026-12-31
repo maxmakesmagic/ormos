@@ -2,7 +2,6 @@
 id: 9ckn68yw
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-11-beating-the-kobayashi-maru
 title: Beating the Kobayashi Maru
 published: '2016-11-11'
 column_slug: feature

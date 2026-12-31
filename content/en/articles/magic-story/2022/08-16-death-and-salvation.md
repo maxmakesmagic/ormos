@@ -2,7 +2,6 @@
 id: w4m4vt2c
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-16-death-and-salvation
 title: Death and Salvation
 published: '2022-08-16'
 column_slug: magic-story

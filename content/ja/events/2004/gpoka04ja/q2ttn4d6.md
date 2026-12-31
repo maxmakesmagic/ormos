@@ -2,7 +2,6 @@
 id: q2ttn4d6
 kind: event
 lang: ja
-path: /ja/events/2004/gpoka04ja/q2ttn4d6
 title: '準決勝:'
 published: null
 column_slug: null

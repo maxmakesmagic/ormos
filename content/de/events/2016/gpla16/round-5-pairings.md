@@ -2,7 +2,6 @@
 id: ac0cghar
 kind: event
 lang: de
-path: /de/events/2016/gpla16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-05-21'
 column_slug: null

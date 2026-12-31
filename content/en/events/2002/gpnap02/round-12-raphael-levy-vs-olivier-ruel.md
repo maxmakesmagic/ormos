@@ -2,7 +2,6 @@
 id: 1spgcn66
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-12-raphael-levy-vs-olivier-ruel
 title: 'Round 12: Raphaël Lévy vs. Olivier Ruel'
 published: null
 column_slug: null

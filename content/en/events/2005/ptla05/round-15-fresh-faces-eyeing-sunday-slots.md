@@ -2,7 +2,6 @@
 id: qk5yw8vx
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-15-fresh-faces-eyeing-sunday-slots
 title: 'Round 15: Fresh Faces Eyeing Sunday Slots'
 published: null
 column_slug: null

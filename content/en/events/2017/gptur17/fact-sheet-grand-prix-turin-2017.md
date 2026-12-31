@@ -2,7 +2,6 @@
 id: 876vkmwx
 kind: event
 lang: en
-path: /en/events/2017/gptur17/fact-sheet-grand-prix-turin-2017
 title: FACT SHEET GRAND PRIX TURIN 2017
 published: null
 column_slug: null

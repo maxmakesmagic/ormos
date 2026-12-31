@@ -2,7 +2,6 @@
 id: 0ct0gqsp
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/01-23-a-bounty-of-mana
 title: A Bounty of Mana
 published: '2014-01-23'
 column_slug: command-tower

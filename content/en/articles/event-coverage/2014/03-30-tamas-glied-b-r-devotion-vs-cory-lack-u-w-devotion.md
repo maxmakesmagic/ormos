@@ -2,7 +2,6 @@
 id: 95e07cmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-tamas-glied-b-r-devotion-vs-cory-lack-u-w-devotion
 title: Tamas Glied (B/r Devotion) vs. Cory Lack (U/w Devotion)
 published: '2014-03-30'
 column_slug: event-coverage

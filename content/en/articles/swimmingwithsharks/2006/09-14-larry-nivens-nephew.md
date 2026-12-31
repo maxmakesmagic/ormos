@@ -2,7 +2,6 @@
 id: ne51ge85
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/09-14-larry-nivens-nephew
 title: Larry Niven’s Nephew
 published: '2006-09-14'
 column_slug: swimmingwithsharks

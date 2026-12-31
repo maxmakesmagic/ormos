@@ -2,7 +2,6 @@
 id: zb4bt1gn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-mini-movies-from-2000-world-championships
 title: Mini-Movies from 2000 World Championships
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1mnve3ye
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-3
 title: 2008 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8xbk0rp6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-1-pairings
 title: Pro Tour Philadelphia Round 1 Pairings
 published: '2011-09-02'
 column_slug: event-coverage

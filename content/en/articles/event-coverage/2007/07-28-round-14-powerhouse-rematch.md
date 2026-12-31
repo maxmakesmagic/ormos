@@ -2,7 +2,6 @@
 id: ch91jv1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-14-powerhouse-rematch
 title: 'Round 14: Powerhouse Rematch'
 published: '2007-07-28'
 column_slug: event-coverage

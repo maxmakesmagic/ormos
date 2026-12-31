@@ -2,7 +2,6 @@
 id: 4n9zwx61
 kind: event
 lang: nob
-path: /nob/events/2009/usnat09/round-1-standings
 title: Round 1 Standings
 published: '2009-07-17'
 column_slug: null

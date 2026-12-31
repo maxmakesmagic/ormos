@@ -2,7 +2,6 @@
 id: rcwrntmt
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-24-mtg-portal-limited-beta-coming
 title: MTG Portal Limited Beta Coming
 published: '2018-09-24'
 column_slug: feature

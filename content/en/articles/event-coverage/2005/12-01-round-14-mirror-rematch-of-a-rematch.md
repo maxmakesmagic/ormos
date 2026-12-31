@@ -2,7 +2,6 @@
 id: bhsgaz0x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-14-mirror-rematch-of-a-rematch
 title: 'Round 14: Mirror Rematch of a Rematch'
 published: '2005-12-01'
 column_slug: event-coverage

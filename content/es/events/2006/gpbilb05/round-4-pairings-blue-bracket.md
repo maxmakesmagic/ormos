@@ -2,7 +2,6 @@
 id: e6vggtgn
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-4-pairings-blue-bracket
 title: Round 4 Pairings (Blue Bracket)
 published: null
 column_slug: null

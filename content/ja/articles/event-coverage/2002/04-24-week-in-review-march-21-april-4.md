@@ -2,7 +2,6 @@
 id: yznxp6cj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/04-24-week-in-review-march-21-april-4
 title: 'Week In Review: March 21 - April 4'
 published: '2002-04-24'
 column_slug: event-coverage

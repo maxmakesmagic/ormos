@@ -2,7 +2,6 @@
 id: f636mnx0
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-09-11'
 column_slug: null

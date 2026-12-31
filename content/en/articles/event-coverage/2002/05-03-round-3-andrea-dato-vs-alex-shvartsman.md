@@ -2,7 +2,6 @@
 id: x3n8yp9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-3-andrea-dato-vs-alex-shvartsman
 title: 'Round 3: Andrea Dato vs. Alex Shvartsman'
 published: '2002-05-03'
 column_slug: event-coverage

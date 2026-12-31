@@ -2,7 +2,6 @@
 id: 1787nhss
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/01-01-pro-tour-columbus-1996
 title: Pro Tour Columbus 1996
 published: '1996-01-01'
 column_slug: event-coverage

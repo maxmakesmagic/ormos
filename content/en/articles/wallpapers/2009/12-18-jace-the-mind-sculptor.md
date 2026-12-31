@@ -2,7 +2,6 @@
 id: q7b94nqr
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/12-18-jace-the-mind-sculptor
 title: Jace, the Mind Sculptor
 published: '2009-12-18'
 column_slug: wallpapers

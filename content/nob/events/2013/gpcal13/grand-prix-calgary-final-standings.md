@@ -2,7 +2,6 @@
 id: r23rbjez
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-final-standings
 title: Grand Prix Calgary Final Standings
 published: '2013-07-28'
 column_slug: null

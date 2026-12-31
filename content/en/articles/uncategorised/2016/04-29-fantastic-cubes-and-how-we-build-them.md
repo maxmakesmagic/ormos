@@ -2,7 +2,6 @@
 id: 7y2z9t6b
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/04-29-fantastic-cubes-and-how-we-build-them
 title: Fantastic Cubes and How We Build Them
 published: '2016-04-29'
 column_slug: uncategorised

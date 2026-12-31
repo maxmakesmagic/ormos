@@ -2,7 +2,6 @@
 id: qfhs1nef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-12-racing-to-victory
 title: 'Round 12: Racing to Victory'
 published: '2005-10-29'
 column_slug: event-coverage

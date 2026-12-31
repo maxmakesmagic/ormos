@@ -2,7 +2,6 @@
 id: hjtzfx8m
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

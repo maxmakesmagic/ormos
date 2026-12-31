@@ -2,7 +2,6 @@
 id: dv518a2x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-14-pro-tourkuala-lumpur-qualifying-season-top-8-decklists
 title: 'Pro Tour–Kuala Lumpur Qualifying Season: Top 8 Decklists'
 published: '2007-11-14'
 column_slug: event-coverage

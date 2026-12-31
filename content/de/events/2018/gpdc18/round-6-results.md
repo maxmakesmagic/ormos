@@ -2,7 +2,6 @@
 id: 2fzxqtrk
 kind: event
 lang: de
-path: /de/events/2018/gpdc18/round-6-results
 title: Round 6 Results
 published: '2018-05-24'
 column_slug: null

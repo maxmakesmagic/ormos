@@ -2,7 +2,6 @@
 id: 48stdh8t
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-08-17'
 column_slug: null

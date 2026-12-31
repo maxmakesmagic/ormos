@@ -2,7 +2,6 @@
 id: jc78q6wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-michael-doecke
 title: 'Draft 2: Michael Doecke'
 published: '2000-01-01'
 column_slug: event-coverage

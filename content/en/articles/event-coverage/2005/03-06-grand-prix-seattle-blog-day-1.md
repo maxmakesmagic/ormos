@@ -2,7 +2,6 @@
 id: jbhc9yxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-06-grand-prix-seattle-blog-day-1
 title: 'Grand Prix Seattle Blog: Day 1'
 published: '2005-03-06'
 column_slug: event-coverage

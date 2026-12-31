@@ -2,7 +2,6 @@
 id: h8efwwzs
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-23-khans-of-tarkir-event-deck-decklist
 title: Khans of Tarkir Event Deck Decklist
 published: '2014-09-23'
 column_slug: arcana

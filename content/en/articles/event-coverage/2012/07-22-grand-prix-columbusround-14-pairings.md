@@ -2,7 +2,6 @@
 id: mqv5z7qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-22-grand-prix-columbusround-14-pairings
 title: Grand Prix ColumbusRound 14 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fbsh7pa0
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-05-to-play-or-draw-is-determined-by-the-structure
 title: To Play or Draw is Determined by the Structure
 published: '1999-10-05'
 column_slug: feature

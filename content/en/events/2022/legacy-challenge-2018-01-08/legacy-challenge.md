@@ -2,7 +2,6 @@
 id: nkyr0rcf
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2018-01-08/legacy-challenge
 title: Legacy Challenge
 published: '2018-01-08'
 column_slug: null

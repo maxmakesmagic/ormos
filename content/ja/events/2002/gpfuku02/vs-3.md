@@ -2,7 +2,6 @@
 id: zyj038x7
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs-3
 title: '準決勝: 石原隼 vs. 森田雅彦'
 published: null
 column_slug: null

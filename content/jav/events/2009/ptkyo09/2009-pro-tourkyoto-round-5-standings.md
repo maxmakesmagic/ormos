@@ -2,7 +2,6 @@
 id: zmx7f71n
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-5-standings
 title: '2009 Pro Tour–Kyoto: Round 5 Standings'
 published: '2009-02-27'
 column_slug: null

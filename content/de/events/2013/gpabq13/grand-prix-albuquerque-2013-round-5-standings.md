@@ -2,7 +2,6 @@
 id: 85r708w8
 kind: event
 lang: de
-path: /de/events/2013/gpabq13/grand-prix-albuquerque-2013-round-5-standings
 title: Grand Prix Albuquerque 2013 Round 5 Standings
 published: '2013-11-23'
 column_slug: null

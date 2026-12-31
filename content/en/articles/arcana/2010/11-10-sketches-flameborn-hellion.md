@@ -2,7 +2,6 @@
 id: 0abc8bab
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-10-sketches-flameborn-hellion
 title: 'Sketches: Flameborn Hellion'
 published: '2010-11-10'
 column_slug: arcana

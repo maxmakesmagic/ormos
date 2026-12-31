@@ -2,7 +2,6 @@
 id: dr8c96t6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-24-creatureless-control
 title: Creatureless Control
 published: '2010-03-24'
 column_slug: daily-deck

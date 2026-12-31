@@ -2,7 +2,6 @@
 id: 4bq2kkns
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/04-09-community-spotlight-twitter-snowball
 title: 'Community Spotlight: Twitter Snowball'
 published: '2010-04-09'
 column_slug: uncategorised

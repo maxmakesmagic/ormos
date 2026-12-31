@@ -2,7 +2,6 @@
 id: 4pkx6xrx
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-10-04'
 column_slug: null

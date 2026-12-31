@@ -2,7 +2,6 @@
 id: ggc8mdqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-mini-movies-from-grand-prix-dallas-2000
 title: Mini-Movies from Grand Prix Dallas 2000
 published: '2015-09-02'
 column_slug: event-coverage

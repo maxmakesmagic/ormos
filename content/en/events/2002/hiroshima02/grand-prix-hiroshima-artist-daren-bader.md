@@ -2,7 +2,6 @@
 id: 542rpkw2
 kind: event
 lang: en
-path: /en/events/2002/hiroshima02/grand-prix-hiroshima-artist-daren-bader
 title: 'Grand Prix Hiroshima Artist: Daren Bader'
 published: null
 column_slug: null

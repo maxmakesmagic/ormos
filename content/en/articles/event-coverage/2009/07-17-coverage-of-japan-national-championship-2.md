@@ -2,7 +2,6 @@
 id: 6tvntjfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-coverage-of-japan-national-championship-2
 title: Coverage of Japan National Championship
 published: '2009-07-17'
 column_slug: event-coverage

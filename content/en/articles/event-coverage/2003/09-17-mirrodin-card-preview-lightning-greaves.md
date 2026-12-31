@@ -2,7 +2,6 @@
 id: y507j20z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-17-mirrodin-card-preview-lightning-greaves
 title: 'Mirrodin Card Preview: Lightning Greaves'
 published: '2003-09-17'
 column_slug: event-coverage

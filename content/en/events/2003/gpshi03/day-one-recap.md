@@ -2,7 +2,6 @@
 id: 1m43dvv4
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/day-one-recap
 title: Day One Recap
 published: null
 column_slug: null

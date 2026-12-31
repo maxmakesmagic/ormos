@@ -2,7 +2,6 @@
 id: y3dnyjgh
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

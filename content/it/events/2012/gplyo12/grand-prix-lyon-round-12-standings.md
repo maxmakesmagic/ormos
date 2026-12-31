@@ -2,7 +2,6 @@
 id: 92qm65k2
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-12-standings
 title: Grand Prix Lyon Round 12 Standings
 published: '2012-11-04'
 column_slug: null

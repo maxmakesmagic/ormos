@@ -2,7 +2,6 @@
 id: kdztq44j
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-07-23'
 column_slug: null

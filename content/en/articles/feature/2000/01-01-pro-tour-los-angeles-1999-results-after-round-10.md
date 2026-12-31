@@ -2,7 +2,6 @@
 id: w22mfy4e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-results-after-round-10
 title: Pro Tour-Los Angeles 1999 Results after Round 10
 published: '2000-01-01'
 column_slug: feature

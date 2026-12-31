@@ -2,7 +2,6 @@
 id: 0x98r7r0
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-06-27'
 column_slug: null

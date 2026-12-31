@@ -2,7 +2,6 @@
 id: qqnb3ztt
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-21-tiago-triumphant
 title: Tiago Triumphant
 published: '2007-10-21'
 column_slug: feature

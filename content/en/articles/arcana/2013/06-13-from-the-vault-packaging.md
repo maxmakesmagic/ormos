@@ -2,7 +2,6 @@
 id: 94e94j1h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-13-from-the-vault-packaging
 title: From the Vault Packaging
 published: '2013-06-13'
 column_slug: arcana

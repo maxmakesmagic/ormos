@@ -2,7 +2,6 @@
 id: 80v4ynbx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-magic-world-championship-round-1-results
 title: Magic World Championship Round 1 Results
 published: '2013-07-31'
 column_slug: event-coverage

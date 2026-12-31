@@ -2,7 +2,6 @@
 id: kkqth88y
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-final-standings-by-team
 title: Final Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

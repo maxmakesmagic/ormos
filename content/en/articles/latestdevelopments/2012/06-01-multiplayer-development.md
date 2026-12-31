@@ -2,7 +2,6 @@
 id: cssfa5bb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/06-01-multiplayer-development
 title: Multiplayer Development
 published: '2012-06-01'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 30gcnnrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-5-pairings
 title: Round 5 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

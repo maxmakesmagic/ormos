@@ -2,7 +2,6 @@
 id: jc09007z
 kind: event
 lang: de
-path: /de/events/2015/gpsd15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-08-08'
 column_slug: null

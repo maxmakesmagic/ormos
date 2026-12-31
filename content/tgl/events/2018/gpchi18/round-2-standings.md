@@ -2,7 +2,6 @@
 id: 9rghtz08
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-2-standings
 title: Round 2 Standings
 published: '2018-07-18'
 column_slug: null

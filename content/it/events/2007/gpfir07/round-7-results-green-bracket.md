@@ -2,7 +2,6 @@
 id: hm8vrxhy
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-7-results-green-bracket
 title: Round 7 Results (Green Bracket)
 published: null
 column_slug: null

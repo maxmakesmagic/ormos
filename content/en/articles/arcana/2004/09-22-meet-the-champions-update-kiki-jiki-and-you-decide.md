@@ -2,7 +2,6 @@
 id: 6warne47
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-22-meet-the-champions-update-kiki-jiki-and-you-decide
 title: 'Meet the Champions Update: Kiki-Jiki and You Decide!'
 published: '2004-09-22'
 column_slug: arcana

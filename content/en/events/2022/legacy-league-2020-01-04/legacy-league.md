@@ -2,7 +2,6 @@
 id: ax0crg2z
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2020-01-04/legacy-league
 title: Legacy League
 published: '2020-01-04'
 column_slug: null

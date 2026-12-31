@@ -2,7 +2,6 @@
 id: fgpb9cc5
 kind: story
 lang: en
-path: /story/planeswalkers/tibalt
 title: TIBALT
 published: null
 authors: []

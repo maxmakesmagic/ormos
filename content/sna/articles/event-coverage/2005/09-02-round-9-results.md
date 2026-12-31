@@ -2,7 +2,6 @@
 id: pk4885js
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-9-results
 title: Round 9 Results
 published: '2005-09-02'
 column_slug: event-coverage

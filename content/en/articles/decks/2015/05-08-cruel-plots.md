@@ -2,7 +2,6 @@
 id: b4knjskd
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-08-cruel-plots
 title: Cruel Plots
 published: '2015-05-08'
 column_slug: decks

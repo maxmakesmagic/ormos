@@ -2,7 +2,6 @@
 id: a249t295
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-16-almost-there-golgari-midrange
 title: 'Almost There: Golgari Midrange'
 published: '2018-11-16'
 column_slug: feature

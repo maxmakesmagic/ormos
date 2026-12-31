@@ -2,7 +2,6 @@
 id: edqp3mcr
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-01-30'
 column_slug: null

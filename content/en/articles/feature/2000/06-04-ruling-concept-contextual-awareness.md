@@ -2,7 +2,6 @@
 id: kdtej5m0
 kind: article
 lang: en
-path: /en/articles/feature/2000/06-04-ruling-concept-contextual-awareness
 title: 'Ruling Concept: Contextual Awareness'
 published: '2000-06-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 33d1106c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-results-by-player
 title: Round 7 Results by Player
 published: '2015-09-02'
 column_slug: event-coverage

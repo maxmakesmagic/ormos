@@ -2,7 +2,6 @@
 id: q7ax5kbd
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/final-standings
 title: Final Standings
 published: null
 column_slug: null

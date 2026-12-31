@@ -2,7 +2,6 @@
 id: k435wee6
 kind: event
 lang: en
-path: /en/events/2021/pauper-premier-2020-02-23/pauper-premier
 title: Pauper Premier
 published: '2020-02-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sak4kmhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-round-two-tom-haddy-vs-justin-west
 title: 'Feature Match Round Two: Tom Haddy vs Justin West'
 published: '2003-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 442ergat
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-14-rise-of-the-eldrazi-videos
 title: Rise of the Eldrazi Videos
 published: '2010-04-14'
 column_slug: arcana

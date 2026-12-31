@@ -2,7 +2,6 @@
 id: a50m4jg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2005-grand-prix-taipei
 title: Live Coverage of 2005 Grand Prix Taipei!
 published: null
 column_slug: event-coverage

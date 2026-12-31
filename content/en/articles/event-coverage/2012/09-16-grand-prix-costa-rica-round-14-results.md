@@ -2,7 +2,6 @@
 id: 6sqtwjqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-14-results
 title: Grand Prix Costa Rica Round 14 Results
 published: '2012-09-16'
 column_slug: event-coverage

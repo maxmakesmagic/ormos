@@ -2,7 +2,6 @@
 id: 2ttvhxph
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/06-06-talking-about-the-weather
 title: Talking About the Weather
 published: '2003-06-06'
 column_slug: latestdevelopments

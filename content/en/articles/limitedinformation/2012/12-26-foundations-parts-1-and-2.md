@@ -2,7 +2,6 @@
 id: ym2dk3ct
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/12-26-foundations-parts-1-and-2
 title: 'Foundations: Parts 1 and 2'
 published: '2012-12-26'
 column_slug: limitedinformation

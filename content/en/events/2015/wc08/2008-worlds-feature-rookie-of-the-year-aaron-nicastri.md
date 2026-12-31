@@ -2,7 +2,6 @@
 id: 8hazs6h2
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-feature-rookie-of-the-year-aaron-nicastri
 title: '2008 WORLDS FEATURE: ROOKIE OF THE YEAR - AARON NICASTRI'
 published: '2008-12-14'
 column_slug: null

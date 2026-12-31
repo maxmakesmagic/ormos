@@ -2,7 +2,6 @@
 id: wfm25y8e
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: null
 column_slug: null

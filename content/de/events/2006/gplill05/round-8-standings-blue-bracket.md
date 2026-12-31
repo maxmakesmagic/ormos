@@ -2,7 +2,6 @@
 id: tgqq1p92
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-8-standings-blue-bracket
 title: Round 8 Standings (Blue Bracket)
 published: null
 column_slug: null

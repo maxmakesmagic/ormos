@@ -2,7 +2,6 @@
 id: rbhzqky7
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

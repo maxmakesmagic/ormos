@@ -2,7 +2,6 @@
 id: r6dtdd7d
 kind: event
 lang: sna
-path: /sna/events/2020/gpbei18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-05-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hank6bew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-online-extended-decks
 title: Online Extended Decks
 published: '2005-05-19'
 column_slug: event-coverage

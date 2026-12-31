@@ -2,7 +2,6 @@
 id: 4av85wjc
 kind: event
 lang: jav
-path: /jav/events/2006/gpkl06/coverage-of-2006-grand-prix-kuala-lumpur-6
 title: Coverage of 2006 Grand Prix-Kuala Lumpur
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8gv4777p
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

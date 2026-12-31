@@ -2,7 +2,6 @@
 id: evxf5fcw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-13-thomas-gundersen-vs-eric-froehlich
 title: 'Round 13: Thomas Gundersen vs. Eric Froehlich'
 published: '2002-05-04'
 column_slug: event-coverage

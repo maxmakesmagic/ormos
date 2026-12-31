@@ -2,7 +2,6 @@
 id: 5b4xh3qj
 kind: event
 lang: en
-path: /en/events/2018/mtg-brawl-challenge-2018-04-23/mtg-brawl-challenge
 title: MTG Brawl Challenge
 published: '2018-04-23'
 column_slug: null

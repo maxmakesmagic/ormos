@@ -2,7 +2,6 @@
 id: 4eg1rgvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-results-by-player
 title: Round 5 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

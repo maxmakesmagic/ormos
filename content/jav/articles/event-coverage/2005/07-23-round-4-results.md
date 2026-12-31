@@ -2,7 +2,6 @@
 id: 8v721rjq
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/07-23-round-4-results
 title: Round 4 Results
 published: '2005-07-23'
 column_slug: event-coverage

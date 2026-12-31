@@ -2,7 +2,6 @@
 id: jqk9vzw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-standard-decks
 title: Standard Decks
 published: '2005-05-19'
 column_slug: event-coverage

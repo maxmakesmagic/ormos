@@ -2,7 +2,6 @@
 id: tp8weq6n
 kind: event
 lang: en
-path: /en/events/2011/gppit11/grand-prix-pittsburgh-2011-round-4-pairings
 title: Grand Prix Pittsburgh 2011 - Round 4 Pairings
 published: '2011-08-27'
 column_slug: null

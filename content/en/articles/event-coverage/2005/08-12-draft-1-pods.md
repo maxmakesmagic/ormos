@@ -2,7 +2,6 @@
 id: xd7qp6eg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-draft-1-pods
 title: Draft 1 Pods
 published: '2005-08-12'
 column_slug: event-coverage

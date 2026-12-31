@@ -2,7 +2,6 @@
 id: 1s8mj0ew
 kind: event
 lang: en
-path: /en/events/2003/natcan03/quarterfinals-richard-hoaen-vs-steven-wolfman
 title: 'Quarterfinals: Richard Hoaen vs. Steven Wolfman'
 published: null
 column_slug: null

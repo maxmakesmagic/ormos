@@ -2,7 +2,6 @@
 id: 4s6sggxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/friday-night-magic-event-types-events
 title: FRIDAY NIGHT MAGIC - EVENT TYPES - EVENTS
 published: null
 column_slug: event-coverage

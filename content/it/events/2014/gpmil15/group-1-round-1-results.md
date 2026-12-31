@@ -2,7 +2,6 @@
 id: pt71g6vm
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-1-results
 title: GROUP 1, ROUND 1 RESULTS
 published: '2014-12-13'
 column_slug: null

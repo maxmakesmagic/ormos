@@ -2,7 +2,6 @@
 id: 60vrncqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-world-championships-invitation-list
 title: 2010 World Championships Invitation List
 published: null
 column_slug: event-coverage

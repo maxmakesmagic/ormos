@@ -2,7 +2,6 @@
 id: rwvt3tct
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-04-phyrexian-faces-2
 title: Phyrexian Faces
 published: '2011-04-04'
 column_slug: arcana

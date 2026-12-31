@@ -2,7 +2,6 @@
 id: 11vbgvp7
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/12-15-back-in-a-flash
 title: Back in a Flash
 published: '2011-12-15'
 column_slug: from-the-lab

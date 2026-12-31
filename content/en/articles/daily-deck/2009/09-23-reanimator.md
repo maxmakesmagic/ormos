@@ -2,7 +2,6 @@
 id: 7mjw0nxy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-23-reanimator
 title: Reanimator
 published: '2009-09-23'
 column_slug: daily-deck

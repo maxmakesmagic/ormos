@@ -2,7 +2,6 @@
 id: 79xm2x33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-jss-championship-round-up-the-magic-weekend-2006
 title: 'JSS Championship Round-up: The Magic Weekend 2006'
 published: '2006-07-30'
 column_slug: event-coverage

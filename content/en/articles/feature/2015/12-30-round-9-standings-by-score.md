@@ -2,7 +2,6 @@
 id: 8n9yn1rf
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-9-standings-by-score
 title: Round 9 Standings (by Score)
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5f4jr7rk
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-11-26/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-11-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bq8pyn4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/03-08-worldwake-game-day-spielraum-wien-austria
 title: 'Worldwake Game Day: SpielRaum Wien, Austria'
 published: '2010-03-08'
 column_slug: event-coverage

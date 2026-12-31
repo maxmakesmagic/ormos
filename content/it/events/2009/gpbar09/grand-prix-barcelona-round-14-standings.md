@@ -2,7 +2,6 @@
 id: ssxmdbb0
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-14-standings
 title: 'Grand-Prix Barcelona: Round 14 Standings'
 published: '2009-05-23'
 column_slug: null

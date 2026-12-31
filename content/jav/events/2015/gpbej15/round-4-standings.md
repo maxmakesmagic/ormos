@@ -2,7 +2,6 @@
 id: nvhhq10m
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-4-standings
 title: Round 4 Standings
 published: '2015-10-24'
 column_slug: null

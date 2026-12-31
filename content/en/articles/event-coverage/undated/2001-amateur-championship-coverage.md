@@ -2,7 +2,6 @@
 id: 62t8vb5w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-amateur-championship-coverage
 title: 2001 Amateur Championship Coverage
 published: null
 column_slug: event-coverage

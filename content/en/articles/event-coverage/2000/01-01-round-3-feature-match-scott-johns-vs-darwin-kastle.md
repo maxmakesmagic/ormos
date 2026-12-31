@@ -2,7 +2,6 @@
 id: s0g1mc3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-scott-johns-vs-darwin-kastle
 title: 'Round 3 Feature Match: Scott Johns vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

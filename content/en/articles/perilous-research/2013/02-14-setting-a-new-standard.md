@@ -2,7 +2,6 @@
 id: 5p5afd8x
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/02-14-setting-a-new-standard
 title: Setting a New Standard
 published: '2013-02-14'
 column_slug: perilous-research

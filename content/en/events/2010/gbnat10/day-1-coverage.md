@@ -2,7 +2,6 @@
 id: 76g4t7r1
 kind: event
 lang: en
-path: /en/events/2010/gbnat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-08-20'
 column_slug: null

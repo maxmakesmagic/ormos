@@ -2,7 +2,6 @@
 id: yp96jkhh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-14-pairings
 title: Grand Prix Miami Round 14 Pairings
 published: '2013-06-30'
 column_slug: event-coverage

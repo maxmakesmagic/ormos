@@ -2,7 +2,6 @@
 id: 93g1h0ad
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/12-29-use-your-words
 title: Use Your Words
 published: '2014-12-29'
 column_slug: from-the-lab

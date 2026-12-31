@@ -2,7 +2,6 @@
 id: tb32021w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/les-plus-class
 title: Les Plus Class
 published: null
 column_slug: event-coverage

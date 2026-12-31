@@ -2,7 +2,6 @@
 id: 3a444mqj
 kind: event
 lang: en
-path: /en/events/2007/worlds07/teams-round-4-the-clash
 title: 'Teams Round 4: The Clash'
 published: null
 column_slug: null

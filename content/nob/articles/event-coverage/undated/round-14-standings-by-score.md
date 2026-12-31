@@ -2,7 +2,6 @@
 id: fg6fr8v4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-14-standings-by-score
 title: Round 14 Standings (by Score)
 published: null
 column_slug: event-coverage

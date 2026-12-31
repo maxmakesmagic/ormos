@@ -2,7 +2,6 @@
 id: 1p82d8kq
 kind: event
 lang: nl
-path: /nl/events/2016/gpman16/final-standings
 title: FINAL STANDINGS
 published: '2016-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tad0abyr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-11-ping-long-lee-vs-albertus-law
 title: 'Round 11: Ping Long Lee vs. Albertus Law'
 published: '2002-07-13'
 column_slug: event-coverage

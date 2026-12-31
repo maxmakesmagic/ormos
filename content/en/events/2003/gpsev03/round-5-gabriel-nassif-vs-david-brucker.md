@@ -2,7 +2,6 @@
 id: gvz4yw5c
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-5-gabriel-nassif-vs-david-brucker
 title: 'Round 5: Gabriel Nassif vs. David Brucker'
 published: null
 column_slug: null

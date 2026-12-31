@@ -2,7 +2,6 @@
 id: 1vz62tmd
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-08-01'
 column_slug: null

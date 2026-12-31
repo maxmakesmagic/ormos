@@ -2,7 +2,6 @@
 id: f3k14gmx
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-09-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hvv2gdwg
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/07-23-day-1-blog
 title: Day 1 Blog
 published: '2010-07-23'
 column_slug: event-coverage

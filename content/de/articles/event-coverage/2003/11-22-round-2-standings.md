@@ -2,7 +2,6 @@
 id: 6z9tc6mz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-2-standings
 title: Round 2 Standings
 published: '2003-11-22'
 column_slug: event-coverage

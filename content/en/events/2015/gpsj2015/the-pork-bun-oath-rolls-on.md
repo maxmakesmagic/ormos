@@ -2,7 +2,6 @@
 id: n45s7ncv
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/the-pork-bun-oath-rolls-on
 title: The Pork Bun Oath Rolls On
 published: '2015-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xkzvrxp8
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-22-you-make-the-cost-2
 title: You Make the Cost
 published: '2005-06-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wna0nxhe
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2018-02-28'
 column_slug: null

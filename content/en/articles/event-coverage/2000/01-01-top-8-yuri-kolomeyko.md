@@ -2,7 +2,6 @@
 id: 3v2jj2gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-yuri-kolomeyko
 title: 'Top 8: Yuri Kolomeyko'
 published: '2000-01-01'
 column_slug: event-coverage

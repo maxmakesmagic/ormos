@@ -2,7 +2,6 @@
 id: kwdkmc3a
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/top-5-cards
 title: TOP 5 CARDS
 published: '2014-12-15'
 column_slug: null

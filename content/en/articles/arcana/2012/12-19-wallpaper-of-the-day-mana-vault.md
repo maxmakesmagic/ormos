@@ -2,7 +2,6 @@
 id: 7kamab81
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-19-wallpaper-of-the-day-mana-vault
 title: 'Wallpaper of the Day: Mana Vault'
 published: '2012-12-19'
 column_slug: arcana

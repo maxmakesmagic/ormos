@@ -2,7 +2,6 @@
 id: gsbr72t0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-chaining-goblins
 title: Chaining Goblins
 published: '2003-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1qdm1byw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-video-feature-draft-recap
 title: 'Video Feature: Draft Recap'
 published: '2013-02-16'
 column_slug: event-coverage

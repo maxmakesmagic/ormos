@@ -2,7 +2,6 @@
 id: x5s32q3q
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-02-01'
 column_slug: null

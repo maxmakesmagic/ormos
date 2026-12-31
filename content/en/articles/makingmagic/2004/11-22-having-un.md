@@ -2,7 +2,6 @@
 id: 6v07kp8r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/11-22-having-un
 title: Having Un
 published: '2004-11-22'
 column_slug: makingmagic

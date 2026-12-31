@@ -2,7 +2,6 @@
 id: ttp6z6m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-richard-oesterberg-sweden-vs-mattias-jorstedt-sweden
 title: 'Round 5 Feature Match: Richard Oesterberg (Sweden) vs. Mattias Jorstedt (Sweden)'
 published: '2015-12-16'
 column_slug: event-coverage

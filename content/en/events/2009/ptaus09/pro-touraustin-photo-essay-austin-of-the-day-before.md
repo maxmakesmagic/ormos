@@ -2,7 +2,6 @@
 id: e4bk0vx9
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-photo-essay-austin-of-the-day-before
 title: 'Pro Tour–Austin Photo Essay: Austin of the Day Before'
 published: '2009-10-16'
 column_slug: null

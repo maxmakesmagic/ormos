@@ -2,7 +2,6 @@
 id: 8k67e068
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-13-svend-geertsen-vs-mikko-punakallio
 title: 'Round 13: Svend Geertsen vs. Mikko Punakallio'
 published: '2002-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sxf8nje0
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-15-results
 title: '2009 World Championships: Round 15 Results'
 published: '2009-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yf1f2kan
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/07-22-round-7-results
 title: Round 7 Results
 published: '2006-07-22'
 column_slug: event-coverage

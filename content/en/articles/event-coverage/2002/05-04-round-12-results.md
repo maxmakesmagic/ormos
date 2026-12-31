@@ -2,7 +2,6 @@
 id: 2bn5t9dg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-12-results
 title: Round 12 Results
 published: '2002-05-04'
 column_slug: event-coverage

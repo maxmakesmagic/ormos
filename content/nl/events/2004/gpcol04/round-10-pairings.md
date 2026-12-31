@@ -2,7 +2,6 @@
 id: 8bx0rfcg
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

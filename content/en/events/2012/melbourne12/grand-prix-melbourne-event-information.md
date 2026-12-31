@@ -2,7 +2,6 @@
 id: 9r7h753s
 kind: event
 lang: en
-path: /en/events/2012/melbourne12/grand-prix-melbourne-event-information
 title: Grand Prix Melbourne Event Information
 published: null
 column_slug: null

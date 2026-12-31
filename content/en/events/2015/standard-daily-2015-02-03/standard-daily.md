@@ -2,7 +2,6 @@
 id: wmhx5gwd
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-02-03/standard-daily
 title: Standard Daily
 published: '2015-02-03'
 column_slug: null

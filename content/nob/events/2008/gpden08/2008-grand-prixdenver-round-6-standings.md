@@ -2,7 +2,6 @@
 id: ay5qh5q2
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-6-standings
 title: 2008 Grand Prix–Denver Round 6 Standings
 published: null
 column_slug: null

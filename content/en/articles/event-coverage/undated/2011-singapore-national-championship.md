@@ -2,7 +2,6 @@
 id: r8ygx9ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-singapore-national-championship
 title: 2011 Singapore National Championship
 published: null
 column_slug: event-coverage

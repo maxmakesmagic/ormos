@@ -2,7 +2,6 @@
 id: 0f7rtchc
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-3-feature-match-the-darker-side-of-bob
 title: 'Round 3 Feature Match: The Darker Side of Bob'
 published: null
 column_slug: null

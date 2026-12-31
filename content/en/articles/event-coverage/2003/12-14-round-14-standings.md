@@ -2,7 +2,6 @@
 id: crysky5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-14-standings
 title: Round 14 Standings
 published: '2003-12-14'
 column_slug: event-coverage

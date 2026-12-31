@@ -2,7 +2,6 @@
 id: bp16tn8k
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-future-sight-theme-decks
 title: Future Sight Theme Decks
 published: '2008-08-18'
 column_slug: feature

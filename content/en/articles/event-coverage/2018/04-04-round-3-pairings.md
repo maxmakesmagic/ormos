@@ -2,7 +2,6 @@
 id: f5z7e9ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-3-pairings
 title: Round 3 Pairings
 published: '2018-04-04'
 column_slug: event-coverage

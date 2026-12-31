@@ -2,7 +2,6 @@
 id: qm0kpk9q
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-pro-tour-los-angeles-1999-round-1-feature-matches
 title: Pro Tour-Los Angeles 1999 - Round 1 Feature Matches
 published: '2016-01-04'
 column_slug: feature

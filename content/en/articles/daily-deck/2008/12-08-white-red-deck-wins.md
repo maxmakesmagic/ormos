@@ -2,7 +2,6 @@
 id: meg8fnqg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-08-white-red-deck-wins
 title: White-Red Deck Wins
 published: '2008-12-08'
 column_slug: daily-deck

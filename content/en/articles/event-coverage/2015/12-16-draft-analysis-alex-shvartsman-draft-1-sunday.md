@@ -2,7 +2,6 @@
 id: s9qrt01j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-draft-analysis-alex-shvartsman-draft-1-sunday
 title: 'Draft Analysis: Alex Shvartsman (Draft 1, Sunday)'
 published: '2015-12-16'
 column_slug: event-coverage

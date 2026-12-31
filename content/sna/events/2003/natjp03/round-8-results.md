@@ -2,7 +2,6 @@
 id: n9mcrg70
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

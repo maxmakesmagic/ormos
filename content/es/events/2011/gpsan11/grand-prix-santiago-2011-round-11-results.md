@@ -2,7 +2,6 @@
 id: denekbhv
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-11-results
 title: Grand Prix Santiago 2011 Round 11 Results
 published: '2011-10-22'
 column_slug: null

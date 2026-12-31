@@ -2,7 +2,6 @@
 id: 5es1s5ng
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-dima-game-buenos-aires-argentina
 title: 'Zendikar Game Day: Dima Game, Buenos Aires, Argentina'
 published: null
 column_slug: null

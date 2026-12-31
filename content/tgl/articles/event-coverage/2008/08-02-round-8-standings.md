@@ -2,7 +2,6 @@
 id: fxp6f47w
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-8-standings
 title: Round 8 Standings
 published: '2008-08-02'
 column_slug: event-coverage

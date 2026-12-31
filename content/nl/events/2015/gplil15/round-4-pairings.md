@@ -2,7 +2,6 @@
 id: 3gbehdt6
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-07-04'
 column_slug: null

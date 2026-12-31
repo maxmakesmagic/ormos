@@ -2,7 +2,6 @@
 id: tvr2aa6z
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/team-sealed-deck-building-with-stark-jensen-duke
 title: Team Sealed Deck Building with Stark/Jensen/Duke
 published: '2015-05-16'
 column_slug: null

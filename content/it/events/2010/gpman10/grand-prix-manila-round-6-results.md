@@ -2,7 +2,6 @@
 id: 93kvazm5
 kind: event
 lang: it
-path: /it/events/2010/gpman10/grand-prix-manila-round-6-results
 title: Grand Prix-Manila Round 6 Results
 published: '2010-06-12'
 column_slug: null

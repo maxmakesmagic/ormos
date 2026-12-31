@@ -2,7 +2,6 @@
 id: wzck9zch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-finals-pairing
 title: Finals Pairing
 published: '2000-10-29'
 column_slug: event-coverage

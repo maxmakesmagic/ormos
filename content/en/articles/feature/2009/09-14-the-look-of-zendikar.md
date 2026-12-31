@@ -2,7 +2,6 @@
 id: 1kkh0v0b
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-14-the-look-of-zendikar
 title: The Look of Zendikar
 published: '2009-09-14'
 column_slug: feature

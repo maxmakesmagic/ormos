@@ -2,7 +2,6 @@
 id: 2jdhvpe3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-17-latin-america-flexes-its-muscles
 title: Latin America Flexes Its Muscles
 published: '2002-08-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q1356c22
 kind: event
 lang: en
-path: /en/events/2007/bangkok07/grand-prixbangkok
 title: Grand Prix–Bangkok
 published: null
 column_slug: null

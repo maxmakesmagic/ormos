@@ -2,7 +2,6 @@
 id: 4wxawmfz
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/day-1-introduction
 title: Day 1 Introduction
 published: null
 column_slug: null

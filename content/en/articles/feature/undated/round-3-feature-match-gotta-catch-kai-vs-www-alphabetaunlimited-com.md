@@ -2,7 +2,6 @@
 id: 8qhstesb
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-feature-match-gotta-catch-kai-vs-www-alphabetaunlimited-com
 title: 'Round 3 Feature Match: Gotta Catch Kai vs. www.AlphaBetaUnlimited.com'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5z6qnfyq
 kind: deck
 lang: en
-path: /en/decks/mol274459-5z6qnfyq
 title: Magic Online Premier Event Top 8 Decklists (mol274459)
 published: null
 event_code: null

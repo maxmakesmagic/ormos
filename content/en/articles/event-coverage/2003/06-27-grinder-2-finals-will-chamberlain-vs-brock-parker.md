@@ -2,7 +2,6 @@
 id: 82q23r0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-2-finals-will-chamberlain-vs-brock-parker
 title: 'Grinder 2 Finals: Will Chamberlain vs. BRock Parker'
 published: '2003-06-27'
 column_slug: event-coverage

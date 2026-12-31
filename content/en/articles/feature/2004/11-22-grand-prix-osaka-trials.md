@@ -2,7 +2,6 @@
 id: 4w6t8k8b
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-22-grand-prix-osaka-trials
 title: Grand Prix - Osaka Trials
 published: '2004-11-22'
 column_slug: feature

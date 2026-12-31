@@ -2,7 +2,6 @@
 id: dr1m39zp
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-13-grand-prix-copenhagen
 title: Grand Prix - Copenhagen
 published: '2005-09-13'
 column_slug: feature

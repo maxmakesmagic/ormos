@@ -2,7 +2,6 @@
 id: tf781mpb
 kind: event
 lang: en
-path: /en/events/2013/ptthe/choose-your-weapon
 title: Choose Your Weapon
 published: '2013-10-11'
 column_slug: null

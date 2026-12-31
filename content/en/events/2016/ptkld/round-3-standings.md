@@ -2,7 +2,6 @@
 id: 7346va6w
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-14'
 column_slug: null

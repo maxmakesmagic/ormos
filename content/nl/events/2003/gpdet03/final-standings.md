@@ -2,7 +2,6 @@
 id: h19g3bhe
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/final-standings
 title: Final Standings
 published: null
 column_slug: null

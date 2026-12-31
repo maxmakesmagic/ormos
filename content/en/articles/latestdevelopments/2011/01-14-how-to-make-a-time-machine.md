@@ -2,7 +2,6 @@
 id: v224v6nx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/01-14-how-to-make-a-time-machine
 title: How to Make a Time Machine
 published: '2011-01-14'
 column_slug: latestdevelopments

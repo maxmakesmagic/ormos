@@ -2,7 +2,6 @@
 id: exy6ba8s
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-01-sketches-defiler-of-souls
 title: 'Sketches: Defiler of Souls'
 published: '2009-06-01'
 column_slug: arcana

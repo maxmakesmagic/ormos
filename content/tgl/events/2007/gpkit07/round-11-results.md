@@ -2,7 +2,6 @@
 id: 34jha7h7
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

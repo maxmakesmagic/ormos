@@ -2,7 +2,6 @@
 id: 7a8qgh4c
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-5-results
 title: Round 5 Results
 published: '2010-08-14'
 column_slug: null

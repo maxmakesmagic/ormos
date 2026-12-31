@@ -2,7 +2,6 @@
 id: 0qbv9601
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-14-when-antoninos-attack
 title: 'Round 14: When Antoninos Attack'
 published: '2007-04-21'
 column_slug: event-coverage

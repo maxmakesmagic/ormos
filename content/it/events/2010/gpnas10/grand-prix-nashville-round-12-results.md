@@ -2,7 +2,6 @@
 id: wtt176a5
 kind: event
 lang: it
-path: /it/events/2010/gpnas10/grand-prix-nashville-round-12-results
 title: Grand Prix-Nashville Round 12 Results
 published: '2010-11-20'
 column_slug: null

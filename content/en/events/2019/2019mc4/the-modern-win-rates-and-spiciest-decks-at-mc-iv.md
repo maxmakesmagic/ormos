@@ -2,7 +2,6 @@
 id: 2thbjpp0
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/the-modern-win-rates-and-spiciest-decks-at-mc-iv
 title: The Modern Win Rates and Spiciest Decks at MC IV
 published: '2019-07-28'
 column_slug: null

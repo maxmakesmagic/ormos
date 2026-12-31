@@ -50,10 +50,7 @@ def test_crossword_pages(tmp_path: Path) -> None:
     article = "/en/articles/arcana/2007/09-19-crossword"
     write_new(
         root / f"content{article}.md",
-        f"---\nid: l\nkind: article\npath: {article}\ntitle: Lorwyn\n---\n"
-        + _PUZZLE
-        + "\n"
-        + _NOTE,
+        "---\nid: l\nkind: article\ntitle: Lorwyn\n---\n" + _PUZZLE + "\n" + _NOTE,
     )
     write_new(
         root / "sets/future-sight/index.md",
@@ -159,7 +156,7 @@ def test_acrostic_minisite(tmp_path: Path) -> None:
     alias = "http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/morningtide/acrostic"
     write_new(
         root / f"content{article}.md",
-        f"---\nid: m\nkind: article\npath: {article}\ntitle: More\n---\n"
+        f"---\nid: m\nkind: article\ntitle: More\n---\n"
         f"[this puzzle](https://web.archive.org/web/20080114000000/{alias})",
     )
     write_new(

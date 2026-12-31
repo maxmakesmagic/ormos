@@ -2,7 +2,6 @@
 id: kfrtthwd
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-05-27'
 column_slug: null

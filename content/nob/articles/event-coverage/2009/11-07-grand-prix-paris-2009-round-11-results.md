@@ -2,7 +2,6 @@
 id: 5djp47rv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/11-07-grand-prix-paris-2009-round-11-results
 title: 'Grand Prix Paris 2009: Round 11 Results'
 published: '2009-11-07'
 column_slug: event-coverage

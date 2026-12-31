@@ -2,7 +2,6 @@
 id: jes1tzvb
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-09-27/modern-preliminary
 title: Modern Preliminary
 published: '2022-09-27'
 column_slug: null

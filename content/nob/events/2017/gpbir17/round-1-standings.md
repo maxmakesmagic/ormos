@@ -2,7 +2,6 @@
 id: cx5wbv4y
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-08-12'
 column_slug: null

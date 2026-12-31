@@ -2,7 +2,6 @@
 id: znkf2ys5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/04-24-the-bug-report-blues
 title: The Bug Report Blues
 published: '2007-04-24'
 column_slug: seriousfun

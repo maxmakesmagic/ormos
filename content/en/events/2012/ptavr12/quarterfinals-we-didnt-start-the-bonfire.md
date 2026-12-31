@@ -2,7 +2,6 @@
 id: gy2brsa7
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/quarterfinals-we-didnt-start-the-bonfire
 title: 'Quarterfinals: We Didn''t Start the Bonfire'
 published: '2012-05-13'
 column_slug: null

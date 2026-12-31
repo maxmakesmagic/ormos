@@ -2,7 +2,6 @@
 id: 50y5bjt6
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/02-18-no-fear
 title: No Fear!
 published: '2004-02-18'
 column_slug: singlecardstrategies

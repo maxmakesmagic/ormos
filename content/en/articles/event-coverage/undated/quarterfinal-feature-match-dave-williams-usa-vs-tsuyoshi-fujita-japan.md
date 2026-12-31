@@ -2,7 +2,6 @@
 id: 4gd1d4wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-dave-williams-usa-vs-tsuyoshi-fujita-japan
 title: 'Quarterfinal Feature Match: Dave Williams (USA) vs. Tsuyoshi Fujita (Japan)'
 published: null
 column_slug: event-coverage

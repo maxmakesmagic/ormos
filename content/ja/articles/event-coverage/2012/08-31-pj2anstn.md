@@ -2,7 +2,6 @@
 id: pj2anstn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/08-31-pj2anstn
 title: キューブ・ドラフトの道しるべ
 published: '2012-08-31'
 column_slug: event-coverage

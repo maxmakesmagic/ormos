@@ -2,7 +2,6 @@
 id: kwsz9cvx
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-20-streets-of-new-capenna-release-notes
 title: Streets of New Capenna Release Notes
 published: '2022-04-20'
 column_slug: feature

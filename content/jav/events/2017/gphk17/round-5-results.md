@@ -2,7 +2,6 @@
 id: 8r5yswge
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-10-28'
 column_slug: null

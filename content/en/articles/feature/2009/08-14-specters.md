@@ -2,7 +2,6 @@
 id: psmeb2wv
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-14-specters
 title: Specters
 published: '2009-08-14'
 column_slug: feature

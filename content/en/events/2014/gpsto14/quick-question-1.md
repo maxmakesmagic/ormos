@@ -2,7 +2,6 @@
 id: n8scvhk8
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/quick-question-1
 title: 'QUICK QUESTION #1'
 published: '2014-10-25'
 column_slug: null

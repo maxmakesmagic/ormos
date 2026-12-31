@@ -2,7 +2,6 @@
 id: f8022evx
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-12-christophe-lippert-vs-jeroen-remie
 title: 'Round 12: Christophe Lippert vs. Jeroen Remie'
 published: null
 column_slug: null

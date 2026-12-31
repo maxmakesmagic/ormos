@@ -2,7 +2,6 @@
 id: 1k6x6nsm
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-deck-tech-elves-with-pierre-canali
 title: 'Video Deck Tech: Elves! with Pierre Canali'
 published: '2010-12-10'
 column_slug: null

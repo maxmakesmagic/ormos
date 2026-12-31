@@ -2,7 +2,6 @@
 id: 08b52rzs
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/quarterfinals-patrick-mello-vs-pierre-malherbaud
 title: 'Quarterfinals: Patrick Mello vs. Pierre Malherbaud'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: drrdd5ef
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-player-list
 title: Player List
 published: '2003-05-08'
 column_slug: event-coverage

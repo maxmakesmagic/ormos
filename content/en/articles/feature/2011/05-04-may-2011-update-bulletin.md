@@ -2,7 +2,6 @@
 id: 6kb35m32
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-04-may-2011-update-bulletin
 title: May 2011 Update Bulletin
 published: '2011-05-04'
 column_slug: feature

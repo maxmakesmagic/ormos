@@ -2,7 +2,6 @@
 id: ze9kk7pv
 kind: event
 lang: fr
-path: /fr/events/2011/frnat11/france-nationals-day-2-coverage
 title: 'France Nationals: Day 2 Coverage'
 published: '2011-07-23'
 column_slug: null

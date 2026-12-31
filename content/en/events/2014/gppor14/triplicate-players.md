@@ -2,7 +2,6 @@
 id: qa0bf9wc
 kind: event
 lang: en
-path: /en/events/2014/gppor14/triplicate-players
 title: TRIPLICATE PLAYERS
 published: '2014-08-09'
 column_slug: null

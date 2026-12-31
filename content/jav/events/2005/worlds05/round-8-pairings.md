@@ -2,7 +2,6 @@
 id: n2bp1rr8
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q8vp3k9c
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/04-27-go-go-eldrazi-2
 title: Go Go Eldrazi!
 published: '2010-04-27'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 00a6vsy4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-3-friendly-rivalry-fierce-battles
 title: 'Round 3: Friendly Rivalry, Fierce Battles'
 published: '2006-06-16'
 column_slug: event-coverage

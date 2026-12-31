@@ -2,7 +2,6 @@
 id: 0khkd8fz
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/06-17-new-toys
 title: New Toys
 published: '2010-06-17'
 column_slug: top-decks

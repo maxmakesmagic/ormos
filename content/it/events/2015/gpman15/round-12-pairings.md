@@ -2,7 +2,6 @@
 id: k6yx3d7m
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-01-04'
 column_slug: null

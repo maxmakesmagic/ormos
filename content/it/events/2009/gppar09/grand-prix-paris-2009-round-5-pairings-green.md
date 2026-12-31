@@ -2,7 +2,6 @@
 id: 7xz588qk
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-5-pairings-green
 title: 'Grand Prix Paris 2009: Round 5 Pairings Green'
 published: '2009-11-07'
 column_slug: null

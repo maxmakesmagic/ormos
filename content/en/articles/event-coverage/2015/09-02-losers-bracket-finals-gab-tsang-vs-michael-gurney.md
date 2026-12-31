@@ -2,7 +2,6 @@
 id: vfzake3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-losers-bracket-finals-gab-tsang-vs-michael-gurney
 title: 'Losers'' Bracket Finals: Gab Tsang vs. Michael Gurney'
 published: '2015-09-02'
 column_slug: event-coverage

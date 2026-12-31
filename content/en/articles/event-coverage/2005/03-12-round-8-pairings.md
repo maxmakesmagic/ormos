@@ -2,7 +2,6 @@
 id: bgmvgm1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-8-pairings
 title: Round 8 Pairings
 published: '2005-03-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tjmh5s9k
 kind: event
 lang: en
-path: /en/events/2022/sealed-bfz-block-champ-qual-2016-02-23-0/sealed-bfz-block-champ-qual
 title: Sealed BFZ Block Champ Qual
 published: '2016-02-23'
 column_slug: null

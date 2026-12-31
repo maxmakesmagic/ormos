@@ -2,7 +2,6 @@
 id: tazm6n0t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-1-results
 title: Grand Prix Atlanta 2011 White Round 1 Results
 published: '2011-01-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aaqn15j8
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-8-standings
 title: 'Grand Prix–Yokohama: Round 8 Standings'
 published: '2010-03-20'
 column_slug: null

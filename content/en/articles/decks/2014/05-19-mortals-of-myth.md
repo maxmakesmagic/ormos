@@ -2,7 +2,6 @@
 id: mcs331fy
 kind: article
 lang: en
-path: /en/articles/decks/2014/05-19-mortals-of-myth
 title: Mortals of Myth
 published: '2014-05-19'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: h1xvq6jp
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2010/06-04-grand-prix-sendai-round-10-pairings
 title: Grand Prix-Sendai Round 10 Pairings
 published: '2010-06-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 41benk5m
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2014-06-25-0/pauper-event
 title: Pauper Event
 published: '2014-06-25'
 column_slug: null

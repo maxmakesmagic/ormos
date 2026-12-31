@@ -2,7 +2,6 @@
 id: rh524s2v
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

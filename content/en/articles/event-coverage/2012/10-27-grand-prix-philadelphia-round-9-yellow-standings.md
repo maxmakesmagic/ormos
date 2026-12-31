@@ -2,7 +2,6 @@
 id: tc5qgnh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-standings
 title: Grand Prix Philadelphia Round 9 Yellow Standings
 published: '2012-10-27'
 column_slug: event-coverage

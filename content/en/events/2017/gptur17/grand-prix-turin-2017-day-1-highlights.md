@@ -2,7 +2,6 @@
 id: gywfe94g
 kind: event
 lang: en
-path: /en/events/2017/gptur17/grand-prix-turin-2017-day-1-highlights
 title: Grand Prix Turin 2017 Day 1 Highlights
 published: '2017-09-02'
 column_slug: null

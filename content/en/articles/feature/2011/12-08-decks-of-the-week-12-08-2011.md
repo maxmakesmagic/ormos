@@ -2,7 +2,6 @@
 id: hjaxn6eg
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-08-decks-of-the-week-12-08-2011
 title: 'Decks of the Week: 12/08/2011'
 published: '2011-12-08'
 column_slug: feature

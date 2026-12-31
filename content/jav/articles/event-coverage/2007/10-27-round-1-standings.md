@@ -2,7 +2,6 @@
 id: mjmsr3a9
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-1-standings
 title: Round 1 Standings
 published: '2007-10-27'
 column_slug: event-coverage

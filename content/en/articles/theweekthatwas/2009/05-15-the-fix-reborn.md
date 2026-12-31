@@ -2,7 +2,6 @@
 id: 3ndmws8d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/05-15-the-fix-reborn
 title: The Fix Reborn
 published: '2009-05-15'
 column_slug: theweekthatwas

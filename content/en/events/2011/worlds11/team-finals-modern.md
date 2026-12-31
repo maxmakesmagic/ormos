@@ -2,7 +2,6 @@
 id: 409x3x3r
 kind: event
 lang: en
-path: /en/events/2011/worlds11/team-finals-modern
 title: Team Finals – Modern
 published: '2011-11-19'
 column_slug: null

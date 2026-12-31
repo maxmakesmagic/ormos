@@ -2,7 +2,6 @@
 id: 3e1k8cev
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-iv-18-20-modern-match-point-decklists-3e1k8cev
 title: Mythic Championship IV 18-20 Modern Match Point Decklists
 published: 2019-07-28
 event_code: null

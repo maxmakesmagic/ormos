@@ -2,7 +2,6 @@
 id: pfxpc7qj
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/masters-finals-draft-analysis
 title: Masters Finals Draft Analysis
 published: null
 column_slug: null

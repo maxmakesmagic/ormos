@@ -2,7 +2,6 @@
 id: fmy7b1y7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/07-20-the-silver-lining
 title: The Silver Lining
 published: '2009-07-20'
 column_slug: makingmagic

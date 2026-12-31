@@ -2,7 +2,6 @@
 id: 90cfdade
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/quarterfinals-jeff-cunningham-vs-jacob-rabinowitz
 title: 'Quarterfinals: Jeff Cunningham vs. Jacob Rabinowitz'
 published: null
 column_slug: null

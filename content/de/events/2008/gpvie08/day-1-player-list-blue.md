@@ -2,7 +2,6 @@
 id: d5kg1pyd
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: null
 column_slug: null

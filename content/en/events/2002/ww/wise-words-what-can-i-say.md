@@ -2,7 +2,6 @@
 id: 1542v0e6
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-what-can-i-say
 title: 'Wise Words: What Can I Say?'
 published: null
 column_slug: null

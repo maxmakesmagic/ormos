@@ -2,7 +2,6 @@
 id: 4j69fssh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-pro-tour-avacyn-restored-barcelonaround-16-pairings
 title: Pro Tour Avacyn Restored BarcelonaRound 16 Pairings
 published: '2012-05-12'
 column_slug: event-coverage

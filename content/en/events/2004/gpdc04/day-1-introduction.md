@@ -2,7 +2,6 @@
 id: 6hktprsg
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/day-1-introduction
 title: Day 1 Introduction
 published: null
 column_slug: null

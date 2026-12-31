@@ -2,7 +2,6 @@
 id: npr82j9z
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-19-wallpapers-of-the-week-duels-of-the-planeswalkers-2
 title: 'Wallpapers of the Week: Duels of the Planeswalkers'
 published: '2009-06-19'
 column_slug: arcana

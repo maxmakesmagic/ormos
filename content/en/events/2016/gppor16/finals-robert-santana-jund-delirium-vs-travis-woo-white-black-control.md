@@ -2,7 +2,6 @@
 id: nrs158jn
 kind: event
 lang: en
-path: /en/events/2016/gppor16/finals-robert-santana-jund-delirium-vs-travis-woo-white-black-control
 title: 'Finals: Robert Santana (Jund Delirium) vs. Travis Woo (White-Black Control)'
 published: '2016-08-14'
 column_slug: null

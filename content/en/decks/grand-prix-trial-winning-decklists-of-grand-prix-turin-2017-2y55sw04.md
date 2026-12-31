@@ -2,7 +2,6 @@
 id: 2y55sw04
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-turin-2017-2y55sw04
 title: Grand Prix Trial Winning Decklists of Grand Prix Turin 2017
 published: 2017-09-02
 event_code: null

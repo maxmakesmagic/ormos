@@ -2,7 +2,6 @@
 id: 8xe0w3ef
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/finale-josh-rider-contre-nathon-braymore
 title: 'Finale : Josh Rider contre Nathon Braymore'
 published: null
 column_slug: null

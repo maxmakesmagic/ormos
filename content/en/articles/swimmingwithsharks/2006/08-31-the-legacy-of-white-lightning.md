@@ -2,7 +2,6 @@
 id: 986qa6b8
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/08-31-the-legacy-of-white-lightning
 title: The Legacy of White Lightning!
 published: '2006-08-31'
 column_slug: swimmingwithsharks

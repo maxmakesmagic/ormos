@@ -2,7 +2,6 @@
 id: xdn8j0t0
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/11-18-general-mayhem-3
 title: General Mayhem
 published: '2008-11-18'
 column_slug: seriousfun

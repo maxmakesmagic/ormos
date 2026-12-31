@@ -2,7 +2,6 @@
 id: c6p8d55t
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-4-pairings-by-table-2
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

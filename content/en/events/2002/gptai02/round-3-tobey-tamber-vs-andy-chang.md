@@ -2,7 +2,6 @@
 id: gs4bjw6t
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-3-tobey-tamber-vs-andy-chang
 title: 'Round 3: Tobey Tamber vs. Andy Chang'
 published: null
 column_slug: null

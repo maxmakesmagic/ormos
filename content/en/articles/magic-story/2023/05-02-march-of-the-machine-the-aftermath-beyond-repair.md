@@ -2,7 +2,6 @@
 id: 65bay2p3
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/05-02-march-of-the-machine-the-aftermath-beyond-repair
 title: 'March of the Machine: The Aftermath | Beyond Repair'
 published: '2023-05-02'
 column_slug: magic-story

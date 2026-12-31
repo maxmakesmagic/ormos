@@ -2,7 +2,6 @@
 id: 62qwsny8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-1-standings-blue-bracket
 title: 'Round 1: Standings (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

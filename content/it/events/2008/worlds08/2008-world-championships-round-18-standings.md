@@ -2,7 +2,6 @@
 id: gs2jgxwd
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-18-standings
 title: '2008 World Championships: Round 18 Standings'
 published: null
 column_slug: null

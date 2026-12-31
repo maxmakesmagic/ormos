@@ -2,7 +2,6 @@
 id: stvewbm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-los-angeles-2000
 title: Pro Tour-Los Angeles 2000
 published: null
 column_slug: event-coverage

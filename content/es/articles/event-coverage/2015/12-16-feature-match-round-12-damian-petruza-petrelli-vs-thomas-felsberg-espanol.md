@@ -2,7 +2,6 @@
 id: ssasawdk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-feature-match-round-12-damian-petruza-petrelli-vs-thomas-felsberg-espanol
 title: 'Feature Match Round 12: Damian "Petruza" Petrelli vs. Thomas Felsberg (Espanol)'
 published: '2015-12-16'
 column_slug: event-coverage

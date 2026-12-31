@@ -2,7 +2,6 @@
 id: k5yw8eb4
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/10-03-eldraine-split-sapphire-division-top-4-preview
 title: Eldraine Split Sapphire Division Top 4 Preview
 published: '2019-10-03'
 column_slug: competitive-gaming

@@ -2,7 +2,6 @@
 id: agyz1hwr
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-10-white-pairings
 title: Grand Prix-Nashville Round 10 White Pairings
 published: '2010-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p40tf0jv
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-28-september-magic-tournament-rules-release-notes
 title: September Magic Tournament Rules Release Notes
 published: '2020-09-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vb1rh93e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-6-results
 title: ROUND 6 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

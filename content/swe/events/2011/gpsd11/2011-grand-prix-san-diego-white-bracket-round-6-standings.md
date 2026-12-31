@@ -2,7 +2,6 @@
 id: npg7x4gb
 kind: event
 lang: swe
-path: /swe/events/2011/gpsd11/2011-grand-prix-san-diego-white-bracket-round-6-standings
 title: 2011 Grand Prix San Diego White Bracket Round 6 Standings
 published: '2011-11-12'
 column_slug: null

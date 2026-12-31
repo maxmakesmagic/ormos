@@ -2,7 +2,6 @@
 id: we3c34k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-06-coverage-of-2003-event-horizons-invitational
 title: Coverage of 2003 Event Horizons Invitational
 published: '2003-06-06'
 column_slug: event-coverage

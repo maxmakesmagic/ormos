@@ -2,7 +2,6 @@
 id: mq1swfzr
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/gateway-semifinals-victor-van-den-broek-vs-ben-rubin
 title: 'Gateway Semifinals: Victor van den Broek vs. Ben Rubin'
 published: null
 column_slug: null

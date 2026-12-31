@@ -2,7 +2,6 @@
 id: d0kb2g98
 kind: event
 lang: en
-path: /en/events/2016/gptok16/fact-sheet-grand-prix-tokyo
 title: FACT SHEET GRAND PRIX TOKYO
 published: null
 column_slug: null

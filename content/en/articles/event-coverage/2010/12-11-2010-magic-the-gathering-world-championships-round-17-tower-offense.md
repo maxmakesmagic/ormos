@@ -2,7 +2,6 @@
 id: zxpkerpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-11-2010-magic-the-gathering-world-championships-round-17-tower-offense
 title: '2010 Magic: The Gathering World Championships Round 17: Tower Offense'
 published: '2010-12-11'
 column_slug: event-coverage

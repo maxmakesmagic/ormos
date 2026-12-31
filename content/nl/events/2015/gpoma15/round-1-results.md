@@ -2,7 +2,6 @@
 id: a3rm2cbv
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-01-10'
 column_slug: null

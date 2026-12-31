@@ -2,7 +2,6 @@
 id: msphx2md
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-02-22/legacy-league
 title: Legacy League
 published: '2020-02-22'
 column_slug: null

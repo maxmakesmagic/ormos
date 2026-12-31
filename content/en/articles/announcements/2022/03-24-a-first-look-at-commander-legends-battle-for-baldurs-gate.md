@@ -2,7 +2,6 @@
 id: 51gv1d2f
 kind: article
 lang: en
-path: /en/articles/announcements/2022/03-24-a-first-look-at-commander-legends-battle-for-baldurs-gate
 title: 'A First Look at Commander Legends: Battle for Baldur''s Gate'
 published: '2022-03-24'
 column_slug: announcements

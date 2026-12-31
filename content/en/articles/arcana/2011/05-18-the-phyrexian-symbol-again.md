@@ -2,7 +2,6 @@
 id: ajk2sdjw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-18-the-phyrexian-symbol-again
 title: The Phyrexian Symbol (Again)
 published: '2011-05-18'
 column_slug: arcana

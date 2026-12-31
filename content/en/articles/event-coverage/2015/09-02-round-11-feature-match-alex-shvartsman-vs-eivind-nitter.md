@@ -2,7 +2,6 @@
 id: wbja23xy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-feature-match-alex-shvartsman-vs-eivind-nitter
 title: 'Round 11 Feature Match: Alex Shvartsman vs. Eivind Nitter'
 published: '2015-09-02'
 column_slug: event-coverage

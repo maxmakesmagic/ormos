@@ -2,7 +2,6 @@
 id: vpsa93tm
 kind: event
 lang: en
-path: /en/events/2004/webcast/magic-the-gathering-pro-tour-classic-video
 title: 'Magic: The Gathering Pro Tour Classic Video'
 published: null
 column_slug: null

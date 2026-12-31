@@ -2,7 +2,6 @@
 id: 5j3ae9gn
 kind: event
 lang: en
-path: /en/events/2015/gphk15/whats-the-pick
 title: What's the Pick?
 published: '2015-08-09'
 column_slug: null

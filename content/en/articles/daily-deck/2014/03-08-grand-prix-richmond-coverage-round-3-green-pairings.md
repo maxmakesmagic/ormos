@@ -2,7 +2,6 @@
 id: qcepqggz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-3-green-pairings
 title: Grand Prix Richmond Coverage Round 3 Green Pairings
 published: '2014-03-08'
 column_slug: daily-deck

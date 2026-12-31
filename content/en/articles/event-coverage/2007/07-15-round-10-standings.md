@@ -2,7 +2,6 @@
 id: 808zx666
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-15-round-10-standings
 title: Round 10 Standings
 published: '2007-07-15'
 column_slug: event-coverage

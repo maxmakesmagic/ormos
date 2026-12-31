@@ -2,7 +2,6 @@
 id: 0cz1854x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-australian-national-championships-judges-list
 title: 2001 Australian National Championships Judges List
 published: '2000-01-01'
 column_slug: event-coverage

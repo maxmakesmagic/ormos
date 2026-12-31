@@ -2,7 +2,6 @@
 id: sx0aemra
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-06-03/pauper-daily
 title: Pauper Daily
 published: '2015-06-03'
 column_slug: null

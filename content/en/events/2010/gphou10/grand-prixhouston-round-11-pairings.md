@@ -2,7 +2,6 @@
 id: jtf3xd44
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-11-pairings
 title: 'Grand Prix–Houston: Round 11 Pairings'
 published: '2010-04-03'
 column_slug: null

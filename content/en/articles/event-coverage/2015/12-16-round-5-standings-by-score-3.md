@@ -2,7 +2,6 @@
 id: kqm9brsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-standings-by-score-3
 title: Round 5 Standings (By Score)
 published: '2015-12-16'
 column_slug: event-coverage

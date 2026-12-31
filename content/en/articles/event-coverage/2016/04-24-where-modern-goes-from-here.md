@@ -2,7 +2,6 @@
 id: xhxdbmtw
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/04-24-where-modern-goes-from-here
 title: Where Modern Goes from Here
 published: '2016-04-24'
 column_slug: event-coverage

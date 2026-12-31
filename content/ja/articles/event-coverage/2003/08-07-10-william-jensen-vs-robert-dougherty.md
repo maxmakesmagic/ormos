@@ -2,7 +2,6 @@
 id: w07bqr2t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-10-william-jensen-vs-robert-dougherty
 title: 'ラウンド 10: William Jensen vs. Robert Dougherty'
 published: '2003-08-07'
 column_slug: event-coverage

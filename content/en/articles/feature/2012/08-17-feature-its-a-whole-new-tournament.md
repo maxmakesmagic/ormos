@@ -2,7 +2,6 @@
 id: mf5qxm3e
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-17-feature-its-a-whole-new-tournament
 title: 'Feature: It''s a Whole New Tournament'
 published: '2012-08-17'
 column_slug: feature

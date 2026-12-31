@@ -2,7 +2,6 @@
 id: ked0zr19
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-21-mistform-ultimus-watch-morningtide-edition
 title: Mistform Ultimus Watch – Morningtide Edition
 published: '2008-01-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bg5k36cn
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-something-to-do-louisville-kentucky
 title: 'Worldwake Game Day: Something To Do, Louisville, Kentucky'
 published: null
 column_slug: null

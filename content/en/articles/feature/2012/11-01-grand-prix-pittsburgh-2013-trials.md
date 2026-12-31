@@ -2,7 +2,6 @@
 id: s3v9y3ms
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-01-grand-prix-pittsburgh-2013-trials
 title: Grand Prix Pittsburgh 2013 Trials
 published: '2012-11-01'
 column_slug: feature

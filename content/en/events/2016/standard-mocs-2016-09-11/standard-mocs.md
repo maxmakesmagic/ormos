@@ -2,7 +2,6 @@
 id: w8820r00
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-09-11/standard-mocs
 title: Standard MOCS
 published: '2016-09-11'
 column_slug: null

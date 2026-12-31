@@ -2,7 +2,6 @@
 id: y0j5xjtt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-feature-match-ben-ronaldson-england-vs-sigurd-eskeland-norway
 title: 'Round 12 Feature Match: Ben Ronaldson (England) vs. Sigurd Eskeland (Norway)'
 published: null
 column_slug: event-coverage

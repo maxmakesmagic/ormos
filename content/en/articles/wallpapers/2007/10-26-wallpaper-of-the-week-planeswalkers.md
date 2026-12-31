@@ -2,7 +2,6 @@
 id: zd33p267
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/10-26-wallpaper-of-the-week-planeswalkers
 title: 'Wallpaper of the Week: Planeswalkers'
 published: '2007-10-26'
 column_slug: wallpapers

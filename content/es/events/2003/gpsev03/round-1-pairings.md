@@ -2,7 +2,6 @@
 id: te03brg3
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

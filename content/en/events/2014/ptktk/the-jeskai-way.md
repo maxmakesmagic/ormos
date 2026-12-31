@@ -2,7 +2,6 @@
 id: 1hkmj1ks
 kind: event
 lang: en
-path: /en/events/2014/ptktk/the-jeskai-way
 title: THE JESKAI WAY
 published: '2014-10-11'
 column_slug: null

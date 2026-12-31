@@ -2,7 +2,6 @@
 id: hq95bfk8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-1-results
 title: Round 1 Results
 published: '2004-06-12'
 column_slug: event-coverage

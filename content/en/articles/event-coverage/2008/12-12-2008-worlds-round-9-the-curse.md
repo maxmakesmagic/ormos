@@ -2,7 +2,6 @@
 id: 9hk8dyta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-round-9-the-curse
 title: '2008 Worlds Round 9: The Curse'
 published: '2008-12-12'
 column_slug: event-coverage

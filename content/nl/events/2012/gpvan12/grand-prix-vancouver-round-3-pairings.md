@@ -2,7 +2,6 @@
 id: vnwmctrk
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-3-pairings
 title: Grand Prix Vancouver Round 3 Pairings
 published: '2012-06-23'
 column_slug: null

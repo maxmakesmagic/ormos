@@ -2,7 +2,6 @@
 id: 07v3zx31
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-03-sketches-windswept-heath
 title: 'Sketches: Windswept Heath'
 published: '2003-04-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7x4sz23z
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-odysseys-transformation
 title: Wise Words - Odyssey's Transformation
 published: '2002-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: th7jdxe3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-spotlight-draft-draft-4-pod-3
 title: 'Spotlight Draft: Draft 4, Pod 3'
 published: '2000-01-01'
 column_slug: event-coverage

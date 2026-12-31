@@ -2,7 +2,6 @@
 id: 3q3xmcz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby
 title: Feature Match Round Eleven - Dave Humpherys vs Cassius Weathersby
 published: null
 column_slug: event-coverage

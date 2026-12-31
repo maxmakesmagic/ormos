@@ -2,7 +2,6 @@
 id: 55qz20e6
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-9-results-blue-bracket
 title: 'Round 9: Results (Blue Bracket)'
 published: '2006-02-19'
 column_slug: event-coverage

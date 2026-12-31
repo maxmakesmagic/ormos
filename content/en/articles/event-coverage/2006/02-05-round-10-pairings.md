@@ -2,7 +2,6 @@
 id: nx6bf8f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-10-pairings
 title: 'Round 10: Pairings'
 published: '2006-02-05'
 column_slug: event-coverage

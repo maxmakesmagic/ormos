@@ -2,7 +2,6 @@
 id: 80t4ehs0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/01-25-win-by-the-skin-of-your-wing
 title: Win by the Skin of Your Wing
 published: '2011-01-25'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 84fnhy7h
 kind: event
 lang: en
-path: /en/events/2002/worlds02/top-8-profile-carlos-eduardo-romao
 title: 'Top 8 Profile: Carlos Eduardo Romao'
 published: null
 column_slug: null

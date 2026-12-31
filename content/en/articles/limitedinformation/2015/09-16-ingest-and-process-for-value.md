@@ -2,7 +2,6 @@
 id: hfd8qzw2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/09-16-ingest-and-process-for-value
 title: Ingest and Process for Value
 published: '2015-09-16'
 column_slug: limitedinformation

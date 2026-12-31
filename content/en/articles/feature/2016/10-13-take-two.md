@@ -2,7 +2,6 @@
 id: 77dwsetf
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-13-take-two
 title: Take Two
 published: '2016-10-13'
 column_slug: feature

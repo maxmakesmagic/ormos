@@ -2,7 +2,6 @@
 id: gtq1bw8z
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/o-captain-my-captain
 title: O Captain! My Captain!
 published: '2015-12-11'
 column_slug: null

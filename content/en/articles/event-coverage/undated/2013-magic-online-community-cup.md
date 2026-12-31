@@ -2,7 +2,6 @@
 id: g0nqb70m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2013-magic-online-community-cup
 title: 2013 Magic Online Community Cup
 published: null
 column_slug: event-coverage

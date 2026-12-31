@@ -2,7 +2,6 @@
 id: ewg09f65
 kind: event
 lang: en
-path: /en/events/2008/gptai08/day-2-players-by-country
 title: Day 2 Players by Country
 published: '2008-11-27'
 column_slug: null

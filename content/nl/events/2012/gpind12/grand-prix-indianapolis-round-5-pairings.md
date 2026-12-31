@@ -2,7 +2,6 @@
 id: rhedgw85
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-5-pairings
 title: Grand Prix Indianapolis Round 5 Pairings
 published: '2012-03-10'
 column_slug: null

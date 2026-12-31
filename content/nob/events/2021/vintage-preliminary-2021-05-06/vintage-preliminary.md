@@ -2,7 +2,6 @@
 id: acka9edr
 kind: event
 lang: nob
-path: /nob/events/2021/vintage-preliminary-2021-05-06/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qq9fmxc
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/deck-tech-blue-black-aristocrats-with-christian-calcano-and-pascal-maynard
 title: 'Deck Tech: Blue-Black Aristocrats with Christian Calcano and Pascal Maynard'
 published: '2015-10-17'
 column_slug: null

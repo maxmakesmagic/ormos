@@ -2,7 +2,6 @@
 id: aewj643w
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-08-11/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-08-11'
 column_slug: null

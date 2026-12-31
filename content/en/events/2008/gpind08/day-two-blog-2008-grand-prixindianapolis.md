@@ -2,7 +2,6 @@
 id: y18mmvr7
 kind: event
 lang: en
-path: /en/events/2008/gpind08/day-two-blog-2008-grand-prixindianapolis
 title: Day Two Blog - 2008 Grand Prix–Indianapolis!
 published: null
 column_slug: null

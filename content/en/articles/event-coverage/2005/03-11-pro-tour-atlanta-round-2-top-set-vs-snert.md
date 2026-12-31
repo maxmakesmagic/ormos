@@ -2,7 +2,6 @@
 id: 7d6y4tzz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-2-top-set-vs-snert
 title: 'Pro Tour Atlanta Round 2: Top Set vs. Snert'
 published: '2005-03-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 86bx5k1h
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/final-standings
 title: FINAL STANDINGS
 published: '2015-05-18'
 column_slug: null

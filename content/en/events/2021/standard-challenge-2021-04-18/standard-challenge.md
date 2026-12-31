@@ -2,7 +2,6 @@
 id: t60jv19r
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-04-18/standard-challenge
 title: Standard Challenge
 published: '2021-04-18'
 column_slug: null

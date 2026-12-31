@@ -2,7 +2,6 @@
 id: 0qqnekc0
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-5-eric-froehlich-vs-tom-van-de-logt
 title: 'Round 5: Eric Froehlich vs. Tom Van de Logt'
 published: null
 column_slug: null

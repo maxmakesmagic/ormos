@@ -2,7 +2,6 @@
 id: qj414pns
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/drafting-with-22-william-jensen
 title: Drafting with (22) William Jensen
 published: '2016-04-17'
 column_slug: null

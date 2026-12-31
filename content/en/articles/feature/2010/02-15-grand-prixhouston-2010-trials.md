@@ -2,7 +2,6 @@
 id: jypfx2ar
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-grand-prixhouston-2010-trials
 title: Grand Prix–Houston 2010 Trials
 published: '2010-02-15'
 column_slug: feature

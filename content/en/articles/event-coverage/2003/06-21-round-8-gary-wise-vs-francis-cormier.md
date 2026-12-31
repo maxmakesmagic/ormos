@@ -2,7 +2,6 @@
 id: bkn9m8ny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-8-gary-wise-vs-francis-cormier
 title: 'Round 8: Gary Wise vs. Francis Cormier'
 published: '2003-06-21'
 column_slug: event-coverage

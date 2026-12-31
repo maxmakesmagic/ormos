@@ -2,7 +2,6 @@
 id: ftd1ppm1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/06-04-shiny-new-toys
 title: Shiny New Toys
 published: '2014-06-04'
 column_slug: from-the-lab

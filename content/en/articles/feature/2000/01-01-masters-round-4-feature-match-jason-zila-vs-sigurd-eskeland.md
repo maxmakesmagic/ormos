@@ -2,7 +2,6 @@
 id: xmvf607w
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-round-4-feature-match-jason-zila-vs-sigurd-eskeland
 title: 'Masters Round 4 Feature Match: Jason Zila vs. Sigurd Eskeland'
 published: '2000-01-01'
 column_slug: feature

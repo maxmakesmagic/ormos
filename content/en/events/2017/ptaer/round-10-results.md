@@ -2,7 +2,6 @@
 id: z2w44yse
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-02-04'
 column_slug: null

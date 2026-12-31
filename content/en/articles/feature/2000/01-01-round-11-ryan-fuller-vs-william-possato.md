@@ -2,7 +2,6 @@
 id: f1ks4k4j
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-11-ryan-fuller-vs-william-possato
 title: 'Round 11: Ryan Fuller vs. William Possato'
 published: '2000-01-01'
 column_slug: feature

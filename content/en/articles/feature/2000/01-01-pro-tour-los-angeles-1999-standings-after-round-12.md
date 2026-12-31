@@ -2,7 +2,6 @@
 id: 1nd81zzh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-standings-after-round-12
 title: Pro Tour-Los Angeles 1999 Standings after Round 12
 published: '2000-01-01'
 column_slug: feature

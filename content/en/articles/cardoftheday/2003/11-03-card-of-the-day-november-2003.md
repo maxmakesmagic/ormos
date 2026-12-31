@@ -2,7 +2,6 @@
 id: 4dc2m3v3
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/11-03-card-of-the-day-november-2003
 title: Card of the Day - November, 2003
 published: '2003-11-03'
 column_slug: cardoftheday

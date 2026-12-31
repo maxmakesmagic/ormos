@@ -2,7 +2,6 @@
 id: jczx1040
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/friday-night-magic-participating-stores
 title: Friday Night Magic Participating Stores
 published: null
 column_slug: event-coverage

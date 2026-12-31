@@ -2,7 +2,6 @@
 id: a58dkpt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-day-2
 title: Grand Prix Paris Day 2
 published: '2011-02-13'
 column_slug: event-coverage

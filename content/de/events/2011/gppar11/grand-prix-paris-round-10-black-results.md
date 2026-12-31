@@ -2,7 +2,6 @@
 id: 959wtt3e
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-10-black-results
 title: Grand Prix Paris Round 10 Black Results
 published: '2011-02-12'
 column_slug: null

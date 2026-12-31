@@ -2,7 +2,6 @@
 id: 8gdesewn
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-05-underwater-and-unscrupulous
 title: Underwater and Unscrupulous
 published: '2002-02-05'
 column_slug: feature

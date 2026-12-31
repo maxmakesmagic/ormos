@@ -2,7 +2,6 @@
 id: hnx23ybj
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/04-27-amonkhet-grand-prix-and-dreamhack-goodness
 title: Amonkhet Grand Prix and Dreamhack Goodness
 published: '2017-04-27'
 column_slug: organized-play

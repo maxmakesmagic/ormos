@@ -2,7 +2,6 @@
 id: b3fjx00r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/scheinin-beats-them-black-and-blue
 title: Scheinin Beats Them Black and Blue
 published: null
 column_slug: event-coverage

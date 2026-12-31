@@ -2,7 +2,6 @@
 id: p0064hfz
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-43
 title: 2008 Regionals
 published: null
 column_slug: null

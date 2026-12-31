@@ -2,7 +2,6 @@
 id: 3kg5w73y
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-16-pairings
 title: Grand Prix Yokohama Round 16 Pairings
 published: '2012-06-24'
 column_slug: null

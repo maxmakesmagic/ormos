@@ -2,7 +2,6 @@
 id: gq9qx5rt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-2-results-by-player
 title: Round 2 Results (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

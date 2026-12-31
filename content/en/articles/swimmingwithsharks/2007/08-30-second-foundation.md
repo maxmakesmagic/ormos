@@ -2,7 +2,6 @@
 id: mt563jeh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/08-30-second-foundation
 title: Second Foundation
 published: '2007-08-30'
 column_slug: swimmingwithsharks

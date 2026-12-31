@@ -2,7 +2,6 @@
 id: c91jn9w8
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-11-feature-match
 title: 'Round 11 Feature Match:'
 published: null
 column_slug: null

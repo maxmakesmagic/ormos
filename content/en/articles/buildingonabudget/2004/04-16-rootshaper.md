@@ -2,7 +2,6 @@
 id: scr0s52k
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/04-16-rootshaper
 title: Rootshaper
 published: '2004-04-16'
 column_slug: buildingonabudget

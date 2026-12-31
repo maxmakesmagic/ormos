@@ -2,7 +2,6 @@
 id: zy5g22y0
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-05-13'
 column_slug: null

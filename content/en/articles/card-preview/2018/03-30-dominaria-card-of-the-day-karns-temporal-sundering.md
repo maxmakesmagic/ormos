@@ -2,7 +2,6 @@
 id: vrk1m4c5
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/03-30-dominaria-card-of-the-day-karns-temporal-sundering
 title: 'Dominaria Card of the Day: Karn''s Temporal Sundering'
 published: '2018-03-30'
 column_slug: card-preview

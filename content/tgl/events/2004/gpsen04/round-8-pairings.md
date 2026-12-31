@@ -2,7 +2,6 @@
 id: w5mqwnz5
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

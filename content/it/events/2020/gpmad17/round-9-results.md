@@ -2,7 +2,6 @@
 id: r9jkw62n
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-12-09'
 column_slug: null

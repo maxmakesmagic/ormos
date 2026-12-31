@@ -2,7 +2,6 @@
 id: qwwzwyyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-redlined
 title: 'Semifinals: Redlined'
 published: null
 column_slug: event-coverage

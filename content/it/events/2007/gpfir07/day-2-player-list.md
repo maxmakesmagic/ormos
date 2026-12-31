@@ -2,7 +2,6 @@
 id: 2c5xhcen
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

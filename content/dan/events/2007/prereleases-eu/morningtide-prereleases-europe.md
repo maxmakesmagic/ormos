@@ -2,7 +2,6 @@
 id: 81ecbtc0
 kind: event
 lang: dan
-path: /dan/events/2007/prereleases-eu/morningtide-prereleases-europe
 title: Morningtide Prereleases - Europe
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6tn117w5
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-11-feature-match-giorgeschi-cavaglieri
 title: 'Round 11: Feature Match Giorgeschi Cavaglieri'
 published: null
 column_slug: null

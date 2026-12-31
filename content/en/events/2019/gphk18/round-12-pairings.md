@@ -2,7 +2,6 @@
 id: 451f1g1x
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-09-11'
 column_slug: null

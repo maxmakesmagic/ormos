@@ -2,7 +2,6 @@
 id: rzvc3z3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-cool-play-wall-of-swords
 title: 'Cool Play: Wall of Swords'
 published: '2002-05-31'
 column_slug: event-coverage

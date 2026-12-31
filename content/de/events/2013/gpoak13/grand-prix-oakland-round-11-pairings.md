@@ -2,7 +2,6 @@
 id: b6z30nzw
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-11-pairings
 title: Grand Prix Oakland Round 11 Pairings
 published: '2013-08-24'
 column_slug: null

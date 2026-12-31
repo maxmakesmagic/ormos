@@ -2,7 +2,6 @@
 id: mmr3vr02
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-6-standings-by-team
 title: Round 6 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

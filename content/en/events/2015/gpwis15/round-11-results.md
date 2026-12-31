@@ -2,7 +2,6 @@
 id: s6bgtq8c
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-10-12'
 column_slug: null

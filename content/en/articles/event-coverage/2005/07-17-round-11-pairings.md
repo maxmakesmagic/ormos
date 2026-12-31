@@ -2,7 +2,6 @@
 id: 3bfag0bf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-11-pairings
 title: Round 11 Pairings
 published: '2005-07-17'
 column_slug: event-coverage

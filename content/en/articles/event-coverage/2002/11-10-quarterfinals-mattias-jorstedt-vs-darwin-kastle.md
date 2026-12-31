@@ -2,7 +2,6 @@
 id: r70ys9bv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-10-quarterfinals-mattias-jorstedt-vs-darwin-kastle
 title: 'Quarterfinals: Mattias Jorstedt vs. Darwin Kastle'
 published: '2002-11-10'
 column_slug: event-coverage

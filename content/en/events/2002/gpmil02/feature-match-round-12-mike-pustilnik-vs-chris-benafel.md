@@ -2,7 +2,6 @@
 id: a7c74dnx
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/feature-match-round-12-mike-pustilnik-vs-chris-benafel
 title: Feature Match Round 12 - Mike Pustilnik vs. Chris Benafel
 published: null
 column_slug: null

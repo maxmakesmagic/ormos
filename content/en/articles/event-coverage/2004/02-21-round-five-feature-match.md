@@ -2,7 +2,6 @@
 id: f0jgxpjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-21-round-five-feature-match
 title: 'Round Five Feature Match:'
 published: '2004-02-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r5ykfv8e
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: null
 column_slug: null

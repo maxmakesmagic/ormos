@@ -2,7 +2,6 @@
 id: 3q8prvc7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/03-06-what-a-difference-a-grand-prix-makes
 title: What a Difference a Grand Prix Makes!
 published: '2008-03-06'
 column_slug: swimmingwithsharks

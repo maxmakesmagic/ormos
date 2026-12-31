@@ -2,7 +2,6 @@
 id: 3v2fc8p3
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/04-10-wallpaper-of-the-week-ral-zarek
 title: 'Wallpaper of the Week: Ral Zarek'
 published: '2013-04-10'
 column_slug: wallpapers

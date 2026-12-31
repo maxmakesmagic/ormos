@@ -2,7 +2,6 @@
 id: d2d6nym5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/01-19-dependency-issues
 title: Dependency Issues
 published: '2010-01-19'
 column_slug: limitedinformation

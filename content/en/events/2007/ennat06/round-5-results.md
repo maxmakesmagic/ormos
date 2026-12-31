@@ -2,7 +2,6 @@
 id: xgs2vg7d
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

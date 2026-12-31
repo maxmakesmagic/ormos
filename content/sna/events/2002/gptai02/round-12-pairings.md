@@ -2,7 +2,6 @@
 id: ve7vhzs7
 kind: event
 lang: sna
-path: /sna/events/2002/gptai02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

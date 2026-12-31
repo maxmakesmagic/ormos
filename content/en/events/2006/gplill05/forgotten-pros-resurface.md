@@ -2,7 +2,6 @@
 id: r3e8rtbk
 kind: event
 lang: en
-path: /en/events/2006/gplill05/forgotten-pros-resurface
 title: Forgotten Pros Resurface!
 published: null
 column_slug: null

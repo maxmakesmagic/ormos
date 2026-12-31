@@ -2,7 +2,6 @@
 id: 5a2xwxps
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

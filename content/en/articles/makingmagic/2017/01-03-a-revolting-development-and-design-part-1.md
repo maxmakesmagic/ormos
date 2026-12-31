@@ -2,7 +2,6 @@
 id: sh7n0bkv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/01-03-a-revolting-development-and-design-part-1
 title: A Revolting Development (and Design), Part 1
 published: '2017-01-03'
 column_slug: makingmagic

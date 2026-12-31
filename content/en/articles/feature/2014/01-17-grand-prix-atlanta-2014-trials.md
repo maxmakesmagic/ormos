@@ -2,7 +2,6 @@
 id: f515xezg
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-17-grand-prix-atlanta-2014-trials
 title: Grand Prix Atlanta 2014 Trials
 published: '2014-01-17'
 column_slug: feature

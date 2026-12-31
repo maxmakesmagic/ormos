@@ -2,7 +2,6 @@
 id: rtbv1z3q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-draft-1-peter-szigeti
 title: 'Draft 1: Peter Szigeti'
 published: '2003-03-29'
 column_slug: event-coverage

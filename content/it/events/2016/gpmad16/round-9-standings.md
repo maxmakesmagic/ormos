@@ -2,7 +2,6 @@
 id: 3jegwf06
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-12-03'
 column_slug: null

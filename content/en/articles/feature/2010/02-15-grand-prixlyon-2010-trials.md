@@ -2,7 +2,6 @@
 id: prykr7fc
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-15-grand-prixlyon-2010-trials
 title: Grand Prix–Lyon 2010 Trials
 published: '2010-02-15'
 column_slug: feature

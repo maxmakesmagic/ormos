@@ -2,7 +2,6 @@
 id: r18f4xef
 kind: event
 lang: de
-path: /de/events/2016/gprot16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-11-13'
 column_slug: null

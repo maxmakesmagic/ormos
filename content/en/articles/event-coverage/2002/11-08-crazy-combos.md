@@ -2,7 +2,6 @@
 id: jgx1mz1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-crazy-combos
 title: Crazy Combos
 published: '2002-11-08'
 column_slug: event-coverage

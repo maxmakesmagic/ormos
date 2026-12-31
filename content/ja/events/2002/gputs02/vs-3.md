@@ -2,7 +2,6 @@
 id: k5p6snmz
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/vs-3
 title: '準々決勝: 中村修平 vs. 木下淳一'
 published: null
 column_slug: null

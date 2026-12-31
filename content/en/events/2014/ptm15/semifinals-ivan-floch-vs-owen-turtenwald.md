@@ -2,7 +2,6 @@
 id: 5yrv8jh4
 kind: event
 lang: en
-path: /en/events/2014/ptm15/semifinals-ivan-floch-vs-owen-turtenwald
 title: 'SEMIFINALS: IVAN FLOCH VS. OWEN TURTENWALD'
 published: '2014-08-03'
 column_slug: null

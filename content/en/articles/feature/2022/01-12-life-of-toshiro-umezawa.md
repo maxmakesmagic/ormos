@@ -2,7 +2,6 @@
 id: nwnpvj7b
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-12-life-of-toshiro-umezawa
 title: Life of Toshiro Umezawa
 published: '2022-01-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w7r7b80c
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/lis-stars-shine-in-kuala-lumpur
 title: Li's Stars Shine in Kuala Lumpur
 published: '2014-01-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gpdm57ef
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-3-pairings
 title: Grand Prix Kobe Round 3 Pairings
 published: '2012-02-18'
 column_slug: null

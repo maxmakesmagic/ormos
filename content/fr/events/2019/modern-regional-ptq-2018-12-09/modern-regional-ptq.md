@@ -2,7 +2,6 @@
 id: 9yfv5zb5
 kind: event
 lang: fr
-path: /fr/events/2019/modern-regional-ptq-2018-12-09/modern-regional-ptq
 title: Modern Regional PTQ
 published: '2018-12-09'
 column_slug: null

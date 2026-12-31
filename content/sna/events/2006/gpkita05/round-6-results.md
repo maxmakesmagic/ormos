@@ -2,7 +2,6 @@
 id: p1q7qd3q
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

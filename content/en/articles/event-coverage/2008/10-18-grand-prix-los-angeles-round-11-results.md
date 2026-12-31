@@ -2,7 +2,6 @@
 id: wjcbem20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-11-results
 title: 'Grand-Prix Los Angeles: Round 11 Results'
 published: '2008-10-18'
 column_slug: event-coverage

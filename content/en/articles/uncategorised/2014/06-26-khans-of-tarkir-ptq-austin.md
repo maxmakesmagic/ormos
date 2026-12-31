@@ -2,7 +2,6 @@
 id: wvae7x30
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-26-khans-of-tarkir-ptq-austin
 title: Khans of Tarkir PTQ Austin
 published: '2014-06-26'
 column_slug: uncategorised

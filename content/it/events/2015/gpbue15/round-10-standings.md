@@ -2,7 +2,6 @@
 id: 6athdchb
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-06-28'
 column_slug: null

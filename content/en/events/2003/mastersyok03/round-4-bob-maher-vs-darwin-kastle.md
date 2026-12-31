@@ -2,7 +2,6 @@
 id: kfamrsf1
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-4-bob-maher-vs-darwin-kastle
 title: 'Round 4: Bob Maher vs. Darwin Kastle'
 published: null
 column_slug: null

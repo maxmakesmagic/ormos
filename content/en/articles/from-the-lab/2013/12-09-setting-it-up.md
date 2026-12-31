@@ -2,7 +2,6 @@
 id: 60nar5sq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/12-09-setting-it-up
 title: Setting It Up
 published: '2013-12-09'
 column_slug: from-the-lab

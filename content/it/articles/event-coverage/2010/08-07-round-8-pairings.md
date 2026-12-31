@@ -2,7 +2,6 @@
 id: gj66gd6z
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-07-round-8-pairings
 title: Round 8 Pairings
 published: '2010-08-07'
 column_slug: event-coverage

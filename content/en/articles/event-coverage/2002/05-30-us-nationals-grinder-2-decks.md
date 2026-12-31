@@ -2,7 +2,6 @@
 id: hn0805kb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-us-nationals-grinder-2-decks
 title: US Nationals Grinder 2 Decks
 published: '2002-05-30'
 column_slug: event-coverage

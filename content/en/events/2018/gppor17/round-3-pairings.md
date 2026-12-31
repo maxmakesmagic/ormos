@@ -2,7 +2,6 @@
 id: mfrxqsks
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-11-18'
 column_slug: null

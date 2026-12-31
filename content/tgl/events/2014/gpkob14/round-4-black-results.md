@@ -2,7 +2,6 @@
 id: v6b0fzdt
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-4-black-results
 title: ROUND 4 BLACK RESULTS
 published: '2014-08-22'
 column_slug: null

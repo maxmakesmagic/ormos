@@ -2,7 +2,6 @@
 id: 115ftkdf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-5-vs
 title: 'Round 5: 大矢泰土 vs. 森勝洋'
 published: '2000-01-01'
 column_slug: event-coverage

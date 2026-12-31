@@ -2,7 +2,6 @@
 id: rhhgeqck
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-17-grand-prix-yokohama
 title: Grand Prix - Yokohama
 published: '2004-09-17'
 column_slug: feature

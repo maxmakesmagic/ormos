@@ -2,7 +2,6 @@
 id: z1h7qtym
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-04-17'
 column_slug: null

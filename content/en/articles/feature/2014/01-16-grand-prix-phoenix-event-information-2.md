@@ -2,7 +2,6 @@
 id: sva2ryk5
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-16-grand-prix-phoenix-event-information-2
 title: Grand Prix Phoenix Event Information
 published: '2014-01-16'
 column_slug: feature

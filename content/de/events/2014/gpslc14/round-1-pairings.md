@@ -2,7 +2,6 @@
 id: j6bx947z
 kind: event
 lang: de
-path: /de/events/2014/gpslc14/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-09-06'
 column_slug: null

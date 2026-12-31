@@ -2,7 +2,6 @@
 id: ayy3ehx7
 kind: event
 lang: es
-path: /es/events/2008/berlin08-europe/pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: null
 column_slug: null

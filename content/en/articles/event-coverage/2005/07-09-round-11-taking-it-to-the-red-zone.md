@@ -2,7 +2,6 @@
 id: v6ax9d0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-11-taking-it-to-the-red-zone
 title: 'Round 11: Taking it to the Red Zone'
 published: '2005-07-09'
 column_slug: event-coverage

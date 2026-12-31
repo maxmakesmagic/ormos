@@ -2,7 +2,6 @@
 id: 5spr3j6a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dominguez-dominates-grand-prix-paris
 title: Dominguez Dominates Grand Prix Paris
 published: null
 column_slug: event-coverage

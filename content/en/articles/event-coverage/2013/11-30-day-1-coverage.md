@@ -2,7 +2,6 @@
 id: 66412a0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-day-1-coverage
 title: Day 1 Coverage
 published: '2013-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9kn2kz39
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-3-4-place-playoff-jordan-berkowitz-vs-justin-gary
 title: '3/4-Place Playoff: Jordan Berkowitz vs. Justin Gary'
 published: '2003-06-29'
 column_slug: event-coverage

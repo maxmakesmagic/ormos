@@ -2,7 +2,6 @@
 id: e1cdx57x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/07-06-the-happy-head-and-the-sad-head
 title: The Happy Head and the Sad Head
 published: '2007-07-06'
 column_slug: latestdevelopments

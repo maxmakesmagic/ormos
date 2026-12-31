@@ -2,7 +2,6 @@
 id: k6y20892
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-13-feature-rookie-of-the-year-alexander-hayne
 title: 'Feature: Rookie of the Year - Alexander Hayne'
 published: '2012-05-13'
 column_slug: event-coverage

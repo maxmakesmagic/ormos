@@ -2,7 +2,6 @@
 id: eq69tnk6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-26-designing-for-golgari
 title: Designing for Golgari
 published: '2012-11-26'
 column_slug: makingmagic

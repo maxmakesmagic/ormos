@@ -2,7 +2,6 @@
 id: hr20ndnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-decklists-the-top-2-team-decks
 title: 'Decklists: The Top 2 Team Decks'
 published: '2006-12-03'
 column_slug: event-coverage

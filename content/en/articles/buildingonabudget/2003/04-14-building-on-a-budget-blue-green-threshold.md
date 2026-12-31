@@ -2,7 +2,6 @@
 id: zhyj5apw
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/04-14-building-on-a-budget-blue-green-threshold
 title: Building On A Budget - Blue-Green Threshold
 published: '2003-04-14'
 column_slug: buildingonabudget

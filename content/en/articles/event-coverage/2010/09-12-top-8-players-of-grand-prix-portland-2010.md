@@ -2,7 +2,6 @@
 id: 73gqyza5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-top-8-players-of-grand-prix-portland-2010
 title: Top 8 Players of Grand Prix Portland 2010
 published: '2010-09-12'
 column_slug: event-coverage

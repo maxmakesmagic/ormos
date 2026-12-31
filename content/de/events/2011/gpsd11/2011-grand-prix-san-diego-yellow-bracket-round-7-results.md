@@ -2,7 +2,6 @@
 id: v02g2hva
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-7-results
 title: 2011 Grand Prix San Diego Yellow Bracket Round 7 Results
 published: '2011-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1tcjns4h
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-27-running-in-circles
 title: Running In Circles
 published: '2010-12-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 98stz3fp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/the-matter-of-mana-in-khans
 title: THE MATTER OF MANA IN KHANS
 published: '2014-10-04'
 column_slug: null

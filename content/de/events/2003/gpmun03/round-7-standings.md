@@ -2,7 +2,6 @@
 id: pvha93vb
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

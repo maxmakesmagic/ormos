@@ -2,7 +2,6 @@
 id: t3b5ferc
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/03-15-ornithopter-benthic-rootwalla
 title: or·ni·thop·ter, ben·thic, root·wal·la
 published: '2002-03-15'
 column_slug: thelexicon

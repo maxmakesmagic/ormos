@@ -2,7 +2,6 @@
 id: 8hpkcrm2
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-10-22'
 column_slug: null

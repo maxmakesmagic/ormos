@@ -2,7 +2,6 @@
 id: nh14stvc
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

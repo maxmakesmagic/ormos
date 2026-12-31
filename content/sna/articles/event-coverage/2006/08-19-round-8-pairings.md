@@ -2,7 +2,6 @@
 id: z0apj0nw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-8-pairings
 title: Round 8 Pairings
 published: '2006-08-19'
 column_slug: event-coverage

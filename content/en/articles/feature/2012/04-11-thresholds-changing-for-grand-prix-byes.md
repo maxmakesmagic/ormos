@@ -2,7 +2,6 @@
 id: g3rvdc5j
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-11-thresholds-changing-for-grand-prix-byes
 title: Thresholds Changing for Grand Prix Byes
 published: '2012-04-11'
 column_slug: feature

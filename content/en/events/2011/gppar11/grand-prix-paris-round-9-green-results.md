@@ -2,7 +2,6 @@
 id: n4w35zrk
 kind: event
 lang: en
-path: /en/events/2011/gppar11/grand-prix-paris-round-9-green-results
 title: Grand Prix Paris Round 9 Green Results
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dn5wntxh
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-16-planeswalkers-minisite
 title: Planeswalkers Minisite
 published: '2007-08-16'
 column_slug: feature

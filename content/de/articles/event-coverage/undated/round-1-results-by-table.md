@@ -2,7 +2,6 @@
 id: atfh5mch
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-1-results-by-table
 title: Round 1 Results (by Table)
 published: null
 column_slug: event-coverage

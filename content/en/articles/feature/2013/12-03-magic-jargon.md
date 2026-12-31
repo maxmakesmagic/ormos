@@ -2,7 +2,6 @@
 id: zf7ayh9h
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-03-magic-jargon
 title: Magic Jargon
 published: '2013-12-03'
 column_slug: feature

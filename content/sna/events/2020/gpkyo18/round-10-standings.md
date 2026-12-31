@@ -2,7 +2,6 @@
 id: 53sd94wk
 kind: event
 lang: sna
-path: /sna/events/2020/gpkyo18/round-10-standings
 title: Round 10 Standings
 published: '2018-03-15'
 column_slug: null

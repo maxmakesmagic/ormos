@@ -2,7 +2,6 @@
 id: hgfg83ev
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-8-good-enough
 title: 'Round 8: Good Enough!'
 published: '2009-02-28'
 column_slug: null

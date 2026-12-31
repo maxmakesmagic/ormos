@@ -2,7 +2,6 @@
 id: xkhckbsb
 kind: event
 lang: en
-path: /en/events/2012/charleston12/grand-prix-charleston-2012-trials
 title: Grand Prix Charleston 2012 Trials
 published: null
 column_slug: null

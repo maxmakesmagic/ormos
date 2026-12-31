@@ -2,7 +2,6 @@
 id: sdy5ckp4
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-12-06/standard-challenge
 title: Standard Challenge
 published: '2021-12-06'
 column_slug: null

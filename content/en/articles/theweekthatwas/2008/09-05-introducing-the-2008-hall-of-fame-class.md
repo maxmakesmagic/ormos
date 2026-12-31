@@ -2,7 +2,6 @@
 id: qyq3yzat
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/09-05-introducing-the-2008-hall-of-fame-class
 title: Introducing the 2008 Hall of Fame Class
 published: '2008-09-05'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 4mtsg0ar
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-06-28'
 column_slug: null

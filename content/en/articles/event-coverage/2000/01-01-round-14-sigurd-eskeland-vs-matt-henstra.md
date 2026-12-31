@@ -2,7 +2,6 @@
 id: f4dxwsbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-sigurd-eskeland-vs-matt-henstra
 title: 'Round 14: Sigurd Eskeland vs. Matt Henstra'
 published: '2000-01-01'
 column_slug: event-coverage

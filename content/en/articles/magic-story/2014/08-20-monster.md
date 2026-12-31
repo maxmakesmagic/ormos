@@ -2,7 +2,6 @@
 id: z881d8qm
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/08-20-monster
 title: Monster
 published: '2014-08-20'
 column_slug: magic-story

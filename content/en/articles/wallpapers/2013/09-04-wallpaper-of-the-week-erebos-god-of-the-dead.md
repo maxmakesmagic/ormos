@@ -2,7 +2,6 @@
 id: j234m73q
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-04-wallpaper-of-the-week-erebos-god-of-the-dead
 title: 'Wallpaper of the Week: Erebos, God of the Dead'
 published: '2013-09-04'
 column_slug: wallpapers

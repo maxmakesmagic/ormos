@@ -2,7 +2,6 @@
 id: 72jdw7pf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-1999-third-pods-by-table
 title: Pro Tour-Los Angeles 1999 Third Pods by Table
 published: '2000-01-01'
 column_slug: feature

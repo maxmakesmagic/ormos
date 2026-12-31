@@ -2,7 +2,6 @@
 id: tp7mwncy
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-4-standings-green
 title: Round 4 Standings (Green)
 published: null
 column_slug: null

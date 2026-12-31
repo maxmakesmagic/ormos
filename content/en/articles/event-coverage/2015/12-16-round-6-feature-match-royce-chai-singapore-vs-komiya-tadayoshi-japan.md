@@ -2,7 +2,6 @@
 id: 5jbgk17c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-royce-chai-singapore-vs-komiya-tadayoshi-japan
 title: 'Round 6 Feature Match: Royce Chai (Singapore) vs. Komiya Tadayoshi (Japan)'
 published: '2015-12-16'
 column_slug: event-coverage

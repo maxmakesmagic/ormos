@@ -2,7 +2,6 @@
 id: eykcc13y
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-statistics
 title: Pro Tour Return to Ravnica Statistics
 published: null
 column_slug: null

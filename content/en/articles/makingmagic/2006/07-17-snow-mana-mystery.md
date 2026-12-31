@@ -2,7 +2,6 @@
 id: 6tjb1h64
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/07-17-snow-mana-mystery
 title: 'Snow: Mana Mystery'
 published: '2006-07-17'
 column_slug: makingmagic

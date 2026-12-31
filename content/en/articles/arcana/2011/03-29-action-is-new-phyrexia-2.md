@@ -2,7 +2,6 @@
 id: vncbjs3x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-29-action-is-new-phyrexia-2
 title: Action Is New Phyrexia
 published: '2011-03-29'
 column_slug: arcana

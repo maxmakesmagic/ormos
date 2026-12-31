@@ -2,7 +2,6 @@
 id: 00w3h6qy
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-13-rat-flavored
 title: Rat flavored
 published: '2002-06-13'
 column_slug: arcana

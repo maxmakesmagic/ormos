@@ -2,7 +2,6 @@
 id: 84yzgmxz
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-8-frank-karsten-vs-nico-bohny
 title: 'Round 8: Frank Karsten vs. Nico Bohny'
 published: '2014-06-28'
 column_slug: feature

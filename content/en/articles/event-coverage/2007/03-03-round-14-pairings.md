@@ -2,7 +2,6 @@
 id: 4zedy5t4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-14-pairings
 title: Round 14 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

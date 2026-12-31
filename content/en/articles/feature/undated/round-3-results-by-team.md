@@ -2,7 +2,6 @@
 id: 9rx09a0x
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-results-by-team
 title: Round 3 Results (by Team)
 published: null
 column_slug: feature

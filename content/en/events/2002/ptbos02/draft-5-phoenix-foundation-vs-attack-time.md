@@ -2,7 +2,6 @@
 id: xj78ebgg
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-5-phoenix-foundation-vs-attack-time
 title: 'Draft 5: Phoenix Foundation vs. Attack Time'
 published: null
 column_slug: null

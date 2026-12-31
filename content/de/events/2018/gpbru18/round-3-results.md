@@ -2,7 +2,6 @@
 id: atvcgaax
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-3-results
 title: Round 3 Results
 published: '2018-08-10'
 column_slug: null

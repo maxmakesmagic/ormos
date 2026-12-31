@@ -2,7 +2,6 @@
 id: 17c5j0d0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-25-grand-prix-oakland-round-14-pairings
 title: Grand Prix Oakland Round 14 Pairings
 published: '2013-08-25'
 column_slug: event-coverage

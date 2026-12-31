@@ -2,7 +2,6 @@
 id: 1wj0wef9
 kind: event
 lang: en
-path: /en/events/2010/gpyok10/grand-prixyokohama-top-8-player-profiles
 title: Grand Prix–Yokohama Top 8 Player Profiles
 published: '2010-03-21'
 column_slug: null

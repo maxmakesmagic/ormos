@@ -2,7 +2,6 @@
 id: 3rny8a4y
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-07-part2-tempt
 title: 【戦略記事】 スタンダードの基本の「き」 Part2:Tempt
 published: '2012-12-07'
 column_slug: event-coverage

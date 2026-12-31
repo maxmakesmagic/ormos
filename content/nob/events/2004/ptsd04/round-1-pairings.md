@@ -2,7 +2,6 @@
 id: mpaakxgb
 kind: event
 lang: nob
-path: /nob/events/2004/ptsd04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

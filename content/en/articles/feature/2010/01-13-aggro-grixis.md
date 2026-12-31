@@ -2,7 +2,6 @@
 id: rj9xarpm
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-13-aggro-grixis
 title: Aggro Grixis
 published: '2010-01-13'
 column_slug: feature

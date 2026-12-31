@@ -2,7 +2,6 @@
 id: 4hybga2c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-7-standings
 title: Round 7 Standings
 published: '2002-05-11'
 column_slug: event-coverage

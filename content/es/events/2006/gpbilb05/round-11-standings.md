@@ -2,7 +2,6 @@
 id: mcavg9ca
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

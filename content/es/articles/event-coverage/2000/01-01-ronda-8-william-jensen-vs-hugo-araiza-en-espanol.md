@@ -2,7 +2,6 @@
 id: ydc532ay
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-8-william-jensen-vs-hugo-araiza-en-espanol
 title: 'Ronda 8: William Jensen vs. Hugo Araiza (en Espanol)'
 published: '2000-01-01'
 column_slug: event-coverage

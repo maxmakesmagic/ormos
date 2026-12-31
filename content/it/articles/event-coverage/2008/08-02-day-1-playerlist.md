@@ -2,7 +2,6 @@
 id: q6gf74cr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-day-1-playerlist
 title: Day 1 Playerlist
 published: '2008-08-02'
 column_slug: event-coverage

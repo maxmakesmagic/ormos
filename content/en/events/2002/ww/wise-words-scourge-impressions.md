@@ -2,7 +2,6 @@
 id: 4k3vbxm9
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-scourge-impressions
 title: 'Wise Words: Scourge Impressions'
 published: '2003-05-23'
 column_slug: null

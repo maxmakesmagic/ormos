@@ -2,7 +2,6 @@
 id: ed0ke7ah
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-results-round-2
 title: 'Blue Bracket: Results Round 2'
 published: '2008-10-18'
 column_slug: null

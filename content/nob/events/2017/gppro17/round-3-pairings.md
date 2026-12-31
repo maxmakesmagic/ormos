@@ -2,7 +2,6 @@
 id: 4jsddnrt
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-09-30'
 column_slug: null

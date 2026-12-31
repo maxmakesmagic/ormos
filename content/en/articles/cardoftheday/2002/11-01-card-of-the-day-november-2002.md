@@ -2,7 +2,6 @@
 id: zjqnc9xm
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/11-01-card-of-the-day-november-2002
 title: Card of the Day - November, 2002
 published: '2002-11-01'
 column_slug: cardoftheday

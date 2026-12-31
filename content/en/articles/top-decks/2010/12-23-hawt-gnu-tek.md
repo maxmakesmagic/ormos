@@ -2,7 +2,6 @@
 id: aj8tc92d
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/12-23-hawt-gnu-tek
 title: Hawt Gnu Tek
 published: '2010-12-23'
 column_slug: top-decks

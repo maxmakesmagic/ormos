@@ -2,7 +2,6 @@
 id: scc1j5qd
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/04-10-five-dragonlords-five-decks
 title: Five Dragonlords, Five Decks
 published: '2015-04-10'
 column_slug: top-decks

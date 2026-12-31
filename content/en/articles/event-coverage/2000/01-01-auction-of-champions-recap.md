@@ -2,7 +2,6 @@
 id: npvx93kk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-auction-of-champions-recap
 title: Auction of Champions Recap
 published: '2000-01-01'
 column_slug: event-coverage

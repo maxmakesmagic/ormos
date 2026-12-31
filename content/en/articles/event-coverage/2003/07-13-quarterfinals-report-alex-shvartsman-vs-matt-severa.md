@@ -2,7 +2,6 @@
 id: z93q7ydf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-quarterfinals-report-alex-shvartsman-vs-matt-severa
 title: 'Quarterfinals Report: Alex Shvartsman vs. Matt Severa'
 published: '2003-07-13'
 column_slug: event-coverage

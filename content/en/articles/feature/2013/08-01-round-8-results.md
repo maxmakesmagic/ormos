@@ -2,7 +2,6 @@
 id: q36gn8z2
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-8-results
 title: ROUND 8 RESULTS
 published: '2013-08-01'
 column_slug: feature

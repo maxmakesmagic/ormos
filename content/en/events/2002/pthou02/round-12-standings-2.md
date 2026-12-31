@@ -2,7 +2,6 @@
 id: gnm331ms
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-12-standings-2
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 94njpybe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/08-29-grand-prix-niigata-2009-round-3-results
 title: 'Grand Prix Niigata 2009: Round 3 Results'
 published: '2009-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dj0f9t3k
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

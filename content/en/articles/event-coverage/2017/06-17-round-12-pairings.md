@@ -2,7 +2,6 @@
 id: v4pm4tyy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

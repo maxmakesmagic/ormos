@@ -2,7 +2,6 @@
 id: cz24s6mz
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-3-results
 title: Grand Prix Anaheim Round 3 Results
 published: '2012-05-26'
 column_slug: null

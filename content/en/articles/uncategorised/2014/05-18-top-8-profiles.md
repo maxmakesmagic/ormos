@@ -2,7 +2,6 @@
 id: zq75eb1q
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-18-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-05-18'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: zjma29pr
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-5-standings
 title: Round 5 Standings
 published: '2018-09-19'
 column_slug: null

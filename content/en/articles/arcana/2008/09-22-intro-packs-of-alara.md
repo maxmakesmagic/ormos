@@ -2,7 +2,6 @@
 id: 1zce1xn1
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-22-intro-packs-of-alara
 title: Intro Packs of Alara
 published: '2008-09-22'
 column_slug: arcana

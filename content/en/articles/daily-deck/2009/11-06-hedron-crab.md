@@ -2,7 +2,6 @@
 id: g6wyjzap
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-06-hedron-crab
 title: Hedron Crab
 published: '2009-11-06'
 column_slug: daily-deck

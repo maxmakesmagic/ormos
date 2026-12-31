@@ -2,7 +2,6 @@
 id: yh6wj5xf
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

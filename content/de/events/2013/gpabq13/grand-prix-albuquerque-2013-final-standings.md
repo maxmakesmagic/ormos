@@ -2,7 +2,6 @@
 id: s9ggqqfz
 kind: event
 lang: de
-path: /de/events/2013/gpabq13/grand-prix-albuquerque-2013-final-standings
 title: Grand Prix Albuquerque 2013 Final Standings
 published: '2013-11-24'
 column_slug: null

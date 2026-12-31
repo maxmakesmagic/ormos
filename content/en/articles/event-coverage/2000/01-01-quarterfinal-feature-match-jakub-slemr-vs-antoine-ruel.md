@@ -2,7 +2,6 @@
 id: cmy2w9zr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-jakub-slemr-vs-antoine-ruel
 title: 'Quarterfinal Feature Match: Jakub Slemr vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

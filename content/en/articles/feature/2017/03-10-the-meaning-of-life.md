@@ -2,7 +2,6 @@
 id: p2206ak4
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-10-the-meaning-of-life
 title: The Meaning of Life
 published: '2017-03-10'
 column_slug: feature

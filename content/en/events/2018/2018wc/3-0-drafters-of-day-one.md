@@ -2,7 +2,6 @@
 id: y7my1krk
 kind: event
 lang: en
-path: /en/events/2018/2018wc/3-0-drafters-of-day-one
 title: 3-0 Drafters of Day One
 published: '2018-09-22'
 column_slug: null

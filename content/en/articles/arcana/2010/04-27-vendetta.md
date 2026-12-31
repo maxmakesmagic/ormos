@@ -2,7 +2,6 @@
 id: agd0m8qr
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-27-vendetta
 title: Vendetta
 published: '2010-04-27'
 column_slug: arcana

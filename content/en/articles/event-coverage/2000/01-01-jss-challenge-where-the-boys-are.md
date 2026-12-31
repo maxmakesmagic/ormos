@@ -2,7 +2,6 @@
 id: 7d8geqbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-jss-challenge-where-the-boys-are
 title: 'JSS Challenge: Where The Boys Are'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mgptx06a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-round-4-brazil-vs-finland
 title: 'Team Round 4: Brazil vs. Finland'
 published: '2003-08-09'
 column_slug: event-coverage

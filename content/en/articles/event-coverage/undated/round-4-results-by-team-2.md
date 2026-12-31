@@ -2,7 +2,6 @@
 id: 5ffm0j3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-by-team-2
 title: Round 4 Results (by Team)
 published: null
 column_slug: event-coverage

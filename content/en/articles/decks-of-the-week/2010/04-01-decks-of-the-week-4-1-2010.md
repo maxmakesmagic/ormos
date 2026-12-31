@@ -2,7 +2,6 @@
 id: tjwmxvj9
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2010/04-01-decks-of-the-week-4-1-2010
 title: 'Decks of the Week: 4/1/2010'
 published: '2010-04-01'
 column_slug: decks-of-the-week

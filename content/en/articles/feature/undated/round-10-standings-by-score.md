@@ -2,7 +2,6 @@
 id: f60md402
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-10-standings-by-score
 title: Round 10 Standings (by Score)
 published: null
 column_slug: feature

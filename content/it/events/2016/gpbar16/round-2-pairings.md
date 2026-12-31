@@ -2,7 +2,6 @@
 id: 13151jfy
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: apj1qzac
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions
 title: Magic 2012 Frequently Asked Questions
 published: '2011-07-06'
 column_slug: arcana

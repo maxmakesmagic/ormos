@@ -2,7 +2,6 @@
 id: fbmrr2g9
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-no-rough-drafts-here
 title: 'Feature: No Rough Drafts Here!'
 published: '2011-11-19'
 column_slug: null

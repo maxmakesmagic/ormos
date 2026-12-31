@@ -2,7 +2,6 @@
 id: 73hedd0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-philadelphia-coverage-events
 title: GRAND PRIX PHILADELPHIA - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

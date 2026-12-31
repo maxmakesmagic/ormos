@@ -2,7 +2,6 @@
 id: m6wmt77m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-8-results
 title: Round 8 Results
 published: '2002-06-15'
 column_slug: event-coverage

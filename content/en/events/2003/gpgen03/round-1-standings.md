@@ -2,7 +2,6 @@
 id: dn9yn9md
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

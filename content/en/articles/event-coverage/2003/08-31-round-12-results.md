@@ -2,7 +2,6 @@
 id: xac1pp7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-12-results
 title: Round 12 Results
 published: '2003-08-31'
 column_slug: event-coverage

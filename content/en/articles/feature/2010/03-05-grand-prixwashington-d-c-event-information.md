@@ -2,7 +2,6 @@
 id: w1fm437g
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-05-grand-prixwashington-d-c-event-information
 title: Grand Prix–Washington D.C. Event Information
 published: '2010-03-05'
 column_slug: feature

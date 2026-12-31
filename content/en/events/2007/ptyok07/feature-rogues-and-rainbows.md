@@ -2,7 +2,6 @@
 id: bhfcar08
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/feature-rogues-and-rainbows
 title: 'Feature: Rogues and Rainbows'
 published: null
 column_slug: null

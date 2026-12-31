@@ -2,7 +2,6 @@
 id: gxpje8et
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-18-just-out-of-shot
 title: Just Out of Shot
 published: '2010-05-18'
 column_slug: arcana

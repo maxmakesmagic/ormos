@@ -2,7 +2,6 @@
 id: 001686yg
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-10-loop-de-loop-luau
 title: 'Round 10: Loop-de-Loop Luau'
 published: null
 column_slug: null

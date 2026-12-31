@@ -2,7 +2,6 @@
 id: pnja7fw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-11-round-12-pairings
 title: Round 12 Pairings
 published: '2007-03-11'
 column_slug: event-coverage

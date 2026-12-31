@@ -2,7 +2,6 @@
 id: rv6app8q
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

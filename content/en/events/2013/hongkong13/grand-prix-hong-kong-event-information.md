@@ -2,7 +2,6 @@
 id: n831wz5w
 kind: event
 lang: en
-path: /en/events/2013/hongkong13/grand-prix-hong-kong-event-information
 title: Grand Prix Hong Kong Event Information
 published: null
 column_slug: null

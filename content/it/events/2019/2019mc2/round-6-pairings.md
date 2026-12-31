@@ -2,7 +2,6 @@
 id: 9vmpr984
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-6-pairings
 title: Round 6 Pairings
 published: '2019-04-24'
 column_slug: null

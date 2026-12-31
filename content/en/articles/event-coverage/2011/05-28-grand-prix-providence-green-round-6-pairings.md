@@ -2,7 +2,6 @@
 id: 4ypqbkb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-green-round-6-pairings
 title: Grand Prix Providence Green Round 6 Pairings
 published: '2011-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5fs2c736
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-15-standings
 title: Round 15 Standings
 published: '2004-01-17'
 column_slug: event-coverage

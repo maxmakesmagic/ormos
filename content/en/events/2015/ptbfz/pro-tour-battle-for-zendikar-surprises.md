@@ -2,7 +2,6 @@
 id: 9f7keddd
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/pro-tour-battle-for-zendikar-surprises
 title: Pro Tour Battle for Zendikar Surprises
 published: '2015-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 27cfzab5
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/videos
 title: Videos
 published: null
 column_slug: event-coverage

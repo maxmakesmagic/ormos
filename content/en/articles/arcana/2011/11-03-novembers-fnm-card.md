@@ -2,7 +2,6 @@
 id: fq65bp77
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-03-novembers-fnm-card
 title: November's FNM Card
 published: '2011-11-03'
 column_slug: arcana

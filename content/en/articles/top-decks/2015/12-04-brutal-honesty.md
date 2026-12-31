@@ -2,7 +2,6 @@
 id: zk2ad0fv
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/12-04-brutal-honesty
 title: Brutal Honesty
 published: '2015-12-04'
 column_slug: top-decks

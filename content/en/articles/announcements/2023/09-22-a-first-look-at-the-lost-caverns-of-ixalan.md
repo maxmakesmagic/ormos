@@ -2,7 +2,6 @@
 id: zz33k72p
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-22-a-first-look-at-the-lost-caverns-of-ixalan
 title: A First Look at The Lost Caverns of Ixalan
 published: '2023-09-22'
 column_slug: announcements

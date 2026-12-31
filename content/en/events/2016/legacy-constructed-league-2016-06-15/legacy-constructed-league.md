@@ -2,7 +2,6 @@
 id: 4yf5q8y7
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-06-15/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-06-15'
 column_slug: null

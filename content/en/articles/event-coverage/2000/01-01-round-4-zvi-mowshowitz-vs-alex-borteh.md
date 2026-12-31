@@ -2,7 +2,6 @@
 id: ffja2e0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-zvi-mowshowitz-vs-alex-borteh
 title: 'Round 4: Zvi Mowshowitz vs. Alex Borteh'
 published: '2000-01-01'
 column_slug: event-coverage

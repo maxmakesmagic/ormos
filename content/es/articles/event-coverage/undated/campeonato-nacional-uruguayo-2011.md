@@ -2,7 +2,6 @@
 id: ntt6rs94
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/campeonato-nacional-uruguayo-2011
 title: Campeonato Nacional Uruguayo 2011
 published: null
 column_slug: event-coverage

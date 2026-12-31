@@ -2,7 +2,6 @@
 id: 8m03b037
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-10-10'
 column_slug: null

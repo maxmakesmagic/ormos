@@ -2,7 +2,6 @@
 id: 63hmg1yn
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-13-magic-the-gathering-graphic-novels
 title: 'Magic: The Gathering Graphic Novels'
 published: '2012-09-13'
 column_slug: feature

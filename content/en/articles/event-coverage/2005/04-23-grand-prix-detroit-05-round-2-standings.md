@@ -2,7 +2,6 @@
 id: rh4jnj8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-2-standings
 title: Grand Prix Detroit 05 - Round 2 Standings
 published: '2005-04-23'
 column_slug: event-coverage

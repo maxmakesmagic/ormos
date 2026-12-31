@@ -2,7 +2,6 @@
 id: ncfpfs2y
 kind: event
 lang: en
-path: /en/events/2021/competitive-vintage-constructed-league-2017-09-28/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-09-28'
 column_slug: null

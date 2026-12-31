@@ -2,7 +2,6 @@
 id: c59jnek4
 kind: event
 lang: it
-path: /it/events/2011/aunat11/australia-nationals-round-7-results
 title: 'Australia Nationals: Round 7 Results'
 published: '2011-07-22'
 column_slug: null

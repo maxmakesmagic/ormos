@@ -2,7 +2,6 @@
 id: 17s70nd9
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

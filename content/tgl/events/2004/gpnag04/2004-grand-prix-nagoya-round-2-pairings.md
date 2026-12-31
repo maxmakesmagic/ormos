@@ -2,7 +2,6 @@
 id: 02zn9k0z
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpnag04/2004-grand-prix-nagoya-round-2-pairings
 title: 2004 Grand Prix Nagoya Round 2 Pairings
 published: null
 column_slug: null

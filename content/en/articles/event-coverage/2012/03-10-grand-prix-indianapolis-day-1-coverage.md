@@ -2,7 +2,6 @@
 id: 5n6ez9wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-day-1-coverage
 title: Grand Prix Indianapolis Day 1 Coverage
 published: '2012-03-10'
 column_slug: event-coverage

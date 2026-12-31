@@ -2,7 +2,6 @@
 id: t425qecr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-05-standard-premier-183682210
 title: 'Standard Premier #183682210'
 published: '2010-12-05'
 column_slug: magic-online-results

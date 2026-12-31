@@ -2,7 +2,6 @@
 id: qb9rbhpt
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-13-core-set-survivor-magic-2013-edition
 title: 'Core Set Survivor: Magic 2013 Edition'
 published: '2012-06-13'
 column_slug: arcana

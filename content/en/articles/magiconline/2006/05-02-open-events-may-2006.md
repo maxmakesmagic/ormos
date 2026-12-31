@@ -2,7 +2,6 @@
 id: 5rxmk7y5
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/05-02-open-events-may-2006
 title: Open Events – May 2006
 published: '2006-05-02'
 column_slug: magiconline

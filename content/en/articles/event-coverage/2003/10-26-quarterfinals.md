@@ -2,7 +2,6 @@
 id: 77vqsycd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-quarterfinals
 title: 'Quarterfinals:'
 published: '2003-10-26'
 column_slug: event-coverage

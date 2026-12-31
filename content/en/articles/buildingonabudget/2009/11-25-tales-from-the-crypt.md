@@ -2,7 +2,6 @@
 id: 9dka5r5q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/11-25-tales-from-the-crypt
 title: Tales from the Crypt
 published: '2009-11-25'
 column_slug: buildingonabudget

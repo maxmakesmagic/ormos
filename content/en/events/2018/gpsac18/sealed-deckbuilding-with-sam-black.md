@@ -2,7 +2,6 @@
 id: a7fv3y6p
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/sealed-deckbuilding-with-sam-black
 title: Sealed Deckbuilding with Sam Black
 published: '2018-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ckz1fh0e
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-4-hobby-one-vs-dan-clegg-uncut
 title: 'Round 4: Hobby One vs. Dan Clegg Uncut'
 published: null
 column_slug: null

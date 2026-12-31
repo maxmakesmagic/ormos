@@ -2,7 +2,6 @@
 id: a7z7q6g9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2010-06-04'
 column_slug: event-coverage

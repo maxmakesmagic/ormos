@@ -2,7 +2,6 @@
 id: h16mzp4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-pairings-by-team-2
 title: Round 8 Pairings (by Team)
 published: null
 column_slug: event-coverage

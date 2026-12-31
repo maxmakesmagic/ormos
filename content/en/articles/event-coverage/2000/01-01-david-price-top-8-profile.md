@@ -2,7 +2,6 @@
 id: p5bh34h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-david-price-top-8-profile
 title: David Price Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

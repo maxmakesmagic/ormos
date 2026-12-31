@@ -2,7 +2,6 @@
 id: fg1sz8f1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/09-30-a-fistful-of-counters
 title: A Fistful of Counters
 published: '2014-09-30'
 column_slug: reconstructed

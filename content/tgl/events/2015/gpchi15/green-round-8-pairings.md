@@ -2,7 +2,6 @@
 id: 6ja3q8kz
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/green-round-8-pairings
 title: GREEN ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

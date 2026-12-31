@@ -2,7 +2,6 @@
 id: 64x8xh4x
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-3-victor-van-den-broek-vs-todd-scott
 title: 'Round 3: Victor van den Broek vs. Todd Scott'
 published: null
 column_slug: null

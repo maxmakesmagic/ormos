@@ -2,7 +2,6 @@
 id: tmr6wkqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-david-price-vs-ben-rubin
 title: 'Round 13 Feature Match: David Price vs. Ben Rubin'
 published: '2000-01-01'
 column_slug: event-coverage

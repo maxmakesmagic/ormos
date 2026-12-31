@@ -2,7 +2,6 @@
 id: y2vtbmkb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-2000-australian-nationals
 title: Photo Coverage of 2000 Australian Nationals
 published: '2000-01-01'
 column_slug: feature

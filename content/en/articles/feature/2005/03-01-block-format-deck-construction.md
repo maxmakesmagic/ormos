@@ -2,7 +2,6 @@
 id: qftyscx4
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-01-block-format-deck-construction
 title: Block Format Deck Construction
 published: '2005-03-01'
 column_slug: feature

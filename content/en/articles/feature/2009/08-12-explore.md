@@ -2,7 +2,6 @@
 id: 9v2zn40x
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-12-explore
 title: Explore
 published: '2009-08-12'
 column_slug: feature

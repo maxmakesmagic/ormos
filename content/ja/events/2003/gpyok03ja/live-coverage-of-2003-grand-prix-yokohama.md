@@ -2,7 +2,6 @@
 id: ex7n0b49
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/live-coverage-of-2003-grand-prix-yokohama
 title: Live Coverage of 2003 Grand Prix Yokohama
 published: '2003-08-21'
 column_slug: null

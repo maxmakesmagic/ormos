@@ -2,7 +2,6 @@
 id: 2zyb51ga
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-2zyb51ga
 title: GRAND PRIX TRIAL WINNING DECKLISTS
 published: 2014-10-25
 event_code: null

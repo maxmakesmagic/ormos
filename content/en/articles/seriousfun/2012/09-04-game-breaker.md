@@ -2,7 +2,6 @@
 id: 67anfgw4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-04-game-breaker
 title: Game Breaker
 published: '2012-09-04'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 9gc1ygea
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-03-wallpaper-of-the-week-platinum-angel
 title: 'Wallpaper of the Week: Platinum Angel'
 published: '2010-12-03'
 column_slug: arcana

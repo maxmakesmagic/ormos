@@ -2,7 +2,6 @@
 id: jaynah4w
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-20-standard-daily-96548510
 title: 'Standard Daily #96548510'
 published: '2010-02-20'
 column_slug: magic-online-results

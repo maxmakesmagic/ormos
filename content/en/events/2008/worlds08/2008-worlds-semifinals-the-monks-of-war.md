@@ -2,7 +2,6 @@
 id: 5ebfhgdf
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-semifinals-the-monks-of-war
 title: '2008 Worlds Semifinals: The Monks of War'
 published: null
 column_slug: null

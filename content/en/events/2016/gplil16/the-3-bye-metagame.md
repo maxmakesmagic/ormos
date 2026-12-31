@@ -2,7 +2,6 @@
 id: hg4nm332
 kind: event
 lang: en
-path: /en/events/2016/gplil16/the-3-bye-metagame
 title: The 3-Bye Metagame
 published: '2016-08-27'
 column_slug: null

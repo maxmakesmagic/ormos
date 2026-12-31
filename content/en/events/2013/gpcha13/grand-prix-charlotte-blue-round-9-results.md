@@ -2,7 +2,6 @@
 id: 4m9tv9qt
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-blue-round-9-results
 title: Grand Prix Charlotte Blue Round 9 Results
 published: '2013-02-23'
 column_slug: null

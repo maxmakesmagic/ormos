@@ -2,7 +2,6 @@
 id: 8wzkskbx
 kind: event
 lang: en
-path: /en/events/2017/gporl17/top-5-highlights-of-day-one-at-grand-prix-orlando
 title: Top 5 Highlights of Day One at Grand Prix Orlando
 published: '2017-03-26'
 column_slug: null

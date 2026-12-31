@@ -2,7 +2,6 @@
 id: rhjbg2m3
 kind: event
 lang: en
-path: /en/events/2005/usnat05/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

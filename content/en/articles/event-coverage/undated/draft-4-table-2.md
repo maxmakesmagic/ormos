@@ -2,7 +2,6 @@
 id: 6bcm8n5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-4-table-2
 title: 'Draft 4: Table 2'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wzqg9jj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/04-08-round-4-results
 title: Round 4 Results
 published: '2006-04-08'
 column_slug: event-coverage

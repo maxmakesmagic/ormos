@@ -2,7 +2,6 @@
 id: 6ds3svgs
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-21-cutting-through-combat
 title: Cutting through Combat
 published: '2016-07-21'
 column_slug: feature

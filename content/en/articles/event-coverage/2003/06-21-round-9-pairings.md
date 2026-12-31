@@ -2,7 +2,6 @@
 id: r22edkqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-9-pairings
 title: Round 9 Pairings
 published: '2003-06-21'
 column_slug: event-coverage

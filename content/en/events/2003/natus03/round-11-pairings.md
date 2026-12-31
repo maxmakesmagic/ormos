@@ -2,7 +2,6 @@
 id: deqqm1ww
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

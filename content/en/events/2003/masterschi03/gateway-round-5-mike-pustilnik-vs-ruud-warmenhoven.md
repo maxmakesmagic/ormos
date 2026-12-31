@@ -2,7 +2,6 @@
 id: 3mn8p4jw
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-round-5-mike-pustilnik-vs-ruud-warmenhoven
 title: 'Gateway Round 5: Mike Pustilnik vs. Ruud Warmenhoven'
 published: null
 column_slug: null

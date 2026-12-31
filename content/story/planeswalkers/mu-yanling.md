@@ -2,7 +2,6 @@
 id: "98616551"
 kind: story
 lang: en
-path: /story/planeswalkers/mu-yanling
 title: MU YANLING
 published: null
 authors: []

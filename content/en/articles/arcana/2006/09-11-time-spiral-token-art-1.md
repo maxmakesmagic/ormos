@@ -2,7 +2,6 @@
 id: 1sq102nh
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-11-time-spiral-token-art-1
 title: 'Time Spiral Token Art #1'
 published: '2006-09-11'
 column_slug: arcana

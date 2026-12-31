@@ -2,7 +2,6 @@
 id: fj5ppgex
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-25-year-end-draft-series-promotion
 title: Year-End Draft Series Promotion
 published: '2017-10-25'
 column_slug: feature

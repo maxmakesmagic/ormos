@@ -2,7 +2,6 @@
 id: yckj1crm
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-11-14'
 column_slug: null

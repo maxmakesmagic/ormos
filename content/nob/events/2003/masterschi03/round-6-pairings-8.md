@@ -2,7 +2,6 @@
 id: xk1m0end
 kind: event
 lang: nob
-path: /nob/events/2003/masterschi03/round-6-pairings-8
 title: Round 6 Pairings
 published: null
 column_slug: null

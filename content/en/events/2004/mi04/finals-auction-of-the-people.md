@@ -2,7 +2,6 @@
 id: dzz7bp44
 kind: event
 lang: en
-path: /en/events/2004/mi04/finals-auction-of-the-people
 title: 'Finals: Auction of the People'
 published: null
 column_slug: null

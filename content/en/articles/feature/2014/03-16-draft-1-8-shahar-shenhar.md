@@ -2,7 +2,6 @@
 id: tbgp8sp8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-draft-1-8-shahar-shenhar
 title: DRAFT 1 - (8) SHAHAR SHENHAR
 published: '2014-03-16'
 column_slug: feature

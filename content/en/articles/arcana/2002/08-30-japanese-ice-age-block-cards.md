@@ -2,7 +2,6 @@
 id: 1rwjcavz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/08-30-japanese-ice-age-block-cards
 title: Japanese Ice Age block cards
 published: '2002-08-30'
 column_slug: arcana

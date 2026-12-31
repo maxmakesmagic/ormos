@@ -2,7 +2,6 @@
 id: 8ev18x40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-28-2004-champs-yamaguchi-ken
 title: '2004 Champs: Yamaguchi-ken'
 published: '2004-10-28'
 column_slug: event-coverage

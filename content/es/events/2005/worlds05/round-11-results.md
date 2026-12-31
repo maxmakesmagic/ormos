@@ -2,7 +2,6 @@
 id: mj9w81bt
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

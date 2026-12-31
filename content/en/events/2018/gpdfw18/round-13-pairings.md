@@ -2,7 +2,6 @@
 id: cmgcdqx9
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-05-04'
 column_slug: null

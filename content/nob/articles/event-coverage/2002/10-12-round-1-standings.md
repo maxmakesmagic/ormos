@@ -2,7 +2,6 @@
 id: jpfqs1va
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-12-round-1-standings
 title: Round 1 Standings
 published: '2002-10-12'
 column_slug: event-coverage

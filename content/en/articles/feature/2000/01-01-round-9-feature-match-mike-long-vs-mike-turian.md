@@ -2,7 +2,6 @@
 id: b29hevnm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-feature-match-mike-long-vs-mike-turian
 title: Round 9 Feature Match - Mike Long vs. Mike Turian
 published: '2000-01-01'
 column_slug: feature

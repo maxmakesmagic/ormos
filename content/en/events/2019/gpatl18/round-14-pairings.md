@@ -2,7 +2,6 @@
 id: pzgp8dz2
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-10-31'
 column_slug: null

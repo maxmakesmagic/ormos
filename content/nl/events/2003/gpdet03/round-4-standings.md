@@ -2,7 +2,6 @@
 id: hbm4d5r1
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

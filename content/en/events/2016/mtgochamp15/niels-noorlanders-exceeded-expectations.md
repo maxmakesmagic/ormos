@@ -2,7 +2,6 @@
 id: 4ncfet10
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/niels-noorlanders-exceeded-expectations
 title: Niels Noorlander's Exceeded Expectations
 published: '2016-05-16'
 column_slug: null

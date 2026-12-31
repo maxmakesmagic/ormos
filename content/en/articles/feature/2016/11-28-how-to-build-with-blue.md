@@ -2,7 +2,6 @@
 id: s7mwxrx3
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-28-how-to-build-with-blue
 title: How to Build with Blue
 published: '2016-11-28'
 column_slug: feature

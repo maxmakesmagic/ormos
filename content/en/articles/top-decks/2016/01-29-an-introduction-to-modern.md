@@ -2,7 +2,6 @@
 id: sspn8ryx
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/01-29-an-introduction-to-modern
 title: An Introduction to Modern
 published: '2016-01-29'
 column_slug: top-decks

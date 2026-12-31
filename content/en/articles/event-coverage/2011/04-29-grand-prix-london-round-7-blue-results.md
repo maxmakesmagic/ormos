@@ -2,7 +2,6 @@
 id: 7gfdbsga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-7-blue-results
 title: Grand Prix London Round 7 Blue Results
 published: '2011-04-29'
 column_slug: event-coverage

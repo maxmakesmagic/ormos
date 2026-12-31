@@ -2,7 +2,6 @@
 id: 3rhqf5js
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-deck-analysis-sideboard-card-breakdown
 title: 'Deck Analysis: Sideboard Card Breakdown'
 published: '2005-10-29'
 column_slug: event-coverage

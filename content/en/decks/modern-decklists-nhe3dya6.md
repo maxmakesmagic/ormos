@@ -2,7 +2,6 @@
 id: nhe3dya6
 kind: deck
 lang: en
-path: /en/decks/modern-decklists-nhe3dya6
 title: Modern Decklists
 published: 2015-05-15
 event_code: null

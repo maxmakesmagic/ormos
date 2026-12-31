@@ -2,7 +2,6 @@
 id: eets6gpd
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-2-green-results
 title: ROUND 2 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

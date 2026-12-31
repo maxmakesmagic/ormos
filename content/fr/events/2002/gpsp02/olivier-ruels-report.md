@@ -2,7 +2,6 @@
 id: b8kckj82
 kind: event
 lang: fr
-path: /fr/events/2002/gpsp02/olivier-ruels-report
 title: Olivier Ruel's Report
 published: null
 column_slug: null

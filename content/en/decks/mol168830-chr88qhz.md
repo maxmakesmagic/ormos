@@ -2,7 +2,6 @@
 id: chr88qhz
 kind: deck
 lang: en
-path: /en/decks/mol168830-chr88qhz
 title: Magic Online Premier Event Top 8 Decklists (mol168830)
 published: null
 event_code: null

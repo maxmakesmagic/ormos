@@ -2,7 +2,6 @@
 id: 972vbc5k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-feature-match-vs
 title: 'Round 8 Feature Match: 石田格 vs. 村上祐樹'
 published: '2000-01-01'
 column_slug: event-coverage

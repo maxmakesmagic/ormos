@@ -2,7 +2,6 @@
 id: 9rezyfzm
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-11-the-gift-of-griselbrand
 title: The Gift of Griselbrand
 published: '2014-02-11'
 column_slug: feature

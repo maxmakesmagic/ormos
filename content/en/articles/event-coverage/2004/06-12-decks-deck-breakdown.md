@@ -2,7 +2,6 @@
 id: et4hzf1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-decks-deck-breakdown
 title: 'Decks: Deck Breakdown'
 published: '2004-06-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vhzg3f39
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/06-16-command-center
 title: Command Center
 published: '2011-06-16'
 column_slug: from-the-lab

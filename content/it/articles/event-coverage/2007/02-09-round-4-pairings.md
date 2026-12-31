@@ -2,7 +2,6 @@
 id: 8sbs3dmq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-09-round-4-pairings
 title: Round 4 Pairings
 published: '2007-02-09'
 column_slug: event-coverage

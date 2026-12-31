@@ -2,7 +2,6 @@
 id: m265dnvd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-20-spectral-bant
 title: Spectral Bant
 published: '2012-03-20'
 column_slug: daily-deck

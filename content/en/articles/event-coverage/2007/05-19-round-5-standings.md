@@ -2,7 +2,6 @@
 id: 2ar190wr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-5-standings
 title: Round 5 Standings
 published: '2007-05-19'
 column_slug: event-coverage

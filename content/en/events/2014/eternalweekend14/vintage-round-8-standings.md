@@ -2,7 +2,6 @@
 id: m9ckdgh8
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-8-standings
 title: VINTAGE ROUND 8 STANDINGS
 published: '2014-10-27'
 column_slug: null

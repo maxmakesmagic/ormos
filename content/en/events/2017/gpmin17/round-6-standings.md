@@ -2,7 +2,6 @@
 id: jb7wp70n
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-05'
 column_slug: null

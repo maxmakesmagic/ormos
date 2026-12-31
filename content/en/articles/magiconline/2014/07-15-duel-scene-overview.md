@@ -2,7 +2,6 @@
 id: 1cmanw4c
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-15-duel-scene-overview
 title: Duel Scene Overview
 published: '2014-07-15'
 column_slug: magiconline

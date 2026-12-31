@@ -2,7 +2,6 @@
 id: by8mdhvq
 kind: event
 lang: en
-path: /en/events/2021/gppitt13/coverage-of-grand-prix-pittsburgh-day-1
 title: Coverage of Grand Prix Pittsburgh Day 1
 published: '2013-03-23'
 column_slug: null

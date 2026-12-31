@@ -2,7 +2,6 @@
 id: cmzfkfd4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/04-16-five-point-fonts
 title: Five Point Fonts
 published: '2014-04-16'
 column_slug: limitedinformation

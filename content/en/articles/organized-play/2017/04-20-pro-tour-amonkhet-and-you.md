@@ -2,7 +2,6 @@
 id: amgxxj0y
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/04-20-pro-tour-amonkhet-and-you
 title: Pro Tour Amonkhet and You
 published: '2017-04-20'
 column_slug: organized-play

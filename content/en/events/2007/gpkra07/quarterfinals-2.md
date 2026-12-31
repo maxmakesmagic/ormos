@@ -2,7 +2,6 @@
 id: n0bajjr3
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/quarterfinals-2
 title: Quarterfinals
 published: null
 column_slug: null

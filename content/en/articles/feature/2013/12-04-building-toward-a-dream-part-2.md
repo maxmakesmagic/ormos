@@ -2,7 +2,6 @@
 id: 2gr6ftxh
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-04-building-toward-a-dream-part-2
 title: Building Toward a Dream, Part 2
 published: '2013-12-04'
 column_slug: feature

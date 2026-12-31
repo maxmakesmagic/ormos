@@ -2,7 +2,6 @@
 id: j1f8tkbx
 kind: event
 lang: ja
-path: /ja/events/2007/mi07/2007-magic-invitational-voting
 title: ２００７マジックインビテーショナル投票
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 557s8ge5
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/finals-a-short-sharp-shock
 title: 'Finals: A Short, Sharp Shock'
 published: '2011-06-11'
 column_slug: null

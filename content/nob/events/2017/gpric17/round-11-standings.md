@@ -2,7 +2,6 @@
 id: 0bvtxgxg
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-05-07'
 column_slug: null

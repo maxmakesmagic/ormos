@@ -2,7 +2,6 @@
 id: sx7ewxtq
 kind: event
 lang: swe
-path: /swe/events/2008/gpcop08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

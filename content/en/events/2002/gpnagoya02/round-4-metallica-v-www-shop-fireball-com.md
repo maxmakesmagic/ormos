@@ -2,7 +2,6 @@
 id: z8wacwjg
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-4-metallica-v-www-shop-fireball-com
 title: 'Round 4: METALLICA v. www.shop-fireball.com'
 published: null
 column_slug: null

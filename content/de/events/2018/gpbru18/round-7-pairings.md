@@ -2,7 +2,6 @@
 id: 2qtv6s8r
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-08-10'
 column_slug: null

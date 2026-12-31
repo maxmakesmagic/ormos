@@ -2,7 +2,6 @@
 id: 7g4br33w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/teams-round-1-flying-blind
 title: 'Teams Round 1: Flying Blind'
 published: null
 column_slug: event-coverage

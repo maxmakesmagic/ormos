@@ -2,7 +2,6 @@
 id: xypdhe4f
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-05-27'
 column_slug: null

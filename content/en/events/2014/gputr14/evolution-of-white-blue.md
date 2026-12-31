@@ -2,7 +2,6 @@
 id: jx1w3ysy
 kind: event
 lang: en
-path: /en/events/2014/gputr14/evolution-of-white-blue
 title: EVOLUTION OF WHITE-BLUE
 published: '2014-08-10'
 column_slug: null

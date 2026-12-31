@@ -2,7 +2,6 @@
 id: t06s5216
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/final-draft-ps2-vs-2020
 title: 'Final Draft: PS2 vs. 2020'
 published: null
 column_slug: null

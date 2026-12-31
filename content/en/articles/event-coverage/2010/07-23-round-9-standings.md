@@ -2,7 +2,6 @@
 id: qvwv7r01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-9-standings
 title: Round 9 Standings
 published: '2010-07-23'
 column_slug: event-coverage

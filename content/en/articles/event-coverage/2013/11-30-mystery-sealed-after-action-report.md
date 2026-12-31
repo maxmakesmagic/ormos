@@ -2,7 +2,6 @@
 id: 97vc78gc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-mystery-sealed-after-action-report
 title: Mystery Sealed After-Action Report
 published: '2013-11-30'
 column_slug: event-coverage

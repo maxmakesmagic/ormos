@@ -2,7 +2,6 @@
 id: d12st3kv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/new-to-leagues-and-tournaments
 title: New to Leagues and Tournaments?
 published: null
 column_slug: event-coverage

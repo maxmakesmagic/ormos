@@ -2,7 +2,6 @@
 id: bg4k3qcs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/04-17-pro-tour-dragon-fodder-and-hatchlings
 title: Pro Tour Dragon Fodder and Hatchlings
 published: '2015-04-17'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: qkrq9kmw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/03-12-you-can-say-that-again
 title: You Can Say That Again
 published: '2007-03-12'
 column_slug: makingmagic

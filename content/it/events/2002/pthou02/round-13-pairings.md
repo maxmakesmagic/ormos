@@ -2,7 +2,6 @@
 id: b9r85whx
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

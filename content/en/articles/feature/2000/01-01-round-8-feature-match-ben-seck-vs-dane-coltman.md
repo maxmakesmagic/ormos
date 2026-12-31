@@ -2,7 +2,6 @@
 id: ra2g56vv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-feature-match-ben-seck-vs-dane-coltman
 title: Round 8 Feature Match - Ben Seck vs. Dane Coltman
 published: '2000-01-01'
 column_slug: feature

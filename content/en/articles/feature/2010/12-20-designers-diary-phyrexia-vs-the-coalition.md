@@ -2,7 +2,6 @@
 id: 9ew1yxd5
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-20-designers-diary-phyrexia-vs-the-coalition
 title: Designer’s Diary – Phyrexia vs. the Coalition
 published: '2010-12-20'
 column_slug: feature

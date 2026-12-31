@@ -2,7 +2,6 @@
 id: g64jv9va
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-your-move-games-vs-car-acrobatic-team
 title: 'Round 10 Feature Match: Your Move Games vs. Car Acrobatic Team'
 published: null
 column_slug: event-coverage

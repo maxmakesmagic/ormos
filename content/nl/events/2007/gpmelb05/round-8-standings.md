@@ -2,7 +2,6 @@
 id: s1jf2hsd
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

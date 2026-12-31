@@ -2,7 +2,6 @@
 id: 1jt608ym
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-mercadian-masques-theme-decks
 title: Mercadian Masques Theme Decks
 published: '2008-08-18'
 column_slug: feature

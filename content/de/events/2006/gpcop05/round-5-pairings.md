@@ -2,7 +2,6 @@
 id: wbkh1a3g
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

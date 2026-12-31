@@ -2,7 +2,6 @@
 id: sfkfk01d
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/day-1-coverage
 title: Day 1 Coverage
 published: '2008-10-18'
 column_slug: null

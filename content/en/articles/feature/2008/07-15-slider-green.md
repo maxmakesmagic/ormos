@@ -2,7 +2,6 @@
 id: v10n5vqq
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-slider-green
 title: Slider Green
 published: '2008-07-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 95rk3k2m
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-battlezone-games-hiawatha-iowa
 title: 'Scars of Mirrodin Game Day: Battlezone Games, Hiawatha, Iowa'
 published: '2010-11-03'
 column_slug: event-coverage

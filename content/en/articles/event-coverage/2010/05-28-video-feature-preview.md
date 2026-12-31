@@ -2,7 +2,6 @@
 id: p4y6k5nx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-feature-preview
 title: 'Video Feature: Preview'
 published: '2010-05-28'
 column_slug: event-coverage

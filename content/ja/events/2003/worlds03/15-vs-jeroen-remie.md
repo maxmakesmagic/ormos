@@ -2,7 +2,6 @@
 id: fpgdaatr
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/15-vs-jeroen-remie
 title: 'ラウンド 15: 岡本尋 vs. Jeroen Remie'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mnjyxrqj
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/11-01-2011-magic-online-championship-series-finalists
 title: 2011 Magic Online Championship Series Finalists
 published: '2011-11-01'
 column_slug: magiconline

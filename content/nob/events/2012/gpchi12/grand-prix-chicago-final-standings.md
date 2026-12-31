@@ -2,7 +2,6 @@
 id: vmjf4m5t
 kind: event
 lang: nob
-path: /nob/events/2012/gpchi12/grand-prix-chicago-final-standings
 title: Grand Prix Chicago Final Standings
 published: '2012-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ynk8jas7
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/italy-national-champion-crowned-2
 title: Italy National Champion Crowned!
 published: null
 column_slug: event-coverage

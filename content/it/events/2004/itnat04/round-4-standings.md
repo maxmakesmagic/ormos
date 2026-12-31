@@ -2,7 +2,6 @@
 id: bgdad7b1
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

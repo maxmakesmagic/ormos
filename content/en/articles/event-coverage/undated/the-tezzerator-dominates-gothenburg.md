@@ -2,7 +2,6 @@
 id: wc9zba3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-tezzerator-dominates-gothenburg
 title: The Tezzerator Dominates Gothenburg
 published: null
 column_slug: event-coverage

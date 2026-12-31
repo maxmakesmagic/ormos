@@ -2,7 +2,6 @@
 id: hy75m3na
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/06-23-palette-vs-color
 title: Palette vs. Color
 published: '2010-06-23'
 column_slug: savortheflavor

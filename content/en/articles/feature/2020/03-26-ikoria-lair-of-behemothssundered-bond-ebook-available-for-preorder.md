@@ -2,7 +2,6 @@
 id: 19jk02hw
 kind: article
 lang: en
-path: /en/articles/feature/2020/03-26-ikoria-lair-of-behemothssundered-bond-ebook-available-for-preorder
 title: 'Ikoria: Lair of Behemoths—Sundered Bond ebook available for Preorder'
 published: '2020-03-26'
 column_slug: feature

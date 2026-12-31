@@ -2,7 +2,6 @@
 id: jggn09kf
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-15-standings
 title: Round 15 Standings
 published: '2019-02-19'
 column_slug: null

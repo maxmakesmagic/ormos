@@ -2,7 +2,6 @@
 id: rvehm3rb
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/card-set-archive-products-game-info
 title: CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

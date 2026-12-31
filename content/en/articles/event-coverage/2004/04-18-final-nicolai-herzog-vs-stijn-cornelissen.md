@@ -2,7 +2,6 @@
 id: 5q55kv4v
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-nicolai-herzog-vs-stijn-cornelissen
 title: 'Final: Nicolai Herzog vs. Stijn Cornelissen'
 published: '2004-04-18'
 column_slug: event-coverage

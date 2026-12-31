@@ -2,7 +2,6 @@
 id: eajej2pk
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-1-standings
 title: 'Grand Prix Minneapolis: Round 1 Standings'
 published: '2009-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 94f1hvfc
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

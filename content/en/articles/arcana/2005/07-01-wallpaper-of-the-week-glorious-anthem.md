@@ -2,7 +2,6 @@
 id: cpfwbw3v
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-01-wallpaper-of-the-week-glorious-anthem
 title: 'Wallpaper of the Week: Glorious Anthem'
 published: '2005-07-01'
 column_slug: arcana

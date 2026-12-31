@@ -2,7 +2,6 @@
 id: fhv3wveg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/11-18-world-beaters
 title: World Beaters
 published: '2005-11-18'
 column_slug: theweekthatwas

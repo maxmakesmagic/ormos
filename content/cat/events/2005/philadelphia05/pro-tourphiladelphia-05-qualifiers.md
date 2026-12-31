@@ -2,7 +2,6 @@
 id: e7q2smq7
 kind: event
 lang: cat
-path: /cat/events/2005/philadelphia05/pro-tourphiladelphia-05-qualifiers
 title: Pro Tour–Philadelphia 05 Qualifiers
 published: null
 column_slug: null

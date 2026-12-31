@@ -2,7 +2,6 @@
 id: 9w74q5z5
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/10-18-round-6-results
 title: Round 6 Results
 published: '2003-10-18'
 column_slug: event-coverage

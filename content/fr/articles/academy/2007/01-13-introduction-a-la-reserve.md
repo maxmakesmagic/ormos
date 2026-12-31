@@ -2,7 +2,6 @@
 id: nz5tkng0
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/01-13-introduction-a-la-reserve
 title: Introduction à la réserve
 published: '2007-01-13'
 column_slug: academy

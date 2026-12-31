@@ -2,7 +2,6 @@
 id: yd4znnwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-8-kai-budde-vs-dirk-baberowski
 title: 'Round 8: Kai Budde vs. Dirk Baberowski'
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7p922wm5
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-25-role-of-the-rules
 title: Role of the Rules
 published: '2010-02-25'
 column_slug: feature

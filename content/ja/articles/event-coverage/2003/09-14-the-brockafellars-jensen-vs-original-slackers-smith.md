@@ -2,7 +2,6 @@
 id: 7z5payj6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-14-the-brockafellars-jensen-vs-original-slackers-smith
 title: '決勝: The Brockafellars (Jensen) vs. Original Slackers (Smith)'
 published: '2003-09-14'
 column_slug: event-coverage

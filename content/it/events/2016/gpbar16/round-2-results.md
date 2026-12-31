@@ -2,7 +2,6 @@
 id: j2ffmqm2
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-04-16'
 column_slug: null

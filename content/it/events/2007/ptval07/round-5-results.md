@@ -2,7 +2,6 @@
 id: 0ydevm1k
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

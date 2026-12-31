@@ -2,7 +2,6 @@
 id: 64gn0kw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-quarterfinals-the-big-topdeck
 title: 'Quarterfinals: The Big Topdeck'
 published: '2007-07-29'
 column_slug: event-coverage

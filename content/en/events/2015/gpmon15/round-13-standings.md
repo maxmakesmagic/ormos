@@ -2,7 +2,6 @@
 id: mz6d5rfe
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-07-05'
 column_slug: null

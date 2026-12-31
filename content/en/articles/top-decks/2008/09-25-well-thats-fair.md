@@ -2,7 +2,6 @@
 id: fzbczbgg
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/09-25-well-thats-fair
 title: Well, That's Fair
 published: '2008-09-25'
 column_slug: top-decks

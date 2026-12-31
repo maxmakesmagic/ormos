@@ -2,7 +2,6 @@
 id: wvg3m51j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-matt-linde-vs-antonio-derosa
 title: 'Quarterfinals: Matt Linde vs. Antonio DeRosa'
 published: '2015-12-18'
 column_slug: event-coverage

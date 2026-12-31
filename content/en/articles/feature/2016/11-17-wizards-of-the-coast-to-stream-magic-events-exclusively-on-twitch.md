@@ -2,7 +2,6 @@
 id: 7t1b2jr9
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-17-wizards-of-the-coast-to-stream-magic-events-exclusively-on-twitch
 title: Wizards of the Coast to Stream Magic Events Exclusively on Twitch
 published: '2016-11-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 13zc47mv
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/03-20-the-hard-sell
 title: The Hard Sell
 published: '2013-03-20'
 column_slug: magic-story

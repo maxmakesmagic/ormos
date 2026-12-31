@@ -2,7 +2,6 @@
 id: dsz0mxan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-semifinals-how-bout-some-slaver-shackles-chicanery-jon-sonne-vs-neil-reeves
 title: 'Semifinals: How ''Bout Some Slaver/Shackles Chicanery?:Jon Sonne vs. Neil
   Reeves'
 published: '2005-08-14'

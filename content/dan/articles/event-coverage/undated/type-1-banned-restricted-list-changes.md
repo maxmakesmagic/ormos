@@ -2,7 +2,6 @@
 id: z1v718vr
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/type-1-banned-restricted-list-changes
 title: Type 1 Banned/Restricted List Changes
 published: null
 column_slug: event-coverage

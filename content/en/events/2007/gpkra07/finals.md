@@ -2,7 +2,6 @@
 id: pkkm58kt
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/finals
 title: Finals
 published: null
 column_slug: null

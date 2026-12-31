@@ -2,7 +2,6 @@
 id: gw3drvke
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/top-8-players-profiles
 title: Top 8 Players Profiles
 published: '2007-02-11'
 column_slug: null

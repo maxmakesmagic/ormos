@@ -2,7 +2,6 @@
 id: dw8drgtp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-tim-mckenna-vs-mike-turian
 title: Semifinals - Tim McKenna vs. Mike Turian
 published: '2000-01-01'
 column_slug: event-coverage

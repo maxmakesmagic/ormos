@@ -2,7 +2,6 @@
 id: 8a97wrjv
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-7-standings
 title: Pro Tour–Berlin Round 7 Standings
 published: null
 column_slug: null

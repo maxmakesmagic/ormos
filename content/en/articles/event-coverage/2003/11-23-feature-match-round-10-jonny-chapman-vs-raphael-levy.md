@@ -2,7 +2,6 @@
 id: hxfmnfnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-23-feature-match-round-10-jonny-chapman-vs-raphael-levy
 title: 'Feature Match Round 10: Jonny Chapman vs. Raphael Levy'
 published: '2003-11-23'
 column_slug: event-coverage

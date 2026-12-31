@@ -2,7 +2,6 @@
 id: meqkb34f
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-3-pairings
 title: Pro Tour–Berlin Round 3 Pairings
 published: null
 column_slug: null

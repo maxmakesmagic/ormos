@@ -2,7 +2,6 @@
 id: cxyfdqsq
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-08-09'
 column_slug: null

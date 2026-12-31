@@ -2,7 +2,6 @@
 id: ccezxw0x
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-9-standings
 title: JACE ROUND 9 STANDINGS
 published: '2015-05-30'
 column_slug: null

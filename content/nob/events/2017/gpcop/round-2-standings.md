@@ -2,7 +2,6 @@
 id: eqctxzbz
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-05-27'
 column_slug: null

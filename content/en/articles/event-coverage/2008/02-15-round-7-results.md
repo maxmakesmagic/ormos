@@ -2,7 +2,6 @@
 id: 2cdccqpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-7-results
 title: Round 7 Results
 published: '2008-02-15'
 column_slug: event-coverage

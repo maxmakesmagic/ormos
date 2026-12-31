@@ -2,7 +2,6 @@
 id: ye1424j7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-10-legacy-dredge
 title: Legacy Dredge
 published: '2009-03-10'
 column_slug: daily-deck

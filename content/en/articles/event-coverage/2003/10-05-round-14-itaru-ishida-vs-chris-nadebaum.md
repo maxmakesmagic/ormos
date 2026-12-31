@@ -2,7 +2,6 @@
 id: jphd1jt0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-14-itaru-ishida-vs-chris-nadebaum
 title: 'Round 14: Itaru Ishida vs. Chris Nadebaum'
 published: '2003-10-05'
 column_slug: event-coverage

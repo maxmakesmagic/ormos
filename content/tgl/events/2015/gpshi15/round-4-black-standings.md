@@ -2,7 +2,6 @@
 id: 955j6g5g
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-4-black-standings
 title: ROUND 4 BLACK STANDINGS
 published: '2015-01-10'
 column_slug: null

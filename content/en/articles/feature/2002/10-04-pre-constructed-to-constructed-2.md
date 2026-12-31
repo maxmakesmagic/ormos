@@ -2,7 +2,6 @@
 id: wgz6msh4
 kind: article
 lang: en
-path: /en/articles/feature/2002/10-04-pre-constructed-to-constructed-2
 title: Pre-constructed to Constructed
 published: '2002-10-04'
 column_slug: feature

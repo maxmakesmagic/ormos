@@ -2,7 +2,6 @@
 id: bbjg9vsx
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2018-06-11/pauper-challenge
 title: Pauper Challenge
 published: '2018-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yxxh6xpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-us-nationals-standard-decks
 title: US Nationals Standard Decks
 published: '2002-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: whap5ykn
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

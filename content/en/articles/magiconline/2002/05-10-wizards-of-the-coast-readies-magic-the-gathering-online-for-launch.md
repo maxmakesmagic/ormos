@@ -2,7 +2,6 @@
 id: fwcv58e8
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/05-10-wizards-of-the-coast-readies-magic-the-gathering-online-for-launch
 title: 'Wizards of the Coast Readies Magic: The Gathering Online for Launch'
 published: '2002-05-10'
 column_slug: magiconline

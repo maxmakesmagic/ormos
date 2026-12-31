@@ -2,7 +2,6 @@
 id: 1kz1w5j3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/07-14-walkers-old-and-new
 title: '''Walkers Old and New'
 published: '2011-07-14'
 column_slug: from-the-lab

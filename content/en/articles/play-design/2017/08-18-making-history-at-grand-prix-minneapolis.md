@@ -2,7 +2,6 @@
 id: 6akarcy6
 kind: article
 lang: en
-path: /en/articles/play-design/2017/08-18-making-history-at-grand-prix-minneapolis
 title: Making History at Grand Prix Minneapolis
 published: '2017-08-18'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: 1hzv33jb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/04-09-pick-a-cardalmost-any-card
 title: Pick a Card—Almost Any Card
 published: '2010-04-09'
 column_slug: theweekthatwas

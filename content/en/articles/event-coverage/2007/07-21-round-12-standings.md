@@ -2,7 +2,6 @@
 id: 71w9bn48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-21-round-12-standings
 title: Round 12 Standings
 published: '2007-07-21'
 column_slug: event-coverage

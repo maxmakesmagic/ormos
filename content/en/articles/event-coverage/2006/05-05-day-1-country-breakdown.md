@@ -2,7 +2,6 @@
 id: rv6nc711
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2006-05-05'
 column_slug: event-coverage

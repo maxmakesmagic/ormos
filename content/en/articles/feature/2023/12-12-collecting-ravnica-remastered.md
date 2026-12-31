@@ -2,7 +2,6 @@
 id: x756gj4m
 kind: article
 lang: en
-path: /en/articles/feature/2023/12-12-collecting-ravnica-remastered
 title: Collecting Ravnica Remastered
 published: '2023-12-12'
 column_slug: feature

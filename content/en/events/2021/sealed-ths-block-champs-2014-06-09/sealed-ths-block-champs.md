@@ -2,7 +2,6 @@
 id: 86erjdcn
 kind: event
 lang: en
-path: /en/events/2021/sealed-ths-block-champs-2014-06-09/sealed-ths-block-champs
 title: Sealed THS Block Champs
 published: '2014-06-09'
 column_slug: null

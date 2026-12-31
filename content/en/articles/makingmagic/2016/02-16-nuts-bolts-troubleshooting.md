@@ -2,7 +2,6 @@
 id: m9eh62cb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/02-16-nuts-bolts-troubleshooting
 title: 'Nuts & Bolts: Troubleshooting'
 published: '2016-02-16'
 column_slug: makingmagic

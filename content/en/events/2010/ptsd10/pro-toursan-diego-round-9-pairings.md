@@ -2,7 +2,6 @@
 id: tppzkchp
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-9-pairings
 title: Pro Tour–San Diego Round 9 Pairings
 published: '2010-02-20'
 column_slug: null

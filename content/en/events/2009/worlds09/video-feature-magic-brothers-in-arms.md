@@ -2,7 +2,6 @@
 id: qfbtfhp4
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-feature-magic-brothers-in-arms
 title: 'Video Feature: Magic Brothers in Arms'
 published: '2009-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5asc4fmz
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-4-pods
 title: Draft 4 Pods
 published: null
 column_slug: null

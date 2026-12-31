@@ -2,7 +2,6 @@
 id: f9qx1a36
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/11-30-round-11-results
 title: Round 11 Results
 published: '2006-11-30'
 column_slug: event-coverage

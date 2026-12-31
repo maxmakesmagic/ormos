@@ -2,7 +2,6 @@
 id: wtme4pmh
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-2014-magic-online-player-rewards-mopr
 title: 2014 Magic Online Player Rewards (MOPR)
 published: '2013-12-08'
 column_slug: feature

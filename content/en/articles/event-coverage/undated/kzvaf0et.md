@@ -2,7 +2,6 @@
 id: kzvaf0et
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kzvaf0et
 title: Untitled document
 published: null
 column_slug: event-coverage

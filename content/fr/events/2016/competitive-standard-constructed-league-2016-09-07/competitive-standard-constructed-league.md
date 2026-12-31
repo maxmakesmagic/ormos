@@ -2,7 +2,6 @@
 id: shkqd986
 kind: event
 lang: fr
-path: /fr/events/2016/competitive-standard-constructed-league-2016-09-07/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1np6z4mb
 kind: event
 lang: en
-path: /en/events/2017/ptaer/quarterfinals-stage-2-7-paulo-vitor-damo-da-rosa-mardu-vehicles-vs-donald-smith
 title: 'Quarterfinals Stage 2: (7) Paulo Vitor Damo da Rosa (Mardu Vehicles) vs. Donald
   Smith (Mardu Vehicles)'
 published: '2017-02-05'

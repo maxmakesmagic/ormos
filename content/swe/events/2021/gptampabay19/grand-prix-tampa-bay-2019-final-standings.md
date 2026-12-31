@@ -2,7 +2,6 @@
 id: e07c17v7
 kind: event
 lang: swe
-path: /swe/events/2021/gptampabay19/grand-prix-tampa-bay-2019-final-standings
 title: Grand Prix Tampa Bay 2019 Final Standings
 published: '2019-03-18'
 column_slug: null

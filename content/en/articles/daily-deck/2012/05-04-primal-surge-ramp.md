@@ -2,7 +2,6 @@
 id: np86r5sw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-04-primal-surge-ramp
 title: Primal Surge Ramp
 published: '2012-05-04'
 column_slug: daily-deck

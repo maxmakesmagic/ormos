@@ -2,7 +2,6 @@
 id: 3wtpnsk9
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-koth-of-the-hammer
 title: KOTH OF THE HAMMER
 published: '2013-09-18'
 column_slug: feature

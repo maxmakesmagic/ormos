@@ -2,7 +2,6 @@
 id: gxh7tqat
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-22'
 column_slug: null

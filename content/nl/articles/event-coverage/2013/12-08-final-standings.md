@@ -2,7 +2,6 @@
 id: 6xtcktgx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/12-08-final-standings
 title: Final Standings
 published: '2013-12-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7avpphf4
 kind: event
 lang: en
-path: /en/events/2009/gpbar09/calafell-cascades-to-victory
 title: Calafell Cascades to Victory!
 published: '2009-05-23'
 column_slug: null

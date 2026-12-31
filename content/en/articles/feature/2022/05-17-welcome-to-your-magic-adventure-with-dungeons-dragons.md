@@ -2,7 +2,6 @@
 id: 84qf1vn6
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-17-welcome-to-your-magic-adventure-with-dungeons-dragons
 title: Welcome to Your Magic Adventure with Dungeons & Dragons
 published: '2022-05-17'
 column_slug: feature

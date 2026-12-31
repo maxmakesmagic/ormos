@@ -2,7 +2,6 @@
 id: nxgrw0w1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-semifinals-brian-kibler-next-level-mythic-vs-shouta-yasooka-jund
 title: Semifinals - Brian Kibler (Next Level Mythic) vs. Shouta Yasooka (Jund)
 published: '2010-06-04'
 column_slug: event-coverage

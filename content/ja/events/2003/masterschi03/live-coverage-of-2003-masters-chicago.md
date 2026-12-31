@@ -2,7 +2,6 @@
 id: 111d2kw3
 kind: event
 lang: ja
-path: /ja/events/2003/masterschi03/live-coverage-of-2003-masters-chicago
 title: Live Coverage of 2003 Masters Chicago
 published: '2003-01-17'
 column_slug: null

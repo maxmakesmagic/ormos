@@ -2,7 +2,6 @@
 id: 331dx8tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-belarus-national-championship
 title: 2011 Belarus National Championship
 published: null
 column_slug: event-coverage

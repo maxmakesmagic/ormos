@@ -2,7 +2,6 @@
 id: fq02d684
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-feature-match-darwin-kastle-vs-laurie-dunning
 title: 'Round 6 Feature Match: Darwin Kastle vs. Laurie Dunning'
 published: '2015-09-02'
 column_slug: event-coverage

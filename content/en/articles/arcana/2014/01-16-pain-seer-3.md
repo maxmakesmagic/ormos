@@ -2,7 +2,6 @@
 id: xn2npxmm
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-16-pain-seer-3
 title: Pain Seer
 published: '2014-01-16'
 column_slug: arcana

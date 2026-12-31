@@ -2,7 +2,6 @@
 id: ytdamgze
 kind: event
 lang: de
-path: /de/events/2004/ptams04/pods-round-four
 title: 'Pods: Round Four'
 published: null
 column_slug: null

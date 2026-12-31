@@ -2,7 +2,6 @@
 id: 6jgfh3g3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-09-12'
 column_slug: event-coverage

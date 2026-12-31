@@ -2,7 +2,6 @@
 id: 76h26acx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-world-championships-round-15-standings
 title: '2009 World Championships: Round 15 Standings'
 published: '2009-11-21'
 column_slug: event-coverage

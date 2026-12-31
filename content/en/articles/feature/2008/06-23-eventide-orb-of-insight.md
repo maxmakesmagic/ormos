@@ -2,7 +2,6 @@
 id: 5jknz7wv
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-23-eventide-orb-of-insight
 title: Eventide Orb of Insight
 published: '2008-06-23'
 column_slug: feature

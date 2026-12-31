@@ -2,7 +2,6 @@
 id: j9y48gse
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ruel-invokes-invitationalists-for-victory-2
 title: Ruel Invokes Invitationalists for Victory
 published: null
 column_slug: event-coverage

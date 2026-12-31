@@ -2,7 +2,6 @@
 id: wp9khpm1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-feature-mvp
 title: 'Feature: 勝負駆けとMVP争い'
 published: '2005-12-01'
 column_slug: event-coverage

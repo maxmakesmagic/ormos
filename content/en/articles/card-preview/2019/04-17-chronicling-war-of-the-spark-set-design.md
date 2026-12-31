@@ -2,7 +2,6 @@
 id: hca18yjz
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-17-chronicling-war-of-the-spark-set-design
 title: Chronicling War of the Spark Set Design
 published: '2019-04-17'
 column_slug: card-preview

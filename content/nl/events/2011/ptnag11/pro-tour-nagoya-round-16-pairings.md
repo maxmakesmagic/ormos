@@ -2,7 +2,6 @@
 id: f790fpq2
 kind: event
 lang: nl
-path: /nl/events/2011/ptnag11/pro-tour-nagoya-round-16-pairings
 title: Pro Tour Nagoya Round 16 Pairings
 published: '2011-06-11'
 column_slug: null

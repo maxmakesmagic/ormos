@@ -2,7 +2,6 @@
 id: xa2fycfw
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-01-explore-rise-of-eldrazi
 title: Explore Rise of Eldrazi
 published: '2012-01-01'
 column_slug: feature

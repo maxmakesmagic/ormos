@@ -2,7 +2,6 @@
 id: 5frdc1hg
 kind: article
 lang: en
-path: /en/articles/feature/2021/03-25-strixhaven-school-of-mages-mechanics
 title: 'Strixhaven: School of Mages Mechanics'
 published: '2021-03-25'
 column_slug: feature

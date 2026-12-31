@@ -2,7 +2,6 @@
 id: 1banmgv2
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/final-standings
 title: Final Standings
 published: '2018-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bfxh5vzv
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-9-standings-temur
 title: ROUND 9 STANDINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mvqbc92x
 kind: article
 lang: en
-path: /en/articles/feature/2024/01-16-collecting-murders-at-karlov-manor
 title: Collecting Murders at Karlov Manor
 published: '2024-01-16'
 column_slug: feature

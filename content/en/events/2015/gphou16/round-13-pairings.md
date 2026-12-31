@@ -2,7 +2,6 @@
 id: h5p0w2d1
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-02-28'
 column_slug: null

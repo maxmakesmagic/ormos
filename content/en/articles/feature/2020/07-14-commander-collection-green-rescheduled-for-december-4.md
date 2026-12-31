@@ -2,7 +2,6 @@
 id: pxtd1p9s
 kind: article
 lang: en
-path: /en/articles/feature/2020/07-14-commander-collection-green-rescheduled-for-december-4
 title: 'Commander Collection: Green Rescheduled for December 4'
 published: '2020-07-14'
 column_slug: feature

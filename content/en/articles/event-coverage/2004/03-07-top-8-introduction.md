@@ -2,7 +2,6 @@
 id: 7jfv105k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-07-top-8-introduction
 title: Top 8 Introduction
 published: '2004-03-07'
 column_slug: event-coverage

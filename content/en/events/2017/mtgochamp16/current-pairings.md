@@ -2,7 +2,6 @@
 id: b7sjbaq8
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/current-pairings
 title: Current Pairings
 published: '2017-03-03'
 column_slug: null

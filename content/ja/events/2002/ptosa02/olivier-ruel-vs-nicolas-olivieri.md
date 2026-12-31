@@ -2,7 +2,6 @@
 id: h6h1dkjr
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/olivier-ruel-vs-nicolas-olivieri
 title: '準々決勝: Olivier Ruel vs. Nicolas Olivieri'
 published: null
 column_slug: null

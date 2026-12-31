@@ -2,7 +2,6 @@
 id: ekvfbmmx
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-13-decks-of-the-week-07-13-2012
 title: 'Decks of the Week: 07/13/2012'
 published: '2012-07-13'
 column_slug: feature

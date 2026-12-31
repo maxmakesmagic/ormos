@@ -2,7 +2,6 @@
 id: n5wqzqvk
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-09-03'
 column_slug: null

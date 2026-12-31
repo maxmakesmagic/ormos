@@ -2,7 +2,6 @@
 id: zkpbnt8a
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-07-04/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-07-04'
 column_slug: null

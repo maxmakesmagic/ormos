@@ -2,7 +2,6 @@
 id: tvav7ze8
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-23-nakamura-gifts
 title: Nakamura Gifts
 published: '2011-11-23'
 column_slug: feature

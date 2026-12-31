@@ -2,7 +2,6 @@
 id: dcs4148j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m5pczvat
 kind: event
 lang: it
-path: /it/events/2015/gpman15/final-standings
 title: FINAL STANDINGS
 published: '2015-01-04'
 column_slug: null

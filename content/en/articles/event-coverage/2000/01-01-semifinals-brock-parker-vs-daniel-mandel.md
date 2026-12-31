@@ -2,7 +2,6 @@
 id: wy5w0v6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-brock-parker-vs-daniel-mandel
 title: 'Semifinals: Brock Parker vs. Daniel Mandel'
 published: '2000-01-01'
 column_slug: event-coverage

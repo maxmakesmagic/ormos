@@ -2,7 +2,6 @@
 id: mp5rvwvm
 kind: event
 lang: en
-path: /en/events/2017/2017wc/top-4-profiles
 title: Top 4 Profiles
 published: '2017-10-07'
 column_slug: null

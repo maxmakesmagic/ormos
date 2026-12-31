@@ -2,7 +2,6 @@
 id: k081jqx8
 kind: event
 lang: en
-path: /en/events/2003/gpban03/finals-itaru-ishida-vs-tsuyoshi-fujita
 title: 'Finals: Itaru Ishida vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

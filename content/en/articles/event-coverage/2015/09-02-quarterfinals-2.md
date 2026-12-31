@@ -2,7 +2,6 @@
 id: tjxx3qnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinals-2
 title: Quarterfinals
 published: '2015-09-02'
 column_slug: event-coverage

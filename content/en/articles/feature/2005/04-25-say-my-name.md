@@ -2,7 +2,6 @@
 id: m96g2f06
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-25-say-my-name
 title: Say My Name
 published: '2005-04-25'
 column_slug: feature

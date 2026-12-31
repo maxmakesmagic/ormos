@@ -2,7 +2,6 @@
 id: e3zfjkwp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/01-01-im-legend
 title: IM Legend
 published: '2012-01-01'
 column_slug: makingmagic

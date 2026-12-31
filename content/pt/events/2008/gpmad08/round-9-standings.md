@@ -2,7 +2,6 @@
 id: k6d63sqj
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

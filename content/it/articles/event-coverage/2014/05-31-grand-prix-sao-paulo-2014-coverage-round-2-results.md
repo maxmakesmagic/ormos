@@ -2,7 +2,6 @@
 id: 09mm04m4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/05-31-grand-prix-sao-paulo-2014-coverage-round-2-results
 title: Grand Prix São Paulo 2014 Coverage Round 2 Results
 published: '2014-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 83cp5xqq
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/round-5-pairings-by-table
 title: Round 5 Pairings (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ep4tz2ka
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-4-results
 title: Round 4 Results
 published: '2007-11-10'
 column_slug: event-coverage

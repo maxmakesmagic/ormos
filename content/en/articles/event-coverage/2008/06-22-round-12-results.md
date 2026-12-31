@@ -2,7 +2,6 @@
 id: 5dnqgpsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-22-round-12-results
 title: Round 12 Results
 published: '2008-06-22'
 column_slug: event-coverage

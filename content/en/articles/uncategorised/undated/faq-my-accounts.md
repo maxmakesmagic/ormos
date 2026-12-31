@@ -2,7 +2,6 @@
 id: vwscgzyx
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/faq-my-accounts
 title: FAQ - MY ACCOUNTS
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qary98ja
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-17-commander-legends-battle-for-baldurs-gate-product-overview
 title: 'Commander Legends: Battle for Baldur''s Gate Product Overview'
 published: '2022-05-17'
 column_slug: feature

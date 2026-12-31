@@ -2,7 +2,6 @@
 id: aws9gzyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-17-katsuhiro-mori-vs-antoine-ruel
 title: 'Round 17: Katsuhiro Mori vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

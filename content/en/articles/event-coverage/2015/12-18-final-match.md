@@ -2,7 +2,6 @@
 id: c7vmf7ec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-final-match
 title: Final Match
 published: '2015-12-18'
 column_slug: event-coverage

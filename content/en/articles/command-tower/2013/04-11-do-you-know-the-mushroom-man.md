@@ -2,7 +2,6 @@
 id: xe39bjhj
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/04-11-do-you-know-the-mushroom-man
 title: Do You Know the Mushroom Man?
 published: '2013-04-11'
 column_slug: command-tower

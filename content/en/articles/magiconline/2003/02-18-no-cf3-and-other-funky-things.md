@@ -2,7 +2,6 @@
 id: y10pgcyg
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/02-18-no-cf3-and-other-funky-things
 title: No CF3 (And Other Funky Things)
 published: '2003-02-18'
 column_slug: magiconline

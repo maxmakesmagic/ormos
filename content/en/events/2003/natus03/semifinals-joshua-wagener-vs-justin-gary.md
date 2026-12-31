@@ -2,7 +2,6 @@
 id: 9an1mm1k
 kind: event
 lang: en
-path: /en/events/2003/natus03/semifinals-joshua-wagener-vs-justin-gary
 title: 'Semifinals: Joshua Wagener vs. Justin Gary'
 published: null
 column_slug: null

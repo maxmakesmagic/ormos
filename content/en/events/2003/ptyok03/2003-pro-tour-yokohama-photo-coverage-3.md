@@ -2,7 +2,6 @@
 id: s64c45se
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/2003-pro-tour-yokohama-photo-coverage-3
 title: 2003 Pro Tour Yokohama Photo Coverage
 published: null
 column_slug: null

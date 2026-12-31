@@ -2,7 +2,6 @@
 id: cacceb90
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-02-round-4-standings
 title: Round 4 Standings
 published: '2008-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pfn3wgg7
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-12-results-by-player
 title: Round 12 Results (by Player)
 published: null
 column_slug: event-coverage

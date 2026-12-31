@@ -2,7 +2,6 @@
 id: q5k98rpj
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-10-standings
 title: Grand Prix Barcelona Coverage Round 10 Standings
 published: '2014-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2798y8gw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-22-announcing-duel-decks-ajani-vs-bolas
 title: 'Announcing Duel Decks: Ajani vs. Bolas'
 published: '2011-02-22'
 column_slug: arcana

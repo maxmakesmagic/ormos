@@ -2,7 +2,6 @@
 id: 2pjxk5xj
 kind: deck
 lang: en
-path: /en/decks/mol132785-2pjxk5xj
 title: Magic Online Premier Event Top 8 Decklists (mol132785)
 published: null
 event_code: null

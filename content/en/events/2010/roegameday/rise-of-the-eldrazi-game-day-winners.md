@@ -2,7 +2,6 @@
 id: sbaxmyax
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-winners
 title: Rise of the Eldrazi Game Day Winners
 published: null
 column_slug: null

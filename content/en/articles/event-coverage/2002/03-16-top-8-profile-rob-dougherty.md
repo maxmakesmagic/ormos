@@ -2,7 +2,6 @@
 id: q1matkt5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-top-8-profile-rob-dougherty
 title: 'Top 8 Profile: Rob Dougherty'
 published: '2002-03-16'
 column_slug: event-coverage

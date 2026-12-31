@@ -2,7 +2,6 @@
 id: 76kp4xcm
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-7-green-standings
 title: Grand Prix Lyon Round 7 Green Standings
 published: '2012-11-03'
 column_slug: null

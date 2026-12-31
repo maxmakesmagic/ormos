@@ -2,7 +2,6 @@
 id: g058xa3x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/08-01-control-drafting
 title: Control Drafting
 published: '2012-08-01'
 column_slug: limitedinformation

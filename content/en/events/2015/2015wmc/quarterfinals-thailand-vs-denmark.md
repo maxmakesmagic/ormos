@@ -2,7 +2,6 @@
 id: s40gs052
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/quarterfinals-thailand-vs-denmark
 title: 'Quarterfinals: Thailand vs. Denmark'
 published: '2015-12-13'
 column_slug: null

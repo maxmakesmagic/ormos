@@ -2,7 +2,6 @@
 id: 9w3rgbp4
 kind: event
 lang: fr
-path: /fr/events/2008/gpman08/pairings-round-13
 title: Pairings Round 13
 published: '2008-08-29'
 column_slug: null

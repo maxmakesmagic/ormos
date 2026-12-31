@@ -2,7 +2,6 @@
 id: vvemyyc9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-08-paris-dragonstorm
 title: Paris Dragonstorm
 published: '2011-02-08'
 column_slug: daily-deck

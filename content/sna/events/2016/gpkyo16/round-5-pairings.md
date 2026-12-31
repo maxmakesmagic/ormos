@@ -2,7 +2,6 @@
 id: b50g5e8c
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-09-10'
 column_slug: null

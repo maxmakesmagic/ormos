@@ -2,7 +2,6 @@
 id: evgfbgdc
 kind: event
 lang: en
-path: /en/events/2010/gpwas10/round-4-blue-pairings
 title: Round 4 Blue Pairings
 published: '2010-05-22'
 column_slug: null

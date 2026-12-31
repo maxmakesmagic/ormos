@@ -2,7 +2,6 @@
 id: v408cybf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-draft-4-jon-finkel
 title: 'Draft 4: Jon Finkel'
 published: '2003-05-10'
 column_slug: event-coverage

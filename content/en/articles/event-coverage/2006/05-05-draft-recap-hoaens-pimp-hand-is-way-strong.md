@@ -2,7 +2,6 @@
 id: sc3axrf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-draft-recap-hoaens-pimp-hand-is-way-strong
 title: 'Draft Recap: Hoaen''s Pimp Hand is Way Strong'
 published: '2006-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5r6kx31z
 kind: article
 lang: en
-path: /en/articles/wmcq-top-8-decklists/2016/06-23-2016-world-magic-cup-qualifiers-australia-june-2016
 title: 2016 World Magic Cup Qualifiers – Australia, June 2016
 published: '2016-06-23'
 column_slug: wmcq-top-8-decklists

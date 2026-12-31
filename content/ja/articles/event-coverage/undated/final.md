@@ -2,7 +2,6 @@
 id: hyf3qp9m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/final
 title: Final
 published: null
 column_slug: event-coverage

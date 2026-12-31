@@ -2,7 +2,6 @@
 id: a9b5976n
 kind: article
 lang: en
-path: /en/articles/announcements/2022/07-05-july-5-2022-banned-and-restricted-announcement
 title: July 5, 2022 Banned and Restricted Announcement
 published: '2022-07-05'
 column_slug: announcements

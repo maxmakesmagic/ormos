@@ -2,7 +2,6 @@
 id: yt3rr9wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-finals-pairing
 title: Finals Pairing
 published: '2003-02-28'
 column_slug: event-coverage

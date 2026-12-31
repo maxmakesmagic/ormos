@@ -2,7 +2,6 @@
 id: 9nd26sf6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/01-06-which-came-first
 title: Which Came First?
 published: '2004-01-06'
 column_slug: seriousfun

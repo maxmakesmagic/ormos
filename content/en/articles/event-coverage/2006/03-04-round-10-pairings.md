@@ -2,7 +2,6 @@
 id: agt7kdkf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-10-pairings
 title: 'Round 10: Pairings'
 published: '2006-03-04'
 column_slug: event-coverage

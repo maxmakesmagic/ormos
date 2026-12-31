@@ -2,7 +2,6 @@
 id: gs19k2vj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-10-time-restriction
 title: Time Restriction
 published: '2004-08-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: kws8b3c6
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-3-standings-green-bracket
 title: Round 3 Standings (Green Bracket)
 published: null
 column_slug: null

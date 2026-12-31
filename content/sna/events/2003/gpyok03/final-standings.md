@@ -2,7 +2,6 @@
 id: gdmjwnpq
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/final-standings
 title: Final Standings
 published: null
 column_slug: null

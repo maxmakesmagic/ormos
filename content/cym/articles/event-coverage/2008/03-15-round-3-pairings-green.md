@@ -2,7 +2,6 @@
 id: d4h7pt52
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

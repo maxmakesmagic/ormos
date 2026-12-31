@@ -2,7 +2,6 @@
 id: 1vagzgwh
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-2-pairings
 title: Pro Tour–San Diego Round 2 Pairings
 published: '2010-02-19'
 column_slug: null

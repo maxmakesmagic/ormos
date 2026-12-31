@@ -2,7 +2,6 @@
 id: bbbzb9gj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/10-05-proliferation-of-plans
 title: Proliferation of Plans
 published: '2010-10-05'
 column_slug: seriousfun

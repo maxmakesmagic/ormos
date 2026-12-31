@@ -2,7 +2,6 @@
 id: xaxzt11x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-28-a-titanic-farewell
 title: A Titanic Farewell
 published: '2012-09-28'
 column_slug: daily-deck

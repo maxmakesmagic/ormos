@@ -2,7 +2,6 @@
 id: vt68vpp4
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-07-july-2011-update-bulletin-5
 title: July 2011 Update Bulletin
 published: '2011-07-07'
 column_slug: feature

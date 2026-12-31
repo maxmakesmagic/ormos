@@ -2,7 +2,6 @@
 id: kcnyn1qt
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-3-standings
 title: Grand Prix Quebec City Round 3 Standings
 published: '2013-02-23'
 column_slug: null

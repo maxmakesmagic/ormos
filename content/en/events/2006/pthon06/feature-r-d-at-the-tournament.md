@@ -2,7 +2,6 @@
 id: 0dfxtnpe
 kind: event
 lang: en
-path: /en/events/2006/pthon06/feature-r-d-at-the-tournament
 title: 'Feature: R&D at the Tournament'
 published: null
 column_slug: null

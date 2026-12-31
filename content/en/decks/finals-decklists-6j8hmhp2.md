@@ -2,7 +2,6 @@
 id: 6j8hmhp2
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-6j8hmhp2
 title: Finals Decklists
 published: 2017-06-25
 event_code: null

@@ -2,7 +2,6 @@
 id: wktqxyq2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/11-12-planeswalk-on-the-wild-side-part-ii
 title: Planeswalk on the Wild Side, Part II
 published: '2007-11-12'
 column_slug: makingmagic

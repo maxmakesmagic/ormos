@@ -2,7 +2,6 @@
 id: fqqq7xt8
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/top-8-players-of-grand-prix-lyon-2015
 title: Top 8 Players of Grand Prix Lyon 2015
 published: '2015-11-01'
 column_slug: null

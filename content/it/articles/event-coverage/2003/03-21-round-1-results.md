@@ -2,7 +2,6 @@
 id: 29wd1h7w
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-1-results
 title: Round 1 Results
 published: '2003-03-21'
 column_slug: event-coverage

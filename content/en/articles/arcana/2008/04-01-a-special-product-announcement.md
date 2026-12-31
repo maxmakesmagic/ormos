@@ -2,7 +2,6 @@
 id: 1m9xy1ek
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-01-a-special-product-announcement
 title: A Special Product Announcement
 published: '2008-04-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: nde0stxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-masaya-mori-vs-tsuyoshi-douyama
 title: 'Round 3: Masaya Mori vs. Tsuyoshi Douyama'
 published: '2000-01-01'
 column_slug: event-coverage

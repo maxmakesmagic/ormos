@@ -2,7 +2,6 @@
 id: k1vckdt9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/k1vckdt9
 title: 世界選手権へのプレイテスト
 published: null
 column_slug: event-coverage

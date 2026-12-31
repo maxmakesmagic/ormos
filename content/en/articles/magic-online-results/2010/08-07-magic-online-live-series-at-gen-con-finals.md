@@ -2,7 +2,6 @@
 id: 0wenqyw2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/08-07-magic-online-live-series-at-gen-con-finals
 title: Magic Online Live Series at Gen Con - Finals
 published: '2010-08-07'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: pztzha1q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/06-19-law-and-order
 title: Law and Order
 published: '2006-06-19'
 column_slug: makingmagic

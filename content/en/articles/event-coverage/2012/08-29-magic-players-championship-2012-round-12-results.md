@@ -2,7 +2,6 @@
 id: 115a0sy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-magic-players-championship-2012-round-12-results
 title: Magic Players Championship 2012 Round 12 Results
 published: '2012-08-29'
 column_slug: event-coverage

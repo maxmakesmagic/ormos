@@ -2,7 +2,6 @@
 id: 9p737bvy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/02-10-mistake-identity
 title: Mistake Identity
 published: '2005-02-10'
 column_slug: houseofcards

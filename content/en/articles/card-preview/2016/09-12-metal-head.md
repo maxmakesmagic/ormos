@@ -2,7 +2,6 @@
 id: fhpt1zbs
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-12-metal-head
 title: Metal Head
 published: '2016-09-12'
 column_slug: card-preview

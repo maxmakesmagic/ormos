@@ -2,7 +2,6 @@
 id: 6y073zb8
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-rulebook-glossary
 title: Rulebook / Glossary
 published: '2013-09-19'
 column_slug: feature

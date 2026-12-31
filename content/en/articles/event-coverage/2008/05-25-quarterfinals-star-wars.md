@@ -2,7 +2,6 @@
 id: mz28y546
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-quarterfinals-star-wars
 title: 'Quarterfinals: Star Wars'
 published: '2008-05-25'
 column_slug: event-coverage

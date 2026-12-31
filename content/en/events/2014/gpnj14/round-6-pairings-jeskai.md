@@ -2,7 +2,6 @@
 id: nf1gmx22
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-6-pairings-jeskai
 title: ROUND 6 PAIRINGS - JESKAI
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdpp6bja
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-12-standings
 title: Round 12 Standings
 published: '2013-11-30'
 column_slug: event-coverage

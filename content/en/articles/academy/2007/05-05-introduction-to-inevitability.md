@@ -2,7 +2,6 @@
 id: 9fr1dh5p
 kind: article
 lang: en
-path: /en/articles/academy/2007/05-05-introduction-to-inevitability
 title: Introduction to Inevitability
 published: '2007-05-05'
 column_slug: academy

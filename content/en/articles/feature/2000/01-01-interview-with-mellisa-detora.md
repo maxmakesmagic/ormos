@@ -2,7 +2,6 @@
 id: abjgf0ze
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-interview-with-mellisa-detora
 title: Interview with Mellisa Detora
 published: '2000-01-01'
 column_slug: feature

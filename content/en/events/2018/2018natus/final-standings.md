@@ -2,7 +2,6 @@
 id: h30v0xsv
 kind: event
 lang: en
-path: /en/events/2018/2018natus/final-standings
 title: Final Standings
 published: '2018-07-02'
 column_slug: null

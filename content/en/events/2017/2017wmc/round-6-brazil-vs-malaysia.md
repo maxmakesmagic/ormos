@@ -2,7 +2,6 @@
 id: jb2a3fwy
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/round-6-brazil-vs-malaysia
 title: 'Round 6: Brazil vs. Malaysia'
 published: '2017-12-01'
 column_slug: null

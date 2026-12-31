@@ -2,7 +2,6 @@
 id: r3wndwe2
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/final-standings
 title: FINAL STANDINGS
 published: '2016-10-10'
 column_slug: null

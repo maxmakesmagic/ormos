@@ -2,7 +2,6 @@
 id: d63kkw7r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-5-potato-nation-vs-alphabetaunlimited-com
 title: 'Round 5: Potato Nation vs. AlphaBetaUnlimited.com'
 published: null
 column_slug: event-coverage

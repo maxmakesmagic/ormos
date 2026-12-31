@@ -2,7 +2,6 @@
 id: rznkx4db
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-fun-with-the-stack
 title: Fun with the Stack
 published: '2000-01-01'
 column_slug: event-coverage

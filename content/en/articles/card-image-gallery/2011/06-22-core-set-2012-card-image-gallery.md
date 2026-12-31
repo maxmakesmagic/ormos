@@ -2,7 +2,6 @@
 id: yvrcjc7k
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2011/06-22-core-set-2012-card-image-gallery
 title: Core Set 2012 Card Image Gallery
 published: '2011-06-22'
 column_slug: card-image-gallery

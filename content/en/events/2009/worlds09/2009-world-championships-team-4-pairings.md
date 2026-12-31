@@ -2,7 +2,6 @@
 id: dmvcrj47
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-world-championships-team-4-pairings
 title: '2009 World Championships: Team 4 Pairings'
 published: '2009-11-21'
 column_slug: null

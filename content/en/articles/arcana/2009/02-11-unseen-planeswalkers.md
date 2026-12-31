@@ -2,7 +2,6 @@
 id: 198e7x41
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-11-unseen-planeswalkers
 title: Unseen Planeswalkers
 published: '2009-02-11'
 column_slug: arcana

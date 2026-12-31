@@ -2,7 +2,6 @@
 id: x33w2h3p
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/04-08-standard-team-trip
 title: Standard Team Trip
 published: '2006-04-08'
 column_slug: saturdayschool

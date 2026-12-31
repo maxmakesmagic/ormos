@@ -2,7 +2,6 @@
 id: x4vrmetx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-7-results
 title: Round 7 Results
 published: '2010-07-23'
 column_slug: event-coverage

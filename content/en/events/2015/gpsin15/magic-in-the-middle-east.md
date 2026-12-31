@@ -2,7 +2,6 @@
 id: f9mjwt46
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/magic-in-the-middle-east
 title: Magic in the Middle East
 published: '2015-06-28'
 column_slug: null

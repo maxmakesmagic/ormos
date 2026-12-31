@@ -2,7 +2,6 @@
 id: eras98pz
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-barcelona-2018-eras98pz
 title: Trial Winning Decklists of Grand Prix Barcelona 2018
 published: 2018-06-30
 event_code: null

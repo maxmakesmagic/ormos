@@ -2,7 +2,6 @@
 id: tjpm3sx3
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-10-standings
 title: Grand Prix Richmond Coverage Round 10 Standings
 published: '2014-03-09'
 column_slug: null

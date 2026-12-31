@@ -2,7 +2,6 @@
 id: kebg4029
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/10-29-community-cup-challenge-meet-the-wizards-team
 title: 'Community Cup Challenge: Meet the Wizards Team'
 published: '2009-10-29'
 column_slug: magiconline

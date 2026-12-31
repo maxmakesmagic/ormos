@@ -2,7 +2,6 @@
 id: 3vnvrzxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-2-green-pairings
 title: Grand Prix Prague Round 2 Green Pairings
 published: '2011-05-21'
 column_slug: event-coverage

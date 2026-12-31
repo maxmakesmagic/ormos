@@ -2,7 +2,6 @@
 id: 6wj5s8cn
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-brian-selden-vs-gary-krakower-baby-hermit-vs-accelerated-blue
 title: 'Round 2: Brian Selden vs. Gary Krakower Baby Hermit vs. Accelerated Blue'
 published: null
 column_slug: feature

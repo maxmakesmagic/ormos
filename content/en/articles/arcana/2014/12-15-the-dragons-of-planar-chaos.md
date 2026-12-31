@@ -2,7 +2,6 @@
 id: 2tmk06jw
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-15-the-dragons-of-planar-chaos
 title: The Dragons of Planar Chaos
 published: '2014-12-15'
 column_slug: arcana

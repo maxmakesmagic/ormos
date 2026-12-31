@@ -2,7 +2,6 @@
 id: nv7qp9kj
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/03-06-liverpool-miami-and-more
 title: Liverpool, Miami, and More
 published: '2015-03-06'
 column_slug: viewing-guide

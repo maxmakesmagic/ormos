@@ -2,7 +2,6 @@
 id: ebq7k86r
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/semifinals-by-hook-or-by-crookclaw
 title: 'Semifinals: By Hook or by Crookclaw'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8x3257cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-getting-a-leg-up
 title: 'Quarterfinals: Getting a Leg Up'
 published: null
 column_slug: event-coverage

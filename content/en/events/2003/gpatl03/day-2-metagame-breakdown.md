@@ -2,7 +2,6 @@
 id: 82hsnmcp
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: null
 column_slug: null

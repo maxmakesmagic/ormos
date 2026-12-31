@@ -2,7 +2,6 @@
 id: zpy014vh
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-15-modern-masters-2017-edition-events-and-constructed-event-changes
 title: Modern Masters 2017 Edition Events and Constructed Event Changes
 published: '2017-03-15'
 column_slug: magiconline

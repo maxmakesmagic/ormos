@@ -2,7 +2,6 @@
 id: 0w6wx36x
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-judging-alone
 title: Judging Alone
 published: '2015-12-07'
 column_slug: feature

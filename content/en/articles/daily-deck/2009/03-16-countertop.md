@@ -2,7 +2,6 @@
 id: 5gs2b3s0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-16-countertop
 title: CounterTop
 published: '2009-03-16'
 column_slug: daily-deck

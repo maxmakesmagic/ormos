@@ -2,7 +2,6 @@
 id: pz8zrzpe
 kind: deck
 lang: en
-path: /en/decks/mol126878-pz8zrzpe
 title: Magic Online Premier Event Top 8 Decklists (mol126878)
 published: null
 event_code: null

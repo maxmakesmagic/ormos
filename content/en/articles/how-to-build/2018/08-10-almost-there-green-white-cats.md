@@ -2,7 +2,6 @@
 id: 0j0dccxc
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-10-almost-there-green-white-cats
 title: 'Almost There: Green-White Cats'
 published: '2018-08-10'
 column_slug: how-to-build

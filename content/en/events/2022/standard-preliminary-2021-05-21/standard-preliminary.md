@@ -2,7 +2,6 @@
 id: akejv8b4
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2021-05-21/standard-preliminary
 title: Standard Preliminary
 published: '2021-05-21'
 column_slug: null

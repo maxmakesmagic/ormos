@@ -2,7 +2,6 @@
 id: kdrybfme
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/top-stories-of-grand-prix-singapore-2018
 title: Top Stories of Grand Prix Singapore 2018
 published: '2018-06-24'
 column_slug: null

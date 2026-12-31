@@ -2,7 +2,6 @@
 id: j89rmww6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-18-day-two-wrap-up
 title: 'Day Two: Wrap-up'
 published: '2004-01-18'
 column_slug: event-coverage

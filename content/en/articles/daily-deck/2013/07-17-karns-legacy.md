@@ -2,7 +2,6 @@
 id: 8gnvw9xe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-17-karns-legacy
 title: Karn's Legacy
 published: '2013-07-17'
 column_slug: daily-deck

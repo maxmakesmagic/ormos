@@ -2,7 +2,6 @@
 id: 88d7669s
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/04-15-the-tokens-of-strixhaven-school-of-mages-and-commander-2021-edition
 title: 'The Tokens of Strixhaven: School of Mages and Commander (2021 Edition)'
 published: '2021-04-15'
 column_slug: card-preview

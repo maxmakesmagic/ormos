@@ -2,7 +2,6 @@
 id: jyrm79y9
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-11-dario-parazzoli-vs-wolfgang-eder
 title: 'Round 11: Dario Parazzoli vs. Wolfgang Eder'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xh1pfxyg
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/02-15-round-12-oh-the-humanity
 title: 'Round 12: Oh the Humanity!'
 published: '2013-02-15'
 column_slug: uncategorised

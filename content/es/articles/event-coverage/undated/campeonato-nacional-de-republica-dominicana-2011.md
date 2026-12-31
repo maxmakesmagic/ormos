@@ -2,7 +2,6 @@
 id: 18p54rpk
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/campeonato-nacional-de-republica-dominicana-2011
 title: Campeonato Nacional de Republica Dominicana 2011
 published: null
 column_slug: event-coverage

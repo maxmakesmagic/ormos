@@ -2,7 +2,6 @@
 id: fhp38djj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/10-30-metalcrafting-the-grand-prix-circuit
 title: Metalcrafting the Grand Prix Circuit
 published: '2015-10-30'
 column_slug: theweekthatwas

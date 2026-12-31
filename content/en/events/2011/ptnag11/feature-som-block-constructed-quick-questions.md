@@ -2,7 +2,6 @@
 id: x1dwtebj
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-som-block-constructed-quick-questions
 title: 'Feature: SOM Block Constructed Quick Questions'
 published: '2011-06-11'
 column_slug: null

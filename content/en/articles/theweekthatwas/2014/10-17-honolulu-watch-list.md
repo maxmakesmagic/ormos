@@ -2,7 +2,6 @@
 id: 8aajgkk1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/10-17-honolulu-watch-list
 title: Honolulu Watch List
 published: '2014-10-17'
 column_slug: theweekthatwas

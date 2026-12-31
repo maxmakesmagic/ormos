@@ -2,7 +2,6 @@
 id: dx5r5ae3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-5
 title: Round 11 Results
 published: null
 column_slug: event-coverage

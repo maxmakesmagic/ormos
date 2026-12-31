@@ -2,7 +2,6 @@
 id: awn08x2p
 kind: event
 lang: en
-path: /en/events/2015/gputr15/the-dos-and-donts-of-drafting-modern-masters-2015-edition
 title: The Dos and Don'ts of Drafting Modern Masters 2015 Edition
 published: '2015-05-31'
 column_slug: null

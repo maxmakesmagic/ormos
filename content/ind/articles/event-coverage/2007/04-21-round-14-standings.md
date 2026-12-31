@@ -2,7 +2,6 @@
 id: vjwxxxb4
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-21-round-14-standings
 title: Round 14 Standings
 published: '2007-04-21'
 column_slug: event-coverage

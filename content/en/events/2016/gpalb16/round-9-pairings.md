@@ -2,7 +2,6 @@
 id: 9fsqm82n
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-04-16'
 column_slug: null

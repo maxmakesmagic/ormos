@@ -2,7 +2,6 @@
 id: tkaj2t0r
 kind: article
 lang: de
-path: /de/articles/feature/2005/07-11-countdown-to-ninth-edition-3
 title: 9te Edition Der Countdown - Die Dritte
 published: '2005-07-11'
 column_slug: feature

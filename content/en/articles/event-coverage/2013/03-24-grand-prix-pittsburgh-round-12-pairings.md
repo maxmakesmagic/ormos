@@ -2,7 +2,6 @@
 id: 1ffqct4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-12-pairings
 title: Grand Prix Pittsburgh Round 12 Pairings
 published: '2013-03-24'
 column_slug: event-coverage

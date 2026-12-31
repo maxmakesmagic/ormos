@@ -2,7 +2,6 @@
 id: 3b0ba97y
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

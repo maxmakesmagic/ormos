@@ -2,7 +2,6 @@
 id: 03hf44p3
 kind: deck
 lang: en
-path: /en/decks/place-9-16-decklists-03hf44p3
 title: Place 9-16 decklists
 published: 2015-05-04
 event_code: null

@@ -2,7 +2,6 @@
 id: 1548c56t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-standings-round-10
 title: Standings Round 10
 published: '2008-10-18'
 column_slug: event-coverage

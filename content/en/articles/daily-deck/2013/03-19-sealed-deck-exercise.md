@@ -2,7 +2,6 @@
 id: h70ng4wd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-19-sealed-deck-exercise
 title: Sealed Deck Exercise
 published: '2013-03-19'
 column_slug: daily-deck

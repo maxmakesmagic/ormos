@@ -2,7 +2,6 @@
 id: 0y9m7n1w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/05-03-team-sealed-101
 title: Team Sealed 101
 published: '2004-05-03'
 column_slug: limitedinformation

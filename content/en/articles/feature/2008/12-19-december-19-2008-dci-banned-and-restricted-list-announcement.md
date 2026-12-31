@@ -2,7 +2,6 @@
 id: amrk3mn1
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-19-december-19-2008-dci-banned-and-restricted-list-announcement
 title: December 19 2008 DCI Banned and Restricted List Announcement
 published: '2008-12-19'
 column_slug: feature

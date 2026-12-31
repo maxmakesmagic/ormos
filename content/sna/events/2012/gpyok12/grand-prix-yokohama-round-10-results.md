@@ -2,7 +2,6 @@
 id: qaspz0w0
 kind: event
 lang: sna
-path: /sna/events/2012/gpyok12/grand-prix-yokohama-round-10-results
 title: Grand Prix Yokohama Round 10 Results
 published: '2012-06-24'
 column_slug: null

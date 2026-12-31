@@ -2,7 +2,6 @@
 id: tnhftmy0
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-12-standings
 title: 'France Nationals: Round 12 Standings'
 published: '2011-07-23'
 column_slug: null

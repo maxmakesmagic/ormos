@@ -2,7 +2,6 @@
 id: 89kvkj1v
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-24-core-set-2020-planeswalker-decks-and-spellslinger-starter-kit-decklists
 title: Core Set 2020 Planeswalker Decks and Spellslinger Starter Kit Decklists
 published: '2019-06-24'
 column_slug: card-preview

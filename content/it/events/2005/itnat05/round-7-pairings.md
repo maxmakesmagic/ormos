@@ -2,7 +2,6 @@
 id: v1zg314g
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

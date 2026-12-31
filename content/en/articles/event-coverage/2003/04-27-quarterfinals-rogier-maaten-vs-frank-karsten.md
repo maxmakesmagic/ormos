@@ -2,7 +2,6 @@
 id: hhw3ekfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-quarterfinals-rogier-maaten-vs-frank-karsten
 title: 'Quarterfinals: Rogier Maaten vs Frank Karsten'
 published: '2003-04-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cq8q1mj4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/10-20-looking-out-for-number-one
 title: Looking Out For Number One
 published: '2008-10-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: txt3fhny
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs-5
 title: '準決勝: 東太陽 vs. 桧垣貴生'
 published: null
 column_slug: null

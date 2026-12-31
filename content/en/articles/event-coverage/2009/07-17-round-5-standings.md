@@ -2,7 +2,6 @@
 id: nd3jzwkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-5-standings
 title: Round 5 Standings
 published: '2009-07-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3pzb6rt8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-14-standings
 title: Round 14 Standings
 published: '2002-10-13'
 column_slug: event-coverage

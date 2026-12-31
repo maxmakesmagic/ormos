@@ -2,7 +2,6 @@
 id: 0ymfvd88
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-09-commander-2019-edition-design-philosophy
 title: Commander (2019 Edition) Design Philosophy
 published: '2019-08-09'
 column_slug: feature

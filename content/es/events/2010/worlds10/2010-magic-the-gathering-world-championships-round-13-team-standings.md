@@ -2,7 +2,6 @@
 id: gcdze77y
 kind: event
 lang: es
-path: /es/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-13-team-standings
 title: '2010 Magic: The Gathering World Championships Round 13 Team Standings'
 published: '2010-12-11'
 column_slug: null

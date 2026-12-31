@@ -2,7 +2,6 @@
 id: 3q2k34q2
 kind: event
 lang: en
-path: /en/events/2012/ghent12/grand-prix-ghent-2012-trials
 title: Grand Prix Ghent 2012 Trials
 published: null
 column_slug: null

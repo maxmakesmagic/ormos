@@ -2,7 +2,6 @@
 id: f4d92a6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-round-13-sphere-of-what
 title: 'Round 13: Sphere of What?'
 published: '2007-10-14'
 column_slug: event-coverage

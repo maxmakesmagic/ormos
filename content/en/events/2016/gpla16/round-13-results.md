@@ -2,7 +2,6 @@
 id: v536h0pf
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bftdp4rk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-23-we-will-we-will-rak-you
 title: We Will, We Will, Rak You
 published: '2012-10-23'
 column_slug: daily-deck

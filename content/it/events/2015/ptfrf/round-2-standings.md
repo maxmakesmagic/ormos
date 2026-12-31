@@ -2,7 +2,6 @@
 id: btds063y
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-02-06'
 column_slug: null

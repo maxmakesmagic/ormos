@@ -2,7 +2,6 @@
 id: 0e4b2sm2
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-21-outlaws-of-thunder-junction-a-pleasant-family-outing
 title: Outlaws of Thunder Junction | A Pleasant Family Outing
 published: '2024-03-21'
 column_slug: magic-story

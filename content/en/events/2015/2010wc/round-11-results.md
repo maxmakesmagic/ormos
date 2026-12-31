@@ -2,7 +2,6 @@
 id: 9sykkjpw
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-11-results
 title: Round 11 Results
 published: '2010-12-10'
 column_slug: null

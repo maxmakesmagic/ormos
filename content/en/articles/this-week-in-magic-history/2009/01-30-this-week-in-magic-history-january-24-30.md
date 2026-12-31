@@ -2,7 +2,6 @@
 id: 8k2zgerp
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/01-30-this-week-in-magic-history-january-24-30
 title: 'This Week in Magic History: January 24-30'
 published: '2009-01-30'
 column_slug: this-week-in-magic-history

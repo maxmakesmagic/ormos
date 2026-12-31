@@ -2,7 +2,6 @@
 id: g0q5yzm9
 kind: event
 lang: en
-path: /en/events/2016/gplon16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-10-08'
 column_slug: null

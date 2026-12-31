@@ -2,7 +2,6 @@
 id: q9b47zya
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/results-round-3
 title: Results Round 3
 published: '2008-09-13'
 column_slug: null

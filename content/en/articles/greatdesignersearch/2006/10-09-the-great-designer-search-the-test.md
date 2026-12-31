@@ -2,7 +2,6 @@
 id: 11mx4nte
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test
 title: 'The Great Designer Search: The Test'
 published: '2006-10-09'
 column_slug: greatdesignersearch

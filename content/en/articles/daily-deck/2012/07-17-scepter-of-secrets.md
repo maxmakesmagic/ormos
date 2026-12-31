@@ -2,7 +2,6 @@
 id: fyfe9d62
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-17-scepter-of-secrets
 title: Scepter of Secrets
 published: '2012-07-17'
 column_slug: daily-deck

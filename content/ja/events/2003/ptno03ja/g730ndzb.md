@@ -2,7 +2,6 @@
 id: g730ndzb
 kind: event
 lang: ja
-path: /ja/events/2003/ptno03ja/g730ndzb
 title: 決勝
 published: '2003-11-02'
 column_slug: null

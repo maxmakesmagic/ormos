@@ -2,7 +2,6 @@
 id: t53vj4j6
 kind: event
 lang: fr
-path: /fr/events/2007/gpams07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

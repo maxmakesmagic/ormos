@@ -2,7 +2,6 @@
 id: 3gt3f4k4
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-5-standings
 title: Championship Round 5 Standings
 published: '2014-02-08'
 column_slug: feature

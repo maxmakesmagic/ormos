@@ -2,7 +2,6 @@
 id: hfs0c0s5
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-10-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 16zv98gk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-15-you-make-the-card-4-sketches
 title: 'You Make the Card 4: Sketches'
 published: '2013-07-15'
 column_slug: makingmagic

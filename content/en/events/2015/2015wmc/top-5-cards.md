@@ -2,7 +2,6 @@
 id: b0m48t9g
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/top-5-cards
 title: Top 5 Cards
 published: '2015-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jm9zhtad
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-8-team-standings
 title: '2009 World Championships: Round 8 Team Standings'
 published: null
 column_slug: null

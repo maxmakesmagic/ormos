@@ -2,7 +2,6 @@
 id: sxvpawz1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/06-21-odds-ends-modern-horizons-2-part-1
 title: 'Odds & Ends: Modern Horizons 2, Part 1'
 published: '2021-06-21'
 column_slug: makingmagic

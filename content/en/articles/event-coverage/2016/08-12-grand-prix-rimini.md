@@ -2,7 +2,6 @@
 id: 1t9035ys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/08-12-grand-prix-rimini
 title: Grand Prix Rimini
 published: '2016-08-12'
 column_slug: event-coverage

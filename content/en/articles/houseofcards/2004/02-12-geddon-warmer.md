@@ -2,7 +2,6 @@
 id: cj2q27z6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/02-12-geddon-warmer
 title: Geddon Warmer
 published: '2004-02-12'
 column_slug: houseofcards

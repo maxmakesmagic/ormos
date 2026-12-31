@@ -2,7 +2,6 @@
 id: jz0r2e3x
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-28-mono-black-infect
 title: Mono-Black Infect
 published: '2011-10-28'
 column_slug: feature

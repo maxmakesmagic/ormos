@@ -2,7 +2,6 @@
 id: r1v19g08
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-buenos-aires-2014-trials
 title: Grand Prix Buenos Aires 2014 Trials
 published: '2013-11-13'
 column_slug: feature

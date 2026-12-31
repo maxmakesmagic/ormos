@@ -2,7 +2,6 @@
 id: brp1ww7p
 kind: event
 lang: jav
-path: /jav/events/2006/gptai05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

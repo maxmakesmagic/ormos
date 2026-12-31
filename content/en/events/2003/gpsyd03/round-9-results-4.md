@@ -2,7 +2,6 @@
 id: vp8g2kc0
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-results-4
 title: Round 9 Results
 published: null
 column_slug: null

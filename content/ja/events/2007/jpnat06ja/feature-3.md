@@ -2,7 +2,6 @@
 id: xg635nrf
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-3
 title: 'Feature : 鉄人・藤田 憲一の日本選手権'
 published: null
 column_slug: null

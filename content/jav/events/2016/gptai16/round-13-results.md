@@ -2,7 +2,6 @@
 id: w2qamq36
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-06-26'
 column_slug: null

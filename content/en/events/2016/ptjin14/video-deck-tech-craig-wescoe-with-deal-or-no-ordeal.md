@@ -2,7 +2,6 @@
 id: q23fzqkm
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-craig-wescoe-with-deal-or-no-ordeal
 title: 'Video Deck Tech: Craig Wescoe with Deal or No Ordeal'
 published: '2014-05-16'
 column_slug: null

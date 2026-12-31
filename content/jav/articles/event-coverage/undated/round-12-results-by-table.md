@@ -2,7 +2,6 @@
 id: adhvqr4a
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-12-results-by-table
 title: Round 12 Results by Table
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wpsqzx4z
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-finals-sherwin-pu-vs-yuuya-watanabe
 title: 'FINALS: SHERWIN PU VS. YUUYA WATANABE'
 published: '2014-03-30'
 column_slug: feature

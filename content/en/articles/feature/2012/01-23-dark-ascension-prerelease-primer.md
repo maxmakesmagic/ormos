@@ -2,7 +2,6 @@
 id: 4gtmhg28
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-23-dark-ascension-prerelease-primer
 title: Dark Ascension Prerelease Primer
 published: '2012-01-23'
 column_slug: feature

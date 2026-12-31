@@ -2,7 +2,6 @@
 id: 7weca1dr
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-01-25/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-01-25'
 column_slug: null

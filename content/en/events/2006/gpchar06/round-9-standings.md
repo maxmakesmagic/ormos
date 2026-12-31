@@ -2,7 +2,6 @@
 id: wn847hy2
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

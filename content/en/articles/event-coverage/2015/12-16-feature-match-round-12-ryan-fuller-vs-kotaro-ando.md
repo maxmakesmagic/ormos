@@ -2,7 +2,6 @@
 id: 047tv9cm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-12-ryan-fuller-vs-kotaro-ando
 title: 'Feature Match Round 12: Ryan Fuller vs. Kotaro Ando'
 published: '2015-12-16'
 column_slug: event-coverage

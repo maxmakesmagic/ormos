@@ -2,7 +2,6 @@
 id: rn9rp9qh
 kind: event
 lang: en
-path: /en/events/2010/gpgot10/the-tezzerator-dominates-gothenburg
 title: The Tezzerator Dominates Gothenburg
 published: '2010-08-29'
 column_slug: null

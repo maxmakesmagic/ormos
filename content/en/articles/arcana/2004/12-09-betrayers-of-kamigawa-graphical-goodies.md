@@ -2,7 +2,6 @@
 id: b7c7kd47
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-09-betrayers-of-kamigawa-graphical-goodies
 title: Betrayers of Kamigawa Graphical Goodies
 published: '2004-12-09'
 column_slug: arcana

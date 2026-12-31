@@ -2,7 +2,6 @@
 id: sj82hpa7
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

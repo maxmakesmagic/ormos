@@ -2,7 +2,6 @@
 id: 855wq1xf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/05-31-saviors-first-look
 title: 'Saviors: First Look'
 published: '2005-05-31'
 column_slug: limitedinformation

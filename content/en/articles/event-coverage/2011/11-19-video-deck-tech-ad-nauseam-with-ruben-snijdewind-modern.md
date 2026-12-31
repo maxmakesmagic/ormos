@@ -2,7 +2,6 @@
 id: 285yfbf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-video-deck-tech-ad-nauseam-with-ruben-snijdewind-modern
 title: 'Video Deck Tech: Ad Nauseam with Ruben Snijdewind (Modern)'
 published: '2011-11-19'
 column_slug: event-coverage

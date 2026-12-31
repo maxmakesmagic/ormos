@@ -2,7 +2,6 @@
 id: tjdpxd4d
 kind: article
 lang: en
-path: /en/articles/feature/2006/10-25-days-of-future-past
 title: Days of Future Past
 published: '2006-10-25'
 column_slug: feature

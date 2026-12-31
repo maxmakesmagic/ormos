@@ -2,7 +2,6 @@
 id: 0702kkne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-8-www-star-maker-nl-lap-vs-2020
 title: 'Round 8: www.star-maker.nl/lap vs. 2020'
 published: '2002-09-28'
 column_slug: event-coverage

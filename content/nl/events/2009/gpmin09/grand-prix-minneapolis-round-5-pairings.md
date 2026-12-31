@@ -2,7 +2,6 @@
 id: r85h9bkv
 kind: event
 lang: nl
-path: /nl/events/2009/gpmin09/grand-prix-minneapolis-round-5-pairings
 title: 'Grand Prix Minneapolis: Round 5 Pairings'
 published: '2009-11-14'
 column_slug: null

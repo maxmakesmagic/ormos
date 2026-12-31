@@ -2,7 +2,6 @@
 id: 6cm9xad9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-kai-budde
 title: 'Top 8: Kai Budde'
 published: null
 column_slug: event-coverage

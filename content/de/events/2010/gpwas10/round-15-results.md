@@ -2,7 +2,6 @@
 id: hyj9b8kw
 kind: event
 lang: de
-path: /de/events/2010/gpwas10/round-15-results
 title: Round 15 Results
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8n4d7r4y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/11-17-pyromancer-ascension
 title: Pyromancer Ascension
 published: '2009-11-17'
 column_slug: daily-deck

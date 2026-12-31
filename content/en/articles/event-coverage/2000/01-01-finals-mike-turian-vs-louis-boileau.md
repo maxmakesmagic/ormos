@@ -2,7 +2,6 @@
 id: mj02yxn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-mike-turian-vs-louis-boileau
 title: Finals - Mike Turian vs. Louis Boileau
 published: '2000-01-01'
 column_slug: event-coverage

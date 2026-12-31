@@ -2,7 +2,6 @@
 id: 98aa3rz2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/03-24-the-fix-is-in
 title: The Fix Is In
 published: '2009-03-24'
 column_slug: seriousfun

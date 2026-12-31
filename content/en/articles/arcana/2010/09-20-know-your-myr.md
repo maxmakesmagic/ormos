@@ -2,7 +2,6 @@
 id: 05kwf9na
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-20-know-your-myr
 title: Know Your Myr
 published: '2010-09-20'
 column_slug: arcana

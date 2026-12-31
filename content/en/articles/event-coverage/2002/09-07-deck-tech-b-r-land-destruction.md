@@ -2,7 +2,6 @@
 id: vhsdm1wp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-deck-tech-b-r-land-destruction
 title: 'Deck Tech: B/R Land Destruction'
 published: '2002-09-07'
 column_slug: event-coverage

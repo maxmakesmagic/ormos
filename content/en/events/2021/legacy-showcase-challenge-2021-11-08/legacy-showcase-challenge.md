@@ -2,7 +2,6 @@
 id: a1gs3vc4
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2021-11-08/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2021-11-08'
 column_slug: null

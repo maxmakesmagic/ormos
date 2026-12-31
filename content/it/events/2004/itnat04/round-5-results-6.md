@@ -2,7 +2,6 @@
 id: xzxg5qh8
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-5-results-6
 title: Round 5 Results
 published: null
 column_slug: null

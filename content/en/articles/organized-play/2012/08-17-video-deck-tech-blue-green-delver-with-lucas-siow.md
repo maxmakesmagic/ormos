@@ -2,7 +2,6 @@
 id: f912k17v
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-video-deck-tech-blue-green-delver-with-lucas-siow
 title: 'Video Deck Tech: Blue-Green Delver with Lucas Siow'
 published: '2012-08-17'
 column_slug: organized-play

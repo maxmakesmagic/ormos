@@ -2,7 +2,6 @@
 id: rqfwdr7d
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-2-tom-guevin-vs-alex-shvartsman
 title: 'Round 2: Tom Guevin vs Alex Shvartsman'
 published: null
 column_slug: null

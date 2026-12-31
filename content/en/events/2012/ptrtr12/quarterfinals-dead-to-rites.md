@@ -2,7 +2,6 @@
 id: 9mj7npxk
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/quarterfinals-dead-to-rites
 title: 'Quarterfinals: Dead to Rites'
 published: '2012-10-21'
 column_slug: null

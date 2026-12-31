@@ -2,7 +2,6 @@
 id: p07p703y
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

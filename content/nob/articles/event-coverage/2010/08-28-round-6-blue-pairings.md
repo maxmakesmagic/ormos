@@ -2,7 +2,6 @@
 id: 63cbav4a
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-6-blue-pairings
 title: Round 6 Blue Pairings
 published: '2010-08-28'
 column_slug: event-coverage

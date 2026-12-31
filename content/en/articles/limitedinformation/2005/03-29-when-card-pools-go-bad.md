@@ -2,7 +2,6 @@
 id: 3v9rg72n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/03-29-when-card-pools-go-bad
 title: When Card Pools Go Bad
 published: '2005-03-29'
 column_slug: limitedinformation

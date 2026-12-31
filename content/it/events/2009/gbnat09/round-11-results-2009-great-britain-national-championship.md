@@ -2,7 +2,6 @@
 id: 63bcz52a
 kind: event
 lang: it
-path: /it/events/2009/gbnat09/round-11-results-2009-great-britain-national-championship
 title: 'Round 11 Results: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: null

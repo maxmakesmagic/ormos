@@ -2,7 +2,6 @@
 id: 45bekfem
 kind: event
 lang: it
-path: /it/articles/event-coverage/2000/01-01-round-13-pairings-by-player
 title: Round 13 Pairings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

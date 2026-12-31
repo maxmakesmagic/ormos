@@ -2,7 +2,6 @@
 id: hrjvygr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-shouta-yasooka
 title: 'Player Profile: Shouta Yasooka'
 published: '2012-08-26'
 column_slug: event-coverage

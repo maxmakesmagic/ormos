@@ -2,7 +2,6 @@
 id: 243ba770
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/07-15-warp-world-2010
 title: Warp World 2010
 published: '2009-07-15'
 column_slug: buildingonabudget

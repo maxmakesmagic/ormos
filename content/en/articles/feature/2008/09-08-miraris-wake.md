@@ -2,7 +2,6 @@
 id: 3hxc9bqz
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-08-miraris-wake
 title: Mirari's Wake
 published: '2008-09-08'
 column_slug: feature

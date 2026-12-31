@@ -2,7 +2,6 @@
 id: 73gqqe6w
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

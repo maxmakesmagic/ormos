@@ -2,7 +2,6 @@
 id: heghgc1d
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-11-almost-there-bant-superfriends
 title: 'Almost There: Bant Superfriends'
 published: '2018-05-11'
 column_slug: feature

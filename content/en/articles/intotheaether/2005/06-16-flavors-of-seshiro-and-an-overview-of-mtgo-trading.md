@@ -2,7 +2,6 @@
 id: 0y225adp
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/06-16-flavors-of-seshiro-and-an-overview-of-mtgo-trading
 title: Flavors of Seshiro, and an Overview of MTGO Trading
 published: '2005-06-16'
 column_slug: intotheaether

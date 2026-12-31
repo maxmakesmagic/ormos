@@ -2,7 +2,6 @@
 id: 0z6azvva
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-2-results
 title: Grand Prix New Jersey Round 2 Results
 published: '2002-06-29'
 column_slug: event-coverage

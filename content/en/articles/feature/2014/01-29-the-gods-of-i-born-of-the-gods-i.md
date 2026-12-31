@@ -2,7 +2,6 @@
 id: jbzjbkv6
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-the-gods-of-i-born-of-the-gods-i
 title: The Gods of <i>Born of the Gods</i>
 published: '2014-01-29'
 column_slug: feature

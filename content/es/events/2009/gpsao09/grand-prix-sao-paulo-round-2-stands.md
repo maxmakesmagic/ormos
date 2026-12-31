@@ -2,7 +2,6 @@
 id: p4vq6h17
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-2-stands
 title: 'Grand-Prix Sao Paulo: Round 2 Stands'
 published: '2009-06-13'
 column_slug: null

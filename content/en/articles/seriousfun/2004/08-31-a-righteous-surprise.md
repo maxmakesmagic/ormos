@@ -2,7 +2,6 @@
 id: 2xhvc5br
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/08-31-a-righteous-surprise
 title: A Righteous Surprise
 published: '2004-08-31'
 column_slug: seriousfun

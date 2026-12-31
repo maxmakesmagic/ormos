@@ -2,7 +2,6 @@
 id: 8j50qav6
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-03-14'
 column_slug: null

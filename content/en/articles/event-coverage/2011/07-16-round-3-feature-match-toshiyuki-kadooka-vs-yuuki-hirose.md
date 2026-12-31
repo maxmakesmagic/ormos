@@ -2,7 +2,6 @@
 id: vnc91kqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-round-3-feature-match-toshiyuki-kadooka-vs-yuuki-hirose
 title: 'Round 3: Feature Match – Toshiyuki Kadooka vs. Yuuki Hirose'
 published: '2011-07-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qtxfwvf9
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-feature-match-round-eight-pawel-karaszewski-versus-wiktor-nguyen
 title: Feature Match Round Eight - Pawel Karaszewski versus Wiktor Nguyen
 published: '2016-01-05'
 column_slug: feature

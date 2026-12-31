@@ -2,7 +2,6 @@
 id: zmsd4fkz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-san-jose-2015
 title: GRAND PRIX SAN JOSE 2015
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s1rx5zdf
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-25-those-withering-and-baleful-eyes
 title: Those Withering and Baleful Eyes
 published: '2005-07-25'
 column_slug: arcana

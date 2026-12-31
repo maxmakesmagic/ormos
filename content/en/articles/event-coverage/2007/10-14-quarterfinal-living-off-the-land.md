@@ -2,7 +2,6 @@
 id: 0twseyxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-quarterfinal-living-off-the-land
 title: 'Quarterfinal: Living Off the Land'
 published: '2007-10-14'
 column_slug: event-coverage

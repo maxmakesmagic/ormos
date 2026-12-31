@@ -2,7 +2,6 @@
 id: 6h0xsbxs
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-6-anton-jonsson-vs-sigurd-eskeland
 title: 'Round 6: Anton Jonsson vs. Sigurd Eskeland'
 published: null
 column_slug: null

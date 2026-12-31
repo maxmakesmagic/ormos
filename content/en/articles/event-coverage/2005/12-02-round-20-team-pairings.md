@@ -2,7 +2,6 @@
 id: mk6sw7fz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-20-team-pairings
 title: Round 20 (Team) Pairings
 published: '2005-12-02'
 column_slug: event-coverage

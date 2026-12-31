@@ -2,7 +2,6 @@
 id: tzahyrhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-07-07results-magic-pro-tour-hall-of-fame
 title: '07results : Magic Pro Tour Hall of Fame'
 published: '2007-09-07'
 column_slug: event-coverage

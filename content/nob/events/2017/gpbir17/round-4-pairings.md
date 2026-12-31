@@ -2,7 +2,6 @@
 id: s752gp7k
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-08-12'
 column_slug: null

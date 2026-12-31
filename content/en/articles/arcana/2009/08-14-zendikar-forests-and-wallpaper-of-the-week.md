@@ -2,7 +2,6 @@
 id: nqtx3vzr
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-14-zendikar-forests-and-wallpaper-of-the-week
 title: Zendikar Forests (and Wallpaper of the Week!)
 published: '2009-08-14'
 column_slug: arcana

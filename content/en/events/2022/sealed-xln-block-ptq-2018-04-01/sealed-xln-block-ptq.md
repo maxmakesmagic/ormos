@@ -2,7 +2,6 @@
 id: g3y7n9b4
 kind: event
 lang: en
-path: /en/events/2022/sealed-xln-block-ptq-2018-04-01/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2018-04-01'
 column_slug: null

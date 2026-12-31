@@ -2,7 +2,6 @@
 id: 4bvtz1c0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-30-wallpaper-of-the-week-mirror-entity
 title: 'Wallpaper of the Week: Mirror Entity'
 published: '2007-11-30'
 column_slug: arcana

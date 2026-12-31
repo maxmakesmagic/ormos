@@ -2,7 +2,6 @@
 id: ggty0qge
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/drafting-with-robert-lombardi
 title: Drafting with Robert Lombardi
 published: '2016-07-31'
 column_slug: null

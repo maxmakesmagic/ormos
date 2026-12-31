@@ -2,7 +2,6 @@
 id: 2ap79z4m
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/02-26-on-the-shoulders-of-giants
 title: On the Shoulders of Giants
 published: '2014-02-26'
 column_slug: from-the-lab

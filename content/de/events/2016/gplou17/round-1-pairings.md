@@ -2,7 +2,6 @@
 id: jsf6njkg
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-01-07'
 column_slug: null

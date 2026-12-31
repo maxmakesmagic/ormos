@@ -2,7 +2,6 @@
 id: vpjby8hh
 kind: event
 lang: en
-path: /en/events/2002/euro02/top-8-profile-david-brucker
 title: 'Top 8 Profile: David Brucker'
 published: null
 column_slug: null

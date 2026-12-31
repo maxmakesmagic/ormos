@@ -2,7 +2,6 @@
 id: ft3yfb5k
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/08-23-growing-attached
 title: Growing Attached
 published: '2005-08-23'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: bq844x0c
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-7-standings
 title: Round 7 Standings
 published: '2013-11-30'
 column_slug: event-coverage

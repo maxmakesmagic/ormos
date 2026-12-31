@@ -2,7 +2,6 @@
 id: kj71p0zn
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-07'
 column_slug: null

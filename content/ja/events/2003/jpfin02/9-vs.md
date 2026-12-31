@@ -2,7 +2,6 @@
 id: 4a1zbyc2
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/9-vs
 title: 'ラウンド 9: 森田雅彦 vs 村上祐樹'
 published: null
 column_slug: null

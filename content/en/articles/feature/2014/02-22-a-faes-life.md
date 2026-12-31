@@ -2,7 +2,6 @@
 id: 572ph9nz
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-a-faes-life
 title: A FAE'S LIFE
 published: '2014-02-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1x81x53m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/09-02-patience
 title: Patience
 published: '2019-09-02'
 column_slug: makingmagic

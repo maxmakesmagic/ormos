@@ -2,7 +2,6 @@
 id: 0fh16v6b
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-01-looking-ahead-u-s-nationals
 title: 'Looking Ahead: U.S. Nationals'
 published: '2004-06-01'
 column_slug: feature

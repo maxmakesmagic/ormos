@@ -2,7 +2,6 @@
 id: brv0jfy5
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-01-10'
 column_slug: null

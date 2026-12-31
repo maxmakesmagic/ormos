@@ -2,7 +2,6 @@
 id: d6a88qxf
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-05'
 column_slug: null

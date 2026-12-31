@@ -2,7 +2,6 @@
 id: y2w9gjkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-28-grand-prixmadrid-blue-country-breakdown
 title: 'Grand Prix–Madrid: Blue Country Breakdown'
 published: '2010-02-28'
 column_slug: event-coverage

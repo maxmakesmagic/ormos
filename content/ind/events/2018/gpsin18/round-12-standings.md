@@ -2,7 +2,6 @@
 id: c5xvfq3x
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-12-standings
 title: Round 12 Standings
 published: '2018-06-21'
 column_slug: null

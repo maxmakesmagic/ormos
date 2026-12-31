@@ -2,7 +2,6 @@
 id: vff45v4e
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-17-standings
 title: ROUND 17 STANDINGS
 published: '2008-12-12'
 column_slug: null

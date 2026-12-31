@@ -2,7 +2,6 @@
 id: jmyy8fv2
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-magic-the-gathering-world-championships-national-team-photos
 title: '2011 Magic: The Gathering World Championships National Team Photos'
 published: '2011-11-19'
 column_slug: null

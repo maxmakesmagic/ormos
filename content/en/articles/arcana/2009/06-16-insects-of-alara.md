@@ -2,7 +2,6 @@
 id: 96gf8dx0
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-16-insects-of-alara
 title: Insects of Alara
 published: '2009-06-16'
 column_slug: arcana

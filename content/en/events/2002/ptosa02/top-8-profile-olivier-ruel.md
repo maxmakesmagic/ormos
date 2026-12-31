@@ -2,7 +2,6 @@
 id: 2bt4wt1k
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-olivier-ruel
 title: 'Top 8 Profile: Olivier Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8cxe9xep
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/2-gary-wise-vs
 title: 'ラウンド 2: Gary Wise vs. 森勝洋'
 published: null
 column_slug: null

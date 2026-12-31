@@ -2,7 +2,6 @@
 id: a4m8hqnd
 kind: event
 lang: de
-path: /de/events/2015/gpvan16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-01-30'
 column_slug: null

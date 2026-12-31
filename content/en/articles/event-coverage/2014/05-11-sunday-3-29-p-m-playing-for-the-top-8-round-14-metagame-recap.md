@@ -2,7 +2,6 @@
 id: s0ee5fce
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-sunday-3-29-p-m-playing-for-the-top-8-round-14-metagame-recap
 title: 'Sunday, 3:29 p.m. – Playing for the Top 8: Round 14 Metagame Recap'
 published: '2014-05-11'
 column_slug: event-coverage

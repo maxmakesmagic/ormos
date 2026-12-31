@@ -2,7 +2,6 @@
 id: w01zc2zn
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

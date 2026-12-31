@@ -2,7 +2,6 @@
 id: nkq9fh12
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpnag18/round-6-results
 title: Round 6 Results
 published: '2018-10-11'
 column_slug: null

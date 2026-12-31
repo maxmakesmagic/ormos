@@ -2,7 +2,6 @@
 id: 4cvczw7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-1-pairings
 title: Grand Prix Montreal Round 1 Pairings
 published: '2011-09-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4kgypgy1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-16-designer-cards-in-magic-2015
 title: Designer Cards in Magic 2015
 published: '2014-04-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jykckrmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-decklists
 title: Finals Decklists
 published: '2000-01-01'
 column_slug: event-coverage

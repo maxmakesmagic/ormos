@@ -2,7 +2,6 @@
 id: f0q5ccxp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-o-men-vs-huey-brock-and-linde
 title: 'Round 7: O-men vs. Huey, Brock, and Linde'
 published: '2000-01-01'
 column_slug: feature

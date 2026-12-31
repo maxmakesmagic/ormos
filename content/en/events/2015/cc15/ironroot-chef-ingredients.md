@@ -2,7 +2,6 @@
 id: wtz92zyh
 kind: event
 lang: en
-path: /en/events/2015/cc15/ironroot-chef-ingredients
 title: Ironroot Chef Ingredients
 published: '2015-09-20'
 column_slug: null

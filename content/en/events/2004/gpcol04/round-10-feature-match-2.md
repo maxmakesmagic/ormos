@@ -2,7 +2,6 @@
 id: snbac5eq
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-10-feature-match-2
 title: 'Round 10 Feature Match:'
 published: null
 column_slug: null

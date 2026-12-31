@@ -2,7 +2,6 @@
 id: z2mh2zc9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-13-round-2-results
 title: Round 2 Results
 published: '2002-07-13'
 column_slug: event-coverage

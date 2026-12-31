@@ -2,7 +2,6 @@
 id: h149nb22
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/2-tomi-walamies-vs-eugene-harvey-2
 title: 'ラウンド 2: Tomi Walamies vs. Eugene Harvey'
 published: null
 column_slug: null

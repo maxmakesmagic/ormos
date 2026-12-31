@@ -2,7 +2,6 @@
 id: e2pwdzvc
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/10-01-ask-wizards-october-2007
 title: Ask Wizards - October, 2007
 published: '2007-10-01'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: hddqrh1z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/06-22-the-level-playing-field
 title: The Level Playing Field
 published: '2005-06-22'
 column_slug: seriousfun

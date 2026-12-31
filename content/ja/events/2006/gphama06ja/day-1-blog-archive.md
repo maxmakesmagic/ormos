@@ -2,7 +2,6 @@
 id: w975szmp
 kind: event
 lang: ja
-path: /ja/events/2006/gphama06ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

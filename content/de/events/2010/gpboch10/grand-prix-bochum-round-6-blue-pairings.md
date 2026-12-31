@@ -2,7 +2,6 @@
 id: wk3rfd2x
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-6-blue-pairings
 title: 'Grand-Prix Bochum: Round 6 Blue Pairings'
 published: '2010-10-30'
 column_slug: null

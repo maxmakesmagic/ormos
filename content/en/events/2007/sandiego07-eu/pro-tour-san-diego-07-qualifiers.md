@@ -2,7 +2,6 @@
 id: vekqyptr
 kind: event
 lang: en
-path: /en/events/2007/sandiego07-eu/pro-tour-san-diego-07-qualifiers
 title: Pro Tour San Diego '07 - Qualifiers
 published: null
 column_slug: null

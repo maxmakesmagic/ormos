@@ -2,7 +2,6 @@
 id: 4pmh7yf8
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

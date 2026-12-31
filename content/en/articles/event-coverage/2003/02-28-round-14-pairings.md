@@ -2,7 +2,6 @@
 id: 8m2zt1q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-14-pairings
 title: Round 14 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

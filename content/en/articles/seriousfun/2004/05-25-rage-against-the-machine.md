@@ -2,7 +2,6 @@
 id: 2609jh7g
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/05-25-rage-against-the-machine
 title: Rage Against The Machine
 published: '2004-05-25'
 column_slug: seriousfun

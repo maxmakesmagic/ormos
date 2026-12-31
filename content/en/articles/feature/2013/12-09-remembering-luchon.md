@@ -2,7 +2,6 @@
 id: h6b0zhxy
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-remembering-luchon
 title: REMEMBERING LUCHON
 published: '2013-12-09'
 column_slug: feature

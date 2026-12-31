@@ -2,7 +2,6 @@
 id: e93bm5hg
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/quarterfinals-iwan-tan-vs-olivier-ruel
 title: 'Quarterfinals: Iwan Tan vs. Olivier Ruel'
 published: null
 column_slug: null

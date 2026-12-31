@@ -2,7 +2,6 @@
 id: 4tee3023
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2014/03-29-grand-prix-beijing-2014-coverage-round-7-pairings
 title: Grand Prix Beijing 2014 Coverage Round 7 Pairings
 published: '2014-03-29'
 column_slug: event-coverage

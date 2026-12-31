@@ -2,7 +2,6 @@
 id: 5xvf34cp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-british-are-coming
 title: The British are Coming!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jw6eyz4c
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/04-06-visions-release-events
 title: Visions Release Events
 published: '2006-04-06'
 column_slug: intotheaether

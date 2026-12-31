@@ -2,7 +2,6 @@
 id: v2rfxmzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-results
 title: Final Results
 published: null
 column_slug: event-coverage

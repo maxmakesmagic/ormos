@@ -2,7 +2,6 @@
 id: cj06v7fa
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-14-standings
 title: Grand Prix Melbourne Round 14 Standings
 published: '2012-03-30'
 column_slug: null

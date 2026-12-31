@@ -2,7 +2,6 @@
 id: n84yrn8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-feature-match-laura-karem-vs-matt-ranks
 title: 'Round 10 Feature Match: Laura Karem vs. Matt Ranks'
 published: '2015-12-18'
 column_slug: event-coverage

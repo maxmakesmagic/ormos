@@ -2,7 +2,6 @@
 id: erp5nh57
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-27-magic-the-puzzling-copy-that
 title: 'Magic: The Puzzling - Copy That'
 published: '2006-11-27'
 column_slug: feature

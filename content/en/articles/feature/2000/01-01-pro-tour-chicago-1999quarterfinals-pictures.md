@@ -2,7 +2,6 @@
 id: pe9e91qa
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999quarterfinals-pictures
 title: Pro Tour-Chicago 1999Quarterfinals Pictures
 published: '2000-01-01'
 column_slug: feature

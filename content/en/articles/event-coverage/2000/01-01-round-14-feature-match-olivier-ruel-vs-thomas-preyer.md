@@ -2,7 +2,6 @@
 id: t8sjv8vn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-olivier-ruel-vs-thomas-preyer
 title: 'Round 14 Feature Match: Olivier Ruel vs. Thomas Preyer'
 published: '2000-01-01'
 column_slug: event-coverage

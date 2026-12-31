@@ -2,7 +2,6 @@
 id: 3mc1bjek
 kind: deck
 lang: en
-path: /en/decks/mol478790-3mc1bjek
 title: Magic Online Premier Event Top 8 Decklists (mol478790)
 published: null
 event_code: null

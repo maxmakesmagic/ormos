@@ -2,7 +2,6 @@
 id: 9aqtv3bn
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-15-x-cogs
 title: X-Cogs
 published: '2004-06-15'
 column_slug: arcana

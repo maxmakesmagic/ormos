@@ -2,7 +2,6 @@
 id: 7akd3zx0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/03-02-round-7-standings
 title: Round 7 Standings
 published: '2002-03-02'
 column_slug: event-coverage

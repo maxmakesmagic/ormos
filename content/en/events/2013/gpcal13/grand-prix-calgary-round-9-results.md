@@ -2,7 +2,6 @@
 id: 9g38d887
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-9-results
 title: Grand Prix Calgary Round 9 Results
 published: '2013-07-28'
 column_slug: null

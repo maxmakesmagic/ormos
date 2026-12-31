@@ -2,7 +2,6 @@
 id: d10x8emv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-round-5-results
 title: Round 5 Results
 published: '2006-08-04'
 column_slug: event-coverage

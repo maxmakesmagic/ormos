@@ -2,7 +2,6 @@
 id: 8b2590hj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-01-round-13-standings
 title: Round 13 Standings
 published: '2007-07-01'
 column_slug: event-coverage

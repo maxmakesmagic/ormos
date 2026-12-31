@@ -2,7 +2,6 @@
 id: 1xbjwm6c
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-13-results
 title: Grand Prix-Manila Round 13 Results
 published: '2010-06-12'
 column_slug: null

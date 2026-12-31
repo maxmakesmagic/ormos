@@ -2,7 +2,6 @@
 id: 6yhqp9s1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magicthegathering-com-launches
 title: MagicTheGathering.com Launches
 published: null
 column_slug: event-coverage

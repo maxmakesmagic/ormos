@@ -2,7 +2,6 @@
 id: pya0d3gp
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-12-shadowmoor-booster-packaging
 title: Shadowmoor Booster Packaging
 published: '2008-03-12'
 column_slug: arcana

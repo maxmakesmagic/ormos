@@ -2,7 +2,6 @@
 id: 7vn4ftmc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-10-mono-black-control
 title: Mono Black Control
 published: '2012-01-10'
 column_slug: daily-deck

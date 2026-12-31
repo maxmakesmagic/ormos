@@ -2,7 +2,6 @@
 id: b3pbqshv
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-19-monster-menagerie-gorgons
 title: 'Monster Menagerie: Gorgons'
 published: '2014-02-19'
 column_slug: arcana

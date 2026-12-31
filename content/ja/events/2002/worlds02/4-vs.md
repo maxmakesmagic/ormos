@@ -2,7 +2,6 @@
 id: fwk11v9x
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/4-vs
 title: '国別対抗戦ラウンド４: 日本代表 vs イタリア代表'
 published: null
 column_slug: null

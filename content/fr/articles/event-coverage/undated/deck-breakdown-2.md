@@ -2,7 +2,6 @@
 id: 3ge4df9z
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/deck-breakdown-2
 title: Deck Breakdown
 published: null
 column_slug: event-coverage

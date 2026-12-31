@@ -2,7 +2,6 @@
 id: xxwadykp
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-5-ben-seck-vs-mongkol-tachasukjai
 title: 'Round 5: Ben Seck vs. Mongkol Tachasukjai'
 published: null
 column_slug: null

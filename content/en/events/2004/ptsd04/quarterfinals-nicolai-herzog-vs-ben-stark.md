@@ -2,7 +2,6 @@
 id: ja31skxb
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/quarterfinals-nicolai-herzog-vs-ben-stark
 title: 'Quarterfinals: Nicolai Herzog vs. Ben Stark'
 published: null
 column_slug: null

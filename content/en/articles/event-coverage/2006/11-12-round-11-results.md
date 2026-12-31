@@ -2,7 +2,6 @@
 id: bbk72ksf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-round-11-results
 title: Round 11 Results
 published: '2006-11-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8bnxkwws
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/11-24-scrap-metal
 title: Scrap Metal
 published: '2014-11-24'
 column_slug: from-the-lab

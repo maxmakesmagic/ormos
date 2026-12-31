@@ -2,7 +2,6 @@
 id: 1s2xntsd
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/02-22-sloth
 title: Sloth
 published: '2006-02-22'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 9y7cf1v8
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-11-svend-geertsen-vs-pierre-malherbaud
 title: 'Round 11: Svend Geertsen vs. Pierre Malherbaud'
 published: null
 column_slug: null

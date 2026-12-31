@@ -2,7 +2,6 @@
 id: art8qx9y
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-08-30'
 column_slug: null

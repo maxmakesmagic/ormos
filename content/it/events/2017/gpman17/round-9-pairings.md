@@ -2,7 +2,6 @@
 id: zf10qr7b
 kind: event
 lang: it
-path: /it/events/2017/gpman17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-06-03'
 column_slug: null

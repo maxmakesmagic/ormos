@@ -2,7 +2,6 @@
 id: 7xa12bkd
 kind: event
 lang: en
-path: /en/events/2014/gppar14/grand-prix-paris-coverage-round-15-pairings
 title: Grand Prix Paris Coverage Round 15 Pairings
 published: '2014-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 50sbm9gj
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-23-luminarch-control
 title: Luminarch Control
 published: '2009-10-23'
 column_slug: feature

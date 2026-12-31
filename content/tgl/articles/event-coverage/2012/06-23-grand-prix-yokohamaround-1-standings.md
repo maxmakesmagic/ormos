@@ -2,7 +2,6 @@
 id: g8f7tscn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2012/06-23-grand-prix-yokohamaround-1-standings
 title: Grand Prix YokohamaRound 1 Standings
 published: '2012-06-23'
 column_slug: event-coverage

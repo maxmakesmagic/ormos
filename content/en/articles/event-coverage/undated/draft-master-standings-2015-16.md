@@ -2,7 +2,6 @@
 id: cbt5xnke
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-master-standings-2015-16
 title: 'DRAFT MASTER STANDINGS: 2015-16'
 published: null
 column_slug: event-coverage

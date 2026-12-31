@@ -2,7 +2,6 @@
 id: kz6sgb74
 kind: event
 lang: it
-path: /it/events/2010/gpnas10/grand-prix-nashville-round-11-results
 title: Grand Prix-Nashville Round 11 Results
 published: '2010-11-20'
 column_slug: null

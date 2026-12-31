@@ -2,7 +2,6 @@
 id: fnvr22xw
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-1-standings
 title: Round 1 Standings
 published: '2018-09-19'
 column_slug: null

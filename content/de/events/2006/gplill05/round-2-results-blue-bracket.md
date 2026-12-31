@@ -2,7 +2,6 @@
 id: gsfbqjem
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-2-results-blue-bracket
 title: Round 2 Results (Blue Bracket)
 published: null
 column_slug: null

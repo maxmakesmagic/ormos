@@ -2,7 +2,6 @@
 id: pdj0gwcq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-round-14-results
 title: Grand Prix Shizuoka 2013 Round 14 Results
 published: '2013-12-22'
 column_slug: event-coverage

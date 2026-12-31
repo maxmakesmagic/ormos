@@ -2,7 +2,6 @@
 id: a8c13gd5
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-02-07'
 column_slug: null

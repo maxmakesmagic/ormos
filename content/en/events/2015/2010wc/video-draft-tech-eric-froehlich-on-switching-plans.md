@@ -2,7 +2,6 @@
 id: z2m8dt87
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-draft-tech-eric-froehlich-on-switching-plans
 title: 'Video Draft Tech: Eric Froehlich on Switching Plans'
 published: '2010-12-09'
 column_slug: null

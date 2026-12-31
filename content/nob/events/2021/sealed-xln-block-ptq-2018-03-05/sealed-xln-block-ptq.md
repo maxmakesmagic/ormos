@@ -2,7 +2,6 @@
 id: f944espe
 kind: event
 lang: nob
-path: /nob/events/2021/sealed-xln-block-ptq-2018-03-05/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2018-03-05'
 column_slug: null

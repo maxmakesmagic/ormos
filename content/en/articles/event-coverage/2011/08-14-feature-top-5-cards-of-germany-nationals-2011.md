@@ -2,7 +2,6 @@
 id: x2b0zn7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-feature-top-5-cards-of-germany-nationals-2011
 title: Feature - Top 5 Cards of Germany Nationals 2011
 published: '2011-08-14'
 column_slug: event-coverage

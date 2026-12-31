@@ -2,7 +2,6 @@
 id: 1a1ebzh6
 kind: event
 lang: tgl
-path: /tgl/events/2003/jpfin02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

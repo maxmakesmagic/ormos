@@ -2,7 +2,6 @@
 id: 476szkds
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-player-of-the-year-payout
 title: 2005 Player of the Year Payout
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kcftv3pz
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-8-standings
 title: Grand Prix Providence Round 8 Standings
 published: '2013-06-08'
 column_slug: event-coverage

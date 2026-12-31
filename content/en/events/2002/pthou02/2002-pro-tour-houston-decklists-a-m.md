@@ -2,7 +2,6 @@
 id: 3k9p94ve
 kind: event
 lang: en
-path: /en/events/2002/pthou02/2002-pro-tour-houston-decklists-a-m
 title: 2002 Pro Tour Houston Decklists A-M
 published: null
 column_slug: null

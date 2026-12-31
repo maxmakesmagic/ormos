@@ -2,7 +2,6 @@
 id: ja3rbcmf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/02-24-kicking-it-in-standard
 title: Kicking it in Standard
 published: '2010-02-24'
 column_slug: buildingonabudget

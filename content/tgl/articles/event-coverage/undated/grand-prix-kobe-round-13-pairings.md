@@ -2,7 +2,6 @@
 id: 2rt06ve4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-13-pairings
 title: 'Grand-Prix Kobe: Round 13 Pairings'
 published: null
 column_slug: event-coverage

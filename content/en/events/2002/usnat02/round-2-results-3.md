@@ -2,7 +2,6 @@
 id: r73vq4hg
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-2-results-3
 title: Round 2 Results
 published: null
 column_slug: null

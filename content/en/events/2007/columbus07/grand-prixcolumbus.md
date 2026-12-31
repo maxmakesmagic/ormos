@@ -2,7 +2,6 @@
 id: tc2hgap9
 kind: event
 lang: en
-path: /en/events/2007/columbus07/grand-prixcolumbus
 title: Grand Prix–Columbus
 published: null
 column_slug: null

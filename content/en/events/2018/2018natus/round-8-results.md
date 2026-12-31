@@ -2,7 +2,6 @@
 id: x1ph5pgs
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-8-results
 title: Round 8 Results
 published: '2018-06-29'
 column_slug: null

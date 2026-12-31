@@ -2,7 +2,6 @@
 id: 32bzt57v
 kind: event
 lang: en
-path: /en/events/2007/prereleases-lor/lorwyn-worldwide-prerelease-fact-sheet
 title: Lorwyn Worldwide Prerelease Fact Sheet
 published: null
 column_slug: null

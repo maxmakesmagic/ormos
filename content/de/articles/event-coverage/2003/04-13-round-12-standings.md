@@ -2,7 +2,6 @@
 id: kkfnawad
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-13-round-12-standings
 title: Round 12 Standings
 published: '2003-04-13'
 column_slug: event-coverage

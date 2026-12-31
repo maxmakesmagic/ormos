@@ -2,7 +2,6 @@
 id: 2fdmapp8
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/03-15-all-decks-g-m
 title: All Decks G-M
 published: '2002-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hsv1h9mf
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-26-grand-prixphoenix
 title: Grand Prix–Phoenix
 published: '2006-05-26'
 column_slug: feature

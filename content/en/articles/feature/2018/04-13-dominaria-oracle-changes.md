@@ -2,7 +2,6 @@
 id: 6v9cp8fd
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-13-dominaria-oracle-changes
 title: Dominaria Oracle Changes
 published: '2018-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 51n8wmme
 kind: event
 lang: en
-path: /en/events/2016/gpind16/deck-tech-w-r-blood-moon-walkers-with-john-pellman
 title: 'Deck Tech: W/R Blood Moon Walkers with John Pellman'
 published: '2016-08-28'
 column_slug: null

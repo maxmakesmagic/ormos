@@ -2,7 +2,6 @@
 id: 5hqwrbar
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/11-14-grand-prix-minneapolis-round-8-pairings
 title: 'Grand Prix Minneapolis: Round 8 Pairings'
 published: '2009-11-14'
 column_slug: event-coverage

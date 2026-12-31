@@ -2,7 +2,6 @@
 id: tz03ae2z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-your-own-set-of-rules-auction
 title: Your Own Set of Rules Auction
 published: '2003-06-07'
 column_slug: event-coverage

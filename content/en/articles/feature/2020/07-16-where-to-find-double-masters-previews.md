@@ -2,7 +2,6 @@
 id: 9cvn8dvy
 kind: article
 lang: en
-path: /en/articles/feature/2020/07-16-where-to-find-double-masters-previews
 title: Where to Find Double Masters Previews
 published: '2020-07-16'
 column_slug: feature

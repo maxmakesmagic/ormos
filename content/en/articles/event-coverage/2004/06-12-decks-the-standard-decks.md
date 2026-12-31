@@ -2,7 +2,6 @@
 id: pe4afrrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-decks-the-standard-decks
 title: 'Decks: The Standard Decks'
 published: '2004-06-12'
 column_slug: event-coverage

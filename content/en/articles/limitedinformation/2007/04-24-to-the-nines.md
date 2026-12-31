@@ -2,7 +2,6 @@
 id: 14awaqsm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/04-24-to-the-nines
 title: To the Nines
 published: '2007-04-24'
 column_slug: limitedinformation

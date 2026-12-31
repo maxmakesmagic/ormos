@@ -2,7 +2,6 @@
 id: d47mtfn0
 kind: event
 lang: dan
-path: /dan/events/2003/gpatl03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

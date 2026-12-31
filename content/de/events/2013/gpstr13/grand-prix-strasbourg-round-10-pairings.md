@@ -2,7 +2,6 @@
 id: e3a5q07f
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-10-pairings
 title: Grand Prix Strasbourg Round 10 Pairings
 published: '2013-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zyfp5pfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-16-round-12-pairings
 title: Round 12 Pairings
 published: '2007-12-16'
 column_slug: event-coverage

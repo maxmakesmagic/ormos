@@ -2,7 +2,6 @@
 id: 37zm4jn7
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-02-07'
 column_slug: null

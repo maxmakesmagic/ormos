@@ -2,7 +2,6 @@
 id: hg96qf5p
 kind: event
 lang: en
-path: /en/events/2006/gptoul06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

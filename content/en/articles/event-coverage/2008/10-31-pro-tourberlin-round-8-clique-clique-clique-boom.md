@@ -2,7 +2,6 @@
 id: vzwcfax9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-8-clique-clique-clique-boom
 title: 'Pro Tour–Berlin Round 8: Clique Clique Clique... BOOM'
 published: '2008-10-31'
 column_slug: event-coverage

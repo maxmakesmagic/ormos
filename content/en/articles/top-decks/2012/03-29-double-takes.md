@@ -2,7 +2,6 @@
 id: de9zkjxr
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/03-29-double-takes
 title: Double Takes
 published: '2012-03-29'
 column_slug: top-decks

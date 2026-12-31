@@ -2,7 +2,6 @@
 id: 953cshms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-22-magic-online-championship-player-profiles
 title: Magic Online Championship Player Profiles
 published: '2013-03-22'
 column_slug: event-coverage

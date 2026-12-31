@@ -2,7 +2,6 @@
 id: 9nayv5hh
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

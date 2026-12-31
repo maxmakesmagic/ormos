@@ -2,7 +2,6 @@
 id: 50mk2yaq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-2nd-draft-table-1
 title: Grand Prix Copenhagen 2000 - 2nd draft - table 1
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1t8w00fe
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/05-10-grand-prix-nagoya-player-list
 title: Grand Prix Nagoya Player List
 published: '2002-05-10'
 column_slug: event-coverage

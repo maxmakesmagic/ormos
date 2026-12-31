@@ -2,7 +2,6 @@
 id: mkvg7p44
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/08-02-round-6-standings
 title: Round 6 Standings
 published: '2008-08-02'
 column_slug: event-coverage

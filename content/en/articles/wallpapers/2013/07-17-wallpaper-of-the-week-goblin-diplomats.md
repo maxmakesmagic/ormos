@@ -2,7 +2,6 @@
 id: 3z7nsbbz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/07-17-wallpaper-of-the-week-goblin-diplomats
 title: 'Wallpaper of the Week: Goblin Diplomats'
 published: '2013-07-17'
 column_slug: wallpapers

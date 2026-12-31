@@ -2,7 +2,6 @@
 id: r5nby1tq
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/draft-report-5
 title: 'Draft Report: 第5ドラフト―八十岡 翔太(神奈川)'
 published: null
 column_slug: null

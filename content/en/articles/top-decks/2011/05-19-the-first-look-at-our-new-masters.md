@@ -2,7 +2,6 @@
 id: 7rxbkqj9
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/05-19-the-first-look-at-our-new-masters
 title: The First Look at Our New Masters
 published: '2011-05-19'
 column_slug: top-decks

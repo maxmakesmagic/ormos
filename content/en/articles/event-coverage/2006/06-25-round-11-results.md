@@ -2,7 +2,6 @@
 id: v8jqxrzr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-11-results
 title: Round 11 Results
 published: '2006-06-25'
 column_slug: event-coverage

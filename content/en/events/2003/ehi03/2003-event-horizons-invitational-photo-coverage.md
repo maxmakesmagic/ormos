@@ -2,7 +2,6 @@
 id: jvyn9q3f
 kind: event
 lang: en
-path: /en/events/2003/ehi03/2003-event-horizons-invitational-photo-coverage
 title: 2003 Event Horizons Invitational Photo Coverage
 published: null
 column_slug: null

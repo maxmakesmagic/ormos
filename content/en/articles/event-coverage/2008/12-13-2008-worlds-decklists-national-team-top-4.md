@@ -2,7 +2,6 @@
 id: hqaaswng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-decklists-national-team-top-4
 title: '2008 Worlds Decklists: National Team Top 4'
 published: '2008-12-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y8eftb09
 kind: event
 lang: dan
-path: /dan/events/2022/sealed-ktk-block-champ-qual-2014-11-15-6/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-11-15'
 column_slug: null

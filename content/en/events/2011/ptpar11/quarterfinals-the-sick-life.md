@@ -2,7 +2,6 @@
 id: ctjdeqfh
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/quarterfinals-the-sick-life
 title: 'Quarterfinals: The Sick Life'
 published: '2011-02-13'
 column_slug: null

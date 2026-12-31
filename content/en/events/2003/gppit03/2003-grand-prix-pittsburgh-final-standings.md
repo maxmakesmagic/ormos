@@ -2,7 +2,6 @@
 id: yaxqmjed
 kind: event
 lang: en
-path: /en/events/2003/gppit03/2003-grand-prix-pittsburgh-final-standings
 title: 2003 Grand Prix Pittsburgh Final Standings
 published: null
 column_slug: null

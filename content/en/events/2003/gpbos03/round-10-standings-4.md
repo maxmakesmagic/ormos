@@ -2,7 +2,6 @@
 id: jhknexvj
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-10-standings-4
 title: Round 10 Standings
 published: null
 column_slug: null

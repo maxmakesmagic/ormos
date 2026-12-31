@@ -2,7 +2,6 @@
 id: vh5e4q65
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/03-20-lessons-learned-part-2
 title: Lessons Learned, Part 2
 published: '2023-03-20'
 column_slug: makingmagic

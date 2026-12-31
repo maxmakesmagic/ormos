@@ -2,7 +2,6 @@
 id: fmbfrdyw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-4-pairings
 title: Round 4 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dbpz6bvt
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-7-pairings
 title: Round 7 Pairings
 published: '2019-01-24'
 column_slug: null

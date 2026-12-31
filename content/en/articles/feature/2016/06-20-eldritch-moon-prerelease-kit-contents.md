@@ -2,7 +2,6 @@
 id: z93a8dr2
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-20-eldritch-moon-prerelease-kit-contents
 title: Eldritch Moon Prerelease Kit Contents
 published: '2016-06-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f8vwf9x9
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-27-mirage-playtest-cards
 title: Mirage playtest cards
 published: '2003-01-27'
 column_slug: arcana

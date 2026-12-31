@@ -2,7 +2,6 @@
 id: nqm2e7rh
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-08-grand-prix-indianapolis-2012-trials
 title: Grand Prix Indianapolis 2012 Trials
 published: '2011-12-08'
 column_slug: feature

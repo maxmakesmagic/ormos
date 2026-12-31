@@ -2,7 +2,6 @@
 id: 85ymk3w8
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/day-2-archetype-breakdown
 title: Day 2 Archetype Breakdown
 published: '2015-06-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tczhtf4a
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-08-19'
 column_slug: null

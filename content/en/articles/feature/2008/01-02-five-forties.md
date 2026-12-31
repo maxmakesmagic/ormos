@@ -2,7 +2,6 @@
 id: 2mv0cy69
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-02-five-forties
 title: Five Forties
 published: '2008-01-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g3hgaksg
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-31-20th-of-hunters-moon-ava-719
 title: 20th of Hunter's Moon, Ava. 719
 published: '2011-08-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gbtzsbjp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/01-10-my-increasing-devotion-2
 title: My Increasing Devotion
 published: '2012-01-10'
 column_slug: seriousfun

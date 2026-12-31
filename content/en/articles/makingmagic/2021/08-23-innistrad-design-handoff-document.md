@@ -2,7 +2,6 @@
 id: 71ccgy0x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/08-23-innistrad-design-handoff-document
 title: Innistrad Design Handoff Document
 published: '2021-08-23'
 column_slug: makingmagic

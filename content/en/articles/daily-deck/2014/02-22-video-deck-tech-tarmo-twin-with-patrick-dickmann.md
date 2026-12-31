@@ -2,7 +2,6 @@
 id: rgv3m2zf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-video-deck-tech-tarmo-twin-with-patrick-dickmann
 title: 'Video Deck Tech: Tarmo-Twin with Patrick Dickmann'
 published: '2014-02-22'
 column_slug: daily-deck

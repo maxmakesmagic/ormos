@@ -2,7 +2,6 @@
 id: 8w3dtw6q
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-11-pairings
 title: Grand Prix New Jersey Round 11 Pairings
 published: null
 column_slug: null

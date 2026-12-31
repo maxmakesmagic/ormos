@@ -2,7 +2,6 @@
 id: 4rbwpwnc
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

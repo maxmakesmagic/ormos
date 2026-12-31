@@ -2,7 +2,6 @@
 id: at54zp13
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-at54zp13
 title: Top 8 Decklists
 published: 2015-04-19
 event_code: null

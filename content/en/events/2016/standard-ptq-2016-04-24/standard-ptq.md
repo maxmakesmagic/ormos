@@ -2,7 +2,6 @@
 id: 4e4ef14y
 kind: event
 lang: en
-path: /en/events/2016/standard-ptq-2016-04-24/standard-ptq
 title: Standard PTQ
 published: '2016-04-24'
 column_slug: null

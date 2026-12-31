@@ -2,7 +2,6 @@
 id: wnjtrtzp
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-2-vs-osyp-lebedowicz
 title: 'Round 2: 小室 修(東京) vs. Osyp Lebedowicz(アメリカ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xscrv8ky
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/01-24-saturday-school-62
 title: 'Saturday School #62'
 published: '2004-01-24'
 column_slug: saturdayschool

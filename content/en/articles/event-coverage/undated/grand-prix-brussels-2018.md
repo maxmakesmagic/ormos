@@ -2,7 +2,6 @@
 id: b65e7cne
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-brussels-2018
 title: Grand Prix Brussels 2018
 published: null
 column_slug: event-coverage

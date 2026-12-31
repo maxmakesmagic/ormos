@@ -2,7 +2,6 @@
 id: az5teqgp
 kind: article
 lang: en
-path: /en/articles/intotheaether/2004/12-21-intotheaether-and-the-really-big-door
 title: IntoTheAether And The Really Big Door
 published: '2004-12-21'
 column_slug: intotheaether

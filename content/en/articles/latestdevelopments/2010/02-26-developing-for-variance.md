@@ -2,7 +2,6 @@
 id: h58d47rc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/02-26-developing-for-variance
 title: Developing for Variance
 published: '2010-02-26'
 column_slug: latestdevelopments

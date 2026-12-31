@@ -2,7 +2,6 @@
 id: bmh300q0
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/03-27-magic-online-announcements-march-27-2018
 title: Magic Online Announcements, March 27, 2018
 published: '2018-03-27'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 967q9g8e
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-27-vintage-super-league-season-2-finals-decklists
 title: 'Vintage Super League Season 2: Finals Decklists'
 published: '2015-04-27'
 column_slug: magiconline

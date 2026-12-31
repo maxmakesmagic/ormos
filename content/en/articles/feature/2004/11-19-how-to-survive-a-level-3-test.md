@@ -2,7 +2,6 @@
 id: vedzqak0
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-19-how-to-survive-a-level-3-test
 title: How to survive a Level 3 test
 published: '2004-11-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tm5z5bvw
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/10-01-card-of-the-day-october-2004
 title: Card of the Day - October, 2004
 published: '2004-10-01'
 column_slug: cardoftheday

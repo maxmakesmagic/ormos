@@ -2,7 +2,6 @@
 id: 731wxpae
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/05-30-the-keys-to-the-club
 title: The Keys to the Club
 published: '2014-05-30'
 column_slug: theweekthatwas

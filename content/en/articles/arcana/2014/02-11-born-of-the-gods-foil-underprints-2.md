@@ -2,7 +2,6 @@
 id: tg0etbar
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-11-born-of-the-gods-foil-underprints-2
 title: Born of the Gods Foil Underprints
 published: '2014-02-11'
 column_slug: arcana

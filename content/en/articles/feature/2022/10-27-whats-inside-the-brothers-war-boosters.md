@@ -2,7 +2,6 @@
 id: jfg3fpxz
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-27-whats-inside-the-brothers-war-boosters
 title: What's Inside The Brothers' War Boosters?
 published: '2022-10-27'
 column_slug: feature

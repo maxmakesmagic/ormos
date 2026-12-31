@@ -2,7 +2,6 @@
 id: 71pq66e5
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-08-friday-nights-brewmaster-showdown
 title: 'Friday Nights: "Brewmaster Showdown"'
 published: '2016-12-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rrtmbydm
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/day-1-team-roster-player-list
 title: Day 1 Team Roster / Player List
 published: null
 column_slug: null

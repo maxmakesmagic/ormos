@@ -2,7 +2,6 @@
 id: cftzww4h
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/09-13-team-rochester-debate-kick-or-receive
 title: 'Team Rochester Debate: Kick or Receive?'
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j2mvpr1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-dave-price-vs-jon-finkel
 title: 'Round 12: Dave Price vs. Jon Finkel'
 published: '2015-09-02'
 column_slug: event-coverage

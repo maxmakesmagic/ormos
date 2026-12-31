@@ -2,7 +2,6 @@
 id: xfdtwztg
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/05-10-a-framework
 title: A Framework
 published: '2007-05-10'
 column_slug: swimmingwithsharks

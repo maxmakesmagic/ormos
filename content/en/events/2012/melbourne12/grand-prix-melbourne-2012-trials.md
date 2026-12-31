@@ -2,7 +2,6 @@
 id: ag3wg56m
 kind: event
 lang: en
-path: /en/events/2012/melbourne12/grand-prix-melbourne-2012-trials
 title: Grand Prix Melbourne 2012 Trials
 published: null
 column_slug: null

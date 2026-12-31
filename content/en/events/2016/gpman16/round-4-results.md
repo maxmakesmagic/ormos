@@ -2,7 +2,6 @@
 id: 3gvr0yp8
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-05-28'
 column_slug: null

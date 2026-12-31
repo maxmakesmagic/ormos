@@ -2,7 +2,6 @@
 id: p4sh6pph
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/03-05-ones-own-strength
 title: One's Own Strength
 published: '2013-03-05'
 column_slug: seriousfun

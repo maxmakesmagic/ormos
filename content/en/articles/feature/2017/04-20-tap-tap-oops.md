@@ -2,7 +2,6 @@
 id: 8vtxd9dx
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-20-tap-tap-oops
 title: Tap, Tap . . . Oops!
 published: '2017-04-20'
 column_slug: feature

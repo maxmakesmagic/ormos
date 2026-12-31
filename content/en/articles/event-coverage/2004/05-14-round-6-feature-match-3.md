@@ -2,7 +2,6 @@
 id: my676ca5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-6-feature-match-3
 title: 'Round 6 Feature Match:'
 published: '2004-05-14'
 column_slug: event-coverage

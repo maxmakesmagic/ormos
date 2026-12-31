@@ -2,7 +2,6 @@
 id: aac1tz4y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-14-dimir-redux
 title: Dimir Redux
 published: '2013-02-14'
 column_slug: daily-deck

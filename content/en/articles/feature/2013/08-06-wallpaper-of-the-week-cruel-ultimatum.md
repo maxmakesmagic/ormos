@@ -2,7 +2,6 @@
 id: jr3tsppp
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-06-wallpaper-of-the-week-cruel-ultimatum
 title: 'Wallpaper of the Week: Cruel Ultimatum'
 published: '2013-08-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gqc72bj6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-sealed-deck-1-anchans
 title: 'Sealed Deck #1: Anchans'
 published: '2000-01-01'
 column_slug: event-coverage

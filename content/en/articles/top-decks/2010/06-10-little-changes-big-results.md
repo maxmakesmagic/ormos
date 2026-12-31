@@ -2,7 +2,6 @@
 id: 0kd302w0
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/06-10-little-changes-big-results
 title: Little Changes, Big Results
 published: '2010-06-10'
 column_slug: top-decks

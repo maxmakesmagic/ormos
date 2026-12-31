@@ -2,7 +2,6 @@
 id: g8m2j3bv
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/11-17-dci-judge-membership-renewal
 title: DCI Judge Membership Renewal
 published: '2015-11-17'
 column_slug: uncategorised

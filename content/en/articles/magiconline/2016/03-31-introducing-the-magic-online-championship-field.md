@@ -2,7 +2,6 @@
 id: rz02mbp5
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-31-introducing-the-magic-online-championship-field
 title: Introducing the Magic Online Championship Field
 published: '2016-03-31'
 column_slug: magiconline

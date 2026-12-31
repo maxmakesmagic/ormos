@@ -2,7 +2,6 @@
 id: 1fwazxe0
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-04-08'
 column_slug: null

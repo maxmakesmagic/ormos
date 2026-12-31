@@ -2,7 +2,6 @@
 id: xtccjdj1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-9-results
 title: Grand Prix Gothenburg Round 9 Results
 published: '2013-06-08'
 column_slug: event-coverage

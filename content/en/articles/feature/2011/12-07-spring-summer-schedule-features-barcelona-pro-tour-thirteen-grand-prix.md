@@ -2,7 +2,6 @@
 id: 1eydn91e
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-07-spring-summer-schedule-features-barcelona-pro-tour-thirteen-grand-prix
 title: Spring/Summer Schedule Features Barcelona Pro Tour, Thirteen Grand Prix
 published: '2011-12-07'
 column_slug: feature

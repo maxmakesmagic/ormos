@@ -2,7 +2,6 @@
 id: 7anmqrtr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-quarterfinals-the-hits-just-keep-on-coming-kyle-stoll-vs-gerard-fabiano
 title: 'Quarterfinals: The Hits Just Keep on Coming - Kyle Stoll vs. Gerard Fabiano'
 published: '2010-11-20'
 column_slug: event-coverage

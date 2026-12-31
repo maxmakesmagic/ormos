@@ -2,7 +2,6 @@
 id: zwfdhrqs
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/sample-sealed-pool-2-discussion
 title: 'SAMPLE SEALED POOL #2 DISCUSSION'
 published: '2015-03-14'
 column_slug: null

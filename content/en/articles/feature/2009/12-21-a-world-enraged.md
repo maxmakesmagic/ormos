@@ -2,7 +2,6 @@
 id: dtvsnvc1
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-a-world-enraged
 title: A World Enraged
 published: '2009-12-21'
 column_slug: feature

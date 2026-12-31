@@ -2,7 +2,6 @@
 id: d568ne60
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-02-art-descriptions-of-the-not-khans
 title: Art Descriptions of the Not-Khans
 published: '2015-04-02'
 column_slug: arcana

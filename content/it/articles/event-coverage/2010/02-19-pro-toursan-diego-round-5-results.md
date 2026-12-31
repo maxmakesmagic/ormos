@@ -2,7 +2,6 @@
 id: cpvnnagg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-19-pro-toursan-diego-round-5-results
 title: Pro Tour–San Diego Round 5 Results
 published: '2010-02-19'
 column_slug: event-coverage

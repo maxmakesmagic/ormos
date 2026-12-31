@@ -2,7 +2,6 @@
 id: 2a0t2qwr
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-18-dragons-maze-mtgo-hangouts
 title: Dragon's Maze & MTGO Hangouts
 published: '2013-04-18'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2z0crv74
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-final-standings
 title: Grand Prix Charlotte Final Standings
 published: '2013-02-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w73c7fhv
 kind: event
 lang: en
-path: /en/events/2015/gphk15/drafting-with-yuta-takahashi
 title: Drafting with Yuta Takahashi
 published: '2015-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g85wq57h
 kind: event
 lang: en
-path: /en/events/2016/gplil16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-08-28'
 column_slug: null

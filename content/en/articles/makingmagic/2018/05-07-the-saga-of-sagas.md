@@ -2,7 +2,6 @@
 id: 6gbzfxyy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/05-07-the-saga-of-sagas
 title: The Saga of Sagas
 published: '2018-05-07'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 8rpt0kwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-round-11-pairings
 title: Round 11 Pairings
 published: '2004-02-27'
 column_slug: event-coverage

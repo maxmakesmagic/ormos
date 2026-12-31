@@ -2,7 +2,6 @@
 id: 251t5qyr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-12-round-12-standings
 title: Round 12 Standings
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 037v3xf3
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-3-standings-by-team
 title: Round 3 Standings (by Team)
 published: '2015-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9n7343gb
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-14-2006-champs-promo-cards-limited-champs
 title: '2006 Champs Promo Cards: Limited Champs'
 published: '2006-06-14'
 column_slug: arcana

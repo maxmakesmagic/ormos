@@ -2,7 +2,6 @@
 id: y5w627y2
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-13-standings
 title: Grand Prix Prague Round 13 Standings
 published: '2013-09-01'
 column_slug: null

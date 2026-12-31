@@ -2,7 +2,6 @@
 id: 3q39xt32
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 73a800ce
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-18-wallpaper-of-the-week-doran-the-siege-tower
 title: 'Wallpaper of the Week: Doran, the Siege Tower'
 published: '2008-01-18'
 column_slug: arcana

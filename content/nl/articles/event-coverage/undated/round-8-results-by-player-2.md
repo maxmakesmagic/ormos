@@ -2,7 +2,6 @@
 id: yn6ds20v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-8-results-by-player-2
 title: Round 8 Results (by Player)
 published: null
 column_slug: event-coverage

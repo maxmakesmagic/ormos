@@ -2,7 +2,6 @@
 id: 4t28rftz
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-05-27'
 column_slug: null

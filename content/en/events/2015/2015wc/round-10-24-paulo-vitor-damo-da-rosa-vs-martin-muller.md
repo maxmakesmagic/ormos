@@ -2,7 +2,6 @@
 id: 45v9s1nc
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-10-24-paulo-vitor-damo-da-rosa-vs-martin-muller
 title: 'Round 10: (24) Paulo Vitor Damo da Rosa vs. Martin Müller'
 published: '2015-08-28'
 column_slug: null

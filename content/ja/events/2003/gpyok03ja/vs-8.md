@@ -2,7 +2,6 @@
 id: ngen4196
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/vs-8
 title: 'ジュニア選手権準決勝: 中井拓人 vs. 内山正裕'
 published: null
 column_slug: null

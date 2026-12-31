@@ -2,7 +2,6 @@
 id: tah98na1
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/semifinals-rally-caps
 title: 'Semifinals: Rally Caps'
 published: null
 column_slug: null

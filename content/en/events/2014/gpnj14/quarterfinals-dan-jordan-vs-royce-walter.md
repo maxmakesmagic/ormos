@@ -2,7 +2,6 @@
 id: q36sezzz
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/quarterfinals-dan-jordan-vs-royce-walter
 title: 'Quarterfinals: Dan Jordan vs. Royce Walter'
 published: '2014-11-16'
 column_slug: null

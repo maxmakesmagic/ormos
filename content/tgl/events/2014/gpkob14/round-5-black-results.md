@@ -2,7 +2,6 @@
 id: cq854e3y
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-5-black-results
 title: ROUND 5 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

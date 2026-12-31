@@ -2,7 +2,6 @@
 id: 43yydmxg
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/the-three-foreign-musketeers
 title: The Three (Foreign) Musketeers
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dcsh5e7w
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/03-31-limpenetrable-sombrelande
 title: L’impénétrable Sombrelande
 published: '2008-03-31'
 column_slug: feature

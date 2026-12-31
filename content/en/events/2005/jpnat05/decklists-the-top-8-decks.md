@@ -2,7 +2,6 @@
 id: wc31mwmb
 kind: event
 lang: en
-path: /en/events/2005/jpnat05/decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2005-09-02'
 column_slug: null

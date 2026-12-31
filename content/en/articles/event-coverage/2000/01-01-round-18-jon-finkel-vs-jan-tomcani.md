@@ -2,7 +2,6 @@
 id: jqpnt3y8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-18-jon-finkel-vs-jan-tomcani
 title: 'Round 18: Jon Finkel vs. Jan Tomcani'
 published: '2000-01-01'
 column_slug: event-coverage

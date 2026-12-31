@@ -2,7 +2,6 @@
 id: xbmsnprr
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-06-born-of-the-gods-event-deck-2
 title: Born of the Gods Event Deck
 published: '2014-02-06'
 column_slug: arcana

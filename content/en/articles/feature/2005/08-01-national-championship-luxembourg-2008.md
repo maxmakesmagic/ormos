@@ -2,7 +2,6 @@
 id: kacc2xdj
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-01-national-championship-luxembourg-2008
 title: National Championship Luxembourg 2008
 published: '2005-08-01'
 column_slug: feature

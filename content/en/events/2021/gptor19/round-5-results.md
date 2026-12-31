@@ -2,7 +2,6 @@
 id: tk1bvsp7
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-5-results
 title: Round 5 Results
 published: '2019-02-07'
 column_slug: null

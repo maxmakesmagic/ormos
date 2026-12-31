@@ -2,7 +2,6 @@
 id: cvgz35jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-all-night-magic-recap
 title: All Night Magic Recap
 published: '2002-06-29'
 column_slug: event-coverage

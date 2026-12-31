@@ -2,7 +2,6 @@
 id: cx6z15gw
 kind: deck
 lang: en
-path: /en/decks/gp-phoenix-top-8-decklists-cx6z15gw
 title: GP Phoenix Top 8 Decklists
 published: 2017-10-29
 event_code: null

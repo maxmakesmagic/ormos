@@ -2,7 +2,6 @@
 id: 2dqdg57k
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-20-results
 title: Round 20 Results
 published: null
 column_slug: null

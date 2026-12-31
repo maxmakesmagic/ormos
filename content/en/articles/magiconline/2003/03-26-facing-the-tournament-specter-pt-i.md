@@ -2,7 +2,6 @@
 id: 6aamschg
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-26-facing-the-tournament-specter-pt-i
 title: Facing The Tournament Specter, Pt. I
 published: '2003-03-26'
 column_slug: magiconline

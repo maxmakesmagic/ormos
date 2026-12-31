@@ -2,7 +2,6 @@
 id: ea0a00zr
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/11-12-vedalken-on-the-wind
 title: Vedalken on the Wind
 published: '2003-11-12'
 column_slug: learningcurve

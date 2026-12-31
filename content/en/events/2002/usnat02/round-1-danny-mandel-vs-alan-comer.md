@@ -2,7 +2,6 @@
 id: e20w3wyc
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-1-danny-mandel-vs-alan-comer
 title: 'Round 1: Danny Mandel vs. Alan Comer'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dkb4x4m3
 kind: event
 lang: es
-path: /es/events/2006/gpcop05/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

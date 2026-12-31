@@ -2,7 +2,6 @@
 id: gvja6915
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/04-28-dragon-racing
 title: Dragon Racing
 published: '2003-04-28'
 column_slug: makingmagic

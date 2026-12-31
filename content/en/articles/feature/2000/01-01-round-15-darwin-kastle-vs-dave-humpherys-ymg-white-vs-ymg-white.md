@@ -2,7 +2,6 @@
 id: vykdxgxd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-15-darwin-kastle-vs-dave-humpherys-ymg-white-vs-ymg-white
 title: 'Round 15: Darwin Kastle vs. Dave Humpherys YMG White vs. YMG White'
 published: '2000-01-01'
 column_slug: feature

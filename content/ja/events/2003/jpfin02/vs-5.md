@@ -2,7 +2,6 @@
 id: 7dv8hr44
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/vs-5
 title: '準決勝: 桧垣貴生 vs. 八朔人平'
 published: null
 column_slug: null

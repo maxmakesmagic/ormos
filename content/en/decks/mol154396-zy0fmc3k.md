@@ -2,7 +2,6 @@
 id: zy0fmc3k
 kind: deck
 lang: en
-path: /en/decks/mol154396-zy0fmc3k
 title: Magic Online Premier Event Top 8 Decklists (mol154396)
 published: null
 event_code: null

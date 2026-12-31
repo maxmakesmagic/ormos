@@ -2,7 +2,6 @@
 id: f2fap5t7
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-2-results
 title: Grand Prix Pittsburgh Round 2 Results
 published: '2013-03-23'
 column_slug: null

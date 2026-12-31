@@ -2,7 +2,6 @@
 id: fh9npnzx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-31-building-a-better-black
 title: Building a Better Black
 published: '2003-01-31'
 column_slug: event-coverage

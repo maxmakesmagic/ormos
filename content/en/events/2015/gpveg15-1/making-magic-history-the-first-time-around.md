@@ -2,7 +2,6 @@
 id: 8jggyzvj
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/making-magic-history-the-first-time-around
 title: Making Magic History, the First Time Around
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 26zf4f9t
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-26zf4f9t
 title: TOP 32 DECKLISTS
 published: 2015-08-24
 event_code: null

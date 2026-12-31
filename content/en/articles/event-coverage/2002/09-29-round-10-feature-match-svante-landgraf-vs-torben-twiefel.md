@@ -2,7 +2,6 @@
 id: dvxmg45q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-10-feature-match-svante-landgraf-vs-torben-twiefel
 title: 'Round 10 Feature Match: Svante Landgraf vs Torben Twiefel'
 published: '2002-09-29'
 column_slug: event-coverage

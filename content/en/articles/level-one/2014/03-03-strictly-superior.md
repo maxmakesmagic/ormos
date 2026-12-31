@@ -2,7 +2,6 @@
 id: 0dtx9nds
 kind: article
 lang: en
-path: /en/articles/level-one/2014/03-03-strictly-superior
 title: Strictly Superior
 published: '2014-03-03'
 column_slug: level-one

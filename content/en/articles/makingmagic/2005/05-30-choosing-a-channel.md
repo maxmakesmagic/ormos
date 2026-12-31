@@ -2,7 +2,6 @@
 id: 0zxkcva9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/05-30-choosing-a-channel
 title: Choosing a Channel
 published: '2005-05-30'
 column_slug: makingmagic

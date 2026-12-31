@@ -2,7 +2,6 @@
 id: da95apqr
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-green-round-5-pairings
 title: Grand Prix Charlotte Green Round 5 Pairings
 published: '2013-02-23'
 column_slug: null

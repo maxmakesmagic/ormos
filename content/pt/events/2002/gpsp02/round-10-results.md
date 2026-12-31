@@ -2,7 +2,6 @@
 id: msqh6yv9
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

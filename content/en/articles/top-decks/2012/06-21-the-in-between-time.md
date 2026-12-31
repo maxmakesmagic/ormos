@@ -2,7 +2,6 @@
 id: 9aye5g81
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/06-21-the-in-between-time
 title: The In-Between Time
 published: '2012-06-21'
 column_slug: top-decks

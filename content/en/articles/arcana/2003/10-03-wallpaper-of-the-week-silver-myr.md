@@ -2,7 +2,6 @@
 id: d5nygpa2
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-03-wallpaper-of-the-week-silver-myr
 title: 'Wallpaper of the Week: Silver Myr'
 published: '2003-10-03'
 column_slug: arcana

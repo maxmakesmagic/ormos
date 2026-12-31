@@ -2,7 +2,6 @@
 id: xfht9fbr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-utsunomiya
 title: Live Coverage of 2002 Grand Prix Utsunomiya
 published: null
 column_slug: event-coverage

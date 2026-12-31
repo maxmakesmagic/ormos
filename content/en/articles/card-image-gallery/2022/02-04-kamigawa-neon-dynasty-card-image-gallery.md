@@ -2,7 +2,6 @@
 id: wff08j68
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/02-04-kamigawa-neon-dynasty-card-image-gallery
 title: 'Kamigawa: Neon Dynasty Card Image Gallery'
 published: '2022-02-04'
 column_slug: card-image-gallery

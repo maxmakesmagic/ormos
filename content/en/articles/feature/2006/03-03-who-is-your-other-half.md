@@ -2,7 +2,6 @@
 id: zqm9gdye
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-03-who-is-your-other-half
 title: Who Is Your Other Half?
 published: '2006-03-03'
 column_slug: feature

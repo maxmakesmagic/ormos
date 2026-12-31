@@ -2,7 +2,6 @@
 id: dqwt9jwe
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-04-miracle-gro-taking-over
 title: Miracle-Gro Taking Over
 published: '2016-01-04'
 column_slug: uncategorised

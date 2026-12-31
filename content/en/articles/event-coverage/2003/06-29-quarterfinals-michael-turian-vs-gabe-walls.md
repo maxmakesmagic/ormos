@@ -2,7 +2,6 @@
 id: cjaxdtb4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-michael-turian-vs-gabe-walls
 title: 'Quarterfinals: Michael Turian vs. Gabe Walls'
 published: '2003-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ahbm7jk
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-14-standings
 title: Round 14 Standings
 published: '2015-11-01'
 column_slug: null

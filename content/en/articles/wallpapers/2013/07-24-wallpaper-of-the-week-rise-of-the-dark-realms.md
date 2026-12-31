@@ -2,7 +2,6 @@
 id: 7aj8gy8y
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/07-24-wallpaper-of-the-week-rise-of-the-dark-realms
 title: 'Wallpaper of the Week: Rise of the Dark Realms'
 published: '2013-07-24'
 column_slug: wallpapers

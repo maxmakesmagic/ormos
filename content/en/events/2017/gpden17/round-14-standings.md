@@ -2,7 +2,6 @@
 id: 1cngszsm
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qbphs57b
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-09-20/standard-challenge
 title: Standard Challenge
 published: '2021-09-20'
 column_slug: null

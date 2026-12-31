@@ -2,7 +2,6 @@
 id: pq4rrgc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-18-round-5-pairings
 title: Round 5 Pairings
 published: '2008-07-18'
 column_slug: event-coverage

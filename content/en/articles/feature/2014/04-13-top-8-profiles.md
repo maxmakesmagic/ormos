@@ -2,7 +2,6 @@
 id: wk0778nm
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-04-13'
 column_slug: feature

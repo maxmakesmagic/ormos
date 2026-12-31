@@ -2,7 +2,6 @@
 id: qzpfbwt2
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-6-results
 title: '2008 World Championships: Round 6 Results'
 published: '2008-10-18'
 column_slug: null

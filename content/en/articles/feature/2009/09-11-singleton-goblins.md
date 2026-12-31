@@ -2,7 +2,6 @@
 id: 79t2xdqn
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-11-singleton-goblins
 title: Singleton Goblins
 published: '2009-09-11'
 column_slug: feature

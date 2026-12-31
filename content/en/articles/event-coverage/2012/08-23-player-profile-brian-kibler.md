@@ -2,7 +2,6 @@
 id: kk7vbw3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-23-player-profile-brian-kibler
 title: 'Player Profile: Brian Kibler'
 published: '2012-08-23'
 column_slug: event-coverage

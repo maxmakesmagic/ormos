@@ -2,7 +2,6 @@
 id: 5bqedhja
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-02-wallpaper-of-the-week-blood-knight
 title: 'Wallpaper of the Week: Blood Knight'
 published: '2007-03-02'
 column_slug: arcana

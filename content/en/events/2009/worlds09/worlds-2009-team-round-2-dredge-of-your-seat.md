@@ -2,7 +2,6 @@
 id: c620r4at
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-team-round-2-dredge-of-your-seat
 title: 'Worlds 2009 Team Round 2: Dredge of your Seat'
 published: '2009-11-19'
 column_slug: null

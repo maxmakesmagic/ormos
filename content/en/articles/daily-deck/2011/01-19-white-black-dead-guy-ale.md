@@ -2,7 +2,6 @@
 id: 1a7twefs
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-19-white-black-dead-guy-ale
 title: White-Black Dead Guy Ale
 published: '2011-01-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: qfgvm5vt
 kind: article
 lang: en
-path: /en/articles/feature/2020/07-17-introducing-double-masters-vip-edition
 title: Introducing Double Masters VIP Edition
 published: '2020-07-17'
 column_slug: feature

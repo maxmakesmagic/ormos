@@ -2,7 +2,6 @@
 id: ysppr56x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2010/06-04-pairings-for-grand-prix-sendai-2010
 title: Pairings for Grand Prix Sendai 2010
 published: '2010-06-04'
 column_slug: event-coverage

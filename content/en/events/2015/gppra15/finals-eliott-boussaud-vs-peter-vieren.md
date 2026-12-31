@@ -2,7 +2,6 @@
 id: pa789ar6
 kind: event
 lang: en
-path: /en/events/2015/gppra15/finals-eliott-boussaud-vs-peter-vieren
 title: 'Finals: Eliott Boussaud vs. Peter Vieren'
 published: '2015-08-30'
 column_slug: null

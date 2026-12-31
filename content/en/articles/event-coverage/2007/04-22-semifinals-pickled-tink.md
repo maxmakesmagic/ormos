@@ -2,7 +2,6 @@
 id: t4zry68j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-22-semifinals-pickled-tink
 title: 'Semifinals: Pickled Tink'
 published: '2007-04-22'
 column_slug: event-coverage

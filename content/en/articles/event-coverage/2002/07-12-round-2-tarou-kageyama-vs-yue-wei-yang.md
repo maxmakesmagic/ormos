@@ -2,7 +2,6 @@
 id: z9pmgwzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-12-round-2-tarou-kageyama-vs-yue-wei-yang
 title: 'Round 2: Tarou Kageyama vs. Yue-Wei Yang'
 published: '2002-07-12'
 column_slug: event-coverage

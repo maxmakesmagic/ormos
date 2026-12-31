@@ -2,7 +2,6 @@
 id: bhxmn2jr
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-31-2011-community-cup-the-wizards-team
 title: '2011 Community Cup: The Wizards Team'
 published: '2011-05-31'
 column_slug: arcana

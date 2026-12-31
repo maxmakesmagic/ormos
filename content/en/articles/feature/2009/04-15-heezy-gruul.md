@@ -2,7 +2,6 @@
 id: ge6zqn6e
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-15-heezy-gruul
 title: Heezy Gruul
 published: '2009-04-15'
 column_slug: feature

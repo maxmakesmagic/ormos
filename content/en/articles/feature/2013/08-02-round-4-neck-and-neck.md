@@ -2,7 +2,6 @@
 id: 0x02carv
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-02-round-4-neck-and-neck
 title: 'Round 4: Neck and Neck'
 published: '2013-08-02'
 column_slug: feature

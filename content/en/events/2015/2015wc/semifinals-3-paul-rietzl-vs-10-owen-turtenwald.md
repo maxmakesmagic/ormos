@@ -2,7 +2,6 @@
 id: px89q5nd
 kind: event
 lang: en
-path: /en/events/2015/2015wc/semifinals-3-paul-rietzl-vs-10-owen-turtenwald
 title: 'Semifinals: (3) Paul Rietzl vs. (10) Owen Turtenwald'
 published: '2015-08-31'
 column_slug: null

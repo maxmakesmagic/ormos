@@ -2,7 +2,6 @@
 id: t0frfqsh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/06-14-from-the-heart
 title: From the Heart
 published: '2010-06-14'
 column_slug: makingmagic

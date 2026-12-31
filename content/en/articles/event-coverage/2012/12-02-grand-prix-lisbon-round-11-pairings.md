@@ -2,7 +2,6 @@
 id: 3mw3y9h6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-02-grand-prix-lisbon-round-11-pairings
 title: Grand Prix Lisbon Round 11 Pairings
 published: '2012-12-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhd9kpdq
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-8-gab-tsang-vs-kenny-hsiung
 title: 'Round 8: Gab Tsang vs. Kenny Hsiung'
 published: null
 column_slug: null

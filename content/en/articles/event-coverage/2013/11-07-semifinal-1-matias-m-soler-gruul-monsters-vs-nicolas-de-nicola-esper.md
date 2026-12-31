@@ -2,7 +2,6 @@
 id: byeky940
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-semifinal-1-matias-m-soler-gruul-monsters-vs-nicolas-de-nicola-esper
 title: SEMIFINAL 1 - MATIAS M. SOLER (GRUUL MONSTERS) VS. NICOLAS DE NICOLA (ESPER)
 published: '2013-11-07'
 column_slug: event-coverage

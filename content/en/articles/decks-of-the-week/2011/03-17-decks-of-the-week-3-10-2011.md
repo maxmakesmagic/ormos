@@ -2,7 +2,6 @@
 id: 697v1tcw
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/03-17-decks-of-the-week-3-10-2011
 title: 'Decks of the Week: 3/10/2011'
 published: '2011-03-17'
 column_slug: decks-of-the-week

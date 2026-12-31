@@ -2,7 +2,6 @@
 id: 9stnbwxj
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/black-round-8-pairings
 title: BLACK ROUND 8 PAIRINGS
 published: '2015-05-30'
 column_slug: null

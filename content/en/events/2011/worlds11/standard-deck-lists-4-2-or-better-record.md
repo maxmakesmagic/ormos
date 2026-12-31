@@ -2,7 +2,6 @@
 id: kph5f9c8
 kind: event
 lang: en
-path: /en/events/2011/worlds11/standard-deck-lists-4-2-or-better-record
 title: Standard Deck Lists, 4-2 or Better Record
 published: '2011-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tjb7bntj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-good-games-melbourne-melbourne-australia
 title: 'Rise of the Eldrazi Game Day: Good Games Melbourne, Melbourne, Australia'
 published: '2010-05-26'
 column_slug: event-coverage

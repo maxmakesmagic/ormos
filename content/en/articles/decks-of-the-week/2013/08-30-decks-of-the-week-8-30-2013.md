@@ -2,7 +2,6 @@
 id: wwj0g1yp
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/08-30-decks-of-the-week-8-30-2013
 title: 'Decks of the Week: 8/30/2013'
 published: '2013-08-30'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: q5fn7gxr
 kind: article
 lang: en
-path: /en/articles/arcana/2003/07-30-magic-dossier-henry-stern
 title: 'Magic Dossier: Henry Stern'
 published: '2003-07-30'
 column_slug: arcana

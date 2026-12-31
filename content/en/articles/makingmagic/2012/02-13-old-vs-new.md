@@ -2,7 +2,6 @@
 id: 9f5mdbk7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/02-13-old-vs-new
 title: Old vs. New
 published: '2012-02-13'
 column_slug: makingmagic

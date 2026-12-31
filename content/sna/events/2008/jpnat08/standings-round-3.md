@@ -2,7 +2,6 @@
 id: d7ygs3cp
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-3
 title: Standings Round 3
 published: '2008-09-13'
 column_slug: null

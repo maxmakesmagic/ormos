@@ -2,7 +2,6 @@
 id: wffw98yf
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-magic-world-championships-blog-day-2
 title: '2009 Magic World Championships Blog: Day 2'
 published: '2009-11-20'
 column_slug: null

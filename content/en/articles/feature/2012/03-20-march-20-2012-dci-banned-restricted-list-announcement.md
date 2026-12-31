@@ -2,7 +2,6 @@
 id: jytkg1ba
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-20-march-20-2012-dci-banned-restricted-list-announcement
 title: March 20, 2012, DCI Banned & Restricted List Announcement
 published: '2012-03-20'
 column_slug: feature

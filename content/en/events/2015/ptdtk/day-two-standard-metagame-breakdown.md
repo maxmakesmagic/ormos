@@ -2,7 +2,6 @@
 id: 0fy8d2cb
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/day-two-standard-metagame-breakdown
 title: Day Two Standard Metagame Breakdown
 published: '2015-04-11'
 column_slug: null

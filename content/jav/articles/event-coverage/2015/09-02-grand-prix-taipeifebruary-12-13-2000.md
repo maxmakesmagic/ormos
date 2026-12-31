@@ -2,7 +2,6 @@
 id: sefkqrs1
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/09-02-grand-prix-taipeifebruary-12-13-2000
 title: Grand Prix-TaipeiFebruary 12-13, 2000
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6zt9tavt
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-10-results
 title: Round 10 Results
 published: '2015-10-26'
 column_slug: null

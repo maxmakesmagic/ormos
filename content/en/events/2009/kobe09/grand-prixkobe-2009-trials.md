@@ -2,7 +2,6 @@
 id: 6xgttjdy
 kind: event
 lang: en
-path: /en/events/2009/kobe09/grand-prixkobe-2009-trials
 title: Grand Prix–Kobe 2009 Trials
 published: null
 column_slug: null

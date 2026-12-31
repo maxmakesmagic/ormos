@@ -2,7 +2,6 @@
 id: bacvstzb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-19-huntmaster-delver
 title: Huntmaster Delver
 published: '2012-06-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: q8e140ta
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-3-results
 title: ROUND 3 RESULTS
 published: '2018-02-28'
 column_slug: null

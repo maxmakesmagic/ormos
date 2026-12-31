@@ -2,7 +2,6 @@
 id: r1tnpccs
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-4-results-5
 title: Round 4 Results
 published: null
 column_slug: null

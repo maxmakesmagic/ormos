@@ -2,7 +2,6 @@
 id: jwv0aa29
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-05-02'
 column_slug: null

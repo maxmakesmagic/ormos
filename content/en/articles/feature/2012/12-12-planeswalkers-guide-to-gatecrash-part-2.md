@@ -2,7 +2,6 @@
 id: esp0g3ex
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-12-planeswalkers-guide-to-gatecrash-part-2
 title: 'Planeswalker''s Guide to Gatecrash: Part 2'
 published: '2012-12-12'
 column_slug: feature

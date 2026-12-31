@@ -2,7 +2,6 @@
 id: 6dcv2ycy
 kind: event
 lang: en
-path: /en/events/2010/usnat10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-21'
 column_slug: null

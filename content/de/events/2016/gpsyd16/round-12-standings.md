@@ -2,7 +2,6 @@
 id: 4zzheeg3
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-07-31'
 column_slug: null

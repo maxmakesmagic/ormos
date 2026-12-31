@@ -2,7 +2,6 @@
 id: etv9eknh
 kind: event
 lang: en
-path: /en/events/2016/gpny16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ahzk6y1n
 kind: event
 lang: cat
-path: /cat/events/2002/gpbar02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

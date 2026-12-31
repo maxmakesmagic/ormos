@@ -2,7 +2,6 @@
 id: kn1y4sgk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-05-willy-edels-naya-midrange
 title: Willy Edel's Naya Midrange
 published: '2013-06-05'
 column_slug: daily-deck

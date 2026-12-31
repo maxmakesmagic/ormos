@@ -2,7 +2,6 @@
 id: ytghdfqx
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-championship-rules-challenge-2
 title: Championship Rules Challenge
 published: '2009-02-16'
 column_slug: feature

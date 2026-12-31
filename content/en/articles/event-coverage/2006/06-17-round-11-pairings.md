@@ -2,7 +2,6 @@
 id: 72b96147
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-11-pairings
 title: Round 11 Pairings
 published: '2006-06-17'
 column_slug: event-coverage

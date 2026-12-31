@@ -2,7 +2,6 @@
 id: ssyxsnh5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/02-25-mirran-meddling
 title: Mirran Meddling
 published: '2011-02-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: akahm3ge
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-4-standings
 title: Round 4 Standings
 published: '2003-10-18'
 column_slug: event-coverage

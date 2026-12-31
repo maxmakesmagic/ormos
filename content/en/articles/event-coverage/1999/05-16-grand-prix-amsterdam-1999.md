@@ -2,7 +2,6 @@
 id: 4g8y53zh
 kind: event
 lang: en
-path: /en/articles/event-coverage/1999/05-16-grand-prix-amsterdam-1999
 title: Grand Prix Amsterdam 1999
 published: '1999-05-16'
 column_slug: event-coverage

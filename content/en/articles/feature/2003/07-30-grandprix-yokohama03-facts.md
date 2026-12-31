@@ -2,7 +2,6 @@
 id: 4qyyd8rp
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-30-grandprix-yokohama03-facts
 title: grandprix_yokohama03_facts
 published: '2003-07-30'
 column_slug: feature

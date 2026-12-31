@@ -2,7 +2,6 @@
 id: 3g8wh9tk
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/08-13-2010-a-magic-odyssey
 title: '2010: A Magic Odyssey'
 published: '2009-08-13'
 column_slug: from-the-lab

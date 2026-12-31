@@ -2,7 +2,6 @@
 id: krng4zp2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-3-results
 title: Round 3 Results
 published: '2003-10-25'
 column_slug: event-coverage

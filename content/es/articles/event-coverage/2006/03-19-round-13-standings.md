@@ -2,7 +2,6 @@
 id: qeanvj9k
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/03-19-round-13-standings
 title: Round 13 Standings
 published: '2006-03-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p88s1qjh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-15-tokens
 title: Tokens
 published: '2010-10-15'
 column_slug: daily-deck

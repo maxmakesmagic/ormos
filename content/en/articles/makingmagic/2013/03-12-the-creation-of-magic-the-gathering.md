@@ -2,7 +2,6 @@
 id: r2ksfrpg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-12-the-creation-of-magic-the-gathering
 title: 'The Creation of Magic: The Gathering'
 published: '2013-03-12'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 6gyer8jb
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-3-feature-match
 title: Round 3 Feature Match
 published: '2013-10-11'
 column_slug: null

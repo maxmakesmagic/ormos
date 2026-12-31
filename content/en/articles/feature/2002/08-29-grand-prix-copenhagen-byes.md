@@ -2,7 +2,6 @@
 id: bhq64m4v
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-29-grand-prix-copenhagen-byes
 title: Grand Prix Copenhagen Byes
 published: '2002-08-29'
 column_slug: feature

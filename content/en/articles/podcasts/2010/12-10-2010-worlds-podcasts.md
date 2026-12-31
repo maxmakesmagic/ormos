@@ -2,7 +2,6 @@
 id: svq4dx7d
 kind: article
 lang: en
-path: /en/articles/podcasts/2010/12-10-2010-worlds-podcasts
 title: 2010 Worlds Podcasts
 published: '2010-12-10'
 column_slug: podcasts

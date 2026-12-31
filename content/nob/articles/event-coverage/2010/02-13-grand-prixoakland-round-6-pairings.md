@@ -2,7 +2,6 @@
 id: pd3nwtvb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/02-13-grand-prixoakland-round-6-pairings
 title: 'Grand Prix–Oakland: Round 6 Pairings'
 published: '2010-02-13'
 column_slug: event-coverage

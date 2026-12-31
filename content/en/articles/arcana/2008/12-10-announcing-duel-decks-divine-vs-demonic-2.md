@@ -2,7 +2,6 @@
 id: gfeys5tq
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic-2
 title: 'Announcing Duel Decks: Divine vs Demonic'
 published: '2008-12-10'
 column_slug: arcana

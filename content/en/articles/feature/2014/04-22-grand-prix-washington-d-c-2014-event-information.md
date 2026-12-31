@@ -2,7 +2,6 @@
 id: awse5k2f
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-22-grand-prix-washington-d-c-2014-event-information
 title: Grand Prix Washington D.C. 2014 Event Information
 published: '2014-04-22'
 column_slug: feature

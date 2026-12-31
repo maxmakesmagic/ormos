@@ -2,7 +2,6 @@
 id: trqtcxst
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-8-louis-boileau-contre-sam-lau
 title: 'Ronde 8 : Louis Boileau contre Sam Lau'
 published: null
 column_slug: null

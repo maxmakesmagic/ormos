@@ -2,7 +2,6 @@
 id: y6jr702h
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-11-magic-spans-the-globe-in-2010
 title: Magic Spans the Globe in 2010
 published: '2009-08-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 11qgx065
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-04-17'
 column_slug: null

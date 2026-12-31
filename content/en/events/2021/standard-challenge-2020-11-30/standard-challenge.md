@@ -2,7 +2,6 @@
 id: 878cr5b0
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2020-11-30/standard-challenge
 title: Standard Challenge
 published: '2020-11-30'
 column_slug: null

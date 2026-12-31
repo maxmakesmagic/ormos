@@ -2,7 +2,6 @@
 id: 4b0vypdx
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-2-results
 title: Round 2 Results
 published: null
 column_slug: event-coverage

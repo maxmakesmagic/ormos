@@ -2,7 +2,6 @@
 id: 6h5jhz9a
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-day-2-coverage
 title: Grand Prix Minneapolis Day 2 Coverage
 published: '2012-05-19'
 column_slug: null

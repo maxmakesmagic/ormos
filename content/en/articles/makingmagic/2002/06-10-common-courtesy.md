@@ -2,7 +2,6 @@
 id: cjdyyv9j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/06-10-common-courtesy
 title: Common Courtesy
 published: '2002-06-10'
 column_slug: makingmagic

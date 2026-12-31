@@ -2,7 +2,6 @@
 id: pwedd7cw
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2016-01-05/modern-daily
 title: Modern Daily
 published: '2016-01-05'
 column_slug: null

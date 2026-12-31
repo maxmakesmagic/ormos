@@ -2,7 +2,6 @@
 id: kd53crzz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/11-06-here-we-go-again
 title: Here We Go Again
 published: '2004-11-06'
 column_slug: latestdevelopments

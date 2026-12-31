@@ -2,7 +2,6 @@
 id: 4mp430a9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/02-03-the-look-of-an-awakening-world
 title: The Look of an Awakening World
 published: '2010-02-03'
 column_slug: savortheflavor

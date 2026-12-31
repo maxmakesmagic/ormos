@@ -2,7 +2,6 @@
 id: rb90c8x2
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-7-results-6
 title: Round 7 Results
 published: null
 column_slug: null

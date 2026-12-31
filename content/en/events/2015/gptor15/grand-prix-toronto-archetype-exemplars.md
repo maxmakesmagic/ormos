@@ -2,7 +2,6 @@
 id: d4ya6a0n
 kind: event
 lang: en
-path: /en/events/2015/gptor15/grand-prix-toronto-archetype-exemplars
 title: Grand Prix Toronto Archetype Exemplars
 published: '2015-05-04'
 column_slug: null

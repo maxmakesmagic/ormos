@@ -2,7 +2,6 @@
 id: s85rphet
 kind: event
 lang: en
-path: /en/events/2008/usnat08/3rd-place-playoff-faeries-and-fire
 title: '3rd Place Playoff: Faeries and Fire'
 published: null
 column_slug: null

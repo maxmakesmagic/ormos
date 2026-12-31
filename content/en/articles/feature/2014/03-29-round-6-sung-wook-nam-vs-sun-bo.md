@@ -2,7 +2,6 @@
 id: xdxtzrr9
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-round-6-sung-wook-nam-vs-sun-bo
 title: 'ROUND 6: SUNG WOOK NAM VS. SUN BO'
 published: '2014-03-29'
 column_slug: feature

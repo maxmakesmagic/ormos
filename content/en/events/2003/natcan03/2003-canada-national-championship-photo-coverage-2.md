@@ -2,7 +2,6 @@
 id: 9mr1f048
 kind: event
 lang: en
-path: /en/events/2003/natcan03/2003-canada-national-championship-photo-coverage-2
 title: 2003 Canada National Championship Photo Coverage
 published: null
 column_slug: null

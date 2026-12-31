@@ -2,7 +2,6 @@
 id: 2t83epta
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/04-16-boab-unplugged-budget-cards-to-think-about-part-1
 title: 'BoaB Unplugged: Budget Cards To Think About, Part 1'
 published: '2008-04-16'
 column_slug: buildingonabudget

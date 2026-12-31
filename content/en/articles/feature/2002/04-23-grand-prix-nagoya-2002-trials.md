@@ -2,7 +2,6 @@
 id: 9h2fm6ab
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-nagoya-2002-trials
 title: Grand Prix - Nagoya 2002 Trials
 published: '2002-04-23'
 column_slug: feature

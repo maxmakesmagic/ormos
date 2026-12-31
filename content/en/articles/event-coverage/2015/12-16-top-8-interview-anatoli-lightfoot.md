@@ -2,7 +2,6 @@
 id: gcf2j1hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-interview-anatoli-lightfoot
 title: 'Top 8 Interview: Anatoli Lightfoot'
 published: '2015-12-16'
 column_slug: event-coverage

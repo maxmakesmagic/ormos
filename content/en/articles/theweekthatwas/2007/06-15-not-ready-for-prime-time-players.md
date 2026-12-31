@@ -2,7 +2,6 @@
 id: b33cgygm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/06-15-not-ready-for-prime-time-players
 title: Not-Ready-For-Prime-Time Players
 published: '2007-06-15'
 column_slug: theweekthatwas

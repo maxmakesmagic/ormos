@@ -2,7 +2,6 @@
 id: jvnj86tv
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2008/09-22-draft-simulator-09-22-2008
 title: 'Draft Simulator: 09/22/2008'
 published: '2008-09-22'
 column_slug: draft-simulator

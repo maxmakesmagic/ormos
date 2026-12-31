@@ -2,7 +2,6 @@
 id: ddx71gwy
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-11-kai-budde-vs-noah-boeken
 title: 'Round 11: Kai Budde vs. Noah Boeken'
 published: null
 column_slug: null

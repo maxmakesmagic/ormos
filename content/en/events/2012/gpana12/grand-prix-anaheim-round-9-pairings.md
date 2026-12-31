@@ -2,7 +2,6 @@
 id: 9gh80t0k
 kind: event
 lang: en
-path: /en/events/2012/gpana12/grand-prix-anaheim-round-9-pairings
 title: Grand Prix Anaheim Round 9 Pairings
 published: '2012-05-26'
 column_slug: null

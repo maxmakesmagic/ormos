@@ -2,7 +2,6 @@
 id: h9gaxwq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-19-grand-prix-brisbane-coverage
 title: Grand Prix Brisbane Coverage
 published: '2001-10-19'
 column_slug: event-coverage

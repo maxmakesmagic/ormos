@@ -2,7 +2,6 @@
 id: jn5nn2va
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-29-single-surface-topology
 title: Single-surface topology
 published: '2002-03-29'
 column_slug: arcana

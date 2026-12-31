@@ -2,7 +2,6 @@
 id: 30zbdn89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2001-grand-prix-kobe
 title: 2001 Grand Prix Kobe
 published: '2015-09-02'
 column_slug: event-coverage

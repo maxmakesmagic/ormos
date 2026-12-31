@@ -2,7 +2,6 @@
 id: ry71x90x
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

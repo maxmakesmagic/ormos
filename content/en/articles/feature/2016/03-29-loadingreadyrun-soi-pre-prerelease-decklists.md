@@ -2,7 +2,6 @@
 id: whm9xfw5
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-29-loadingreadyrun-soi-pre-prerelease-decklists
 title: LoadingReadyRun SOI Pre-Prerelease Decklists
 published: '2016-03-29'
 column_slug: feature

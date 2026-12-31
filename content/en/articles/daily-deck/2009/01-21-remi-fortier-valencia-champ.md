@@ -2,7 +2,6 @@
 id: a9mkq1ka
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-21-remi-fortier-valencia-champ
 title: Remi Fortier Valencia Champ
 published: '2009-01-21'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: x253v600
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-chiba-shi-min-kaikan-chiba-japan
 title: 'Magic 2011 Game Day: Chiba Shi-min Kaikan, Chiba, Japan'
 published: '2010-08-17'
 column_slug: event-coverage

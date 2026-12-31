@@ -2,7 +2,6 @@
 id: jkt025y0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-2006-world-championship
 title: 2006 WORLD CHAMPIONSHIP
 published: '2006-12-01'
 column_slug: event-coverage

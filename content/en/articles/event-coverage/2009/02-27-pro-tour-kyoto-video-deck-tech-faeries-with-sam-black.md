@@ -2,7 +2,6 @@
 id: 73njhqjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-pro-tour-kyoto-video-deck-tech-faeries-with-sam-black
 title: 'Pro Tour-Kyoto Video Deck Tech: Faeries with Sam Black'
 published: '2009-02-27'
 column_slug: event-coverage

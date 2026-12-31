@@ -2,7 +2,6 @@
 id: mj3ewn2f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-04-round-10-standings
 title: Round 10 Standings
 published: '2002-05-04'
 column_slug: event-coverage

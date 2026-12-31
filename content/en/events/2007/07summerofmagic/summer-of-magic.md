@@ -2,7 +2,6 @@
 id: jhykqca2
 kind: event
 lang: en
-path: /en/events/2007/07summerofmagic/summer-of-magic
 title: Summer of Magic
 published: null
 column_slug: null

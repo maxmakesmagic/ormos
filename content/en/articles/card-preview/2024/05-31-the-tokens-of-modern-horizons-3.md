@@ -2,7 +2,6 @@
 id: shyth44a
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/05-31-the-tokens-of-modern-horizons-3
 title: The Tokens of Modern Horizons 3
 published: '2024-05-31'
 column_slug: card-preview

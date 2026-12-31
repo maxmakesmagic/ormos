@@ -2,7 +2,6 @@
 id: cj93k5dk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-2006-worlds-pro-player-blog
 title: 2006 Worlds Pro Player Blog
 published: '2006-11-29'
 column_slug: event-coverage

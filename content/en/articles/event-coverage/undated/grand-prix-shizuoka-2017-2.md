@@ -2,7 +2,6 @@
 id: 82bw35zk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shizuoka-2017-2
 title: Grand Prix Shizuoka 2017
 published: null
 column_slug: event-coverage

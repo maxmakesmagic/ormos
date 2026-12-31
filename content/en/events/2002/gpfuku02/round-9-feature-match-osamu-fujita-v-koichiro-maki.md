@@ -2,7 +2,6 @@
 id: m4hzaegr
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-9-feature-match-osamu-fujita-v-koichiro-maki
 title: 'Round 9 Feature Match: Osamu Fujita v. Koichiro Maki'
 published: null
 column_slug: null

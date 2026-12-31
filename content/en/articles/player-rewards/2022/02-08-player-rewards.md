@@ -2,7 +2,6 @@
 id: kbh5f5yp
 kind: article
 lang: en
-path: /en/articles/player-rewards/2022/02-08-player-rewards
 title: 'Magic Online Player Rewards: February 8, 2022'
 column_slug: player-rewards
 column: Player Rewards

@@ -2,7 +2,6 @@
 id: ft5jg5h7
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/05-11-introducing-justin-ziran
 title: Introducing Justin Ziran
 published: '2004-05-11'
 column_slug: inside-magic-online

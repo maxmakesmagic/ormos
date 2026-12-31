@@ -2,7 +2,6 @@
 id: k4gcdsp3
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/draft-1-decks
 title: Draft 1 Decks
 published: null
 column_slug: null

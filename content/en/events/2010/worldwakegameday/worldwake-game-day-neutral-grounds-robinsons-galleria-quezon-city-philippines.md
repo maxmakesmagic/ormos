@@ -2,7 +2,6 @@
 id: 9fsdmrmf
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-neutral-grounds-robinsons-galleria-quezon-city-philippines
 title: 'Worldwake Game Day: Neutral Grounds Robinsons Galleria, Quezon City, Philippines'
 published: null
 column_slug: null

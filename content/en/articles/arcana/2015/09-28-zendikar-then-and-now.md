@@ -2,7 +2,6 @@
 id: wvsvtc6y
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-28-zendikar-then-and-now
 title: 'Zendikar: Then and Now'
 published: '2015-09-28'
 column_slug: arcana

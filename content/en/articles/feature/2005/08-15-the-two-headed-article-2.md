@@ -2,7 +2,6 @@
 id: vez9cy1m
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-15-the-two-headed-article-2
 title: The Two-Headed Article
 published: '2005-08-15'
 column_slug: feature

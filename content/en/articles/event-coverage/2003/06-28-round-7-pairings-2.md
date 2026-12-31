@@ -2,7 +2,6 @@
 id: kmwek68v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-7-pairings-2
 title: Round 7 Pairings
 published: '2003-06-28'
 column_slug: event-coverage

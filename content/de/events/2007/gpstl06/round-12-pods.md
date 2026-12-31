@@ -2,7 +2,6 @@
 id: fnjm24f3
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-12-pods
 title: Round 12 Pods
 published: null
 column_slug: null

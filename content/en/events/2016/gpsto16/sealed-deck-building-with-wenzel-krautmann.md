@@ -2,7 +2,6 @@
 id: kkhtdew1
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/sealed-deck-building-with-wenzel-krautmann
 title: Sealed Deck Building with Wenzel Krautmann
 published: '2016-07-30'
 column_slug: null

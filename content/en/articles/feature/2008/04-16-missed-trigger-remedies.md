@@ -2,7 +2,6 @@
 id: 25p3bc0p
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-16-missed-trigger-remedies
 title: Missed Trigger Remedies
 published: '2008-04-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 727ywtw3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2001/03-11-draft-2-carlos-huarapil
 title: 'Draft 2: Carlos Huarapil'
 published: '2001-03-11'
 column_slug: event-coverage

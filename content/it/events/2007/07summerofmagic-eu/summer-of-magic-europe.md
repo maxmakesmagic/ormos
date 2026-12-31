@@ -2,7 +2,6 @@
 id: znds2tew
 kind: event
 lang: it
-path: /it/events/2007/07summerofmagic-eu/summer-of-magic-europe
 title: 'Summer of Magic: Italia'
 published: null
 column_slug: null

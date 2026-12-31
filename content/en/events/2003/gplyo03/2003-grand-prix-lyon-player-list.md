@@ -2,7 +2,6 @@
 id: 2v2n3gcs
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/2003-grand-prix-lyon-player-list
 title: 2003 Grand Prix Lyon Player List
 published: null
 column_slug: null

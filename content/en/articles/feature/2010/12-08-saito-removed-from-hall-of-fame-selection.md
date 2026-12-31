@@ -2,7 +2,6 @@
 id: 61vtx1x6
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-08-saito-removed-from-hall-of-fame-selection
 title: Saito Removed from Hall of Fame Selection
 published: '2010-12-08'
 column_slug: feature

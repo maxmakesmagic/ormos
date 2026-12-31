@@ -2,7 +2,6 @@
 id: djqv0bg4
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

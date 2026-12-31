@@ -2,7 +2,6 @@
 id: s3treqzg
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-5-standings
 title: BLUE ROUND 5 STANDINGS
 published: '2015-05-30'
 column_slug: null

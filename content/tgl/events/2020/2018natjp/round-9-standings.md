@@ -2,7 +2,6 @@
 id: 2xpcf2h7
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-9-standings
 title: Round 9 Standings
 published: '2018-09-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hq1y246a
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2011/04-23-grand-prix-kobe-round-7-pairings
 title: Grand Prix Kobe Round 7 Pairings
 published: '2011-04-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3qchz326
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/05-30-blue-round-9-results
 title: BLUE ROUND 9 RESULTS
 published: '2015-05-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tgjfcgmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-magic-online-and-the-pro-tour
 title: Magic Online and the Pro Tour
 published: '2003-01-18'
 column_slug: event-coverage

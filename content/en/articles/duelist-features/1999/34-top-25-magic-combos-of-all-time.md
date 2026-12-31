@@ -2,7 +2,6 @@
 id: a9e07ef1
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/34-top-25-magic-combos-of-all-time
 title: Top 25 Magic Combos of All Time
 published: '1999'
 column_slug: duelist-features

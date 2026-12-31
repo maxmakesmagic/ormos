@@ -2,7 +2,6 @@
 id: bx5mjtse
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/03-06-imperative-action
 title: Imperative Action
 published: '2015-03-06'
 column_slug: theweekthatwas

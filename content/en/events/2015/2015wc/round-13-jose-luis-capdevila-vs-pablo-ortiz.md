@@ -2,7 +2,6 @@
 id: gjkk18fg
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-13-jose-luis-capdevila-vs-pablo-ortiz
 title: 'Round 13: Jose Luis Capdevila vs Pablo Ortiz'
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dnh57n5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-24-2004-magic-state-province-territory-island-champs-pembroke
 title: '2004 Magic State/Province/ Territory/Island Champs: Pembroke'
 published: '2004-10-24'
 column_slug: event-coverage

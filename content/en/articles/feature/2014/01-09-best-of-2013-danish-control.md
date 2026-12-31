@@ -2,7 +2,6 @@
 id: 82gaceea
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-09-best-of-2013-danish-control
 title: 'Best of 2013: Danish Control'
 published: '2014-01-09'
 column_slug: feature

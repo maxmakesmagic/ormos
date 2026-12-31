@@ -2,7 +2,6 @@
 id: q3g4dp8r
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

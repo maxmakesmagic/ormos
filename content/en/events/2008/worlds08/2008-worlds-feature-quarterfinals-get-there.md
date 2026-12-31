@@ -2,7 +2,6 @@
 id: tdwzhjde
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-quarterfinals-get-there
 title: '2008 Worlds Feature - Quarterfinals: “Get There!”'
 published: null
 column_slug: null

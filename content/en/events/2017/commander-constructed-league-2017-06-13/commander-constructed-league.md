@@ -2,7 +2,6 @@
 id: g5s2ye13
 kind: event
 lang: en
-path: /en/events/2017/commander-constructed-league-2017-06-13/commander-constructed-league
 title: Commander Constructed League
 published: '2017-06-13'
 column_slug: null

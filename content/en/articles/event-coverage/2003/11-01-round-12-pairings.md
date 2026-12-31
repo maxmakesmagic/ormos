@@ -2,7 +2,6 @@
 id: 4aps7v47
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-round-12-pairings
 title: Round 12 Pairings
 published: '2003-11-01'
 column_slug: event-coverage

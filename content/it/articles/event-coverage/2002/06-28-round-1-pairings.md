@@ -2,7 +2,6 @@
 id: ynq16ga5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-1-pairings
 title: Round 1 Pairings
 published: '2002-06-28'
 column_slug: event-coverage

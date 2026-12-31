@@ -2,7 +2,6 @@
 id: tkc9zksa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-united-states-national-championship-invitation-list
 title: 2009 United States National Championship Invitation List
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8dts6frj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/02-05-pro-tour-oath-of-the-gatewatch-atlanta
 title: Pro Tour Oath of the Gatewatch (Atlanta)
 published: '2016-02-05'
 column_slug: event-coverage

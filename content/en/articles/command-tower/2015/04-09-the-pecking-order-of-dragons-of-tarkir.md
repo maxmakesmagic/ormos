@@ -2,7 +2,6 @@
 id: 4jejt3jf
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/04-09-the-pecking-order-of-dragons-of-tarkir
 title: The Pecking Order of Dragons (of Tarkir)
 published: '2015-04-09'
 column_slug: command-tower

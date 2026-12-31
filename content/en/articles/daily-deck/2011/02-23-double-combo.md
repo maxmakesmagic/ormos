@@ -2,7 +2,6 @@
 id: 9a8e6528
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/02-23-double-combo
 title: Double Combo
 published: '2011-02-23'
 column_slug: daily-deck

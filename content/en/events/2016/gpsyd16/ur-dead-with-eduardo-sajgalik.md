@@ -2,7 +2,6 @@
 id: p7xqhhjf
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/ur-dead-with-eduardo-sajgalik
 title: UR (Dead) with Eduardo Sajgalik
 published: '2016-07-31'
 column_slug: null

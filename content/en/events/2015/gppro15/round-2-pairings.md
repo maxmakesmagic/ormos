@@ -2,7 +2,6 @@
 id: 2mw1jx7h
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-06-20'
 column_slug: null

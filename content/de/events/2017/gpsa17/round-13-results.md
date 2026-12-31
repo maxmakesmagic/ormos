@@ -2,7 +2,6 @@
 id: 60ywvws5
 kind: event
 lang: de
-path: /de/events/2017/gpsa17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-04-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ekj5bq0m
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/05-20-pt-sd-and-the-magic-invitational
 title: PT SD and the Magic Invitational
 published: '2004-05-20'
 column_slug: weekinreview

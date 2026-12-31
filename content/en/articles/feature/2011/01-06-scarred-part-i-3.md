@@ -2,7 +2,6 @@
 id: z0atpgdv
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-06-scarred-part-i-3
 title: Scarred, Part I
 published: '2011-01-06'
 column_slug: feature

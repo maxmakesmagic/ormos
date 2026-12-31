@@ -2,7 +2,6 @@
 id: zkm9t317
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/finals-teruya-kakumae-vs-yuusei-gotou
 title: 'FINALS: TERUYA KAKUMAE VS. YUUSEI GOTOU'
 published: '2014-08-24'
 column_slug: null

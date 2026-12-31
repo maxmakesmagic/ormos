@@ -2,7 +2,6 @@
 id: fncnn2kv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/04-11-a-matter-of-structure
 title: A Matter of Structure
 published: '2014-04-11'
 column_slug: latestdevelopments

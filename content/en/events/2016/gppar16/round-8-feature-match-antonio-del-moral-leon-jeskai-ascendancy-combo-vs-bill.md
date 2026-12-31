@@ -2,7 +2,6 @@
 id: ha1zsdd6
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-8-feature-match-antonio-del-moral-leon-jeskai-ascendancy-combo-vs-bill
 title: 'Round 8 Feature Match: Antonio Del Moral León (Jeskai Ascendancy Combo) vs.
   Bill Chronopoulos (Four-Color Rally)'
 published: '2016-03-19'

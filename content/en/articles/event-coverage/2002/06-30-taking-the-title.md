@@ -2,7 +2,6 @@
 id: esjvm80e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-taking-the-title
 title: Taking the Title
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j6mzhvgy
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-5-the-real-feature
 title: 'Pro Tour–Austin Round 5: The Real Feature'
 published: '2009-10-16'
 column_slug: null

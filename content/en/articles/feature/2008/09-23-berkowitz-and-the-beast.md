@@ -2,7 +2,6 @@
 id: 3v4ybsaz
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-23-berkowitz-and-the-beast
 title: Berkowitz and the Beast
 published: '2008-09-23'
 column_slug: feature

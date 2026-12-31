@@ -2,7 +2,6 @@
 id: 62px3va6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-team-draft-2-china-vs-france
 title: 'Team Draft 2: China vs. France'
 published: '2003-08-09'
 column_slug: event-coverage

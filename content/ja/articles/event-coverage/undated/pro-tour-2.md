@@ -2,7 +2,6 @@
 id: gq10gw4c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pro-tour-2
 title: Pro Tour 横浜 三位レポート
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jfmad1s
 kind: article
 lang: en
-path: /en/articles/level-one/2014/03-17-card-advantage-two-for-ones
 title: Card Advantage "Two-for-Ones"
 published: '2014-03-17'
 column_slug: level-one

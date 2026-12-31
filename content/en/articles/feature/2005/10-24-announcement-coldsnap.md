@@ -2,7 +2,6 @@
 id: zgs5hn6a
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-24-announcement-coldsnap
 title: 'Announcement: Coldsnap'
 published: '2005-10-24'
 column_slug: feature

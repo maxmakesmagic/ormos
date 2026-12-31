@@ -2,7 +2,6 @@
 id: v3yhyaye
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-13-januarys-fnm-card
 title: 'January''s FNM Card:'
 published: '2011-01-13'
 column_slug: arcana

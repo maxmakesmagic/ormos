@@ -2,7 +2,6 @@
 id: y1vdv5ez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-looking-at-panzer-hunters
 title: Looking at Panzer Hunters
 published: '2000-01-01'
 column_slug: event-coverage

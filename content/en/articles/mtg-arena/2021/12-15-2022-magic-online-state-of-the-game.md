@@ -2,7 +2,6 @@
 id: nzjjxy57
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/12-15-2022-magic-online-state-of-the-game
 title: 2022 Magic Online State of the Game
 published: '2021-12-15'
 column_slug: mtg-arena

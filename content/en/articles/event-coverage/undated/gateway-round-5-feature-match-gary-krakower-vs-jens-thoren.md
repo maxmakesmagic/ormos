@@ -2,7 +2,6 @@
 id: f0sxykbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-feature-match-gary-krakower-vs-jens-thoren
 title: 'Gateway Round 5 Feature Match: Gary Krakower vs. Jens Thoren'
 published: null
 column_slug: event-coverage

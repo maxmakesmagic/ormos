@@ -2,7 +2,6 @@
 id: pbd3j0yg
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

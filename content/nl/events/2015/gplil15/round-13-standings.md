@@ -2,7 +2,6 @@
 id: 7gtqx8pq
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-07-05'
 column_slug: null

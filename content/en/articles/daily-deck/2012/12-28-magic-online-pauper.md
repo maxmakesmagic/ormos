@@ -2,7 +2,6 @@
 id: zv9h643y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-28-magic-online-pauper
 title: Magic Online Pauper
 published: '2012-12-28'
 column_slug: daily-deck

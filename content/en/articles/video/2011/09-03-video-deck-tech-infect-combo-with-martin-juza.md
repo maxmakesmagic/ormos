@@ -2,7 +2,6 @@
 id: 4xega4te
 kind: article
 lang: en
-path: /en/articles/video/2011/09-03-video-deck-tech-infect-combo-with-martin-juza
 title: 'Video Deck Tech: Infect Combo with Martin Juza'
 published: '2011-09-03'
 column_slug: video

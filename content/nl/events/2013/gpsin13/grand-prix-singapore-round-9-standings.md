@@ -2,7 +2,6 @@
 id: rzksh59h
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-9-standings
 title: Grand Prix Singapore Round 9 Standings
 published: '2013-01-12'
 column_slug: null

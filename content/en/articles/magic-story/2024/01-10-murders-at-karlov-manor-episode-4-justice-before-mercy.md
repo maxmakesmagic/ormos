@@ -2,7 +2,6 @@
 id: jy32ww28
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-10-murders-at-karlov-manor-episode-4-justice-before-mercy
 title: 'Murders at Karlov Manor | Episode 4: Justice before Mercy'
 published: '2024-01-10'
 column_slug: magic-story

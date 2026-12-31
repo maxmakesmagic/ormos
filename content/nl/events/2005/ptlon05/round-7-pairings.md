@@ -2,7 +2,6 @@
 id: 6w64e281
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

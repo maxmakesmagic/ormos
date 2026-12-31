@@ -2,7 +2,6 @@
 id: 4tk2pkfy
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-19-a-planeswalkers-guide-to-new-phyrexia-the-progress-engine
 title: 'A Planeswalker''s Guide to New Phyrexia: The Progress Engine'
 published: '2011-04-19'
 column_slug: feature

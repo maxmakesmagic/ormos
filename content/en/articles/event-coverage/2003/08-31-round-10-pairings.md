@@ -2,7 +2,6 @@
 id: k7q4bywf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-10-pairings
 title: Round 10 Pairings
 published: '2003-08-31'
 column_slug: event-coverage

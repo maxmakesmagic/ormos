@@ -2,7 +2,6 @@
 id: 5jg2wxgv
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-round-9-pairings
 title: VINTAGE ROUND 9 PAIRINGS
 published: '2014-10-27'
 column_slug: null

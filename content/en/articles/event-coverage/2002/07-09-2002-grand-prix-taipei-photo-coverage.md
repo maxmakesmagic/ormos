@@ -2,7 +2,6 @@
 id: jesabkpj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-09-2002-grand-prix-taipei-photo-coverage
 title: 2002 Grand Prix Taipei Photo Coverage
 published: '2002-07-09'
 column_slug: event-coverage

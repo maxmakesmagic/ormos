@@ -2,7 +2,6 @@
 id: j1cbcddh
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/2002-grand-prix-cleveland-final-standings
 title: 2002 Grand Prix Cleveland Final Standings
 published: null
 column_slug: null

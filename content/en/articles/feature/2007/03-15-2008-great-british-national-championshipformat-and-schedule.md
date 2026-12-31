@@ -2,7 +2,6 @@
 id: 0g60s9af
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-15-2008-great-british-national-championshipformat-and-schedule
 title: 2008 Great British National ChampionshipFormat and Schedule
 published: '2007-03-15'
 column_slug: feature

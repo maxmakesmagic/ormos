@@ -2,7 +2,6 @@
 id: 1q4wxefg
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/01-18-the-prison-of-silver
 title: The Prison of Silver
 published: '2012-01-18'
 column_slug: savortheflavor

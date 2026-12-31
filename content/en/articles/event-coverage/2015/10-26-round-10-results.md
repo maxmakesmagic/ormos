@@ -2,7 +2,6 @@
 id: 47tbf7ar
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/10-26-round-10-results
 title: Round 10 Results
 published: '2015-10-26'
 column_slug: event-coverage

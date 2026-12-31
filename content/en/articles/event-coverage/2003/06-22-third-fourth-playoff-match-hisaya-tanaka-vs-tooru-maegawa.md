@@ -2,7 +2,6 @@
 id: rrs1zmye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-third-fourth-playoff-match-hisaya-tanaka-vs-tooru-maegawa
 title: 'Third/Fourth Playoff Match: Hisaya Tanaka vs. Tooru Maegawa'
 published: '2003-06-22'
 column_slug: event-coverage

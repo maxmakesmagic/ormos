@@ -2,7 +2,6 @@
 id: 9qnjb93c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-09-braving-standard
 title: Braving Standard
 published: '2014-06-09'
 column_slug: daily-deck

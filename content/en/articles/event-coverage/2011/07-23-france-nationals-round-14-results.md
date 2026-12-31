@@ -2,7 +2,6 @@
 id: 3fmakagc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-france-nationals-round-14-results
 title: 'France Nationals: Round 14 Results'
 published: '2011-07-23'
 column_slug: event-coverage

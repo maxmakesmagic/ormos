@@ -2,7 +2,6 @@
 id: 51v3j4gs
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-23-wallpaper-of-the-week-torchling
 title: 'Wallpaper of the Week: Torchling'
 published: '2007-02-23'
 column_slug: arcana

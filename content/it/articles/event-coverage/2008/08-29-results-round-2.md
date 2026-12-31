@@ -2,7 +2,6 @@
 id: vj4sv96j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-29-results-round-2
 title: Results Round 2
 published: '2008-08-29'
 column_slug: event-coverage

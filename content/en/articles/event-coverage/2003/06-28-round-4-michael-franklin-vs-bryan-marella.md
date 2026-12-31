@@ -2,7 +2,6 @@
 id: 8y6er9cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-4-michael-franklin-vs-bryan-marella
 title: 'Round 4: Michael Franklin vs. Bryan Marella'
 published: '2003-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xqew1fpv
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-3-kazuya-hirabayashi-vs-tomoya-taniguchi
 title: 'Round 3: Kazuya Hirabayashi vs. Tomoya Taniguchi'
 published: null
 column_slug: null

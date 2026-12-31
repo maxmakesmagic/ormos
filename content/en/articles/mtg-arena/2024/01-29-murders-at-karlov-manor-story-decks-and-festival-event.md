@@ -2,7 +2,6 @@
 id: cp9m1e4r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-29-murders-at-karlov-manor-story-decks-and-festival-event
 title: Murders at Karlov Manor Story Decks and Festival Event
 published: '2024-01-29'
 column_slug: mtg-arena

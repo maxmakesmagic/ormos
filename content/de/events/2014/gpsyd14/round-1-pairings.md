@@ -2,7 +2,6 @@
 id: tkg76htm
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-08-24'
 column_slug: null

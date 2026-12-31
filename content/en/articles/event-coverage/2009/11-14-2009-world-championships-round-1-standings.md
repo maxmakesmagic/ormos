@@ -2,7 +2,6 @@
 id: 0qnbacx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-2009-world-championships-round-1-standings
 title: '2009 World Championships: Round 1 Standings'
 published: '2009-11-14'
 column_slug: event-coverage

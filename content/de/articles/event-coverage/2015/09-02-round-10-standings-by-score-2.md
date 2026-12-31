@@ -2,7 +2,6 @@
 id: r90r01ej
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-10-standings-by-score-2
 title: Round 10 Standings (by Score)
 published: '2015-09-02'
 column_slug: event-coverage

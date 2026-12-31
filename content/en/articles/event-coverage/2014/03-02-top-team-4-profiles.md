@@ -2,7 +2,6 @@
 id: 41ee898y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-top-team-4-profiles
 title: Top Team 4 Profiles
 published: '2014-03-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zay8e3d6
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-12-drafting-101-understanding-signals
 title: 'Drafting 101: Understanding Signals'
 published: '2016-04-12'
 column_slug: feature

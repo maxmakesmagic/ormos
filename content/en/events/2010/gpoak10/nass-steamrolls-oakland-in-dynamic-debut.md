@@ -2,7 +2,6 @@
 id: 24rqzyz5
 kind: event
 lang: en
-path: /en/events/2010/gpoak10/nass-steamrolls-oakland-in-dynamic-debut
 title: Nass Steamrolls Oakland in Dynamic Debut
 published: '2010-02-13'
 column_slug: null

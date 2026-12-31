@@ -2,7 +2,6 @@
 id: ztyxr9c1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-semifinal-vs-long-mike
 title: 'Semifinal: 荒堀 和明 vs Long , Mike'
 published: '2000-01-01'
 column_slug: event-coverage

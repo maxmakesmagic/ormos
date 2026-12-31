@@ -2,7 +2,6 @@
 id: rmjwcs8w
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-4-results
 title: Round 4 Results
 published: '2004-03-19'
 column_slug: event-coverage

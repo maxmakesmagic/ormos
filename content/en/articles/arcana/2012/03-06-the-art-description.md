@@ -2,7 +2,6 @@
 id: jj29y1pf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-06-the-art-description
 title: The Art Description
 published: '2012-03-06'
 column_slug: arcana

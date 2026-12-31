@@ -2,7 +2,6 @@
 id: htajb5k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-22-quarterfinals-fire-and-niceties
 title: 'Quarterfinals: Fire and Niceties'
 published: '2006-10-22'
 column_slug: event-coverage

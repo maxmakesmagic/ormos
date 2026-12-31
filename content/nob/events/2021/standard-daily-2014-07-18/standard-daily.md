@@ -2,7 +2,6 @@
 id: 5x1geeem
 kind: event
 lang: nob
-path: /nob/events/2021/standard-daily-2014-07-18/standard-daily
 title: Standard Daily
 published: '2014-07-18'
 column_slug: null

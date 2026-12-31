@@ -2,7 +2,6 @@
 id: c4q0tx36
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-10-25'
 column_slug: null

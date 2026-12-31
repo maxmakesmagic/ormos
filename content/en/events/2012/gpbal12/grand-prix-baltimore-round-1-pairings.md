@@ -2,7 +2,6 @@
 id: awvbzvkx
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-1-pairings
 title: Grand Prix Baltimore Round 1 Pairings
 published: '2012-02-25'
 column_slug: null

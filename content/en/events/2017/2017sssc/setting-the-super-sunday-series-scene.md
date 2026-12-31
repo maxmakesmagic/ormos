@@ -2,7 +2,6 @@
 id: 9q36wzq7
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/setting-the-super-sunday-series-scene
 title: Setting the Super Sunday Series Scene
 published: '2017-01-07'
 column_slug: null

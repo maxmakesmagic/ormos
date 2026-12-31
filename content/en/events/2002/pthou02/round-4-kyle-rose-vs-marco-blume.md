@@ -2,7 +2,6 @@
 id: k9tmaxry
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-4-kyle-rose-vs-marco-blume
 title: 'Round 4: Kyle Rose vs. Marco Blume'
 published: null
 column_slug: null

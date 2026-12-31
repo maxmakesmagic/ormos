@@ -2,7 +2,6 @@
 id: p5d5ws0e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-2-usa-vs-spain
 title: 'Teams Round 2: USA vs. Spain'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bd2rrbzh
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-13-standings
 title: Grand Prix Sydney Round 13 Standings
 published: '2013-01-20'
 column_slug: null

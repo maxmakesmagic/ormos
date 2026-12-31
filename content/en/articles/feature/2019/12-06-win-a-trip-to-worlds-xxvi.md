@@ -2,7 +2,6 @@
 id: 6cxdwfth
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-06-win-a-trip-to-worlds-xxvi
 title: Win a Trip to Worlds XXVI
 published: '2019-12-06'
 column_slug: feature

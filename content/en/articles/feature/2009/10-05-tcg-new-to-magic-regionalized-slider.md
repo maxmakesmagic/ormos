@@ -2,7 +2,6 @@
 id: t940f16k
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-05-tcg-new-to-magic-regionalized-slider
 title: TCG New to Magic Regionalized Slider
 published: '2009-10-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: spwx8n75
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-spwx8n75
 title: Top 8 Decklists
 published: 2018-02-03
 event_code: null

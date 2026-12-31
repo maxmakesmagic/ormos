@@ -2,7 +2,6 @@
 id: kexvgwje
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-06-dominaria-remastered-release-notes
 title: Dominaria Remastered Release Notes
 published: '2023-01-06'
 column_slug: feature

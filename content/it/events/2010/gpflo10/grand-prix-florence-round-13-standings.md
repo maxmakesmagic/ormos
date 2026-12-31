@@ -2,7 +2,6 @@
 id: 2dyrjxh1
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-13-standings
 title: Grand Prix-Florence Round 13 Standings
 published: '2010-11-28'
 column_slug: null

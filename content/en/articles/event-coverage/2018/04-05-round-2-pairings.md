@@ -2,7 +2,6 @@
 id: 965gjkx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-2-pairings
 title: Round 2 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

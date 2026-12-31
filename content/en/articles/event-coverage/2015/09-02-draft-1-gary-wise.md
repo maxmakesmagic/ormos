@@ -2,7 +2,6 @@
 id: hjezrbh2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-1-gary-wise
 title: 'Draft 1: Gary Wise'
 published: '2015-09-02'
 column_slug: event-coverage

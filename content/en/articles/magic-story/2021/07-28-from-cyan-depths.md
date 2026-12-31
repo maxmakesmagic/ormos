@@ -2,7 +2,6 @@
 id: 293hq47c
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/07-28-from-cyan-depths
 title: From Cyan Depths
 published: '2021-07-28'
 column_slug: magic-story

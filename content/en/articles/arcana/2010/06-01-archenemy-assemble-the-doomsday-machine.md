@@ -2,7 +2,6 @@
 id: fhsk6nma
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-01-archenemy-assemble-the-doomsday-machine
 title: 'Archenemy : Assemble the Doomsday Machine'
 published: '2010-06-01'
 column_slug: arcana

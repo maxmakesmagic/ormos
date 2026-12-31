@@ -2,7 +2,6 @@
 id: bqmpadp3
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/01-28-guildpact-is-upon-us
 title: Guildpact is Upon Us
 published: '2006-01-28'
 column_slug: saturdayschool

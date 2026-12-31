@@ -2,7 +2,6 @@
 id: qc83mjpk
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-12-13'
 column_slug: null

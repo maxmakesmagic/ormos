@@ -2,7 +2,6 @@
 id: 5t232b2z
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-03-announcing-deck-builders-toolkit
 title: 'Announcing: Deck Builder''s Toolkit'
 published: '2009-11-03'
 column_slug: arcana

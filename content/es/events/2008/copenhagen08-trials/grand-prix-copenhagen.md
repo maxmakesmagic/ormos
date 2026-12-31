@@ -2,7 +2,6 @@
 id: 040efyev
 kind: event
 lang: es
-path: /es/events/2008/copenhagen08-trials/grand-prix-copenhagen
 title: Grand Prix – Copenhagen
 published: null
 column_slug: null

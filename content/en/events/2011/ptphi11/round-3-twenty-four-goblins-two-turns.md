@@ -2,7 +2,6 @@
 id: 7m565zg6
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-3-twenty-four-goblins-two-turns
 title: 'Round 3: Twenty-Four Goblins, Two Turns'
 published: '2011-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: paw8z9te
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

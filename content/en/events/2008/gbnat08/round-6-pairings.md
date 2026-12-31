@@ -2,7 +2,6 @@
 id: 7yh77h5v
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

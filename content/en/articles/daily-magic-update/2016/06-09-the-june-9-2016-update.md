@@ -2,7 +2,6 @@
 id: vawmeh8j
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/06-09-the-june-9-2016-update
 title: The June 9, 2016 update
 published: '2016-06-09'
 column_slug: daily-magic-update

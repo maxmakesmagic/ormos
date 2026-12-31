@@ -2,7 +2,6 @@
 id: 4tv6n5qj
 kind: event
 lang: en
-path: /en/events/2002/worlds02/all-odyssey-block-decks-g-m
 title: All Odyssey Block Decks (G-M)
 published: null
 column_slug: null

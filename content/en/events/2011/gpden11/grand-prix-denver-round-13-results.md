@@ -2,7 +2,6 @@
 id: 5y1969kv
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-13-results
 title: Grand Prix Denver Round 13 Results
 published: '2011-02-20'
 column_slug: null

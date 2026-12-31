@@ -2,7 +2,6 @@
 id: zpnmtp6b
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/05-15-the-old-college-scry
 title: The Old College Scry
 published: '2007-05-15'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 9bqbp3en
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/03-29-round-11-pairings
 title: Round 11 Pairings
 published: '2003-03-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2d3qr517
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-3-pairings
 title: Grand Prix San Jose Round 3 Pairings
 published: '2012-10-13'
 column_slug: null

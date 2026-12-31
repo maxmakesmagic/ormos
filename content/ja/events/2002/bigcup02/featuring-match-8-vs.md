@@ -2,7 +2,6 @@
 id: w13cpc55
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/featuring-match-8-vs
 title: 'Featuring Match ラウンド 8: 藤田剛史 vs 大塚高太郎'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zy08jd5b
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/11-30-round-12-pairings
 title: Round 12 Pairings
 published: '2006-11-30'
 column_slug: event-coverage

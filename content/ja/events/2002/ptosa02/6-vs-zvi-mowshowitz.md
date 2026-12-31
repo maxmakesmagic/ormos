@@ -2,7 +2,6 @@
 id: 0xmnypfk
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/6-vs-zvi-mowshowitz
 title: 'ラウンド 6: 石田格 vs. Zvi Mowshowitz'
 published: null
 column_slug: null

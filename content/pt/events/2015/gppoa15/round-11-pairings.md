@@ -2,7 +2,6 @@
 id: zd1vq4nv
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-11-01'
 column_slug: null

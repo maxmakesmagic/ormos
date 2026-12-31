@@ -2,7 +2,6 @@
 id: 7yte6adv
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/02-25-zendikicking-without-limits
 title: Zendikicking without Limits
 published: '2010-02-25'
 column_slug: from-the-lab

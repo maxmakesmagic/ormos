@@ -2,7 +2,6 @@
 id: s9c9qh8t
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-10-11'
 column_slug: null

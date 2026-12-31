@@ -2,7 +2,6 @@
 id: c363nvsv
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-07-22'
 column_slug: null

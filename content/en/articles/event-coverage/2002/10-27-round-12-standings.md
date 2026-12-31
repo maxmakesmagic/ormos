@@ -2,7 +2,6 @@
 id: qb7jvc4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-12-standings
 title: Round 12 Standings
 published: '2002-10-27'
 column_slug: event-coverage

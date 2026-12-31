@@ -2,7 +2,6 @@
 id: 36ees7z9
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/09-26-decks-of-the-week-for-september-26-2014
 title: Decks of the Week for September 26, 2014
 published: '2014-09-26'
 column_slug: decks-of-the-week

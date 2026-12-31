@@ -2,7 +2,6 @@
 id: cp68ncpt
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-colombia
 title: 2011 Campeonato Nacional Colombia
 published: null
 column_slug: event-coverage

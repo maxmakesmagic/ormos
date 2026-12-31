@@ -2,7 +2,6 @@
 id: jr61py93
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-11-18'
 column_slug: null

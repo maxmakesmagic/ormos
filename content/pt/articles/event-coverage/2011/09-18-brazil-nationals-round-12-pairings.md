@@ -2,7 +2,6 @@
 id: 9hfnx6ns
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2011/09-18-brazil-nationals-round-12-pairings
 title: Brazil Nationals Round 12 Pairings
 published: '2011-09-18'
 column_slug: event-coverage

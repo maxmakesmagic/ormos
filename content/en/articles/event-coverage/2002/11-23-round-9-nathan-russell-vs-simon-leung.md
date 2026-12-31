@@ -2,7 +2,6 @@
 id: jz5dqndz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-9-nathan-russell-vs-simon-leung
 title: 'Round 9: Nathan Russell vs. Simon Leung'
 published: '2002-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9f4q24t8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-feature-firsts
 title: 'Feature: Firsts'
 published: '2012-08-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t9smnnkp
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-07-magic-online-championship-series
 title: Magic Online Championship Series
 published: '2009-05-07'
 column_slug: feature

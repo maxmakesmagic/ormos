@@ -2,7 +2,6 @@
 id: ej4np1e3
 kind: event
 lang: ja
-path: /ja/events/2004/nagoya05/pro-tour-nagoya-artist-itokku
 title: Grand Prix Yokohama Artist - Ittoku
 published: null
 column_slug: null

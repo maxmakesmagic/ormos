@@ -2,7 +2,6 @@
 id: 3mm227hm
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-worlds-opening-ceremonies
 title: 'Video Feature: Worlds Opening Ceremonies'
 published: '2010-12-10'
 column_slug: null

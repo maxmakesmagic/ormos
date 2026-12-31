@@ -2,7 +2,6 @@
 id: f9q239nv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-25-the-origins-of-pain
 title: The Origins of Pain
 published: '2015-06-25'
 column_slug: arcana

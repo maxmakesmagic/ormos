@@ -2,7 +2,6 @@
 id: 431vkyq3
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-10-results
 title: Round 10 Results
 published: '2019-01-09'
 column_slug: null

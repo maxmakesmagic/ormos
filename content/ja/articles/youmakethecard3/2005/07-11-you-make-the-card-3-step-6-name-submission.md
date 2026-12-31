@@ -2,7 +2,6 @@
 id: wvcswhb7
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/07-11-you-make-the-card-3-step-6-name-submission
 title: 第３回「カードを作るのは君だ！」 ステップ６――カード名
 published: '2005-07-11'
 column_slug: youmakethecard3

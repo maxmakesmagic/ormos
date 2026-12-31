@@ -2,7 +2,6 @@
 id: cdhn4znm
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-05-heartless-black-red
 title: Heartless Black-Red
 published: '2011-12-05'
 column_slug: feature

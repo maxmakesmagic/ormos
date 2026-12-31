@@ -2,7 +2,6 @@
 id: kgxk039x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/04-09-a-historic-story
 title: A Historic Story
 published: '2018-04-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: hjhfqghz
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-08-24'
 column_slug: null

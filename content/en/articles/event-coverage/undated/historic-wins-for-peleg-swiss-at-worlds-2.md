@@ -2,7 +2,6 @@
 id: a6v2nz2h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/historic-wins-for-peleg-swiss-at-worlds-2
 title: Historic Wins for Peleg, Swiss at Worlds
 published: null
 column_slug: event-coverage

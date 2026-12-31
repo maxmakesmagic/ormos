@@ -2,7 +2,6 @@
 id: xtac30eq
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

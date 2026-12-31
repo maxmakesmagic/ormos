@@ -2,7 +2,6 @@
 id: yqcs3hsc
 kind: event
 lang: ind
-path: /ind/events/2002/gpkl02/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

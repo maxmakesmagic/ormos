@@ -2,7 +2,6 @@
 id: ejbpe0m0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-23-round-3-reiji-andou-vs-masashiro-kuroda
 title: 'Round 3: Reiji Andou vs. Masashiro Kuroda'
 published: '2002-08-23'
 column_slug: event-coverage

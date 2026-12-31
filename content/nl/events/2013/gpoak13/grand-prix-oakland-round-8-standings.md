@@ -2,7 +2,6 @@
 id: ga2sz9qm
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-8-standings
 title: Grand Prix Oakland Round 8 Standings
 published: '2013-08-24'
 column_slug: null

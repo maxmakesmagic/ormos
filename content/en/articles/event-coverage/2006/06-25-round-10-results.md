@@ -2,7 +2,6 @@
 id: z7c5sghc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-10-results
 title: Round 10 Results
 published: '2006-06-25'
 column_slug: event-coverage

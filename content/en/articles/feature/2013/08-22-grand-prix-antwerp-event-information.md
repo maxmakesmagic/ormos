@@ -2,7 +2,6 @@
 id: j6hq0bsv
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-22-grand-prix-antwerp-event-information
 title: Grand Prix Antwerp Event Information
 published: '2013-08-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6d60ts1c
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-4-report-anton-jonsson
 title: 'Draft 4 Report: Anton Jonsson'
 published: null
 column_slug: null

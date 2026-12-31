@@ -2,7 +2,6 @@
 id: sd79b9x2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-17-round-11-standings
 title: Round 11 Standings
 published: '2004-01-17'
 column_slug: event-coverage

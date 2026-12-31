@@ -2,7 +2,6 @@
 id: vzdfs103
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/01-17-cheap-and-deadly
 title: Cheap and Deadly
 published: '2012-01-17'
 column_slug: limitedinformation

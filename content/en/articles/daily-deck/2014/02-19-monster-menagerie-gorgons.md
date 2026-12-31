@@ -2,7 +2,6 @@
 id: 7bbrvs84
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-19-monster-menagerie-gorgons
 title: 'Monster Menagerie: Gorgons'
 published: '2014-02-19'
 column_slug: daily-deck

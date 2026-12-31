@@ -2,7 +2,6 @@
 id: r7848bc8
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-02-grand-prix-utrecht-photo-essay
 title: Grand Prix Utrecht Photo Essay
 published: '2015-06-02'
 column_slug: arcana

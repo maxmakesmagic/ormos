@@ -2,7 +2,6 @@
 id: sz2dzkqp
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2015/06-01-a-long-story
 title: A Long Story
 published: '2015-06-01'
 column_slug: from-the-lab

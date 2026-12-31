@@ -2,7 +2,6 @@
 id: pb56c13v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-quarterfinals-the-battle-for-black-green
 title: 'Quarterfinals: The Battle for Black-Green'
 published: '2008-02-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9qstp97n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-13-team-standings
 title: Round 13 Team Standings
 published: '2005-12-01'
 column_slug: event-coverage

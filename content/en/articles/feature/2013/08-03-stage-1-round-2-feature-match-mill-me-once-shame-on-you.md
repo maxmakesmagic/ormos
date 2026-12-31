@@ -2,7 +2,6 @@
 id: 4877rdtj
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-stage-1-round-2-feature-match-mill-me-once-shame-on-you
 title: 'Stage 1 Round 2 Feature Match: Mill Me Once, Shame on You...'
 published: '2013-08-03'
 column_slug: feature

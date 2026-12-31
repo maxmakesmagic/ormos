@@ -2,7 +2,6 @@
 id: y35j8pnh
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-05-20'
 column_slug: null

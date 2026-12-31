@@ -2,7 +2,6 @@
 id: aywrq2hr
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos
 title: Snack Time with Vorthos
 published: '2005-08-31'
 column_slug: savortheflavor

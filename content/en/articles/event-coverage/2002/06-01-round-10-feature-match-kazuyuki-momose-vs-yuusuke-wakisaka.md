@@ -2,7 +2,6 @@
 id: esmvq6h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-10-feature-match-kazuyuki-momose-vs-yuusuke-wakisaka
 title: 'Round 10 Feature Match: Kazuyuki Momose vs. Yuusuke Wakisaka'
 published: '2002-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4erx79k3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-mini-movies-from-2000-asia-pacific-championship
 title: Mini-Movies from 2000 Asia Pacific Championship
 published: '2000-01-01'
 column_slug: event-coverage

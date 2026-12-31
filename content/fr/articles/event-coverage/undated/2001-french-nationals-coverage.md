@@ -2,7 +2,6 @@
 id: 3h0t98qh
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/2001-french-nationals-coverage
 title: 2001 French Nationals Coverage
 published: null
 column_slug: event-coverage

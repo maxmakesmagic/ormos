@@ -2,7 +2,6 @@
 id: tkr4c3a7
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-15-a-team-player
 title: 'Round 15: A Team Player'
 published: null
 column_slug: null

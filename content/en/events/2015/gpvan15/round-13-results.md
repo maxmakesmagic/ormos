@@ -2,7 +2,6 @@
 id: 57hckvm7
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-02-23'
 column_slug: null

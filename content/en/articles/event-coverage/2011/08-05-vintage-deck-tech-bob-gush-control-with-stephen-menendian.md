@@ -2,7 +2,6 @@
 id: ctrbymrp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-vintage-deck-tech-bob-gush-control-with-stephen-menendian
 title: Vintage Deck Tech – Bob/Gush Control with Stephen Menendian
 published: '2011-08-05'
 column_slug: event-coverage

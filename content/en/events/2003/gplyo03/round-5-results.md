@@ -2,7 +2,6 @@
 id: 5h2k5qy1
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

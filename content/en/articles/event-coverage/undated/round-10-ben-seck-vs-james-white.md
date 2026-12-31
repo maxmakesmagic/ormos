@@ -2,7 +2,6 @@
 id: 5215jz61
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-ben-seck-vs-james-white
 title: 'Round 10: Ben Seck vs. James White'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dh1f0tgc
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-06-06'
 column_slug: null

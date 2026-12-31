@@ -2,7 +2,6 @@
 id: xp89rs0a
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/semifinals-eric-taylor-vs-michael-turian
 title: Semifinals - Eric Taylor vs. Michael Turian
 published: null
 column_slug: null

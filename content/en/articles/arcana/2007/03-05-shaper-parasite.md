@@ -2,7 +2,6 @@
 id: 2wb0y0v7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-05-shaper-parasite
 title: Shaper Parasite
 published: '2007-03-05'
 column_slug: arcana

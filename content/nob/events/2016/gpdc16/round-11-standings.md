@@ -2,7 +2,6 @@
 id: 2fnk9zjj
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-03-13'
 column_slug: null

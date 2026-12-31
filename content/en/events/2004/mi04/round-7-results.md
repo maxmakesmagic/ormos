@@ -2,7 +2,6 @@
 id: pds7crr6
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w7heha04
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-07-morningtide-s-re-cycle
 title: Morningtide 's Re-Cycle
 published: '2008-02-07'
 column_slug: arcana

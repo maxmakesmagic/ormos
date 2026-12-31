@@ -2,7 +2,6 @@
 id: csze3xet
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-3-19-josh-mcclain-vs-15-jacob-wilson
 title: 'ROUND 3: (19) JOSH MCCLAIN VS. (15) JACOB WILSON'
 published: '2014-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rgxpc338
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-10-07'
 column_slug: null

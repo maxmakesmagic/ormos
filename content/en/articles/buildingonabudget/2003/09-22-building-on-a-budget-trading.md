@@ -2,7 +2,6 @@
 id: hh9cnpf2
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/09-22-building-on-a-budget-trading
 title: Building On A Budget - Trading
 published: '2003-09-22'
 column_slug: buildingonabudget

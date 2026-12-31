@@ -2,7 +2,6 @@
 id: n6ysg0bh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-acrobatic-team
 title: 'Semifinals: Dirk Baberowski (Phoenix Foundation) vs. Andrew Cuneo (Car Acrobatic
   Team)'
 published: null

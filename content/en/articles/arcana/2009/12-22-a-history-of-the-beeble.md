@@ -2,7 +2,6 @@
 id: 5p4rgy29
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-22-a-history-of-the-beeble
 title: A History of the Beeble
 published: '2009-12-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jpaks2c3
 kind: article
 lang: en
-path: /en/articles/askwizards/2002/07-01-ask-wizards-july-2002
 title: Ask Wizards - July, 2002
 published: '2002-07-01'
 column_slug: askwizards

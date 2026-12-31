@@ -2,7 +2,6 @@
 id: 3dqbs004
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-feature-match-round-2-2
 title: 'Feature Match - Round 2:'
 published: '2003-10-31'
 column_slug: event-coverage

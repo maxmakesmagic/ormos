@@ -2,7 +2,6 @@
 id: 4rdhr9qy
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/12-01-explanation-of-online-bannings
 title: Explanation of Online Bannings
 published: '2007-12-01'
 column_slug: magiconline

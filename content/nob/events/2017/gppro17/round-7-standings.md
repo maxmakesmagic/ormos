@@ -2,7 +2,6 @@
 id: 3hbjw98r
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-09-30'
 column_slug: null

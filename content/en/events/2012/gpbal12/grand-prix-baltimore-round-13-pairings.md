@@ -2,7 +2,6 @@
 id: g7z8qj58
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-13-pairings
 title: Grand Prix Baltimore Round 13 Pairings
 published: '2012-02-26'
 column_slug: null

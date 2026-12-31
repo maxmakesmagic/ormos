@@ -2,7 +2,6 @@
 id: 8v95jsd5
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-08-the-art-of-nissa
 title: The Art of Nissa
 published: '2015-07-08'
 column_slug: arcana

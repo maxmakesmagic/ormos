@@ -2,7 +2,6 @@
 id: 9e9r21ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-team-round-2-dredge-of-your-seat
 title: 'Worlds 2009 Team Round 2: Dredge of your Seat'
 published: '2009-11-19'
 column_slug: event-coverage

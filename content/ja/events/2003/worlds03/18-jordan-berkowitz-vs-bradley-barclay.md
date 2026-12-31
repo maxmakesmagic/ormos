@@ -2,7 +2,6 @@
 id: fyt12wnk
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/18-jordan-berkowitz-vs-bradley-barclay
 title: 'ラウンド 18: Jordan Berkowitz vs. Bradley Barclay'
 published: null
 column_slug: null

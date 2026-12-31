@@ -2,7 +2,6 @@
 id: 7mtatdny
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/pods-round-seven
 title: 'Pods: Round Seven'
 published: null
 column_slug: null

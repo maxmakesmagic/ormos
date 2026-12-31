@@ -2,7 +2,6 @@
 id: 5nw70bdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-green-bracket-round-1-pairings
 title: 2011 Grand Prix San Diego Green Bracket Round 1 Pairings
 published: '2011-11-12'
 column_slug: event-coverage

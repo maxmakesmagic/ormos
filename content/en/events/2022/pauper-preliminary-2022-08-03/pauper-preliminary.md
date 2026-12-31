@@ -2,7 +2,6 @@
 id: 07crnag7
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2022-08-03/pauper-preliminary
 title: Pauper Preliminary
 published: '2022-08-03'
 column_slug: null

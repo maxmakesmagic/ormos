@@ -2,7 +2,6 @@
 id: 8c6jsd0j
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-5-results-green
 title: Round 5 Results (Green)
 published: '2007-12-15'
 column_slug: event-coverage

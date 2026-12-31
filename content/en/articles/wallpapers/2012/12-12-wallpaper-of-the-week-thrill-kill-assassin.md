@@ -2,7 +2,6 @@
 id: 45ycdqmg
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/12-12-wallpaper-of-the-week-thrill-kill-assassin
 title: 'Wallpaper of the Week: Thrill-Kill Assassin'
 published: '2012-12-12'
 column_slug: wallpapers

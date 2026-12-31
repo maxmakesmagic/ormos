@@ -2,7 +2,6 @@
 id: a9t408dc
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-12-renegade-from-the-mountains
 title: Renegade from the Mountains
 published: '2005-07-12'
 column_slug: arcana

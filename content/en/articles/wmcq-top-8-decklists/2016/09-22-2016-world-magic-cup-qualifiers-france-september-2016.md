@@ -2,7 +2,6 @@
 id: 8zttkzyq
 kind: article
 lang: en
-path: /en/articles/wmcq-top-8-decklists/2016/09-22-2016-world-magic-cup-qualifiers-france-september-2016
 title: 2016 WORLD MAGIC CUP QUALIFIERS – FRANCE, SEPTEMBER 2016
 published: '2016-09-22'
 column_slug: wmcq-top-8-decklists

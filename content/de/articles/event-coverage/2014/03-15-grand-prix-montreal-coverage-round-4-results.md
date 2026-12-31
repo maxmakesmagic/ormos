@@ -2,7 +2,6 @@
 id: 9km79m14
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-4-results
 title: Grand Prix Montreal Coverage Round 4 Results
 published: '2014-03-15'
 column_slug: event-coverage

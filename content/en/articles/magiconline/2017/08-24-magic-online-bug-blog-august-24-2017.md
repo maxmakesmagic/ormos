@@ -2,7 +2,6 @@
 id: whx4wzar
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-24-magic-online-bug-blog-august-24-2017
 title: Magic Online Bug Blog August 24, 2017
 published: '2017-08-24'
 column_slug: magiconline

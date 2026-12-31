@@ -2,7 +2,6 @@
 id: fxd15e20
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/top-8-profile-5
 title: Top 8 Profile：村上裕樹
 published: '2002-06-02'
 column_slug: null

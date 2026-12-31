@@ -2,7 +2,6 @@
 id: 0kerfq2y
 kind: deck
 lang: en
-path: /en/decks/mol392198-0kerfq2y
 title: Magic Online Premier Event Top 8 Decklists (mol392198)
 published: null
 event_code: null

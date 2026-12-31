@@ -2,7 +2,6 @@
 id: acf6260e
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

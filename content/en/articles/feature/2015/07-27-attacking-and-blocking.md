@@ -2,7 +2,6 @@
 id: k4yj90rv
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-27-attacking-and-blocking
 title: Attacking and Blocking
 published: '2015-07-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n1bktv5x
 kind: event
 lang: en
-path: /en/events/2016/gppra17/fact-sheet-grand-prix-prague-2017
 title: FACT SHEET GRAND PRIX PRAGUE 2017
 published: null
 column_slug: null

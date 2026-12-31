@@ -2,7 +2,6 @@
 id: kepevnmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-milwaukee-coverage
 title: 2002 Grand Prix Milwaukee Coverage
 published: null
 column_slug: event-coverage

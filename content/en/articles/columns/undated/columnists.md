@@ -2,7 +2,6 @@
 id: fgwb4xwy
 kind: article
 lang: en
-path: /en/articles/columns/undated/columnists
 title: COLUMNISTS
 published: null
 column_slug: columns

@@ -2,7 +2,6 @@
 id: k4dbgs3v
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/10-31-exciting-expectations
 title: Exciting Expectations
 published: '2017-10-31'
 column_slug: the-inkwell

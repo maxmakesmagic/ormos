@@ -2,7 +2,6 @@
 id: rzmfzhfc
 kind: event
 lang: en
-path: /en/events/2007/worlds07/team-draft-1-player-combinations
 title: 'Team Draft 1: Player Combinations'
 published: null
 column_slug: null

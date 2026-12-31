@@ -2,7 +2,6 @@
 id: h895zm93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-8-results
 title: Round 8 Results
 published: '2006-05-06'
 column_slug: event-coverage

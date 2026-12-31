@@ -2,7 +2,6 @@
 id: ptbamct9
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/07-10-what-nature-makes-magic-can-modify
 title: What Nature Makes, Magic Can Modify
 published: '2008-07-10'
 column_slug: swimmingwithsharks

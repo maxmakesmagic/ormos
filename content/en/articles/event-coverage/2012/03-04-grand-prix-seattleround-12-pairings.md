@@ -2,7 +2,6 @@
 id: zajey844
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-04-grand-prix-seattleround-12-pairings
 title: Grand Prix SeattleRound 12 Pairings
 published: '2012-03-04'
 column_slug: event-coverage

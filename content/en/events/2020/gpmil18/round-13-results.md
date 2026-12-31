@@ -2,7 +2,6 @@
 id: aaax8n52
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-13-results
 title: Round 13 Results
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 80zhrwtf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/80zhrwtf
 title: スタンダードデッキ解説：スライ
 published: null
 column_slug: event-coverage

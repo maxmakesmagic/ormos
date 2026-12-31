@@ -2,7 +2,6 @@
 id: 7c70myd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-pptqs-for-pro-tour-eldritch-moon
 title: Preliminary Pro Tour Qualifiers (PPTQs) for Pro Tour Eldritch Moon
 published: null
 column_slug: event-coverage

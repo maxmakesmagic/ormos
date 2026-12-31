@@ -2,7 +2,6 @@
 id: be40s8ed
 kind: event
 lang: de
-path: /de/events/2005/gpmin05/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

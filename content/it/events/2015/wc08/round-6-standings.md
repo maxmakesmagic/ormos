@@ -2,7 +2,6 @@
 id: 2xqzg91k
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2008-12-13'
 column_slug: null

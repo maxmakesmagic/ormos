@@ -2,7 +2,6 @@
 id: br8h2wpz
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/05-02-magic-online-bug-blog-may-2-2019
 title: Magic Online Bug Blog May 2, 2019
 published: '2019-05-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: xmf05s9m
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurfinals-recap
 title: Grand Prix-Kuala LumpurFinals Recap
 published: '2000-01-01'
 column_slug: feature

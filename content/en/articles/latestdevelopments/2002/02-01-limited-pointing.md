@@ -2,7 +2,6 @@
 id: 87gp89a7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/02-01-limited-pointing
 title: Limited Pointing
 published: '2002-02-01'
 column_slug: latestdevelopments

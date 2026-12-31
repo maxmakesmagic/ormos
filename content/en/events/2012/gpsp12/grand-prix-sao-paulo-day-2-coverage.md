@@ -2,7 +2,6 @@
 id: 3r1wqbfw
 kind: event
 lang: en
-path: /en/events/2012/gpsp12/grand-prix-sao-paulo-day-2-coverage
 title: Grand Prix São Paulo Day 2 Coverage
 published: '2012-07-21'
 column_slug: null

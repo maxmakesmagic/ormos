@@ -2,7 +2,6 @@
 id: gzcf4vj6
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-21-announcing-double-masters
 title: Announcing Double Masters
 published: '2020-05-21'
 column_slug: feature

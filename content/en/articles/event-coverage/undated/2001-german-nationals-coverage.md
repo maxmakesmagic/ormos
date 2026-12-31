@@ -2,7 +2,6 @@
 id: njatwhgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-german-nationals-coverage
 title: 2001 GERMAN NATIONALS COVERAGE
 published: null
 column_slug: event-coverage

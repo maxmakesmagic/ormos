@@ -2,7 +2,6 @@
 id: nkqx25k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2002-pro-tour-san-diego
 title: 2002 Pro Tour San Diego
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yfd1scef
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-results-by-table-2
 title: Round 3 Results (by Table)
 published: null
 column_slug: feature

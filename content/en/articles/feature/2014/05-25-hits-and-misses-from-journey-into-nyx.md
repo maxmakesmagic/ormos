@@ -2,7 +2,6 @@
 id: rarhr5cc
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-hits-and-misses-from-journey-into-nyx
 title: HITS AND MISSES FROM JOURNEY INTO NYX
 published: '2014-05-25'
 column_slug: feature

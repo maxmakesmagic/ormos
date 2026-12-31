@@ -2,7 +2,6 @@
 id: 4s6pzk8f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-magic-online-championship-coverage-round-14-standings
 title: Magic Online Championship Coverage Round 14 Standings
 published: '2014-03-29'
 column_slug: event-coverage

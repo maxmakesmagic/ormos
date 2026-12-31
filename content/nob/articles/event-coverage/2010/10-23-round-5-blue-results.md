@@ -2,7 +2,6 @@
 id: ww86n6an
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/10-23-round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

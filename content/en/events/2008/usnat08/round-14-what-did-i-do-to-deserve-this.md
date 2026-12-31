@@ -2,7 +2,6 @@
 id: ywn9nbwd
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-14-what-did-i-do-to-deserve-this
 title: 'Round 14: "What did I do to deserve this?"'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 54r5z0yp
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-5-pairings
 title: Japan National Championship Round 5 Pairings
 published: '2011-07-16'
 column_slug: null

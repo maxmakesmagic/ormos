@@ -2,7 +2,6 @@
 id: 70td3rdh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-sealed-deck-brothers-parker-zach-parker-ben-parker-alex-parker
 title: 'Second Sealed Deck: Brothers Parker (Zach Parker, Ben Parker, Alex Parker)'
 published: null
 column_slug: event-coverage

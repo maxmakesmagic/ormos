@@ -2,7 +2,6 @@
 id: ahp5ezgy
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-05-21'
 column_slug: null

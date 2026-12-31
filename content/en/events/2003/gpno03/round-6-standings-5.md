@@ -2,7 +2,6 @@
 id: fbvk92ms
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-6-standings-5
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ysh699w
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-27-symbol-of-phyrexia
 title: Symbol of Phyrexia
 published: '2009-10-27'
 column_slug: arcana

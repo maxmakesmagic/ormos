@@ -2,7 +2,6 @@
 id: zvps93dr
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-17-the-promos-and-planeswalker-decks-for-hour-of-devastation
 title: The Promos and Planeswalker Decks for Hour of Devastation
 published: '2017-06-17'
 column_slug: card-preview

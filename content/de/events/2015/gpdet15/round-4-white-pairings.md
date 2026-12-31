@@ -2,7 +2,6 @@
 id: p6ny2j7r
 kind: event
 lang: de
-path: /de/events/2015/gpdet15/round-4-white-pairings
 title: ROUND 4 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null

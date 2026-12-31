@@ -2,7 +2,6 @@
 id: 2d8yj72c
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/02-13-a-conflux-of-formats
 title: A Conflux of Formats
 published: '2009-02-13'
 column_slug: theweekthatwas

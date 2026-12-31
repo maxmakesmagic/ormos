@@ -2,7 +2,6 @@
 id: yag0y21v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/06-24-modern-tales-part-2
 title: Modern Tales, Part 2
 published: '2013-06-24'
 column_slug: makingmagic

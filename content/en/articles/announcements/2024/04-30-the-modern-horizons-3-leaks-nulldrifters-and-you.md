@@ -2,7 +2,6 @@
 id: 41yd8xg2
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-30-the-modern-horizons-3-leaks-nulldrifters-and-you
 title: The Modern Horizons 3 Leaks, Nulldrifters, and You
 published: '2024-04-30'
 column_slug: announcements

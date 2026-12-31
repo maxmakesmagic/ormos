@@ -2,7 +2,6 @@
 id: 58q2gvm2
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-07-08'
 column_slug: null

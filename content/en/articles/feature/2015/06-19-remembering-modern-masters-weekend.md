@@ -2,7 +2,6 @@
 id: e26bqf9e
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-19-remembering-modern-masters-weekend
 title: Remembering Modern Masters Weekend
 published: '2015-06-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 65h75hhy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-yalta
 title: Team Profile - Yalta
 published: '2000-01-01'
 column_slug: event-coverage

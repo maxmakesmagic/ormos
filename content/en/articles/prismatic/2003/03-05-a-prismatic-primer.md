@@ -2,7 +2,6 @@
 id: a3kdbnce
 kind: article
 lang: en
-path: /en/articles/prismatic/2003/03-05-a-prismatic-primer
 title: A Prismatic Primer
 published: '2003-03-05'
 column_slug: prismatic

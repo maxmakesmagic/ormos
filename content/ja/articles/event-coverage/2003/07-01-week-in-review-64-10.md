@@ -2,7 +2,6 @@
 id: j0pnv0zq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-01-week-in-review-64-10
 title: 'Week in Review: ６月４日～10日'
 published: '2003-07-01'
 column_slug: event-coverage

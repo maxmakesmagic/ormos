@@ -2,7 +2,6 @@
 id: mh5axr58
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/11-07-it-approaches
 title: It Approaches!
 published: '2014-11-07'
 column_slug: viewers-guide

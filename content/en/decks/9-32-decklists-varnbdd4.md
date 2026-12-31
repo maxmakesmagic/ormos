@@ -2,7 +2,6 @@
 id: varnbdd4
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-varnbdd4
 title: 9-32 DECKLISTS
 published: 2016-08-14
 event_code: null

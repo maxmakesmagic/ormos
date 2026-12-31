@@ -2,7 +2,6 @@
 id: s5fsbqjq
 kind: event
 lang: en
-path: /en/events/2022/modern-super-qualifier-2022-01-17/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2022-01-17'
 column_slug: null

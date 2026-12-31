@@ -2,7 +2,6 @@
 id: gxyntjkx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/01-02-tortoise-power-part1
 title: Tortoise Power, Part1
 published: '2007-01-02'
 column_slug: limitedinformation

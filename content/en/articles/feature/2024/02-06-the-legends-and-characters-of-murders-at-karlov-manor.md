@@ -2,7 +2,6 @@
 id: kemhb6v4
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-06-the-legends-and-characters-of-murders-at-karlov-manor
 title: The Legends (and Characters) of Murders at Karlov Manor
 published: '2024-02-06'
 column_slug: feature

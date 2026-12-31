@@ -2,7 +2,6 @@
 id: wb1gp2dm
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-01-journey-to-the-eye-part-3
 title: Journey to the Eye, Part 3
 published: '2009-10-01'
 column_slug: feature

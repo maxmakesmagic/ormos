@@ -2,7 +2,6 @@
 id: 6jx9b312
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-24-everywhere-ethereal-armor
 title: Everywhere Ethereal Armor
 published: '2013-01-24'
 column_slug: top-decks

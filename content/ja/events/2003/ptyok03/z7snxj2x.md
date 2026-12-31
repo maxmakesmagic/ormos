@@ -2,7 +2,6 @@
 id: z7snxj2x
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/z7snxj2x
 title: Untitled document
 published: null
 column_slug: null

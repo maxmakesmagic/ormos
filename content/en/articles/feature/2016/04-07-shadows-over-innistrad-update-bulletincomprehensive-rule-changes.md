@@ -2,7 +2,6 @@
 id: yp3smd46
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-07-shadows-over-innistrad-update-bulletincomprehensive-rule-changes
 title: Shadows over Innistrad Update Bulletin—Comprehensive Rule Changes
 published: '2016-04-07'
 column_slug: feature

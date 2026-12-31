@@ -2,7 +2,6 @@
 id: xfrj3tzm
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/quarterfinals-rising-to-the-occasion
 title: 'Quarterfinals: Rising to the Occasion'
 published: '2012-05-13'
 column_slug: null

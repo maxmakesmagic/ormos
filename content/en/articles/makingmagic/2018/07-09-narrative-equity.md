@@ -2,7 +2,6 @@
 id: jgv3bfkr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/07-09-narrative-equity
 title: Narrative Equity
 published: '2018-07-09'
 column_slug: makingmagic

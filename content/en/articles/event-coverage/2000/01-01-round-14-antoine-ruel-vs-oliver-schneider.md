@@ -2,7 +2,6 @@
 id: wbbcfyxm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-antoine-ruel-vs-oliver-schneider
 title: 'Round 14: Antoine Ruel vs. Oliver Schneider'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eb4xzyhp
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-4-standings
 title: Round 4 Standings
 published: '2018-01-04'
 column_slug: null

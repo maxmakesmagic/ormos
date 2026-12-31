@@ -2,7 +2,6 @@
 id: 3ea89mpf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-10-15'
 column_slug: null

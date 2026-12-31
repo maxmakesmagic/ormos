@@ -2,7 +2,6 @@
 id: q64g1bvm
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-08-09'
 column_slug: null

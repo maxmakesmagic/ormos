@@ -2,7 +2,6 @@
 id: bc5awgz1
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-12-burned-by-misfortune
 title: 'Round 12: Burned by Misfortune'
 published: '2012-08-30'
 column_slug: null

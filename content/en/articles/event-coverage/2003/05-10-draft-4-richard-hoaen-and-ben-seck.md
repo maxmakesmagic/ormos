@@ -2,7 +2,6 @@
 id: beeftg1a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-draft-4-richard-hoaen-and-ben-seck
 title: 'Draft 4: Richard Hoaen and Ben Seck'
 published: '2003-05-10'
 column_slug: event-coverage

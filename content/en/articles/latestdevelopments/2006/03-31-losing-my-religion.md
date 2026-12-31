@@ -2,7 +2,6 @@
 id: w2dn9y92
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/03-31-losing-my-religion
 title: Losing My Religion
 published: '2006-03-31'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: xhbjv9f4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/09-01-round-12-standings
 title: Round 12 Standings
 published: '2007-09-01'
 column_slug: event-coverage

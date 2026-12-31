@@ -2,7 +2,6 @@
 id: a3jzh966
 kind: article
 lang: en
-path: /en/articles/askthepro/2007/01-01-ask-the-pro-january
 title: 'Ask the Pro: January'
 published: '2007-01-01'
 column_slug: askthepro

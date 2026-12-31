@@ -2,7 +2,6 @@
 id: akf0xp2f
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-18-dragons-of-tarkir-release-notes
 title: DRAGONS OF TARKIR RELEASE NOTES
 published: '2015-03-18'
 column_slug: feature

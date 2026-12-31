@@ -2,7 +2,6 @@
 id: f4dv4xvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinals-2
 title: Semifinals
 published: '2015-09-02'
 column_slug: event-coverage

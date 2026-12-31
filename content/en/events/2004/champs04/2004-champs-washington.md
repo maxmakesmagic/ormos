@@ -2,7 +2,6 @@
 id: pqfa5m6p
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-washington
 title: '2004 Champs: Washington'
 published: null
 column_slug: null

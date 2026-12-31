@@ -2,7 +2,6 @@
 id: 958f93k4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/10-27-whats-in-a-name-part-ii
 title: What's In a Name, Part II
 published: '2009-10-27'
 column_slug: seriousfun

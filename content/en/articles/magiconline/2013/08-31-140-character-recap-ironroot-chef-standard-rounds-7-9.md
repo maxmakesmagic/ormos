@@ -2,7 +2,6 @@
 id: 30p4eyjq
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-31-140-character-recap-ironroot-chef-standard-rounds-7-9
 title: '140 Character Recap: Ironroot Chef Standard Rounds 7-9'
 published: '2013-08-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: f3a66tgp
 kind: event
 lang: en
-path: /en/events/2017/gptur17/the-9-0-decks-of-grand-prix-turin-2017
 title: The 9-0 Decks of Grand Prix Turin 2017
 published: '2017-09-03'
 column_slug: null

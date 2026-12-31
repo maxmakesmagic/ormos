@@ -2,7 +2,6 @@
 id: 87jnfy4t
 kind: event
 lang: en
-path: /en/events/2016/ptkld/top-5-moments-of-pro-tour-kaladesh
 title: Top 5 Moments of Pro Tour Kaladesh
 published: '2016-10-16'
 column_slug: null

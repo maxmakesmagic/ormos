@@ -2,7 +2,6 @@
 id: vtdfrb9r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-05-week-in-review-may-27-june-3
 title: 'Week in Review: May 27-June 3'
 published: '2003-06-05'
 column_slug: event-coverage

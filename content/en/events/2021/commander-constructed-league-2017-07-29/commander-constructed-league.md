@@ -2,7 +2,6 @@
 id: mjw9tsay
 kind: event
 lang: en
-path: /en/events/2021/commander-constructed-league-2017-07-29/commander-constructed-league
 title: Commander Constructed League
 published: '2017-07-29'
 column_slug: null

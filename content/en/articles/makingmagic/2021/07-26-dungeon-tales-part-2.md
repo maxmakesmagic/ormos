@@ -2,7 +2,6 @@
 id: 0g5e4jkv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/07-26-dungeon-tales-part-2
 title: Dungeon Tales, Part 2
 published: '2021-07-26'
 column_slug: makingmagic

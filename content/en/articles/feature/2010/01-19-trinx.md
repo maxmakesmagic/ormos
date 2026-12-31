@@ -2,7 +2,6 @@
 id: tdtgesfh
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-19-trinx
 title: Trinx
 published: '2010-01-19'
 column_slug: feature

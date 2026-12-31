@@ -2,7 +2,6 @@
 id: 38pk4mfs
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-62
 title: 'Drive to Work: Episode 62'
 published: null
 column_slug: podcasts

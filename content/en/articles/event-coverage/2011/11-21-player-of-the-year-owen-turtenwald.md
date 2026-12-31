@@ -2,7 +2,6 @@
 id: w4nm5myb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-21-player-of-the-year-owen-turtenwald
 title: 'Player of the Year: Owen Turtenwald'
 published: '2011-11-21'
 column_slug: event-coverage

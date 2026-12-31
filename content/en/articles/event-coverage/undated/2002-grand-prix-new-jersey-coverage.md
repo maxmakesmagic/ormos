@@ -2,7 +2,6 @@
 id: 14z6mtcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-new-jersey-coverage
 title: 2002 Grand Prix New Jersey Coverage
 published: null
 column_slug: event-coverage

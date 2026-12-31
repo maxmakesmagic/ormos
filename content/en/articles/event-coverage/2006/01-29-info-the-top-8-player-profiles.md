@@ -2,7 +2,6 @@
 id: qam3wxr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-info-the-top-8-player-profiles
 title: 'Info: The Top 8 Player Profiles'
 published: '2006-01-29'
 column_slug: event-coverage

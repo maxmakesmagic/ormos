@@ -2,7 +2,6 @@
 id: 45drhngp
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2014/03-07-decks-of-the-week-3-7-2014
 title: 'Decks of the Week: 3/7/2014'
 published: '2014-03-07'
 column_slug: decks-of-the-week

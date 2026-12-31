@@ -2,7 +2,6 @@
 id: j0b6tb89
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/08-11-four-of-a-kind
 title: Four of a Kind
 published: '2016-08-11'
 column_slug: beyond-the-basics

@@ -2,7 +2,6 @@
 id: yxz7ch42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-day-2-grand-prix-minneapolis-coverage
 title: Day 2 Grand Prix Minneapolis Coverage
 published: '2014-05-11'
 column_slug: event-coverage

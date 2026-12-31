@@ -2,7 +2,6 @@
 id: 96x1wqs1
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-16-history-in-the-making
 title: 'Round 16: History in the Making'
 published: null
 column_slug: null

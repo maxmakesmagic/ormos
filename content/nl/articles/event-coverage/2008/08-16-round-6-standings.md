@@ -2,7 +2,6 @@
 id: 1ptzp8hw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-6-standings
 title: Round 6 Standings
 published: '2008-08-16'
 column_slug: event-coverage

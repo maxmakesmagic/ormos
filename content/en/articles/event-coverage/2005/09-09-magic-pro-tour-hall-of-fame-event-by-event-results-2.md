@@ -2,7 +2,6 @@
 id: 34te4hne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-09-magic-pro-tour-hall-of-fame-event-by-event-results-2
 title: Magic Pro Tour Hall of Fame Event by Event Results
 published: '2005-09-09'
 column_slug: event-coverage

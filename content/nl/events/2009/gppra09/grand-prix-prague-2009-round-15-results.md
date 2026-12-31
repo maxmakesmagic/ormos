@@ -2,7 +2,6 @@
 id: zhnch7mz
 kind: event
 lang: nl
-path: /nl/events/2009/gppra09/grand-prix-prague-2009-round-15-results
 title: 'Grand Prix Prague 2009: Round 15 Results'
 published: '2009-09-06'
 column_slug: null

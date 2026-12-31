@@ -2,7 +2,6 @@
 id: e8xe9ewa
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/04-19-end-of-the-line
 title: End of the Line
 published: '2012-04-19'
 column_slug: top-decks

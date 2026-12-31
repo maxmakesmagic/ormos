@@ -2,7 +2,6 @@
 id: f5y9dq97
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-feature-colonialism-and-magic
 title: 'Feature: Colonialism and Magic'
 published: '2006-05-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r5qfsnr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-3-feature-match-bob-maher-vs-jens-thoren
 title: 'Round 3 Feature Match: Bob Maher vs. Jens Thoren'
 published: '2004-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m8pxa71c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-top-8-decklists
 title: Top 8 Decklists
 published: '2015-09-13'
 column_slug: event-coverage

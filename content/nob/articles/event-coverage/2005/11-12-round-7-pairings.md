@@ -2,7 +2,6 @@
 id: admxv4e2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/11-12-round-7-pairings
 title: Round 7 Pairings
 published: '2005-11-12'
 column_slug: event-coverage

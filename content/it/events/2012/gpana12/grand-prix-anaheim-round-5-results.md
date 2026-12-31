@@ -2,7 +2,6 @@
 id: s7rf29v6
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-5-results
 title: Grand Prix Anaheim Round 5 Results
 published: '2012-05-26'
 column_slug: null

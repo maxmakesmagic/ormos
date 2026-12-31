@@ -2,7 +2,6 @@
 id: 98qfrzc7
 kind: article
 lang: en
-path: /en/articles/announcements/2022/02-09-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2022-02-09'
 column_slug: announcements

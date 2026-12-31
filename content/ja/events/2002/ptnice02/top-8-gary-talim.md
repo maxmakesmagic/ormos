@@ -2,7 +2,6 @@
 id: jk33144x
 kind: event
 lang: ja
-path: /ja/events/2002/ptnice02/top-8-gary-talim
 title: Top 8:Gary Talim
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4jq6mc89
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/09-02-year-of-the-rat
 title: Year of the Rat
 published: '2004-09-02'
 column_slug: houseofcards

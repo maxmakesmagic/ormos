@@ -2,7 +2,6 @@
 id: ht0yeh6n
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-1-black-pairings
 title: ROUND 1 BLACK PAIRINGS
 published: '2015-04-17'
 column_slug: null

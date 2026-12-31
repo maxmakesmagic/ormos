@@ -2,7 +2,6 @@
 id: rrccvgx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-photo-essay-gamers-paradise
 title: 'Photo Essay: Gamer''s Paradise'
 published: '2006-03-04'
 column_slug: event-coverage

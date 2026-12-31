@@ -2,7 +2,6 @@
 id: 33z5kn85
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-finals-2011
 title: The Finals 2011 チャンピオンシップ開催案内
 published: null
 column_slug: event-coverage

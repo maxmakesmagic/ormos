@@ -2,7 +2,6 @@
 id: qvyd0gqk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-brian-davis-top-8-profile
 title: Brian Davis Top 8 Profile
 published: '2000-01-01'
 column_slug: event-coverage

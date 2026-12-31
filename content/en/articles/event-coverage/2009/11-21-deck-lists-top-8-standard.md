@@ -2,7 +2,6 @@
 id: 7xage8p3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-deck-lists-top-8-standard
 title: 'Deck Lists: Top 8 Standard'
 published: '2009-11-21'
 column_slug: event-coverage

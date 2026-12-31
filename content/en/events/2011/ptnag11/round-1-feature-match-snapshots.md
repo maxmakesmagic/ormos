@@ -2,7 +2,6 @@
 id: 0an48ksx
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-1-feature-match-snapshots
 title: 'Round 1: Feature Match Snapshots'
 published: '2011-06-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z6qvn9b6
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/david-humpherys-vs-john-larkin
 title: '準々決勝: David Humpherys vs. John Larkin'
 published: null
 column_slug: null

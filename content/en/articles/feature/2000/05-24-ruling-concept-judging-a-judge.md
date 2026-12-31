@@ -2,7 +2,6 @@
 id: jqfcybff
 kind: article
 lang: en
-path: /en/articles/feature/2000/05-24-ruling-concept-judging-a-judge
 title: 'Ruling Concept: Judging a Judge'
 published: '2000-05-24'
 column_slug: feature

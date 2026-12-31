@@ -2,7 +2,6 @@
 id: qg02ffcz
 kind: deck
 lang: en
-path: /en/decks/mol508931-qg02ffcz
 title: Magic Online Premier Event Top 8 Decklists (mol508931)
 published: null
 event_code: null

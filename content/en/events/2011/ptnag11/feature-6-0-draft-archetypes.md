@@ -2,7 +2,6 @@
 id: vy4esym6
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-6-0-draft-archetypes
 title: 'Feature: 6-0 Draft Archetypes'
 published: '2011-06-11'
 column_slug: null

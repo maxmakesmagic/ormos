@@ -2,7 +2,6 @@
 id: b0g8tmhz
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/03-16-a-mini-photo-essay
 title: A MINI-PHOTO ESSAY
 published: '2014-03-16'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: g417fmgy
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/rounding-up-day-one-the-undefeated-and-the-bubble
 title: 'Rounding up Day One: The Undefeated and the Bubble'
 published: '2015-08-15'
 column_slug: null

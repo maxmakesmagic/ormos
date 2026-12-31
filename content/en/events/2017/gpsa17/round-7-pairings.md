@@ -2,7 +2,6 @@
 id: rhtggbq6
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c7w2prxh
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/top-5-cards
 title: Top 5 Cards
 published: '2015-11-15'
 column_slug: null

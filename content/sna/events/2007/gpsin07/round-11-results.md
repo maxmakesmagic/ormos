@@ -2,7 +2,6 @@
 id: 7yh34rhp
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

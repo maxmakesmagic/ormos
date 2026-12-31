@@ -2,7 +2,6 @@
 id: qv4wrxkk
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-02-01'
 column_slug: null

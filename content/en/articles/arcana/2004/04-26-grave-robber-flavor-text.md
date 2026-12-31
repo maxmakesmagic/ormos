@@ -2,7 +2,6 @@
 id: nek521bz
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-26-grave-robber-flavor-text
 title: Grave robber flavor text
 published: '2004-04-26'
 column_slug: arcana

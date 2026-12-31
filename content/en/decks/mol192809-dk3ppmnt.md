@@ -2,7 +2,6 @@
 id: dk3ppmnt
 kind: deck
 lang: en
-path: /en/decks/mol192809-dk3ppmnt
 title: Magic Online Premier Event Top 8 Decklists (mol192809)
 published: null
 event_code: null

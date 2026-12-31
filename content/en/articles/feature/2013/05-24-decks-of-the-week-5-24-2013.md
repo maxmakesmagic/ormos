@@ -2,7 +2,6 @@
 id: rqkftcbn
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-decks-of-the-week-5-24-2013
 title: 'Decks of the Week: 5/24/2013'
 published: '2013-05-24'
 column_slug: feature

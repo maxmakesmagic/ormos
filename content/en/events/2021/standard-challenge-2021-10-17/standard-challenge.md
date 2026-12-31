@@ -2,7 +2,6 @@
 id: ycbneknr
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-10-17/standard-challenge
 title: Standard Challenge
 published: '2021-10-17'
 column_slug: null

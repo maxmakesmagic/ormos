@@ -2,7 +2,6 @@
 id: tsv825hh
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-15-dice-rolling-arrives-in-companion
 title: Dice Rolling Arrives in Companion!
 published: '2021-07-15'
 column_slug: announcements

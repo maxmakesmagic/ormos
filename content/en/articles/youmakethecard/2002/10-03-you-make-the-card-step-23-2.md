@@ -2,7 +2,6 @@
 id: 9jnpgmht
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/10-03-you-make-the-card-step-23-2
 title: You Make The Card - Step 23
 published: '2002-10-03'
 column_slug: youmakethecard

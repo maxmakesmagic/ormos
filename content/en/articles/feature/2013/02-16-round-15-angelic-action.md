@@ -2,7 +2,6 @@
 id: scm6bzdp
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-round-15-angelic-action
 title: 'Round 15: Angelic Action'
 published: '2013-02-16'
 column_slug: feature

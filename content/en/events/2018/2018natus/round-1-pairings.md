@@ -2,7 +2,6 @@
 id: gvnr8jvw
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-1-pairings
 title: Round 1 Pairings
 published: '2018-06-29'
 column_slug: null

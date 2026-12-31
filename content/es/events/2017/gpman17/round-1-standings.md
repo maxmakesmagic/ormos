@@ -2,7 +2,6 @@
 id: m5qbh9d4
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-06-03'
 column_slug: null

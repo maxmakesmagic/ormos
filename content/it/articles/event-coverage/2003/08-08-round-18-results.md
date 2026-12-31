@@ -2,7 +2,6 @@
 id: a416v4k9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-18-results
 title: Round 18 Results
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f531mvr4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-25-round-5-hao-shan-huang-vs-ken-yukihiro
 title: 'ROUND 5: HAO-SHAN HUANG VS. KEN YUKIHIRO'
 published: '2014-08-25'
 column_slug: uncategorised

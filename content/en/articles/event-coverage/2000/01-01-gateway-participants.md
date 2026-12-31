@@ -2,7 +2,6 @@
 id: jdw42be4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-participants
 title: Gateway Participants
 published: '2000-01-01'
 column_slug: event-coverage

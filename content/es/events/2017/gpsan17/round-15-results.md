@@ -2,7 +2,6 @@
 id: 6ch92g97
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-05-21'
 column_slug: null

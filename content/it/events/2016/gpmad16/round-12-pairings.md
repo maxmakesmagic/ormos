@@ -2,7 +2,6 @@
 id: 8jbgrn3e
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-12-04'
 column_slug: null

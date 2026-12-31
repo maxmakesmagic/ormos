@@ -2,7 +2,6 @@
 id: sc84p2tc
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-21-battle-for-zendikar-prerelease-primer
 title: Battle for Zendikar Prerelease Primer
 published: '2015-09-21'
 column_slug: feature

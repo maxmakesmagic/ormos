@@ -2,7 +2,6 @@
 id: rd3tsbvx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-2001-grand-prix-curitiba
 title: 2001 Grand Prix Curitiba
 published: '2000-01-01'
 column_slug: feature

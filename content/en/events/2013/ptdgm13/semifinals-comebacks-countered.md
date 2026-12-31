@@ -2,7 +2,6 @@
 id: z1xtnjca
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/semifinals-comebacks-countered
 title: 'Semifinals: Comebacks Countered'
 published: '2013-05-19'
 column_slug: null

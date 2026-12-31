@@ -2,7 +2,6 @@
 id: w8114an0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-player-10
 title: Round 13 Results (by Player)
 published: null
 column_slug: event-coverage

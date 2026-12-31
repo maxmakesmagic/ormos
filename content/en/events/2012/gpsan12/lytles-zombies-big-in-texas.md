@@ -2,7 +2,6 @@
 id: jnbt7wek
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/lytles-zombies-big-in-texas
 title: Lytle's Zombies Big in Texas
 published: '2012-11-25'
 column_slug: null

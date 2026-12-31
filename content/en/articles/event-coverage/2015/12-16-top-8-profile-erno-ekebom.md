@@ -2,7 +2,6 @@
 id: 8n463s8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-profile-erno-ekebom
 title: Top 8 Profile - Erno Ekebom
 published: '2015-12-16'
 column_slug: event-coverage

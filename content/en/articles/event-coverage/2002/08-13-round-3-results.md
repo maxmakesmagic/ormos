@@ -2,7 +2,6 @@
 id: b0gy03v2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-3-results
 title: Round 3 Results
 published: '2002-08-13'
 column_slug: event-coverage

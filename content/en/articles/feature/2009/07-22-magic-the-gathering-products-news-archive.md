@@ -2,7 +2,6 @@
 id: znv0js48
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-22-magic-the-gathering-products-news-archive
 title: 'Magic: The Gathering Products News Archive'
 published: '2009-07-22'
 column_slug: feature

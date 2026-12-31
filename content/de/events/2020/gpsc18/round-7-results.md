@@ -2,7 +2,6 @@
 id: b00a0x3c
 kind: event
 lang: de
-path: /de/events/2020/gpsc18/round-7-results
 title: Round 7 Results
 published: '2018-01-04'
 column_slug: null

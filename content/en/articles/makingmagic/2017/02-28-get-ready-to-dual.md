@@ -2,7 +2,6 @@
 id: wmqat9bs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/02-28-get-ready-to-dual
 title: Get Ready to Dual
 published: '2017-02-28'
 column_slug: makingmagic

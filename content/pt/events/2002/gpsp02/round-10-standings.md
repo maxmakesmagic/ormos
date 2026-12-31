@@ -2,7 +2,6 @@
 id: bp7qy1n5
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

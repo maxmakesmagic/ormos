@@ -2,7 +2,6 @@
 id: 765jtwtt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/04-27-go-go-eldrazi
 title: Go Go Eldrazi!
 published: '2010-04-27'
 column_slug: seriousfun

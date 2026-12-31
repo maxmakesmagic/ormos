@@ -2,7 +2,6 @@
 id: 2qzkkngf
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-25-where-to-find-time-spiral-remastered-previews
 title: Where to Find Time Spiral Remastered Previews
 published: '2021-02-25'
 column_slug: feature

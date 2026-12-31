@@ -2,7 +2,6 @@
 id: tbfpfg8d
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/09-21-the-september-21-2016-update
 title: The September 21, 2016 Update
 published: '2016-09-21'
 column_slug: daily-magic-update

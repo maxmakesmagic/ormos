@@ -2,7 +2,6 @@
 id: b02brdfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-grand-prix-taipei-top-8-decks
 title: Grand Prix Taipei Top 8 Decks
 published: '2002-07-14'
 column_slug: event-coverage

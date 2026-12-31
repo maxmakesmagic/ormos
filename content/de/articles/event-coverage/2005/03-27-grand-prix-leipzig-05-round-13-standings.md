@@ -2,7 +2,6 @@
 id: 1by14atr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-round-13-standings
 title: Grand Prix Leipzig 05 - Round 13 Standings
 published: '2005-03-27'
 column_slug: event-coverage

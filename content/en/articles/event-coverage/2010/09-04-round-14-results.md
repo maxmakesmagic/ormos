@@ -2,7 +2,6 @@
 id: 73xgckyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-14-results
 title: Round 14 Results
 published: '2010-09-04'
 column_slug: event-coverage

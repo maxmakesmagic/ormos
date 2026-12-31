@@ -2,7 +2,6 @@
 id: 9y666t5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/japans-crowning-achievement
 title: Japan's Crowning Achievement
 published: null
 column_slug: event-coverage

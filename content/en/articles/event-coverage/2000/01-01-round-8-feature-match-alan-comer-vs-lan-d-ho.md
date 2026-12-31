@@ -2,7 +2,6 @@
 id: t9xt1zq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-alan-comer-vs-lan-d-ho
 title: 'Round 8 Feature Match: Alan Comer vs. Lan D. Ho'
 published: '2000-01-01'
 column_slug: event-coverage

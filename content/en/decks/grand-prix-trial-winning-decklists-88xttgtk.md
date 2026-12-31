@@ -2,7 +2,6 @@
 id: 88xttgtk
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-88xttgtk
 title: Grand Prix Trial Winning Decklists
 published: 2017-05-27
 event_code: null

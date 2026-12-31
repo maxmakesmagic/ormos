@@ -2,7 +2,6 @@
 id: x575cqrw
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-round-13-standings
 title: Pro Tour-New York 2000 Round 13 Standings
 published: '2000-01-01'
 column_slug: feature

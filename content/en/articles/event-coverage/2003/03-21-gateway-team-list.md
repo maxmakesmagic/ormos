@@ -2,7 +2,6 @@
 id: hxrpn6xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-team-list
 title: Gateway Team List
 published: '2003-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fhtzckqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-the-color-allocations
 title: 'Draft 1: The Color Allocations'
 published: '2000-01-01'
 column_slug: event-coverage

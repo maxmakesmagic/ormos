@@ -2,7 +2,6 @@
 id: 0fyren57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-shahar-shenhar
 title: 'Player Profile: Shahar Shenhar'
 published: '2013-07-27'
 column_slug: event-coverage

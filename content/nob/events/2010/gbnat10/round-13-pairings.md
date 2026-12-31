@@ -2,7 +2,6 @@
 id: ya206m0p
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q8j9w8vc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-round-14-feature-match
 title: Round 14 Feature Match
 published: '2013-10-12'
 column_slug: event-coverage

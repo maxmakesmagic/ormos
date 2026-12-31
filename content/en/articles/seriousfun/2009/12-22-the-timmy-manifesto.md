@@ -2,7 +2,6 @@
 id: 5vfdv1fz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/12-22-the-timmy-manifesto
 title: The Timmy Manifesto
 published: '2009-12-22'
 column_slug: seriousfun

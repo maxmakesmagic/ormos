@@ -2,7 +2,6 @@
 id: 23x2qvme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-18-jin-okamoto-vs-bob-maher-jr
 title: 'Round 18: Jin Okamoto vs. Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

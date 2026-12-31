@@ -2,7 +2,6 @@
 id: c951erqn
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-05-31'
 column_slug: null

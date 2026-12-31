@@ -2,7 +2,6 @@
 id: w9sg855q
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

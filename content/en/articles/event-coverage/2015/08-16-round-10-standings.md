@@ -2,7 +2,6 @@
 id: xkwz43v5
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/08-16-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-16'
 column_slug: event-coverage

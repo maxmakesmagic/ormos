@@ -2,7 +2,6 @@
 id: m6gjdkgt
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-the-sheriff-is-hanging-up-his-gun
 title: 'Feature: The Sheriff is Hanging up His Gun'
 published: '2011-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 90cvft7v
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-7-results-green-bracket
 title: Round 7 Results (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

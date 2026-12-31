@@ -2,7 +2,6 @@
 id: p87bhekw
 kind: event
 lang: en
-path: /en/events/2006/torino06/grand-prix-torino
 title: Grand Prix - Torino
 published: null
 column_slug: null

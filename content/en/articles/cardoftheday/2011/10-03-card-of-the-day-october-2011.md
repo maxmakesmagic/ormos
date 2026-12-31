@@ -2,7 +2,6 @@
 id: mq4nn8jc
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/10-03-card-of-the-day-october-2011
 title: Card of the Day - October, 2011
 published: '2011-10-03'
 column_slug: cardoftheday

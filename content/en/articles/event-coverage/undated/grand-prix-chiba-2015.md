@@ -2,7 +2,6 @@
 id: ph4jmdm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-chiba-2015
 title: GRAND PRIX CHIBA 2015
 published: null
 column_slug: event-coverage

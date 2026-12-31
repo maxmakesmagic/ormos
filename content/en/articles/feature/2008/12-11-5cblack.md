@@ -2,7 +2,6 @@
 id: vpv7hp7n
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-11-5cblack
 title: 5cBlack
 published: '2008-12-11'
 column_slug: feature

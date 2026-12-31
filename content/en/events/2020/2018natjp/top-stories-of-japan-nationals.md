@@ -2,7 +2,6 @@
 id: gargp4rf
 kind: event
 lang: en
-path: /en/events/2020/2018natjp/top-stories-of-japan-nationals
 title: Top Stories of Japan Nationals
 published: '2018-09-10'
 column_slug: null

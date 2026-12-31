@@ -2,7 +2,6 @@
 id: 2t1r60ns
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-15-bant-spirits
 title: Bant Spirits
 published: '2012-05-15'
 column_slug: feature

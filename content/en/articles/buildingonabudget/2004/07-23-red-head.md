@@ -2,7 +2,6 @@
 id: bnevb5t8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/07-23-red-head
 title: Red Head
 published: '2004-07-23'
 column_slug: buildingonabudget

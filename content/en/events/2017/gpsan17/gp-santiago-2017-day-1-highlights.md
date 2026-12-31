@@ -2,7 +2,6 @@
 id: a4rpv54y
 kind: event
 lang: en
-path: /en/events/2017/gpsan17/gp-santiago-2017-day-1-highlights
 title: GP Santiago 2017 Day 1 Highlights
 published: '2017-05-20'
 column_slug: null

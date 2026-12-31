@@ -2,7 +2,6 @@
 id: ztm3fe1b
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-07-08'
 column_slug: null

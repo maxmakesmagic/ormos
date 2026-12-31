@@ -2,7 +2,6 @@
 id: d3m6d8fn
 kind: event
 lang: en
-path: /en/events/2002/gptam02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

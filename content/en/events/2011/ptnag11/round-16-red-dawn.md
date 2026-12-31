@@ -2,7 +2,6 @@
 id: epqwpms0
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-16-red-dawn
 title: 'Round 16: Red Dawn'
 published: '2011-06-11'
 column_slug: null

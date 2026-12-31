@@ -2,7 +2,6 @@
 id: qrwvnz2w
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-6-standings
 title: Grand Prix Shanghai Round 6 Standings
 published: '2012-07-28'
 column_slug: null

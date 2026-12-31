@@ -2,7 +2,6 @@
 id: 0qtkm5hn
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-09-vanguard-series-2
 title: Vanguard Series 2
 published: '2002-10-09'
 column_slug: arcana

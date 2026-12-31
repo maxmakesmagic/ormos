@@ -2,7 +2,6 @@
 id: zp2rrss1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-11-jim-herold-vs-patrick-mello
 title: 'Round 11: Jim Herold vs. Patrick Mello'
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6518tg6r
 kind: event
 lang: de
-path: /de/events/2006/gpdort06/round-9-pairings-blue-bracket
 title: 'Round 9: Pairings (Blue Bracket)'
 published: null
 column_slug: null

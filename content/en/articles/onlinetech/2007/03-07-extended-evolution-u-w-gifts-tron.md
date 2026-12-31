@@ -2,7 +2,6 @@
 id: qf06gvbd
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/03-07-extended-evolution-u-w-gifts-tron
 title: 'Extended Evolution: U/W Gifts-Tron'
 published: '2007-03-07'
 column_slug: onlinetech

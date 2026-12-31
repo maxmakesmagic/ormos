@@ -2,7 +2,6 @@
 id: jwg3t9ce
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-14-results
 title: Round 14 Results
 published: '2018-07-05'
 column_slug: null

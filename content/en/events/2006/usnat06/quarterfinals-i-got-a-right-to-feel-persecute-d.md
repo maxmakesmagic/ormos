@@ -2,7 +2,6 @@
 id: a9gq0zfd
 kind: event
 lang: en
-path: /en/events/2006/usnat06/quarterfinals-i-got-a-right-to-feel-persecute-d
 title: 'Quarterfinals: I Got a Right to Feel Persecute d'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xcfdh4pe
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2019-05-22/pauper-constructed-league
 title: Pauper Constructed League
 published: '2019-05-22'
 column_slug: null

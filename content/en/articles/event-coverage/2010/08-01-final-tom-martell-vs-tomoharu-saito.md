@@ -2,7 +2,6 @@
 id: q1f9pmj4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-01-final-tom-martell-vs-tomoharu-saito
 title: Final - Tom Martell vs. Tomoharu Saito
 published: '2010-08-01'
 column_slug: event-coverage

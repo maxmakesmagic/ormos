@@ -2,7 +2,6 @@
 id: dg2n3xa0
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/dg2n3xa0
 title: グランプリ仙台プレイバック
 published: null
 column_slug: null

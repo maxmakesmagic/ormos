@@ -2,7 +2,6 @@
 id: akyphd7p
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-9-standings-green
 title: Round 9 Standings (Green)
 published: null
 column_slug: null

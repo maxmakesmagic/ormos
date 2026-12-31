@@ -2,7 +2,6 @@
 id: x6d71bps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-4-feature-match-no-lands-man
 title: 'Round 4 Feature Match: No Lands, Man'
 published: '2006-07-28'
 column_slug: event-coverage

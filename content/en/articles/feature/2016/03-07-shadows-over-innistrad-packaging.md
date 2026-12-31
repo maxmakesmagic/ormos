@@ -2,7 +2,6 @@
 id: 09r0wm0t
 kind: article
 lang: en
-path: /en/articles/feature/2016/03-07-shadows-over-innistrad-packaging
 title: Shadows over Innistrad Packaging
 published: '2016-03-07'
 column_slug: feature

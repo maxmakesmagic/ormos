@@ -2,7 +2,6 @@
 id: 120gz276
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/05-30-grand-prix-seatle-tacoma-round-5-results
 title: 'Grand-Prix Seatle-Tacoma: Round 5 Results'
 published: '2009-05-30'
 column_slug: event-coverage

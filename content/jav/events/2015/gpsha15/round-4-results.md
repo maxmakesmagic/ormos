@@ -2,7 +2,6 @@
 id: 733ya8pe
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-05-17'
 column_slug: null

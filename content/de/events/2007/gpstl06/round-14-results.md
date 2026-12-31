@@ -2,7 +2,6 @@
 id: 1rp3mhwf
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v3xemjcp
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-13-feature-match-gabriel-nassif-fra-vs-rickard-osterberg-swe
 title: 'Round 13 Feature Match: Gabriel Nassif (FRA) vs Rickard Osterberg (SWE)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t5x1ya2c
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/10-16-pro-tour-snapshot
 title: Pro Tour Snapshot
 published: '2015-10-16'
 column_slug: top-decks

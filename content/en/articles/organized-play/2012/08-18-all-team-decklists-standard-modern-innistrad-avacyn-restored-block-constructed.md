@@ -2,7 +2,6 @@
 id: c4m6tz5m
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-18-all-team-decklists-standard-modern-innistrad-avacyn-restored-block-constructed
 title: 'All Team Decklists: Standard, Modern, Innistrad/Avacyn Restored Block Constructed'
 published: '2012-08-18'
 column_slug: organized-play

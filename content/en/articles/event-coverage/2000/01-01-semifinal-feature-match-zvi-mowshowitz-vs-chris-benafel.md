@@ -2,7 +2,6 @@
 id: 2721987r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-zvi-mowshowitz-vs-chris-benafel
 title: 'Semifinal Feature Match: Zvi Mowshowitz vs. Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

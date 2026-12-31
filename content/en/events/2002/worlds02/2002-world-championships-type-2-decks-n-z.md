@@ -2,7 +2,6 @@
 id: xj395hte
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-type-2-decks-n-z
 title: 2002 World Championships Type 2 Decks (N-Z)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b30h2ntt
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-7-ben-rubin-vs-alex-shvartsman
 title: 'Round 7: Ben Rubin vs Alex Shvartsman'
 published: null
 column_slug: null

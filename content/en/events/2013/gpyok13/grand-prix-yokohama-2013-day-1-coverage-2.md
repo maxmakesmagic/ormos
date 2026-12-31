@@ -2,7 +2,6 @@
 id: zfk4gf0f
 kind: event
 lang: en
-path: /en/events/2013/gpyok13/grand-prix-yokohama-2013-day-1-coverage-2
 title: Grand Prix Yokohama 2013 Day 1 Coverage
 published: '2013-03-02'
 column_slug: null

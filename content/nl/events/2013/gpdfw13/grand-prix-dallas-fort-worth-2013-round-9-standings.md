@@ -2,7 +2,6 @@
 id: 0znsf40d
 kind: event
 lang: nl
-path: /nl/events/2013/gpdfw13/grand-prix-dallas-fort-worth-2013-round-9-standings
 title: Grand Prix Dallas-Fort Worth 2013 Round 9 Standings
 published: '2013-12-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pcbwfcz7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-22-squees-legacy
 title: Squee's Legacy
 published: '2014-01-22'
 column_slug: daily-deck

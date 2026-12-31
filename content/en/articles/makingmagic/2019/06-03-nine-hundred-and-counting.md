@@ -2,7 +2,6 @@
 id: jn1hjc35
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/06-03-nine-hundred-and-counting
 title: Nine Hundred and Counting
 published: '2019-06-03'
 column_slug: makingmagic

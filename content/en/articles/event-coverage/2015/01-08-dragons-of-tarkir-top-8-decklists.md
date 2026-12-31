@@ -2,7 +2,6 @@
 id: c69904sd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/01-08-dragons-of-tarkir-top-8-decklists
 title: 'Dragons of Tarkir: Top 8 Decklists'
 published: '2015-01-08'
 column_slug: event-coverage

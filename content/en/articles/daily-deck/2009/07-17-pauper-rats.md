@@ -2,7 +2,6 @@
 id: mj6xbbxy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-17-pauper-rats
 title: Pauper Rats
 published: '2009-07-17'
 column_slug: daily-deck

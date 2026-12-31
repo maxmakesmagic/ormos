@@ -2,7 +2,6 @@
 id: 2ax7c2jp
 kind: article
 lang: es
-path: /es/articles/arcana/2003/07-23-eighth-edition-box-toppers
 title: Octava Edición box toppers
 published: '2003-09-04'
 column_slug: arcana

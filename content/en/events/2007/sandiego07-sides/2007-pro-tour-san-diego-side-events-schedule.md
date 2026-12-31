@@ -2,7 +2,6 @@
 id: 52sn7mhr
 kind: event
 lang: en
-path: /en/events/2007/sandiego07-sides/2007-pro-tour-san-diego-side-events-schedule
 title: 2007 Pro Tour-San Diego Side Events Schedule
 published: null
 column_slug: null

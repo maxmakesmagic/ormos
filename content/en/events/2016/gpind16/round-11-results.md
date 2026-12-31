@@ -2,7 +2,6 @@
 id: yn0ggk7s
 kind: event
 lang: en
-path: /en/events/2016/gpind16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-08-28'
 column_slug: null

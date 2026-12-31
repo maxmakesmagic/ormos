@@ -2,7 +2,6 @@
 id: zsbpqpdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-9-standings
 title: Round 9 Standings
 published: '2002-03-15'
 column_slug: event-coverage

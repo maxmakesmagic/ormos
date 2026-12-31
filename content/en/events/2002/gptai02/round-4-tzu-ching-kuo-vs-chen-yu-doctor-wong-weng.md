@@ -2,7 +2,6 @@
 id: x7j4vnzy
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-4-tzu-ching-kuo-vs-chen-yu-doctor-wong-weng
 title: 'Round 4: Tzu Ching Kuo vs. Chen-Yu "Doctor Wong" Weng'
 published: null
 column_slug: null

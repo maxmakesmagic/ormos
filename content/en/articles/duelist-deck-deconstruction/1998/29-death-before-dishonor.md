@@ -2,7 +2,6 @@
 id: 0f6b23ff
 kind: article
 lang: en
-path: /en/articles/duelist-deck-deconstruction/1998/29-death-before-dishonor
 title: 'Death Before Dishonor: Walk the Razor''s Edge with Suicide Black'
 published: '1998'
 column_slug: duelist-deck-deconstruction

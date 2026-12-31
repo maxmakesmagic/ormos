@@ -2,7 +2,6 @@
 id: e2h8d4p5
 kind: event
 lang: ja
-path: /ja/events/2003/sd04/2004-pro-toursan-diego-qualifiers-japan
 title: 2004 Pro Tour–San Diego Qualifiers - Japan
 published: null
 column_slug: null

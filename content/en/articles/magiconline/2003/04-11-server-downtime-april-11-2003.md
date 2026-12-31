@@ -2,7 +2,6 @@
 id: nd5hdpny
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/04-11-server-downtime-april-11-2003
 title: Server Downtime - April 11, 2003
 published: '2003-04-11'
 column_slug: magiconline

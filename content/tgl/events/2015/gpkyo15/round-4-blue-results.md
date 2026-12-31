@@ -2,7 +2,6 @@
 id: m2svx9fg
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-4-blue-results
 title: ROUND 4 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

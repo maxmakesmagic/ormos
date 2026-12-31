@@ -2,7 +2,6 @@
 id: x3jfyjmw
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-16-standings
 title: Round 16 Standings
 published: '2010-08-01'
 column_slug: null

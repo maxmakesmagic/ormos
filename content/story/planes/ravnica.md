@@ -2,7 +2,6 @@
 id: 1k99x1qg
 kind: story
 lang: en
-path: /story/planes/ravnica
 title: RAVNICA
 published: null
 authors: []

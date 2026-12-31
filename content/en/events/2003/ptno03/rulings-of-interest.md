@@ -2,7 +2,6 @@
 id: d9y9davg
 kind: event
 lang: en
-path: /en/events/2003/ptno03/rulings-of-interest
 title: Rulings Of Interest
 published: null
 column_slug: null

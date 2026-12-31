@@ -2,7 +2,6 @@
 id: 29zm632s
 kind: event
 lang: en
-path: /en/events/2013/ptthe/top-8-profiles
 title: Top 8 Profiles
 published: '2013-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xz57n5rg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-26-lands
 title: Lands!
 published: '2012-06-26'
 column_slug: daily-deck

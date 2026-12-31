@@ -2,7 +2,6 @@
 id: e5xqxjgy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/06-03-vorel-popularity-contest
 title: Vorel Popularity Contest
 published: '2014-06-03'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 7g3ybvy1
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/12-01-final-standings
 title: Final Standings
 published: '2013-12-01'
 column_slug: event-coverage

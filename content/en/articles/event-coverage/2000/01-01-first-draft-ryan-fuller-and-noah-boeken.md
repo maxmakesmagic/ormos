@@ -2,7 +2,6 @@
 id: 2ktxwscc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-first-draft-ryan-fuller-and-noah-boeken
 title: 'First Draft: Ryan Fuller and Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

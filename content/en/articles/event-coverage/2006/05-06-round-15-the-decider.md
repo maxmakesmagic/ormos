@@ -2,7 +2,6 @@
 id: g911qbfp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-15-the-decider
 title: 'Round 15: The Decider!'
 published: '2006-05-06'
 column_slug: event-coverage

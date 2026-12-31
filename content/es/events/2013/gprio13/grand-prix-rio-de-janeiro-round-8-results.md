@@ -2,7 +2,6 @@
 id: m6brhv9n
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-8-results
 title: Grand Prix Rio De Janeiro Round 8 Results
 published: '2013-03-09'
 column_slug: null

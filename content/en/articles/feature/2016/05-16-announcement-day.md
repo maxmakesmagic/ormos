@@ -2,7 +2,6 @@
 id: jpv6gzf3
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-16-announcement-day
 title: Announcement Day
 published: '2016-05-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9r52j4sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-26-round-6-results
 title: Round 6 Results
 published: '2005-08-26'
 column_slug: event-coverage

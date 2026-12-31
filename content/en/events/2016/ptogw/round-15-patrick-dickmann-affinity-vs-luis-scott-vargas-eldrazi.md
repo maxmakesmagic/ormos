@@ -2,7 +2,6 @@
 id: ycr3g1xr
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-15-patrick-dickmann-affinity-vs-luis-scott-vargas-eldrazi
 title: 'Round 15: Patrick Dickmann (Affinity) vs. Luis Scott-Vargas (Eldrazi)'
 published: '2016-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0j53t764
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2014/05-09-pt-journey-into-nyx-coverage-roundtable
 title: PT Journey into Nyx Coverage Roundtable
 published: '2014-05-09'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: vn51wvrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-1-team-standings
 title: Round 1 Team Standings
 published: '2003-08-06'
 column_slug: event-coverage

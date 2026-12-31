@@ -2,7 +2,6 @@
 id: 2k2s1vgt
 kind: event
 lang: en
-path: /en/events/2021/standard-mocs-2018-06-10/standard-mocs
 title: Standard MOCS
 published: '2018-06-10'
 column_slug: null

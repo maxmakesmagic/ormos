@@ -2,7 +2,6 @@
 id: 4pc69fb6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-13-round-6-results
 title: Round 6 Results
 published: '2002-07-13'
 column_slug: event-coverage

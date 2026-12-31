@@ -2,7 +2,6 @@
 id: zn8z6hpc
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-of-gp-lyon-zn8z6hpc
 title: Top 32 Decklists of GP Lyon
 published: 2018-02-18
 event_code: null

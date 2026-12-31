@@ -2,7 +2,6 @@
 id: nxke3t4s
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ncqvp98
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/10-23-its-beginning-to-look-a-lot-like-grixis
 title: It's Beginning to Look a Lot like Grixis
 published: '2008-10-23'
 column_slug: top-decks

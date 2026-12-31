@@ -2,7 +2,6 @@
 id: tr3hvm9t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/03-02-magic-the-next-generation
 title: 'Magic: The Next Generation'
 published: '2004-03-02'
 column_slug: seriousfun

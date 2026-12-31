@@ -2,7 +2,6 @@
 id: a4thtpwk
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-5-standings-green
 title: Grand Prix Turin Round 5 Standings (Green)
 published: '2012-03-31'
 column_slug: null

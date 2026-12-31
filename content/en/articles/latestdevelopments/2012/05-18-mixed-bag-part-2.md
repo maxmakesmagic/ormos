@@ -2,7 +2,6 @@
 id: ncrd67e5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/05-18-mixed-bag-part-2
 title: Mixed Bag, Part 2
 published: '2012-05-18'
 column_slug: latestdevelopments

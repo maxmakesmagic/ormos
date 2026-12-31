@@ -2,7 +2,6 @@
 id: 67a1bbfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-13-results
 title: Grand Prix ManilaRound 13 Results
 published: '2012-06-17'
 column_slug: event-coverage

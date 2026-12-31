@@ -2,7 +2,6 @@
 id: tqf0dn07
 kind: article
 lang: en
-path: /en/articles/rules-update/2003/07-08-eighth-edition-rules-update
 title: Eighth Edition Rules Update
 published: '2003-07-08'
 column_slug: rules-update

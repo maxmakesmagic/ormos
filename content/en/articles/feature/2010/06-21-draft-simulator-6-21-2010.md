@@ -2,7 +2,6 @@
 id: 2ge1571q
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-21-draft-simulator-6-21-2010
 title: 'Draft Simulator: 6/21/2010'
 published: '2010-06-21'
 column_slug: feature

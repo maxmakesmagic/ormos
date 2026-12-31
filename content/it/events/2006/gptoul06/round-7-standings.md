@@ -2,7 +2,6 @@
 id: h5tfnm0h
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

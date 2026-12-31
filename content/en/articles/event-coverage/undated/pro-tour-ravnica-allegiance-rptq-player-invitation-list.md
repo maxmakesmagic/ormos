@@ -2,7 +2,6 @@
 id: hqcrnfq7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-ravnica-allegiance-rptq-player-invitation-list
 title: Pro Tour Ravnica Allegiance RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

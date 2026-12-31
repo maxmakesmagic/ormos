@@ -2,7 +2,6 @@
 id: ptesfbjj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-13-week-in-review-121-7
 title: Week In Review： 12月１日～７日
 published: '2003-01-13'
 column_slug: event-coverage

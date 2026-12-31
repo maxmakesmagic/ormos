@@ -2,7 +2,6 @@
 id: 2mxm4kqs
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-06-grand-prix-kansas-city-round-6-pairings
 title: Grand Prix Kansas City Round 6 Pairings
 published: '2013-07-06'
 column_slug: event-coverage

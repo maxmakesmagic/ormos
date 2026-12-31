@@ -2,7 +2,6 @@
 id: 61ttgsgr
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-06-under-pressure
 title: Under Pressure
 published: '2005-10-06'
 column_slug: feature

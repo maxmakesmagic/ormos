@@ -2,7 +2,6 @@
 id: 5g0apytm
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5mkcpaze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-14-feature-match-elizabeth-lempicki-vs-mike-turian
 title: Round 14 Feature Match - Elizabeth Lempicki vs. Mike Turian
 published: '2002-05-12'
 column_slug: event-coverage

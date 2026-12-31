@@ -2,7 +2,6 @@
 id: yfjwzhg3
 kind: event
 lang: en
-path: /en/events/2012/gpauc12/macmurdos-opponents-get-their-pineapple-lumps
 title: MacMurdo's Opponents Get Their Pineapple Lumps
 published: '2012-11-02'
 column_slug: null

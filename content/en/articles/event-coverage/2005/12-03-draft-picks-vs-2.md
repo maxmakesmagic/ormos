@@ -2,7 +2,6 @@
 id: wtadbwdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-draft-picks-vs-2
 title: 'Draft Picks: 日本代表 vs. アメリカ代表'
 published: '2005-12-03'
 column_slug: event-coverage

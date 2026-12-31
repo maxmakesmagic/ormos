@@ -2,7 +2,6 @@
 id: 0m0146ap
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-4-green-results
 title: Round 4 Green Results
 published: '2010-05-22'
 column_slug: null

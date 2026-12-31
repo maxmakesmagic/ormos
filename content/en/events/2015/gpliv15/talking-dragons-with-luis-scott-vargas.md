@@ -2,7 +2,6 @@
 id: 89cbyy7z
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/talking-dragons-with-luis-scott-vargas
 title: Talking Dragons with Luis Scott-Vargas
 published: '2015-03-07'
 column_slug: null

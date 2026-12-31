@@ -2,7 +2,6 @@
 id: swb09x30
 kind: event
 lang: it
-path: /it/events/2015/gpkra15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-04-18'
 column_slug: null

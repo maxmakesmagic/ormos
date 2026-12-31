@@ -2,7 +2,6 @@
 id: ppbhj3d7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-31-pro-tourberlin-round-8-standings
 title: Pro Tour–Berlin Round 8 Standings
 published: '2008-10-31'
 column_slug: event-coverage

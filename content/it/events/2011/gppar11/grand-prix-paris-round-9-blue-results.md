@@ -2,7 +2,6 @@
 id: 45ne3f6v
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-9-blue-results
 title: Grand Prix Paris Round 9 Blue Results
 published: '2011-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m4ct6wm4
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-07-magic-sculptures
 title: Magic Sculptures
 published: '2010-05-07'
 column_slug: feature

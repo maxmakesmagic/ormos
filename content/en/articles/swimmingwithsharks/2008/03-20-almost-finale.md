@@ -2,7 +2,6 @@
 id: dx92cwxs
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/03-20-almost-finale
 title: Almost Finale
 published: '2008-03-20'
 column_slug: swimmingwithsharks

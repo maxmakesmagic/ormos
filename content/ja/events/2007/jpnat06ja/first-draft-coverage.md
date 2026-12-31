@@ -2,7 +2,6 @@
 id: dack93d5
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/first-draft-coverage
 title: 'First Draft Coverage : 王者のドラフトとマナベース'
 published: null
 column_slug: null

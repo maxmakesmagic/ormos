@@ -2,7 +2,6 @@
 id: pw3hzbr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/03-18-grand-prix-paris
 title: Grand Prix Paris
 published: '2016-03-18'
 column_slug: event-coverage

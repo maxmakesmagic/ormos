@@ -2,7 +2,6 @@
 id: hsgp2ws9
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/11-02-oath-of-the-gatewatch-rptq-bangkok
 title: Oath of the Gatewatch RPTQ Bangkok
 published: '2015-11-02'
 column_slug: rptq-top-8-decklists

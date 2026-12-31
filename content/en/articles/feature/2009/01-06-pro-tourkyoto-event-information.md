@@ -2,7 +2,6 @@
 id: 3wx1bngw
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-06-pro-tourkyoto-event-information
 title: Pro Tour–Kyoto Event Information
 published: '2009-01-06'
 column_slug: feature

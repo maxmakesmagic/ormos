@@ -2,7 +2,6 @@
 id: w33saajh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-26-standard-premier-106451710
 title: 'Standard Premier #106451710'
 published: '2010-03-26'
 column_slug: magic-online-results

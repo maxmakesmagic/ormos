@@ -2,7 +2,6 @@
 id: fh7haf1a
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

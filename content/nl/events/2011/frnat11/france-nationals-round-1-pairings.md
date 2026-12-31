@@ -2,7 +2,6 @@
 id: 8dzw8acs
 kind: event
 lang: nl
-path: /nl/events/2011/frnat11/france-nationals-round-1-pairings
 title: 'France Nationals: Round 1 Pairings'
 published: '2011-07-22'
 column_slug: null

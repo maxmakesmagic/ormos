@@ -2,7 +2,6 @@
 id: 8happfdx
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

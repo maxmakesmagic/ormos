@@ -2,7 +2,6 @@
 id: yvwk80z0
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-03-know-your-pools
 title: Know Your Pools
 published: '2013-08-03'
 column_slug: feature

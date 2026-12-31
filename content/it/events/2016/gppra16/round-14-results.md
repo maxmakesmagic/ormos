@@ -2,7 +2,6 @@
 id: 1v99qce0
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-06-12'
 column_slug: null

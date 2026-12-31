@@ -2,7 +2,6 @@
 id: rswhsp0f
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-6-standings
 title: Grand Prix Boston Round 6 Standings
 published: '2012-08-25'
 column_slug: null

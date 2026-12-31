@@ -2,7 +2,6 @@
 id: sry4ka4m
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-02-lexicon-fifth-dawn-edition
 title: 'Lexicon: Fifth Dawn Edition'
 published: '2004-06-02'
 column_slug: arcana

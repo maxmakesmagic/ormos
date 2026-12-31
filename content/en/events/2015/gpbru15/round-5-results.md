@@ -2,7 +2,6 @@
 id: 0w334nnz
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1hgkhmm4
 kind: event
 lang: en
-path: /en/events/2002/qmark/1hgkhmm4
 title: Untitled document
 published: null
 column_slug: null

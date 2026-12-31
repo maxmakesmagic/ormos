@@ -2,7 +2,6 @@
 id: zg7q06g8
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-29-vintage-super-league-year-end-recap
 title: Vintage Super League Year-End Recap
 published: '2015-04-29'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: mxqwbmyd
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/semifinal-draft-phoenix-foundation-vs-slay-pillage-gerard
 title: 'Semifinal Draft: Phoenix Foundation vs. Slay Pillage Gerard'
 published: null
 column_slug: null

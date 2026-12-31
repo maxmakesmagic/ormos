@@ -2,7 +2,6 @@
 id: 9m7ba98b
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: '2008-07-26'
 column_slug: event-coverage

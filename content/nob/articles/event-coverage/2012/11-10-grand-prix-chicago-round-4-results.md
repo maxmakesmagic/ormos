@@ -2,7 +2,6 @@
 id: vpj2sqds
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-10-grand-prix-chicago-round-4-results
 title: Grand Prix Chicago Round 4 Results
 published: '2012-11-10'
 column_slug: event-coverage

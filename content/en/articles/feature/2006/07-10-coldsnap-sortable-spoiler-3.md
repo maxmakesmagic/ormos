@@ -2,7 +2,6 @@
 id: sceq6g82
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-10-coldsnap-sortable-spoiler-3
 title: Coldsnap Sortable Spoiler
 published: '2006-07-10'
 column_slug: feature

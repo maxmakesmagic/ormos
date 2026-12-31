@@ -2,7 +2,6 @@
 id: 2r2v406w
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

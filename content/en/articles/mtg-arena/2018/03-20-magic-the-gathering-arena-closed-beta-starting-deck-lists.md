@@ -2,7 +2,6 @@
 id: p4tvgwf6
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/03-20-magic-the-gathering-arena-closed-beta-starting-deck-lists
 title: 'Magic: The Gathering Arena Closed Beta Starting Deck Lists'
 published: '2018-03-20'
 column_slug: mtg-arena

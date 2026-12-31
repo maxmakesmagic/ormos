@@ -2,7 +2,6 @@
 id: rseyrp4g
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-13-regis-lavoisier-vs-fabien-francois
 title: 'Round 13: Regis Lavoisier vs. Fabien Francois'
 published: null
 column_slug: null

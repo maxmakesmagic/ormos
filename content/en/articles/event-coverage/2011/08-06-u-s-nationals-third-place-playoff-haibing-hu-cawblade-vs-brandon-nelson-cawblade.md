@@ -2,7 +2,6 @@
 id: 26w9wydb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-u-s-nationals-third-place-playoff-haibing-hu-cawblade-vs-brandon-nelson-cawblade
 title: 'U.S. Nationals: Third Place Playoff – Haibing Hu (CawBlade) vs. Brandon Nelson
   (CawBlade)'
 published: '2011-08-06'

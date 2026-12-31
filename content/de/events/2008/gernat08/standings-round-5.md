@@ -2,7 +2,6 @@
 id: hm1qxzgx
 kind: event
 lang: de
-path: /de/events/2008/gernat08/standings-round-5
 title: Standings Round 5
 published: '2008-08-29'
 column_slug: null

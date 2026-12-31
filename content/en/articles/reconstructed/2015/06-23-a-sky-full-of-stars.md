@@ -2,7 +2,6 @@
 id: 20vw2z59
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/06-23-a-sky-full-of-stars
 title: A Sky Full of Stars
 published: '2015-06-23'
 column_slug: reconstructed

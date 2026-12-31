@@ -2,7 +2,6 @@
 id: kra97vkf
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2014-09-17/standard-daily
 title: Standard Daily
 published: '2014-09-17'
 column_slug: null

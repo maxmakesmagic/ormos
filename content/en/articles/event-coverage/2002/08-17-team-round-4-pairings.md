@@ -2,7 +2,6 @@
 id: ktagqm22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-4-pairings
 title: Team Round 4 Pairings
 published: '2002-08-17'
 column_slug: event-coverage

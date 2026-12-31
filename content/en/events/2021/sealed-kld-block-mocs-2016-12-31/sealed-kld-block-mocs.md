@@ -2,7 +2,6 @@
 id: qcqnmp0z
 kind: event
 lang: en
-path: /en/events/2021/sealed-kld-block-mocs-2016-12-31/sealed-kld-block-mocs
 title: Sealed KLD Block MOCS
 published: '2016-12-31'
 column_slug: null

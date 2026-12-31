@@ -2,7 +2,6 @@
 id: drzt25jt
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-the-heros-journey-to-king-of-the-hill
 title: THE HERO'S JOURNEY TO KING OF THE HILL
 published: '2014-05-16'
 column_slug: feature

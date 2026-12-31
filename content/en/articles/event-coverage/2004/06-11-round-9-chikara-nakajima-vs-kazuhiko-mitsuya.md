@@ -2,7 +2,6 @@
 id: e1tr28pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-11-round-9-chikara-nakajima-vs-kazuhiko-mitsuya
 title: 'Round 9: Chikara Nakajima vs. Kazuhiko Mitsuya'
 published: '2004-06-11'
 column_slug: event-coverage

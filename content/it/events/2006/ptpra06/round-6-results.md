@@ -2,7 +2,6 @@
 id: zt9rpc5f
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

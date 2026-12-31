@@ -2,7 +2,6 @@
 id: 5dm0yb40
 kind: article
 lang: en
-path: /en/articles/polls/undated/cards-as-movies
 title: Cards as Movies
 published: null
 column_slug: polls

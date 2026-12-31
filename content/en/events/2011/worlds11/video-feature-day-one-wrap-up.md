@@ -2,7 +2,6 @@
 id: ry32x6g3
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2011-11-17'
 column_slug: null

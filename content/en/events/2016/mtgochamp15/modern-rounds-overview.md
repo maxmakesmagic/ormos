@@ -2,7 +2,6 @@
 id: jvffx2m5
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/modern-rounds-overview
 title: Modern Rounds Overview
 published: '2016-05-15'
 column_slug: null

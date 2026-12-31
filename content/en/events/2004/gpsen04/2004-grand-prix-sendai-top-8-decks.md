@@ -2,7 +2,6 @@
 id: merbvask
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/2004-grand-prix-sendai-top-8-decks
 title: 2004 Grand Prix Sendai Top 8 Decks
 published: null
 column_slug: null

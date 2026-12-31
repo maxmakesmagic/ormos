@@ -2,7 +2,6 @@
 id: 36mw62vj
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sg9d4n9m
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/07-28-still-alive
 title: Still Alive
 published: '2015-07-28'
 column_slug: my-favorite-flavor

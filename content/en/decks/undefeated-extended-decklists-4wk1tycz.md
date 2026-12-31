@@ -2,7 +2,6 @@
 id: 4wk1tycz
 kind: deck
 lang: en
-path: /en/decks/undefeated-extended-decklists-4wk1tycz
 title: UNDEFEATED EXTENDED DECKLISTS
 published: 2008-12-14
 event_code: null

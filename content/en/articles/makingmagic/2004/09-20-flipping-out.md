@@ -2,7 +2,6 @@
 id: ff57enm2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/09-20-flipping-out
 title: Flipping Out
 published: '2004-09-20'
 column_slug: makingmagic

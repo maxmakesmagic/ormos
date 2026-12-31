@@ -2,7 +2,6 @@
 id: 54jv2n0r
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

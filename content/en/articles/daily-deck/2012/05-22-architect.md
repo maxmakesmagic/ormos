@@ -2,7 +2,6 @@
 id: 57a5gfyk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-22-architect
 title: Architect
 published: '2012-05-22'
 column_slug: daily-deck

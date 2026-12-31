@@ -2,7 +2,6 @@
 id: tgj612nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-24-sideboard-magazine-ceases-publication
 title: Sideboard Magazine Ceases Publication
 published: '2003-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 44y88xpq
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-22-wallpaper-of-the-week-eternal-dominion
 title: 'Wallpaper of the Week: Eternal Dominion'
 published: '2005-07-22'
 column_slug: arcana

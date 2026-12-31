@@ -2,7 +2,6 @@
 id: 52hnsmfd
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2007/10-24-les-arpenteurs-demasques
 title: Les arpenteurs démasqués
 published: '2007-10-24'
 column_slug: tastethemagic

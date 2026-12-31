@@ -2,7 +2,6 @@
 id: gbjkx3p7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/04-02-this-land-is-your-land
 title: This Land Is Your Land
 published: '2002-04-02'
 column_slug: seriousfun

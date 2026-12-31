@@ -2,7 +2,6 @@
 id: bfttqyzp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-04-grand-prix-barcelona-event-information
 title: Grand Prix Barcelona Event Information
 published: '2013-12-04'
 column_slug: feature

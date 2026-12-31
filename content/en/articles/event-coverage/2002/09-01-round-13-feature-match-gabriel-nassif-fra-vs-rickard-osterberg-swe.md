@@ -2,7 +2,6 @@
 id: adc4p3kg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-13-feature-match-gabriel-nassif-fra-vs-rickard-osterberg-swe
 title: 'Round 13 Feature Match: Gabriel Nassif (FRA) vs Rickard Osterberg (SWE)'
 published: '2002-09-01'
 column_slug: event-coverage

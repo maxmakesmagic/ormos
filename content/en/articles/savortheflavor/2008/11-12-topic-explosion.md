@@ -2,7 +2,6 @@
 id: dbb8518g
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/11-12-topic-explosion
 title: Topic Explosion
 published: '2008-11-12'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 53dje0he
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-02-26'
 column_slug: null

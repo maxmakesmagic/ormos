@@ -2,7 +2,6 @@
 id: wt1vr0xx
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

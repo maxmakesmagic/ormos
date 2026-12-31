@@ -2,7 +2,6 @@
 id: f7pjkaxq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-08-16-vs-daniel-zink
 title: 'ラウンド 16: 岡本尋 vs. Daniel Zink'
 published: '2003-08-08'
 column_slug: event-coverage

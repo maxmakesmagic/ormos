@@ -2,7 +2,6 @@
 id: bb1nzzv7
 kind: event
 lang: it
-path: /it/events/2014/gpsto14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7nbt1cjz
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-07-friday-nights-jeskai-mysteries
 title: Friday Nights—"Jeskai Mysteries"
 published: '2014-11-07'
 column_slug: feature

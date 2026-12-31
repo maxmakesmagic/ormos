@@ -2,7 +2,6 @@
 id: ddh4rm7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-extended-metagame-breakdown-and-rogue-decks
 title: Extended Metagame Breakdown and Rogue Decks
 published: '2007-10-14'
 column_slug: event-coverage

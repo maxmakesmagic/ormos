@@ -2,7 +2,6 @@
 id: rghn22mr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-09-live-coverage-of-the-2004-grand-prix-austin-19
 title: Live Coverage of the 2004 Grand Prix Austin
 published: '2004-10-09'
 column_slug: event-coverage

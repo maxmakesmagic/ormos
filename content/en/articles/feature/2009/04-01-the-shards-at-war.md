@@ -2,7 +2,6 @@
 id: gpjyrfjb
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-01-the-shards-at-war
 title: The Shards at War
 published: '2009-04-01'
 column_slug: feature

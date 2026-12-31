@@ -2,7 +2,6 @@
 id: jp82pkgf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-5-results
 title: Round 5 Results
 published: '2003-03-21'
 column_slug: event-coverage

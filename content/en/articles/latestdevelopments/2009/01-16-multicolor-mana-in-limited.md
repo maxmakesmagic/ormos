@@ -2,7 +2,6 @@
 id: m7xwnt6g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/01-16-multicolor-mana-in-limited
 title: Multicolor Mana in Limited
 published: '2009-01-16'
 column_slug: latestdevelopments

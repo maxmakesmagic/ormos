@@ -2,7 +2,6 @@
 id: sqarz4gz
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-29-metagame-mentor-modern-with-dominaria-united
 title: 'Metagame Mentor: Modern with Dominaria United'
 published: '2022-09-29'
 column_slug: feature

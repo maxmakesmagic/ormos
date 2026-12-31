@@ -2,7 +2,6 @@
 id: kzrsfqqg
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-18-the-february-18-2016-update
 title: The February 18, 2016 Update
 published: '2016-02-18'
 column_slug: daily-magic-update

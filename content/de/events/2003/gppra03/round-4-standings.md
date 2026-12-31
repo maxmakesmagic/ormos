@@ -2,7 +2,6 @@
 id: ms48v4t0
 kind: event
 lang: de
-path: /de/events/2003/gppra03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

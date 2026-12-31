@@ -2,7 +2,6 @@
 id: qr19mpzp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-round-11-object-of-affection-vs-cleemans-fan-club
 title: 'Round 11: Object of Affection vs. Cleeman’s Fan Club'
 published: '2003-06-08'
 column_slug: event-coverage

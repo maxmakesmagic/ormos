@@ -2,7 +2,6 @@
 id: 4fj8segr
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-2-team-standings
 title: 2011 World Championships Round 2 Team Standings
 published: '2011-11-17'
 column_slug: null

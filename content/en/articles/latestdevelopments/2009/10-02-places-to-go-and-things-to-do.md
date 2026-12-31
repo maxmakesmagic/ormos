@@ -2,7 +2,6 @@
 id: 0a98erz8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/10-02-places-to-go-and-things-to-do
 title: Places to Go and Things to Do
 published: '2009-10-02'
 column_slug: latestdevelopments

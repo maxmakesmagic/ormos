@@ -2,7 +2,6 @@
 id: 03wkwv13
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-06-11'
 column_slug: null

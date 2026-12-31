@@ -2,7 +2,6 @@
 id: 58722bp0
 kind: event
 lang: jav
-path: /jav/events/2008/release-eu-east/conflux-launch-party-schedule
 title: Conflux Launch Party Schedule
 published: null
 column_slug: null

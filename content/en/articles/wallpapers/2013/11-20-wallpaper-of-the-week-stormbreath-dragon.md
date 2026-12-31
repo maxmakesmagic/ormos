@@ -2,7 +2,6 @@
 id: 0xve002m
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/11-20-wallpaper-of-the-week-stormbreath-dragon
 title: 'Wallpaper of the Week: Stormbreath Dragon'
 published: '2013-11-20'
 column_slug: wallpapers

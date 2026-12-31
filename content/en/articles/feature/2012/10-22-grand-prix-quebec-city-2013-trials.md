@@ -2,7 +2,6 @@
 id: hejy19s5
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-22-grand-prix-quebec-city-2013-trials
 title: Grand Prix Quebec City 2013 Trials
 published: '2012-10-22'
 column_slug: feature

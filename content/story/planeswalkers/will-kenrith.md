@@ -2,7 +2,6 @@
 id: '18452505'
 kind: story
 lang: en
-path: /story/planeswalkers/will-kenrith
 title: Will Kenrith
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: kc67jsh9
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2008/11-20-decks-of-the-week-11-20-2008
 title: 'Decks of the Week: 11/20/2008'
 published: '2008-11-20'
 column_slug: decks-of-the-week

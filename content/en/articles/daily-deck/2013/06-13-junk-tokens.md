@@ -2,7 +2,6 @@
 id: bdhphkvm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-13-junk-tokens
 title: Junk Tokens
 published: '2013-06-13'
 column_slug: daily-deck

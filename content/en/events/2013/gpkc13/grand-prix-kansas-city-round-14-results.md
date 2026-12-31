@@ -2,7 +2,6 @@
 id: z44bb4m9
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-14-results
 title: Grand Prix Kansas City Round 14 Results
 published: '2013-07-07'
 column_slug: null

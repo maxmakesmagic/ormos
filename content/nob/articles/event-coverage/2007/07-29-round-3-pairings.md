@@ -2,7 +2,6 @@
 id: q3t5wf26
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-3-pairings
 title: Round 3 Pairings
 published: '2007-07-29'
 column_slug: event-coverage

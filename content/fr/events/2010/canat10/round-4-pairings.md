@@ -2,7 +2,6 @@
 id: 8k39w9sz
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-07-24'
 column_slug: null

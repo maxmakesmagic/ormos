@@ -2,7 +2,6 @@
 id: yb5pjqpb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-deck-tech-the-rock
 title: 'Deck Tech: The Rock'
 published: '2002-11-09'
 column_slug: event-coverage

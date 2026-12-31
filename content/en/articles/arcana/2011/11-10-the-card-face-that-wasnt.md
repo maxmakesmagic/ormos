@@ -2,7 +2,6 @@
 id: ckcb3c85
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-10-the-card-face-that-wasnt
 title: The Card Face That Wasn't
 published: '2011-11-10'
 column_slug: arcana

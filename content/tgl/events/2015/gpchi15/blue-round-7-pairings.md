@@ -2,7 +2,6 @@
 id: c865t9gh
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/blue-round-7-pairings
 title: BLUE ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

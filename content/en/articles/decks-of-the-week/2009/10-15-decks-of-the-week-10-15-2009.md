@@ -2,7 +2,6 @@
 id: 90g4g9zv
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/10-15-decks-of-the-week-10-15-2009
 title: 'Decks of the Week: 10/15/2009'
 published: '2009-10-15'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: 2zzb4znk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-20-2010-national-qualifiers-oklahoma-standard
 title: '2010 National Qualifiers: Oklahoma, Standard'
 published: '2010-05-20'
 column_slug: event-coverage

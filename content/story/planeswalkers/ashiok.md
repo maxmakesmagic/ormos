@@ -2,7 +2,6 @@
 id: 178kymcy
 kind: story
 lang: en
-path: /story/planeswalkers/ashiok
 title: ASHIOK
 published: null
 authors: []

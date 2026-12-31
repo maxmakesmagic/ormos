@@ -2,7 +2,6 @@
 id: 3tcfrmdy
 kind: event
 lang: en
-path: /en/events/2017/ptaer/first-time-first-team
 title: First Time, First Team
 published: '2017-02-03'
 column_slug: null

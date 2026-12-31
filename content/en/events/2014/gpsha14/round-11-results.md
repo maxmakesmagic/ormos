@@ -2,7 +2,6 @@
 id: z19pkr3g
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-10-05'
 column_slug: null

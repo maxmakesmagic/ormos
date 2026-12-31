@@ -2,7 +2,6 @@
 id: d4j5hkz6
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-02-25'
 column_slug: null

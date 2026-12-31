@@ -2,7 +2,6 @@
 id: fyq98t01
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-05-fuel-for-the-fire-part-i
 title: Fuel for the Fire Part I
 published: '2008-11-05'
 column_slug: feature

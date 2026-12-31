@@ -2,7 +2,6 @@
 id: y2hh0ekg
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-24-sketches-omnibian-2
 title: 'Sketches: Omnibian'
 published: '2006-04-24'
 column_slug: arcana

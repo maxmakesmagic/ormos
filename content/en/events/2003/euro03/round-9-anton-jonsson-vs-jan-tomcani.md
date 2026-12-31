@@ -2,7 +2,6 @@
 id: f5fx3916
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-9-anton-jonsson-vs-jan-tomcani
 title: 'Round 9: Anton Jonsson vs. Jan Tomcani'
 published: null
 column_slug: null

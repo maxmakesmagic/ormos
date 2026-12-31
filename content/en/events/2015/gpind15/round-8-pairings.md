@@ -2,7 +2,6 @@
 id: 5qcdx6zk
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-8-pairings
 title: Round 8 Pairings
 published: '2015-10-31'
 column_slug: null

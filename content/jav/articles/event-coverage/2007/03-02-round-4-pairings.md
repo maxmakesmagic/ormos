@@ -2,7 +2,6 @@
 id: k9pwz3ez
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-02-round-4-pairings
 title: Round 4 Pairings
 published: '2007-03-02'
 column_slug: event-coverage

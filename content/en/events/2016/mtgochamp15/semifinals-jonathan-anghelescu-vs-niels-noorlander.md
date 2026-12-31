@@ -2,7 +2,6 @@
 id: wpmrkfeh
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/semifinals-jonathan-anghelescu-vs-niels-noorlander
 title: 'Semifinals: Jonathan Anghelescu vs. Niels Noorlander'
 published: '2016-05-15'
 column_slug: null

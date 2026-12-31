@@ -2,7 +2,6 @@
 id: k5br2an6
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-9-standings
 title: Pro Tour–San Diego Round 9 Standings
 published: '2010-02-20'
 column_slug: null

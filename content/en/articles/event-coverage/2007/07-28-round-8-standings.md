@@ -2,7 +2,6 @@
 id: ks47w5zx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-8-standings
 title: Round 8 Standings
 published: '2007-07-28'
 column_slug: event-coverage

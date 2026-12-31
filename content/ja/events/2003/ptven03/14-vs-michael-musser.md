@@ -2,7 +2,6 @@
 id: mv8t3q0d
 kind: event
 lang: ja
-path: /ja/events/2003/ptven03/14-vs-michael-musser
 title: 'ラウンド 14: 三津家和彦 vs. Michael Musser'
 published: null
 column_slug: null

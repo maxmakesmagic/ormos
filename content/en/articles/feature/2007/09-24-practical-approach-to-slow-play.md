@@ -2,7 +2,6 @@
 id: j404h9sj
 kind: article
 lang: en
-path: /en/articles/feature/2007/09-24-practical-approach-to-slow-play
 title: Practical Approach to Slow Play
 published: '2007-09-24'
 column_slug: feature

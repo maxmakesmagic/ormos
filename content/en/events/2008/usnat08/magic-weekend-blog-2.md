@@ -2,7 +2,6 @@
 id: caexy18q
 kind: event
 lang: en
-path: /en/events/2008/usnat08/magic-weekend-blog-2
 title: Magic Weekend Blog
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: npk4qret
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

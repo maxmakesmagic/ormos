@@ -2,7 +2,6 @@
 id: bbsenhpr
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/08-30-we-are-the-champions-my-friend
 title: ’我らがチャンピオンだ、我が友よ
 published: '2004-08-30'
 column_slug: feature

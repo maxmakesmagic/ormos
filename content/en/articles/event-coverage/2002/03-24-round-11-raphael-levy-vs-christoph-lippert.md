@@ -2,7 +2,6 @@
 id: rw77hgft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-11-raphael-levy-vs-christoph-lippert
 title: 'Round 11: Raphaël Lévy vs. Christoph Lippert'
 published: '2002-03-24'
 column_slug: event-coverage

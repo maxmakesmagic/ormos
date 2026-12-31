@@ -2,7 +2,6 @@
 id: 9v02kb24
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2014/11-28-dont-miss-it
 title: Don't Miss It!
 published: '2014-11-28'
 column_slug: viewing-guide

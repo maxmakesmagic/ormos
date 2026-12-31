@@ -2,7 +2,6 @@
 id: 1nkcd3rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-14-pairings
 title: Grand Prix-Nashville Round 14 Pairings
 published: '2010-11-20'
 column_slug: event-coverage

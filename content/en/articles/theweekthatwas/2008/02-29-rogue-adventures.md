@@ -2,7 +2,6 @@
 id: eqyqanaj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/02-29-rogue-adventures
 title: Rogue Adventures
 published: '2008-02-29'
 column_slug: theweekthatwas

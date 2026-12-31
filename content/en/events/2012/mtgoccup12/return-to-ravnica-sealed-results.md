@@ -2,7 +2,6 @@
 id: p3xa7qy4
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/return-to-ravnica-sealed-results
 title: Return to Ravnica Sealed Results
 published: '2012-10-26'
 column_slug: null

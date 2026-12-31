@@ -2,7 +2,6 @@
 id: c13594m0
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-3-vs-2
 title: 'Round 3: 鈴木 貴大（東京） vs. 三原 槙仁（大分）'
 published: null
 column_slug: null

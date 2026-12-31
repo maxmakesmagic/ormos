@@ -2,7 +2,6 @@
 id: tsbvmd32
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/going-for-gold-again-team-denmark
 title: 'Going for Gold Again: Team Denmark'
 published: '2018-12-15'
 column_slug: null

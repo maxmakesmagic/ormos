@@ -2,7 +2,6 @@
 id: wft2wrce
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-07-dragons-of-the-coast
 title: Dragons of the Coast
 published: '2015-04-07'
 column_slug: arcana

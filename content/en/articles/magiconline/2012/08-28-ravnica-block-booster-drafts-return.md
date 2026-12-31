@@ -2,7 +2,6 @@
 id: 6t1s8nf1
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/08-28-ravnica-block-booster-drafts-return
 title: Ravnica Block Booster Drafts Return
 published: '2012-08-28'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: yvvbr1qh
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wm85gc8c
 kind: event
 lang: de
-path: /de/events/2002/gpmil02/round-8-results-5
 title: Round 8 Results
 published: null
 column_slug: null

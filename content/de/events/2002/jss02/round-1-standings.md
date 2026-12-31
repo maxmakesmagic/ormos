@@ -2,7 +2,6 @@
 id: e03csgwm
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: znjanry2
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/06-13-the-june-13-2017-update
 title: The June 13, 2017 Update
 published: '2017-06-13'
 column_slug: daily-magic-update

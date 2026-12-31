@@ -2,7 +2,6 @@
 id: jgy6ac7m
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-weatherlight-crash-course
 title: Weatherlight Crash Course
 published: '2007-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: amycje62
 kind: event
 lang: en
-path: /en/events/2014/gporl14/sample-sealed-build-melissa-detora
 title: 'SAMPLE SEALED BUILD: MELISSA DETORA'
 published: '2014-10-04'
 column_slug: null

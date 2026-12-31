@@ -2,7 +2,6 @@
 id: mvqfxpve
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

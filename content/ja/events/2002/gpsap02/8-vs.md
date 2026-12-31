@@ -2,7 +2,6 @@
 id: mv5ejvvf
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/8-vs
 title: 'ラウンド 8: 山野智也 vs. 海老江邦敬'
 published: null
 column_slug: null

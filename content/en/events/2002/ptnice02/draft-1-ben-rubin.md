@@ -2,7 +2,6 @@
 id: jqadfdmy
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-1-ben-rubin
 title: 'Draft 1: Ben Rubin'
 published: null
 column_slug: null

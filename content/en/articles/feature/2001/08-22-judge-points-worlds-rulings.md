@@ -2,7 +2,6 @@
 id: 5h8q6h49
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-22-judge-points-worlds-rulings
 title: 'JUDGE POINTS: Worlds Rulings'
 published: '2001-08-22'
 column_slug: feature

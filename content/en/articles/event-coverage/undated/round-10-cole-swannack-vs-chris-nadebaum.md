@@ -2,7 +2,6 @@
 id: 465755dd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-cole-swannack-vs-chris-nadebaum
 title: 'Round 10: Cole Swannack vs. Chris Nadebaum'
 published: null
 column_slug: event-coverage

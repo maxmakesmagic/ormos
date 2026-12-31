@@ -2,7 +2,6 @@
 id: 0p74qjge
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-2-vs-david-brucker
 title: 'ラウンド 2 : 石田格 vs. David Brucker'
 published: '2003-01-17'
 column_slug: event-coverage

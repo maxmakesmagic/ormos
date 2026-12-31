@@ -2,7 +2,6 @@
 id: wrq5ckrg
 kind: event
 lang: en
-path: /en/events/2012/gplin12/grand-prix-lincoln-2012-round-9-pairings
 title: Grand Prix Lincoln 2012 - Round 9 Pairings
 published: '2012-02-18'
 column_slug: null

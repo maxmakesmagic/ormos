@@ -2,7 +2,6 @@
 id: 4ep2y0nk
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-17-eighth-edition-rollout-portal-three-kingdoms
 title: Eighth Edition Rollout - Portal Three Kingdoms
 published: '2003-06-17'
 column_slug: eighthedition

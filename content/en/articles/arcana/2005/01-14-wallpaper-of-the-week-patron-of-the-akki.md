@@ -2,7 +2,6 @@
 id: j2ns6gpy
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-14-wallpaper-of-the-week-patron-of-the-akki
 title: 'Wallpaper of the Week: Patron of the Akki'
 published: '2005-01-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4dh4k9gw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-round-8-pairings
 title: Round 8 Pairings
 published: '2002-06-15'
 column_slug: event-coverage

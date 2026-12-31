@@ -2,7 +2,6 @@
 id: 22h1jkvw
 kind: event
 lang: en
-path: /en/events/2006/hon05ptq/pro-tourhonolulu-qualifying-season-top-8-decklists-8
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nqj73a4v
 kind: article
 lang: en
-path: /en/articles/decks/2015/10-11-sugaya-hironobu-white-black
 title: Sugaya Hironobu - White-Black
 published: '2015-10-11'
 column_slug: decks

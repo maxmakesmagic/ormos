@@ -2,7 +2,6 @@
 id: h0xvezmn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/03-07-the-march-7-2016-update
 title: The March 7, 2016 Update
 published: '2016-03-07'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: 6httn55p
 kind: event
 lang: nl
-path: /nl/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-1-pairings
 title: Grand Prix Minneapolis 2014 Coverage Round 1 Pairings
 published: '2014-05-10'
 column_slug: null

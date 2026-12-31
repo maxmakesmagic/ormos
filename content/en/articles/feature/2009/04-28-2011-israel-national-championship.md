@@ -2,7 +2,6 @@
 id: pfs269xp
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-28-2011-israel-national-championship
 title: 2011 Israel National Championship
 published: '2009-04-28'
 column_slug: feature

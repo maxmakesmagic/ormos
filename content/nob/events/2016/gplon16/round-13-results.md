@@ -2,7 +2,6 @@
 id: q70zdt9y
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-10-08'
 column_slug: null

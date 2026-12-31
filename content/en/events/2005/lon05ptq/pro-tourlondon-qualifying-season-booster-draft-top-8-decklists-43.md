@@ -2,7 +2,6 @@
 id: pn6qjvns
 kind: event
 lang: en
-path: /en/events/2005/lon05ptq/pro-tourlondon-qualifying-season-booster-draft-top-8-decklists-43
 title: 'Pro Tour–London Qualifying Season: Booster Draft Top 8 Decklists'
 published: null
 column_slug: null

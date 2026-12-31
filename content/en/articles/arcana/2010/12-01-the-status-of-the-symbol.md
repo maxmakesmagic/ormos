@@ -2,7 +2,6 @@
 id: kb1mc5q2
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-01-the-status-of-the-symbol
 title: The Status of the Symbol
 published: '2010-12-01'
 column_slug: arcana

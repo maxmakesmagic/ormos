@@ -2,7 +2,6 @@
 id: 7nct12a0
 kind: article
 lang: en
-path: /en/articles/decks/2015/11-15-sam-blacks-sultai-eldrazi
 title: Sam Black's Sultai Eldrazi
 published: '2015-11-15'
 column_slug: decks

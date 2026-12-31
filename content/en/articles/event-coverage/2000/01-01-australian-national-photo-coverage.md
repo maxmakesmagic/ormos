@@ -2,7 +2,6 @@
 id: 32hk9t2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-australian-national-photo-coverage
 title: Australian National Photo Coverage
 published: '2000-01-01'
 column_slug: event-coverage

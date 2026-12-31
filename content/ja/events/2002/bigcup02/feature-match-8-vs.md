@@ -2,7 +2,6 @@
 id: 4zhzj7qa
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-8-vs
 title: 'Feature Match ラウンド 8: 林 宏樹 vs. 八朔人平'
 published: null
 column_slug: null

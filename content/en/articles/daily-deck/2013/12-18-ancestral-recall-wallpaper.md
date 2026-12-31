@@ -2,7 +2,6 @@
 id: 0y7vkcwy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-18-ancestral-recall-wallpaper
 title: Ancestral Recall Wallpaper
 published: '2013-12-18'
 column_slug: daily-deck

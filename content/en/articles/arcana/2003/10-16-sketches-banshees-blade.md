@@ -2,7 +2,6 @@
 id: py3sh8my
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-16-sketches-banshees-blade
 title: 'Sketches: Banshee''s Blade'
 published: '2003-10-16'
 column_slug: arcana

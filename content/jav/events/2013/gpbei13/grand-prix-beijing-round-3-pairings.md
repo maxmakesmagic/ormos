@@ -2,7 +2,6 @@
 id: zq13ctt3
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-3-pairings
 title: Grand Prix Beijing Round 3 Pairings
 published: '2013-05-11'
 column_slug: null

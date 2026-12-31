@@ -2,7 +2,6 @@
 id: a1fjy6at
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpnag12/grand-prix-nagoya-final-standings
 title: Grand Prix Nagoya Final Standings
 published: '2012-12-09'
 column_slug: null

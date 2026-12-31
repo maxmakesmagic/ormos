@@ -2,7 +2,6 @@
 id: 6gw6keag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-31-round-12-pairings
 title: Round 12 Pairings
 published: '2005-07-31'
 column_slug: event-coverage

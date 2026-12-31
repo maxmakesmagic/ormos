@@ -2,7 +2,6 @@
 id: jnca7cm7
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-13-standings-2
 title: Round 13 Standings
 published: null
 column_slug: null

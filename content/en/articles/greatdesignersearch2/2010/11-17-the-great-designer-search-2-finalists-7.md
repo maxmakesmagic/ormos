@@ -2,7 +2,6 @@
 id: fmwrmqcp
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/11-17-the-great-designer-search-2-finalists-7
 title: The Great Designer Search 2 Finalists
 published: '2010-11-17'
 column_slug: greatdesignersearch2

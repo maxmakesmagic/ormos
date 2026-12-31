@@ -2,7 +2,6 @@
 id: k39ky4zt
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

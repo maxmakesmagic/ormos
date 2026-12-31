@@ -2,7 +2,6 @@
 id: 55s8vk9m
 kind: event
 lang: nob
-path: /nob/events/2009/gphan09/grand-prix-hanover-round-9-pairings-green-bracket
 title: 'Grand-Prix Hanover: Round 9 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

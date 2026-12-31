@@ -2,7 +2,6 @@
 id: nht3zhb9
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-4-results-green
 title: Round 4 Results (Green)
 published: null
 column_slug: null

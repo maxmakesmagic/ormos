@@ -2,7 +2,6 @@
 id: cenbb43q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/08-31-round-6-pairings
 title: Round 6 Pairings
 published: '2007-08-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nvsq9zjh
 kind: event
 lang: it
-path: /it/events/2007/ptgen07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

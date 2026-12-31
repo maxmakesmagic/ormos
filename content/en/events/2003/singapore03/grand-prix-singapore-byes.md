@@ -2,7 +2,6 @@
 id: pk0p8hkm
 kind: event
 lang: en
-path: /en/events/2003/singapore03/grand-prix-singapore-byes
 title: Grand Prix Singapore Byes
 published: null
 column_slug: null

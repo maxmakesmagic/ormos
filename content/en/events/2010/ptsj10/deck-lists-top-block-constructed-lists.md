@@ -2,7 +2,6 @@
 id: 6ggsmhw0
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/deck-lists-top-block-constructed-lists
 title: 'Deck Lists: Top Block Constructed Lists'
 published: '2010-05-29'
 column_slug: null

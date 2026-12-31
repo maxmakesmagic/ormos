@@ -2,7 +2,6 @@
 id: amk5v5x3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/05-17-building-blocks
 title: Building Blocks
 published: '2013-05-17'
 column_slug: latestdevelopments

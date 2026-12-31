@@ -2,7 +2,6 @@
 id: hhg49w0a
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-09-the-tokens-of-ravnica-allegiance
 title: The Tokens of Ravnica Allegiance
 published: '2019-01-09'
 column_slug: card-preview

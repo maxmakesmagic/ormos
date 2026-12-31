@@ -2,7 +2,6 @@
 id: hsc8g7va
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-grand-prix-nagoya-final-standings
 title: Grand Prix Nagoya Final Standings
 published: '2002-05-12'
 column_slug: event-coverage

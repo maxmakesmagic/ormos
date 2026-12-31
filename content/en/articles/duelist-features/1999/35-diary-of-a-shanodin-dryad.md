@@ -2,7 +2,6 @@
 id: 8a83ddf9
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/35-diary-of-a-shanodin-dryad
 title: Diary of a Shanodin Dryad
 published: '1999'
 column_slug: duelist-features

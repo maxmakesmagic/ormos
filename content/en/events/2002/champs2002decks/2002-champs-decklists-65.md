@@ -2,7 +2,6 @@
 id: gr8xypfd
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-65
 title: 2002 Champs Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xhqjph1h
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/06-24-draft-watch-gpindy
 title: 'Draft Watch: GP–Indy'
 published: '2008-06-24'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: y8hdmtbj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2009-season-gateway-4-winners
 title: The Limits 2009 Season Gateway 4 Winners
 published: null
 column_slug: event-coverage

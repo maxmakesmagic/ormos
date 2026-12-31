@@ -2,7 +2,6 @@
 id: 2wev09ap
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-8-we-cannot-have-a-vampire-gap
 title: 'Round 8: We Cannot Have a Vampire Gap!'
 published: null
 column_slug: null

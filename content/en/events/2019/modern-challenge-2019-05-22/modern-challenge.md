@@ -2,7 +2,6 @@
 id: 5ptvvjqr
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2019-05-22/modern-challenge
 title: Modern Challenge
 published: '2019-05-22'
 column_slug: null

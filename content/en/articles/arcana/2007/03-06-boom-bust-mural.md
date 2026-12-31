@@ -2,7 +2,6 @@
 id: 25tc6pb1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-06-boom-bust-mural
 title: Boom/Bust Mural
 published: '2007-03-06'
 column_slug: arcana

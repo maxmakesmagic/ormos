@@ -2,7 +2,6 @@
 id: t3hfwban
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-14-19-patrick-chapin-vs-4-shaun-mclaren
 title: 'ROUND 14: (19) PATRICK CHAPIN VS. (4) SHAUN MCLAREN'
 published: '2014-12-03'
 column_slug: null

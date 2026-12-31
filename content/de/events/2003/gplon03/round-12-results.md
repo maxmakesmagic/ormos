@@ -2,7 +2,6 @@
 id: a51s7wb8
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

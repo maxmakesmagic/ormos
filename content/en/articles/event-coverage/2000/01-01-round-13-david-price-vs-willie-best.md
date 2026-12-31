@@ -2,7 +2,6 @@
 id: 4asd90kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-david-price-vs-willie-best
 title: 'Round 13: David Price vs. Willie Best'
 published: '2000-01-01'
 column_slug: event-coverage

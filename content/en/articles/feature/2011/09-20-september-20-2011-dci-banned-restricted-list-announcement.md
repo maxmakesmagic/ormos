@@ -2,7 +2,6 @@
 id: 385bxmp8
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-20-september-20-2011-dci-banned-restricted-list-announcement
 title: September 20 2011 DCI Banned & Restricted List Announcement
 published: '2011-09-20'
 column_slug: feature

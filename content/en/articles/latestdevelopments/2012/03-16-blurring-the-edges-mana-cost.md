@@ -2,7 +2,6 @@
 id: 10mse1fr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/03-16-blurring-the-edges-mana-cost
 title: 'Blurring the Edges: Mana Cost'
 published: '2012-03-16'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 1y7vepwy
 kind: event
 lang: en
-path: /en/events/2016/gpkl16/grand-prix-kuala-lumpur-2016-fact-sheet
 title: GRAND PRIX KUALA LUMPUR 2016 FACT SHEET
 published: null
 column_slug: null

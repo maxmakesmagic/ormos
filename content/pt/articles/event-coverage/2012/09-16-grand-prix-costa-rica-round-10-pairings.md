@@ -2,7 +2,6 @@
 id: bq1nnndx
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-10-pairings
 title: Grand Prix Costa Rica Round 10 Pairings
 published: '2012-09-16'
 column_slug: event-coverage

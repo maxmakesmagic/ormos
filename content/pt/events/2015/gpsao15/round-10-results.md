@@ -2,7 +2,6 @@
 id: kbgvcnn4
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-05-03'
 column_slug: null

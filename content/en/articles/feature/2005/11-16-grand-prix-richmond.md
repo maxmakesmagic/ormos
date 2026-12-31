@@ -2,7 +2,6 @@
 id: xyz7fzax
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-16-grand-prix-richmond
 title: Grand Prix - Richmond
 published: '2005-11-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vn818xwh
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-15-the-gathering-storm
 title: 'Round 15: The Gathering Storm'
 published: '2010-05-29'
 column_slug: null

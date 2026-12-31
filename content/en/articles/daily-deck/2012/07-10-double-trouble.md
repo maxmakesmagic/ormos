@@ -2,7 +2,6 @@
 id: zrb432cj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-10-double-trouble
 title: Double Trouble
 published: '2012-07-10'
 column_slug: daily-deck

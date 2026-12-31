@@ -2,7 +2,6 @@
 id: scdhx5sw
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-06-modern-horizons-prerelease-primer
 title: Modern Horizons Prerelease Primer
 published: '2019-06-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sr4yspzv
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/sr4yspzv
 title: インタビュー：初日勝ち組
 published: null
 column_slug: null

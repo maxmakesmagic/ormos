@@ -2,7 +2,6 @@
 id: a9zfz089
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-2004-pro-tour-kobe-video-help
 title: 2004 Pro Tour Kobe Video Help
 published: '2004-02-27'
 column_slug: event-coverage

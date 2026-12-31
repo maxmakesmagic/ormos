@@ -2,7 +2,6 @@
 id: gmme27h2
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/05-15-war-of-the-spark-ravnica-the-path-to-opulent
 title: 'War of the Spark: Ravnica – The Path to Opulent'
 published: '2019-05-15'
 column_slug: magic-story

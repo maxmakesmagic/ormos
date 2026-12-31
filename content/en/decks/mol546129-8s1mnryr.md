@@ -2,7 +2,6 @@
 id: 8s1mnryr
 kind: deck
 lang: en
-path: /en/decks/mol546129-8s1mnryr
 title: Magic Online Premier Event Top 8 Decklists (mol546129)
 published: null
 event_code: null

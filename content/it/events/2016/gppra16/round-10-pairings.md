@@ -2,7 +2,6 @@
 id: yzgbrvv3
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a468p3sd
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/top-5-moments
 title: Top 5 Moments
 published: '2017-01-29'
 column_slug: null

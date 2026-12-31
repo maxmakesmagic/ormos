@@ -2,7 +2,6 @@
 id: r0weamv9
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-14-sketches-spelljack
 title: 'Sketches: Spelljack'
 published: '2002-05-14'
 column_slug: arcana

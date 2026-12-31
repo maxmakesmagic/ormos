@@ -2,7 +2,6 @@
 id: 687408ty
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-28-the-dragons-of-planar-chaos
 title: The Dragons of Planar Chaos
 published: '2014-08-28'
 column_slug: arcana

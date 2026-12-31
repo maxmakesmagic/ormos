@@ -2,7 +2,6 @@
 id: gpkwacyd
 kind: event
 lang: nl
-path: /nl/events/2010/gpboch10/grand-prix-bochum-round-16-results
 title: 'Grand-Prix Bochum: Round 16 Results'
 published: '2010-10-31'
 column_slug: null

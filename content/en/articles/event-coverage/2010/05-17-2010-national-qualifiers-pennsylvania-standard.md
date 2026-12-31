@@ -2,7 +2,6 @@
 id: zyx2p7kd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-17-2010-national-qualifiers-pennsylvania-standard
 title: '2010 National Qualifiers: Pennsylvania, Standard'
 published: '2010-05-17'
 column_slug: event-coverage

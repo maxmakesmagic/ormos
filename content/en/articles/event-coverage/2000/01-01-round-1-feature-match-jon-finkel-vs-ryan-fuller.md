@@ -2,7 +2,6 @@
 id: dvyp5hyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-jon-finkel-vs-ryan-fuller
 title: 'Round 1 Feature Match: Jon Finkel vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

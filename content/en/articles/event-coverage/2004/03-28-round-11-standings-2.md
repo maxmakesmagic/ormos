@@ -2,7 +2,6 @@
 id: xnmb0064
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-11-standings-2
 title: Round 11 Standings
 published: '2004-03-28'
 column_slug: event-coverage

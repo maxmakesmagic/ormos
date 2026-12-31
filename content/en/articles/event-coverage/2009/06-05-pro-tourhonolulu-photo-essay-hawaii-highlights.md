@@ -2,7 +2,6 @@
 id: t6m7a5xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-photo-essay-hawaii-highlights
 title: 'Pro Tour–Honolulu Photo Essay: Hawaii Highlights'
 published: '2009-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1ngn08hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-06-limited-information
 title: Limited Information
 published: '2003-03-06'
 column_slug: event-coverage

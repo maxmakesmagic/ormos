@@ -2,7 +2,6 @@
 id: qwgjeyc8
 kind: event
 lang: en
-path: /en/events/2013/theros13/pro-tour-theros-event-information
 title: Pro Tour Theros Event Information
 published: null
 column_slug: null

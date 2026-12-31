@@ -2,7 +2,6 @@
 id: b1qgeyaf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-magic-world-championship-event-information
 title: 2017 Magic World Championship Event Information
 published: null
 column_slug: event-coverage

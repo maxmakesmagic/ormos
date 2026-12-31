@@ -2,7 +2,6 @@
 id: 14g3cewe
 kind: event
 lang: de
-path: /de/events/2007/stockholm07-trials/grand-prixstockholm
 title: Grand Prix–Stockholm
 published: null
 column_slug: null

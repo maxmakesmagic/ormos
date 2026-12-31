@@ -2,7 +2,6 @@
 id: 2440vevz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-day-two-introduction
 title: 'Day Two: Introduction'
 published: '2004-02-22'
 column_slug: event-coverage

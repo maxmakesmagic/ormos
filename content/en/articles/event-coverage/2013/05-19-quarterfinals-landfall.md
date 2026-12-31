@@ -2,7 +2,6 @@
 id: my700x8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-quarterfinals-landfall
 title: 'Quarterfinals: Landfall'
 published: '2013-05-19'
 column_slug: event-coverage

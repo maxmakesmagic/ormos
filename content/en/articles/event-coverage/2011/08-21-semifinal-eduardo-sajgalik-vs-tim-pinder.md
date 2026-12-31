@@ -2,7 +2,6 @@
 id: rzrwr5e5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-semifinal-eduardo-sajgalik-vs-tim-pinder
 title: Semifinal - Eduardo Sajgalik vs. Tim Pinder
 published: '2011-08-21'
 column_slug: event-coverage

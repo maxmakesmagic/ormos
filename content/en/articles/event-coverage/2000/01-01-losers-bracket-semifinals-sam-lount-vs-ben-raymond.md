@@ -2,7 +2,6 @@
 id: 721enby7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-losers-bracket-semifinals-sam-lount-vs-ben-raymond
 title: 'Losers Bracket Semifinals: Sam Lount vs. Ben Raymond'
 published: '2000-01-01'
 column_slug: event-coverage

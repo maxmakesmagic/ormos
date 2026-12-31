@@ -2,7 +2,6 @@
 id: fyw1b2k1
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-4-results
 title: Round 4 Results
 published: '2018-08-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7e3zwqj1
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-10-eighth-edition-rollout-judgment
 title: Eighth Edition Rollout - Judgment
 published: '2003-06-10'
 column_slug: eighthedition

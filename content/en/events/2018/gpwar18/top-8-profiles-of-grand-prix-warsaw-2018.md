@@ -2,7 +2,6 @@
 id: t2kazh4b
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/top-8-profiles-of-grand-prix-warsaw-2018
 title: Top 8 Profiles of Grand Prix Warsaw 2018
 published: '2018-11-25'
 column_slug: null

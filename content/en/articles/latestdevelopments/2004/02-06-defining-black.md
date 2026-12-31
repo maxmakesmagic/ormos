@@ -2,7 +2,6 @@
 id: 0h99mv2t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/02-06-defining-black
 title: Defining Black
 published: '2004-02-06'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 18frket9
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-30-playtest-soldiers
 title: Playtest Soldiers
 published: '2003-05-30'
 column_slug: arcana

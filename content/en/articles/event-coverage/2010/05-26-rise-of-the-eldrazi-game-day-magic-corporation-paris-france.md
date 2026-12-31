@@ -2,7 +2,6 @@
 id: vfdd4365
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-magic-corporation-paris-france
 title: 'Rise of the Eldrazi Game Day: Magic Corporation, Paris, France'
 published: '2010-05-26'
 column_slug: event-coverage

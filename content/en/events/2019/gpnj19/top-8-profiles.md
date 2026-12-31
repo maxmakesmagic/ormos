@@ -2,7 +2,6 @@
 id: wvzxxzr7
 kind: event
 lang: en
-path: /en/events/2019/gpnj19/top-8-profiles
 title: Top 8 Profiles
 published: '2019-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c01j11ey
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-24-legendology-family-man
 title: 'Legendology: "Family Man"'
 published: '2005-08-24'
 column_slug: arcana

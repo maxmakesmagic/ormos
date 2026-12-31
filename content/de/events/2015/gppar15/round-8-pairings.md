@@ -2,7 +2,6 @@
 id: rvm2fw15
 kind: event
 lang: de
-path: /de/events/2015/gppar15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-05-09'
 column_slug: null

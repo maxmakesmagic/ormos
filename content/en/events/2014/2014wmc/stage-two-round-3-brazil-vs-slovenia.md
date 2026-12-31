@@ -2,7 +2,6 @@
 id: bfyda2xc
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-3-brazil-vs-slovenia
 title: 'STAGE TWO ROUND 3: BRAZIL VS. SLOVENIA'
 published: '2014-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jk1h2q89
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-sideboard-reporters
 title: Sideboard Reporters
 published: '2000-01-01'
 column_slug: feature

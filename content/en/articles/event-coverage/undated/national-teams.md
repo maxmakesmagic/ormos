@@ -2,7 +2,6 @@
 id: ttd2f7vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/national-teams
 title: National Teams
 published: null
 column_slug: event-coverage

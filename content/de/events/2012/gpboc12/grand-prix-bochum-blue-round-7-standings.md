@@ -2,7 +2,6 @@
 id: zw4ye2xg
 kind: event
 lang: de
-path: /de/events/2012/gpboc12/grand-prix-bochum-blue-round-7-standings
 title: Grand Prix Bochum Blue Round 7 Standings
 published: '2012-11-17'
 column_slug: null

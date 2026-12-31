@@ -2,7 +2,6 @@
 id: rf6yzvr3
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-29-a-wizards-best-friend
 title: A Wizard's Best Friend
 published: '2014-10-29'
 column_slug: arcana

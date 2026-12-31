@@ -2,7 +2,6 @@
 id: b7sawecr
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2010/11-12-on-the-mirrodin-site-november-6-12
 title: 'On the Mirrodin Site: November 6-12'
 published: '2010-11-12'
 column_slug: on-the-mirrodin-site

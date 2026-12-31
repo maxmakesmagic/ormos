@@ -2,7 +2,6 @@
 id: rsha5qrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ligamagic-2016-17-team-series
 title: Ligamagic | 2016-17 Team Series
 published: null
 column_slug: event-coverage

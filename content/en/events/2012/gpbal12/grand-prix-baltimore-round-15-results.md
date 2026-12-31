@@ -2,7 +2,6 @@
 id: 8b5rr482
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-15-results
 title: Grand Prix Baltimore Round 15 Results
 published: '2012-02-25'
 column_slug: null

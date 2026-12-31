@@ -2,7 +2,6 @@
 id: twz462sh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-26-mtg-arena-announcements-october-26-2022
 title: MTG Arena Announcements, October 26, 2022
 published: '2022-10-26'
 column_slug: mtg-arena

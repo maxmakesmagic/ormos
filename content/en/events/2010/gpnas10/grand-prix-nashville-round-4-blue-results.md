@@ -2,7 +2,6 @@
 id: 351bh83k
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/grand-prix-nashville-round-4-blue-results
 title: Grand Prix-Nashville Round 4 Blue Results
 published: '2010-11-20'
 column_slug: null

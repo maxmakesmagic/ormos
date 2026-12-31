@@ -2,7 +2,6 @@
 id: jdggrmgy
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/05-27-project-lightning-bug
 title: Project Lightning Bug
 published: '2015-05-27'
 column_slug: magic-story

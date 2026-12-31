@@ -2,7 +2,6 @@
 id: wm6hbpnt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-pairings-by-player-5
 title: Round 2 Pairings (by Player)
 published: null
 column_slug: event-coverage

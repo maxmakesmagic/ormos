@@ -2,7 +2,6 @@
 id: atn8kftg
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-7-pairings
 title: Championship Round 7 Pairings
 published: '2014-02-09'
 column_slug: feature

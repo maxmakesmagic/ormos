@@ -2,7 +2,6 @@
 id: e2bmzw8h
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-7-standings-3
 title: Round 7 Standings
 published: null
 column_slug: null

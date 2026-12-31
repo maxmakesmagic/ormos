@@ -2,7 +2,6 @@
 id: 0jvj4q9b
 kind: event
 lang: en
-path: /en/events/2020/gptor18/grand-prix-toronto-top-8-profiles
 title: Grand Prix Toronto Top 8 Profiles
 published: '2018-02-11'
 column_slug: null

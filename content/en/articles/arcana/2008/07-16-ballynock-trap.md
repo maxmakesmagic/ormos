@@ -2,7 +2,6 @@
 id: 0hjzdj7x
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-16-ballynock-trap
 title: Ballynock Trap
 published: '2008-07-16'
 column_slug: arcana

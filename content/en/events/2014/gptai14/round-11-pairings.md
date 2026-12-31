@@ -2,7 +2,6 @@
 id: krpxtv8z
 kind: event
 lang: en
-path: /en/events/2014/gptai14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-07-27'
 column_slug: null

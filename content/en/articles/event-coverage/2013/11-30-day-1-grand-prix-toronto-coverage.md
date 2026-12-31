@@ -2,7 +2,6 @@
 id: t3h1dtvn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-day-1-grand-prix-toronto-coverage
 title: Day 1 Grand Prix Toronto Coverage
 published: '2013-11-30'
 column_slug: event-coverage

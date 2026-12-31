@@ -2,7 +2,6 @@
 id: b76ebqzh
 kind: event
 lang: en
-path: /en/events/2006/hon05ptq/pro-tourhonolulu-qualifying-season-extended-top-8-decklists
 title: 'Pro Tour–Honolulu Qualifying Season: Extended Top 8 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m2c1c63f
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/02-28-saturday-school-67
 title: 'Saturday School #67'
 published: '2004-02-28'
 column_slug: saturdayschool

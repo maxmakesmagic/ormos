@@ -2,7 +2,6 @@
 id: 9vg0s2nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-draft-2-kai-budde
 title: 'Draft 2: Kai Budde'
 published: '2002-03-03'
 column_slug: event-coverage

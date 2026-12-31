@@ -2,7 +2,6 @@
 id: mypyfyz6
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-25-duels-of-the-planeswalkers-2014-faq
 title: Duels of the Planeswalkers 2014 FAQ
 published: '2013-06-25'
 column_slug: feature

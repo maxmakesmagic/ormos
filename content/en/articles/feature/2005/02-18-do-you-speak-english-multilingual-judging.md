@@ -2,7 +2,6 @@
 id: yev5pmfn
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-18-do-you-speak-english-multilingual-judging
 title: Do you speak English? - Multilingual judging
 published: '2005-02-18'
 column_slug: feature

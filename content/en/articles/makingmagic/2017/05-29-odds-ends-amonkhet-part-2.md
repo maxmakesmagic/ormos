@@ -2,7 +2,6 @@
 id: 8n50n13e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/05-29-odds-ends-amonkhet-part-2
 title: 'Odds & Ends: Amonkhet, Part 2'
 published: '2017-05-29'
 column_slug: makingmagic

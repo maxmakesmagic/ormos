@@ -2,7 +2,6 @@
 id: a2rybana
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-29-hall-of-fame-by-the-numbers
 title: Hall of Fame, By The Numbers
 published: '2012-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pxcv1r9e
 kind: event
 lang: de
-path: /de/events/2015/ptori/current-pairings
 title: CURRENT PAIRINGS
 published: '2015-07-28'
 column_slug: null

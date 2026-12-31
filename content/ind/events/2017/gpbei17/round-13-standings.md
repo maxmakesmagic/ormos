@@ -2,7 +2,6 @@
 id: ty1dzef2
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-05-07'
 column_slug: null

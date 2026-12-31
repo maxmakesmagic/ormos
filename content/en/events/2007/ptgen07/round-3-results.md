@@ -2,7 +2,6 @@
 id: gwseqq10
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

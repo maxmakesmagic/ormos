@@ -2,7 +2,6 @@
 id: acn7nkcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-rob-dougherty-vs-john-ormerod
 title: 'Round 14: Rob Dougherty vs. John Ormerod'
 published: '2000-01-01'
 column_slug: event-coverage

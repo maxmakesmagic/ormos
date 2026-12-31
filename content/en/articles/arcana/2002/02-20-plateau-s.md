@@ -2,7 +2,6 @@
 id: 2dck926r
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-20-plateau-s
 title: Plateau(s)
 published: '2002-02-20'
 column_slug: arcana

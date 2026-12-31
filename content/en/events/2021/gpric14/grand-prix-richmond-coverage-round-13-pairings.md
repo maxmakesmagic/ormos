@@ -2,7 +2,6 @@
 id: 3y529p6d
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-13-pairings
 title: Grand Prix Richmond Coverage Round 13 Pairings
 published: '2014-03-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7q3g8vpa
 kind: event
 lang: nob
-path: /nob/events/2016/gplil16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-08-24'
 column_slug: null

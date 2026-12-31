@@ -2,7 +2,6 @@
 id: n0nq2frt
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/vintage-finals-mark-tocco-vs-dario-moreno
 title: 'VINTAGE FINALS: MARK TOCCO VS. DARIO MORENO'
 published: '2014-10-26'
 column_slug: null

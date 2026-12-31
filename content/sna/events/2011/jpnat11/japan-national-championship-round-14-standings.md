@@ -2,7 +2,6 @@
 id: q7a4hmwb
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-14-standings
 title: Japan National Championship Round 14 Standings
 published: '2011-07-17'
 column_slug: null

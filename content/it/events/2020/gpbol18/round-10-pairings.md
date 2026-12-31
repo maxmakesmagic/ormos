@@ -2,7 +2,6 @@
 id: rphayx6g
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-04-24'
 column_slug: null

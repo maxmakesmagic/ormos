@@ -2,7 +2,6 @@
 id: 64kmhamb
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-21-shadowmoor-sortable-spoiler-and-visual-spoiler
 title: Shadowmoor Sortable Spoiler (and Visual Spoiler!)
 published: '2008-04-21'
 column_slug: feature

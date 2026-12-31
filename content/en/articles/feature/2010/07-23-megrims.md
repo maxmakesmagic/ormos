@@ -2,7 +2,6 @@
 id: qjkaemxe
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-23-megrims
 title: Megrims!
 published: '2010-07-23'
 column_slug: feature

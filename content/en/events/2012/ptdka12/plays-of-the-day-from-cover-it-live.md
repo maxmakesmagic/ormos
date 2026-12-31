@@ -2,7 +2,6 @@
 id: j1dd557x
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/plays-of-the-day-from-cover-it-live
 title: Plays of the Day from Cover It Live
 published: '2012-02-10'
 column_slug: null

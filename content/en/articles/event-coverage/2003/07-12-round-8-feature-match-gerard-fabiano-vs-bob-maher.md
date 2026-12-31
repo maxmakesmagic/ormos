@@ -2,7 +2,6 @@
 id: 4k7zy3xf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-8-feature-match-gerard-fabiano-vs-bob-maher
 title: 'Round 8 Feature Match: Gerard Fabiano vs. Bob Maher'
 published: '2003-07-12'
 column_slug: event-coverage

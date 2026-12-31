@@ -2,7 +2,6 @@
 id: zxwp2xjr
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-2-team-standings
 title: Round 2 Team Standings
 published: '2008-12-12'
 column_slug: null

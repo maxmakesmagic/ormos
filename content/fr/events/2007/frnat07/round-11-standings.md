@@ -2,7 +2,6 @@
 id: f2v2p149
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

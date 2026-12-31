@@ -2,7 +2,6 @@
 id: 7n1e7c0r
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-21-open-the-helvault
 title: Open the Helvault!
 published: '2012-03-21'
 column_slug: arcana

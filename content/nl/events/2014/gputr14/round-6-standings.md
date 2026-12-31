@@ -2,7 +2,6 @@
 id: 218j2ses
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2014-08-09'
 column_slug: null

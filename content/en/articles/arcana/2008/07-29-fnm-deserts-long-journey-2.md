@@ -2,7 +2,6 @@
 id: fb1kft5f
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-29-fnm-deserts-long-journey-2
 title: FNM Desert’s Long Journey
 published: '2008-07-29'
 column_slug: arcana

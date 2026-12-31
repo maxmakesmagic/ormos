@@ -2,7 +2,6 @@
 id: kanwmppq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/02-16-mtg-arena-announcements-february-16-2022
 title: MTG Arena Announcements, February 16, 2022
 published: '2022-02-16'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 61t34r8v
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-16-standings
 title: Grand Prix San Jose Round 16 Standings
 published: '2012-10-14'
 column_slug: null

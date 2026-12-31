@@ -2,7 +2,6 @@
 id: m98219yj
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/final-standings
 title: Final Standings
 published: '2018-07-09'
 column_slug: null

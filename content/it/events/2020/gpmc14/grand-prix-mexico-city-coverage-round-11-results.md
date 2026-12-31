@@ -2,7 +2,6 @@
 id: zqph57y9
 kind: event
 lang: it
-path: /it/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-11-results
 title: Grand Prix Mexico City Coverage Round 11 Results
 published: '2014-02-15'
 column_slug: null

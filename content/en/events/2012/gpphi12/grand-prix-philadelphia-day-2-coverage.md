@@ -2,7 +2,6 @@
 id: 39edx7yj
 kind: event
 lang: en
-path: /en/events/2012/gpphi12/grand-prix-philadelphia-day-2-coverage
 title: Grand Prix Philadelphia Day 2 Coverage
 published: '2012-10-28'
 column_slug: null

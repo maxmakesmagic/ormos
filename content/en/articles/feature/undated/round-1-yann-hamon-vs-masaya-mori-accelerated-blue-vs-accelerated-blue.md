@@ -2,7 +2,6 @@
 id: jcc9ftt1
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-1-yann-hamon-vs-masaya-mori-accelerated-blue-vs-accelerated-blue
 title: 'Round 1: Yann Hamon vs. Masaya Mori Accelerated Blue vs. Accelerated Blue'
 published: null
 column_slug: feature

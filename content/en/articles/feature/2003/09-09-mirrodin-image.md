@@ -2,7 +2,6 @@
 id: ypgvwswm
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-09-mirrodin-image
 title: Mirrodin Image
 published: '2003-09-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 12gzv0ax
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-4-vs-jelger-wiegersma
 title: Round 4:森 勝洋(東京) vs. Jelger Wiegersma(オランダ)
 published: null
 column_slug: null

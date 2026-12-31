@@ -2,7 +2,6 @@
 id: 9nsc5c8x
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/06-08-frequently-asked-questions
 title: Frequently Asked Questions
 published: '2005-06-08'
 column_slug: seriousfun

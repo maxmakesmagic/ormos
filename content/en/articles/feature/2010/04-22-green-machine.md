@@ -2,7 +2,6 @@
 id: 1s3yt1dc
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-22-green-machine
 title: Green Machine
 published: '2010-04-22'
 column_slug: feature

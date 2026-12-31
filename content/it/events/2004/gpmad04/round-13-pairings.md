@@ -2,7 +2,6 @@
 id: mvg9v6ys
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

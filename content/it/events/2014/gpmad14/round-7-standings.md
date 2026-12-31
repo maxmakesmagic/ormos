@@ -2,7 +2,6 @@
 id: 5fkj7hgq
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-11-15'
 column_slug: null

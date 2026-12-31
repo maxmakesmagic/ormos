@@ -2,7 +2,6 @@
 id: mgqrwyv2
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-5-results-6
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z5k4z2t1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/australia-champion-crowned-2
 title: Australia Champion Crowned!
 published: null
 column_slug: event-coverage

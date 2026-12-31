@@ -2,7 +2,6 @@
 id: f7qp18kh
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs-6
 title: '準決勝: 大塚 高太郎 vs. 鍛冶 友浩'
 published: null
 column_slug: null

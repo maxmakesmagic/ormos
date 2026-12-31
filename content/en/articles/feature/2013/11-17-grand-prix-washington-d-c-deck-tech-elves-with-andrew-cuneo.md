@@ -2,7 +2,6 @@
 id: 3jw8rdy8
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-deck-tech-elves-with-andrew-cuneo
 title: 'Grand Prix Washington D.C. - Deck Tech: Elves with Andrew Cuneo'
 published: '2013-11-17'
 column_slug: feature

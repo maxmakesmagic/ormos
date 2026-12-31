@@ -2,7 +2,6 @@
 id: hqbyv8xp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-day-1-introduction
 title: Day 1 Introduction
 published: '2004-05-29'
 column_slug: event-coverage

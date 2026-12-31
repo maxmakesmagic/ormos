@@ -2,7 +2,6 @@
 id: 5qhd90mq
 kind: article
 lang: en
-path: /en/articles/decks/2016/04-18-michael-simon-black-red
 title: Michael Simon - Black-Red
 published: '2016-04-18'
 column_slug: decks

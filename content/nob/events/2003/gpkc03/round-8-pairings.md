@@ -2,7 +2,6 @@
 id: cz0ywc9z
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

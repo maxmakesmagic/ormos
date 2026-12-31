@@ -2,7 +2,6 @@
 id: ypr0psbs
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-04-alara-reborn-art-quiz
 title: Alara Reborn Art Quiz
 published: '2009-05-04'
 column_slug: feature

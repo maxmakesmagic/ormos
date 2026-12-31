@@ -2,7 +2,6 @@
 id: ktjarw8w
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-03-happy-almost-fourth-of-july
 title: Happy (Almost) Fourth of July!
 published: '2015-07-03'
 column_slug: feature

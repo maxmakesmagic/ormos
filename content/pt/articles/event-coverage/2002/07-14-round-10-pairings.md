@@ -2,7 +2,6 @@
 id: 4prd9cr2
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-10-pairings
 title: Round 10 Pairings
 published: '2002-07-14'
 column_slug: event-coverage

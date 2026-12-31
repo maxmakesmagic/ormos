@@ -2,7 +2,6 @@
 id: s2ne9fe7
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/merkels-time-is-now
 title: Merkel’s Time is Now
 published: null
 column_slug: null

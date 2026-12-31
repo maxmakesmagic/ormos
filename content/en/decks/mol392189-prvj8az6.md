@@ -2,7 +2,6 @@
 id: prvj8az6
 kind: deck
 lang: en
-path: /en/decks/mol392189-prvj8az6
 title: Magic Online Premier Event Top 8 Decklists (mol392189)
 published: null
 event_code: null

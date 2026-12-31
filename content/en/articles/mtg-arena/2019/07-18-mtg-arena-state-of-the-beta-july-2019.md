@@ -2,7 +2,6 @@
 id: tv3avwc7
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/07-18-mtg-arena-state-of-the-beta-july-2019
 title: 'MTG Arena: State of the Beta – July 2019'
 published: '2019-07-18'
 column_slug: mtg-arena

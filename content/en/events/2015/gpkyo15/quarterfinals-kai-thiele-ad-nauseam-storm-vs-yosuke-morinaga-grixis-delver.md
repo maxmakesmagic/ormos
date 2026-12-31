@@ -2,7 +2,6 @@
 id: gs0wbkng
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quarterfinals-kai-thiele-ad-nauseam-storm-vs-yosuke-morinaga-grixis-delver
 title: 'Quarterfinals: Kai Thiele (Ad Nauseam Storm) vs. Yosuke Morinaga (Grixis Delver)'
 published: '2015-04-19'
 column_slug: null

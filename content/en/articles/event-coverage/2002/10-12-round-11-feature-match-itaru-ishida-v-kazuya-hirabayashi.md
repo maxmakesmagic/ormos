@@ -2,7 +2,6 @@
 id: ave1za18
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-11-feature-match-itaru-ishida-v-kazuya-hirabayashi
 title: 'Round 11 Feature Match: Itaru Ishida v. Kazuya Hirabayashi'
 published: '2002-10-12'
 column_slug: event-coverage

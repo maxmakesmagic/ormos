@@ -2,7 +2,6 @@
 id: 3709622r
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-11-01'
 column_slug: null

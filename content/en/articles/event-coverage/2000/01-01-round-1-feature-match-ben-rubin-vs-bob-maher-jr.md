@@ -2,7 +2,6 @@
 id: 1c5r4x9k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-ben-rubin-vs-bob-maher-jr
 title: 'Round 1 Feature Match: Ben Rubin vs. Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

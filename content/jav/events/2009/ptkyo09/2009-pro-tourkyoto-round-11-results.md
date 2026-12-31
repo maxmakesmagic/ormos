@@ -2,7 +2,6 @@
 id: 359cy4z9
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-11-results
 title: '2009 Pro Tour–Kyoto: Round 11 Results'
 published: '2009-02-27'
 column_slug: null

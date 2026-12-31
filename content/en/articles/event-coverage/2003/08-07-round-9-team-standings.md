@@ -2,7 +2,6 @@
 id: 22yca5qe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-9-team-standings
 title: Round 9 Team Standings
 published: '2003-08-07'
 column_slug: event-coverage

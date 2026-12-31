@@ -2,7 +2,6 @@
 id: vndfqft2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/02-16-odds-ends-kaldheim-part-2
 title: 'Odds & Ends: Kaldheim, Part 2'
 published: '2021-02-16'
 column_slug: makingmagic

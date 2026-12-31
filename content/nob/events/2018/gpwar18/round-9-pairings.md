@@ -2,7 +2,6 @@
 id: e2mxys86
 kind: event
 lang: nob
-path: /nob/events/2018/gpwar18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-11-21'
 column_slug: null

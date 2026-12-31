@@ -2,7 +2,6 @@
 id: zdj8q84b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-1-standings
 title: Round 1 Standings
 published: '2005-06-11'
 column_slug: event-coverage

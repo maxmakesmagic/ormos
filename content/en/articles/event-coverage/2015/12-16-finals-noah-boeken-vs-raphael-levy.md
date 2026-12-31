@@ -2,7 +2,6 @@
 id: 3431g9pk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-noah-boeken-vs-raphael-levy
 title: 'Finals: Noah Boeken vs. Raphael Levy'
 published: '2015-12-16'
 column_slug: event-coverage

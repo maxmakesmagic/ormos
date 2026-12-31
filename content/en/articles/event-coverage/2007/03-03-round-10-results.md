@@ -2,7 +2,6 @@
 id: zja5vbp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-10-results
 title: Round 10 Results
 published: '2007-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: akm2skez
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/semifinals-justin-cohen-amulet-bloom-vs-jesse-hampton-abzan
 title: 'Semifinals: Justin Cohen (Amulet Bloom) vs. Jesse Hampton (Abzan)'
 published: '2015-02-08'
 column_slug: null

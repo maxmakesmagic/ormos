@@ -2,7 +2,6 @@
 id: 212czdsy
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-16-standings
 title: 'Round 16: Standings'
 published: null
 column_slug: null

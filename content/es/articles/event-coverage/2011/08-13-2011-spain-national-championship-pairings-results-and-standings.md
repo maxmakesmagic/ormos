@@ -2,7 +2,6 @@
 id: 0eckz262
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-2011-spain-national-championship-pairings-results-and-standings
 title: 2011 Spain National Championship - Pairings, Results, and Standings
 published: '2011-08-13'
 column_slug: event-coverage

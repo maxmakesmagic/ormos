@@ -2,7 +2,6 @@
 id: 900t3vkt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/02-11-final-standings
 title: Final Standings
 published: '2007-02-11'
 column_slug: event-coverage

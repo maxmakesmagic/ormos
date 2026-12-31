@@ -2,7 +2,6 @@
 id: p73p00ea
 kind: article
 lang: en
-path: /en/articles/surveys/2003/12-22-customer-service-survey
 title: Customer Service Survey
 published: '2003-12-22'
 column_slug: surveys

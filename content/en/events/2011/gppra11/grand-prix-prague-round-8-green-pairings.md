@@ -2,7 +2,6 @@
 id: vfp3sdhe
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-8-green-pairings
 title: Grand Prix Prague Round 8 Green Pairings
 published: '2011-05-21'
 column_slug: null

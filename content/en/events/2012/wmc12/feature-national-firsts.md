@@ -2,7 +2,6 @@
 id: ghtx5wz0
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-national-firsts
 title: 'Feature: National Firsts'
 published: '2012-08-18'
 column_slug: null

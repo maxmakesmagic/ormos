@@ -2,7 +2,6 @@
 id: fhj7jag3
 kind: event
 lang: es
-path: /es/events/2010/ptsd10/pro-toursan-diego-round-12-results
 title: Pro Tour–San Diego Round 12 Results
 published: '2010-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wfnmq77k
 kind: article
 lang: en
-path: /en/articles/feature/2021/10-28-collecting-innistrad-crimson-vow
 title: 'Collecting Innistrad: Crimson Vow'
 published: '2021-10-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 599w4kvp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/2006ballot-magic-pro-tour-hall-of-fame
 title: '2006ballot : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kaekhxxc
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-04-april-4-2016-banned-and-restricted-announcement
 title: April 4, 2016 Banned and Restricted Announcement
 published: '2016-04-04'
 column_slug: feature

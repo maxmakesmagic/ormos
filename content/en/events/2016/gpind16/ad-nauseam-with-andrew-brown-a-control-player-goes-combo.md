@@ -2,7 +2,6 @@
 id: bh26fhxk
 kind: event
 lang: en
-path: /en/events/2016/gpind16/ad-nauseam-with-andrew-brown-a-control-player-goes-combo
 title: 'Ad Nauseam with Andrew Brown: A Control Player Goes Combo'
 published: '2016-08-27'
 column_slug: null

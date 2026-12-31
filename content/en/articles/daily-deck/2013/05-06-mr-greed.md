@@ -2,7 +2,6 @@
 id: 9x7q89q1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-06-mr-greed
 title: Mr. Greed
 published: '2013-05-06'
 column_slug: daily-deck

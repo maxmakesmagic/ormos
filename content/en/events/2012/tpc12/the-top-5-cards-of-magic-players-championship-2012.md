@@ -2,7 +2,6 @@
 id: kja4bvmk
 kind: event
 lang: en
-path: /en/events/2012/tpc12/the-top-5-cards-of-magic-players-championship-2012
 title: The Top 5 Cards of Magic Players Championship 2012
 published: '2012-08-31'
 column_slug: null

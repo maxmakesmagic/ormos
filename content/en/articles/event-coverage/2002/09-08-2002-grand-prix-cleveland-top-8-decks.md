@@ -2,7 +2,6 @@
 id: pny4z32r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-2002-grand-prix-cleveland-top-8-decks
 title: 2002 Grand Prix Cleveland Top 8 Decks
 published: '2002-09-08'
 column_slug: event-coverage

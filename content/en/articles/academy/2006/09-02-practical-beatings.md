@@ -2,7 +2,6 @@
 id: f5nzk91v
 kind: article
 lang: en
-path: /en/articles/academy/2006/09-02-practical-beatings
 title: Practical Beatings
 published: '2006-09-02'
 column_slug: academy

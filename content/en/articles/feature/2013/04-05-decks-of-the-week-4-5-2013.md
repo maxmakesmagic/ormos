@@ -2,7 +2,6 @@
 id: f7tq93tf
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-05-decks-of-the-week-4-5-2013
 title: 'Decks of the Week: 4/5/2013'
 published: '2013-04-05'
 column_slug: feature

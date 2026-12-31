@@ -2,7 +2,6 @@
 id: k60dr87d
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-4-pairings-3
 title: Round 4 Pairings
 published: null
 column_slug: null

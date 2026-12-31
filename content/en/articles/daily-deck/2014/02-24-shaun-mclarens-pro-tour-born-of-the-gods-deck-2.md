@@ -2,7 +2,6 @@
 id: 7vdr6sjj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-24-shaun-mclarens-pro-tour-born-of-the-gods-deck-2
 title: Shaun McLaren's Pro Tour Born of the Gods Deck
 published: '2014-02-24'
 column_slug: daily-deck

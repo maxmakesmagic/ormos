@@ -2,7 +2,6 @@
 id: 95a9xn6f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-day-1-wrap-up
 title: Day 1 Wrap-Up
 published: '2004-04-18'
 column_slug: event-coverage

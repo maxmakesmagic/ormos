@@ -2,7 +2,6 @@
 id: 41tsywqt
 kind: event
 lang: en
-path: /en/events/2015/ktk-block-daily-2014-12-30/ktk-block-daily
 title: KTK Block Daily
 published: '2014-12-30'
 column_slug: null

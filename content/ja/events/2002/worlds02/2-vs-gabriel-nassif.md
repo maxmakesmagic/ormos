@@ -2,7 +2,6 @@
 id: xzrymj9p
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/2-vs-gabriel-nassif
 title: 'ラウンド 2: 藤田剛史 vs Gabriel Nassif'
 published: null
 column_slug: null

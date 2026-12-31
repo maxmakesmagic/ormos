@@ -2,7 +2,6 @@
 id: x94vk3bn
 kind: event
 lang: en
-path: /en/events/2017/gpden17/final-standings
 title: Final Standings
 published: '2017-08-21'
 column_slug: null

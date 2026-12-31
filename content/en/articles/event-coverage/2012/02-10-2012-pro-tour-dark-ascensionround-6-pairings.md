@@ -2,7 +2,6 @@
 id: ny73pn08
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-2012-pro-tour-dark-ascensionround-6-pairings
 title: 2012 Pro Tour Dark AscensionRound 6 Pairings
 published: '2012-02-10'
 column_slug: event-coverage

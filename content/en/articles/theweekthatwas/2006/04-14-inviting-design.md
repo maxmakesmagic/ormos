@@ -2,7 +2,6 @@
 id: 5dg2wesp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/04-14-inviting-design
 title: Inviting Design
 published: '2006-04-14'
 column_slug: theweekthatwas

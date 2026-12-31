@@ -2,7 +2,6 @@
 id: xsmbvnhn
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-5-pairings
 title: Grand Prix Calgary Round 5 Pairings
 published: '2013-07-27'
 column_slug: null

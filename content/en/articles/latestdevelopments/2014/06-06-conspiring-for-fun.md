@@ -2,7 +2,6 @@
 id: 7adkzp3w
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/06-06-conspiring-for-fun
 title: Conspiring For Fun
 published: '2014-06-06'
 column_slug: latestdevelopments

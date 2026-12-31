@@ -2,7 +2,6 @@
 id: 5xt6nf9q
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-11-15'
 column_slug: null

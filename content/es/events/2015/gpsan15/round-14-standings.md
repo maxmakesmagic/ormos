@@ -2,7 +2,6 @@
 id: yay0n5zq
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-31'
 column_slug: null

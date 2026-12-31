@@ -2,7 +2,6 @@
 id: vps8c4f2
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/semifinal-2
 title: Semifinal
 published: null
 column_slug: null

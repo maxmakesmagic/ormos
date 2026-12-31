@@ -2,7 +2,6 @@
 id: 1p5rxqq5
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-12-03'
 column_slug: null

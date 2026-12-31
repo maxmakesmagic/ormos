@@ -2,7 +2,6 @@
 id: t59aykhz
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-forges-de-lumiere-castanet-tolosan-france
 title: 'Scars of Mirrodin Game Day: Forges De Lumiere, Castanet Tolosan, France'
 published: null
 column_slug: null

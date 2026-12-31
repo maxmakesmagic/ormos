@@ -2,7 +2,6 @@
 id: 99txcc2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-12-team-standings
 title: Round 12 Team Standings
 published: '2006-11-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mrtd6be4
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-10-28/pauper-daily
 title: Pauper Daily
 published: '2015-10-28'
 column_slug: null

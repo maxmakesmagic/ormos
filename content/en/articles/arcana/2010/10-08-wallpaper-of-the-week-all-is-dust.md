@@ -2,7 +2,6 @@
 id: 2ne674jw
 kind: article
 lang: en
-path: /en/articles/arcana/2010/10-08-wallpaper-of-the-week-all-is-dust
 title: 'Wallpaper of the Week: All Is Dust'
 published: '2010-10-08'
 column_slug: arcana

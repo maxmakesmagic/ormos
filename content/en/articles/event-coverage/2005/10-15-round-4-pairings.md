@@ -2,7 +2,6 @@
 id: shkkqakx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-15-round-4-pairings
 title: Round 4 Pairings
 published: '2005-10-15'
 column_slug: event-coverage

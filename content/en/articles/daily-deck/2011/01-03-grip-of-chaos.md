@@ -2,7 +2,6 @@
 id: dbb777br
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-03-grip-of-chaos
 title: Grip of Chaos
 published: '2011-01-03'
 column_slug: daily-deck

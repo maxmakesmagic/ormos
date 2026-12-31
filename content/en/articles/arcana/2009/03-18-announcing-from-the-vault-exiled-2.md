@@ -2,7 +2,6 @@
 id: szs5c6w2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-18-announcing-from-the-vault-exiled-2
 title: 'Announcing From the Vault: Exiled'
 published: '2009-03-18'
 column_slug: arcana

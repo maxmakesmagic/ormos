@@ -2,7 +2,6 @@
 id: zkrk9drz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-2002-pro-tour-boston-team-player-list
 title: 2002 Pro Tour Boston Team/Player List
 published: '2002-09-27'
 column_slug: event-coverage

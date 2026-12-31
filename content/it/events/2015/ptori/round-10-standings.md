@@ -2,7 +2,6 @@
 id: 6ysjhdjh
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-08-01'
 column_slug: null

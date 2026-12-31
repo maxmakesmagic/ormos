@@ -2,7 +2,6 @@
 id: qy31n7x3
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-11-results
 title: Grand Prix Paris Round 11 Results
 published: '2011-02-13'
 column_slug: null

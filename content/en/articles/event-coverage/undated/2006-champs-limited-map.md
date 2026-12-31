@@ -2,7 +2,6 @@
 id: 13tydjpr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-champs-limited-map
 title: '2006 Champs: Limited Map'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: za8tbg9w
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-11
 title: Pairings Round 11
 published: '2008-09-13'
 column_slug: null

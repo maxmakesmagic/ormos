@@ -2,7 +2,6 @@
 id: kfyvtg1s
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-25-2014-world-championship-competitors-lee-shi-tian
 title: '2014 World Championship Competitors: Lee Shi Tian'
 published: '2014-11-25'
 column_slug: feature

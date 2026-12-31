@@ -2,7 +2,6 @@
 id: hbccmg9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-quarterfinals-maxime-fays-vs-vassilis-fatouros
 title: 'Quarterfinals: Maxime Fays vs. Vassilis Fatouros'
 published: '2004-05-30'
 column_slug: event-coverage

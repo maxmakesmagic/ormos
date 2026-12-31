@@ -2,7 +2,6 @@
 id: ptgm79nx
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-feature-deck-tech-beach-house-beatdown
 title: 'Pro Tour–Honolulu Feature: Deck Tech – Beach-House Beatdown'
 published: '2009-06-06'
 column_slug: null

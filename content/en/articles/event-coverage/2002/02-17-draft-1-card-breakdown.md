@@ -2,7 +2,6 @@
 id: qamv457x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-17-draft-1-card-breakdown
 title: Draft 1 Card Breakdown
 published: '2002-02-17'
 column_slug: event-coverage

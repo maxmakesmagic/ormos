@@ -2,7 +2,6 @@
 id: 386d8eb3
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/27-the-genesis-of-exodus
 title: The Genesis of Exodus
 published: '1998'
 column_slug: duelist-features

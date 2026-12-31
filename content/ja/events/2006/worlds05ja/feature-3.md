@@ -2,7 +2,6 @@
 id: rxj548ak
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-3
 title: 'Feature: 日本勢、三日目総括 ～そして伝説へ～'
 published: null
 column_slug: null

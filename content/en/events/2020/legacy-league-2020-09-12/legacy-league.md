@@ -2,7 +2,6 @@
 id: ky718vn6
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-09-12/legacy-league
 title: Legacy League
 published: '2020-09-12'
 column_slug: null

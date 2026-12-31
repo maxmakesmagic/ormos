@@ -2,7 +2,6 @@
 id: vsnmj2c1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-29-standings-breakdown-by-format
 title: Standings Breakdown (by Format)
 published: '2007-07-29'
 column_slug: event-coverage

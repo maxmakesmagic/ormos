@@ -2,7 +2,6 @@
 id: 8vg29772
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-day-2-player-list
 title: Day 2 Player List
 published: '2008-05-25'
 column_slug: event-coverage

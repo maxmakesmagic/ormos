@@ -2,7 +2,6 @@
 id: 186tbqnb
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

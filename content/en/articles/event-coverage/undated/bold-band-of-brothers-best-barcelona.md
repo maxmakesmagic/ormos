@@ -2,7 +2,6 @@
 id: swpy5cr1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bold-band-of-brothers-best-barcelona
 title: Bold, Band of Brothers Best Barcelona
 published: null
 column_slug: event-coverage

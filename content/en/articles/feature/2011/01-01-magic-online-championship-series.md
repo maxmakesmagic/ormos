@@ -2,7 +2,6 @@
 id: t44xpp0b
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-01-magic-online-championship-series
 title: Magic Online Championship Series
 published: '2011-01-01'
 column_slug: feature

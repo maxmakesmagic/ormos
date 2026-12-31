@@ -2,7 +2,6 @@
 id: fy18s5qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-of-the-year-standings-2013-14
 title: 'Player of the Year Standings: 2013-14'
 published: null
 column_slug: event-coverage

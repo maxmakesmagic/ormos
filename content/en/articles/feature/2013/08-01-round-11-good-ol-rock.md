@@ -2,7 +2,6 @@
 id: 84nbh3pa
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-11-good-ol-rock
 title: 'ROUND 11: Good Ol'' Rock'
 published: '2013-08-01'
 column_slug: feature

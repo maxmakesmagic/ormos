@@ -2,7 +2,6 @@
 id: d6kkf6sw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-quarterfinals-eugene-harvey-vs-dustin-stern
 title: 'Quarterfinals: Eugene Harvey vs. Dustin Stern'
 published: '2003-01-19'
 column_slug: event-coverage

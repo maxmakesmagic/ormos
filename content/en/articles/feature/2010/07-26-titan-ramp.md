@@ -2,7 +2,6 @@
 id: 10y6xbpb
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-26-titan-ramp
 title: Titan Ramp
 published: '2010-07-26'
 column_slug: feature

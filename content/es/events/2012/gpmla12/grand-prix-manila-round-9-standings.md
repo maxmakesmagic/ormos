@@ -2,7 +2,6 @@
 id: ytfag384
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-9-standings
 title: Grand Prix Manila Round 9 Standings
 published: '2012-06-16'
 column_slug: null

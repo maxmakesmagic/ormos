@@ -2,7 +2,6 @@
 id: prgcr5af
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-30-welcome-to-phyrexia-festival
 title: Welcome to Phyrexia Festival
 published: '2023-01-30'
 column_slug: mtg-arena

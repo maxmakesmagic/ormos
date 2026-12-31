@@ -2,7 +2,6 @@
 id: hj3bzbkc
 kind: event
 lang: en
-path: /en/events/2004/gphk04/round-12-results-3
 title: Round 12 Results
 published: null
 column_slug: null

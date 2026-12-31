@@ -2,7 +2,6 @@
 id: t453grps
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/12-06-overcoming-black-red-in-standard
 title: Overcoming Black-Red in Standard
 published: '2012-12-06'
 column_slug: perilous-research

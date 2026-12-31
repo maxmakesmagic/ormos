@@ -2,7 +2,6 @@
 id: e83sjye9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tommi-hovi-magic-pro-tour-hall-of-fame
 title: 'Tommi Hovi : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wkxfxs0m
 kind: event
 lang: en
-path: /en/events/2006/gphama06/tanii-monogatari-rule-hamamatsu
 title: Tanii Monogatari Rule Hamamatsu!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4xak2sc9
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-28-bloomburrow-commander-decklists
 title: Bloomburrow Commander Decklists
 published: '2024-06-28'
 column_slug: announcements

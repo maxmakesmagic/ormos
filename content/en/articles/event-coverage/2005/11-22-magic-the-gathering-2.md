@@ -2,7 +2,6 @@
 id: 9g48t7dv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-22-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2005-11-22'
 column_slug: event-coverage

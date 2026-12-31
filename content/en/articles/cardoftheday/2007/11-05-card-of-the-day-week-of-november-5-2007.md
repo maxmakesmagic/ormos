@@ -2,7 +2,6 @@
 id: 9rjgwz4b
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/11-05-card-of-the-day-week-of-november-5-2007
 title: Card of the Day - Week of November 5, 2007
 published: '2007-11-05'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: 1xwweq78
 kind: event
 lang: en
-path: /en/events/2003/jpfin02/the-finals-2002-photo-coverage
 title: The Finals 2002 Photo Coverage
 published: null
 column_slug: null

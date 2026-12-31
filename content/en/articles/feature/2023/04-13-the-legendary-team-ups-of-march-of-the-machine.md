@@ -2,7 +2,6 @@
 id: ta9rnmmx
 kind: article
 lang: en
-path: /en/articles/feature/2023/04-13-the-legendary-team-ups-of-march-of-the-machine
 title: The Legendary Team-Ups of March of the Machine
 published: '2023-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: py0q8qa4
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources-3
 title: Limited Resources - レギオン後の世界
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ebyhe0gb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/09-18-when-life-totals-are-ashes-you-have-my-permission-to-die
 title: When Life Totals are Ashes You Have My Permission to Die
 published: '2012-09-18'
 column_slug: seriousfun

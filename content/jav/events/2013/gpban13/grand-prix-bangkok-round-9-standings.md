@@ -2,7 +2,6 @@
 id: pkq0d7hc
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-9-standings
 title: Grand Prix Bangkok Round 9 Standings
 published: '2013-06-22'
 column_slug: null

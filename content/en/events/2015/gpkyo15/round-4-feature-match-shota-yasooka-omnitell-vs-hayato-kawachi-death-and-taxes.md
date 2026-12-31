@@ -2,7 +2,6 @@
 id: 81z9hdv3
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/round-4-feature-match-shota-yasooka-omnitell-vs-hayato-kawachi-death-and-taxes
 title: 'Round 4 Feature Match: Shota Yasooka (OmniTell) vs. Hayato Kawachi (Death
   and Taxes)'
 published: '2015-04-17'

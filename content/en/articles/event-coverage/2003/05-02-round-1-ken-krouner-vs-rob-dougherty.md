@@ -2,7 +2,6 @@
 id: 3mz1w0w6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-1-ken-krouner-vs-rob-dougherty
 title: 'Round 1: Ken Krouner vs Rob Dougherty'
 published: '2003-05-02'
 column_slug: event-coverage

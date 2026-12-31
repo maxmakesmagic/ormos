@@ -2,7 +2,6 @@
 id: 93vgbtmc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-day-1-blurb
 title: Day 1 Blurb
 published: '2002-09-28'
 column_slug: event-coverage

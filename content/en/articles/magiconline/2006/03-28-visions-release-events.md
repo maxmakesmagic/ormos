@@ -2,7 +2,6 @@
 id: sb1dpzcx
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/03-28-visions-release-events
 title: Visions Release Events
 published: '2006-03-28'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: efsfaz4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-14-standings
 title: Grand Prix Portland Round 14 Standings
 published: '2013-05-12'
 column_slug: event-coverage

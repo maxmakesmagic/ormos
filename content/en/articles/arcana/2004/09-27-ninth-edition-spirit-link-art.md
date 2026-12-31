@@ -2,7 +2,6 @@
 id: 38mt3rjk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-27-ninth-edition-spirit-link-art
 title: Ninth Edition Spirit Link Art
 published: '2004-09-27'
 column_slug: arcana

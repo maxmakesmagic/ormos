@@ -2,7 +2,6 @@
 id: 74p86m3s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-1-standings
 title: Round 1 Standings
 published: '2005-09-02'
 column_slug: event-coverage

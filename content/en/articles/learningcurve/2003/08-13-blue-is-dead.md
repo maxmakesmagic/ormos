@@ -2,7 +2,6 @@
 id: fvk656b8
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/08-13-blue-is-dead
 title: Blue is Dead!
 published: '2003-08-13'
 column_slug: learningcurve

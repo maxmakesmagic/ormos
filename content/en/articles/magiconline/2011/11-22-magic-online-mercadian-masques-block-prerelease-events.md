@@ -2,7 +2,6 @@
 id: 7nx6cqe6
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/11-22-magic-online-mercadian-masques-block-prerelease-events
 title: Magic Online Mercadian Masques Block Prerelease Events
 published: '2011-11-22'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: m0smeqtx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/06-02-things-ive-learned
 title: Things I've Learned
 published: '2017-06-02'
 column_slug: latestdevelopments

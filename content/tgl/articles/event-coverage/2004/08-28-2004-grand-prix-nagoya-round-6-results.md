@@ -2,7 +2,6 @@
 id: 1vks51k3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-6-results
 title: 2004 Grand Prix Nagoya Round 6 Results
 published: '2004-08-28'
 column_slug: event-coverage

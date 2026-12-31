@@ -2,7 +2,6 @@
 id: b365jhj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-iwan-tan-germany-versus-yuri-markin-russia
 title: 'Semifinal Feature Match: Iwan Tan (Germany) versus Yuri Markin (Russia)'
 published: null
 column_slug: event-coverage

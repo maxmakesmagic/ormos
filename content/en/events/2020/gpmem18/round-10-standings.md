@@ -2,7 +2,6 @@
 id: 7dgwngar
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-10-standings
 title: Round 10 Standings
 published: '2018-02-21'
 column_slug: null

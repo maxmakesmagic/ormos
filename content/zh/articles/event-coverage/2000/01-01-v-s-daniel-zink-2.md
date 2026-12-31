@@ -2,7 +2,6 @@
 id: v6mayrwv
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-v-s-daniel-zink-2
 title: 第十五局焦點對戰：陳望治（中國） v.s. Daniel Zink（德國）
 published: '2000-01-01'
 column_slug: event-coverage

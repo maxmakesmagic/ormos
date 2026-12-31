@@ -2,7 +2,6 @@
 id: x9ms608c
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

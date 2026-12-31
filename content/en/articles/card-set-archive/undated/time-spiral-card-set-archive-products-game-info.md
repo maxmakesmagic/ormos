@@ -2,7 +2,6 @@
 id: me01c32v
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/time-spiral-card-set-archive-products-game-info
 title: TIME SPIRAL - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

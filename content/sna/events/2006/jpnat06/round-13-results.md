@@ -2,7 +2,6 @@
 id: trf4vnaj
 kind: event
 lang: sna
-path: /sna/events/2006/jpnat06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

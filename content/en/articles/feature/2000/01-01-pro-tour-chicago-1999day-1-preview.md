@@ -2,7 +2,6 @@
 id: jw7yny3b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999day-1-preview
 title: Pro Tour-Chicago 1999Day 1 Preview
 published: '2000-01-01'
 column_slug: feature

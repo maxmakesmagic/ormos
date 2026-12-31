@@ -2,7 +2,6 @@
 id: r3n4v1na
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

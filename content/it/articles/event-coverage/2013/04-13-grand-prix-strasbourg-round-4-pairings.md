@@ -2,7 +2,6 @@
 id: tfqabmpv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-13-grand-prix-strasbourg-round-4-pairings
 title: Grand Prix Strasbourg Round 4 Pairings
 published: '2013-04-13'
 column_slug: event-coverage

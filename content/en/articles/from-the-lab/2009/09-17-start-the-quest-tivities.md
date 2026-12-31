@@ -2,7 +2,6 @@
 id: 4bbykk55
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/09-17-start-the-quest-tivities
 title: Start the Quest-tivities!
 published: '2009-09-17'
 column_slug: from-the-lab

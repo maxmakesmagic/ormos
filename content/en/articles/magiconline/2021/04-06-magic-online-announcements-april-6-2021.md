@@ -2,7 +2,6 @@
 id: shv5djse
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-06-magic-online-announcements-april-6-2021
 title: Magic Online Announcements, April 6, 2021
 published: '2021-04-06'
 column_slug: magiconline

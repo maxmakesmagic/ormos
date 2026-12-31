@@ -2,7 +2,6 @@
 id: m78csvas
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-15-draft-simulator-12-15-2008
 title: 'Draft Simulator: 12/15/2008'
 published: '2008-12-15'
 column_slug: feature

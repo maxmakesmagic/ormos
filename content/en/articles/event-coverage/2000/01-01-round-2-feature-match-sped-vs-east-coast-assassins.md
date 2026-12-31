@@ -2,7 +2,6 @@
 id: eh7gtffc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-sped-vs-east-coast-assassins
 title: 'Round 2 Feature Match: Sped vs. East Coast Assassins'
 published: '2000-01-01'
 column_slug: event-coverage

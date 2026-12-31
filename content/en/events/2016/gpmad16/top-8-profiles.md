@@ -2,7 +2,6 @@
 id: 0gdh7gzt
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-12-04'
 column_slug: null

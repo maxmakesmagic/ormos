@@ -2,7 +2,6 @@
 id: gntk4s8z
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-2-results-by-table-2
 title: Round 2 Results (by Table)
 published: null
 column_slug: event-coverage

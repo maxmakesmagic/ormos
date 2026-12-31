@@ -2,7 +2,6 @@
 id: eav82n3d
 kind: event
 lang: en
-path: /en/events/2020/modern-regional-ptq-2017-11-19/modern-regional-ptq
 title: Modern Regional PTQ
 published: '2017-11-19'
 column_slug: null

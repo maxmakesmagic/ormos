@@ -2,7 +2,6 @@
 id: 52v29p42
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-2
 title: '準々決勝: 原田 聡 vs. 池田 啓'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: asge5c1v
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-21-morningtide-sortable-spoiler
 title: Morningtide Sortable Spoiler
 published: '2008-01-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t76sj09c
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

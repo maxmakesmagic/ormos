@@ -2,7 +2,6 @@
 id: 06rj5ctx
 kind: event
 lang: en
-path: /en/events/2003/worlds03/a-sampling-of-extended-decks
 title: A Sampling of Extended Decks
 published: null
 column_slug: null

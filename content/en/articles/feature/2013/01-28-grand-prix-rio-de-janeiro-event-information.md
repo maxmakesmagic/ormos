@@ -2,7 +2,6 @@
 id: ffhcns55
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-28-grand-prix-rio-de-janeiro-event-information
 title: Grand Prix Rio de Janeiro Event Information
 published: '2013-01-28'
 column_slug: feature

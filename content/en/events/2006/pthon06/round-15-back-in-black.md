@@ -2,7 +2,6 @@
 id: 2warwwn2
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-15-back-in-black
 title: 'Round 15: Back in Black'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 833sxpsm
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-05-28'
 column_slug: null

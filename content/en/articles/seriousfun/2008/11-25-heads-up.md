@@ -2,7 +2,6 @@
 id: dbm8qkwa
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/11-25-heads-up
 title: Heads Up
 published: '2008-11-25'
 column_slug: seriousfun

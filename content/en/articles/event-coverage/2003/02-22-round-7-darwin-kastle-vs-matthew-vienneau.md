@@ -2,7 +2,6 @@
 id: 9jpgfzpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-7-darwin-kastle-vs-matthew-vienneau
 title: 'Round 7: Darwin Kastle vs. Matthew Vienneau'
 published: '2003-02-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hhm5d7gr
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-13-standings
 title: Grand Prix Dallas Round 13 Standings
 published: '2011-04-10'
 column_slug: null

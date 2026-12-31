@@ -2,7 +2,6 @@
 id: 7a56gz11
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-19-yule-elves
 title: Yule Elves
 published: '2011-12-19'
 column_slug: daily-deck

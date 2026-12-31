@@ -2,7 +2,6 @@
 id: 00akfmy5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/01-23-how-to-speak-deckese
 title: How to Speak Deckese
 published: '2007-01-23'
 column_slug: seriousfun

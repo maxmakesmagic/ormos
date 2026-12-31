@@ -2,7 +2,6 @@
 id: bd0nff3s
 kind: event
 lang: en
-path: /en/events/2014/gpla14/mulligans-with-3-colors
 title: MULLIGANS WITH 3 COLORS
 published: '2014-10-19'
 column_slug: null

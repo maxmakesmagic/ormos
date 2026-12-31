@@ -2,7 +2,6 @@
 id: 4xxasebw
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/09-25-vintage-super-league
 title: Vintage Super League!
 published: '2014-09-25'
 column_slug: perilous-research

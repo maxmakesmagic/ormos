@@ -2,7 +2,6 @@
 id: epvtqjhg
 kind: event
 lang: en
-path: /en/events/2021/sealed-war-block-mcq-2019-06-17/sealed-war-block-mcq
 title: Sealed WAR Block MCQ
 published: '2019-06-17'
 column_slug: null

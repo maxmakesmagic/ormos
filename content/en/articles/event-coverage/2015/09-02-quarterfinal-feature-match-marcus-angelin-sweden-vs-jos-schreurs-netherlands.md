@@ -2,7 +2,6 @@
 id: 10v24e8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-marcus-angelin-sweden-vs-jos-schreurs-netherlands
 title: 'Quarterfinal Feature Match: Marcus Angelin (Sweden) vs. Jos Schreurs (Netherlands)'
 published: '2015-09-02'
 column_slug: event-coverage

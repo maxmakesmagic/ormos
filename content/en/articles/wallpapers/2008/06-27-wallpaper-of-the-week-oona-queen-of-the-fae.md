@@ -2,7 +2,6 @@
 id: bt9bzazz
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/06-27-wallpaper-of-the-week-oona-queen-of-the-fae
 title: 'Wallpaper of the Week: Oona, Queen of the Fae'
 published: '2008-06-27'
 column_slug: wallpapers

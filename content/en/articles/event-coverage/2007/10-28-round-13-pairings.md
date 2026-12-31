@@ -2,7 +2,6 @@
 id: 29tstezf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-28-round-13-pairings
 title: Round 13 Pairings
 published: '2007-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qn7t920m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/01-06-whims-of-fate-reforged-part-2
 title: Whims of Fate Reforged, Part 2
 published: '2015-01-06'
 column_slug: makingmagic

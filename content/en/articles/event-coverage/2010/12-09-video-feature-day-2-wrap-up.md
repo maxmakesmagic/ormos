@@ -2,7 +2,6 @@
 id: zqy273c9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-feature-day-2-wrap-up
 title: 'Video Feature: Day 2 Wrap-up'
 published: '2010-12-09'
 column_slug: event-coverage

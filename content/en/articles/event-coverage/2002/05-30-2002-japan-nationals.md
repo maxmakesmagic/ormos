@@ -2,7 +2,6 @@
 id: jg8y6z9d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-2002-japan-nationals
 title: 2002 Japan Nationals
 published: '2002-05-30'
 column_slug: event-coverage

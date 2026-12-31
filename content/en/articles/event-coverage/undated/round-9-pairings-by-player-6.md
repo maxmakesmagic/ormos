@@ -2,7 +2,6 @@
 id: fwzp6v5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-pairings-by-player-6
 title: Round 9 Pairings (by Player)
 published: null
 column_slug: event-coverage

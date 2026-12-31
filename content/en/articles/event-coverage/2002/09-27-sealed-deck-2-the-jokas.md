@@ -2,7 +2,6 @@
 id: xjgzmged
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-sealed-deck-2-the-jokas
 title: 'Sealed Deck 2: The Jokas'
 published: '2002-09-27'
 column_slug: event-coverage

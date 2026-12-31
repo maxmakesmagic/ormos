@@ -2,7 +2,6 @@
 id: 8q7xpd9b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-masters-david-humpherys-vs-ryan-fuller
 title: 'Masters 決勝: David Humpherys vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

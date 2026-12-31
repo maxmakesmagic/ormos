@@ -2,7 +2,6 @@
 id: 1rkanz7v
 kind: event
 lang: swe
-path: /swe/events/2013/gpvie13/grand-prix-vienna-2013-round-10-pairings
 title: Grand Prix Vienna 2013 Round 10 Pairings
 published: '2013-12-01'
 column_slug: null

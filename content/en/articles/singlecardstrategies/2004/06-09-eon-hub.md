@@ -2,7 +2,6 @@
 id: 4b0jkg2q
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/06-09-eon-hub
 title: Eon Hub
 published: '2004-06-09'
 column_slug: singlecardstrategies

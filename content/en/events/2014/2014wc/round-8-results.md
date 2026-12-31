@@ -2,7 +2,6 @@
 id: kpx7kn2k
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-8-results
 title: ROUND 8 RESULTS
 published: '2014-12-03'
 column_slug: null

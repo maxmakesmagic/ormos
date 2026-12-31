@@ -2,7 +2,6 @@
 id: khx37fne
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-04-02/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-02'
 column_slug: null

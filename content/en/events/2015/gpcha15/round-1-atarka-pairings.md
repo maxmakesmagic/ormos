@@ -2,7 +2,6 @@
 id: kps58xvj
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-1-atarka-pairings
 title: ROUND 1 ATARKA PAIRINGS
 published: '2015-06-13'
 column_slug: null

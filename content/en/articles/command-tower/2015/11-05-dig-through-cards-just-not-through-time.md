@@ -2,7 +2,6 @@
 id: ty6dqe01
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/11-05-dig-through-cards-just-not-through-time
 title: Dig Through Cards (Just Not Through Time)
 published: '2015-11-05'
 column_slug: command-tower

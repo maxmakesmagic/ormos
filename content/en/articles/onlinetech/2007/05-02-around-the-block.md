@@ -2,7 +2,6 @@
 id: yw987gwj
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/05-02-around-the-block
 title: Around the Block
 published: '2007-05-02'
 column_slug: onlinetech

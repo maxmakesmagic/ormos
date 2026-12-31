@@ -2,7 +2,6 @@
 id: 8dvx2ymz
 kind: event
 lang: en
-path: /en/events/2006/worlds06/team-round-3-champing-at-the-bit
 title: 'Team Round 3: Champing at the Bit'
 published: null
 column_slug: null

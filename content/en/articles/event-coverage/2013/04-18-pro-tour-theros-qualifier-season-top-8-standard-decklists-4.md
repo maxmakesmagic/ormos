@@ -2,7 +2,6 @@
 id: ec44t469
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/04-18-pro-tour-theros-qualifier-season-top-8-standard-decklists-4
 title: 'Pro Tour Theros Qualifier Season: Top 8 Standard Decklists'
 published: '2013-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s18xfbpc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-finals-igor-gorbunov-vs-sergey-zheleznov
 title: 'FINALS: IGOR GORBUNOV VS. SERGEY ZHELEZNOV'
 published: '2014-06-15'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 0y8akhn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-10-standings
 title: Round 10 Standings
 published: '2003-08-31'
 column_slug: event-coverage

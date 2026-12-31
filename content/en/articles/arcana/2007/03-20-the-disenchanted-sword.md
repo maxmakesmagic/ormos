@@ -2,7 +2,6 @@
 id: s0hzv1vp
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-20-the-disenchanted-sword
 title: The Disenchanted Sword
 published: '2007-03-20'
 column_slug: arcana

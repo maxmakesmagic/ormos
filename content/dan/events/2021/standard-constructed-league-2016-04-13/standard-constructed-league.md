@@ -2,7 +2,6 @@
 id: k497ktcj
 kind: event
 lang: dan
-path: /dan/events/2021/standard-constructed-league-2016-04-13/standard-constructed-league
 title: Standard Constructed League
 published: '2016-04-13'
 column_slug: null

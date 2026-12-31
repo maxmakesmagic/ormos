@@ -2,7 +2,6 @@
 id: mx90aap8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-1-standings-by-score
 title: Round 1 Standings (by Score)
 published: '2015-12-16'
 column_slug: event-coverage

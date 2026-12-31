@@ -2,7 +2,6 @@
 id: 4zrc7ngx
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-12-grand-prix-sydney
 title: Grand Prix - Sydney
 published: '2003-07-12'
 column_slug: feature

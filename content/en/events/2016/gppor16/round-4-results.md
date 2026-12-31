@@ -2,7 +2,6 @@
 id: a7xh42wz
 kind: event
 lang: en
-path: /en/events/2016/gppor16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-08-09'
 column_slug: null

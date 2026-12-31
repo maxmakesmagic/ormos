@@ -2,7 +2,6 @@
 id: 5tk4ksjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-10-carlos-barrado-vs-antoine-ruel
 title: 'Round 10: Carlos Barrado vs. Antoine Ruel'
 published: '2002-03-24'
 column_slug: event-coverage

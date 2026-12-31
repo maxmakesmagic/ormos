@@ -2,7 +2,6 @@
 id: qp413nmv
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-30-duel-decks-divine-vs-demonic-theme-decks
 title: 'Duel Decks: Divine vs. Demonic Theme Decks'
 published: '2009-07-30'
 column_slug: feature

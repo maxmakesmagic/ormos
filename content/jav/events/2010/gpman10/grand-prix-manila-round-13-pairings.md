@@ -2,7 +2,6 @@
 id: qc9kamxt
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-13-pairings
 title: Grand Prix-Manila Round 13 Pairings
 published: '2010-06-12'
 column_slug: null

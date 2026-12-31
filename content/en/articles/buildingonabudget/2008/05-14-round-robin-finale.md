@@ -2,7 +2,6 @@
 id: 3sfhbmks
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/05-14-round-robin-finale
 title: Round Robin, Finale!
 published: '2008-05-14'
 column_slug: buildingonabudget

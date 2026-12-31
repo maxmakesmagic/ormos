@@ -2,7 +2,6 @@
 id: sp3w0p91
 kind: event
 lang: en
-path: /en/events/2008/gpden08/2008-grand-prixdenver-day-1-blog
 title: 2008 Grand Prix–Denver Day 1 Blog
 published: null
 column_slug: null

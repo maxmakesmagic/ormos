@@ -2,7 +2,6 @@
 id: ypw06x4n
 kind: event
 lang: es
-path: /es/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-12-team-standings
 title: '2010 Magic: The Gathering World Championships Round 12 Team Standings'
 published: '2010-12-10'
 column_slug: null

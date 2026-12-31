@@ -2,7 +2,6 @@
 id: k7xmbqnw
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-17-magic-player-interview-video
 title: Magic Player Interview Video
 published: '2006-03-17'
 column_slug: olivierscorner

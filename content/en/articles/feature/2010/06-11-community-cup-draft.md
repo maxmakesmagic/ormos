@@ -2,7 +2,6 @@
 id: fsat8ymw
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-11-community-cup-draft
 title: Community Cup Draft
 published: '2010-06-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9ngbk7e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-round-9-feature-match
 title: 'Round 9 Feature Match:'
 published: '2004-03-28'
 column_slug: event-coverage

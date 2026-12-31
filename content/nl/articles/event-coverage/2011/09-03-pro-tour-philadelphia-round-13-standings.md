@@ -2,7 +2,6 @@
 id: pcaeww6v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-13-standings
 title: Pro Tour Philadelphia Round 13 Standings
 published: '2011-09-03'
 column_slug: event-coverage

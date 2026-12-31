@@ -2,7 +2,6 @@
 id: 1zf1d4at
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/04-05-episode-5-hymn-of-the-angels
 title: 'Episode 5: Hymn of the Angels'
 published: '2022-04-05'
 column_slug: magic-story

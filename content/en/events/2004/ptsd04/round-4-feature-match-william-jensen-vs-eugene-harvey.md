@@ -2,7 +2,6 @@
 id: 9e9p1g8e
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-4-feature-match-william-jensen-vs-eugene-harvey
 title: 'Round 4 Feature Match: William Jensen vs. Eugene Harvey'
 published: null
 column_slug: null

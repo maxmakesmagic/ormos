@@ -2,7 +2,6 @@
 id: k99hk5n2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-03-grand-prixhouston-round-3-results
 title: 'Grand Prix–Houston: Round 3 Results'
 published: '2010-04-03'
 column_slug: event-coverage

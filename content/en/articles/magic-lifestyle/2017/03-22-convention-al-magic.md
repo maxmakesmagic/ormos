@@ -2,7 +2,6 @@
 id: agrsm7gn
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2017/03-22-convention-al-magic
 title: Convention-al Magic
 published: '2017-03-22'
 column_slug: magic-lifestyle

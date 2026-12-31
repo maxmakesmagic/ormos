@@ -2,7 +2,6 @@
 id: 2h3a4r9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-results-by-player
 title: Round 7 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

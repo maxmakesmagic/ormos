@@ -2,7 +2,6 @@
 id: ebj1br6c
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-23-fate-reforged-ptq-villa-park
 title: Fate Reforged PTQ Villa Park
 published: '2014-10-23'
 column_slug: uncategorised

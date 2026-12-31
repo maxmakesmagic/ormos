@@ -2,7 +2,6 @@
 id: hkepadz4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-04-wallpaper-of-the-week-scourge-of-kher-ridges
 title: 'Wallpaper of the Week: Scourge of Kher Ridges'
 published: '2007-05-04'
 column_slug: arcana

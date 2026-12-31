@@ -2,7 +2,6 @@
 id: 8kavgva6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-16-tommi-hovi-vs-edward-fear-mercenaries-vs-control-black
 title: 'Round 16: Tommi Hovi vs. Edward Fear Mercenaries vs. Control Black'
 published: '2000-01-01'
 column_slug: feature

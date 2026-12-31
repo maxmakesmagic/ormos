@@ -2,7 +2,6 @@
 id: 5sp113jc
 kind: event
 lang: en
-path: /en/events/2004/brisbane04/grand-prix-brisbane-artist-jeff-miracola
 title: Grand Prix Brisbane Artist - Jeff Miracola
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 43n1y5mz
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-1-results
 title: Grand Prix Detroit Round 1 Results
 published: '2013-09-14'
 column_slug: null

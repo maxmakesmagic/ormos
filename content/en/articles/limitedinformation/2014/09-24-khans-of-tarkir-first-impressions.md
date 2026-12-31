@@ -2,7 +2,6 @@
 id: hcmfkxmt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/09-24-khans-of-tarkir-first-impressions
 title: Khans of Tarkir First Impressions
 published: '2014-09-24'
 column_slug: limitedinformation

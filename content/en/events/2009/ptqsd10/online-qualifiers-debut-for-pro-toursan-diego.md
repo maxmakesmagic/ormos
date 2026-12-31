@@ -2,7 +2,6 @@
 id: js19dx4p
 kind: event
 lang: en
-path: /en/events/2009/ptqsd10/online-qualifiers-debut-for-pro-toursan-diego
 title: Online Qualifiers Debut for Pro Tour–San Diego
 published: '2009-09-17'
 column_slug: null

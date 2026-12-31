@@ -2,7 +2,6 @@
 id: 2tq6kspk
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/final-standings
 title: Final Standings
 published: '2017-09-18'
 column_slug: null

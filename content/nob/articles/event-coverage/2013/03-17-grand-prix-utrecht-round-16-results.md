@@ -2,7 +2,6 @@
 id: 9mzq206d
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-16-results
 title: Grand Prix Utrecht Round 16 Results
 published: '2013-03-17'
 column_slug: event-coverage

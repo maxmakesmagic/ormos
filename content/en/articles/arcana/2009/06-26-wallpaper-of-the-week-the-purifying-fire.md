@@ -2,7 +2,6 @@
 id: e9r2yxm5
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-26-wallpaper-of-the-week-the-purifying-fire
 title: 'Wallpaper of the Week: The Purifying Fire'
 published: '2009-06-26'
 column_slug: arcana

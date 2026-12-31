@@ -2,7 +2,6 @@
 id: tn2hpfcy
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

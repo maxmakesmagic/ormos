@@ -2,7 +2,6 @@
 id: dcxt2y07
 kind: event
 lang: it
-path: /it/events/2004/gprim04/2004-grand-prix-rimini-21
 title: 2004 Grand Prix Rimini
 published: null
 column_slug: null

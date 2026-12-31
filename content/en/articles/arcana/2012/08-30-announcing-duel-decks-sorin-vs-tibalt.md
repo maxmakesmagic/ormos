@@ -2,7 +2,6 @@
 id: bdfsdk61
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-30-announcing-duel-decks-sorin-vs-tibalt
 title: 'Announcing Duel Decks: Sorin vs. Tibalt'
 published: '2012-08-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: awyw8r53
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-results-by-table-7
 title: Round 4 Results (by Table)
 published: null
 column_slug: event-coverage

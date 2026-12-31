@@ -2,7 +2,6 @@
 id: psfysafc
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-11-dci-promo-cards
 title: DCI promo cards
 published: '2003-04-11'
 column_slug: arcana

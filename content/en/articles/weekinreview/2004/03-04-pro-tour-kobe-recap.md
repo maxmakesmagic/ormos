@@ -2,7 +2,6 @@
 id: nw1nrs1r
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/03-04-pro-tour-kobe-recap
 title: Pro Tour Kobe Recap
 published: '2004-03-04'
 column_slug: weekinreview

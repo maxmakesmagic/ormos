@@ -2,7 +2,6 @@
 id: cfaw11vt
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-07-05'
 column_slug: null

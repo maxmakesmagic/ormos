@@ -2,7 +2,6 @@
 id: hk3cserv
 kind: event
 lang: en
-path: /en/events/2016/pauper-daily-2015-09-26/pauper-daily
 title: Pauper Daily
 published: '2015-09-26'
 column_slug: null

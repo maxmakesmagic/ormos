@@ -2,7 +2,6 @@
 id: pmk2pexv
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/12-06-vintage-super-league-season-7-decklists
 title: Vintage Super League Season 7 Decklists
 published: '2017-12-06'
 column_slug: magiconline

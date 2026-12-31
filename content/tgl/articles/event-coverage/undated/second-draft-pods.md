@@ -2,7 +2,6 @@
 id: a7h11w7v
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/second-draft-pods
 title: Second Draft Pods
 published: null
 column_slug: event-coverage

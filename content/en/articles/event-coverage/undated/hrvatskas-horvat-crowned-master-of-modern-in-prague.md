@@ -2,7 +2,6 @@
 id: 1ka31m0b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hrvatskas-horvat-crowned-master-of-modern-in-prague
 title: Hrvatska's Horvat Crowned Master of Modern in Prague
 published: null
 column_slug: event-coverage

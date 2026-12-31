@@ -2,7 +2,6 @@
 id: 71dmfd85
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-19-magicthegathering-combos-ravnica-edition
 title: Magicthegathering.Combos— Ravnica Edition
 published: '2005-12-19'
 column_slug: feature

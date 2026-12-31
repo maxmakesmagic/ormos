@@ -2,7 +2,6 @@
 id: a8f4vx6w
 kind: event
 lang: en
-path: /en/events/2011/gpkob11/grand-prix-kobe-day-2-coverage
 title: Grand Prix Kobe - Day 2 Coverage
 published: '2011-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mcjavggq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/02-11-1-1-size-fits-all
 title: +1/+1 Size Fits All
 published: '2008-02-11'
 column_slug: makingmagic

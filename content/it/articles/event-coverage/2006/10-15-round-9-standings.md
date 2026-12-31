@@ -2,7 +2,6 @@
 id: 1413kweg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-15-round-9-standings
 title: Round 9 Standings
 published: '2006-10-15'
 column_slug: event-coverage

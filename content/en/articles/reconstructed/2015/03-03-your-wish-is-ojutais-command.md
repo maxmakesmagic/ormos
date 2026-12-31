@@ -2,7 +2,6 @@
 id: 44sr254g
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/03-03-your-wish-is-ojutais-command
 title: Your Wish is Ojutai's Command
 published: '2015-03-03'
 column_slug: reconstructed

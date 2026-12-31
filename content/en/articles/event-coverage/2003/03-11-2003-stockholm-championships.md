@@ -2,7 +2,6 @@
 id: b9b7h1jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-11-2003-stockholm-championships
 title: 2003 Stockholm Championships
 published: '2003-03-11'
 column_slug: event-coverage

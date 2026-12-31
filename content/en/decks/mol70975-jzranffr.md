@@ -2,7 +2,6 @@
 id: jzranffr
 kind: deck
 lang: en
-path: /en/decks/mol70975-jzranffr
 title: Magic Online Premiere Event Top 8 Decklists (mol70975)
 published: null
 event_code: null

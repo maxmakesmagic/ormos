@@ -2,7 +2,6 @@
 id: 6dnkqss5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/11-04-the-jeskai-four
 title: The Jeskai Four
 published: '2014-11-04'
 column_slug: seriousfun

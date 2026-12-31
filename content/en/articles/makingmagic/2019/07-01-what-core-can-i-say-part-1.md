@@ -2,7 +2,6 @@
 id: h6ns55ys
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/07-01-what-core-can-i-say-part-1
 title: What Core Can I Say? - Part 1
 published: '2019-07-01'
 column_slug: makingmagic

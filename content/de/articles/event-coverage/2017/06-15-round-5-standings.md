@@ -2,7 +2,6 @@
 id: 9ern4k8s
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

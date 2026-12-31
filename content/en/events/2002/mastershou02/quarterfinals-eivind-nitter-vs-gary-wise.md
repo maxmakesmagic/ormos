@@ -2,7 +2,6 @@
 id: 6gzwfsv7
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/quarterfinals-eivind-nitter-vs-gary-wise
 title: 'Quarterfinals: Eivind Nitter vs. Gary Wise'
 published: null
 column_slug: null

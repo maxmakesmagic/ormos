@@ -2,7 +2,6 @@
 id: e29cdh4n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/05-05-round-8-pairings
 title: Round 8 Pairings
 published: '2007-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y3adx10j
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-08-04/modern-preliminary
 title: Modern Preliminary
 published: '2021-08-04'
 column_slug: null

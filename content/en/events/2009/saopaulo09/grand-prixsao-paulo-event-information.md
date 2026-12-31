@@ -2,7 +2,6 @@
 id: tpc9d95e
 kind: event
 lang: en
-path: /en/events/2009/saopaulo09/grand-prixsao-paulo-event-information
 title: Grand Prix–São Paulo Event Information
 published: '2009-04-29'
 column_slug: null

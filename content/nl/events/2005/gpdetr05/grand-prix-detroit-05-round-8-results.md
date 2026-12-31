@@ -2,7 +2,6 @@
 id: 6n8z5va3
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-8-results
 title: Grand Prix Detroit 05 - Round 8 Results
 published: null
 column_slug: null

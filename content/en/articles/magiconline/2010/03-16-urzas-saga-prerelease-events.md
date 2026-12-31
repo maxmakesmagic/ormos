@@ -2,7 +2,6 @@
 id: kgdzfmkc
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/03-16-urzas-saga-prerelease-events
 title: Urza's Saga Prerelease Events
 published: '2010-03-16'
 column_slug: magiconline

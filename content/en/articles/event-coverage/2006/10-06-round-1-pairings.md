@@ -2,7 +2,6 @@
 id: m7tagh0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-round-1-pairings
 title: Round 1 Pairings
 published: '2006-10-06'
 column_slug: event-coverage

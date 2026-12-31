@@ -2,7 +2,6 @@
 id: 051egefe
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-9-feature-match-go-easy-on-me-okay
 title: 'Round 9 Feature Match: Go Easy On Me, Okay?'
 published: '2012-05-12'
 column_slug: null

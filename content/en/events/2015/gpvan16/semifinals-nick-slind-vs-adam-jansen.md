@@ -2,7 +2,6 @@
 id: patwcjrp
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/semifinals-nick-slind-vs-adam-jansen
 title: 'Semifinals: Nick Slind vs. Adam Jansen'
 published: '2016-01-31'
 column_slug: null

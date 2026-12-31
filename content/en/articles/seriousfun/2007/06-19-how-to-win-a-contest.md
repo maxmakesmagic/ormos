@@ -2,7 +2,6 @@
 id: dbw12pw1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/06-19-how-to-win-a-contest
 title: How to Win a Contest
 published: '2007-06-19'
 column_slug: seriousfun

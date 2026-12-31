@@ -2,7 +2,6 @@
 id: 0p80gxj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-8-results
 title: ROUND 8 RESULTS
 published: '2017-06-15'
 column_slug: event-coverage

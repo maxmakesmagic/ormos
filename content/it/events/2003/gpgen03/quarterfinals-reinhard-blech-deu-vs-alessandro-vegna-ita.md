@@ -2,7 +2,6 @@
 id: y0189nzn
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/quarterfinals-reinhard-blech-deu-vs-alessandro-vegna-ita
 title: 'Quarterfinals: Reinhard Blech (DEU) vs. Alessandro Vegna (ITA)'
 published: null
 column_slug: null

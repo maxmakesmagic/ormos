@@ -2,7 +2,6 @@
 id: 6wgn6417
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/pro-tour-osaka-masters-photos-2
 title: Pro Tour Osaka Masters Photos
 published: null
 column_slug: null

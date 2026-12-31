@@ -2,7 +2,6 @@
 id: 460qv342
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/03-07-march-standard-deck-compendium
 title: March Standard Deck Compendium
 published: '2013-03-07'
 column_slug: perilous-research

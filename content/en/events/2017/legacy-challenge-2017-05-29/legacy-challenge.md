@@ -2,7 +2,6 @@
 id: cjbxd40p
 kind: event
 lang: en
-path: /en/events/2017/legacy-challenge-2017-05-29/legacy-challenge
 title: Legacy Challenge
 published: '2017-05-29'
 column_slug: null

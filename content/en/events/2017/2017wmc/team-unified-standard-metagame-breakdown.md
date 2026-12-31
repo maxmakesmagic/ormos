@@ -2,7 +2,6 @@
 id: gb8xgdkj
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/team-unified-standard-metagame-breakdown
 title: Team Unified Standard Metagame Breakdown
 published: '2017-12-01'
 column_slug: null

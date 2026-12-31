@@ -2,7 +2,6 @@
 id: 4xnjvw8h
 kind: event
 lang: es
-path: /es/events/2009/worlds09/worlds-2009-photo-essay-national-teams
 title: 'Worlds 2009 Photo Essay: National Teams'
 published: '2009-11-21'
 column_slug: null

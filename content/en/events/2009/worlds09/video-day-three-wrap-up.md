@@ -2,7 +2,6 @@
 id: mh38gzs8
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-day-three-wrap-up
 title: 'Video: Day Three Wrap-up'
 published: '2009-11-21'
 column_slug: null

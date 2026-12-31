@@ -2,7 +2,6 @@
 id: rzfnkp2f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-deck-tech-steel-artifact-with-jonathan-smithers
 title: 'Video Deck Tech: Steel Artifact with Jonathan Smithers'
 published: '2010-12-10'
 column_slug: event-coverage

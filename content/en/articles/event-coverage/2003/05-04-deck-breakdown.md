@@ -2,7 +2,6 @@
 id: 53ngakmn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-deck-breakdown
 title: Deck Breakdown
 published: '2003-05-04'
 column_slug: event-coverage

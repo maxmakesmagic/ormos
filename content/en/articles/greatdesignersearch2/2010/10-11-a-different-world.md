@@ -2,7 +2,6 @@
 id: svggtwyx
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-11-a-different-world
 title: A Different World
 published: '2010-10-11'
 column_slug: greatdesignersearch2

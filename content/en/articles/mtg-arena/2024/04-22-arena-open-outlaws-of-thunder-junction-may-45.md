@@ -2,7 +2,6 @@
 id: bhj47yg3
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-22-arena-open-outlaws-of-thunder-junction-may-45
 title: 'Arena Open: Outlaws of Thunder Junction May 4–5'
 published: '2024-04-22'
 column_slug: mtg-arena

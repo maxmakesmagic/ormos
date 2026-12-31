@@ -2,7 +2,6 @@
 id: gpxqd8yd
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-top-ten-lists
 title: 'Wise Words: Top Ten Lists'
 published: '2002-12-06'
 column_slug: null

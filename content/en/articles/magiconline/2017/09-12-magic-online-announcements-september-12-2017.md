@@ -2,7 +2,6 @@
 id: jj91bec3
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-12-magic-online-announcements-september-12-2017
 title: Magic Online Announcements September 12, 2017
 published: '2017-09-12'
 column_slug: magiconline

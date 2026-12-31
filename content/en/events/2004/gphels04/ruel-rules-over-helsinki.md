@@ -2,7 +2,6 @@
 id: xqtj9nnv
 kind: event
 lang: en
-path: /en/events/2004/gphels04/ruel-rules-over-helsinki
 title: Ruel Rules over Helsinki
 published: null
 column_slug: null

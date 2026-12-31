@@ -2,7 +2,6 @@
 id: m6s6sg6m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/04-30-timeshift-after-timeshift
 title: Timeshift After Timeshift
 published: '2007-04-30'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: vj9g6dgs
 kind: article
 lang: ja
-path: /ja/articles/uncategorised/2015/12-29-finals-report-abu-vs-anchans
 title: 'Finals Report: ABU VS Anchans'
 published: '2015-12-29'
 column_slug: uncategorised

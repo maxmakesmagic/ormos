@@ -2,7 +2,6 @@
 id: xkpynt89
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-08-card-image-gallery
 title: Card Image Gallery
 published: '2013-04-08'
 column_slug: feature

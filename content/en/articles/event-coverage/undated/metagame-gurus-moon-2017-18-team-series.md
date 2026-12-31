@@ -2,7 +2,6 @@
 id: 4ge096x8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/metagame-gurus-moon-2017-18-team-series
 title: Metagame Gurus Moon | 2017-18 Team Series
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 99415kx8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/new-standard-3
 title: New Standard - スーサイドブラックの復活
 published: null
 column_slug: event-coverage

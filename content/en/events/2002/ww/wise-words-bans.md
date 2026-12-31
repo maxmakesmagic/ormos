@@ -2,7 +2,6 @@
 id: 75js5vv2
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-bans
 title: 'Wise Words: Bans'
 published: '2003-09-19'
 column_slug: null

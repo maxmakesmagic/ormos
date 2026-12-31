@@ -2,7 +2,6 @@
 id: gmkr4748
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-deck-tech-restore-balance-with-peter-vieren
 title: 'Deck Tech: Restore Balance with Peter Vieren'
 published: '2011-09-03'
 column_slug: event-coverage

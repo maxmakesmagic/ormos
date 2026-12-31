@@ -2,7 +2,6 @@
 id: bwprrhhq
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/03-11-grand-prix-hong-kong
 title: 'Grand Prix: Hong Kong'
 published: '2004-03-11'
 column_slug: weekinreview

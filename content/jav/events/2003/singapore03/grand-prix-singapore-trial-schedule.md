@@ -2,7 +2,6 @@
 id: '15466547'
 kind: event
 lang: jav
-path: /jav/events/2003/singapore03/grand-prix-singapore-trial-schedule
 title: Grand Prix - Singapore Trial Schedule
 published: null
 column_slug: null

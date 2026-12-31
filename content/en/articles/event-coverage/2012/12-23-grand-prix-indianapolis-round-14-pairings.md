@@ -2,7 +2,6 @@
 id: 0t3j7fae
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-23-grand-prix-indianapolis-round-14-pairings
 title: Grand Prix Indianapolis Round 14 Pairings
 published: '2012-12-23'
 column_slug: event-coverage

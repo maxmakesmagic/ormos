@@ -2,7 +2,6 @@
 id: v28yz04t
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-15-results
 title: Round 15 Results
 published: '2010-10-23'
 column_slug: null

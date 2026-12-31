@@ -2,7 +2,6 @@
 id: 7s32fpdg
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/08-15-a-war-of-attrition
 title: A War of Attrition
 published: '2014-08-15'
 column_slug: top-decks

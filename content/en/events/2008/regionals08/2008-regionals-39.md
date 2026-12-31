@@ -2,7 +2,6 @@
 id: m02kwn81
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-39
 title: 2008 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y3rkgmg3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-10-results
 title: Round 10 Results
 published: '2005-10-16'
 column_slug: event-coverage

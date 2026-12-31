@@ -2,7 +2,6 @@
 id: 98wpjm8q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/01-05-resolutions
 title: Resolutions
 published: '2009-01-05'
 column_slug: makingmagic

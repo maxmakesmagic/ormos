@@ -2,7 +2,6 @@
 id: zzqe7mt1
 kind: event
 lang: it
-path: /it/events/2008/gprim08/day-2-player-list
 title: Day 2 Player List
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g0xmq4wr
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2014-11-30'
 column_slug: null

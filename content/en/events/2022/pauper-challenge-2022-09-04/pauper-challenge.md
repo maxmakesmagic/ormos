@@ -2,7 +2,6 @@
 id: js0knqqn
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-09-04/pauper-challenge
 title: Pauper Challenge
 published: '2022-09-04'
 column_slug: null

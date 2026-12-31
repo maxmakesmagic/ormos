@@ -2,7 +2,6 @@
 id: nz5var20
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-23-born-of-the-gods-artist-focus-willian-murai
 title: 'Born of the Gods Artist Focus: Willian Murai'
 published: '2014-01-23'
 column_slug: daily-deck

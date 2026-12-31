@@ -2,7 +2,6 @@
 id: 9fxte7ym
 kind: event
 lang: de
-path: /de/events/2012/gpmal12/grand-prix-malmo-round-11-results
 title: Grand Prix Malmo Round 11 Results
 published: '2012-05-20'
 column_slug: null

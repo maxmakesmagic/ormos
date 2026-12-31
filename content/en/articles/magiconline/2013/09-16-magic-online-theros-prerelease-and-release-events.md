@@ -2,7 +2,6 @@
 id: zyjdkqsz
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events
 title: Magic Online Theros Prerelease and Release Events
 published: '2013-09-16'
 column_slug: magiconline

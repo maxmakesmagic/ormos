@@ -2,7 +2,6 @@
 id: 1senkqfy
 kind: deck
 lang: en
-path: /en/decks/mol176870-1senkqfy
 title: Magic Online Premier Event Top 8 Decklists (mol176870)
 published: null
 event_code: null

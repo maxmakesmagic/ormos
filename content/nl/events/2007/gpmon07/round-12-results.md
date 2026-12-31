@@ -2,7 +2,6 @@
 id: 9mfmfkaq
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

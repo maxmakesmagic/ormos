@@ -2,7 +2,6 @@
 id: 9y0c8w2d
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-23-a-special-time-spiral-preview
 title: A Special Time Spiral Preview
 published: '2006-08-23'
 column_slug: arcana

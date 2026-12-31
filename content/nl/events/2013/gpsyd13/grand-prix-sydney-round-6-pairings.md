@@ -2,7 +2,6 @@
 id: g1rps2fs
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-6-pairings
 title: Grand Prix Sydney Round 6 Pairings
 published: '2013-01-19'
 column_slug: null

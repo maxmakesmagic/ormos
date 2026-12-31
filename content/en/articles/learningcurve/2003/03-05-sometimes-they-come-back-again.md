@@ -2,7 +2,6 @@
 id: ajgt9rjc
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/03-05-sometimes-they-come-back-again
 title: Sometimes They Come Back Again
 published: '2003-03-05'
 column_slug: learningcurve

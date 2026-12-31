@@ -2,7 +2,6 @@
 id: 90fvre7w
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vxxw43vq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-quarterfinals-antonino-de-rosa-vs-yann-hamon
 title: 'Quarterfinals: Antonino De Rosa vs. Yann Hamon'
 published: '2003-08-24'
 column_slug: event-coverage

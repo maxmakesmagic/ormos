@@ -2,7 +2,6 @@
 id: ajn0jgp5
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/10-16-a-new-standard
 title: A New Standard
 published: '2014-10-16'
 column_slug: perilous-research

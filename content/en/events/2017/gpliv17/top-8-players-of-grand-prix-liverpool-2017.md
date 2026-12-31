@@ -2,7 +2,6 @@
 id: 7bygf8h8
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/top-8-players-of-grand-prix-liverpool-2017
 title: Top 8 Players of Grand Prix Liverpool 2017
 published: '2017-10-29'
 column_slug: null

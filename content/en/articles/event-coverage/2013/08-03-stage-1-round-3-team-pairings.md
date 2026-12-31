@@ -2,7 +2,6 @@
 id: 9v092xqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-stage-1-round-3-team-pairings
 title: Stage 1 Round 3 Team Pairings
 published: '2013-08-03'
 column_slug: event-coverage

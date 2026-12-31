@@ -2,7 +2,6 @@
 id: nt6g2605
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-24-casual-green-blue-faeries
 title: Casual Green-Blue Faeries
 published: '2015-07-24'
 column_slug: daily-deck

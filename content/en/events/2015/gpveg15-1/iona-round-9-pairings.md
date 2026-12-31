@@ -2,7 +2,6 @@
 id: ajtsbqyf
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-9-pairings
 title: IONA ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

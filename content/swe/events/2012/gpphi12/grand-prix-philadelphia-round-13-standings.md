@@ -2,7 +2,6 @@
 id: apv3zzkg
 kind: event
 lang: swe
-path: /swe/events/2012/gpphi12/grand-prix-philadelphia-round-13-standings
 title: Grand Prix Philadelphia Round 13 Standings
 published: '2012-10-28'
 column_slug: null

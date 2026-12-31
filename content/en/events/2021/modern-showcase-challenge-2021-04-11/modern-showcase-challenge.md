@@ -2,7 +2,6 @@
 id: 22kbtqxd
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-04-11/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2021-04-11'
 column_slug: null

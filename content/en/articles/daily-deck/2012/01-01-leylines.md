@@ -2,7 +2,6 @@
 id: t5tzwg1c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-01-leylines
 title: Leylines!
 published: '2012-01-01'
 column_slug: daily-deck

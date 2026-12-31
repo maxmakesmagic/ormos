@@ -2,7 +2,6 @@
 id: tes0n0pw
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-17-karns-legacy
 title: Karn's Legacy
 published: '2013-07-17'
 column_slug: feature

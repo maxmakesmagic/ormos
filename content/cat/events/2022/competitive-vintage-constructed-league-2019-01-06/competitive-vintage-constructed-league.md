@@ -2,7 +2,6 @@
 id: ads1n9x7
 kind: event
 lang: cat
-path: /cat/events/2022/competitive-vintage-constructed-league-2019-01-06/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2019-01-06'
 column_slug: null

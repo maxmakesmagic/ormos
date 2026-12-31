@@ -2,7 +2,6 @@
 id: mmh6nym0
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-16-worldwake-playtest-names-2
 title: Worldwake Playtest Names
 published: '2010-02-16'
 column_slug: arcana

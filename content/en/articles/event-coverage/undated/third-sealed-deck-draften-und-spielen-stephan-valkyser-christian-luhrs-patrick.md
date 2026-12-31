@@ -2,7 +2,6 @@
 id: 1dmckw63
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/third-sealed-deck-draften-und-spielen-stephan-valkyser-christian-luhrs-patrick
 title: 'Third Sealed Deck: Draften Und Spielen (Stephan Valkyser, Christian Luhrs,
   Patrick Mello)'
 published: null

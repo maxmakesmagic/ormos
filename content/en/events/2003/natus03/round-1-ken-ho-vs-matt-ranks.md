@@ -2,7 +2,6 @@
 id: yhqgjzab
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-1-ken-ho-vs-matt-ranks
 title: 'Round 1: Ken Ho vs. Matt Ranks'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gt4ef4zm
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

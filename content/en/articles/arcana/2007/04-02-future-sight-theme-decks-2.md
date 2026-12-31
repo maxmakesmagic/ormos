@@ -2,7 +2,6 @@
 id: x1r47jn8
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-02-future-sight-theme-decks-2
 title: Future Sight Theme Decks
 published: '2007-04-02'
 column_slug: arcana

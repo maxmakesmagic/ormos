@@ -2,7 +2,6 @@
 id: rzc6mexn
 kind: event
 lang: ja
-path: /ja/events/2004/worlds04ja/event-coverage-daily-mtg-magic-the-gathering-3
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

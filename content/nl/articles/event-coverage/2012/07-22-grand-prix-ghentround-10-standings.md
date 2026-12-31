@@ -2,7 +2,6 @@
 id: 2f8fd5gs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-22-grand-prix-ghentround-10-standings
 title: Grand Prix GhentRound 10 Standings
 published: '2012-07-22'
 column_slug: event-coverage

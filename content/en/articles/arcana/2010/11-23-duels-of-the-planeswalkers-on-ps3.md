@@ -2,7 +2,6 @@
 id: 8hfdzfgg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-23-duels-of-the-planeswalkers-on-ps3
 title: Duels of the Planeswalkers on PS3
 published: '2010-11-23'
 column_slug: arcana

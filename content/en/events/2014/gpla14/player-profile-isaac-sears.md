@@ -2,7 +2,6 @@
 id: zm3pv7hq
 kind: event
 lang: en
-path: /en/events/2014/gpla14/player-profile-isaac-sears
 title: 'PLAYER PROFILE: ISAAC SEARS'
 published: '2014-10-19'
 column_slug: null

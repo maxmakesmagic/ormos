@@ -2,7 +2,6 @@
 id: nr1tt3s1
 kind: event
 lang: en
-path: /en/events/2018/gpsan18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

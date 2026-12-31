@@ -2,7 +2,6 @@
 id: mb053h1b
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-09-06/pioneer-league
 title: Pioneer League
 published: '2021-09-06'
 column_slug: null

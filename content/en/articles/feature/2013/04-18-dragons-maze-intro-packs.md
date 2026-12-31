@@ -2,7 +2,6 @@
 id: fj97xsrf
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-18-dragons-maze-intro-packs
 title: Dragon's Maze Intro Packs
 published: '2013-04-18'
 column_slug: feature

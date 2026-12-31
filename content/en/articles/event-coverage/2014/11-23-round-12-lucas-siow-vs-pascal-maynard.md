@@ -2,7 +2,6 @@
 id: 8k4zk43h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-round-12-lucas-siow-vs-pascal-maynard
 title: 'ROUND 12: LUCAS SIOW VS. PASCAL MAYNARD'
 published: '2014-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8sy81e54
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

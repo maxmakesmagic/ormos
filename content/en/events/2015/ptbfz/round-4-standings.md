@@ -2,7 +2,6 @@
 id: xkjvha4p
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f2m9s1m3
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-15-standings
 title: Grand Prix Melbourne Coverage Round 15 Standings
 published: '2014-03-02'
 column_slug: null

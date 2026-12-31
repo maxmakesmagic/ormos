@@ -2,7 +2,6 @@
 id: mq51x47m
 kind: event
 lang: en
-path: /en/events/2021/ths-block-daily-2014-07-10/ths-block-daily
 title: THS Block Daily
 published: '2014-07-10'
 column_slug: null

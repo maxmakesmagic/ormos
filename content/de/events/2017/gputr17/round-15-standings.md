@@ -2,7 +2,6 @@
 id: hmk6773e
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-02-26'
 column_slug: null

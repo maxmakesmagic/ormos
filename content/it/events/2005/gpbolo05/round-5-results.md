@@ -2,7 +2,6 @@
 id: j100ga3x
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

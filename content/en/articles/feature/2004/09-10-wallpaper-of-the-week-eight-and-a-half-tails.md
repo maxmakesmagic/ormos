@@ -2,7 +2,6 @@
 id: fp4vd9td
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-10-wallpaper-of-the-week-eight-and-a-half-tails
 title: 'Wallpaper of the Week: Eight-and-a-Half Tails'
 published: '2004-09-10'
 column_slug: feature

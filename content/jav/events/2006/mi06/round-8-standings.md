@@ -2,7 +2,6 @@
 id: 54desb8g
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

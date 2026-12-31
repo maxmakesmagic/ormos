@@ -2,7 +2,6 @@
 id: c402v5hz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-draft-recap-reeves-still-in-control
 title: 'Draft Recap: Reeves Still in Control'
 published: '2006-05-05'
 column_slug: event-coverage

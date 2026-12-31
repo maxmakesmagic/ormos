@@ -2,7 +2,6 @@
 id: pjg40yn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-14-grand-prix-minneapolis-day-1-coverage
 title: 'Grand Prix Minneapolis: Day 1 Coverage'
 published: '2009-11-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5mhvz8ra
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-31-judging-style-for-varying-tournament-types
 title: Judging Style for Varying Tournament Types
 published: '2000-01-31'
 column_slug: feature

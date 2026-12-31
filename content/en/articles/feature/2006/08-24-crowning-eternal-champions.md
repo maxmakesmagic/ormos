@@ -2,7 +2,6 @@
 id: 5d034j9a
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-24-crowning-eternal-champions
 title: Crowning Eternal Champions
 published: '2006-08-24'
 column_slug: feature

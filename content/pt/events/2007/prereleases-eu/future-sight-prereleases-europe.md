@@ -2,7 +2,6 @@
 id: qkbbb3kg
 kind: event
 lang: pt
-path: /pt/events/2007/prereleases-eu/future-sight-prereleases-europe
 title: Future Sight Prereleases - Europe
 published: null
 column_slug: null

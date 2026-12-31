@@ -2,7 +2,6 @@
 id: nxeavmnt
 kind: deck
 lang: en
-path: /en/decks/mol325297-nxeavmnt
 title: Magic Online Premier Event Top 8 Decklists (mol325297)
 published: null
 event_code: null

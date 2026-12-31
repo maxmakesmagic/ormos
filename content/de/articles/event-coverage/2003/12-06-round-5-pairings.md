@@ -2,7 +2,6 @@
 id: 2g8q3rvg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-5-pairings
 title: Round 5 Pairings
 published: '2003-12-06'
 column_slug: event-coverage

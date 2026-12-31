@@ -2,7 +2,6 @@
 id: t20seba2
 kind: event
 lang: pt
-path: /pt/events/2018/gpsao18/round-9-standings
 title: Round 9 Standings
 published: '2018-07-05'
 column_slug: null

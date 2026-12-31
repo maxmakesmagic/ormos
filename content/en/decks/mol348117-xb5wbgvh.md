@@ -2,7 +2,6 @@
 id: xb5wbgvh
 kind: deck
 lang: en
-path: /en/decks/mol348117-xb5wbgvh
 title: Magic Online Premier Event Top 8 Decklists (mol348117)
 published: null
 event_code: null

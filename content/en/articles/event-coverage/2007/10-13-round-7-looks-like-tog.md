@@ -2,7 +2,6 @@
 id: adcpxamg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-7-looks-like-tog
 title: 'Round 7: "Looks like Tog"'
 published: '2007-10-13'
 column_slug: event-coverage

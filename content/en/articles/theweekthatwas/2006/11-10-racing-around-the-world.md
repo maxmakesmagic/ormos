@@ -2,7 +2,6 @@
 id: dsbz57wg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/11-10-racing-around-the-world
 title: Racing Around the World
 published: '2006-11-10'
 column_slug: theweekthatwas

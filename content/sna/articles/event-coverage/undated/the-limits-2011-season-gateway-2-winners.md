@@ -2,7 +2,6 @@
 id: nrkc0sjq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2011-season-gateway-2-winners
 title: The Limits 2011 Season Gateway 2 Winners
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 06y3rydg
 kind: article
 lang: en
-path: /en/articles/announcements/2022/11-07-the-brothers-war-product-and-event-delays
 title: The Brothers' War Product and Event Delays
 published: '2022-11-07'
 column_slug: announcements

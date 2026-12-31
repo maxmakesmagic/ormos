@@ -2,7 +2,6 @@
 id: 4w773em9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-5-standings
 title: Round 5 Standings
 published: '2010-08-14'
 column_slug: event-coverage

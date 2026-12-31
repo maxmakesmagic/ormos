@@ -2,7 +2,6 @@
 id: 477xawff
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-10-magic-online-announcements-july-10-2018
 title: Magic Online Announcements, July 10, 2018
 published: '2018-07-10'
 column_slug: magiconline

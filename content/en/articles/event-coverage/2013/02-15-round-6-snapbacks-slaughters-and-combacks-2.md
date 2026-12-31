@@ -2,7 +2,6 @@
 id: zx3e5th0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-round-6-snapbacks-slaughters-and-combacks-2
 title: 'Round 6: Snapbacks, Slaughters, and Combacks'
 published: '2013-02-15'
 column_slug: event-coverage

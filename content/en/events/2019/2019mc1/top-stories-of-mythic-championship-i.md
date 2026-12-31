@@ -2,7 +2,6 @@
 id: 1qfhc81h
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/top-stories-of-mythic-championship-i
 title: Top Stories of Mythic Championship I
 published: '2019-02-25'
 column_slug: null

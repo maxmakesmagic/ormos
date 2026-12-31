@@ -2,7 +2,6 @@
 id: xyejc836
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/11-05-commander-legends-card-image-gallery
 title: Commander Legends Card Image Gallery
 published: '2020-11-05'
 column_slug: card-image-gallery

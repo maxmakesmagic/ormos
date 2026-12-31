@@ -2,7 +2,6 @@
 id: as7qe54e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-draft-report-setting-up-the-christmas-season-for-willy-edel
 title: 'Draft Report: Setting Up the Christmas Season for Willy Edel'
 published: '2006-11-30'
 column_slug: event-coverage

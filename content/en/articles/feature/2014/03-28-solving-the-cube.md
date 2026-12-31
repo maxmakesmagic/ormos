@@ -2,7 +2,6 @@
 id: w8rwvmw3
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-solving-the-cube
 title: SOLVING THE CUBE
 published: '2014-03-28'
 column_slug: feature

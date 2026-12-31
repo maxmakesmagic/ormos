@@ -2,7 +2,6 @@
 id: cv80m0re
 kind: event
 lang: de
-path: /de/events/2007/gpsto07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hzrp33da
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-3-pairings-by-table
 title: Round 3 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qkv4t2tt
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-12-31/legacy-challenge
 title: Legacy Challenge
 published: '2018-12-31'
 column_slug: null

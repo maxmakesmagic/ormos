@@ -2,7 +2,6 @@
 id: 3zwxcgpw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/06-20-expected-and-unexpected
 title: Expected and Unexpected
 published: '2008-06-20'
 column_slug: theweekthatwas

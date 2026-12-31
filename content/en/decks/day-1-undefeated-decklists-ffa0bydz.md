@@ -2,7 +2,6 @@
 id: ffa0bydz
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-ffa0bydz
 title: Day 1 Undefeated Decklists
 published: 2016-05-08
 event_code: null

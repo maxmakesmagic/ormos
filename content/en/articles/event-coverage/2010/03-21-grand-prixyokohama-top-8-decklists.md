@@ -2,7 +2,6 @@
 id: zch9081s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-21-grand-prixyokohama-top-8-decklists
 title: 'Grand Prix–Yokohama: Top 8 Decklists'
 published: '2010-03-21'
 column_slug: event-coverage

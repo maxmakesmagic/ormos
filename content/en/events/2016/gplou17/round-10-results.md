@@ -2,7 +2,6 @@
 id: s4tg2ne8
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-01-08'
 column_slug: null

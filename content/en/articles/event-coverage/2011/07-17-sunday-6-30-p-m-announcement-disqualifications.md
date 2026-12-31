@@ -2,7 +2,6 @@
 id: kn28b076
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sunday-6-30-p-m-announcement-disqualifications
 title: 'Sunday, 6:30 p.m.: Announcement – Disqualifications'
 published: '2011-07-17'
 column_slug: event-coverage

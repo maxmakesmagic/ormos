@@ -2,7 +2,6 @@
 id: rqe56051
 kind: event
 lang: en
-path: /en/events/2002/worlds02/deck-tech-red-zone-2k2
 title: 'Deck Tech: Red Zone 2K2'
 published: null
 column_slug: null

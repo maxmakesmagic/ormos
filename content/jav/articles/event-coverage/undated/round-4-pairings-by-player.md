@@ -2,7 +2,6 @@
 id: swjew9bh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9vmzg3zs
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-5-standings
 title: Grand Prix San Jose Round 5 Standings
 published: '2012-10-13'
 column_slug: null

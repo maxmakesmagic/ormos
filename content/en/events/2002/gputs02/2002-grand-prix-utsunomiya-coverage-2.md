@@ -2,7 +2,6 @@
 id: e8p5sp9m
 kind: event
 lang: en
-path: /en/events/2002/gputs02/2002-grand-prix-utsunomiya-coverage-2
 title: 2002 Grand Prix Utsunomiya Coverage
 published: null
 column_slug: null

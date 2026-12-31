@@ -2,7 +2,6 @@
 id: 8h24aw03
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

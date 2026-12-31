@@ -2,7 +2,6 @@
 id: tj7gzp8x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/08-15-an-introduction-to-team-sealed-strategy
 title: An Introduction to Team Sealed Strategy
 published: '2012-08-15'
 column_slug: limitedinformation

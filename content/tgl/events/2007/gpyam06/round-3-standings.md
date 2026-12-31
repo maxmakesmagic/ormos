@@ -2,7 +2,6 @@
 id: c6jw4fef
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

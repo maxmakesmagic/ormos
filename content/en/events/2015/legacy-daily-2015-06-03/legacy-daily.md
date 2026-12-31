@@ -2,7 +2,6 @@
 id: m183fmys
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-06-03/legacy-daily
 title: Legacy Daily
 published: '2015-06-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cf319gg4
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-13-magic-online-legacy-festival-discover-assemble-conquer
 title: 'Magic Online Legacy Festival: Discover. Assemble. Conquer.'
 published: '2016-05-13'
 column_slug: magiconline

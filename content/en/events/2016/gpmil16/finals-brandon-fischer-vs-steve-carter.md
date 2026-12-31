@@ -2,7 +2,6 @@
 id: 9zm69x95
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/finals-brandon-fischer-vs-steve-carter
 title: 'Finals: Brandon Fischer vs. Steve Carter'
 published: '2016-12-11'
 column_slug: null

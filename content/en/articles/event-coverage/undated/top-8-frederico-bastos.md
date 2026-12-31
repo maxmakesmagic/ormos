@@ -2,7 +2,6 @@
 id: qpxqg3vk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-frederico-bastos
 title: 'Top 8: Frederico Bastos'
 published: null
 column_slug: event-coverage

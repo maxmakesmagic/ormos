@@ -2,7 +2,6 @@
 id: yc2n59y4
 kind: event
 lang: nl
-path: /nl/events/2005/gpleip05/grand-prix-leipzig-05-round-3-results-blue
 title: Grand Prix Leipzig 05 - Round 3 Results (Blue)
 published: null
 column_slug: null

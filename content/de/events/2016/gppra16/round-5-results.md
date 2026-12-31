@@ -2,7 +2,6 @@
 id: ygaj39mp
 kind: event
 lang: de
-path: /de/events/2016/gppra16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-06-11'
 column_slug: null

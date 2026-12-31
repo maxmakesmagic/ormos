@@ -2,7 +2,6 @@
 id: w7jf8dht
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-1-feature-match-jon-finkel-vs-dirk-baberowski
 title: 'Round 1 Feature Match: Jon Finkel vs. Dirk Baberowski'
 published: null
 column_slug: null

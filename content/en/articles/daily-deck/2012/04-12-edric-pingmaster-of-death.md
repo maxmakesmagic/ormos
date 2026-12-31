@@ -2,7 +2,6 @@
 id: 06s3zqb6
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-12-edric-pingmaster-of-death
 title: Edric, Pingmaster of Death
 published: '2012-04-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: tvt47gdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-14-manuel-bevand-vs-ruud-warmenhoven
 title: 'Round 14: Manuel Bevand vs. Ruud Warmenhoven'
 published: '2002-12-01'
 column_slug: event-coverage

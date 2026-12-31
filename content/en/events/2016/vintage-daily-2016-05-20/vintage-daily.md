@@ -2,7 +2,6 @@
 id: 5tktwrzr
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-05-20/vintage-daily
 title: Vintage Daily
 published: '2016-05-20'
 column_slug: null

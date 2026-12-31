@@ -2,7 +2,6 @@
 id: kx66kasc
 kind: event
 lang: en
-path: /en/events/2015/gpman15/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2015-01-04'
 column_slug: null

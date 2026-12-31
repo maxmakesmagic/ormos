@@ -2,7 +2,6 @@
 id: hck9n9tb
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/quick-question-whats-the-most-important-card-in-your-sideboard
 title: 'Quick Question: What''s The Most Important Card In Your Sideboard?'
 published: '2015-02-21'
 column_slug: null

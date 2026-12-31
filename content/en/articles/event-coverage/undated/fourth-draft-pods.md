@@ -2,7 +2,6 @@
 id: mmqdvhbn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fourth-draft-pods
 title: Fourth Draft Pods
 published: null
 column_slug: event-coverage

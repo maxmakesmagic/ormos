@@ -2,7 +2,6 @@
 id: z4v6eqby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-28-innistrad-buy-a-box-europe
 title: Innistrad Buy-a-Box Europe
 published: '2011-09-28'
 column_slug: event-coverage

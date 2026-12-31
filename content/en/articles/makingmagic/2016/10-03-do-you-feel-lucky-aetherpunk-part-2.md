@@ -2,7 +2,6 @@
 id: xn914r07
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/10-03-do-you-feel-lucky-aetherpunk-part-2
 title: '"Do You Feel Lucky, Aetherpunk?" Part 2'
 published: '2016-10-03'
 column_slug: makingmagic

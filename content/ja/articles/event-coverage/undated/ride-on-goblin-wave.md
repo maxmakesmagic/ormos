@@ -2,7 +2,6 @@
 id: n82wx6qp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/ride-on-goblin-wave
 title: Ride on goblin wave!
 published: null
 column_slug: event-coverage

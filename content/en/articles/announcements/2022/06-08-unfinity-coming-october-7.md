@@ -2,7 +2,6 @@
 id: 0dmqdnhd
 kind: article
 lang: en
-path: /en/articles/announcements/2022/06-08-unfinity-coming-october-7
 title: Unfinity Coming October 7
 published: '2022-06-08'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 9nyzxesf
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

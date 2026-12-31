@@ -2,7 +2,6 @@
 id: f38521tv
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-27-summer-of-magic-3
 title: Summer of Magic
 published: '2003-06-27'
 column_slug: feature

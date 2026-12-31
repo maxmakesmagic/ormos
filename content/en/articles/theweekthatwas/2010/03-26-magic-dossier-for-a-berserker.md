@@ -2,7 +2,6 @@
 id: 2yzxh4j4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/03-26-magic-dossier-for-a-berserker
 title: Magic Dossier for a Berserker
 published: '2010-03-26'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: sj75dqyn
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-12-06'
 column_slug: null

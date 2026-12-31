@@ -2,7 +2,6 @@
 id: hxpkm6kt
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-14-pairings
 title: 'Round 14: Pairings'
 published: null
 column_slug: null

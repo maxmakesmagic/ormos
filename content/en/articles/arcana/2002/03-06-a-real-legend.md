@@ -2,7 +2,6 @@
 id: 6wz3ct36
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-06-a-real-legend
 title: A real legend
 published: '2002-03-06'
 column_slug: arcana

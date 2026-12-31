@@ -2,7 +2,6 @@
 id: axz9axt6
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-27-announcing-duel-decks-elspeth-vs-tezzeret
 title: 'Announcing Duel Decks: Elspeth vs. Tezzeret'
 published: '2010-05-27'
 column_slug: arcana

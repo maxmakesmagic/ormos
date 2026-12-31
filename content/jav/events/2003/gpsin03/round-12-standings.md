@@ -2,7 +2,6 @@
 id: 19sars31
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

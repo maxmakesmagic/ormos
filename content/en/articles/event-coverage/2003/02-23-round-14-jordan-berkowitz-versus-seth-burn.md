@@ -2,7 +2,6 @@
 id: 5d6zk7v4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-14-jordan-berkowitz-versus-seth-burn
 title: 'Round 14: Jordan Berkowitz versus Seth Burn'
 published: '2003-02-23'
 column_slug: event-coverage

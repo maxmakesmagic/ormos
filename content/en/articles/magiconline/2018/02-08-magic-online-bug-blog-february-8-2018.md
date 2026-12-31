@@ -2,7 +2,6 @@
 id: 8ansjtwp
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-08-magic-online-bug-blog-february-8-2018
 title: Magic Online Bug Blog February 8, 2018
 published: '2018-02-08'
 column_slug: magiconline

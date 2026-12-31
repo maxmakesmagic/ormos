@@ -2,7 +2,6 @@
 id: hzg3mbft
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-1-results
 title: Grand Prix Providence Round 1 Results
 published: '2013-06-08'
 column_slug: event-coverage

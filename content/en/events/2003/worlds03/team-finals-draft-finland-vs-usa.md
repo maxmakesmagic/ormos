@@ -2,7 +2,6 @@
 id: 1mry4112
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-finals-draft-finland-vs-usa
 title: 'Team Finals Draft: Finland vs. USA'
 published: null
 column_slug: null

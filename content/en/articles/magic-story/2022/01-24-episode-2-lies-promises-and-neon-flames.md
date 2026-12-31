@@ -2,7 +2,6 @@
 id: rcxd46va
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/01-24-episode-2-lies-promises-and-neon-flames
 title: 'Episode 2: Lies, Promises, and Neon Flames'
 published: '2022-01-24'
 column_slug: magic-story

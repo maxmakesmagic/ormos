@@ -2,7 +2,6 @@
 id: z7g27fmv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/12-04-double-small-set-drafting
 title: Double Small-Set Drafting
 published: '2015-12-04'
 column_slug: latestdevelopments

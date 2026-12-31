@@ -2,7 +2,6 @@
 id: 3etr37zn
 kind: article
 lang: en
-path: /en/articles/feature/2022/09-20-the-list-for-unfinity-an-un-usual-twist-on-the-list
 title: 'The List for Unfinity: An Un- Usual Twist on The List'
 published: '2022-09-20'
 column_slug: feature

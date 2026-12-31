@@ -2,7 +2,6 @@
 id: 5vsmj2gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-2-birthday-beatdown
 title: 'Round 2: Birthday Beatdown'
 published: '2005-07-08'
 column_slug: event-coverage

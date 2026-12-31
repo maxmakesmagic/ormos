@@ -2,7 +2,6 @@
 id: ej9276p8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-daniel-romans-vs-alex-shvartsman
 title: 'Quarterfinal: Daniel Romans vs. Alex Shvartsman'
 published: null
 column_slug: event-coverage

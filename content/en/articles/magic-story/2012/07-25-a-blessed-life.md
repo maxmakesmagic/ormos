@@ -2,7 +2,6 @@
 id: p0qrremp
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/07-25-a-blessed-life
 title: A Blessed Life
 published: '2012-07-25'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: d6mj966b
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-11-results
 title: Round 11 Results
 published: '2002-06-29'
 column_slug: event-coverage

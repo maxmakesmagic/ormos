@@ -2,7 +2,6 @@
 id: 4qvyk5m7
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-02-04'
 column_slug: null

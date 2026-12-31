@@ -2,7 +2,6 @@
 id: bbb2mvma
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/sealed-deck-analysis
 title: Sealed Deck Analysis
 published: null
 column_slug: null

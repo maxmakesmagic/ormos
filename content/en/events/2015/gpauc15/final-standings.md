@@ -2,7 +2,6 @@
 id: wdbvxtbj
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/final-standings
 title: FINAL STANDINGS
 published: '2015-03-16'
 column_slug: null

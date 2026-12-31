@@ -2,7 +2,6 @@
 id: 6xkngbkh
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-13-results
 title: Round 13 Results
 published: '2018-09-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5d3rq15j
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-11-standings
 title: 'Grand Prix–Houston: Round 11 Standings'
 published: '2010-04-03'
 column_slug: null

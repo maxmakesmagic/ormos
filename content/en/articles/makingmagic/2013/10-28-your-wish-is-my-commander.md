@@ -2,7 +2,6 @@
 id: ad6pc7rs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-28-your-wish-is-my-commander
 title: Your Wish Is My Commander
 published: '2013-10-28'
 column_slug: makingmagic

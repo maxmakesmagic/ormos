@@ -2,7 +2,6 @@
 id: 80qa4j75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-round-8-shortcut-to-nowhere
 title: 'Round 8: Shortcut to Nowhere'
 published: '2007-10-13'
 column_slug: event-coverage

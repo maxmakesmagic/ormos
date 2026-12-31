@@ -2,7 +2,6 @@
 id: n63v2net
 kind: event
 lang: en
-path: /en/events/2009/worlds09/deck-lists-top-8-standard
 title: 'Deck Lists: Top 8 Standard'
 published: '2009-11-21'
 column_slug: null

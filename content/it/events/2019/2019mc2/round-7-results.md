@@ -2,7 +2,6 @@
 id: s9jtqr4d
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-7-results
 title: Round 7 Results
 published: '2019-04-24'
 column_slug: null

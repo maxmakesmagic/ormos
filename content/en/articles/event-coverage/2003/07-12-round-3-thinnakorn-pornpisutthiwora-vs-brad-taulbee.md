@@ -2,7 +2,6 @@
 id: 688ptaar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-3-thinnakorn-pornpisutthiwora-vs-brad-taulbee
 title: 'Round 3: Thinnakorn Pornpisutthiwora vs. Brad Taulbee'
 published: '2003-07-12'
 column_slug: event-coverage

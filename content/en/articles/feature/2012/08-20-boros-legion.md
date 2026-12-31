@@ -2,7 +2,6 @@
 id: 0hgtdfxd
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-20-boros-legion
 title: Boros Legion
 published: '2012-08-20'
 column_slug: feature

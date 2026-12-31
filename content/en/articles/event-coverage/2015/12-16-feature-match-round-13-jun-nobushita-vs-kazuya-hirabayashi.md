@@ -2,7 +2,6 @@
 id: x4b0arpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-13-jun-nobushita-vs-kazuya-hirabayashi
 title: 'Feature Match Round 13: Jun Nobushita vs. Kazuya Hirabayashi'
 published: '2015-12-16'
 column_slug: event-coverage

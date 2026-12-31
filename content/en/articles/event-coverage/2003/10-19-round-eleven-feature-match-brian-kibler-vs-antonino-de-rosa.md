@@ -2,7 +2,6 @@
 id: nrzghph6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-eleven-feature-match-brian-kibler-vs-antonino-de-rosa
 title: 'Round Eleven Feature Match: Brian Kibler vs. Antonino De Rosa'
 published: '2003-10-19'
 column_slug: event-coverage

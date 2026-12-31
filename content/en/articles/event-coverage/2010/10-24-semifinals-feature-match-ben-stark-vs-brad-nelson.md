@@ -2,7 +2,6 @@
 id: 184jfj9w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-semifinals-feature-match-ben-stark-vs-brad-nelson
 title: Semifinals Feature Match - Ben Stark vs Brad Nelson
 published: '2010-10-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9r2hnhtj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-providence-2015
 title: GRAND PRIX PROVIDENCE 2015
 published: null
 column_slug: event-coverage

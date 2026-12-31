@@ -2,7 +2,6 @@
 id: t08fn0b4
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/deck-tech-energy-combo-with-bernhard-lehner
 title: 'Deck Tech: Energy Combo with Bernhard Lehner'
 published: '2016-10-29'
 column_slug: null

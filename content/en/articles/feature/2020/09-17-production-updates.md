@@ -2,7 +2,6 @@
 id: a4k02ccm
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-17-production-updates
 title: Production Updates
 published: '2020-09-17'
 column_slug: feature

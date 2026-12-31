@@ -2,7 +2,6 @@
 id: cs30g3e5
 kind: event
 lang: nob
-path: /nob/events/2018/gpmin18/round-8-standings
 title: Round 8 Standings
 published: '2018-07-26'
 column_slug: null

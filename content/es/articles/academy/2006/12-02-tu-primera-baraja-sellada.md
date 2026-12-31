@@ -2,7 +2,6 @@
 id: bp9ggj1m
 kind: article
 lang: es
-path: /es/articles/academy/2006/12-02-tu-primera-baraja-sellada
 title: Tu primera baraja sellada
 published: '2006-12-02'
 column_slug: academy

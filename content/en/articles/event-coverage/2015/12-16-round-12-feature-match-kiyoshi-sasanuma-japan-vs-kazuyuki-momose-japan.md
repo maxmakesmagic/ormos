@@ -2,7 +2,6 @@
 id: c243bcfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-kiyoshi-sasanuma-japan-vs-kazuyuki-momose-japan
 title: Round 12 Feature Match - Kiyoshi Sasanuma (Japan) Vs Kazuyuki Momose (Japan)
 published: '2015-12-16'
 column_slug: event-coverage

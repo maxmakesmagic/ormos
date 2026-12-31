@@ -2,7 +2,6 @@
 id: bjm4cnec
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/03-06-scs-corpse-harvester
 title: 'SCS: Corpse Harvester'
 published: '2003-03-06'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: swkbbyfc
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-04-23'
 column_slug: null

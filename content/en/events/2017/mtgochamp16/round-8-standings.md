@@ -2,7 +2,6 @@
 id: prnpf90w
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-03-04'
 column_slug: null

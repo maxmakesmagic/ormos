@@ -2,7 +2,6 @@
 id: rtc17v8r
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-6-standings
 title: Round 6 Standings
 published: '2018-06-07'
 column_slug: null

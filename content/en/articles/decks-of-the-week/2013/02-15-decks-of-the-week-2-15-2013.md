@@ -2,7 +2,6 @@
 id: 38j05kem
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/02-15-decks-of-the-week-2-15-2013
 title: 'Decks of the Week: 2/15/2013'
 published: '2013-02-15'
 column_slug: decks-of-the-week

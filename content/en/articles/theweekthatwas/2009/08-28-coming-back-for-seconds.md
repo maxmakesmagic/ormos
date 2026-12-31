@@ -2,7 +2,6 @@
 id: pret2zc0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/08-28-coming-back-for-seconds
 title: Coming Back for Seconds
 published: '2009-08-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: gh1debk8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/05-25-crashing-the-boards
 title: Crashing the Boards
 published: '2010-05-25'
 column_slug: limitedinformation

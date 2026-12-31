@@ -2,7 +2,6 @@
 id: tp1p6dgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-3th-4th-playoff-match-yuusuke-sasaki-vs-yuuki-murakami
 title: '3th/4th Playoff Match: Yuusuke Sasaki vs. Yuuki Murakami'
 published: '2002-06-02'
 column_slug: event-coverage

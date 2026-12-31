@@ -2,7 +2,6 @@
 id: qn72xye1
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-05-17'
 column_slug: null

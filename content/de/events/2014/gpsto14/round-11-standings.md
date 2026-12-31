@@ -2,7 +2,6 @@
 id: 7hpkc5et
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-10-26'
 column_slug: null

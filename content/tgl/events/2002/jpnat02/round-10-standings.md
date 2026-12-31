@@ -2,7 +2,6 @@
 id: nzy8rn7b
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-10-standings
 title: Round 10 Standings
 published: '2002-06-01'
 column_slug: null

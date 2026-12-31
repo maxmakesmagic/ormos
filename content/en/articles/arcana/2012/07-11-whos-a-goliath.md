@@ -2,7 +2,6 @@
 id: 047jeerb
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-11-whos-a-goliath
 title: Who's a Goliath?
 published: '2012-07-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4bvanfcv
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/07-25-what-to-expect-at-pro-tour-hour-of-devastation
 title: What to Expect at Pro Tour Hour of Devastation
 published: '2017-07-25'
 column_slug: top-decks

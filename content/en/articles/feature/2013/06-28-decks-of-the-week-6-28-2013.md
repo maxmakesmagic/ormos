@@ -2,7 +2,6 @@
 id: tr1qv86f
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-28-decks-of-the-week-6-28-2013
 title: 'Decks of the Week: 6/28/2013'
 published: '2013-06-28'
 column_slug: feature

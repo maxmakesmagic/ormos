@@ -2,7 +2,6 @@
 id: f1r4dfb2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-2012-13-season
 title: 'Pro Tour Dragon''s Maze Statistics: 2012-13 Season'
 published: '2013-05-08'
 column_slug: event-coverage

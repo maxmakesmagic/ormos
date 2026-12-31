@@ -2,7 +2,6 @@
 id: pksmc0c4
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-04-the-history-of-legends
 title: The History of Legends
 published: '2002-03-04'
 column_slug: feature

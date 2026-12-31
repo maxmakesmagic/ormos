@@ -2,7 +2,6 @@
 id: 21mj7s2m
 kind: event
 lang: nl
-path: /nl/events/2008/aunat08/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

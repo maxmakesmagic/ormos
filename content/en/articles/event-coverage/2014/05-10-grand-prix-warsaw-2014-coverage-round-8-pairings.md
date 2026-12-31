@@ -2,7 +2,6 @@
 id: 3meh3117
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-8-pairings
 title: Grand Prix Warsaw 2014 Coverage Round 8 Pairings
 published: '2014-05-10'
 column_slug: event-coverage

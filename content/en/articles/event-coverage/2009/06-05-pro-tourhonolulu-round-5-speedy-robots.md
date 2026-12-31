@@ -2,7 +2,6 @@
 id: rpjx8cgk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-round-5-speedy-robots
 title: 'Pro Tour–Honolulu Round 5: Speedy Robots'
 published: '2009-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jbw6bpza
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-07-31'
 column_slug: null

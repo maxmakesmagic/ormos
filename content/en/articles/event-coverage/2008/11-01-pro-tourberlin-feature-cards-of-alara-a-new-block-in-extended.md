@@ -2,7 +2,6 @@
 id: chgyadnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-cards-of-alara-a-new-block-in-extended
 title: 'Pro Tour–Berlin Feature: Cards of Alara – A New Block in Extended'
 published: '2008-11-01'
 column_slug: event-coverage

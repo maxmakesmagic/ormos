@@ -2,7 +2,6 @@
 id: z56yxsjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-9-masashiro-kuroda-vs-kotarou-ootsuka
 title: 'Round 9: Masashiro Kuroda vs. Kotarou Ootsuka'
 published: '2003-06-20'
 column_slug: event-coverage

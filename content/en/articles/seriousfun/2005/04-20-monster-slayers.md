@@ -2,7 +2,6 @@
 id: 1jqg2jpt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/04-20-monster-slayers
 title: Monster Slayers
 published: '2005-04-20'
 column_slug: seriousfun

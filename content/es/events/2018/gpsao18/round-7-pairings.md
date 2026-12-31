@@ -2,7 +2,6 @@
 id: 9atjg3qn
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-07-05'
 column_slug: null

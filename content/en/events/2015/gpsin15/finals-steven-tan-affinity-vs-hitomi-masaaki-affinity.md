@@ -2,7 +2,6 @@
 id: tbd417dn
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/finals-steven-tan-affinity-vs-hitomi-masaaki-affinity
 title: 'Finals: Steven Tan (Affinity) vs. Hitomi Masaaki (Affinity)'
 published: '2015-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vmy5zdak
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-5-pairings
 title: Grand Prix Shanghai Round 5 Pairings
 published: '2012-07-28'
 column_slug: null

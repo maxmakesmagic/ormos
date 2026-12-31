@@ -2,7 +2,6 @@
 id: 6v0tembn
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2019-01-06/vintage-challenge
 title: Vintage Challenge
 published: '2019-01-06'
 column_slug: null

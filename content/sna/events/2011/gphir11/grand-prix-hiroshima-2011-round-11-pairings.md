@@ -2,7 +2,6 @@
 id: ck52yhvh
 kind: event
 lang: sna
-path: /sna/events/2011/gphir11/grand-prix-hiroshima-2011-round-11-pairings
 title: Grand Prix Hiroshima 2011 Round 11 Pairings
 published: '2011-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nz9by2dc
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-cp/pacific-regionals
 title: Pacific Regionals
 published: null
 column_slug: null

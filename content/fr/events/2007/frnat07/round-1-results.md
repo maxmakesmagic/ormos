@@ -2,7 +2,6 @@
 id: v0rqh3sv
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

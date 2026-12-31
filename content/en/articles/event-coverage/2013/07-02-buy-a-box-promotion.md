@@ -2,7 +2,6 @@
 id: rt566h1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-02-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2013-07-02'
 column_slug: event-coverage

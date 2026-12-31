@@ -2,7 +2,6 @@
 id: 2jdndh1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-08-round-4-pairings
 title: Round 4 Pairings
 published: '2007-09-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cfwp48fb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-round-13-results
 title: Round 13 Results
 published: '2006-11-12'
 column_slug: event-coverage

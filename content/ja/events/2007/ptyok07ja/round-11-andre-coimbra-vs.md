@@ -2,7 +2,6 @@
 id: 8faxa7k3
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-11-andre-coimbra-vs
 title: 'Round 11: Andre Coimbra（ポルトガル） vs. 浅原 晃（神奈川）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1sfekwna
 kind: event
 lang: ja
-path: /ja/events/2009/gpkob09/grand-prix-kobe-day-2-archive
 title: 'Grand-Prix Kobe: Day 2 Archive'
 published: '2009-04-18'
 column_slug: null

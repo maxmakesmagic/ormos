@@ -2,7 +2,6 @@
 id: tgvrgj76
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-03-20'
 column_slug: null

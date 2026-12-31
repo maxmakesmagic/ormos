@@ -2,7 +2,6 @@
 id: tchbmpmx
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-tokyo-multimedia-college-tokyo-japan
 title: 'Magic 2011 Game Day: Tokyo Multimedia College, Tokyo, Japan'
 published: null
 column_slug: null

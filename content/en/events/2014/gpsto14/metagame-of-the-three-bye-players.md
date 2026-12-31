@@ -2,7 +2,6 @@
 id: v9pjvz9a
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/metagame-of-the-three-bye-players
 title: METAGAME OF THE THREE-BYE PLAYERS
 published: '2014-10-25'
 column_slug: null

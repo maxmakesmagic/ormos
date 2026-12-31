@@ -2,7 +2,6 @@
 id: 5f8er0gm
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-04-11'
 column_slug: null

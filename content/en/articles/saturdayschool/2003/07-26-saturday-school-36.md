@@ -2,7 +2,6 @@
 id: yde4sywc
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/07-26-saturday-school-36
 title: 'Saturday School #36'
 published: '2003-07-26'
 column_slug: saturdayschool

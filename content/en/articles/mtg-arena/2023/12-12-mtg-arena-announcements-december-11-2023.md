@@ -2,7 +2,6 @@
 id: d2r5nr55
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-12-mtg-arena-announcements-december-11-2023
 title: MTG Arena Announcements – December 11, 2023
 published: '2023-12-12'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: nw384tvw
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-28-forgotten-lore-cluster-decks
 title: 'Forgotten Lore: Cluster Decks'
 published: '2004-06-28'
 column_slug: feature

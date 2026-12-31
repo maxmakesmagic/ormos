@@ -2,7 +2,6 @@
 id: cefkeh5n
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-02-ascendants-in-ascendance
 title: Ascendants in Ascendance
 published: '2005-06-02'
 column_slug: arcana

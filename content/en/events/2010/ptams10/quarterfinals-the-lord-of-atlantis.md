@@ -2,7 +2,6 @@
 id: hx5rxj8d
 kind: event
 lang: en
-path: /en/events/2010/ptams10/quarterfinals-the-lord-of-atlantis
 title: 'Quarterfinals: The Lord of Atlantis'
 published: '2010-09-05'
 column_slug: null

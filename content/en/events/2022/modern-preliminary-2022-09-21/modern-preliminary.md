@@ -2,7 +2,6 @@
 id: ecvm2cxw
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-09-21/modern-preliminary
 title: Modern Preliminary
 published: '2022-09-21'
 column_slug: null

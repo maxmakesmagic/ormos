@@ -2,7 +2,6 @@
 id: ybhvp7k1
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/quarterfinals-ken-ho-vs-sylvain-lauriol
 title: '準々決勝: Ken Ho vs. Sylvain Lauriol'
 published: null
 column_slug: null

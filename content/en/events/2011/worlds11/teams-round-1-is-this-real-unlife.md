@@ -2,7 +2,6 @@
 id: 4ya30ht2
 kind: event
 lang: en
-path: /en/events/2011/worlds11/teams-round-1-is-this-real-unlife
 title: 'Teams Round 1: Is This Real Unlife?'
 published: '2011-11-17'
 column_slug: null

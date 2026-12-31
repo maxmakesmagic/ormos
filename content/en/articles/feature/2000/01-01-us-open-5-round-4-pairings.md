@@ -2,7 +2,6 @@
 id: 8wf5fdx5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-5-round-4-pairings
 title: US Open 5 Round 4 Pairings
 published: '2000-01-01'
 column_slug: feature

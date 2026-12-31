@@ -2,7 +2,6 @@
 id: 4gbyf5cx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-24-sage-of-hours
 title: Sage of Hours
 published: '2014-04-24'
 column_slug: arcana

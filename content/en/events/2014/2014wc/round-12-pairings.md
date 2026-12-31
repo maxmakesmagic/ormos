@@ -2,7 +2,6 @@
 id: 1g45vakz
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-12-03'
 column_slug: null

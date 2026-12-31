@@ -2,7 +2,6 @@
 id: q9sejpzf
 kind: event
 lang: es
-path: /es/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers
 title: Pro Tour TM –Honolulu 06 Qualifiers
 published: null
 column_slug: null

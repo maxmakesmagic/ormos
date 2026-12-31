@@ -2,7 +2,6 @@
 id: hkpwa7mf
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-14-vs
 title: 'Round 14: 小野田倫久 vs. 山田努'
 published: '2015-09-02'
 column_slug: event-coverage

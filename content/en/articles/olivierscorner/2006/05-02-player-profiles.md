@@ -2,7 +2,6 @@
 id: e5z81pg7
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/05-02-player-profiles
 title: Player Profiles
 published: '2006-05-02'
 column_slug: olivierscorner

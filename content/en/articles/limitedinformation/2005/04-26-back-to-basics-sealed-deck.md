@@ -2,7 +2,6 @@
 id: jce2q3ds
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/04-26-back-to-basics-sealed-deck
 title: 'Back to Basics: Sealed Deck'
 published: '2005-04-26'
 column_slug: limitedinformation

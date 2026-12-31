@@ -2,7 +2,6 @@
 id: ew1r5t3g
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-08-12'
 column_slug: null

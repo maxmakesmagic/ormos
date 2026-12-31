@@ -2,7 +2,6 @@
 id: tdv53xvt
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/11-01-ask-wizards-november-2007
 title: Ask Wizards - November, 2007
 published: '2007-11-01'
 column_slug: askwizards

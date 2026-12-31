@@ -2,7 +2,6 @@
 id: ymv0d7ez
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-ymv0d7ez
 title: Grand Prix Trial Winning Decklists
 published: 2016-06-25
 event_code: null

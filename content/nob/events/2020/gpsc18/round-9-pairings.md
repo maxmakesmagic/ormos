@@ -2,7 +2,6 @@
 id: py4wabv4
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sghzvmna
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-9-feature-match-ryan-soh-vs-zhou-yujian
 title: 'Round 9 Feature Match: Ryan Soh vs. Zhou Yujian'
 published: '2000-01-01'
 column_slug: event-coverage

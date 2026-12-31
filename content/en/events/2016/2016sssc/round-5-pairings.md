@@ -2,7 +2,6 @@
 id: bxysshka
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 050kt7es
 kind: article
 lang: fr
-path: /fr/articles/feature/2007/10-19-playtesting-planeswalkers
 title: Tester les Arpenteurs
 published: '2007-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2g2ssc8n
 kind: event
 lang: en
-path: /en/events/2014/ths-block-daily-2014-07-24/ths-block-daily
 title: THS Block Daily
 published: '2014-07-24'
 column_slug: null

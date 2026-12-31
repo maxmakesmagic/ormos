@@ -2,7 +2,6 @@
 id: 77wbqkx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-results-round-9
 title: Results Round 9
 published: '2011-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: t2jr9jbt
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2010-05-30'
 column_slug: null

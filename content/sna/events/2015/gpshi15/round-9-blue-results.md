@@ -2,7 +2,6 @@
 id: 001b0fch
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-9-blue-results
 title: ROUND 9 BLUE RESULTS
 published: '2015-01-10'
 column_slug: null

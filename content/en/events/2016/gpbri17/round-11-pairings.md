@@ -2,7 +2,6 @@
 id: cbtg2mcf
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-02-19'
 column_slug: null

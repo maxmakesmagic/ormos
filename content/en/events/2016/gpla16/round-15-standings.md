@@ -2,7 +2,6 @@
 id: szw3q70c
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-05-23'
 column_slug: null

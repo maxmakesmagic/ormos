@@ -2,7 +2,6 @@
 id: acyn5y81
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-1-standings
 title: Round 1 Standings
 published: '2010-08-07'
 column_slug: null

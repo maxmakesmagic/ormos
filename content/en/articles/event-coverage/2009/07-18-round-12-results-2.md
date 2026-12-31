@@ -2,7 +2,6 @@
 id: w7rxw5tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-round-12-results-2
 title: Round 12 Results
 published: '2009-07-18'
 column_slug: event-coverage

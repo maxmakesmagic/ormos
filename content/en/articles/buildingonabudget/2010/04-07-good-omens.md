@@ -2,7 +2,6 @@
 id: hx0kxxag
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/04-07-good-omens
 title: Good Omens
 published: '2010-04-07'
 column_slug: buildingonabudget

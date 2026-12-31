@@ -2,7 +2,6 @@
 id: 96e64kfg
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/quarterfinals-sergio-barrientos-rg-devotion-vs-leonardo-oliveira-atarka-red
 title: 'Quarterfinals: Sergio Barrientos (RG Devotion) vs. Leonardo Oliveira (Atarka
   Red)'
 published: '2015-05-03'

@@ -2,7 +2,6 @@
 id: 15phra7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-21-buy-a-box-promotion
 title: Buy a Box Promotion
 published: '2014-04-21'
 column_slug: event-coverage

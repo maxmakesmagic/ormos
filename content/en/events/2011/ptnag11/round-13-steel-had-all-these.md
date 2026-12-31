@@ -2,7 +2,6 @@
 id: f3zhj97a
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-13-steel-had-all-these
 title: 'Round 13: Steel Had All These'
 published: '2011-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rs19k6r
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/02-06-sealed-deck-reality-check
 title: Sealed Deck Reality Check
 published: '2013-02-06'
 column_slug: limitedinformation

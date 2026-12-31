@@ -2,7 +2,6 @@
 id: ghdq9nde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-24-round-9-pods
 title: Round 9 Pods
 published: '2006-06-24'
 column_slug: event-coverage

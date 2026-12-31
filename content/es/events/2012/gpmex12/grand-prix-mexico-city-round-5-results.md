@@ -2,7 +2,6 @@
 id: j2zw0a1k
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-5-results
 title: Grand Prix Mexico City Round 5 Results
 published: '2012-03-24'
 column_slug: null

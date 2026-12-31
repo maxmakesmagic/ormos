@@ -2,7 +2,6 @@
 id: 1tztbn43
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-10-04'
 column_slug: null

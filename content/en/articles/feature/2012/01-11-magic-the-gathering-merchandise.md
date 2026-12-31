@@ -2,7 +2,6 @@
 id: xat308tw
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-11-magic-the-gathering-merchandise
 title: 'Magic: The Gathering Merchandise'
 published: '2012-01-11'
 column_slug: feature

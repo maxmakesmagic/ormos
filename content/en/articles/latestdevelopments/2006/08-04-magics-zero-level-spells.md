@@ -2,7 +2,6 @@
 id: rqjb4art
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/08-04-magics-zero-level-spells
 title: Magic’s Zero-Level Spells
 published: '2006-08-04'
 column_slug: latestdevelopments

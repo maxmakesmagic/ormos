@@ -2,7 +2,6 @@
 id: sc0qa4j6
 kind: event
 lang: en
-path: /en/events/2020/gpsyd19/round-9-standings
 title: Round 9 Standings
 published: '2019-01-31'
 column_slug: null

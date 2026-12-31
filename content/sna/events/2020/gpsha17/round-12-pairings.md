@@ -2,7 +2,6 @@
 id: t23cg5a9
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-11-12'
 column_slug: null

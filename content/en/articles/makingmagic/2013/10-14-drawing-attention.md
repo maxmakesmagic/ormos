@@ -2,7 +2,6 @@
 id: ym81axqs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-14-drawing-attention
 title: Drawing Attention
 published: '2013-10-14'
 column_slug: makingmagic

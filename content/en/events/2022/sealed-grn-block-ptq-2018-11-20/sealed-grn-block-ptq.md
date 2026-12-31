@@ -2,7 +2,6 @@
 id: 0w7qjj3b
 kind: event
 lang: en
-path: /en/events/2022/sealed-grn-block-ptq-2018-11-20/sealed-grn-block-ptq
 title: Sealed GRN Block PTQ
 published: '2018-11-20'
 column_slug: null

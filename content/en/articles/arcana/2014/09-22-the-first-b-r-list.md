@@ -2,7 +2,6 @@
 id: wsfbybk9
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-22-the-first-b-r-list
 title: The First B&R List
 published: '2014-09-22'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4annvnbq
 kind: event
 lang: en
-path: /en/events/2013/gpsin13/grand-prix-singapore-round-3-pairings
 title: Grand Prix Singapore Round 3 Pairings
 published: '2013-01-12'
 column_slug: null

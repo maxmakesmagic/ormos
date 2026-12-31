@@ -2,7 +2,6 @@
 id: 63rsxq8r
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-15-share-magic-with-your-friends-contest-winners
 title: Share Magic with Your Friends Contest Winners
 published: '2010-07-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: dyx7av1y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-world-championships-artists
 title: 2010 World Championships Artists
 published: null
 column_slug: event-coverage

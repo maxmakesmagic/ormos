@@ -2,7 +2,6 @@
 id: awbepf1d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-04-som-block-constructed-premier-204472411
 title: 'SOM Block Constructed Premier #204472411'
 published: '2011-02-04'
 column_slug: magic-online-results

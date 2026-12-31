@@ -2,7 +2,6 @@
 id: 8c27r6h4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/05-30-crafting-the-ring-part-1
 title: Crafting the Ring, Part 1
 published: '2023-05-30'
 column_slug: makingmagic

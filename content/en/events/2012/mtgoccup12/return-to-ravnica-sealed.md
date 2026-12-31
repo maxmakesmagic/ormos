@@ -2,7 +2,6 @@
 id: 7grw4cb7
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/return-to-ravnica-sealed
 title: Return to Ravnica Sealed
 published: '2012-10-26'
 column_slug: null

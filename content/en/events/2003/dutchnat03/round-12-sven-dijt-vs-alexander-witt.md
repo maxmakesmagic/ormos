@@ -2,7 +2,6 @@
 id: gwvxrsnz
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-12-sven-dijt-vs-alexander-witt
 title: 'Round 12: Sven Dijt vs Alexander Witt'
 published: null
 column_slug: null

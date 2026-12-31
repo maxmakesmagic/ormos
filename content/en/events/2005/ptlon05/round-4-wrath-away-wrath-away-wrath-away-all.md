@@ -2,7 +2,6 @@
 id: r7fmsyds
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-4-wrath-away-wrath-away-wrath-away-all
 title: 'Round 4: Wrath Away, Wrath Away, Wrath Away All'
 published: null
 column_slug: null

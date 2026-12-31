@@ -2,7 +2,6 @@
 id: b8yxf38n
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-14-branded-magics-fall-update-with-jake-theis
 title: 'Branded: Magic’s Fall Update with Jake Theis'
 published: '2005-11-14'
 column_slug: feature

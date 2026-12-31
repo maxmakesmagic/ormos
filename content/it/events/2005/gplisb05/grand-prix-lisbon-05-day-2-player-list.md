@@ -2,7 +2,6 @@
 id: nq3kdzte
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-day-2-player-list
 title: Grand Prix Lisbon 05 - Day 2 Player List
 published: null
 column_slug: null

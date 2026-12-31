@@ -2,7 +2,6 @@
 id: yc7mgdym
 kind: event
 lang: en
-path: /en/events/2002/gplon02/yc7mgdym
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f5caastq
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2008/03-26-le-chemin-du-shamane
 title: Le chemin du shamane
 published: '2008-03-26'
 column_slug: tastethemagic

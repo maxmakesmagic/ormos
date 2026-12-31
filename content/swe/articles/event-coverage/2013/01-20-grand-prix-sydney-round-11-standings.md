@@ -2,7 +2,6 @@
 id: ws54f7rq
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-20-grand-prix-sydney-round-11-standings
 title: Grand Prix Sydney Round 11 Standings
 published: '2013-01-20'
 column_slug: event-coverage

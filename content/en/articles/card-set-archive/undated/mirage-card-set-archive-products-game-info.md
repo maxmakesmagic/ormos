@@ -2,7 +2,6 @@
 id: 6yvsqyet
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/mirage-card-set-archive-products-game-info
 title: MIRAGE - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: rk9mvavj
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-15-the-power-nine
 title: The Power Nine
 published: '2003-10-15'
 column_slug: feature

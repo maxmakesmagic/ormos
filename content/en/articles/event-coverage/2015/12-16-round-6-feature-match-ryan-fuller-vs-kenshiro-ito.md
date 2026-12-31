@@ -2,7 +2,6 @@
 id: 66rtdka2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-ryan-fuller-vs-kenshiro-ito
 title: Round 6 Feature Match Ryan Fuller vs. Kenshiro Ito
 published: '2015-12-16'
 column_slug: event-coverage

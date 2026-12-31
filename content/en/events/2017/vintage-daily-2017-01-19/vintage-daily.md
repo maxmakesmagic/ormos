@@ -2,7 +2,6 @@
 id: wmswtmc0
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-01-19/vintage-daily
 title: Vintage Daily
 published: '2017-01-19'
 column_slug: null

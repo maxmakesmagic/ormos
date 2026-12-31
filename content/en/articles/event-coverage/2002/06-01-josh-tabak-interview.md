@@ -2,7 +2,6 @@
 id: bpkrfj78
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-josh-tabak-interview
 title: Josh Tabak Interview
 published: '2002-06-01'
 column_slug: event-coverage

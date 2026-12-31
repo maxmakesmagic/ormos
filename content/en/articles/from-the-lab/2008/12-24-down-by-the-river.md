@@ -2,7 +2,6 @@
 id: 3k01qaes
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/12-24-down-by-the-river
 title: Down By the River
 published: '2008-12-24'
 column_slug: from-the-lab

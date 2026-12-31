@@ -2,7 +2,6 @@
 id: g92052mw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/02-01-rapid-hybrid-ization
 title: Rapid Hybrid-ization
 published: '2013-02-01'
 column_slug: latestdevelopments

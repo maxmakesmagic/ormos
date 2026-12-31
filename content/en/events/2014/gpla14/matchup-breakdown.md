@@ -2,7 +2,6 @@
 id: hx56rehw
 kind: event
 lang: en
-path: /en/events/2014/gpla14/matchup-breakdown
 title: MATCHUP BREAKDOWN
 published: '2014-10-19'
 column_slug: null

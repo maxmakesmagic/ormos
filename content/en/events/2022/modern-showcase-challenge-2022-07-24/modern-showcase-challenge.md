@@ -2,7 +2,6 @@
 id: dg4dbg4f
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-07-24/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-07-24'
 column_slug: null

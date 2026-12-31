@@ -2,7 +2,6 @@
 id: 865axa92
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-dave-williams-vs-helmut-summersberger
 title: 'Round 9: Dave Williams vs. Helmut Summersberger'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 62bqe1cm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/decklists-world-team-finals-decks
 title: 'Decklists: World Team Finals Decks'
 published: null
 column_slug: event-coverage

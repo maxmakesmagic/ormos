@@ -2,7 +2,6 @@
 id: 1w2am03m
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/11-01-heros-path-daily-621074513
 title: 'Heros Path Daily #621074513'
 published: '2013-11-01'
 column_slug: magic-online-results

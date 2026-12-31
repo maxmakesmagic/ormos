@@ -2,7 +2,6 @@
 id: afhv69hz
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-09-premier-event-invitation-policy-updates
 title: Premier Event Invitation Policy Updates
 published: '2013-04-09'
 column_slug: feature

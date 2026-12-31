@@ -2,7 +2,6 @@
 id: m6xpjj03
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/09-27-in-like-a-lion-and-out-like-a-lamb
 title: In Like a Lion and Out Like a Lamb
 published: '2012-09-27'
 column_slug: perilous-research

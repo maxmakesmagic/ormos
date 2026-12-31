@@ -2,7 +2,6 @@
 id: 2zbv9p5m
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-6-results
 title: Round 6 Results
 published: '2018-05-04'
 column_slug: null

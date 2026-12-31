@@ -2,7 +2,6 @@
 id: 7ep4zyqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-ryan-fuller-vs-jakub-slemr
 title: 'Semifinal Feature Match: Ryan Fuller vs. Jakub Slemr'
 published: '2000-01-01'
 column_slug: event-coverage

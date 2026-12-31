@@ -2,7 +2,6 @@
 id: 8xcv7v0a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-13-pro-tour-khans-of-tarkir-winning-decklist
 title: PRO TOUR KHANS OF TARKIR WINNING DECKLIST
 published: '2014-10-13'
 column_slug: daily-deck

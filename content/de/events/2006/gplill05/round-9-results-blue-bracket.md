@@ -2,7 +2,6 @@
 id: 107wqme2
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xx8xc8e9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-12-results
 title: ROUND 12 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

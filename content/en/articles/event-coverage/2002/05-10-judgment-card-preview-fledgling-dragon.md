@@ -2,7 +2,6 @@
 id: 77z0ecnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-judgment-card-preview-fledgling-dragon
 title: 'Judgment Card Preview: Fledgling Dragon'
 published: '2002-05-10'
 column_slug: event-coverage

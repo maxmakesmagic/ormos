@@ -2,7 +2,6 @@
 id: jd0m741j
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-10-ravnica-allegiance-prerelease-codes-in-mtg-arena
 title: Ravnica Allegiance Prerelease Codes in MTG Arena
 published: '2019-01-10'
 column_slug: feature

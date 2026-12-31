@@ -2,7 +2,6 @@
 id: 0az0fwjn
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/04-07-hop-on-panoptic-mirror
 title: Hop on Panoptic Mirror
 published: '2004-04-07'
 column_slug: swimmingwithsharks

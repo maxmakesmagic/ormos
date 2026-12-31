@@ -2,7 +2,6 @@
 id: w833pv32
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-29-the-greatest-show-on-earth
 title: The Greatest Show on Earth
 published: '2013-07-29'
 column_slug: makingmagic

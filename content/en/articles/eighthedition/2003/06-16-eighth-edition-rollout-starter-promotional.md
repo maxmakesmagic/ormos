@@ -2,7 +2,6 @@
 id: 9c1m5xnz
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-16-eighth-edition-rollout-starter-promotional
 title: Eighth Edition Rollout - Starter / Promotional
 published: '2003-06-16'
 column_slug: eighthedition

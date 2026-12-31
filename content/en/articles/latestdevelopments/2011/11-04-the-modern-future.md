@@ -2,7 +2,6 @@
 id: r0wyqvqy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/11-04-the-modern-future
 title: The Modern Future
 published: '2011-11-04'
 column_slug: latestdevelopments

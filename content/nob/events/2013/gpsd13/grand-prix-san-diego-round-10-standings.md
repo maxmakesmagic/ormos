@@ -2,7 +2,6 @@
 id: y4p2z0qs
 kind: event
 lang: nob
-path: /nob/events/2013/gpsd13/grand-prix-san-diego-round-10-standings
 title: Grand Prix San Diego Round 10 Standings
 published: '2013-03-17'
 column_slug: null

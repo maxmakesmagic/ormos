@@ -2,7 +2,6 @@
 id: 6k49mddp
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/round-10-feature-match-yuuya-watanabe-12-vs-jesse-hampton
 title: 'Round 10 Feature Match: Yuuya Watanabe (12) vs. Jesse Hampton'
 published: '2015-03-08'
 column_slug: null

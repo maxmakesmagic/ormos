@@ -2,7 +2,6 @@
 id: a8hypapc
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-13-standings
 title: Grand Prix Anaheim Round 13 Standings
 published: '2012-05-27'
 column_slug: null

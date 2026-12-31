@@ -2,7 +2,6 @@
 id: dx4gwkd1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-legacy-championship-quarterfinals-round-up
 title: Legacy Championship – Quarterfinals Round-Up
 published: '2011-08-06'
 column_slug: event-coverage

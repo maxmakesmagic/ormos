@@ -2,7 +2,6 @@
 id: tthv1hdb
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-05-02'
 column_slug: null

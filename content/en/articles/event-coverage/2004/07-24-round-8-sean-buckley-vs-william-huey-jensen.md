@@ -2,7 +2,6 @@
 id: p2mjyv9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-8-sean-buckley-vs-william-huey-jensen
 title: 'Round 8: Sean Buckley vs. William "Huey" Jensen'
 published: '2004-07-24'
 column_slug: event-coverage

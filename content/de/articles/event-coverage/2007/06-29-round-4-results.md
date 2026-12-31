@@ -2,7 +2,6 @@
 id: bnj97f19
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/06-29-round-4-results
 title: Round 4 Results
 published: '2007-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nvk04bhg
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-09-wallpaper-of-the-week-tezzeret-the-seeker
 title: 'Wallpaper of the Week: Tezzeret the Seeker'
 published: '2009-01-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vkb6thjb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-8-feature-match-nicholas-labarre-vs-jelger-wiegersma
 title: 'Round 8 Feature Match: Nicholas Labarre vs Jelger Wiegersma'
 published: '2002-08-31'
 column_slug: event-coverage

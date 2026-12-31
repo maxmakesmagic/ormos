@@ -2,7 +2,6 @@
 id: 3f86r6eg
 kind: event
 lang: nob
-path: /nob/events/2008/gpphi08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

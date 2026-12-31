@@ -2,7 +2,6 @@
 id: 94g0p95m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-29-goblin-goon
 title: レギオンカードプレヴュー：《ゴブリンのうすのろ/Goblin Goon》
 published: '2003-01-29'
 column_slug: event-coverage

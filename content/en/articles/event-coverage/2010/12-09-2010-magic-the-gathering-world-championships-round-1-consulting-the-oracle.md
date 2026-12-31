@@ -2,7 +2,6 @@
 id: b6nvzn05
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-round-1-consulting-the-oracle
 title: '2010 Magic: The Gathering World Championships Round 1: Consulting the Oracle'
 published: '2010-12-09'
 column_slug: event-coverage

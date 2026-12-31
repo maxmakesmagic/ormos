@@ -2,7 +2,6 @@
 id: 6chj06f2
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-challenge-2022-05-16/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2022-05-16'
 column_slug: null

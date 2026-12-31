@@ -2,7 +2,6 @@
 id: srpgaxnn
 kind: event
 lang: en
-path: /en/events/2017/sealed-akh-block-regional-ptq-2017-06-11/sealed-akh-block-regional-ptq
 title: Sealed AKH Block Regional PTQ
 published: '2017-06-11'
 column_slug: null

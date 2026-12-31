@@ -2,7 +2,6 @@
 id: agym0pb7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2012-10-20'
 column_slug: event-coverage

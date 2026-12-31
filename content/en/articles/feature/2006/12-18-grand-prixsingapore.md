@@ -2,7 +2,6 @@
 id: gjzysyex
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-18-grand-prixsingapore
 title: Grand Prix–Singapore
 published: '2006-12-18'
 column_slug: feature

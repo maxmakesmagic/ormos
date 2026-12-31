@@ -2,7 +2,6 @@
 id: 6chqwx58
 kind: deck
 lang: en
-path: /en/decks/21-23-match-point-decklists-6chqwx58
 title: 21-23 Match Point Decklists
 published: 2019-02-24
 event_code: null

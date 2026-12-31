@@ -2,7 +2,6 @@
 id: rg6s5apv
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-06-pro-tour-dragons-of-tarkir-stats-preparation
 title: Pro Tour Dragons of Tarkir Stats Preparation
 published: '2015-04-06'
 column_slug: arcana

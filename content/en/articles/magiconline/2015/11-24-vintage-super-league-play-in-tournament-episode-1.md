@@ -2,7 +2,6 @@
 id: 53zy3bh8
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-24-vintage-super-league-play-in-tournament-episode-1
 title: Vintage Super League Play-In Tournament Episode 1
 published: '2015-11-24'
 column_slug: magiconline

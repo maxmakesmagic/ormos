@@ -2,7 +2,6 @@
 id: qd7vhw22
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-14-feature-match-jason-chung-vs-don-van-ravenzwaaij
 title: 'Round 14 Feature Match: Jason Chung vs. Don van Ravenzwaaij'
 published: '2015-06-28'
 column_slug: null

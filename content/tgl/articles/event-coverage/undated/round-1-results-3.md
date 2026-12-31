@@ -2,7 +2,6 @@
 id: qdw05d8m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-1-results-3
 title: Round 1 Results
 published: null
 column_slug: event-coverage

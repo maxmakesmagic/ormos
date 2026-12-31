@@ -2,7 +2,6 @@
 id: jj6b3sah
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-2-blue-pairings
 title: Grand Prix Barcelona Round 2 Blue Pairings
 published: '2011-03-26'
 column_slug: null

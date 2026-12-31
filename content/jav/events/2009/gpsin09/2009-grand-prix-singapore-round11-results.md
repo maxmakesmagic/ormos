@@ -2,7 +2,6 @@
 id: z142wdx7
 kind: event
 lang: jav
-path: /jav/events/2009/gpsin09/2009-grand-prix-singapore-round11-results
 title: '2009 Grand Prix Singapore: Round11 Results'
 published: '2009-03-21'
 column_slug: null

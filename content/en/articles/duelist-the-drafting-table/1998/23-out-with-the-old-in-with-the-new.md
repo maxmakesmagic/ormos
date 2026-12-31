@@ -2,7 +2,6 @@
 id: 17e2adfa
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/23-out-with-the-old-in-with-the-new
 title: Out with the Old, In with the New
 published: '1998'
 column_slug: duelist-the-drafting-table

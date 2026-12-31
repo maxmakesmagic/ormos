@@ -2,7 +2,6 @@
 id: dy2x3bbh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/09-06-champ-champ
 title: Champ Champ
 published: '2007-09-06'
 column_slug: swimmingwithsharks

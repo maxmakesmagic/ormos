@@ -2,7 +2,6 @@
 id: n9fchf0b
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-21'
 column_slug: null

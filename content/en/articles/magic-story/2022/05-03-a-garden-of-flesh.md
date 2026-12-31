@@ -2,7 +2,6 @@
 id: jcvnsh17
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/05-03-a-garden-of-flesh
 title: A GARDEN OF FLESH
 published: '2022-05-03'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 7y183fy8
 kind: event
 lang: en
-path: /en/events/2004/mi04/decks-mirrodin-block-decklists
 title: 'Decks: Mirrodin Block Decklists'
 published: null
 column_slug: null

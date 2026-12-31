@@ -2,7 +2,6 @@
 id: qsyfzck0
 kind: event
 lang: en
-path: /en/events/2017/modern-challenge-2017-05-22/modern-challenge
 title: Modern Challenge
 published: '2017-05-22'
 column_slug: null

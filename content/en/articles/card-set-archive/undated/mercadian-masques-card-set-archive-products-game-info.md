@@ -2,7 +2,6 @@
 id: mrg1mbfs
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/mercadian-masques-card-set-archive-products-game-info
 title: MERCADIAN MASQUES - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

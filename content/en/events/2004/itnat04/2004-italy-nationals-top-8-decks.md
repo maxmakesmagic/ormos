@@ -2,7 +2,6 @@
 id: bwpm0383
 kind: event
 lang: en
-path: /en/events/2004/itnat04/2004-italy-nationals-top-8-decks
 title: 2004 Italy Nationals Top 8 Decks
 published: null
 column_slug: null

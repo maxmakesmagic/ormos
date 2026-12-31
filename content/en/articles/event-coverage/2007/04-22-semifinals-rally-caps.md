@@ -2,7 +2,6 @@
 id: w77tryak
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-22-semifinals-rally-caps
 title: 'Semifinals: Rally Caps'
 published: '2007-04-22'
 column_slug: event-coverage

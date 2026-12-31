@@ -2,7 +2,6 @@
 id: rf9skbyr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-feature-team-constructed-metagame-breakdown
 title: 'Feature: Team Constructed Metagame Breakdown'
 published: '2012-08-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nmzwynmd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-1-brian-hegstad-vs-steve-omahoney-schwartz
 title: 'Round 1: Brian Hegstad vs. Steve O’Mahoney-Schwartz'
 published: '2002-05-03'
 column_slug: event-coverage

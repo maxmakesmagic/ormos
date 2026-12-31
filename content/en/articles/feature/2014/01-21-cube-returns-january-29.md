@@ -2,7 +2,6 @@
 id: a80j2pjk
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-21-cube-returns-january-29
 title: Cube Returns January 29
 published: '2014-01-21'
 column_slug: feature

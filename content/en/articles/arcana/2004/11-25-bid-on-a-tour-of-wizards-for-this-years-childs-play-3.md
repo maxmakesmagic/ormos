@@ -2,7 +2,6 @@
 id: zepe67ew
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-25-bid-on-a-tour-of-wizards-for-this-years-childs-play-3
 title: Bid on a tour of Wizards for this year's Child's Play
 published: '2004-11-25'
 column_slug: arcana

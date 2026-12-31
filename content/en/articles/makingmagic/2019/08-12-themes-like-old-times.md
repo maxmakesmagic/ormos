@@ -2,7 +2,6 @@
 id: 1djfw8y8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/08-12-themes-like-old-times
 title: Themes Like Old Times
 published: '2019-08-12'
 column_slug: makingmagic

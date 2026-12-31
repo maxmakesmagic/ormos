@@ -2,7 +2,6 @@
 id: qkbdvw6e
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/04-02-weight-of-the-underworld
 title: Weight of the Underworld
 published: '2014-04-02'
 column_slug: wallpapers

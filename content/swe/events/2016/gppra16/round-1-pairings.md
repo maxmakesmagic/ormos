@@ -2,7 +2,6 @@
 id: dphkrydv
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-06-11'
 column_slug: null

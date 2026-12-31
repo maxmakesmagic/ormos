@@ -2,7 +2,6 @@
 id: w4w6v40z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-16-pairings-by-player
 title: Round 16 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

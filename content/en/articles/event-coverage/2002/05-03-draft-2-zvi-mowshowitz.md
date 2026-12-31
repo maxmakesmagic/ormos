@@ -2,7 +2,6 @@
 id: n7m98be6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-2-zvi-mowshowitz
 title: 'Draft 2: Zvi Mowshowitz'
 published: '2002-05-03'
 column_slug: event-coverage

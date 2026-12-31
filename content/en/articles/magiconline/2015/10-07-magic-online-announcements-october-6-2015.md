@@ -2,7 +2,6 @@
 id: mz50x7rg
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-07-magic-online-announcements-october-6-2015
 title: Magic Online Announcements October 6, 2015
 published: '2015-10-07'
 column_slug: magiconline

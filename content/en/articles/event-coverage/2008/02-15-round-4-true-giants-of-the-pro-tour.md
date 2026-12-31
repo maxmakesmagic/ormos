@@ -2,7 +2,6 @@
 id: 34s8byx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-4-true-giants-of-the-pro-tour
 title: 'Round 4: True Giants of the Pro Tour'
 published: '2008-02-15'
 column_slug: event-coverage

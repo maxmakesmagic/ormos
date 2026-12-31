@@ -2,7 +2,6 @@
 id: s1105px9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-26-temur-threshold-at-big-magic-open
 title: Temur Threshold at BIG MAGIC Open
 published: '2014-12-26'
 column_slug: daily-deck

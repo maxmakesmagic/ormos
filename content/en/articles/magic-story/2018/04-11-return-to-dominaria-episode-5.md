@@ -2,7 +2,6 @@
 id: kvvctqd3
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/04-11-return-to-dominaria-episode-5
 title: 'Return to Dominaria: Episode 5'
 published: '2018-04-11'
 column_slug: magic-story

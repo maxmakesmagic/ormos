@@ -2,7 +2,6 @@
 id: ecwrjgsb
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/08-27-masters-edition-iii-release-events
 title: Masters Edition III Release Events
 published: '2009-08-27'
 column_slug: magiconline

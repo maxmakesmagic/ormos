@@ -2,7 +2,6 @@
 id: dav4q2ae
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-24-wallpaper-of-the-week-kiki-jiki-mirror-breaker
 title: 'Wallpaper of the Week: Kiki-Jiki, Mirror Breaker'
 published: '2004-09-24'
 column_slug: arcana

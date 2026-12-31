@@ -2,7 +2,6 @@
 id: bvf39de6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-10-results
 title: Grand Prix Kansas City Round 10 Results
 published: '2011-06-19'
 column_slug: event-coverage

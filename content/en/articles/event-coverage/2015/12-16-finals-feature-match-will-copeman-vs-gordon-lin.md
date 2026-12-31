@@ -2,7 +2,6 @@
 id: 44c7h6c3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-feature-match-will-copeman-vs-gordon-lin
 title: 'Finals Feature Match: Will Copeman vs. Gordon Lin'
 published: '2015-12-16'
 column_slug: event-coverage

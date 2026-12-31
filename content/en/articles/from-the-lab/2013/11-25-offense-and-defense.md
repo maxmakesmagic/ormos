@@ -2,7 +2,6 @@
 id: ffhvd7w1
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/11-25-offense-and-defense
 title: Offense and Defense
 published: '2013-11-25'
 column_slug: from-the-lab

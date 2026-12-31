@@ -2,7 +2,6 @@
 id: 4kkrh7zv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-7-standings
 title: 'Round 7: Standings'
 published: '2006-03-03'
 column_slug: event-coverage

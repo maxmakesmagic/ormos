@@ -2,7 +2,6 @@
 id: 3grfgt72
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

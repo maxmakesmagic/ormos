@@ -2,7 +2,6 @@
 id: ae76dev8
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-02-21'
 column_slug: null

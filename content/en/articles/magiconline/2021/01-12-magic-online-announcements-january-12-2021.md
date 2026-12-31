@@ -2,7 +2,6 @@
 id: 2txfkmva
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/01-12-magic-online-announcements-january-12-2021
 title: Magic Online Announcements, January 12, 2021
 published: '2021-01-12'
 column_slug: magiconline

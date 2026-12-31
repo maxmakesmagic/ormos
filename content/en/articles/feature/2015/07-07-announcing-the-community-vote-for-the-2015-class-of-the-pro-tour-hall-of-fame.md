@@ -2,7 +2,6 @@
 id: z37jyrv5
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-07-announcing-the-community-vote-for-the-2015-class-of-the-pro-tour-hall-of-fame
 title: Announcing the Community Vote for the 2015 Class of the Pro Tour Hall of Fame
 published: '2015-07-07'
 column_slug: feature

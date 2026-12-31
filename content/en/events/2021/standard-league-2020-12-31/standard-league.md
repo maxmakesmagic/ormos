@@ -2,7 +2,6 @@
 id: 4387j2f8
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2020-12-31/standard-league
 title: Standard League
 published: '2020-12-31'
 column_slug: null

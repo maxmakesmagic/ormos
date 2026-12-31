@@ -2,7 +2,6 @@
 id: dft201dc
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-19-battle-for-zendikar-paper-sealed
 title: Battle for Zendikar Paper Sealed
 published: '2015-09-19'
 column_slug: uncategorised

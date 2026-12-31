@@ -2,7 +2,6 @@
 id: 8w8dhyt9
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-10-launching-into-mpl-weekly-play
 title: Launching into MPL Weekly Play
 published: '2019-05-10'
 column_slug: competitive-gaming

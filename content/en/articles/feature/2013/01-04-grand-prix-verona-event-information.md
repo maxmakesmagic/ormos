@@ -2,7 +2,6 @@
 id: dh8bnmz7
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-04-grand-prix-verona-event-information
 title: Grand Prix Verona Event Information
 published: '2013-01-04'
 column_slug: feature

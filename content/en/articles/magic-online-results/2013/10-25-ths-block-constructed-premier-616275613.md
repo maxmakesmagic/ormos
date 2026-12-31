@@ -2,7 +2,6 @@
 id: p6r8pdk2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/10-25-ths-block-constructed-premier-616275613
 title: 'THS Block Constructed Premier #616275613'
 published: '2013-10-25'
 column_slug: magic-online-results

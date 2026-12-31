@@ -2,7 +2,6 @@
 id: pmsy08xp
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-08-09'
 column_slug: null

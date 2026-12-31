@@ -2,7 +2,6 @@
 id: qrv30jn4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-08-fate-reforged-ptq-spokane
 title: Fate Reforged PTQ Spokane
 published: '2014-10-08'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: s86tnr3w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/mtgo-12
 title: MTGO奮闘記 第12回
 published: null
 column_slug: event-coverage

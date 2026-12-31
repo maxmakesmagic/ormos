@@ -2,7 +2,6 @@
 id: dkqja2y8
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-2-blue-results
 title: Grand Prix Barcelona Round 2 Blue Results
 published: '2011-03-26'
 column_slug: null

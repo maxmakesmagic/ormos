@@ -2,7 +2,6 @@
 id: bp9p8vwj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-24-a-kamigawa-glossary-part-2
 title: A Kamigawa Glossary, Part 2
 published: '2005-01-24'
 column_slug: arcana

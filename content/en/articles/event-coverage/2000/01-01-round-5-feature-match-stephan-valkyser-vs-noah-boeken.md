@@ -2,7 +2,6 @@
 id: ejw2x283
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-stephan-valkyser-vs-noah-boeken
 title: 'Round 5 Feature Match: Stephan Valkyser vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

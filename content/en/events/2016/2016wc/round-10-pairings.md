@@ -2,7 +2,6 @@
 id: 866s1ybf
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-08-30'
 column_slug: null

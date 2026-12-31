@@ -2,7 +2,6 @@
 id: 0zxnn5kt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-world-magic-cup-2013-round-4-results
 title: World Magic Cup 2013 Round 4 Results
 published: '2013-08-02'
 column_slug: event-coverage

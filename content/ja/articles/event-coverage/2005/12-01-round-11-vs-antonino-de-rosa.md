@@ -2,7 +2,6 @@
 id: jbgwx8dg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-round-11-vs-antonino-de-rosa
 title: 'Round 11: 藤田 修(京都) vs. Antonino De Rosa(アメリカ)'
 published: '2005-12-01'
 column_slug: event-coverage

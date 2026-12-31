@@ -2,7 +2,6 @@
 id: 9sqx9jcv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-results-round-1
 title: Results Round 1
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2khq8xvf
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-06-21/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-06-21'
 column_slug: null

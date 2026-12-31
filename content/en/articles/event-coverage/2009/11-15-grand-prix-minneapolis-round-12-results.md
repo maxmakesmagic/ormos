@@ -2,7 +2,6 @@
 id: w97jg1w3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-12-results
 title: 'Grand Prix Minneapolis: Round 12 Results'
 published: '2009-11-15'
 column_slug: event-coverage

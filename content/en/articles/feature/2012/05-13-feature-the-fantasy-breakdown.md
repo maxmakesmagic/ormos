@@ -2,7 +2,6 @@
 id: 627pp804
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-13-feature-the-fantasy-breakdown
 title: 'Feature: The Fantasy Breakdown'
 published: '2012-05-13'
 column_slug: feature

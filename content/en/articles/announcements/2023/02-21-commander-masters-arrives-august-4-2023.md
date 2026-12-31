@@ -2,7 +2,6 @@
 id: bmxag6zb
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-21-commander-masters-arrives-august-4-2023
 title: Commander Masters Arrives August 4, 2023
 published: '2023-02-21'
 column_slug: announcements

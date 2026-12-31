@@ -2,7 +2,6 @@
 id: wsr0sery
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/03-01-magic-online-announcements-march-1-2022
 title: Magic Online Announcements, March 1, 2022
 published: '2022-03-01'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: h91z2xkz
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

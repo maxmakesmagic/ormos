@@ -2,7 +2,6 @@
 id: nmy0deen
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-06-25'
 column_slug: null

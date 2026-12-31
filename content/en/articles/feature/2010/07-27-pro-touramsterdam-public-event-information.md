@@ -2,7 +2,6 @@
 id: 2ad89ejg
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information
 title: Pro Tour–Amsterdam Public Event Information
 published: '2010-07-27'
 column_slug: feature

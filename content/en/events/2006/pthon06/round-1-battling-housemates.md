@@ -2,7 +2,6 @@
 id: 801f8rgk
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-1-battling-housemates
 title: 'Round 1: Battling Housemates'
 published: null
 column_slug: null

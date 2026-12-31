@@ -2,7 +2,6 @@
 id: hkcawqmz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-20-onslaught
 title: Onslaught
 published: '2002-05-20'
 column_slug: arcana

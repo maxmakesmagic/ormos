@@ -2,7 +2,6 @@
 id: 94xk3zxb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/09-29-where-to-find-alchemy-dominaria-previews
 title: 'Where to Find Alchemy: Dominaria Previews'
 published: '2022-09-29'
 column_slug: mtg-arena

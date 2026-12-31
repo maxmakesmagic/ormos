@@ -2,7 +2,6 @@
 id: 9gfv5ztm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-08-magic-2012-promo-cards
 title: Magic 2012 Promo Cards
 published: '2011-06-08'
 column_slug: arcana

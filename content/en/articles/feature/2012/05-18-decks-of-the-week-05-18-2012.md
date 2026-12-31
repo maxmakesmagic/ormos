@@ -2,7 +2,6 @@
 id: 230xs4fv
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-18-decks-of-the-week-05-18-2012
 title: 'Decks of the Week: 05/18/2012'
 published: '2012-05-18'
 column_slug: feature

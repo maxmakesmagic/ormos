@@ -2,7 +2,6 @@
 id: 8psczer9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-semifinals-yam-wing-chun-vs-mike-sigrist
 title: 'SEMIFINALS: YAM WING CHUN VS. MIKE SIGRIST'
 published: '2014-06-30'
 column_slug: feature

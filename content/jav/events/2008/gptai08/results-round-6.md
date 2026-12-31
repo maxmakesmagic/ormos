@@ -2,7 +2,6 @@
 id: 07p1ad31
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-6
 title: Results Round 6
 published: '2008-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mm49d0mq
 kind: event
 lang: es
-path: /es/events/2007/spnat06/champions-reign-in-spain
 title: Champions Reign in Spain!
 published: null
 column_slug: null

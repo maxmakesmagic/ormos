@@ -2,7 +2,6 @@
 id: ca3vpe60
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-14-results
 title: Grand Prix Kuala Lumpur Round 14 Results
 published: null
 column_slug: null

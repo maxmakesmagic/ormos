@@ -2,7 +2,6 @@
 id: zpt2anf7
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-wilson-lam
 title: Wilson Lam
 published: '2014-12-11'
 column_slug: decks

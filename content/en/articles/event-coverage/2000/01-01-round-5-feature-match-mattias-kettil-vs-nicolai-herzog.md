@@ -2,7 +2,6 @@
 id: 5rh8dme8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-mattias-kettil-vs-nicolai-herzog
 title: 'Round 5 Feature Match: Mattias Kettil vs. Nicolai Herzog'
 published: '2000-01-01'
 column_slug: event-coverage

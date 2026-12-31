@@ -2,7 +2,6 @@
 id: hf0vy1pt
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-08-01'
 column_slug: null

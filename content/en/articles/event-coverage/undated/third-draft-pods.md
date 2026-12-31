@@ -2,7 +2,6 @@
 id: m71zv3y0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/third-draft-pods
 title: Third Draft Pods
 published: null
 column_slug: event-coverage

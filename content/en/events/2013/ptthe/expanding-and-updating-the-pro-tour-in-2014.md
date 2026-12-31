@@ -2,7 +2,6 @@
 id: tcc3ad24
 kind: event
 lang: en
-path: /en/events/2013/ptthe/expanding-and-updating-the-pro-tour-in-2014
 title: Expanding and Updating the Pro Tour in 2014
 published: '2013-10-12'
 column_slug: null

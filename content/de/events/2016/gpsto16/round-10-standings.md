@@ -2,7 +2,6 @@
 id: es5yck3a
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-07-08'
 column_slug: null

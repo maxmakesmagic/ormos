@@ -2,7 +2,6 @@
 id: gbbbmv7d
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2014/04-12-grand-prix-philadelphia-2014-coverage-round-8-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 8 Pairings
 published: '2014-04-12'
 column_slug: event-coverage

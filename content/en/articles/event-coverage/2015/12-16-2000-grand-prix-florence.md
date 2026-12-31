@@ -2,7 +2,6 @@
 id: 6rv25vw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-2000-grand-prix-florence
 title: 2000 Grand Prix Florence
 published: '2015-12-16'
 column_slug: event-coverage

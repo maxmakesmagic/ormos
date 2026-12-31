@@ -2,7 +2,6 @@
 id: gfnj2582
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-17-1-vs-jens-thoren
 title: 'ラウンド 1: 岡本尋 vs. Jens Thoren'
 published: '2003-01-17'
 column_slug: event-coverage

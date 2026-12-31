@@ -2,7 +2,6 @@
 id: m3666pzx
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-9-blue-pairings
 title: Round 9 Blue Pairings
 published: '2010-10-23'
 column_slug: null

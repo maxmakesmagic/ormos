@@ -2,7 +2,6 @@
 id: dt09hdm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-13-raphael-levy-vs-sim-han-how
 title: 'Round 13: Raphael Levy vs. Sim Han How'
 published: '2002-08-15'
 column_slug: event-coverage

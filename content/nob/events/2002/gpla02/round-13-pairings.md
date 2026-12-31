@@ -2,7 +2,6 @@
 id: fb7d8qs9
 kind: event
 lang: nob
-path: /nob/events/2002/gpla02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

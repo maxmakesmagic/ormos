@@ -2,7 +2,6 @@
 id: hrkcxtqs
 kind: article
 lang: en
-path: /en/articles/play-design/2018/01-26-first-look-into-the-rivals-of-ixalan-future-future-league
 title: First Look into the Rivals of Ixalan Future Future League
 published: '2018-01-26'
 column_slug: play-design

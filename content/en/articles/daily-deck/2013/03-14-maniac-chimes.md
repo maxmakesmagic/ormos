@@ -2,7 +2,6 @@
 id: 758a5jt3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-14-maniac-chimes
 title: Maniac Chimes
 published: '2013-03-14'
 column_slug: daily-deck

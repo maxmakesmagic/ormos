@@ -2,7 +2,6 @@
 id: fe41cq4g
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-30'
 column_slug: null

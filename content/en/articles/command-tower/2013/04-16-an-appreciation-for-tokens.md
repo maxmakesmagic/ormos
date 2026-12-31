@@ -2,7 +2,6 @@
 id: t1j0mvb4
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/04-16-an-appreciation-for-tokens
 title: An Appreciation for Tokens
 published: '2013-04-18'
 column_slug: command-tower

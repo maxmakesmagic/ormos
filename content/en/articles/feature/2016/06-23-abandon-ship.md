@@ -2,7 +2,6 @@
 id: fvv0rggh
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-23-abandon-ship
 title: Abandon Ship!
 published: '2016-06-23'
 column_slug: feature

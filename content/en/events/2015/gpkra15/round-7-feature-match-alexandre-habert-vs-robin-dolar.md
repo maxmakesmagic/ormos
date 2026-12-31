@@ -2,7 +2,6 @@
 id: x1yqcxvn
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-7-feature-match-alexandre-habert-vs-robin-dolar
 title: 'Round 7 Feature Match: Alexandre Habert vs. Robin Dolar'
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nzqr1kmt
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-08-23'
 column_slug: null

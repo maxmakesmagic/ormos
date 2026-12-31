@@ -2,7 +2,6 @@
 id: 950y9p6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-mike-pustilnik-vs-steven-omahoney-schwartz
 title: 'Round 5: Mike Pustilnik vs. Steven O''Mahoney-Schwartz'
 published: '2000-01-01'
 column_slug: event-coverage

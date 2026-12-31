@@ -2,7 +2,6 @@
 id: gb58scv7
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-06-3-vs-justin-gary
 title: 'ラウンド 3: 岡本尋 vs. Justin Gary'
 published: '2003-08-06'
 column_slug: event-coverage

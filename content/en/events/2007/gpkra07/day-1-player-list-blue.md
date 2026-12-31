@@ -2,7 +2,6 @@
 id: w7nfj28c
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: null
 column_slug: null

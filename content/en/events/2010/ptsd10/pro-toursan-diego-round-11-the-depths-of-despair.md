@@ -2,7 +2,6 @@
 id: 4fbaah62
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-11-the-depths-of-despair
 title: 'Pro Tour–San Diego Round 11: The Depths of Despair'
 published: '2010-02-20'
 column_slug: null

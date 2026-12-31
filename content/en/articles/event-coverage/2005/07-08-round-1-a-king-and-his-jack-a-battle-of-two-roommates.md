@@ -2,7 +2,6 @@
 id: wb2dh9bf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-1-a-king-and-his-jack-a-battle-of-two-roommates
 title: 'Round 1: A King and His Jack (A Battle of Two Roommates)'
 published: '2005-07-08'
 column_slug: event-coverage

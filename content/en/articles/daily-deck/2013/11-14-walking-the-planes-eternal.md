@@ -2,7 +2,6 @@
 id: np7ks7jp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-14-walking-the-planes-eternal
 title: 'Walking the Planes: Eternal'
 published: '2013-11-14'
 column_slug: daily-deck

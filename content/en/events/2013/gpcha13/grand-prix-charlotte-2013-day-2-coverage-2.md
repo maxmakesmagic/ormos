@@ -2,7 +2,6 @@
 id: vseebhbj
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-2013-day-2-coverage-2
 title: Grand Prix Charlotte 2013 Day 2 Coverage
 published: '2013-02-24'
 column_slug: null

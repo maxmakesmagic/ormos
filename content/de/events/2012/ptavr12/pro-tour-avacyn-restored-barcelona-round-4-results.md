@@ -2,7 +2,6 @@
 id: mm8wjzah
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-4-results
 title: Pro Tour Avacyn Restored Barcelona Round 4 Results
 published: '2012-05-11'
 column_slug: null

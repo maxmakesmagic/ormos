@@ -2,7 +2,6 @@
 id: xhpd2r1w
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-1-pairings
 title: Round 1 Pairings
 published: '2015-10-31'
 column_slug: null

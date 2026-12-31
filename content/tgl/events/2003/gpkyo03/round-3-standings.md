@@ -2,7 +2,6 @@
 id: jnrtnpfe
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ewgqr30a
 kind: event
 lang: en
-path: /en/events/2008/hollywood08-public/pro-tourhollywood-2008-public-events-schedule
 title: Pro Tour–Hollywood 2008 Public Events Schedule
 published: null
 column_slug: null

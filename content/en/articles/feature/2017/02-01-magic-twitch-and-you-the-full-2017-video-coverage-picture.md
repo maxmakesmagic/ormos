@@ -2,7 +2,6 @@
 id: t89tteng
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-01-magic-twitch-and-you-the-full-2017-video-coverage-picture
 title: 'Magic, Twitch, and You: The Full 2017 Video Coverage Picture'
 published: '2017-02-01'
 column_slug: feature

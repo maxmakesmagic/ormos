@@ -2,7 +2,6 @@
 id: 86s77pr8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-14-spirit-delver
 title: Spirit Delver
 published: '2012-02-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j1yg58rg
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6bwfcswh
 kind: event
 lang: fr
-path: /fr/events/2007/frnat07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

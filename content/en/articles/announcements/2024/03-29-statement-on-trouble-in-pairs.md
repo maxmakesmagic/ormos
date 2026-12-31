@@ -2,7 +2,6 @@
 id: whj09ghr
 kind: article
 lang: en
-path: /en/articles/announcements/2024/03-29-statement-on-trouble-in-pairs
 title: Statement on Trouble in Pairs
 published: '2024-03-29'
 column_slug: announcements

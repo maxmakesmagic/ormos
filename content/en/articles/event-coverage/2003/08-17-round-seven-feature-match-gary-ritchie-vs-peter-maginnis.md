@@ -2,7 +2,6 @@
 id: zfdja9ra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-seven-feature-match-gary-ritchie-vs-peter-maginnis
 title: 'Round Seven Feature Match: Gary Ritchie vs. Peter Maginnis'
 published: '2003-08-17'
 column_slug: event-coverage

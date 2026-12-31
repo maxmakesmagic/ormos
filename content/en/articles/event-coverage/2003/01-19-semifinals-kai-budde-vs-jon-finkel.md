@@ -2,7 +2,6 @@
 id: zsk1qnb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-semifinals-kai-budde-vs-jon-finkel
 title: 'Semifinals: Kai Budde vs. Jon Finkel'
 published: '2003-01-19'
 column_slug: event-coverage

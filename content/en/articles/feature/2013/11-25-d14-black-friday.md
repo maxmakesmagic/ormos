@@ -2,7 +2,6 @@
 id: ncn6efw3
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-25-d14-black-friday
 title: D14 Black Friday
 published: '2013-11-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qksddpm8
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/04-14-the-forgotten-ancient-challenge
 title: The Forgotten Ancient Challenge
 published: '2004-04-14'
 column_slug: singlecardstrategies

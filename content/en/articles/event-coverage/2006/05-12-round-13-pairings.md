@@ -2,7 +2,6 @@
 id: m64skany
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-12-round-13-pairings
 title: Round 13 Pairings
 published: '2006-05-12'
 column_slug: event-coverage

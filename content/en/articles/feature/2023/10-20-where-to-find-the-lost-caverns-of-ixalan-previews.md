@@ -2,7 +2,6 @@
 id: 1a8ghsb0
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-20-where-to-find-the-lost-caverns-of-ixalan-previews
 title: Where to Find The Lost Caverns of Ixalan Previews
 published: '2023-10-20'
 column_slug: feature

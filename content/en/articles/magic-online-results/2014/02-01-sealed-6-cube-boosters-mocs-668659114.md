@@ -2,7 +2,6 @@
 id: pbbg8ctr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/02-01-sealed-6-cube-boosters-mocs-668659114
 title: 'Sealed 6 Cube Boosters MOCS #668659114'
 published: '2014-02-01'
 column_slug: magic-online-results

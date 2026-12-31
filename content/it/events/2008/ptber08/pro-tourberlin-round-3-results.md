@@ -2,7 +2,6 @@
 id: bn1sjhch
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-3-results
 title: Pro Tour–Berlin Round 3 Results
 published: null
 column_slug: null

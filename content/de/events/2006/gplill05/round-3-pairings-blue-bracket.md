@@ -2,7 +2,6 @@
 id: mr5rgdv6
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-3-pairings-blue-bracket
 title: Round 3 Pairings (Blue Bracket)
 published: null
 column_slug: null

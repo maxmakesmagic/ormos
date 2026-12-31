@@ -2,7 +2,6 @@
 id: 11ere6mq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-13-results
 title: Round 13 Results
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5csw7919
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-06-onslaught-green-tokens
 title: Onslaught green tokens
 published: '2002-11-06'
 column_slug: arcana

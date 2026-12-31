@@ -2,7 +2,6 @@
 id: 903pmsfe
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-25-magic-2014dotp-mini-quiz
 title: Magic 2014—DotP Mini Quiz
 published: '2013-07-25'
 column_slug: arcana

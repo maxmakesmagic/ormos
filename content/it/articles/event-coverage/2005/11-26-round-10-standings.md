@@ -2,7 +2,6 @@
 id: knj00rns
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-26-round-10-standings
 title: Round 10 Standings
 published: '2005-11-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: se7dr7dg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-round-1-feature-match-shingou-kurihara-vs-koutarou-ootsuka
 title: 'Round 1: Feature Match – Shingou Kurihara vs. Koutarou Ootsuka'
 published: '2011-07-16'
 column_slug: event-coverage

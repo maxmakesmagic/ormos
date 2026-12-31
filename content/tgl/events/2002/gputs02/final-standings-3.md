@@ -2,7 +2,6 @@
 id: rbcde8sp
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/final-standings-3
 title: Final Standings
 published: null
 column_slug: null

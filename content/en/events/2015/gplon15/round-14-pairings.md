@@ -2,7 +2,6 @@
 id: ap4evphy
 kind: event
 lang: en
-path: /en/events/2015/gplon15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-16'
 column_slug: null

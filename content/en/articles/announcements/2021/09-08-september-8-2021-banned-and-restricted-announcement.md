@@ -2,7 +2,6 @@
 id: 0qxf9mnb
 kind: article
 lang: en
-path: /en/articles/announcements/2021/09-08-september-8-2021-banned-and-restricted-announcement
 title: September 8, 2021 Banned and Restricted Announcement
 published: '2021-09-08'
 column_slug: announcements

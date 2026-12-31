@@ -2,7 +2,6 @@
 id: f31nes8r
 kind: event
 lang: en
-path: /en/events/2005/gplisb05/grand-prix-lisbon-05-day-1-country-breakdown-green
 title: Grand Prix Lisbon 05 - Day 1 Country Breakdown (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5cm10md6
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-06-mirrodin-block-trolls
 title: Mirrodin block trolls
 published: '2004-04-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: fp5n73jc
 kind: event
 lang: en
-path: /en/events/2002/utsunomiya02/grand-prix-utsunomiya
 title: Grand Prix - Utsunomiya
 published: null
 column_slug: null

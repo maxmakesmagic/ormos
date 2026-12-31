@@ -2,7 +2,6 @@
 id: retp2v9g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-14-final-standings
 title: Final Standings
 published: '2007-10-14'
 column_slug: event-coverage

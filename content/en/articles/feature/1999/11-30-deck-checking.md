@@ -2,7 +2,6 @@
 id: 3zdbfk40
 kind: article
 lang: en
-path: /en/articles/feature/1999/11-30-deck-checking
 title: Deck Checking
 published: '1999-11-30'
 column_slug: feature

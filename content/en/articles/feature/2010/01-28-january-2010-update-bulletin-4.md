@@ -2,7 +2,6 @@
 id: h225k2nq
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-28-january-2010-update-bulletin-4
 title: January 2010 Update Bulletin
 published: '2010-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1919sake
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/10-23-fix-this-with-grixis
 title: Fix This With Grixis
 published: '2008-10-23'
 column_slug: buildingonabudget

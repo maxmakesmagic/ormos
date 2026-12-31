@@ -2,7 +2,6 @@
 id: n3zqy8j7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-stephan-meyer-vs-konrad-zawadzki
 title: 'Quarterfinals: Stephan Meyer vs. Konrad Zawadzki'
 published: '2000-01-01'
 column_slug: event-coverage

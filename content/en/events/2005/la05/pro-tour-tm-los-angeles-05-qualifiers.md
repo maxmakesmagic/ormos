@@ -2,7 +2,6 @@
 id: 158bgnks
 kind: event
 lang: en
-path: /en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers
 title: Pro Tour TM –Los Angeles 05 Qualifiers
 published: null
 column_slug: null

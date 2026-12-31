@@ -2,7 +2,6 @@
 id: 4weh59rt
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-4weh59rt
 title: Day 1 Undefeated Decklists
 published: 2016-05-22
 event_code: null

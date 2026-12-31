@@ -2,7 +2,6 @@
 id: 7mrwx44j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-dan-oms-usa-vs-dave-humpherys-usa
 title: 'Round 10 Feature Match: Dan OMS (USA) vs. Dave Humpherys (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

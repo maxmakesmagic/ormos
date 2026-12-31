@@ -2,7 +2,6 @@
 id: kmzfgnjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-14-another-coordinated-assault
 title: 'Round 14: Another Coordinated Assault'
 published: '2014-05-17'
 column_slug: event-coverage

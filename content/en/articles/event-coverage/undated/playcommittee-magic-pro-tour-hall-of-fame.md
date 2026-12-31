@@ -2,7 +2,6 @@
 id: g8355xje
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/playcommittee-magic-pro-tour-hall-of-fame
 title: 'Playcommittee : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sxrn8t2b
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/05-14-the-scrying-game
 title: The Scrying Game
 published: '2007-05-14'
 column_slug: makingmagic

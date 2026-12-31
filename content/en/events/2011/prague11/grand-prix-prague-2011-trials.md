@@ -2,7 +2,6 @@
 id: a1ykm9jf
 kind: event
 lang: en
-path: /en/events/2011/prague11/grand-prix-prague-2011-trials
 title: Grand Prix Prague 2011 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q4pazg2t
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-15-scars-of-mirrodin-tokens
 title: Scars of Mirrodin Tokens
 published: '2010-09-15'
 column_slug: arcana

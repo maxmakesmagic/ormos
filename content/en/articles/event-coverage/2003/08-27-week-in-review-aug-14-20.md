@@ -2,7 +2,6 @@
 id: nrbasdgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-27-week-in-review-aug-14-20
 title: 'Week in Review: Aug. 14-20'
 published: '2003-08-27'
 column_slug: event-coverage

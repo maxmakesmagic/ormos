@@ -2,7 +2,6 @@
 id: pbcgq3cg
 kind: event
 lang: en
-path: /en/events/2021/vintage-preliminary-2021-09-04/vintage-preliminary
 title: Vintage Preliminary
 published: '2021-09-04'
 column_slug: null

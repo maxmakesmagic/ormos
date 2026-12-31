@@ -2,7 +2,6 @@
 id: jnp98cb2
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-01-10'
 column_slug: null

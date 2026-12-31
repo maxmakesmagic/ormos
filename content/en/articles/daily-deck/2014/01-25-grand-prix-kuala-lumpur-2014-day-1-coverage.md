@@ -2,7 +2,6 @@
 id: kkdvsrds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-grand-prix-kuala-lumpur-2014-day-1-coverage
 title: Grand Prix Kuala Lumpur 2014 Day 1 Coverage
 published: '2014-01-25'
 column_slug: daily-deck

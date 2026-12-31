@@ -2,7 +2,6 @@
 id: 7ey5m8pa
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-3-results
 title: Round 3 Results
 published: '2006-09-09'
 column_slug: event-coverage

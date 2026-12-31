@@ -2,7 +2,6 @@
 id: ezbs6sy8
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-9-eugene-harvey-vs-brian-hegstad
 title: 'Round 9: Eugene Harvey vs. Brian Hegstad'
 published: null
 column_slug: null

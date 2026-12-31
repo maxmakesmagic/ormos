@@ -2,7 +2,6 @@
 id: f7dg8s0s
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-8-smashin-in-fashion
 title: '2008 Worlds Round 8: Smashin’ in Fashion'
 published: null
 column_slug: null

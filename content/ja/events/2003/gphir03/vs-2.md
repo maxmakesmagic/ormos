@@ -2,7 +2,6 @@
 id: c1s7qzrb
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/vs-2
 title: '準々決勝: 田淵厚志 vs. 桧垣貴生'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wswech3r
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

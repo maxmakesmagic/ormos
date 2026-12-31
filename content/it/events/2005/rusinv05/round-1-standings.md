@@ -2,7 +2,6 @@
 id: hd919mqq
 kind: event
 lang: it
-path: /it/events/2005/rusinv05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

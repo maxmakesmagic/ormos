@@ -2,7 +2,6 @@
 id: a894wrj8
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-01-the-green-team
 title: The Green Team
 published: '2012-08-01'
 column_slug: feature

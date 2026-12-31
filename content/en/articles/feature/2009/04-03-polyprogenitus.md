@@ -2,7 +2,6 @@
 id: anmr8j94
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-03-polyprogenitus
 title: PolyProgenitus
 published: '2009-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qwjm2y4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-8-results
 title: Round 8 Results
 published: '2002-06-01'
 column_slug: event-coverage

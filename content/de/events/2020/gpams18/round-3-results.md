@@ -2,7 +2,6 @@
 id: yaj1qtw8
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-3-results
 title: Round 3 Results
 published: '2018-03-30'
 column_slug: null

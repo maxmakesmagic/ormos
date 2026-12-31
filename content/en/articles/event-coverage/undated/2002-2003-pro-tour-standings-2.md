@@ -2,7 +2,6 @@
 id: 28pawe2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-2003-pro-tour-standings-2
 title: 2002-2003 Pro Tour Standings
 published: null
 column_slug: event-coverage

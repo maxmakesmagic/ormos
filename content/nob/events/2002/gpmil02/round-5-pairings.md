@@ -2,7 +2,6 @@
 id: 27ftvyna
 kind: event
 lang: nob
-path: /nob/events/2002/gpmil02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

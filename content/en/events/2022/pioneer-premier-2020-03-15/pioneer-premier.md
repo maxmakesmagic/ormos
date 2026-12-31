@@ -2,7 +2,6 @@
 id: 2zyw4tay
 kind: event
 lang: en
-path: /en/events/2022/pioneer-premier-2020-03-15/pioneer-premier
 title: Pioneer Premier
 published: '2020-03-15'
 column_slug: null

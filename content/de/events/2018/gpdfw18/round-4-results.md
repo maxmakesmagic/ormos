@@ -2,7 +2,6 @@
 id: fzk0d0v7
 kind: event
 lang: de
-path: /de/events/2018/gpdfw18/round-4-results
 title: Round 4 Results
 published: '2018-05-04'
 column_slug: null

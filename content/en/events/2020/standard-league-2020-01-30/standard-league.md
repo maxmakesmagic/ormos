@@ -2,7 +2,6 @@
 id: mn0fkqpd
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-01-30/standard-league
 title: Standard League
 published: '2020-01-30'
 column_slug: null

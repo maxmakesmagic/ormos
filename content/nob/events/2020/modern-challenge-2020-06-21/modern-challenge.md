@@ -2,7 +2,6 @@
 id: pnv5t7qc
 kind: event
 lang: nob
-path: /nob/events/2020/modern-challenge-2020-06-21/modern-challenge
 title: Modern Challenge
 published: '2020-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: che5kjd1
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-12-09'
 column_slug: null

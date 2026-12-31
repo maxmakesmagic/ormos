@@ -2,7 +2,6 @@
 id: w4r59krg
 kind: event
 lang: en
-path: /en/events/2018/gppro18/round-10-results
 title: Round 10 Results
 published: '2018-08-17'
 column_slug: null

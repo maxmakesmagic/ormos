@@ -2,7 +2,6 @@
 id: 2r787fhr
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-saviors-of-kamigawa-theme-decks
 title: Saviors of Kamigawa Theme Decks
 published: '2008-08-18'
 column_slug: feature

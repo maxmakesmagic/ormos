@@ -2,7 +2,6 @@
 id: aeg3d08f
 kind: event
 lang: en
-path: /en/events/2019/legacy-format-playoff-2019-06-24/legacy-format-playoff
 title: Legacy Format Playoff
 published: '2019-06-24'
 column_slug: null

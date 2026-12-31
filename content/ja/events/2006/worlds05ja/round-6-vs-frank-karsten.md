@@ -2,7 +2,6 @@
 id: j7ry2nv4
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-6-vs-frank-karsten
 title: 'Round 6: 志村 一郎(茨城) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

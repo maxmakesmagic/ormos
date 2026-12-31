@@ -2,7 +2,6 @@
 id: 4d3tj6ap
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-4d3tj6ap
 title: TOP 8 DECKLISTS
 published: 2014-10-05
 event_code: null

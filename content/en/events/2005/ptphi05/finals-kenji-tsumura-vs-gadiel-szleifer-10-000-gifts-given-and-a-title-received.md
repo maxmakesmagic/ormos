@@ -2,7 +2,6 @@
 id: petp1ywh
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/finals-kenji-tsumura-vs-gadiel-szleifer-10-000-gifts-given-and-a-title-received
 title: 'Finals: Kenji Tsumura vs. Gadiel Szleifer ($10,000): Gifts Given and a Title
   Received'
 published: null

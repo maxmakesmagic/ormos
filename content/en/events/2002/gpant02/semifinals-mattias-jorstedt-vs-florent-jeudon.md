@@ -2,7 +2,6 @@
 id: jv7sc6vh
 kind: event
 lang: en
-path: /en/events/2002/gpant02/semifinals-mattias-jorstedt-vs-florent-jeudon
 title: 'Semifinals: Mattias Jorstedt vs. Florent Jeudon'
 published: null
 column_slug: null

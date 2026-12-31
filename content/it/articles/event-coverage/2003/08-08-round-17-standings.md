@@ -2,7 +2,6 @@
 id: fftw0j2m
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-17-standings
 title: Round 17 Standings
 published: '2003-08-08'
 column_slug: event-coverage

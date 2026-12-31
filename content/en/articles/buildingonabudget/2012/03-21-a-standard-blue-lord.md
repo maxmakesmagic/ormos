@@ -2,7 +2,6 @@
 id: 6vcp0jh6
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/03-21-a-standard-blue-lord
 title: A Standard Blue Lord
 published: '2012-03-21'
 column_slug: buildingonabudget

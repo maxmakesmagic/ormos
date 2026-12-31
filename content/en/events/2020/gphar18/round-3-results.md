@@ -2,7 +2,6 @@
 id: 1dcsrssx
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-3-results
 title: Round 3 Results
 published: '2018-04-13'
 column_slug: null

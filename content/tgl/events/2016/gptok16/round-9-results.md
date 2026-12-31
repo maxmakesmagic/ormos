@@ -2,7 +2,6 @@
 id: rbkj59nx
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-05-07'
 column_slug: null

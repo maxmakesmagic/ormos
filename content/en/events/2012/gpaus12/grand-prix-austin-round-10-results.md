@@ -2,7 +2,6 @@
 id: c7md75ec
 kind: event
 lang: en
-path: /en/events/2012/gpaus12/grand-prix-austin-round-10-results
 title: Grand Prix Austin Round 10 Results
 published: '2012-01-07'
 column_slug: null

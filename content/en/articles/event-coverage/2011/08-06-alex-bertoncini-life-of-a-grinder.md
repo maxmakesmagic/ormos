@@ -2,7 +2,6 @@
 id: eera3d9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-alex-bertoncini-life-of-a-grinder
 title: 'Alex Bertoncini: Life of a Grinder'
 published: '2011-08-06'
 column_slug: event-coverage

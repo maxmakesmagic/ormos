@@ -2,7 +2,6 @@
 id: mme21ghs
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-4-results
 title: Round 4 Results
 published: '2018-08-10'
 column_slug: null

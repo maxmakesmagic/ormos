@@ -2,7 +2,6 @@
 id: zwfmq3v1
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/semifinals-round-up
 title: Semifinals Round-Up
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nxmv8shk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-22-pro-tourprague-qualifying-season-top-8-decklists
 title: 'Pro Tour–Prague Qualifying Season: Top 8 Decklists'
 published: '2006-03-22'
 column_slug: event-coverage

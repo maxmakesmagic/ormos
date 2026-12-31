@@ -2,7 +2,6 @@
 id: eq0x3jmp
 kind: event
 lang: en
-path: /en/events/2020/gpsyd18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-04-12'
 column_slug: null

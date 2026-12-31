@@ -2,7 +2,6 @@
 id: wse1y6f9
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-21-dustin-ochoas-pro-tour-decklist
 title: Dustin Ochoa's Pro Tour Decklist
 published: '2013-05-21'
 column_slug: feature

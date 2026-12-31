@@ -2,7 +2,6 @@
 id: agmvy2my
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/14-vs-jon-stern
 title: 'ラウンド 14: 大礒正嗣 vs. Jon Stern'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wcwt2dr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-12-kenichi-fujita-vs-kenji-tsumura
 title: 'Round 12: Ken’ichi Fujita vs. Kenji Tsumura'
 published: '2003-06-21'
 column_slug: event-coverage

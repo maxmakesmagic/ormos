@@ -2,7 +2,6 @@
 id: phqezq0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-kyoto-coverage
 title: 2000 Grand Prix Kyoto Coverage
 published: null
 column_slug: event-coverage

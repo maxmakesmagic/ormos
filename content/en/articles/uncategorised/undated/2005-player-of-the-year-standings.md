@@ -2,7 +2,6 @@
 id: 73qd82tv
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/2005-player-of-the-year-standings
 title: 2005 PLAYER OF THE YEAR STANDINGS
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: rjxwz7mq
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-copenhagen-2000-day-1-whos-in-copenhagen
 title: Grand Prix Copenhagen 2000 - Day 1 Who's in Copenhagen?
 published: '2000-01-01'
 column_slug: feature

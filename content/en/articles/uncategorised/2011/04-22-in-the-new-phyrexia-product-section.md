@@ -2,7 +2,6 @@
 id: b7ntzjs2
 kind: article
 lang: en
-path: /en/articles/uncategorised/2011/04-22-in-the-new-phyrexia-product-section
 title: In the New Phyrexia Product Section
 published: '2011-04-22'
 column_slug: uncategorised

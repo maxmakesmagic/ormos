@@ -2,7 +2,6 @@
 id: xyx2tt8p
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-12-09'
 column_slug: null

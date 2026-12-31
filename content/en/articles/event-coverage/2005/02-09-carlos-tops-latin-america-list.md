@@ -2,7 +2,6 @@
 id: m9crgwqj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/02-09-carlos-tops-latin-america-list
 title: Carlos Tops Latin America List
 published: '2005-02-09'
 column_slug: event-coverage

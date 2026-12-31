@@ -2,7 +2,6 @@
 id: zq32qss5
 kind: article
 lang: en
-path: /en/articles/feature/2020/08-24-august-24-2020-banned-and-restricted-announcement
 title: August 24, 2020 Banned and Restricted Announcement
 published: '2020-08-24'
 column_slug: feature

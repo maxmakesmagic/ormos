@@ -2,7 +2,6 @@
 id: 8tncwshw
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-10-shadowmoor-tokens-part-2
 title: Shadowmoor Tokens, Part 2
 published: '2008-04-10'
 column_slug: arcana

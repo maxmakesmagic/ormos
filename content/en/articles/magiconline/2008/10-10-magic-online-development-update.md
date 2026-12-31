@@ -2,7 +2,6 @@
 id: ppxa5rrd
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/10-10-magic-online-development-update
 title: Magic Online Development Update
 published: '2008-10-10'
 column_slug: magiconline

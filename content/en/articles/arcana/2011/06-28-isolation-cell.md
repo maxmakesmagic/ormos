@@ -2,7 +2,6 @@
 id: 2za82mm8
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-28-isolation-cell
 title: Isolation Cell
 published: '2011-06-28'
 column_slug: arcana

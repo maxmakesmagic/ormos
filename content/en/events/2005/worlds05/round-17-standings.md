@@ -2,7 +2,6 @@
 id: 33g8pgj2
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-17-standings
 title: Round 17 Standings
 published: null
 column_slug: null

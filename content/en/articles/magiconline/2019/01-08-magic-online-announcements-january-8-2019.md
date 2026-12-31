@@ -2,7 +2,6 @@
 id: qmmnenpd
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-08-magic-online-announcements-january-8-2019
 title: Magic Online Announcements, January 8, 2019
 published: '2019-01-08'
 column_slug: magiconline

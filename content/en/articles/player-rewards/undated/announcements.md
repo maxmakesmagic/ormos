@@ -2,7 +2,6 @@
 id: yqy68r6k
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/announcements
 title: Magic Online Player Rewards Announcements
 column_slug: player-rewards
 column: Player Rewards

@@ -2,7 +2,6 @@
 id: 3bz1ha2d
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-28-real-life-thrinaxes
 title: Real-Life Thrinaxes
 published: '2009-05-28'
 column_slug: arcana

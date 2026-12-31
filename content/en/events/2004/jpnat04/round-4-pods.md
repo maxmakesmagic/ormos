@@ -2,7 +2,6 @@
 id: wpna02ay
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

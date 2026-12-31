@@ -2,7 +2,6 @@
 id: 33fa6s7a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-16-a-theros-by-any-other-name-part-3
 title: A Theros By Any Other Name, Part 3
 published: '2013-09-16'
 column_slug: makingmagic

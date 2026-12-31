@@ -2,7 +2,6 @@
 id: rv9c389s
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/09-10-innistrad-midnight-hunt-card-image-gallery
 title: 'Innistrad: Midnight Hunt Card Image Gallery'
 published: '2021-09-10'
 column_slug: card-image-gallery

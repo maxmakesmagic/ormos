@@ -2,7 +2,6 @@
 id: 841v1p0a
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/2003-dutch-nationals-photo-coverage
 title: 2003 Dutch Nationals Photo Coverage
 published: null
 column_slug: null

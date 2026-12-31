@@ -2,7 +2,6 @@
 id: btta700t
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-01-12/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rp18ztg
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-18-kamigawa-kontinued
 title: Kamigawa Kontinued
 published: '2004-09-18'
 column_slug: feature

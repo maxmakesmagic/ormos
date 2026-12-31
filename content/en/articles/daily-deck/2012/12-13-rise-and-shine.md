@@ -2,7 +2,6 @@
 id: tsdxvk7j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-13-rise-and-shine
 title: Rise and Shine
 published: '2012-12-13'
 column_slug: daily-deck

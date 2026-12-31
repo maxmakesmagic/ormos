@@ -2,7 +2,6 @@
 id: 8t8rhtx1
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2020-08-12/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-08-12'
 column_slug: null

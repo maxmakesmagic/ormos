@@ -2,7 +2,6 @@
 id: thy295x5
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-eleven-feature-match
 title: 'Round Eleven Feature Match:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: p46035xh
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/08-29-the-less-explored-side-of-magic-online-a-magic-online-pauper-and-legacy-primer
 title: The Less Explored Side of Magic Online (A Magic Online Pauper and Legacy Primer)
 published: '2013-08-29'
 column_slug: perilous-research

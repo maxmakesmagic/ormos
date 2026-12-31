@@ -2,7 +2,6 @@
 id: j8fyz7q3
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/03-27-new-blue-brews
 title: New Blue Brews
 published: '2015-03-27'
 column_slug: top-decks

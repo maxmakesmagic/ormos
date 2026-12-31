@@ -2,7 +2,6 @@
 id: teeegwz7
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/drafting-downwind-with-sam-pardee
 title: Drafting Downwind with Sam Pardee
 published: '2015-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2x7erf8r
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-us-nationals
 title: Fantasy Pro Tour for US Nationals
 published: '2002-05-28'
 column_slug: null

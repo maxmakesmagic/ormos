@@ -2,7 +2,6 @@
 id: mr5jkgwj
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-grand-prix-cincinnati-winning-decklist
 title: Grand Prix Cincinnati Winning Decklist
 published: '2014-03-24'
 column_slug: feature

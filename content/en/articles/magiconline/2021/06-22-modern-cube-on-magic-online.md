@@ -2,7 +2,6 @@
 id: 1fahrfny
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/06-22-modern-cube-on-magic-online
 title: Modern Cube on Magic Online
 published: '2021-06-22'
 column_slug: magiconline

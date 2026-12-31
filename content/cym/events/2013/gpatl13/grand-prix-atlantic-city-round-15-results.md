@@ -2,7 +2,6 @@
 id: 883kf1zm
 kind: event
 lang: cym
-path: /cym/events/2013/gpatl13/grand-prix-atlantic-city-round-15-results
 title: Grand Prix Atlantic City Round 15 Results
 published: '2013-01-13'
 column_slug: null

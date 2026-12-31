@@ -2,7 +2,6 @@
 id: p2np1j5z
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/final-vengeance
 title: 'Final: Vengeance'
 published: '2014-02-23'
 column_slug: null

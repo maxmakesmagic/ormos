@@ -2,7 +2,6 @@
 id: vn1egzjt
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-12-16'
 column_slug: null

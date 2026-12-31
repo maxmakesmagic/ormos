@@ -2,7 +2,6 @@
 id: 94qjw3jc
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

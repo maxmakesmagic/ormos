@@ -2,7 +2,6 @@
 id: gfpvrgqn
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-07-seven-weeks-in
 title: Seven Weeks In
 published: '2014-08-07'
 column_slug: feature

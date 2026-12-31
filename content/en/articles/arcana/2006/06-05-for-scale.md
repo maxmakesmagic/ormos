@@ -2,7 +2,6 @@
 id: dk0dggss
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-05-for-scale
 title: For Scale
 published: '2006-06-05'
 column_slug: arcana

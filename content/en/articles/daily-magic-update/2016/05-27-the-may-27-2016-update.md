@@ -2,7 +2,6 @@
 id: pv39tfv7
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/05-27-the-may-27-2016-update
 title: The May 27, 2016 Update
 published: '2016-05-27'
 column_slug: daily-magic-update

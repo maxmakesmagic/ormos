@@ -2,7 +2,6 @@
 id: hwnwqaqw
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-16-speechless
 title: Speechless
 published: '2014-07-16'
 column_slug: feature

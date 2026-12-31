@@ -2,7 +2,6 @@
 id: 0475z1wx
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/07-15-mtg-arena-announcements-july-15-2024
 title: MTG Arena Announcements – July 15, 2024
 published: '2024-07-15'
 column_slug: mtg-arena

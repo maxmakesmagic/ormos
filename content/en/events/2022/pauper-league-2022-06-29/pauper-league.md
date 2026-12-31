@@ -2,7 +2,6 @@
 id: es4j117a
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2022-06-29/pauper-league
 title: Pauper League
 published: '2022-06-29'
 column_slug: null

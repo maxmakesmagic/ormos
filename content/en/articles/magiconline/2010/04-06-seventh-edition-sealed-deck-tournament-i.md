@@ -2,7 +2,6 @@
 id: 3qyema2q
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-06-seventh-edition-sealed-deck-tournament-i
 title: Seventh Edition Sealed Deck Tournament I
 published: '2010-04-06'
 column_slug: magiconline

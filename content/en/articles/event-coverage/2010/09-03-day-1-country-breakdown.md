@@ -2,7 +2,6 @@
 id: 10va82cy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2010-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2kzmb7cs
 kind: article
 lang: fr
-path: /fr/articles/buildingonabudget/2003/12-08-building-on-a-budget-you-con-du-it
 title: Building On A Budget - You-Con-Du-It
 published: '2003-12-08'
 column_slug: buildingonabudget

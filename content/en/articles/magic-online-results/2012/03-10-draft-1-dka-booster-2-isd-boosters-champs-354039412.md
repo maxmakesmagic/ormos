@@ -2,7 +2,6 @@
 id: a4m9cnyq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/03-10-draft-1-dka-booster-2-isd-boosters-champs-354039412
 title: 'Draft 1 DKA booster, 2 ISD boosters Champs #354039412'
 published: '2012-03-10'
 column_slug: magic-online-results

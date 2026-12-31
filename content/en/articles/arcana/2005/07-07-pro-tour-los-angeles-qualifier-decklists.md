@@ -2,7 +2,6 @@
 id: 5cwhhqwd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-07-pro-tour-los-angeles-qualifier-decklists
 title: Pro Tour Los Angeles Qualifier Decklists
 published: '2005-07-07'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: yq4t3qy6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-3-ben-rubin-vs-jay-elarar
 title: 'Round 3: Ben Rubin vs. Jay Elarar'
 published: '2002-03-14'
 column_slug: event-coverage

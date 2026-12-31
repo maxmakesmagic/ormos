@@ -2,7 +2,6 @@
 id: 029n3sff
 kind: event
 lang: en
-path: /en/events/2016/ptogw/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-02-07'
 column_slug: null

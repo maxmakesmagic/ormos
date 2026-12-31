@@ -2,7 +2,6 @@
 id: tbq7vy7w
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/israel-national-championship-top-8-decklists
 title: Israel National Championship Top 8 Decklists
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qr3jc563
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/06-20-lotuss-legacy
 title: Lotus's Legacy
 published: '2019-06-20'
 column_slug: card-preview

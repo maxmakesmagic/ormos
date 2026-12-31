@@ -2,7 +2,6 @@
 id: bdey7q8a
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/09-16-what-stays-and-what-goes
 title: What Stays and What Goes
 published: '2016-09-16'
 column_slug: top-decks

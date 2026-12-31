@@ -2,7 +2,6 @@
 id: x2ee88n9
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-trials
 title: Grand Prix Trials
 published: '2002-04-23'
 column_slug: feature

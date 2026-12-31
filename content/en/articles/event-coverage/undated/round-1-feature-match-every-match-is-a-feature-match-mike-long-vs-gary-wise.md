@@ -2,7 +2,6 @@
 id: nszr0ts3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-every-match-is-a-feature-match-mike-long-vs-gary-wise
 title: 'Round 1 Feature Match (Every match is a feature match!): Mike Long vs. Gary
   Wise'
 published: null

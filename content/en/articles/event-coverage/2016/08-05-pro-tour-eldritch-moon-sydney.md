@@ -2,7 +2,6 @@
 id: rwg1y17m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/08-05-pro-tour-eldritch-moon-sydney
 title: Pro Tour Eldritch Moon (Sydney)
 published: '2016-08-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 17hg30c2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-30-luis-scott-vargass-vintage-mentor
 title: Luis Scott-Vargas's Vintage Mentor
 published: '2015-04-30'
 column_slug: daily-deck

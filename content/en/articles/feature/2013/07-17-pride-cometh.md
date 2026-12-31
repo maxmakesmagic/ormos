@@ -2,7 +2,6 @@
 id: kcwakv4w
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-17-pride-cometh
 title: Pride Cometh
 published: '2013-07-17'
 column_slug: feature

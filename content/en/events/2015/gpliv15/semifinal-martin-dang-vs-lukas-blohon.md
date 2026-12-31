@@ -2,7 +2,6 @@
 id: 08xgfv46
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/semifinal-martin-dang-vs-lukas-blohon
 title: 'Semifinal: Martin Dang vs. Lukas Blohon'
 published: '2015-03-08'
 column_slug: null

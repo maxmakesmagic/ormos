@@ -2,7 +2,6 @@
 id: 0z0h4a5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-draft-1-trevor-blackwell-2
 title: 'Draft 1: Trevor Blackwell'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 657r2sem
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

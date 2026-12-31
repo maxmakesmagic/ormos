@@ -2,7 +2,6 @@
 id: fsqwme9s
 kind: event
 lang: en
-path: /en/events/2004/seattle05/grand-prix-seattle-trials
 title: Grand Prix - Seattle Trials
 published: null
 column_slug: null

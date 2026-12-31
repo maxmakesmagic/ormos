@@ -2,7 +2,6 @@
 id: n3bedvc4
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/closing-day-one-undefeated-teams
 title: 'Closing Day One: Undefeated Teams'
 published: '2016-09-10'
 column_slug: null

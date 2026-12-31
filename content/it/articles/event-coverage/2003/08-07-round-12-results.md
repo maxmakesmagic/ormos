@@ -2,7 +2,6 @@
 id: k7d0zmnx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-12-results
 title: Round 12 Results
 published: '2003-08-07'
 column_slug: event-coverage

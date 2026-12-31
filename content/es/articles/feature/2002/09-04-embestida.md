@@ -2,7 +2,6 @@
 id: hvnp6m0x
 kind: article
 lang: es
-path: /es/articles/feature/2002/09-04-embestida
 title: Embestida
 published: '2002-09-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dymf0p63
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/01-11-magic-online-bug-blog-january-11-2018
 title: Magic Online Bug Blog January 11, 2018
 published: '2018-01-11'
 column_slug: magiconline

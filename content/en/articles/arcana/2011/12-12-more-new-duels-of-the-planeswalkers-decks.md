@@ -2,7 +2,6 @@
 id: 6wc7g4en
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-12-more-new-duels-of-the-planeswalkers-decks
 title: More New Duels of the Planeswalkers Decks!
 published: '2011-12-12'
 column_slug: arcana

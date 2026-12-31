@@ -2,7 +2,6 @@
 id: 5czj0wqr
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/05-24-saturday-school-29
 title: 'Saturday School #29'
 published: '2003-05-24'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: hmw38qv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-the-ben-seck-vs-peter-the-south-african-sensation-klein
 title: 'Quarterfinals: The Ben Seck vs. Peter "The South African Sensation" Klein'
 published: null
 column_slug: event-coverage

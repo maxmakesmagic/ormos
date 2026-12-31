@@ -2,7 +2,6 @@
 id: 4pgt4nad
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-4pgt4nad
 title: Top 8 Decklists
 published: 2017-03-19
 event_code: null

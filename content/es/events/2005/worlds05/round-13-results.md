@@ -2,7 +2,6 @@
 id: q8cmd40b
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

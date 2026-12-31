@@ -2,7 +2,6 @@
 id: bpm9t1bc
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-03-19'
 column_slug: null

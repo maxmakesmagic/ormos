@@ -2,7 +2,6 @@
 id: betngm6a
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-27-one-delicious-draft
 title: One Delicious Draft
 published: '2007-11-27'
 column_slug: feature

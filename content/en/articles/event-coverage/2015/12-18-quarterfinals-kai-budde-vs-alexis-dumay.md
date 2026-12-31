@@ -2,7 +2,6 @@
 id: vqfdx4rf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-kai-budde-vs-alexis-dumay
 title: 'Quarterfinals: Kai Budde vs. Alexis Dumay'
 published: '2015-12-18'
 column_slug: event-coverage

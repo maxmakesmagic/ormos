@@ -2,7 +2,6 @@
 id: wr0a8bnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-rafael-le-saux-vs-eduardo-simao-texeira
 title: Quarterfinals - Rafael Le Saux vs. Eduardo Simao Texeira
 published: '2000-01-01'
 column_slug: event-coverage

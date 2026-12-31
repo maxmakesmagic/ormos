@@ -2,7 +2,6 @@
 id: zpjjzw0t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-eleven-results-auction-of-champions
 title: Round Eleven Results (Auction of Champions)
 published: '2000-01-01'
 column_slug: event-coverage

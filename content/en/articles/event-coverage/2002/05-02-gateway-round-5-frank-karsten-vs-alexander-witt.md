@@ -2,7 +2,6 @@
 id: 6j19b7ym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-gateway-round-5-frank-karsten-vs-alexander-witt
 title: 'Gateway Round 5: Frank Karsten vs. Alexander Witt'
 published: '2002-05-02'
 column_slug: event-coverage

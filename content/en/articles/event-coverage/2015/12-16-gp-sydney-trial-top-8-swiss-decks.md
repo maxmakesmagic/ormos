@@ -2,7 +2,6 @@
 id: sacy1c5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-gp-sydney-trial-top-8-swiss-decks
 title: GP-Sydney Trial Top 8 Swiss Decks
 published: '2015-12-16'
 column_slug: event-coverage

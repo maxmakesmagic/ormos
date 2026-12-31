@@ -2,7 +2,6 @@
 id: ckm7qg00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-worlds-2009-round-10-doing-the-math
 title: 'Worlds 2009 Round 10: Doing the Math'
 published: '2009-11-20'
 column_slug: event-coverage

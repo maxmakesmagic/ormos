@@ -2,7 +2,6 @@
 id: zzvacstc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-feature-match-your-move-games-vs-huey-ben-and-casey
 title: Round 3 Feature Match - Your Move Games vs. Huey, Ben, and Casey
 published: '2015-12-18'
 column_slug: event-coverage

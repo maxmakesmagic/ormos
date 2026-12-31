@@ -2,7 +2,6 @@
 id: n38yc6wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-6-alex-shvartsman-vs-tom-van-de-logt
 title: 'Round 6: Alex Shvartsman vs. Tom Van de Logt'
 published: '2003-04-12'
 column_slug: event-coverage

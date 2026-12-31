@@ -2,7 +2,6 @@
 id: db40s5dn
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-5-zvi-mowshowitz-vs-mike-turian
 title: 'Round 5: Zvi Mowshowitz vs. Mike Turian'
 published: null
 column_slug: null

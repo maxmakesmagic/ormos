@@ -2,7 +2,6 @@
 id: yt78ynpq
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-25-worldwake-sortable-spoiler
 title: Worldwake Sortable Spoiler
 published: '2010-01-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: edjmzbgc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-19-chaotic-white
 title: Chaotic White
 published: '2008-11-19'
 column_slug: daily-deck

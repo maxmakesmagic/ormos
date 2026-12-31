@@ -2,7 +2,6 @@
 id: 9qq2ydqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-12-pairings
 title: 'Grand-Prix Rotterdam: Round 12 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

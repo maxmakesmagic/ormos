@@ -2,7 +2,6 @@
 id: 1e8m09fg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-01-side-ad
 title: Side Ad
 published: '2008-10-01'
 column_slug: daily-deck

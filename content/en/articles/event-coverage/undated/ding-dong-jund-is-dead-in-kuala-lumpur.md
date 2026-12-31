@@ -2,7 +2,6 @@
 id: 3y9wmss9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ding-dong-jund-is-dead-in-kuala-lumpur
 title: Ding, Dong, Jund Is Dead In Kuala Lumpur
 published: null
 column_slug: event-coverage

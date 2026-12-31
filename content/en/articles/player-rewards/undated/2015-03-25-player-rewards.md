@@ -2,7 +2,6 @@
 id: xq72ya9k
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2015-03-25-player-rewards
 title: 'Magic Online Player Rewards: first seen March 25, 2015'
 column_slug: player-rewards
 column: Player Rewards

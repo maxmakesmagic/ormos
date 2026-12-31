@@ -2,7 +2,6 @@
 id: p7v65smp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-brock-parker-vs-mike-pustilnik
 title: 'Round 8: Brock Parker vs. Mike Pustilnik'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xz7bgwg6
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/ronde-13-arjan-van-leeuwen-vs-christoph-lippert
 title: 'Ronde 13: Arjan van Leeuwen vs. Christoph Lippert'
 published: null
 column_slug: null

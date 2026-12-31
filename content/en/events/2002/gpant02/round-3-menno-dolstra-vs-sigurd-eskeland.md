@@ -2,7 +2,6 @@
 id: y6ev7w5r
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-3-menno-dolstra-vs-sigurd-eskeland
 title: 'Round 3: Menno Dolstra vs. Sigurd Eskeland'
 published: null
 column_slug: null

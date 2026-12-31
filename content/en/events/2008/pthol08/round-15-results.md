@@ -2,7 +2,6 @@
 id: 152h6ekc
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wqbg4a6v
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-08-08'
 column_slug: null

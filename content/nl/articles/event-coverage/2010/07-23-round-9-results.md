@@ -2,7 +2,6 @@
 id: sxmqfv3v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/07-23-round-9-results
 title: Round 9 Results
 published: '2010-07-23'
 column_slug: event-coverage

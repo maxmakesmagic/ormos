@@ -2,7 +2,6 @@
 id: ymfpddxk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-04-quarterfinals-william-jensen-vs-jonathan-job
 title: 'Quarterfinals: William Jensen vs. Jonathan Job'
 published: '2016-01-04'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: zqh3b2qy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-15-pro-tour-dragons-maze-preview
 title: Pro Tour Dragon's Maze Preview
 published: '2013-05-15'
 column_slug: limitedinformation

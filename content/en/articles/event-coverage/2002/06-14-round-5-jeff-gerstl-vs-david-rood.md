@@ -2,7 +2,6 @@
 id: 6g9k372x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-5-jeff-gerstl-vs-david-rood
 title: 'Round 5: Jeff Gerstl vs. David Rood'
 published: '2002-06-14'
 column_slug: event-coverage

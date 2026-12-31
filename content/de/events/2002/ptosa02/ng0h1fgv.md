@@ -2,7 +2,6 @@
 id: ng0h1fgv
 kind: event
 lang: de
-path: /de/events/2002/ptosa02/ng0h1fgv
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: re0ydd39
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/07-15-jump-into-jumpstart-on-mtg-arena
 title: Jump into Jumpstart on MTG Arena
 published: '2020-07-15'
 column_slug: mtg-arena

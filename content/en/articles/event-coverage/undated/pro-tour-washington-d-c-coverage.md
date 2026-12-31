@@ -2,7 +2,6 @@
 id: mtzk30dd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-washington-d-c-coverage
 title: Pro Tour-Washington D.C. Coverage
 published: null
 column_slug: event-coverage

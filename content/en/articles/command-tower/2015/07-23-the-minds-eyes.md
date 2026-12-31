@@ -2,7 +2,6 @@
 id: yg7h01gw
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/07-23-the-minds-eyes
 title: The Mind's Eyes
 published: '2015-07-23'
 column_slug: command-tower

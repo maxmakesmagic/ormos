@@ -2,7 +2,6 @@
 id: eqmx075t
 kind: deck
 lang: en
-path: /en/decks/18-20-point-modern-decklists-eqmx075t
 title: 18-20 Point Modern Decklists
 published: 2018-02-03
 event_code: null

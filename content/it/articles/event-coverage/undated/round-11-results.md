@@ -2,7 +2,6 @@
 id: 80gdm7m1
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-11-results
 title: Round 11 Results
 published: null
 column_slug: event-coverage

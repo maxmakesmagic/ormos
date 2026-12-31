@@ -2,7 +2,6 @@
 id: t4w7312f
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-04-11'
 column_slug: null

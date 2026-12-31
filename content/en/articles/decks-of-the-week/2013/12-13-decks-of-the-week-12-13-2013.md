@@ -2,7 +2,6 @@
 id: fn9bv1sx
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/12-13-decks-of-the-week-12-13-2013
 title: 'Decks of the Week: 12/13/2013'
 published: '2013-12-13'
 column_slug: decks-of-the-week

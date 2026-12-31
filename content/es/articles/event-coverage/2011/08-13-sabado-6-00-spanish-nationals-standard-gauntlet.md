@@ -2,7 +2,6 @@
 id: 4hfqr9n5
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-sabado-6-00-spanish-nationals-standard-gauntlet
 title: Sábado 6:00 - Spanish Nationals Standard Gauntlet
 published: '2011-08-13'
 column_slug: event-coverage

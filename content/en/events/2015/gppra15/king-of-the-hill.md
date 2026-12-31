@@ -2,7 +2,6 @@
 id: 6wa1z3xy
 kind: event
 lang: en
-path: /en/events/2015/gppra15/king-of-the-hill
 title: King of the Hill
 published: '2015-08-29'
 column_slug: null

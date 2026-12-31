@@ -2,7 +2,6 @@
 id: zcs75df3
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-3-standings-blue
 title: ROUND 3 STANDINGS - BLUE
 published: '2014-07-26'
 column_slug: null

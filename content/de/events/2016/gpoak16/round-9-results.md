@@ -2,7 +2,6 @@
 id: 54ecpjbc
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-01-09'
 column_slug: null

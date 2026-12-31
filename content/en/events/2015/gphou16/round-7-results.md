@@ -2,7 +2,6 @@
 id: 9936syt3
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-02-27'
 column_slug: null

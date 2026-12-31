@@ -2,7 +2,6 @@
 id: mhb7qntk
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-mhb7qntk
 title: TOP 8 DECKLISTS
 published: 2016-02-07
 event_code: null

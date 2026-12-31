@@ -2,7 +2,6 @@
 id: t9mc15qr
 kind: event
 lang: de
-path: /de/events/2013/gpcal13/grand-prix-calgary-round-14-results
 title: Grand Prix Calgary Round 14 Results
 published: '2013-07-28'
 column_slug: null

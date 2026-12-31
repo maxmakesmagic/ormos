@@ -2,7 +2,6 @@
 id: m2spdy5e
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/quarterfinals-jon-finkel-seasons-past-control-vs-andrea-mengucci-bant-control
 title: 'Quarterfinals: Jon Finkel (Seasons Past Control) vs. Andrea Mengucci (Bant
   Control)'
 published: '2016-04-24'

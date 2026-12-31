@@ -2,7 +2,6 @@
 id: j7r61afy
 kind: event
 lang: sna
-path: /sna/events/2016/gpchi16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-11-27'
 column_slug: null

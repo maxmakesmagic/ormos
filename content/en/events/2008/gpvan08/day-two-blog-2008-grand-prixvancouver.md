@@ -2,7 +2,6 @@
 id: 0w50mytg
 kind: event
 lang: en
-path: /en/events/2008/gpvan08/day-two-blog-2008-grand-prixvancouver
 title: Day Two Blog - 2008 Grand Prix–Vancouver!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2vyn1mxe
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-22-three-small-words-one-great-effect
 title: Three Small Words, One Great Effect
 published: '2020-07-22'
 column_slug: card-preview

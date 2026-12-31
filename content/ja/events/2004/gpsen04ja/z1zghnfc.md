@@ -2,7 +2,6 @@
 id: z1zghnfc
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04ja/z1zghnfc
 title: 決勝
 published: null
 column_slug: null

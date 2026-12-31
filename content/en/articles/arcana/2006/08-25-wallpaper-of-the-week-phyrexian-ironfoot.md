@@ -2,7 +2,6 @@
 id: 7d0xqxhw
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-25-wallpaper-of-the-week-phyrexian-ironfoot
 title: 'Wallpaper of the Week: Phyrexian Ironfoot'
 published: '2006-08-25'
 column_slug: arcana

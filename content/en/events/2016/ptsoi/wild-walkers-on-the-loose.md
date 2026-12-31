@@ -2,7 +2,6 @@
 id: erz1ge7h
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/wild-walkers-on-the-loose
 title: Wild Walkers on the Loose
 published: '2016-04-22'
 column_slug: null

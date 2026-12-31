@@ -2,7 +2,6 @@
 id: n4twkn9f
 kind: event
 lang: pt
-path: /pt/events/2007/07summerofmagic-eu/summer-of-magic-europe
 title: 'Summer of Magic: Portugal'
 published: null
 column_slug: null

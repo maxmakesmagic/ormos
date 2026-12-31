@@ -2,7 +2,6 @@
 id: v0sy7xbp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/08-21-johnny-drama
 title: Johnny Drama
 published: '2009-08-21'
 column_slug: latestdevelopments

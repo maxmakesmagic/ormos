@@ -2,7 +2,6 @@
 id: 1tb8kr50
 kind: event
 lang: jav
-path: /jav/events/2007/hollywood08-asia/pro-tour-hollywood-qualifier-season
 title: Pro Tour Hollywood Qualifier Season
 published: null
 column_slug: null

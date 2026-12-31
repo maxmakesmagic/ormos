@@ -2,7 +2,6 @@
 id: tp8zdx3z
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-13-pairings
 title: Round 13 Pairings
 published: '2015-10-25'
 column_slug: null

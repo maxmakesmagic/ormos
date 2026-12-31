@@ -2,7 +2,6 @@
 id: rky3j3s7
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/day-two-stage-2-pools-2
 title: DAY TWO STAGE 2 POOLS
 published: '2014-12-06'
 column_slug: null

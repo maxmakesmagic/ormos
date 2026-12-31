@@ -2,7 +2,6 @@
 id: 6kvfvq98
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-semifinal-1-takashi-boku-vs-takatoshi-satou
 title: SEMIFINAL 1 - TAKASHI BOKU VS. TAKATOSHI SATOU
 published: '2014-04-13'
 column_slug: feature

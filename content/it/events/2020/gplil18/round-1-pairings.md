@@ -2,7 +2,6 @@
 id: yncfdztg
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-10-25'
 column_slug: null

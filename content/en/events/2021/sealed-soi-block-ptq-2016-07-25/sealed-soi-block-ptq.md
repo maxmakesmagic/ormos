@@ -2,7 +2,6 @@
 id: gtznva6a
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-ptq-2016-07-25/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b0j1gnqn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/07-12-wizards-school
 title: Wizard's School
 published: '2013-07-12'
 column_slug: theweekthatwas

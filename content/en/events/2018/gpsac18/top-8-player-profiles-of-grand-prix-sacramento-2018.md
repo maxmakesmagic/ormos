@@ -2,7 +2,6 @@
 id: 08aj150n
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/top-8-player-profiles-of-grand-prix-sacramento-2018
 title: Top 8 Player Profiles of Grand Prix Sacramento 2018
 published: '2018-07-23'
 column_slug: null

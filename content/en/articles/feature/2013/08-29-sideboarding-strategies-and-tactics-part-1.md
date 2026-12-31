@@ -2,7 +2,6 @@
 id: dg4fa2h0
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-29-sideboarding-strategies-and-tactics-part-1
 title: Sideboarding Strategies and Tactics, Part 1
 published: '2013-08-29'
 column_slug: feature

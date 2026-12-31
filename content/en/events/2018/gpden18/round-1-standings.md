@@ -2,7 +2,6 @@
 id: h1wky0qk
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-1-standings
 title: Round 1 Standings
 published: '2018-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14y4sxtv
 kind: event
 lang: en
-path: /en/events/2007/mi07/2007-invitational-standings-by-format
 title: 2007 Invitational Standings by Format
 published: null
 column_slug: null

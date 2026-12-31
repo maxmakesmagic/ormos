@@ -2,7 +2,6 @@
 id: 84066rwb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/02-13-decks-that-morph
 title: Decks that Morph
 published: '2003-02-13'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: 1jkkdygr
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-grixis-control-with-patrick-chapin
 title: 'Video Deck Tech: Grixis Control with Patrick Chapin'
 published: '2011-11-17'
 column_slug: null

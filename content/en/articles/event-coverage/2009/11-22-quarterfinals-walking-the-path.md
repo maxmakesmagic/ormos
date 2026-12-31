@@ -2,7 +2,6 @@
 id: jgm0sttx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-22-quarterfinals-walking-the-path
 title: 'Quarterfinals: Walking the Path'
 published: '2009-11-22'
 column_slug: event-coverage

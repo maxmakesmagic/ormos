@@ -2,7 +2,6 @@
 id: 47811p84
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/05-04-basic-instincts
 title: Basic Instincts
 published: '2010-05-04'
 column_slug: seriousfun

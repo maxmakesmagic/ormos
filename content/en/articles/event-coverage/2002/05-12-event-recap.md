@@ -2,7 +2,6 @@
 id: w0x9kjm2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-event-recap
 title: Event Recap
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cr11bpsx
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-12-jose-barbero-vs-diego-ostrovich
 title: 'Feature Match Round 12: Jose Barbero vs. Diego Ostrovich'
 published: null
 column_slug: null

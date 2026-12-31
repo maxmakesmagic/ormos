@@ -2,7 +2,6 @@
 id: 2q7j942v
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-2-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 2 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

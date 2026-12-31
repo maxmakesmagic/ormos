@@ -2,7 +2,6 @@
 id: wnp7cstg
 kind: event
 lang: es
-path: /es/events/2007/gpcol07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

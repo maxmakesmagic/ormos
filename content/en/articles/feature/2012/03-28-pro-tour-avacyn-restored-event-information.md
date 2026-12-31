@@ -2,7 +2,6 @@
 id: 37ydencv
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-28-pro-tour-avacyn-restored-event-information
 title: Pro Tour Avacyn Restored Event Information
 published: '2012-03-28'
 column_slug: feature

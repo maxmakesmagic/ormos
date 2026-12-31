@@ -2,7 +2,6 @@
 id: mhsfy8g5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-player-profile-masaya-mori
 title: 'Player Profile: Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

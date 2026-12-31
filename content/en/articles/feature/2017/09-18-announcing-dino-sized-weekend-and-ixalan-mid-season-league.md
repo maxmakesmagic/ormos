@@ -2,7 +2,6 @@
 id: 8sj28kjv
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-18-announcing-dino-sized-weekend-and-ixalan-mid-season-league
 title: Announcing Dino-Sized Weekend and Ixalan Mid-Season League
 published: '2017-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: y1fkvjz9
 kind: event
 lang: en
-path: /en/events/2014/gpott14/quarterfinals-roundup
 title: QUARTERFINALS ROUNDUP
 published: '2014-11-24'
 column_slug: null

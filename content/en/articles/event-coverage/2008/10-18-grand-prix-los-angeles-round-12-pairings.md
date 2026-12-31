@@ -2,7 +2,6 @@
 id: ayqjq708
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-12-pairings
 title: 'Grand-Prix Los Angeles: Round 12 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

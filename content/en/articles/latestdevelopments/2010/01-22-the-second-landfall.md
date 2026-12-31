@@ -2,7 +2,6 @@
 id: ngb2wyvc
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/01-22-the-second-landfall
 title: The Second Landfall
 published: '2010-01-22'
 column_slug: latestdevelopments

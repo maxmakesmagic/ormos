@@ -2,7 +2,6 @@
 id: t9jf2avb
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-10-pro-tourberlin-metagame-analysis
 title: Pro Tour–Berlin Metagame Analysis
 published: '2008-11-10'
 column_slug: feature

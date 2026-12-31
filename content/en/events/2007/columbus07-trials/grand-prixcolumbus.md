@@ -2,7 +2,6 @@
 id: tnxpkbhf
 kind: event
 lang: en
-path: /en/events/2007/columbus07-trials/grand-prixcolumbus
 title: Grand Prix–Columbus
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8txb6v40
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/07-14-top-to-bottom
 title: Top to Bottom
 published: '2004-07-14'
 column_slug: swimmingwithsharks

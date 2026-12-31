@@ -2,7 +2,6 @@
 id: 11mpedh2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-08-literalism-in-shadowmoor
 title: Literalism in Shadowmoor
 published: '2008-05-08'
 column_slug: arcana

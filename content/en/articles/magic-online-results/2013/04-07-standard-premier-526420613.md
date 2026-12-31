@@ -2,7 +2,6 @@
 id: g65tpdk2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/04-07-standard-premier-526420613
 title: 'Standard Premier #526420613'
 published: '2013-04-07'
 column_slug: magic-online-results

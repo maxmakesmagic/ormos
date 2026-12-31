@@ -2,7 +2,6 @@
 id: cxq34391
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-10-results
 title: Round 10 Results
 published: '2004-07-24'
 column_slug: event-coverage

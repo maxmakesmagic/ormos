@@ -2,7 +2,6 @@
 id: 13dtqrac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-16-pairings
 title: Grand Prix-Nashville Round 16 Pairings
 published: '2010-11-20'
 column_slug: event-coverage

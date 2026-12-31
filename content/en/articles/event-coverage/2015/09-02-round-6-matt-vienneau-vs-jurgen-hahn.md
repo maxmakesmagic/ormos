@@ -2,7 +2,6 @@
 id: 3e06ryxs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-matt-vienneau-vs-jurgen-hahn
 title: 'Round 6: Matt Vienneau vs. Jurgen Hahn'
 published: '2015-09-02'
 column_slug: event-coverage

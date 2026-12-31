@@ -2,7 +2,6 @@
 id: rqfzm4db
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-26-magic-online-championship-series-season-2-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 2 Last Chance Qualifiers
 published: '2009-05-26'
 column_slug: feature

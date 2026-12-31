@@ -2,7 +2,6 @@
 id: cmtjw8z9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/03-27-gatecrash-evaluations-reevaluated
 title: Gatecrash Evaluations Reevaluated
 published: '2013-03-27'
 column_slug: limitedinformation

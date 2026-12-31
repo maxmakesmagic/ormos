@@ -2,7 +2,6 @@
 id: 703m1t62
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-11-07'
 column_slug: null

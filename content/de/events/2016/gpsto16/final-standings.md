@@ -2,7 +2,6 @@
 id: jbhmwcb4
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/final-standings
 title: FINAL STANDINGS
 published: '2016-08-01'
 column_slug: null

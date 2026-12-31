@@ -2,7 +2,6 @@
 id: wvqmg5kn
 kind: event
 lang: en
-path: /en/events/2008/kualalumpur08-sides/2008-pro-tour-kuala-lumpur-public-events-schedule
 title: 2008 Pro Tour-Kuala Lumpur Public Events Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: afefye7d
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/09-16-innistrad-midnight-hunt-art-cards
 title: 'Innistrad: Midnight Hunt Art Cards'
 published: '2021-09-16'
 column_slug: card-image-gallery

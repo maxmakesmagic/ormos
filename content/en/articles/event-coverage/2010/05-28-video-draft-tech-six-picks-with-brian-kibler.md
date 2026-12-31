@@ -2,7 +2,6 @@
 id: y05sphcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-draft-tech-six-picks-with-brian-kibler
 title: 'Video Draft Tech: Six Picks with Brian Kibler'
 published: '2010-05-28'
 column_slug: event-coverage

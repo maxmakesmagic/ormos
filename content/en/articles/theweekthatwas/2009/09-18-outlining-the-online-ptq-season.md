@@ -2,7 +2,6 @@
 id: f25d1zd7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/09-18-outlining-the-online-ptq-season
 title: Outlining the Online PTQ Season
 published: '2009-09-18'
 column_slug: theweekthatwas

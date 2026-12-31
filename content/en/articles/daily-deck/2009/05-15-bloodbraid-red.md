@@ -2,7 +2,6 @@
 id: z0qcvzhn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/05-15-bloodbraid-red
 title: Bloodbraid Red
 published: '2009-05-15'
 column_slug: daily-deck

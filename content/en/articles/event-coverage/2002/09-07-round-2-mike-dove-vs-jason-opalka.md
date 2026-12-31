@@ -2,7 +2,6 @@
 id: st5qpebe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-2-mike-dove-vs-jason-opalka
 title: 'Round 2: Mike Dove vs. Jason Opalka'
 published: '2002-09-07'
 column_slug: event-coverage

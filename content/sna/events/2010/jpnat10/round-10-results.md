@@ -2,7 +2,6 @@
 id: w0pk7f9q
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-10-results
 title: Round 10 Results
 published: '2010-07-03'
 column_slug: null

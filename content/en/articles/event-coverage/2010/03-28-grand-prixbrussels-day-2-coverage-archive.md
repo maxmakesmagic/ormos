@@ -2,7 +2,6 @@
 id: xkyf94m2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-28-grand-prixbrussels-day-2-coverage-archive
 title: 'Grand Prix–Brussels: Day 2 Coverage Archive'
 published: '2010-03-28'
 column_slug: event-coverage

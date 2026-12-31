@@ -2,7 +2,6 @@
 id: wntskx0q
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/03-29-you-make-the-card-step-5
 title: You Make The Card - Step 5
 published: '2002-03-29'
 column_slug: youmakethecard

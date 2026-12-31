@@ -2,7 +2,6 @@
 id: rsyxp42x
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-13-2
 title: 'Feature Match - Round 13:'
 published: null
 column_slug: null

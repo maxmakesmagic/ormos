@@ -2,7 +2,6 @@
 id: mny3ffmw
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-3-results
 title: Round 3 Results
 published: '2019-01-24'
 column_slug: null

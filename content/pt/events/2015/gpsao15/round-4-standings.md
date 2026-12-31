@@ -2,7 +2,6 @@
 id: t35xpwv4
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-05-02'
 column_slug: null

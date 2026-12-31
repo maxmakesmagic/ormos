@@ -2,7 +2,6 @@
 id: n4b9p6a6
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-20-eighth-edition-rollout-portal-2
 title: Eighth Edition Rollout - Portal
 published: '2003-06-20'
 column_slug: eighthedition

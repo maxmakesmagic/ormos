@@ -2,7 +2,6 @@
 id: 2j6etpn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-final-bill-stead-vs-osyp-lebedowicz
 title: 'Final: Bill Stead vs. Osyp Lebedowicz'
 published: '2004-04-18'
 column_slug: event-coverage

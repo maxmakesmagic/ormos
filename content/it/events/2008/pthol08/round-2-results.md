@@ -2,7 +2,6 @@
 id: h9bnjnf2
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

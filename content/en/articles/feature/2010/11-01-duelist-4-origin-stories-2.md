@@ -2,7 +2,6 @@
 id: 8ftsd9x6
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-01-duelist-4-origin-stories-2
 title: 'Duelist #4: Origin Stories'
 published: '2010-11-01'
 column_slug: feature

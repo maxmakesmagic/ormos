@@ -2,7 +2,6 @@
 id: ebb682s1
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/03-14-musings-on-the-new-standard
 title: Musings On The New Standard
 published: '2007-03-14'
 column_slug: onlinetech

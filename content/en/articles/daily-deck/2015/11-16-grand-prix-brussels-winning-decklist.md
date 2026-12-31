@@ -2,7 +2,6 @@
 id: 97d15c0b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-16-grand-prix-brussels-winning-decklist
 title: Grand Prix Brussels Winning Decklist
 published: '2015-11-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2ba4z7x7
 kind: event
 lang: ja
-path: /ja/events/2002/gpnagoya02/8-s-s-d-vs-frenetic-efreet
 title: 'ラウンド 8: S.S.D vs. Frenetic Efreet'
 published: null
 column_slug: null

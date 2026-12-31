@@ -2,7 +2,6 @@
 id: 4tt3m59w
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-17-round-13-standings
 title: Round 13 Standings
 published: '2002-02-17'
 column_slug: event-coverage

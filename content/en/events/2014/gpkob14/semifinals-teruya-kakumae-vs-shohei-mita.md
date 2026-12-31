@@ -2,7 +2,6 @@
 id: 7degmkn5
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/semifinals-teruya-kakumae-vs-shohei-mita
 title: 'SEMIFINALS: TERUYA KAKUMAE VS. SHOHEI MITA'
 published: '2014-08-24'
 column_slug: null

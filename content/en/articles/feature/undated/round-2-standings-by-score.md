@@ -2,7 +2,6 @@
 id: 252bbzsz
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-standings-by-score
 title: Round 2 Standings (by Score)
 published: null
 column_slug: feature

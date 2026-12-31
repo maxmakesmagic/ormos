@@ -2,7 +2,6 @@
 id: 2jgerbdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-18-pro-tour-team-series-leaderboard
 title: 2017-18 Pro Tour Team Series Leaderboard
 published: null
 column_slug: event-coverage

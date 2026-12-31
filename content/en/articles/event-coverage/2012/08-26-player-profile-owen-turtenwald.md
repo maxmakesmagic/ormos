@@ -2,7 +2,6 @@
 id: 1jfcqcf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-owen-turtenwald
 title: 'Player Profile: Owen Turtenwald'
 published: '2012-08-26'
 column_slug: event-coverage

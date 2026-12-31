@@ -2,7 +2,6 @@
 id: f4x273jf
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-27-fat-pack-cardbox-art
 title: Fat Pack Cardbox Art
 published: '2007-03-27'
 column_slug: arcana

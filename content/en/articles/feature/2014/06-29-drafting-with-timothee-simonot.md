@@ -2,7 +2,6 @@
 id: f9fgcqbd
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-drafting-with-timothee-simonot
 title: Drafting with Timothée Simonot
 published: '2014-06-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qm9ncm1j
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-9-the-last-command
 title: 'Round 9: The Last Command'
 published: null
 column_slug: null

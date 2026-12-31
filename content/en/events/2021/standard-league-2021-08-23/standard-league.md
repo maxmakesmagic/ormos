@@ -2,7 +2,6 @@
 id: xw1mycn6
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-08-23/standard-league
 title: Standard League
 published: '2021-08-23'
 column_slug: null

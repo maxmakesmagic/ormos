@@ -2,7 +2,6 @@
 id: pv88aaek
 kind: event
 lang: sna
-path: /sna/events/2003/gphir03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

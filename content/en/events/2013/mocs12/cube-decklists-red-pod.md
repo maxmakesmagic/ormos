@@ -2,7 +2,6 @@
 id: 51rxxyrm
 kind: event
 lang: en
-path: /en/events/2013/mocs12/cube-decklists-red-pod
 title: 'Cube Decklists: Red Pod'
 published: '2013-03-22'
 column_slug: null

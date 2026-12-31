@@ -2,7 +2,6 @@
 id: 0fy4qghy
 kind: event
 lang: en
-path: /en/events/2016/gpbei16/quick-questions-2-what-card-are-you-most-afraid-to-play-against-in-sealed
 title: 'Quick Questions #2: What card are you most afraid to play against in sealed?'
 published: '2016-04-16'
 column_slug: null

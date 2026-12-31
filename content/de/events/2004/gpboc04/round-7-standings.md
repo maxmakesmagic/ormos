@@ -2,7 +2,6 @@
 id: f22wf7jf
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

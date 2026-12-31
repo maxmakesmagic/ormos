@@ -2,7 +2,6 @@
 id: 7wwfd0xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-18-carlos-eduardo-romao-vs-tuomo-nieminen
 title: 'Round 18: Carlos Eduardo Romao vs. Tuomo Nieminen'
 published: '2003-08-08'
 column_slug: event-coverage

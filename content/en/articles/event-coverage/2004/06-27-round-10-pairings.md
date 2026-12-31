@@ -2,7 +2,6 @@
 id: dnjk0gea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-round-10-pairings
 title: Round 10 Pairings
 published: '2004-06-27'
 column_slug: event-coverage

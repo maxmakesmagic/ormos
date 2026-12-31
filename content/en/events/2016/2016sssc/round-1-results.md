@@ -2,7 +2,6 @@
 id: vxbs2pcf
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-01-23'
 column_slug: null

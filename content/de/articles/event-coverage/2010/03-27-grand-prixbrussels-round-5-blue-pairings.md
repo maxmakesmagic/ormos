@@ -2,7 +2,6 @@
 id: bvxej25y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/03-27-grand-prixbrussels-round-5-blue-pairings
 title: 'Grand Prix–Brussels: Round 5 Blue Pairings'
 published: '2010-03-27'
 column_slug: event-coverage

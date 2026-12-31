@@ -2,7 +2,6 @@
 id: nk7x1s87
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/massicard-masters-mulligan-madness
 title: Massicard Masters Mulligan Madness
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qs13c8zw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-09-magic-the-gathering-3
 title: '| MAGIC: THE GATHERING'
 published: '2011-11-09'
 column_slug: event-coverage

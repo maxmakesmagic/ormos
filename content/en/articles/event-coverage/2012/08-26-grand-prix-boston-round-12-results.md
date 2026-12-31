@@ -2,7 +2,6 @@
 id: pk5j3cgb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-grand-prix-boston-round-12-results
 title: Grand Prix Boston Round 12 Results
 published: '2012-08-26'
 column_slug: event-coverage

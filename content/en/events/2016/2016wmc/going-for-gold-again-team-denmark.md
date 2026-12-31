@@ -2,7 +2,6 @@
 id: 7phhhshd
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/going-for-gold-again-team-denmark
 title: 'Going for Gold Again: Team Denmark'
 published: '2016-11-18'
 column_slug: null

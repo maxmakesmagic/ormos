@@ -2,7 +2,6 @@
 id: t5gyh3pe
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/quarterfinals-michel-shirozono-bra-vs-gabriel-caligaris-arg
 title: 'Quarterfinals: Michel Shirozono (BRA) vs. Gabriel Caligaris (ARG)'
 published: null
 column_slug: null

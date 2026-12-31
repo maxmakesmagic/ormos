@@ -2,7 +2,6 @@
 id: b1d6pgv3
 kind: event
 lang: en
-path: /en/events/2005/gpleip05/grand-prix-leipzig-05-day-1-country-breakdown-blue
 title: Grand Prix Leipzig 05 - Day 1 Country Breakdown (Blue)
 published: null
 column_slug: null

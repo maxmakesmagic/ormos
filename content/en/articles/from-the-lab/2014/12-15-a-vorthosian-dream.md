@@ -2,7 +2,6 @@
 id: 8c3nmm08
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/12-15-a-vorthosian-dream
 title: A Vorthosian Dream
 published: '2014-12-15'
 column_slug: from-the-lab

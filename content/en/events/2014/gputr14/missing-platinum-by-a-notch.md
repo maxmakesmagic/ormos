@@ -2,7 +2,6 @@
 id: 79wtwrmk
 kind: event
 lang: en
-path: /en/events/2014/gputr14/missing-platinum-by-a-notch
 title: MISSING PLATINUM BY A NOTCH
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s094pvkr
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-11-jonny-might-get-there
 title: 'Round 11: Jonny Might Get There'
 published: '2010-05-29'
 column_slug: null

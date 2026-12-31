@@ -2,7 +2,6 @@
 id: 24nze7cd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-semifinals-thaaaats-me-vs-re-elect-gore
 title: 'Semifinals: Thaaaat''s Me vs. Re-elect Gore'
 published: '2004-04-18'
 column_slug: event-coverage

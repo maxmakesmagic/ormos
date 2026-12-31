@@ -2,7 +2,6 @@
 id: p3trc4ad
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-17-khans-of-tarkir-update-bulletin
 title: Khans of Tarkir Update Bulletin
 published: '2014-09-17'
 column_slug: feature

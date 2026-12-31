@@ -2,7 +2,6 @@
 id: q78n60kb
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-12-feature-match-ian-farnung-vs-eugene-hwang
 title: 'Round 12 Feature Match: Ian Farnung vs Eugene Hwang'
 published: '2015-02-22'
 column_slug: null

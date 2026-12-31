@@ -2,7 +2,6 @@
 id: 556qhwg6
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-11-standings
 title: Grand Prix Anaheim Round 11 Standings
 published: '2012-05-27'
 column_slug: null

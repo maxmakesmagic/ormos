@@ -2,7 +2,6 @@
 id: fzzct26q
 kind: event
 lang: en
-path: /en/events/2013/ptths13/feeling-blue
 title: Feeling Blue
 published: '2013-10-11'
 column_slug: null

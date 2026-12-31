@@ -2,7 +2,6 @@
 id: n2np1fn1
 kind: event
 lang: de
-path: /de/events/2018/gpdc18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-05-24'
 column_slug: null

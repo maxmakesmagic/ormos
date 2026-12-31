@@ -2,7 +2,6 @@
 id: 4hr0gx0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-semifinals-nicolai-herzog-vs-dustin-stern
 title: 'Semifinals: Nicolai Herzog vs. Dustin Stern'
 published: '2003-01-19'
 column_slug: event-coverage

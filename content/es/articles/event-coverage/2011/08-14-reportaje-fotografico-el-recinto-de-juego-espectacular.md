@@ -2,7 +2,6 @@
 id: bhdwv297
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-reportaje-fotografico-el-recinto-de-juego-espectacular
 title: 'Reportaje fotográfico: el recinto de juego, ¡espectacular!'
 published: '2011-08-14'
 column_slug: event-coverage

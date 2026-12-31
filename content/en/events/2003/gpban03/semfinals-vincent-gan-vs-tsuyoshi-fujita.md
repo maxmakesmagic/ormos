@@ -2,7 +2,6 @@
 id: tm2c8raa
 kind: event
 lang: en
-path: /en/events/2003/gpban03/semfinals-vincent-gan-vs-tsuyoshi-fujita
 title: 'Semfinals: Vincent Gan vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

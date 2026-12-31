@@ -2,7 +2,6 @@
 id: zr1py2mp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-benedikt-klauser-vs-frank-karsten
 title: 'Round 4 Feature Match: Benedikt Klauser vs. Frank Karsten'
 published: '2000-01-01'
 column_slug: event-coverage

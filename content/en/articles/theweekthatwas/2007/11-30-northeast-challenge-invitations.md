@@ -2,7 +2,6 @@
 id: jzt3btyz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-30-northeast-challenge-invitations
 title: Northeast Challenge Invitations
 published: '2007-11-30'
 column_slug: theweekthatwas

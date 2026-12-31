@@ -2,7 +2,6 @@
 id: fw9n4hqq
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/day-2-constructed-metagame-breakdown
 title: Day 2 Constructed Metagame Breakdown
 published: '2016-04-23'
 column_slug: null

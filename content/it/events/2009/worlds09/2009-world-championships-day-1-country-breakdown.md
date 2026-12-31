@@ -2,7 +2,6 @@
 id: 5h2c714q
 kind: event
 lang: it
-path: /it/events/2009/worlds09/2009-world-championships-day-1-country-breakdown
 title: '2009 World Championships: Day 1 Country Breakdown'
 published: '2009-11-19'
 column_slug: null

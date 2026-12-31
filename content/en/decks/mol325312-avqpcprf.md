@@ -2,7 +2,6 @@
 id: avqpcprf
 kind: deck
 lang: en
-path: /en/decks/mol325312-avqpcprf
 title: Magic Online Premier Event Top 8 Decklists (mol325312)
 published: null
 event_code: null

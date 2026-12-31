@@ -2,7 +2,6 @@
 id: 0ygrhybf
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/manfield-is-the-rite-man-for-kansas-city
 title: Manfield is the Rite Man for Kansas City!
 published: '2013-07-07'
 column_slug: null

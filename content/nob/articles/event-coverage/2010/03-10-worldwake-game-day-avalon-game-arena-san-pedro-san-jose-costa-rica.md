@@ -2,7 +2,6 @@
 id: 4nejjj8c
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/03-10-worldwake-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica
 title: 'Worldwake Game Day: Avalon Game Arena, San Pedro San Jose, Costa Rica'
 published: '2010-03-10'
 column_slug: event-coverage

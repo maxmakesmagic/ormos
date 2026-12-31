@@ -2,7 +2,6 @@
 id: 9kehac2w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-06-james-buckinghams-esper-control
 title: James Buckingham's Esper Control
 published: '2015-04-06'
 column_slug: daily-deck

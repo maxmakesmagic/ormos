@@ -2,7 +2,6 @@
 id: 0tnj3v7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-30-grand-prix-miami-round-10-pairings
 title: Grand Prix Miami Round 10 Pairings
 published: '2013-06-30'
 column_slug: event-coverage

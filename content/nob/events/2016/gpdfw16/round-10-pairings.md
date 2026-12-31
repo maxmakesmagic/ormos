@@ -2,7 +2,6 @@
 id: nkq7egyg
 kind: event
 lang: nob
-path: /nob/events/2016/gpdfw16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-11-06'
 column_slug: null

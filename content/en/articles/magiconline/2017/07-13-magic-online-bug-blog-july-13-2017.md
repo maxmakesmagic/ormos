@@ -2,7 +2,6 @@
 id: c0varxsn
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/07-13-magic-online-bug-blog-july-13-2017
 title: Magic Online Bug Blog July 13, 2017
 published: '2017-07-13'
 column_slug: magiconline

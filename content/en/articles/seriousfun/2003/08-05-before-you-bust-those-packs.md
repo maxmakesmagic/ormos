@@ -2,7 +2,6 @@
 id: pwh7ycby
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/08-05-before-you-bust-those-packs
 title: Before You Bust Those Packs...
 published: '2003-08-05'
 column_slug: seriousfun

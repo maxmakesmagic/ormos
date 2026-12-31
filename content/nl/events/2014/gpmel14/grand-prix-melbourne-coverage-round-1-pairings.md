@@ -2,7 +2,6 @@
 id: ph268b6e
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-1-pairings
 title: Grand Prix Melbourne Coverage Round 1 Pairings
 published: '2014-03-01'
 column_slug: null

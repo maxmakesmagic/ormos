@@ -2,7 +2,6 @@
 id: drbrwrzw
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/04-29-the-quickening
 title: The Quickening
 published: '2003-04-29'
 column_slug: seriousfun

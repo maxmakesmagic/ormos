@@ -2,7 +2,6 @@
 id: ntsec564
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-12-standings
 title: Grand Prix Kobe Round 12 Standings
 published: '2011-04-24'
 column_slug: null

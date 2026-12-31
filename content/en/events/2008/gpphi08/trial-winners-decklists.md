@@ -2,7 +2,6 @@
 id: 6hzj95eb
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/trial-winners-decklists
 title: Trial Winners Decklists
 published: null
 column_slug: null

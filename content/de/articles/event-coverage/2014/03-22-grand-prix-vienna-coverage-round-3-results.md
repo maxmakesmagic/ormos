@@ -2,7 +2,6 @@
 id: p5pkgmyn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-3-results
 title: Grand Prix Vienna Coverage Round 3 Results
 published: '2014-03-22'
 column_slug: event-coverage

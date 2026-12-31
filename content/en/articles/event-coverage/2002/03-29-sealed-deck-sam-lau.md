@@ -2,7 +2,6 @@
 id: q16gj8re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-29-sealed-deck-sam-lau
 title: 'Sealed Deck: Sam Lau'
 published: '2002-03-29'
 column_slug: event-coverage

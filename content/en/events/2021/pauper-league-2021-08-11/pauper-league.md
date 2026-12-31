@@ -2,7 +2,6 @@
 id: 8n6y618w
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-08-11/pauper-league
 title: Pauper League
 published: '2021-08-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cxtmcrqh
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

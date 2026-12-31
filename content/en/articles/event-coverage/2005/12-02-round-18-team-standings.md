@@ -2,7 +2,6 @@
 id: p9vzxtzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-team-standings
 title: Round 18 Team Standings
 published: '2005-12-02'
 column_slug: event-coverage

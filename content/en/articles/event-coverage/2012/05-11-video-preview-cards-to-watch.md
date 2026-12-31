@@ -2,7 +2,6 @@
 id: 9kqr5c3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-preview-cards-to-watch
 title: 'Video Preview: Cards to Watch'
 published: '2012-05-11'
 column_slug: event-coverage

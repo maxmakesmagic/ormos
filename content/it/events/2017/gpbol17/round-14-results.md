@@ -2,7 +2,6 @@
 id: c1ppzqkz
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-05-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w5qgftgr
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-05-06'
 column_slug: null

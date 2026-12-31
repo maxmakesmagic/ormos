@@ -2,7 +2,6 @@
 id: dnpw1v1m
 kind: article
 lang: en
-path: /en/articles/feature/2015/10-01-walking-the-planes-episode-35-the-takeover
 title: 'Walking the Planes, Episode 35: "The Takeover"'
 published: '2015-10-01'
 column_slug: feature

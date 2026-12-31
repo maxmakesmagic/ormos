@@ -2,7 +2,6 @@
 id: 9qc1garc
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/introduction
 title: Introduction
 published: null
 column_slug: event-coverage

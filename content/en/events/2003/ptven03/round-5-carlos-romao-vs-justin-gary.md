@@ -2,7 +2,6 @@
 id: jdw6fga9
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-5-carlos-romao-vs-justin-gary
 title: 'Round 5: Carlos Romao vs. Justin Gary'
 published: null
 column_slug: null

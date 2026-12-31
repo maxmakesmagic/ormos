@@ -2,7 +2,6 @@
 id: krbyz5s0
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-albuquerque-2016
 title: FACT SHEET GRAND PRIX ALBUQUERQUE 2016
 published: null
 column_slug: uncategorised

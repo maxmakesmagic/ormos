@@ -2,7 +2,6 @@
 id: 47crdxkr
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-01-whats-coming-up-on-magics-discord-server-december-2023
 title: What's Coming up on Magic's Discord Server – December 2023
 published: '2023-12-01'
 column_slug: announcements

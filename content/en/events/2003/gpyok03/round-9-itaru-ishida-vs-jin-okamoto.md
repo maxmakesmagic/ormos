@@ -2,7 +2,6 @@
 id: d1b071rc
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/round-9-itaru-ishida-vs-jin-okamoto
 title: 'Round 9: Itaru Ishida vs. Jin Okamoto'
 published: null
 column_slug: null

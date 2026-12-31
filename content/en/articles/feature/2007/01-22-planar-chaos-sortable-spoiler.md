@@ -2,7 +2,6 @@
 id: rdv6cp62
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-22-planar-chaos-sortable-spoiler
 title: Planar Chaos Sortable Spoiler
 published: '2007-01-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xcmt03jt
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-7
 title: Results Round 7
 published: '2013-11-03'
 column_slug: feature

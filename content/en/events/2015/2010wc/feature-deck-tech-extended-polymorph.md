@@ -2,7 +2,6 @@
 id: j89xax46
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-deck-tech-extended-polymorph
 title: 'Feature: Deck Tech – Extended Polymorph'
 published: '2010-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g09242m2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-macedonia-national-championship
 title: 2011 Macedonia National Championship
 published: null
 column_slug: event-coverage

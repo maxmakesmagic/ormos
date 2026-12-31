@@ -2,7 +2,6 @@
 id: nws4e732
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/09-28-re-yearning-for-ravnica
 title: Re-Yearning for Ravnica
 published: '2012-09-28'
 column_slug: theweekthatwas

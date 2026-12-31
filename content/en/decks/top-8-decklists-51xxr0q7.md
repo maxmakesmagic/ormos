@@ -2,7 +2,6 @@
 id: 51xxr0q7
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-51xxr0q7
 title: Top 8 Decklists
 published: 2017-02-26
 event_code: null

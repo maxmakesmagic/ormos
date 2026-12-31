@@ -2,7 +2,6 @@
 id: 9r13qdps
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

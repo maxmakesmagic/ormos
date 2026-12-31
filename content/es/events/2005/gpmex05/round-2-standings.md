@@ -2,7 +2,6 @@
 id: bvnetzxr
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

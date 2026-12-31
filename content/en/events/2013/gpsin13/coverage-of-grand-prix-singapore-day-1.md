@@ -2,7 +2,6 @@
 id: cyq3frx7
 kind: event
 lang: en
-path: /en/events/2013/gpsin13/coverage-of-grand-prix-singapore-day-1
 title: Coverage of Grand Prix Singapore Day 1
 published: '2013-01-12'
 column_slug: null

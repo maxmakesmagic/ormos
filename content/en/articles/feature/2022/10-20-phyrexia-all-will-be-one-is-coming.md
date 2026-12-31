@@ -2,7 +2,6 @@
 id: jt0483tm
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-20-phyrexia-all-will-be-one-is-coming
 title: 'Phyrexia: All Will Be One Is Coming'
 published: '2022-10-20'
 column_slug: feature

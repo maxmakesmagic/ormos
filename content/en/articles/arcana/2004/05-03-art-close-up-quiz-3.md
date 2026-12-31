@@ -2,7 +2,6 @@
 id: 1bwjpb71
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-03-art-close-up-quiz-3
 title: 'Art Close-Up Quiz #3'
 published: '2004-05-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bm0c7pyr
 kind: article
 lang: en
-path: /en/articles/feature/1999/09-22-handling-your-judge-staff
 title: Handling Your Judge Staff
 published: '1999-09-22'
 column_slug: feature

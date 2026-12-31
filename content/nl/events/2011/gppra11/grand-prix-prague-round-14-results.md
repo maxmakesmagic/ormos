@@ -2,7 +2,6 @@
 id: 8wn6f10d
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-14-results
 title: Grand Prix Prague Round 14 Results
 published: '2011-05-21'
 column_slug: null

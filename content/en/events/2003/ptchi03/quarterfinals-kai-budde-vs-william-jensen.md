@@ -2,7 +2,6 @@
 id: 3m6dk7ma
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/quarterfinals-kai-budde-vs-william-jensen
 title: 'Quarterfinals: Kai Budde vs. William Jensen'
 published: null
 column_slug: null

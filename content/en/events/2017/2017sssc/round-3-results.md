@@ -2,7 +2,6 @@
 id: gqed11k3
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-01-07'
 column_slug: null

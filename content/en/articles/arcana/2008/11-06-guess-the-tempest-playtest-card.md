@@ -2,7 +2,6 @@
 id: 11w73ptc
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-06-guess-the-tempest-playtest-card
 title: Guess the Tempest Playtest Card!
 published: '2008-11-06'
 column_slug: arcana

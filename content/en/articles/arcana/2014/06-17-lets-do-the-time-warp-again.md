@@ -2,7 +2,6 @@
 id: 0h9s8c62
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-17-lets-do-the-time-warp-again
 title: Let's do the Time Warp Again
 published: '2014-06-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: d2z07rb0
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-11-26'
 column_slug: null

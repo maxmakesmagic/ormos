@@ -2,7 +2,6 @@
 id: b2dwce1g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-mattias-kettil-vs-mattias-jorstedt
 title: 'Round 10: Mattias Kettil vs. Mattias Jorstedt'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1vzgf0kr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-finals-losers-bracket-feature-match-kyle-rose-vs-frank-hernandez
 title: Finals (Loser's Bracket) Feature Match - Kyle Rose vs. Frank Hernandez
 published: '2000-01-01'
 column_slug: feature

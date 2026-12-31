@@ -2,7 +2,6 @@
 id: 17byfsze
 kind: deck
 lang: en
-path: /en/decks/9-0-sealed-deck-lists-17byfsze
 title: 9-0 Sealed Deck Lists
 published: 2017-10-29
 event_code: null

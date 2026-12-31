@@ -2,7 +2,6 @@
 id: 8738zkya
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-26-aminatou-the-fateshifter
 title: Aminatou, the Fateshifter
 published: '2018-07-26'
 column_slug: card-preview

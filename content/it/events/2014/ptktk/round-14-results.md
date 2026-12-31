@@ -2,7 +2,6 @@
 id: a4nqfa8g
 kind: event
 lang: it
-path: /it/events/2014/ptktk/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-11'
 column_slug: null

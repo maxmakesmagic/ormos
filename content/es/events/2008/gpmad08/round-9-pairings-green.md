@@ -2,7 +2,6 @@
 id: xtbf97bj
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hgf6f475
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/03-20-five-dragonlords-five-decks
 title: Five Dragonlords, Five Decks
 published: '2015-03-20'
 column_slug: top-decks

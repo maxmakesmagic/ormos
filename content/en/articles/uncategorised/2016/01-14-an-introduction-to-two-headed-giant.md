@@ -2,7 +2,6 @@
 id: j5gpcfjt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-14-an-introduction-to-two-headed-giant
 title: An Introduction to Two-Headed Giant
 published: '2016-01-14'
 column_slug: uncategorised

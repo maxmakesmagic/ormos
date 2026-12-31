@@ -2,7 +2,6 @@
 id: b1wzwqz5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-b1wzwqz5
 title: Grand Prix Trial Winning Decklists
 published: 2016-06-25
 event_code: null

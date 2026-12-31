@@ -2,7 +2,6 @@
 id: dsy1c9dz
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-10-04'
 column_slug: null

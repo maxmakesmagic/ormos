@@ -2,7 +2,6 @@
 id: 4v9dh598
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-19-pro-tourkuala-lumpur-2008
 title: Pro Tour–Kuala Lumpur 2008
 published: '2007-12-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: eg4qjhdc
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-2009-great-britain-national-championship
 title: 2009 Great Britain National Championship
 published: '2009-06-22'
 column_slug: feature

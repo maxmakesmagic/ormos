@@ -2,7 +2,6 @@
 id: ebwpttrc
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-10-wallpaper-of-the-week-koth-of-the-hammer
 title: 'Wallpaper of the Week: Koth of the Hammer'
 published: '2010-12-10'
 column_slug: arcana

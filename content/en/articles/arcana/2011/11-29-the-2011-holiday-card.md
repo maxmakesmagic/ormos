@@ -2,7 +2,6 @@
 id: jcdn8qkp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-29-the-2011-holiday-card
 title: The 2011 Holiday Card
 published: '2011-11-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: bda9p68q
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-preview
 title: Pro Tour Theros Preview
 published: '2013-10-06'
 column_slug: null

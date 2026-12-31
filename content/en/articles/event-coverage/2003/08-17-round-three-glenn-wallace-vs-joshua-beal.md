@@ -2,7 +2,6 @@
 id: 6etypy1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-three-glenn-wallace-vs-joshua-beal
 title: 'Round Three: Glenn Wallace vs. Joshua Beal'
 published: '2003-08-17'
 column_slug: event-coverage

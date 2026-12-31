@@ -2,7 +2,6 @@
 id: wtsavn30
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-4-green-pairings
 title: Round 4 Green Pairings
 published: '2010-05-22'
 column_slug: null

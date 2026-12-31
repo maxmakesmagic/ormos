@@ -2,7 +2,6 @@
 id: hx21g9b6
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2012/03-05-draft-simulator-03-05-2012
 title: 'Draft Simulator: 03/05/2012'
 published: '2012-03-05'
 column_slug: draft-simulator

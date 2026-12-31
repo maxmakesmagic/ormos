@@ -2,7 +2,6 @@
 id: 63hwp24b
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-5-feature-match-olivier-ruel-vs-gabriel-nassif
 title: 'Round 5 Feature Match: Olivier Ruel vs. Gabriel Nassif'
 published: null
 column_slug: null

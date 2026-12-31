@@ -2,7 +2,6 @@
 id: 1d434efy
 kind: deck
 lang: en
-path: /en/decks/undefeated-decklists-1d434efy
 title: Undefeated Decklists
 published: 2015-05-03
 event_code: null

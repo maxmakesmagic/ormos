@@ -2,7 +2,6 @@
 id: 67trbrn1
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-06-03'
 column_slug: null

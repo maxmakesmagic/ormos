@@ -2,7 +2,6 @@
 id: znm0kmjc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-09-mono-red-cruise-at-gp-san-antonio
 title: Mono-Red Cruise at GP San Antonio
 published: '2015-01-09'
 column_slug: daily-deck

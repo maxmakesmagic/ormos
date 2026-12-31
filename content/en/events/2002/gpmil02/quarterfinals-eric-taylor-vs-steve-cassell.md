@@ -2,7 +2,6 @@
 id: yy92j9ds
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/quarterfinals-eric-taylor-vs-steve-cassell
 title: Quarterfinals - Eric Taylor vs. Steve Cassell
 published: null
 column_slug: null

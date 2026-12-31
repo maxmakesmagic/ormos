@@ -2,7 +2,6 @@
 id: 51rxr0pd
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-6-wilfried-ranque-vs-kevin-gameiro
 title: 'Round 6: Wilfried Ranque vs. Kevin Gameiro'
 published: null
 column_slug: null

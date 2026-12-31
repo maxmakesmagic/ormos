@@ -2,7 +2,6 @@
 id: 27f0vmhm
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-27-worldwake-a-video-tour
 title: 'Worldwake: A Video Tour'
 published: '2010-02-27'
 column_slug: feature

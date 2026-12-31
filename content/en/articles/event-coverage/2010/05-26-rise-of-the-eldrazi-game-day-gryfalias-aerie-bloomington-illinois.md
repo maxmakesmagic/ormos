@@ -2,7 +2,6 @@
 id: 8bprq0pr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-26-rise-of-the-eldrazi-game-day-gryfalias-aerie-bloomington-illinois
 title: 'Rise of the Eldrazi Game Day: Gryfalia''s Aerie, Bloomington, Illinois'
 published: '2010-05-26'
 column_slug: event-coverage

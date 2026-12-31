@@ -2,7 +2,6 @@
 id: txws1fay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-10-feature-match-rene-kraft-vs-bernardo-da-costa-cabral
 title: 'Round 10 Feature Match: Rene Kraft vs. Bernardo da Costa Cabral'
 published: '2004-05-30'
 column_slug: event-coverage

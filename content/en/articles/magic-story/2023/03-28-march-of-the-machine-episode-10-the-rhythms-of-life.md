@@ -2,7 +2,6 @@
 id: 5y62jjth
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-28-march-of-the-machine-episode-10-the-rhythms-of-life
 title: 'March of the Machine | Episode 10: The Rhythms of Life'
 published: '2023-03-28'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 6ment429
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/02-24-decks-of-the-week-2-24-2011
 title: 'Decks of the Week: 2/24/2011'
 published: '2011-02-24'
 column_slug: decks-of-the-week

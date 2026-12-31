@@ -2,7 +2,6 @@
 id: 3kgp2qj5
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/quarterfinals-masashiro-kuroda-vs-kazuyuki-momose
 title: 'Quarterfinals: Masashiro Kuroda vs. Kazuyuki Momose'
 published: null
 column_slug: null

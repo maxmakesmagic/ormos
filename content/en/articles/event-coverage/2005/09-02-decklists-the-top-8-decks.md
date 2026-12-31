@@ -2,7 +2,6 @@
 id: svv414xj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-02-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2005-09-02'
 column_slug: event-coverage

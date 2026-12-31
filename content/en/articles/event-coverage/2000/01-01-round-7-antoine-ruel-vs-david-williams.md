@@ -2,7 +2,6 @@
 id: b1fa465d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-antoine-ruel-vs-david-williams
 title: 'Round 7: Antoine Ruel vs. David Williams'
 published: '2000-01-01'
 column_slug: event-coverage

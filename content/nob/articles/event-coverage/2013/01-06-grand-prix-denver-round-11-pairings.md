@@ -2,7 +2,6 @@
 id: s80ppys6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-06-grand-prix-denver-round-11-pairings
 title: Grand Prix Denver Round 11 Pairings
 published: '2013-01-06'
 column_slug: event-coverage

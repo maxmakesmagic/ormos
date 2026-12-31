@@ -2,7 +2,6 @@
 id: etfttznz
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-16-pairings
 title: Grand Prix Pittsburgh Round 16 Pairings
 published: '2013-03-24'
 column_slug: null

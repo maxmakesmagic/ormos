@@ -2,7 +2,6 @@
 id: hkxnscye
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-7-pairings-blue-bracket
 title: 'Round 7: Pairings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

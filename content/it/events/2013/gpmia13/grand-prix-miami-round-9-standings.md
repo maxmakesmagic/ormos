@@ -2,7 +2,6 @@
 id: e107cqxb
 kind: event
 lang: it
-path: /it/events/2013/gpmia13/grand-prix-miami-round-9-standings
 title: Grand Prix Miami Round 9 Standings
 published: '2013-06-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mr4vswex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-finals-brian-hegstad-vs-yvind-degaard
 title: 'Team Finals: Brian Hegstad vs. Øyvind Ødegaard'
 published: '2000-01-01'
 column_slug: event-coverage

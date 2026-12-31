@@ -2,7 +2,6 @@
 id: 3esn1dwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-results-2
 title: Round 1 Results
 published: '2003-01-17'
 column_slug: event-coverage

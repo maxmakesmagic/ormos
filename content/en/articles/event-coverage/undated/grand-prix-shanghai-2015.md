@@ -2,7 +2,6 @@
 id: qw1yqjn8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shanghai-2015
 title: GRAND PRIX SHANGHAI 2015
 published: null
 column_slug: event-coverage

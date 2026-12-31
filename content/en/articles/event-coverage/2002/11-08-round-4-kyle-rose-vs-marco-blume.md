@@ -2,7 +2,6 @@
 id: yszx9xjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-4-kyle-rose-vs-marco-blume
 title: 'Round 4: Kyle Rose vs. Marco Blume'
 published: '2002-11-08'
 column_slug: event-coverage

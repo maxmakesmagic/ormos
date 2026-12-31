@@ -2,7 +2,6 @@
 id: ftyjt11q
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/09-09-what-a-week-it-was
 title: What a Week it Was!!
 published: '2004-09-09'
 column_slug: theweekthatwas

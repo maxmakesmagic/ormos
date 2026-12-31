@@ -2,7 +2,6 @@
 id: 33yjw19n
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-3-team-standings
 title: Round 3 Team Standings
 published: null
 column_slug: null

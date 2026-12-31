@@ -2,7 +2,6 @@
 id: hyg89qgf
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-26-battle-for-zendikar-championship-events
 title: Battle for Zendikar Championship Events
 published: '2015-10-26'
 column_slug: magiconline

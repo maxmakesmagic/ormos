@@ -2,7 +2,6 @@
 id: dhep7p6k
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-20-throne-of-eldraine-promos
 title: Throne of Eldraine Promos
 published: '2019-09-20'
 column_slug: card-preview

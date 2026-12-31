@@ -2,7 +2,6 @@
 id: thjs08xs
 kind: event
 lang: en
-path: /en/events/2022/pioneer-super-qualifier-2022-01-15/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2022-01-15'
 column_slug: null

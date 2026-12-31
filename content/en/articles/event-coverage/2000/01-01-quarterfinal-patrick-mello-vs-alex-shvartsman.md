@@ -2,7 +2,6 @@
 id: 7p3b2hez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-patrick-mello-vs-alex-shvartsman
 title: 'Quarterfinal: Patrick Mello vs. Alex Shvartsman'
 published: '2000-01-01'
 column_slug: event-coverage

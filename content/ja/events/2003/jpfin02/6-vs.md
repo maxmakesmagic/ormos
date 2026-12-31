@@ -2,7 +2,6 @@
 id: 42n5w2d0
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/6-vs
 title: 'ラウンド 6: 鹿田暢亮 vs. 荒堀和明'
 published: null
 column_slug: null

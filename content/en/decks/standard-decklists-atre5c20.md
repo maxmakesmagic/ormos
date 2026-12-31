@@ -2,7 +2,6 @@
 id: atre5c20
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-atre5c20
 title: Standard Decklists
 published: 2016-09-01
 event_code: null

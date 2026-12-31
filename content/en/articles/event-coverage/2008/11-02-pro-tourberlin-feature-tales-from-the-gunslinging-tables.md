@@ -2,7 +2,6 @@
 id: ymr7kpm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-feature-tales-from-the-gunslinging-tables
 title: 'Pro Tour–Berlin Feature: Tales from the Gunslinging Tables'
 published: '2008-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 61pd6jbw
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/01-14-musings-of-a-mathemagician
 title: Musings of a Mathemagician
 published: '2009-01-14'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: kx46gnr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-alan-comer
 title: 'Interview: Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hk5q8f63
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-19-choose-your-own-ravnica-adventure
 title: Choose Your Own Ravnica Adventure
 published: '2005-09-19'
 column_slug: feature

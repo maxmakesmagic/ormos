@@ -2,7 +2,6 @@
 id: 7qc4j7f7
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-22-mirrodin-prerelease-card
 title: Mirrodin Prerelease card
 published: '2003-09-22'
 column_slug: arcana

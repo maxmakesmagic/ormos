@@ -2,7 +2,6 @@
 id: d23ndqp1
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-09-03'
 column_slug: null

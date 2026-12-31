@@ -2,7 +2,6 @@
 id: 78fbz1dn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: event-coverage

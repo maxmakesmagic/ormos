@@ -2,7 +2,6 @@
 id: 44aea0gc
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-15'
 column_slug: null

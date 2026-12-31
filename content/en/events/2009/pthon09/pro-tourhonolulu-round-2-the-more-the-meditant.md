@@ -2,7 +2,6 @@
 id: jxgvrb6t
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-2-the-more-the-meditant
 title: 'Pro Tour–Honolulu Round 2: The More the Meditant'
 published: '2009-06-05'
 column_slug: null

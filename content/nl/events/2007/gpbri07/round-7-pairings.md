@@ -2,7 +2,6 @@
 id: sa9p76b2
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

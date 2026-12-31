@@ -2,7 +2,6 @@
 id: 2jvvb8bs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-9-results
 title: Round 9 Results
 published: '2002-06-29'
 column_slug: event-coverage

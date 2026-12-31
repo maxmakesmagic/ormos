@@ -2,7 +2,6 @@
 id: vc3448gb
 kind: article
 lang: en
-path: /en/articles/feature/2002/05-24-nationals-event-update
 title: Nationals Event Update
 published: '2002-05-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qd0e9n4w
 kind: event
 lang: en
-path: /en/events/2015/gppro15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-06-22'
 column_slug: null

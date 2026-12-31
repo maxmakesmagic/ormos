@@ -2,7 +2,6 @@
 id: 2v2kjk8j
 kind: event
 lang: de
-path: /de/events/2003/gppra03/2003-grand-prix-prague-final-standings
 title: 2003 Grand Prix Prague Final Standings
 published: null
 column_slug: null

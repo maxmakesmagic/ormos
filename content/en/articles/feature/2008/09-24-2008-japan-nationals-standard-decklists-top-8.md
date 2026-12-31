@@ -2,7 +2,6 @@
 id: 6cg599gw
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-24-2008-japan-nationals-standard-decklists-top-8
 title: 2008 Japan Nationals Standard Decklists Top 8
 published: '2008-09-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3dfxct3d
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-02-01/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-02-01'
 column_slug: null

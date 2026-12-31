@@ -2,7 +2,6 @@
 id: 6nwba656
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/03-10-touring-the-globe
 title: Touring the Globe
 published: '2005-03-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: th8ht69k
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-21-xwalk
 title: Xwalk
 published: '2009-08-21'
 column_slug: feature

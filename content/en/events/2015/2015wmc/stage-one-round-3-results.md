@@ -2,7 +2,6 @@
 id: zpbnkj08
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-3-results
 title: STAGE ONE ROUND 3 RESULTS
 published: '2015-12-13'
 column_slug: null

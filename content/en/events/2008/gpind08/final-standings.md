@@ -2,7 +2,6 @@
 id: eyv7r8wg
 kind: event
 lang: en
-path: /en/events/2008/gpind08/final-standings
 title: Final Standings
 published: null
 column_slug: null

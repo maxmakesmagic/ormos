@@ -2,7 +2,6 @@
 id: bjq894s7
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/11-29-the-tokens-of-ultimate-masters
 title: The Tokens of Ultimate Masters
 published: '2018-11-29'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: zqgsp8sv
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-09-09/standard-league
 title: Standard League
 published: '2021-09-09'
 column_slug: null

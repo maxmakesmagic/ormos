@@ -2,7 +2,6 @@
 id: r52v3n9x
 kind: event
 lang: nob
-path: /nob/events/2013/wc13/magic-world-championship-round-12-results
 title: Magic World Championship Round 12 Results
 published: '2013-08-01'
 column_slug: null

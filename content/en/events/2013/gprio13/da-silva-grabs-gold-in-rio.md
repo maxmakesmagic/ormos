@@ -2,7 +2,6 @@
 id: fr28wc1c
 kind: event
 lang: en
-path: /en/events/2013/gprio13/da-silva-grabs-gold-in-rio
 title: Da Silva Grabs Gold in Rio
 published: '2013-03-09'
 column_slug: null

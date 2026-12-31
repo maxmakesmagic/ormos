@@ -2,7 +2,6 @@
 id: zk2f9cww
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-10-pairings-2
 title: Round 10 Pairings
 published: null
 column_slug: null

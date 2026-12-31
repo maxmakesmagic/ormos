@@ -2,7 +2,6 @@
 id: 98yez8z6
 kind: event
 lang: en
-path: /en/events/2007/tribalwars07/tribal-wars-3
 title: Tribal Wars
 published: null
 column_slug: null

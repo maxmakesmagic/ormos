@@ -2,7 +2,6 @@
 id: h14hm1sk
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-24-pro-tour-venice
 title: Pro Tour - Venice
 published: '2003-03-24'
 column_slug: arcana

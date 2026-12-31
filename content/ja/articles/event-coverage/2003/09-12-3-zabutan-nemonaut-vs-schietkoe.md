@@ -2,7 +2,6 @@
 id: 6vgn11qe
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-12-3-zabutan-nemonaut-vs-schietkoe
 title: 'ラウンド 3: Zabutan Nemonaut vs. Schietkoe'
 published: '2003-09-12'
 column_slug: event-coverage

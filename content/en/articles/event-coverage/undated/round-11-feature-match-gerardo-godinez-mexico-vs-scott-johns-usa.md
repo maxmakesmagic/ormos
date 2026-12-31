@@ -2,7 +2,6 @@
 id: tqptr72q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-gerardo-godinez-mexico-vs-scott-johns-usa
 title: 'Round 11 Feature Match: Gerardo Godinez (Mexico) vs. Scott Johns (USA)'
 published: null
 column_slug: event-coverage

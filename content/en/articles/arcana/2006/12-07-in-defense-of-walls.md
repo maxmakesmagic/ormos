@@ -2,7 +2,6 @@
 id: 5kyj3zsz
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-07-in-defense-of-walls
 title: In Defense of Walls
 published: '2006-12-07'
 column_slug: arcana

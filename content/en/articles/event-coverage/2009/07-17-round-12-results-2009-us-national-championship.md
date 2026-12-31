@@ -2,7 +2,6 @@
 id: 223n10dx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-12-results-2009-us-national-championship
 title: 'Round 12 Results: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: event-coverage

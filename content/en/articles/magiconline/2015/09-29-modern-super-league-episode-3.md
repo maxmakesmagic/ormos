@@ -2,7 +2,6 @@
 id: 7vjkm54k
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-29-modern-super-league-episode-3
 title: Modern Super League Episode 3
 published: '2015-09-29'
 column_slug: magiconline

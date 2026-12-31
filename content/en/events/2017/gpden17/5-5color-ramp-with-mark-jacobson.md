@@ -2,7 +2,6 @@
 id: pdd88ga7
 kind: event
 lang: en
-path: /en/events/2017/gpden17/5-5color-ramp-with-mark-jacobson
 title: 5.5–Color Ramp with Mark Jacobson
 published: '2017-08-19'
 column_slug: null

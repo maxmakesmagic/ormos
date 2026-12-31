@@ -2,7 +2,6 @@
 id: evepj89s
 kind: event
 lang: dan
-path: /dan/events/2014/gpsac14/grand-prix-sacramento-2014-round-5-standings
 title: Grand Prix Sacramento 2014 Round 5 Standings
 published: '2014-01-18'
 column_slug: null

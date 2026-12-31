@@ -2,7 +2,6 @@
 id: pg4bs02g
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-5-pairings
 title: Grand Prix Sacramento 2014 Round 5 Pairings
 published: '2014-01-18'
 column_slug: null

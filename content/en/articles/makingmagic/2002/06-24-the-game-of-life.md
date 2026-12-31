@@ -2,7 +2,6 @@
 id: s0j5sbjf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/06-24-the-game-of-life
 title: The Game of Life
 published: '2002-06-24'
 column_slug: makingmagic

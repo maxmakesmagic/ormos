@@ -2,7 +2,6 @@
 id: x8pznk7t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/01-30-timeshifted-cards
 title: Timeshifted Cards!
 published: '2007-01-30'
 column_slug: seriousfun

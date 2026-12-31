@@ -2,7 +2,6 @@
 id: sd9b33q2
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-25-fblthp
 title: Fblthp
 published: '2013-12-25'
 column_slug: feature

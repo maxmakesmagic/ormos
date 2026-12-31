@@ -2,7 +2,6 @@
 id: ztcq813v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-franck-canu-vs-yuri-kolomeyko
 title: 'Round 14 Feature Match: Franck Canu vs. Yuri Kolomeyko'
 published: '2000-01-01'
 column_slug: event-coverage

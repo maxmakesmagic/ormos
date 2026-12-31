@@ -2,7 +2,6 @@
 id: j94saec1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-01-banner-ad
 title: Banner Ad
 published: '2008-10-01'
 column_slug: daily-deck

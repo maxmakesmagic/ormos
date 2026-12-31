@@ -2,7 +2,6 @@
 id: 9f40e9fr
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/1-vs
 title: 'ラウンド 1: 八朔人平 vs. 森田雅彦'
 published: null
 column_slug: null

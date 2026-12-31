@@ -2,7 +2,6 @@
 id: 5wzh1j7s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/04-29-a-mushroom-man-a-menace-and-a-lich-walk-into-a-deck
 title: A Mushroom Man, a Menace, and a Lich Walk into a Deck
 published: '2013-04-29'
 column_slug: seriousfun

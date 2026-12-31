@@ -2,7 +2,6 @@
 id: h7njwvca
 kind: event
 lang: en
-path: /en/events/2015/ptbng/quarterfinals
 title: Quarterfinals
 published: '2014-02-22'
 column_slug: null

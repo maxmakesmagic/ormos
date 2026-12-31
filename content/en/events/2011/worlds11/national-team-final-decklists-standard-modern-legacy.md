@@ -2,7 +2,6 @@
 id: q56qwpm8
 kind: event
 lang: en
-path: /en/events/2011/worlds11/national-team-final-decklists-standard-modern-legacy
 title: 'National Team Final Decklists: Standard, Modern, Legacy'
 published: '2011-11-19'
 column_slug: null

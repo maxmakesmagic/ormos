@@ -2,7 +2,6 @@
 id: qexjbgba
 kind: event
 lang: es
-path: /es/events/2013/wmc13/world-magic-cup-2013-final-standings
 title: World Magic Cup 2013 Final Standings
 published: '2013-08-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qvzv3xsk
 kind: event
 lang: en
-path: /en/events/2014/gpsna14/finals-orry-swift-vs-ryan-scullin
 title: 'FINALS: ORRY SWIFT VS. RYAN SCULLIN'
 published: '2014-11-30'
 column_slug: null

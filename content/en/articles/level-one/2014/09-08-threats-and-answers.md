@@ -2,7 +2,6 @@
 id: 2et2p08s
 kind: article
 lang: en
-path: /en/articles/level-one/2014/09-08-threats-and-answers
 title: Threats and Answers
 published: '2014-09-08'
 column_slug: level-one

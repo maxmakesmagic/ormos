@@ -2,7 +2,6 @@
 id: hvdnjc0e
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-12-standings-by-player
 title: Round 12 Standings (by Player)
 published: null
 column_slug: event-coverage

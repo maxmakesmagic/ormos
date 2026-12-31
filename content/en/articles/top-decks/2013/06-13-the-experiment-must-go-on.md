@@ -2,7 +2,6 @@
 id: 6p2aqzp6
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-13-the-experiment-must-go-on
 title: The Experiment Must Go On
 published: '2013-06-13'
 column_slug: top-decks

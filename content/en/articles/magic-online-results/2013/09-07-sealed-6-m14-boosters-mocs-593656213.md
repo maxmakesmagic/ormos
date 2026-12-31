@@ -2,7 +2,6 @@
 id: q4crxnnp
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/09-07-sealed-6-m14-boosters-mocs-593656213
 title: 'Sealed 6 M14 boosters MOCS #593656213'
 published: '2013-09-07'
 column_slug: magic-online-results

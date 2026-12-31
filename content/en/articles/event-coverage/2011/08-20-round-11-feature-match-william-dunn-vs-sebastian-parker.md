@@ -2,7 +2,6 @@
 id: xw6q0ab2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-11-feature-match-william-dunn-vs-sebastian-parker
 title: 'Round 11: Feature Match - William Dunn vs. Sebastian Parker'
 published: '2011-08-20'
 column_slug: event-coverage

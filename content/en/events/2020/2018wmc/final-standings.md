@@ -2,7 +2,6 @@
 id: qss0ab90
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/final-standings
 title: Final Standings
 published: '2018-12-18'
 column_slug: null

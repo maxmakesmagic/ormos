@@ -2,7 +2,6 @@
 id: ec12w5h3
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-03'
 column_slug: null

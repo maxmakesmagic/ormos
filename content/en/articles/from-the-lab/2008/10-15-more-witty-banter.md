@@ -2,7 +2,6 @@
 id: ceewad8s
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/10-15-more-witty-banter
 title: More Witty Banter
 published: '2008-10-15'
 column_slug: from-the-lab

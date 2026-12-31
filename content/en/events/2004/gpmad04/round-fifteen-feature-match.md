@@ -2,7 +2,6 @@
 id: dn7d94dq
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-fifteen-feature-match
 title: 'Round Fifteen Feature Match:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s8gx23bm
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-12-astral-slide
 title: Astral Slide
 published: '2009-02-12'
 column_slug: feature

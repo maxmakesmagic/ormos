@@ -2,7 +2,6 @@
 id: 7qcxxbwh
 kind: event
 lang: en
-path: /en/events/2020/legacy-champs-2020-09-21/legacy-champs
 title: Legacy Champs
 published: '2020-09-21'
 column_slug: null

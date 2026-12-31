@@ -2,7 +2,6 @@
 id: 6pm4gzmd
 kind: event
 lang: en
-path: /en/events/2018/ptrix/semifinals-luis-salvatto-vs-ken-yukuhiro
 title: 'Semifinals: Luis Salvatto vs. Ken Yukuhiro'
 published: '2018-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4d7dncv2
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/02-18-arms-race
 title: Arms Race
 published: '2010-02-18'
 column_slug: top-decks

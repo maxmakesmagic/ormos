@@ -2,7 +2,6 @@
 id: t0ebdh1d
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-24-infect
 title: Infect
 published: '2010-11-24'
 column_slug: feature

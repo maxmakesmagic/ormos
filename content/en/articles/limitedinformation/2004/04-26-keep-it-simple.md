@@ -2,7 +2,6 @@
 id: xckwhd80
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/04-26-keep-it-simple
 title: Keep It Simple
 published: '2004-04-26'
 column_slug: limitedinformation

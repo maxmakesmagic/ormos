@@ -2,7 +2,6 @@
 id: dgs51ea8
 kind: deck
 lang: en
-path: /en/decks/the-9-0-players-decklists-dgs51ea8
 title: The 9-0 Players' Decklists
 published: 2016-10-30
 event_code: null

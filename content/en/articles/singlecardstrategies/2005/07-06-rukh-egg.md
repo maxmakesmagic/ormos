@@ -2,7 +2,6 @@
 id: qft5f4pc
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/07-06-rukh-egg
 title: Rukh Egg
 published: '2005-07-06'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: xsmk58j0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/07-21-snow-big-deal
 title: Snow Big Deal
 published: '2006-07-21'
 column_slug: latestdevelopments

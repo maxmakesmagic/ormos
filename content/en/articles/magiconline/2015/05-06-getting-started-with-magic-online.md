@@ -2,7 +2,6 @@
 id: xce5tz5c
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-06-getting-started-with-magic-online
 title: Getting Started With Magic Online
 published: '2015-05-06'
 column_slug: magiconline

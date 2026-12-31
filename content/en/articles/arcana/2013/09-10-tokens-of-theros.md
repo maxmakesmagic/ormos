@@ -2,7 +2,6 @@
 id: 6tzr91ve
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-10-tokens-of-theros
 title: Tokens of Theros
 published: '2013-09-10'
 column_slug: arcana

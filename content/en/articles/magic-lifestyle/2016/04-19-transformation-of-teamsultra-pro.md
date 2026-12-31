@@ -2,7 +2,6 @@
 id: fcpvftsb
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/04-19-transformation-of-teamsultra-pro
 title: Transformation of Teams—Ultra PRO
 published: '2016-04-19'
 column_slug: magic-lifestyle

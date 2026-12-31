@@ -2,7 +2,6 @@
 id: q5fp6fxd
 kind: event
 lang: en
-path: /en/events/2017/competitive-standard-constructed-league-2017-05-18/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-05-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s7dpb2qy
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-17-march-of-the-machine-episode-4-beneath-eyes-unblinking
 title: 'March of the Machine | Episode 4: Beneath Eyes Unblinking'
 published: '2023-03-17'
 column_slug: magic-story

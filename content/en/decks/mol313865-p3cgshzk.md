@@ -2,7 +2,6 @@
 id: p3cgshzk
 kind: deck
 lang: en
-path: /en/decks/mol313865-p3cgshzk
 title: Magic Online Premier Event Top 8 Decklists (mol313865)
 published: null
 event_code: null

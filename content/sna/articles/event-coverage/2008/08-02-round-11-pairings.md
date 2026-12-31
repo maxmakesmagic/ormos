@@ -2,7 +2,6 @@
 id: 4mm1w1yy
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-11-pairings
 title: Round 11 Pairings
 published: '2008-08-02'
 column_slug: event-coverage

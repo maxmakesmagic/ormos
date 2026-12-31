@@ -2,7 +2,6 @@
 id: 88ee3xmq
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-10-results
 title: Grand Prix Atlantic City Round 10 Results
 published: '2013-01-12'
 column_slug: null

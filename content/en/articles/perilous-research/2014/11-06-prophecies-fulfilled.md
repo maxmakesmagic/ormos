@@ -2,7 +2,6 @@
 id: 8kesjxvz
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/11-06-prophecies-fulfilled
 title: Prophecies Fulfilled
 published: '2014-11-06'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: s5ez4k8p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/12-14-the-revenge-of-mons-2
 title: The Revenge of Mons
 published: '2009-12-14'
 column_slug: makingmagic

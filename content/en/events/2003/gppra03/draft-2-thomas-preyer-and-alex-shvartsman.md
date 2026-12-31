@@ -2,7 +2,6 @@
 id: sbd290g6
 kind: event
 lang: en
-path: /en/events/2003/gppra03/draft-2-thomas-preyer-and-alex-shvartsman
 title: 'Draft 2: Thomas Preyer and Alex Shvartsman'
 published: null
 column_slug: null

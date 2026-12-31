@@ -2,7 +2,6 @@
 id: c188js3s
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-09-13/vintage-daily
 title: Vintage Daily
 published: '2015-09-13'
 column_slug: null

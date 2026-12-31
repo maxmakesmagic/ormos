@@ -2,7 +2,6 @@
 id: 9py09c3r
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-5-feature-match-vs-sam-lau
 title: 'Round 5 Feature Match: 小野田倫久 vs. Sam Lau'
 published: '2000-01-01'
 column_slug: event-coverage

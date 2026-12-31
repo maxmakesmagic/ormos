@@ -2,7 +2,6 @@
 id: k6gtbpkz
 kind: deck
 lang: en
-path: /en/decks/mol86121-k6gtbpkz
 title: Magic Online Premiere Event Top 8 Decklists (mol86121)
 published: null
 event_code: null

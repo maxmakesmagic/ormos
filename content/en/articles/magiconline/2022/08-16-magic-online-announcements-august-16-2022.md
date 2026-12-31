@@ -2,7 +2,6 @@
 id: 4ms36c8m
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/08-16-magic-online-announcements-august-16-2022
 title: Magic Online Announcements, August 16, 2022
 published: '2022-08-16'
 column_slug: magiconline

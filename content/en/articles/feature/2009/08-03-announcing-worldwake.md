@@ -2,7 +2,6 @@
 id: 4xkcr3ja
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-03-announcing-worldwake
 title: Announcing Worldwake
 published: '2009-08-03'
 column_slug: feature

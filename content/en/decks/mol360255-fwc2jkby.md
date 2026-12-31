@@ -2,7 +2,6 @@
 id: fwc2jkby
 kind: deck
 lang: en
-path: /en/decks/mol360255-fwc2jkby
 title: Magic Online Premier Event Top 8 Decklists (mol360255)
 published: null
 event_code: null

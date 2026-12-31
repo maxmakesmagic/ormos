@@ -2,7 +2,6 @@
 id: evp7xdbx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/12-12-eggs-that-go-over-easy
 title: Eggs That Go Over Easy
 published: '2006-12-12'
 column_slug: seriousfun

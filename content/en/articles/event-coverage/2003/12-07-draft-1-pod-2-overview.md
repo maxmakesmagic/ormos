@@ -2,7 +2,6 @@
 id: k6kng8v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-draft-1-pod-2-overview
 title: Draft 1 Pod 2 Overview
 published: '2003-12-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 48xncnqa
 kind: event
 lang: nob
-path: /nob/events/2015/gpveg15-2/chandra-round-7-results
 title: CHANDRA ROUND 7 RESULTS
 published: '2015-05-30'
 column_slug: null

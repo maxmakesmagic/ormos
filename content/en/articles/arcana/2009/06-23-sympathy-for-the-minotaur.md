@@ -2,7 +2,6 @@
 id: kwyv9t0m
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-23-sympathy-for-the-minotaur
 title: Sympathy for the Minotaur
 published: '2009-06-23'
 column_slug: arcana

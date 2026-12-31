@@ -2,7 +2,6 @@
 id: jqkfhq1r
 kind: event
 lang: en
-path: /en/events/2002/jpinfo/faq
 title: 世界選手権予選 FAQ
 published: '2003-04-24'
 column_slug: null

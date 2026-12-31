@@ -2,7 +2,6 @@
 id: 37fs5kn2
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/04-20-the-april-20-2017-update
 title: The April 20, 2017 Update
 published: '2017-04-20'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: xxspeyw2
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-06-03/pauper-challenge
 title: Pauper Challenge
 published: '2019-06-03'
 column_slug: null

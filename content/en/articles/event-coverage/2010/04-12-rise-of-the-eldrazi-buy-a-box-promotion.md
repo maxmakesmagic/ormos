@@ -2,7 +2,6 @@
 id: g5832cv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/04-12-rise-of-the-eldrazi-buy-a-box-promotion
 title: Rise of the Eldrazi Buy a Box Promotion
 published: '2010-04-12'
 column_slug: event-coverage

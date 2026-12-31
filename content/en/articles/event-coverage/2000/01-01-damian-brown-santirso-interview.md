@@ -2,7 +2,6 @@
 id: efr6js5m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-damian-brown-santirso-interview
 title: Damian Brown-Santirso Interview
 published: '2000-01-01'
 column_slug: event-coverage

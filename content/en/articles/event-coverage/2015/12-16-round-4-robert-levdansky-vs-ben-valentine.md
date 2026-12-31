@@ -2,7 +2,6 @@
 id: 5cr118xy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-robert-levdansky-vs-ben-valentine
 title: 'Round 4: Robert Levdansky vs. Ben Valentine'
 published: '2015-12-16'
 column_slug: event-coverage

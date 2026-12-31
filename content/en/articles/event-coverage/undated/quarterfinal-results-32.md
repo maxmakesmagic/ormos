@@ -2,7 +2,6 @@
 id: wt9nq3sk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-results-32
 title: Quarterfinal Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6t34b295
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-01'
 column_slug: null

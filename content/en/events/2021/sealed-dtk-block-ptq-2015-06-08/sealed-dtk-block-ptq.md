@@ -2,7 +2,6 @@
 id: k5354xsb
 kind: event
 lang: en
-path: /en/events/2021/sealed-dtk-block-ptq-2015-06-08/sealed-dtk-block-ptq
 title: Sealed DTK Block PTQ
 published: '2015-06-08'
 column_slug: null

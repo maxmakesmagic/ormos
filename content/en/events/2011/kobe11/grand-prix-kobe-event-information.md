@@ -2,7 +2,6 @@
 id: 7azk80s7
 kind: event
 lang: en
-path: /en/events/2011/kobe11/grand-prix-kobe-event-information
 title: Grand Prix Kobe Event Information
 published: '2011-02-02'
 column_slug: null

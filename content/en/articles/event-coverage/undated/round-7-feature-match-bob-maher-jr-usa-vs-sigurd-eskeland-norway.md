@@ -2,7 +2,6 @@
 id: afwt4d81
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-bob-maher-jr-usa-vs-sigurd-eskeland-norway
 title: 'Round 7 Feature Match: Bob Maher Jr. (USA) vs. Sigurd Eskeland (Norway)'
 published: null
 column_slug: event-coverage

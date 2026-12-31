@@ -2,7 +2,6 @@
 id: bk3zc65p
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

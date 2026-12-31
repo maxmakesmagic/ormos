@@ -2,7 +2,6 @@
 id: ysmp9bvd
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-9-draft-and-deck-building-2017-vs-bergerons
 title: 'Round 9 Draft and Deck Building: 2017 vs. Bergerons'
 published: null
 column_slug: null

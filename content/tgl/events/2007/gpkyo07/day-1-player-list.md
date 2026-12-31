@@ -2,7 +2,6 @@
 id: yacfhgq9
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

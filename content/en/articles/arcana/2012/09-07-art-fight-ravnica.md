@@ -2,7 +2,6 @@
 id: k7gmh04g
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-07-art-fight-ravnica
 title: 'Art Fight: Ravnica'
 published: '2012-09-07'
 column_slug: arcana

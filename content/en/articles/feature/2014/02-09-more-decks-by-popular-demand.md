@@ -2,7 +2,6 @@
 id: 9ba0x00p
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-more-decks-by-popular-demand
 title: More Decks By Popular Demand
 published: '2014-02-09'
 column_slug: feature

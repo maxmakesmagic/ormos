@@ -2,7 +2,6 @@
 id: e1a68s77
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/02-01-guildpact-release-events
 title: Guildpact Release Events
 published: '2006-02-01'
 column_slug: magiconline

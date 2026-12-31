@@ -2,7 +2,6 @@
 id: bce7x6gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-australia-national-championship
 title: 2011 Australia National Championship
 published: null
 column_slug: event-coverage

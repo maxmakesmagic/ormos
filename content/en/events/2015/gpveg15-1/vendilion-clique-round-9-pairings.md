@@ -2,7 +2,6 @@
 id: w0tg16wa
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-9-pairings
 title: VENDILION CLIQUE ROUND 9 PAIRINGS
 published: '2015-05-31'
 column_slug: null

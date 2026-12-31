@@ -2,7 +2,6 @@
 id: cfr0hdhq
 kind: event
 lang: en
-path: /en/events/2018/gppor17/top-8-profiles
 title: Top 8 Profiles
 published: '2017-11-20'
 column_slug: null

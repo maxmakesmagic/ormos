@@ -2,7 +2,6 @@
 id: cfsebfy9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/06-28-limited-power-levels
 title: Limited Power Levels
 published: '2013-06-28'
 column_slug: latestdevelopments

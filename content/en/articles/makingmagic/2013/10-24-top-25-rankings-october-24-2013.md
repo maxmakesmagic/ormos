@@ -2,7 +2,6 @@
 id: wywkjhzg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-24-top-25-rankings-october-24-2013
 title: 'Top 25 Rankings: October 24, 2013'
 published: '2013-10-24'
 column_slug: makingmagic

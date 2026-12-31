@@ -2,7 +2,6 @@
 id: 6xx20d7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-cards
 title: Duplicate Limited Cards
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cnerst8g
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

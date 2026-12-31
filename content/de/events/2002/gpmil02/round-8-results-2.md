@@ -2,7 +2,6 @@
 id: 8zt43k1s
 kind: event
 lang: de
-path: /de/events/2002/gpmil02/round-8-results-2
 title: Round 8 Results
 published: null
 column_slug: null

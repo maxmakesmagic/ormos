@@ -2,7 +2,6 @@
 id: bacrbtk0
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

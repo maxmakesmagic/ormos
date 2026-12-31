@@ -2,7 +2,6 @@
 id: 5j2xsaqp
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/gideon-round-6-standings
 title: GIDEON ROUND 6 STANDINGS
 published: '2015-05-30'
 column_slug: null

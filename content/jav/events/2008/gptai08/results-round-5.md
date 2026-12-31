@@ -2,7 +2,6 @@
 id: dq72eecs
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/results-round-5
 title: Results Round 5
 published: '2008-11-27'
 column_slug: null

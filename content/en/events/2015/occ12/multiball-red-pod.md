@@ -2,7 +2,6 @@
 id: 2r29ykmd
 kind: event
 lang: en
-path: /en/events/2015/occ12/multiball-red-pod
 title: Multiball Red Pod
 published: '2012-10-25'
 column_slug: null

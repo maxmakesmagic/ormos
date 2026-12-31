@@ -2,7 +2,6 @@
 id: z24q4htw
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

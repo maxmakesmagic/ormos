@@ -2,7 +2,6 @@
 id: rb4rxxqn
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

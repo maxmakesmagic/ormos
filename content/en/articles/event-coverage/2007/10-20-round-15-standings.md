@@ -2,7 +2,6 @@
 id: eyzzvtcj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-round-15-standings
 title: Round 15 Standings
 published: '2007-10-20'
 column_slug: event-coverage

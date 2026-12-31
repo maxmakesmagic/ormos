@@ -2,7 +2,6 @@
 id: 6aesx3yr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-11-dan-clegg-vs-eugene-harvey
 title: 'Round 11: Dan Clegg vs. Eugene Harvey'
 published: '2002-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gj5wcncd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-2-results
 title: Round 2 Results
 published: '2007-10-19'
 column_slug: event-coverage

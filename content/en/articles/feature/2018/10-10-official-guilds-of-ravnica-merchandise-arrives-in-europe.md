@@ -2,7 +2,6 @@
 id: y214xn15
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-10-official-guilds-of-ravnica-merchandise-arrives-in-europe
 title: Official Guilds of Ravnica Merchandise Arrives in Europe
 published: '2018-10-10'
 column_slug: feature

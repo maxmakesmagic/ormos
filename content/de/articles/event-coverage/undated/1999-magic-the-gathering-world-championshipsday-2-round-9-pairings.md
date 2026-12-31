@@ -2,7 +2,6 @@
 id: 964bw7yc
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-2-round-9-pairings
 title: '1999 Magic: The Gathering World ChampionshipsDay 2 Round 9 Pairings'
 published: null
 column_slug: event-coverage

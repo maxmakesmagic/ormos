@@ -2,7 +2,6 @@
 id: rczb8kxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourprague-qualifying-season-sealed-deck-top-8-decklists
 title: 'Pro Tour–Prague Qualifying Season: Sealed Deck Top 8 Decklists'
 published: null
 column_slug: event-coverage

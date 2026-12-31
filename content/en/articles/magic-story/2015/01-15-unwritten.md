@@ -2,7 +2,6 @@
 id: vs5cd5sd
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/01-15-unwritten
 title: Unwritten
 published: '2015-01-15'
 column_slug: magic-story

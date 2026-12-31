@@ -2,7 +2,6 @@
 id: 9y5vfhxc
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/06-19-draft-nph-mbs-som-boosters-champs-250050111
 title: 'Draft NPH MBS SOM Boosters Champs #250050111'
 published: '2011-06-19'
 column_slug: magic-online-results

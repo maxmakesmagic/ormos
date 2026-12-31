@@ -2,7 +2,6 @@
 id: n61egm4w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-finals-2009-season-regional-schedule
 title: The Finals 2009 Season Regional Schedule
 published: null
 column_slug: event-coverage

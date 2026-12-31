@@ -2,7 +2,6 @@
 id: 2jm3pjf0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/10-22-winning-big
 title: Winning Big
 published: '2004-10-22'
 column_slug: buildingonabudget

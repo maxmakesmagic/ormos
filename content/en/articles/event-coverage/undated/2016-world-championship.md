@@ -2,7 +2,6 @@
 id: gcwnj8xj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2016-world-championship
 title: 2016 WORLD CHAMPIONSHIP
 published: null
 column_slug: event-coverage

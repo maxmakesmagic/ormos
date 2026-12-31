@@ -2,7 +2,6 @@
 id: ndf0recs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-noah-boeken-vs-tomi-walamies
 title: 'Round 7: Noah Boeken vs. Tomi Walamies'
 published: '2015-12-18'
 column_slug: event-coverage

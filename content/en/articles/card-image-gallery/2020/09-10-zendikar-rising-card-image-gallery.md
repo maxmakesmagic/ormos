@@ -2,7 +2,6 @@
 id: 3xd4rhkv
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/09-10-zendikar-rising-card-image-gallery
 title: Zendikar Rising Card Image Gallery
 published: '2020-09-10'
 column_slug: card-image-gallery

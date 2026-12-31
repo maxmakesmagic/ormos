@@ -2,7 +2,6 @@
 id: p5mkqkbz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/06-10-the-queen-bee
 title: The Queen Bee
 published: '2011-06-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: ztsfaw77
 kind: deck
 lang: en
-path: /en/decks/finals-decklists-of-grand-prix-rotterdam-2016-ztsfaw77
 title: Finals Decklists of Grand Prix Rotterdam 2016
 published: 2016-11-13
 event_code: null

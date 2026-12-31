@@ -2,7 +2,6 @@
 id: npfrvgf9
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-12-i-the-sorcerers-apprentice-i
 title: <i>The Sorcerer's Apprentice</i>
 published: '2010-07-12'
 column_slug: feature

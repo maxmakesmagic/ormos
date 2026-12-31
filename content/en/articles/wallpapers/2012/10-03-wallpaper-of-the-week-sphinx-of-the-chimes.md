@@ -2,7 +2,6 @@
 id: sn8ptsc2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/10-03-wallpaper-of-the-week-sphinx-of-the-chimes
 title: 'Wallpaper of the Week: Sphinx of the Chimes'
 published: '2012-10-03'
 column_slug: wallpapers

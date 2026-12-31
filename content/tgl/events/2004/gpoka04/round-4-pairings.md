@@ -2,7 +2,6 @@
 id: 18d8p4e1
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

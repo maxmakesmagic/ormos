@@ -2,7 +2,6 @@
 id: cy3qj161
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-29-designing-your-fate
 title: Designing Your Fate
 published: '2014-12-29'
 column_slug: feature

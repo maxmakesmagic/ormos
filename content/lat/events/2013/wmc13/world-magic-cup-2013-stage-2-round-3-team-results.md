@@ -2,7 +2,6 @@
 id: psej040w
 kind: event
 lang: lat
-path: /lat/events/2013/wmc13/world-magic-cup-2013-stage-2-round-3-team-results
 title: World Magic Cup 2013 Stage 2 Round 3 Team Results
 published: '2013-08-03'
 column_slug: null

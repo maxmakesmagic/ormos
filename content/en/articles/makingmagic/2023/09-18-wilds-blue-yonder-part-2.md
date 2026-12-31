@@ -2,7 +2,6 @@
 id: 74v819jx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/09-18-wilds-blue-yonder-part-2
 title: Wilds Blue Yonder, Part 2
 published: '2023-09-18'
 column_slug: makingmagic

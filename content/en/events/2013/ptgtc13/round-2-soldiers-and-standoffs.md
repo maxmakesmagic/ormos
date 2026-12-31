@@ -2,7 +2,6 @@
 id: kpcqw30g
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-2-soldiers-and-standoffs
 title: 'Round 2: Soldiers and Standoffs'
 published: '2013-02-15'
 column_slug: null

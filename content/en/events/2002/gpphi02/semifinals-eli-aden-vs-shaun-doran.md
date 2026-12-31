@@ -2,7 +2,6 @@
 id: 6d4yefzm
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/semifinals-eli-aden-vs-shaun-doran
 title: 'Semifinals: Eli Aden vs. Shaun Doran'
 published: null
 column_slug: null

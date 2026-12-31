@@ -2,7 +2,6 @@
 id: ymjmf54t
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-new-player
 title: MTGO New Player
 published: null
 column_slug: magiconline

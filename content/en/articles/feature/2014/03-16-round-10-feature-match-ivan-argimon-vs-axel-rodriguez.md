@@ -2,7 +2,6 @@
 id: mzahfkd2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-10-feature-match-ivan-argimon-vs-axel-rodriguez
 title: 'ROUND 10 FEATURE MATCH: IVAN ARGIMON VS. AXEL RODRIGUEZ'
 published: '2014-03-16'
 column_slug: feature

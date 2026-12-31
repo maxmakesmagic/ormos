@@ -2,7 +2,6 @@
 id: m65wnn5s
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-01-27/standard-daily
 title: Standard Daily
 published: '2016-01-27'
 column_slug: null

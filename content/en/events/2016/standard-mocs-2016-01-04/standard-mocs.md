@@ -2,7 +2,6 @@
 id: sjy7etrz
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-01-04/standard-mocs
 title: Standard MOCS
 published: '2016-01-04'
 column_slug: null

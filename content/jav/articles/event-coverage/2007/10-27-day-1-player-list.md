@@ -2,7 +2,6 @@
 id: jwgkqv7f
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-day-1-player-list
 title: Day 1 Player List
 published: '2007-10-27'
 column_slug: event-coverage

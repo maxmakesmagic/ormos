@@ -2,7 +2,6 @@
 id: yxf99c5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-4-wait-what-year-is-it
 title: 'Round 4: Wait, What Year Is It?'
 published: '2007-07-27'
 column_slug: event-coverage

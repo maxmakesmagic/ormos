@@ -2,7 +2,6 @@
 id: y3rtb42c
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/08-16-putting-the-un-in-fun
 title: Putting the Un in Fun
 published: '2004-08-16'
 column_slug: makingmagic

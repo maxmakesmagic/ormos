@@ -2,7 +2,6 @@
 id: ry93c1m4
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-22-video-deck-tech-living-end-with-michael-hetrick
 title: 'VIDEO DECK TECH: LIVING END WITH MICHAEL HETRICK'
 published: '2014-02-22'
 column_slug: feature

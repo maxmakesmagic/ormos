@@ -2,7 +2,6 @@
 id: cgz1cgk1
 kind: event
 lang: en
-path: /en/events/2016/gplou17/finals-5-reid-duke-vs-andrew-sullano
 title: 'Finals: (5) Reid Duke vs. Andrew Sullano'
 published: '2017-01-08'
 column_slug: null

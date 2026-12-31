@@ -2,7 +2,6 @@
 id: 5k9arhe0
 kind: event
 lang: en
-path: /en/events/2013/gppit13/coverage-of-grand-prix-pittsburgh-day-1
 title: Coverage of Grand Prix Pittsburgh Day 1
 published: '2013-03-23'
 column_slug: null

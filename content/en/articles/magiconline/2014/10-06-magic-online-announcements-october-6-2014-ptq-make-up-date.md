@@ -2,7 +2,6 @@
 id: g6eqspgb
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-06-magic-online-announcements-october-6-2014-ptq-make-up-date
 title: 'Magic Online Announcements October 6, 2014: PTQ Make-Up Date'
 published: '2014-10-06'
 column_slug: magiconline

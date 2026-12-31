@@ -2,7 +2,6 @@
 id: cj5yszrk
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-cj5yszrk
 title: Day 1 Undefeated Decklists
 published: 2016-03-06
 event_code: null

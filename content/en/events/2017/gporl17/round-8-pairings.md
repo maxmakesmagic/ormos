@@ -2,7 +2,6 @@
 id: kzt0rcqq
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-03-25'
 column_slug: null

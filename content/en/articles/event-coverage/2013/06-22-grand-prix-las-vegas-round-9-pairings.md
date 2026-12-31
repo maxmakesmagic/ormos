@@ -2,7 +2,6 @@
 id: qh29bzqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-22-grand-prix-las-vegas-round-9-pairings
 title: Grand Prix Las Vegas Round 9 Pairings
 published: '2013-06-22'
 column_slug: event-coverage

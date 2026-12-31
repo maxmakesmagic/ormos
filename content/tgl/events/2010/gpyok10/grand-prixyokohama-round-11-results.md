@@ -2,7 +2,6 @@
 id: n50ckqwy
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-11-results
 title: 'Grand Prix–Yokohama: Round 11 Results'
 published: '2010-03-21'
 column_slug: null

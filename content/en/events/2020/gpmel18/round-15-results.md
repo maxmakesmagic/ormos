@@ -2,7 +2,6 @@
 id: 46r35h9q
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-15-results
 title: Round 15 Results
 published: '2018-11-18'
 column_slug: null

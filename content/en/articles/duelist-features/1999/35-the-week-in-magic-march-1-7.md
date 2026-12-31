@@ -2,7 +2,6 @@
 id: c569adc5
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/35-the-week-in-magic-march-1-7
 title: The week in Magic, March 1-7
 published: '1999'
 column_slug: duelist-features

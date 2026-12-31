@@ -2,7 +2,6 @@
 id: zzp9b1e3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-feature-match-zvi-mowshowitz-usa-vs-brian-kibler-usa
 title: 'Quarterfinal Feature Match: Zvi Mowshowitz (USA) vs. Brian Kibler (USA)'
 published: null
 column_slug: event-coverage

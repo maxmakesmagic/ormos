@@ -2,7 +2,6 @@
 id: r6zk4y0e
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/deck-tech-green-black-delirium-with-lukas-blohon
 title: 'Deck Tech: Green-Black Delirium with Lukas Blohon'
 published: '2016-10-30'
 column_slug: null

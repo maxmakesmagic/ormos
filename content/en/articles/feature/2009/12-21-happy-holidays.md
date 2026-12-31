@@ -2,7 +2,6 @@
 id: prjbsdjw
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-happy-holidays
 title: Happy Holidays!
 published: '2009-12-21'
 column_slug: feature

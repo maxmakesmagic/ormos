@@ -2,7 +2,6 @@
 id: yr80nn2j
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-12-technically-speaking-bringing-magic-2015-online
 title: 'Technically Speaking: Bringing Magic 2015 Online'
 published: '2014-08-12'
 column_slug: magiconline

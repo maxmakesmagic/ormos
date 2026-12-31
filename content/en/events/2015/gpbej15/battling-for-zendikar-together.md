@@ -2,7 +2,6 @@
 id: cjk8gqf9
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/battling-for-zendikar-together
 title: Battling for Zendikar, Together
 published: '2015-10-25'
 column_slug: null

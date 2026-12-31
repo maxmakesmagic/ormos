@@ -2,7 +2,6 @@
 id: k5gbjdr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-finals-jeff-cunningham-vs-sol-malka
 title: 'Finals: Jeff Cunningham vs. Sol Malka'
 published: '2002-02-24'
 column_slug: event-coverage

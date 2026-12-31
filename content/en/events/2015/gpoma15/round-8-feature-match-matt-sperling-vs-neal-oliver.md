@@ -2,7 +2,6 @@
 id: a8p8bdzt
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/round-8-feature-match-matt-sperling-vs-neal-oliver
 title: 'Round 8 Feature Match: Matt Sperling vs. Neal Oliver'
 published: '2015-01-10'
 column_slug: null

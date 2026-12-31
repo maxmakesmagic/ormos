@@ -2,7 +2,6 @@
 id: fmp8feb4
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-11-pairings
 title: 'Grand-Prix Rotterdam: Round 11 Pairings'
 published: '2009-02-21'
 column_slug: null

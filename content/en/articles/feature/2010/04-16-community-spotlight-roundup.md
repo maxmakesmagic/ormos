@@ -2,7 +2,6 @@
 id: 0njyybjw
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-16-community-spotlight-roundup
 title: 'Community Spotlight: Roundup!'
 published: '2010-04-16'
 column_slug: feature

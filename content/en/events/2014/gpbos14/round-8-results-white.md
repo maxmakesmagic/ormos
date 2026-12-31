@@ -2,7 +2,6 @@
 id: nx5wew7v
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-8-results-white
 title: ROUND 8 RESULTS - WHITE
 published: '2014-07-26'
 column_slug: null

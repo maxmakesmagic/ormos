@@ -2,7 +2,6 @@
 id: ns5kc9ar
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-09-boosters-fat-packs
 title: Boosters & Fat Packs
 published: '2013-04-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: d4f1t6bz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-3-top-8-decks
 title: US Open 3 Top 8 Decks
 published: '2000-01-01'
 column_slug: feature

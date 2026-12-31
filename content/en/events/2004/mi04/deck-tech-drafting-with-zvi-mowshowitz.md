@@ -2,7 +2,6 @@
 id: d9bb67t6
 kind: event
 lang: en
-path: /en/events/2004/mi04/deck-tech-drafting-with-zvi-mowshowitz
 title: 'Deck Tech: Drafting with Zvi Mowshowitz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eenb6rxn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-7-reiji-andou-vs-kazuya-hirabayashi
 title: 'Round 7: Reiji Andou Vs. Kazuya Hirabayashi'
 published: '2000-01-01'
 column_slug: event-coverage

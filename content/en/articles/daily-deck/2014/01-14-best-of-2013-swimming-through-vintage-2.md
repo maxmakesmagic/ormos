@@ -2,7 +2,6 @@
 id: z19wkw91
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-14-best-of-2013-swimming-through-vintage-2
 title: 'Best of 2013: Swimming through Vintage'
 published: '2014-01-14'
 column_slug: daily-deck

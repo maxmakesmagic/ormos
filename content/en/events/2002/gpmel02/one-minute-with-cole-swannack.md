@@ -2,7 +2,6 @@
 id: bj9mpj0v
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/one-minute-with-cole-swannack
 title: One Minute With Cole Swannack
 published: null
 column_slug: null

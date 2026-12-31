@@ -2,7 +2,6 @@
 id: 97kmcea2
 kind: event
 lang: it
-path: /it/events/2015/ptbfz/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-10-17'
 column_slug: null

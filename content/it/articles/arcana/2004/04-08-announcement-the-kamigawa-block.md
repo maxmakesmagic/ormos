@@ -2,7 +2,6 @@
 id: 3qhrh6vs
 kind: article
 lang: it
-path: /it/articles/arcana/2004/04-08-announcement-the-kamigawa-block
 title: 'Annuncio: Il blocco Kamigawa'
 published: '2004-04-08'
 column_slug: arcana

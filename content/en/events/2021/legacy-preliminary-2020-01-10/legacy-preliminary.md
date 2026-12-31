@@ -2,7 +2,6 @@
 id: tj2jemgy
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-01-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-01-10'
 column_slug: null

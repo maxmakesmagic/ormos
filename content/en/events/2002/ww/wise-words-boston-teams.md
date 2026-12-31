@@ -2,7 +2,6 @@
 id: vkf53ax8
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-boston-teams
 title: Wise Words - Boston Teams
 published: '2002-09-24'
 column_slug: null

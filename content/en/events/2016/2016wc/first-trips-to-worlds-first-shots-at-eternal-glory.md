@@ -2,7 +2,6 @@
 id: ectn7fc6
 kind: event
 lang: en
-path: /en/events/2016/2016wc/first-trips-to-worlds-first-shots-at-eternal-glory
 title: First Trips to Worlds, First Shots at Eternal Glory
 published: '2016-09-01'
 column_slug: null

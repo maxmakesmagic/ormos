@@ -2,7 +2,6 @@
 id: ps5yhsp8
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-standard-2
 title: '2006 Champs: Standard'
 published: null
 column_slug: null

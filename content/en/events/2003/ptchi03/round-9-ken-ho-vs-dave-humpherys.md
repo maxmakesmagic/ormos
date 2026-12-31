@@ -2,7 +2,6 @@
 id: e5y5wrak
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-9-ken-ho-vs-dave-humpherys
 title: 'Round 9: Ken Ho vs. Dave Humpherys'
 published: null
 column_slug: null

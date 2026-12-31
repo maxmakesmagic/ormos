@@ -2,7 +2,6 @@
 id: qnnaz816
 kind: event
 lang: en
-path: /en/events/2017/sealed-kld-block-mocs-2017-01-23/sealed-kld-block-mocs
 title: Sealed KLD Block MOCS
 published: '2017-01-23'
 column_slug: null

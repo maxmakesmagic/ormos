@@ -2,7 +2,6 @@
 id: pgfvzb4b
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

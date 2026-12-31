@@ -2,7 +2,6 @@
 id: b4zzvfyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-day-1-coverage-2
 title: Day 1 Coverage
 published: '2008-08-16'
 column_slug: event-coverage

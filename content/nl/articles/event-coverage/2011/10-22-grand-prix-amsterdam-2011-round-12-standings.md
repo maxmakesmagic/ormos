@@ -2,7 +2,6 @@
 id: yzqds4hv
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-round-12-standings
 title: Grand Prix Amsterdam 2011 Round 12 Standings
 published: '2011-10-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bx3v83zf
 kind: article
 lang: en
-path: /en/articles/announcements/2023/02-19-a-first-look-at-march-of-the-machine
 title: A First Look at March of the Machine
 published: '2023-02-19'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: aqqgeq0n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-02-mono-black-control
 title: Mono-black Control
 published: '2009-06-02'
 column_slug: daily-deck

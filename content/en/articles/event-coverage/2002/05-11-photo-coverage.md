@@ -2,7 +2,6 @@
 id: tbxbtwch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-photo-coverage
 title: Photo Coverage
 published: '2002-05-11'
 column_slug: event-coverage

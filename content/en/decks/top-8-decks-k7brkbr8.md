@@ -2,7 +2,6 @@
 id: k7brkbr8
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-k7brkbr8
 title: Top 8 Decks
 published: 2014-02-22
 event_code: null

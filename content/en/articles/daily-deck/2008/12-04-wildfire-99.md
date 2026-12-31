@@ -2,7 +2,6 @@
 id: bx2affbz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-04-wildfire-99
 title: Wildfire '99
 published: '2008-12-04'
 column_slug: daily-deck

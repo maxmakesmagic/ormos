@@ -2,7 +2,6 @@
 id: zmfd6ava
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-10-results
 title: Grand Prix Toronto 2013 Round 10 Results
 published: '2013-12-01'
 column_slug: null

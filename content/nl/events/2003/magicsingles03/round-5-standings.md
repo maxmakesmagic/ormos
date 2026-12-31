@@ -2,7 +2,6 @@
 id: egc2xhbn
 kind: event
 lang: nl
-path: /nl/events/2003/magicsingles03/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

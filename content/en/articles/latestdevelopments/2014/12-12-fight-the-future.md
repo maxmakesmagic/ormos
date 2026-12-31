@@ -2,7 +2,6 @@
 id: jjetngpp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/12-12-fight-the-future
 title: Fight the Future
 published: '2014-12-12'
 column_slug: latestdevelopments

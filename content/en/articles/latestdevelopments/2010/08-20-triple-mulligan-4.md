@@ -2,7 +2,6 @@
 id: xb5qencg
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/08-20-triple-mulligan-4
 title: Triple Mulligan
 published: '2010-08-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: radftwwy
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/05-18-get-your-heads-together
 title: Get Your Heads Together
 published: '2007-05-18'
 column_slug: theweekthatwas

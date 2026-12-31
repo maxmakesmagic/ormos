@@ -2,7 +2,6 @@
 id: ks5e35g4
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-11-13'
 column_slug: null

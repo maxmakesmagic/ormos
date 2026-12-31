@@ -2,7 +2,6 @@
 id: yd4880nv
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-23-round-4-standings
 title: Round 4 Standings
 published: '2002-11-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zxantsxy
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

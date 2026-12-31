@@ -2,7 +2,6 @@
 id: s1772z4n
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-day-1-undefeated-and-top-tables-metagame-round-9
 title: DAY 1 UNDEFEATED AND TOP TABLES METAGAME - ROUND 9
 published: '2014-04-06'
 column_slug: feature

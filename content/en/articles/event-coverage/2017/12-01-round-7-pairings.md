@@ -2,7 +2,6 @@
 id: 1w7y0q52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-12-01'
 column_slug: event-coverage

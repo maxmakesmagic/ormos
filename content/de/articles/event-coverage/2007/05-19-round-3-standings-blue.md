@@ -2,7 +2,6 @@
 id: wq4nyyac
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

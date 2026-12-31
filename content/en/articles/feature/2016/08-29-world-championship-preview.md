@@ -2,7 +2,6 @@
 id: a30sxn65
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-29-world-championship-preview
 title: World Championship Preview
 published: '2016-08-29'
 column_slug: feature

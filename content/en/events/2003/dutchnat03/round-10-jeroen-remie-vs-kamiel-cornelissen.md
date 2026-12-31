@@ -2,7 +2,6 @@
 id: gqj6jp7f
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-10-jeroen-remie-vs-kamiel-cornelissen
 title: 'Round 10: Jeroen Remie vs Kamiel Cornelissen'
 published: null
 column_slug: null

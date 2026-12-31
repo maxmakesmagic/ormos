@@ -2,7 +2,6 @@
 id: 6085jcyd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-03-round-13-pairings
 title: Round 13 Pairings
 published: '2007-03-03'
 column_slug: event-coverage

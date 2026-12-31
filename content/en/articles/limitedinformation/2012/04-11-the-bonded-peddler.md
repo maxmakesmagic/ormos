@@ -2,7 +2,6 @@
 id: vwwkj5ee
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/04-11-the-bonded-peddler
 title: The Bonded Peddler
 published: '2012-04-11'
 column_slug: limitedinformation

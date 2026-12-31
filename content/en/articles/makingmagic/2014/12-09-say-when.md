@@ -2,7 +2,6 @@
 id: f5rxsktp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/12-09-say-when
 title: Say When
 published: '2014-12-09'
 column_slug: makingmagic

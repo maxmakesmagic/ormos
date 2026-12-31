@@ -2,7 +2,6 @@
 id: ekx7nccq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-video-deck-tech-valakut-with-simon-goertzen
 title: 'Video Deck Tech: Valakut with Simon Goertzen'
 published: '2010-12-09'
 column_slug: event-coverage

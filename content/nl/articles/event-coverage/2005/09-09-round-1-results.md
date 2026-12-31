@@ -2,7 +2,6 @@
 id: hvyzyvx1
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-09-round-1-results
 title: Round 1 Results
 published: '2005-09-09'
 column_slug: event-coverage

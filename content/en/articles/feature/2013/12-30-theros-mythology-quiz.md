@@ -2,7 +2,6 @@
 id: zr34pkcs
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-30-theros-mythology-quiz
 title: Theros Mythology Quiz
 published: '2013-12-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jpzy379d
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-theres-no-team-in-i
 title: There's No "Team" in "I"
 published: '2014-02-21'
 column_slug: feature

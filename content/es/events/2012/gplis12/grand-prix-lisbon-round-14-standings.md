@@ -2,7 +2,6 @@
 id: 4ns31v3e
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-14-standings
 title: Grand Prix Lisbon Round 14 Standings
 published: '2012-12-02'
 column_slug: null

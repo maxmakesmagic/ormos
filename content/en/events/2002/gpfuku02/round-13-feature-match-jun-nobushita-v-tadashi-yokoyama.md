@@ -2,7 +2,6 @@
 id: nb4fq48b
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-13-feature-match-jun-nobushita-v-tadashi-yokoyama
 title: 'Round 13 Feature Match: Jun Nobushita v. Tadashi Yokoyama'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hy298ptk
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-11-pairings-by-player
 title: Round 11 Pairings (by Player)
 published: null
 column_slug: event-coverage

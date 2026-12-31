@@ -2,7 +2,6 @@
 id: pj6zyc0d
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-11
 title: Standings Round 11
 published: '2008-11-21'
 column_slug: null

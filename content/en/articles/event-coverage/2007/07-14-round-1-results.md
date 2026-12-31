@@ -2,7 +2,6 @@
 id: s13apac3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-14-round-1-results
 title: Round 1 Results
 published: '2007-07-14'
 column_slug: event-coverage

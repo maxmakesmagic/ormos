@@ -2,7 +2,6 @@
 id: kxerzw21
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2020-08-12-0/legacy-challenge
 title: Legacy Challenge
 published: '2020-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 76nmxx5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-draft-2-pods
 title: Draft 2 Pods
 published: '2003-05-03'
 column_slug: event-coverage

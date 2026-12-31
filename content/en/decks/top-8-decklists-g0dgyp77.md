@@ -2,7 +2,6 @@
 id: g0dgyp77
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-g0dgyp77
 title: Top 8 Decklists
 published: 2018-03-19
 event_code: null

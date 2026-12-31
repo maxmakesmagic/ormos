@@ -2,7 +2,6 @@
 id: 05f9w4b7
 kind: event
 lang: en
-path: /en/events/2012/wmc12/round-5-restoring-order
 title: 'Round 5: Restoring Order'
 published: '2012-08-17'
 column_slug: null

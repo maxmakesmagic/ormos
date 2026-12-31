@@ -2,7 +2,6 @@
 id: 0rr4ayhn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-13-pairings-by-table
 title: Round 13 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

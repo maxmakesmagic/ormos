@@ -2,7 +2,6 @@
 id: 4ba3nm56
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mark-rosewater-interview
 title: Mark Rosewater Interview
 published: null
 column_slug: event-coverage

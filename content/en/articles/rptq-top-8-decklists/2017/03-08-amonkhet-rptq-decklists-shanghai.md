@@ -2,7 +2,6 @@
 id: ktpyckjv
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-08-amonkhet-rptq-decklists-shanghai
 title: Amonkhet RPTQ Decklists Shanghai
 published: '2017-03-08'
 column_slug: rptq-top-8-decklists

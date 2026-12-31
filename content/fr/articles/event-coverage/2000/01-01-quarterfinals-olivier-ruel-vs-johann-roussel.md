@@ -2,7 +2,6 @@
 id: 12df8ppw
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-quarterfinals-olivier-ruel-vs-johann-roussel
 title: Quarterfinals - Olivier Ruel vs. Johann Roussel
 published: '2000-01-01'
 column_slug: event-coverage

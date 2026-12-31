@@ -2,7 +2,6 @@
 id: m285vac8
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-19-eldrazi-amulet
 title: Eldrazi Amulet
 published: '2011-07-19'
 column_slug: feature

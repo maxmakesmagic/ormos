@@ -2,7 +2,6 @@
 id: 10dh8yqt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/11-24-otarian-dwarves
 title: Otarian Dwarves
 published: '2005-11-24'
 column_slug: arcana

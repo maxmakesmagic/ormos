@@ -2,7 +2,6 @@
 id: s76pk2f8
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-09-02'
 column_slug: null

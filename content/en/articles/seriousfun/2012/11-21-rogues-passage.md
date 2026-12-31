@@ -2,7 +2,6 @@
 id: tcen2xc7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-21-rogues-passage
 title: Rogue's Passage
 published: '2012-11-21'
 column_slug: seriousfun

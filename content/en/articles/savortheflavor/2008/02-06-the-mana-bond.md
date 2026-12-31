@@ -2,7 +2,6 @@
 id: vj0yr0qj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/02-06-the-mana-bond
 title: The Mana Bond
 published: '2008-02-06'
 column_slug: savortheflavor

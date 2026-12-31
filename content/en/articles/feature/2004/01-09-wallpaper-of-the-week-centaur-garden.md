@@ -2,7 +2,6 @@
 id: f0rvptkj
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-09-wallpaper-of-the-week-centaur-garden
 title: 'Wallpaper of the Week: Centaur Garden'
 published: '2004-01-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9xzxzjf1
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/quarterfinals-running-the-tables-with-paul-rietzl
 title: 'Quarterfinals: Running the Tables with Paul Rietzl'
 published: '2011-02-13'
 column_slug: null

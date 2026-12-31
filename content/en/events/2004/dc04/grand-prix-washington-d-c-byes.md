@@ -2,7 +2,6 @@
 id: zfavbq7v
 kind: event
 lang: en
-path: /en/events/2004/dc04/grand-prix-washington-d-c-byes
 title: Grand Prix Washington D.C. Byes
 published: null
 column_slug: null

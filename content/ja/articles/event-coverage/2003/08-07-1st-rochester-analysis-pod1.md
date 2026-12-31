@@ -2,7 +2,6 @@
 id: ev35nk3m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-07-1st-rochester-analysis-pod1
 title: 1st Rochester Analysis:Pod1
 published: '2003-08-07'
 column_slug: event-coverage

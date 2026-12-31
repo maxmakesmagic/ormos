@@ -2,7 +2,6 @@
 id: 5f70vx4t
 kind: event
 lang: it
-path: /it/events/2018/ptdom/round-7-pairings
 title: Round 7 Pairings
 published: '2018-05-30'
 column_slug: null

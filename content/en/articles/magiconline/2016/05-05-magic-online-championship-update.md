@@ -2,7 +2,6 @@
 id: 10gd6fav
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/05-05-magic-online-championship-update
 title: Magic Online Championship Update
 published: '2016-05-05'
 column_slug: magiconline

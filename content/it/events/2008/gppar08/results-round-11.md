@@ -2,7 +2,6 @@
 id: bafj91x5
 kind: event
 lang: it
-path: /it/events/2008/gppar08/results-round-11
 title: Results Round 11
 published: '2008-10-18'
 column_slug: null

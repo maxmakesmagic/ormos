@@ -2,7 +2,6 @@
 id: nqx414cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-12-pods-2
 title: Round 12 Pods
 published: '2006-07-23'
 column_slug: event-coverage

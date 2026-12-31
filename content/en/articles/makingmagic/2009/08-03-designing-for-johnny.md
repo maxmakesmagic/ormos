@@ -2,7 +2,6 @@
 id: bkq8vp2k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/08-03-designing-for-johnny
 title: Designing For Johnny
 published: '2009-08-03'
 column_slug: makingmagic

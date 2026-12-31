@@ -2,7 +2,6 @@
 id: bvrs2e2t
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-14-joao-coelho-vs-franck-canu
 title: 'Round 14: Joao Coelho vs. Franck Canu'
 published: null
 column_slug: null

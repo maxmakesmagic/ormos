@@ -2,7 +2,6 @@
 id: 37z3k848
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-27-commander-2018-edition-decklists-and-tokens
 title: Commander (2018 Edition) Decklists and Tokens
 published: '2018-07-27'
 column_slug: feature

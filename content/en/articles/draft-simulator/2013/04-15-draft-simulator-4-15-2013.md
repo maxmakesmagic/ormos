@@ -2,7 +2,6 @@
 id: jmn35wrg
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/04-15-draft-simulator-4-15-2013
 title: 'Draft Simulator: 4/15/2013'
 published: '2013-04-15'
 column_slug: draft-simulator

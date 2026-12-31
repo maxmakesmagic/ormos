@@ -2,7 +2,6 @@
 id: 7k81y336
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

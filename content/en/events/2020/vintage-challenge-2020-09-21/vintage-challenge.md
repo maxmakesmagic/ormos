@@ -2,7 +2,6 @@
 id: 2s98rqgb
 kind: event
 lang: en
-path: /en/events/2020/vintage-challenge-2020-09-21/vintage-challenge
 title: Vintage Challenge
 published: '2020-09-21'
 column_slug: null

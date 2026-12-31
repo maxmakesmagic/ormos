@@ -2,7 +2,6 @@
 id: mka4fdbk
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-09-swarmyardables-in-standard
 title: '"Swarmyardables" in Standard'
 published: '2006-11-09'
 column_slug: arcana

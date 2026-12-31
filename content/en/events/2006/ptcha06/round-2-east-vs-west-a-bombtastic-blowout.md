@@ -2,7 +2,6 @@
 id: 6e7k8cpt
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-2-east-vs-west-a-bombtastic-blowout
 title: 'Round 2: East vs. West – A Bombtastic Blowout'
 published: null
 column_slug: null

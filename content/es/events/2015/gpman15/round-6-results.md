@@ -2,7 +2,6 @@
 id: qwk95a3s
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 570gm5j6
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-3-a-clash-of-styles
 title: 'Round 3: A Clash of Styles'
 published: null
 column_slug: null

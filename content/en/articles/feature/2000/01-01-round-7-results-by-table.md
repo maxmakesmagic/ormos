@@ -2,7 +2,6 @@
 id: 4gt1sjha
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-results-by-table
 title: Round 7 Results (by Table)
 published: '2000-01-01'
 column_slug: feature

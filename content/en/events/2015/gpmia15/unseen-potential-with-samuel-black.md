@@ -2,7 +2,6 @@
 id: srhxnxts
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/unseen-potential-with-samuel-black
 title: Unseen Potential with Samuel Black
 published: '2015-03-07'
 column_slug: null

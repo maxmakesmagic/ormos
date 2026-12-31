@@ -2,7 +2,6 @@
 id: 5t4jvjz9
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-card-of-the-day-june-2009
 title: Card of the Day - June, 2009
 published: '2009-06-01'
 column_slug: feature

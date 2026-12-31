@@ -2,7 +2,6 @@
 id: h0g5eqr8
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-2-standings
 title: Grand Prix Las Vegas Round 2 Standings
 published: '2013-06-22'
 column_slug: null

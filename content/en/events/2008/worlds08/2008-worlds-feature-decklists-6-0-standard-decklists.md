@@ -2,7 +2,6 @@
 id: k8revf51
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-decklists-6-0-standard-decklists
 title: '2008 Worlds Feature: Decklists: 6-0 Standard Decklists'
 published: null
 column_slug: null

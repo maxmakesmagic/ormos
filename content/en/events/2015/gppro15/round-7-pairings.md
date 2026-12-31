@@ -2,7 +2,6 @@
 id: 8vjd628k
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-06-20'
 column_slug: null

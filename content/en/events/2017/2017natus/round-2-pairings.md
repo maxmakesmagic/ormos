@@ -2,7 +2,6 @@
 id: 3qh1p0yf
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-10-14'
 column_slug: null

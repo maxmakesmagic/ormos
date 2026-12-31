@@ -2,7 +2,6 @@
 id: 4hhaz9jw
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-tour-qualifier-magic-2011-limited-saturday
 title: 'Pro Tour Qualifier, Magic 2011 Limited: Saturday'
 published: '2010-09-04'
 column_slug: null

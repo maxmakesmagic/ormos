@@ -2,7 +2,6 @@
 id: kce5fv2r
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/02-26-the-secret-standard-gems-of-oath-of-the-gatewatch
 title: The Secret Standard Gems of Oath of the Gatewatch
 published: '2016-02-26'
 column_slug: top-decks

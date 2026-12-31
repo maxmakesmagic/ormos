@@ -2,7 +2,6 @@
 id: 1c9v4z5d
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-8-red-results
 title: ROUND 8 RED RESULTS
 published: '2015-08-15'
 column_slug: null

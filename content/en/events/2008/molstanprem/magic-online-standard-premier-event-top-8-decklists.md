@@ -2,7 +2,6 @@
 id: v8x23vj7
 kind: event
 lang: en
-path: /en/events/2008/molstanprem/magic-online-standard-premier-event-top-8-decklists
 title: Magic Online Standard Premier Event Top 8 Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vrvw2bjw
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-08-23'
 column_slug: null

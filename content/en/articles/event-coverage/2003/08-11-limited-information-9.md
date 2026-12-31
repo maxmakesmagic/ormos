@@ -2,7 +2,6 @@
 id: ceehfkty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-11-limited-information-9
 title: Limited Information 9
 published: '2003-08-11'
 column_slug: event-coverage

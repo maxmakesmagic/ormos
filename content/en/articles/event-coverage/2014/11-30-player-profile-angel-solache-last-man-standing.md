@@ -2,7 +2,6 @@
 id: 1ccg86s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-30-player-profile-angel-solache-last-man-standing
 title: 'Player Profile: Angel Solache, Last Man Standing'
 published: '2014-11-30'
 column_slug: event-coverage

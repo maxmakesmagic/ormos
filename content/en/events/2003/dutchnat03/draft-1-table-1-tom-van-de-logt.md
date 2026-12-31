@@ -2,7 +2,6 @@
 id: mp8yhcr5
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/draft-1-table-1-tom-van-de-logt
 title: 'Draft 1 Table 1: Tom van de Logt.'
 published: null
 column_slug: null

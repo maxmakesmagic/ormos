@@ -2,7 +2,6 @@
 id: hyg1mqgs
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2019-08-15/standard-league
 title: Standard League
 published: '2019-08-15'
 column_slug: null

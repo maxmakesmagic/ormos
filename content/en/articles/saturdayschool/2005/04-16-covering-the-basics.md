@@ -2,7 +2,6 @@
 id: 374w8fdn
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/04-16-covering-the-basics
 title: Covering the Basics
 published: '2005-04-16'
 column_slug: saturdayschool

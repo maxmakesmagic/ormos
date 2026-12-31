@@ -2,7 +2,6 @@
 id: nzrgj44t
 kind: event
 lang: en
-path: /en/events/2009/gpchi09/2009-grand-prix-chicago-top-8-profiles
 title: '2009 Grand Prix Chicago: Top 8 Profiles'
 published: '2009-03-07'
 column_slug: null

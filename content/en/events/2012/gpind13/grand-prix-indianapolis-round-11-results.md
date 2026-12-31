@@ -2,7 +2,6 @@
 id: x8ff5tz6
 kind: event
 lang: en
-path: /en/events/2012/gpind13/grand-prix-indianapolis-round-11-results
 title: Grand Prix Indianapolis Round 11 Results
 published: '2012-12-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rgpq9jh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-eighth-edition
 title: Eighth Edition
 published: '2000-01-01'
 column_slug: event-coverage

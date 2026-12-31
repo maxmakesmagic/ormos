@@ -2,7 +2,6 @@
 id: v8hmkdbe
 kind: event
 lang: en
-path: /en/events/2014/gptai14/draft-2-terry-tung-yi-cheng
 title: Draft 2 Terry Tung Yi Cheng
 published: '2014-07-27'
 column_slug: null

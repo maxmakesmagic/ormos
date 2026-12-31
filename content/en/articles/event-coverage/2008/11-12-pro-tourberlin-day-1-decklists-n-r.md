@@ -2,7 +2,6 @@
 id: 0z7tyxfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-pro-tourberlin-day-1-decklists-n-r
 title: 'Pro Tour–Berlin Day 1 Decklists: N-R'
 published: '2008-11-12'
 column_slug: event-coverage

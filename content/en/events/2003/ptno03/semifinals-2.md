@@ -2,7 +2,6 @@
 id: 9qa867j8
 kind: event
 lang: en
-path: /en/events/2003/ptno03/semifinals-2
 title: Semifinals
 published: null
 column_slug: null

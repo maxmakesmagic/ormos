@@ -2,7 +2,6 @@
 id: 677jfcn1
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/gateway-round-4-tommi-hovi-vs-darwin-kastle
 title: 'Gateway Round 4: Tommi Hovi vs. Darwin Kastle'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7y3m9qc4
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-the-other-side-of-the-maze
 title: The Other Side of the Maze
 published: '2013-05-18'
 column_slug: feature

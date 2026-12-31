@@ -2,7 +2,6 @@
 id: 3g2cvy05
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/03-03-making-your-mana-base
 title: Making Your Mana Base
 published: '2014-03-03'
 column_slug: reconstructed

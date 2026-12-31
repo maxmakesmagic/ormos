@@ -2,7 +2,6 @@
 id: aevr2ztb
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-12-28'
 column_slug: null

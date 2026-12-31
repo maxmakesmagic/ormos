@@ -2,7 +2,6 @@
 id: bg5kbckz
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-draft-viewer-5-6-2009
 title: 'Draft Viewer: 5/6/2009'
 published: '2009-05-06'
 column_slug: feature

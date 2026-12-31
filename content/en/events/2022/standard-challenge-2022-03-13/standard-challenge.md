@@ -2,7 +2,6 @@
 id: pggxjd6z
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-03-13/standard-challenge
 title: Standard Challenge
 published: '2022-03-13'
 column_slug: null

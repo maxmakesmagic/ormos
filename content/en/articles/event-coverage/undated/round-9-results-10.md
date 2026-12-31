@@ -2,7 +2,6 @@
 id: atgzhcgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-10
 title: Round 9 Results
 published: null
 column_slug: event-coverage

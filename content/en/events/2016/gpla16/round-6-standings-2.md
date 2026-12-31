@@ -2,7 +2,6 @@
 id: d25h4a6s
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-6-standings-2
 title: ROUND 6 STANDINGS
 published: '2016-05-22'
 column_slug: null

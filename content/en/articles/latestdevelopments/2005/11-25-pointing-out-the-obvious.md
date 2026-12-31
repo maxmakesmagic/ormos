@@ -2,7 +2,6 @@
 id: ce26zacj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/11-25-pointing-out-the-obvious
 title: Pointing Out the Obvious
 published: '2005-11-25'
 column_slug: latestdevelopments

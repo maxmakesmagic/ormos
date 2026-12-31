@@ -2,7 +2,6 @@
 id: sn62tke1
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-pro-tour-return-to-ravnica-pairings-round-8
 title: Pro Tour Return to Ravnica - Pairings Round 8
 published: '2012-10-19'
 column_slug: feature

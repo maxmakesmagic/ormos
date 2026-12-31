@@ -2,7 +2,6 @@
 id: gb65czyg
 kind: event
 lang: it
-path: /it/events/2011/gpmon11/grand-prix-montreal-round-1-elspeth-standings
 title: Grand Prix Montreal Round 1 "Elspeth" Standings
 published: '2011-09-17'
 column_slug: null

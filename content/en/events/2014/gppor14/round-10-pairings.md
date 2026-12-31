@@ -2,7 +2,6 @@
 id: bcn63byn
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-08-10'
 column_slug: null

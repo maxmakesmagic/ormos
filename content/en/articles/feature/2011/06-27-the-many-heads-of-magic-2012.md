@@ -2,7 +2,6 @@
 id: 4c1qz4jv
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-27-the-many-heads-of-magic-2012
 title: The Many Heads of Magic 2012
 published: '2011-06-27'
 column_slug: feature

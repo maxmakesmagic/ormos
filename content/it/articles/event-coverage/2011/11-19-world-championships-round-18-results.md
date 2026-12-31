@@ -2,7 +2,6 @@
 id: v2r5xpe4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/11-19-world-championships-round-18-results
 title: World Championships Round 18 Results
 published: '2011-11-19'
 column_slug: event-coverage

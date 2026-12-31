@@ -2,7 +2,6 @@
 id: y9xrzqsa
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/02-01-expressive-power
 title: Expressive Power
 published: '2007-02-01'
 column_slug: savortheflavor

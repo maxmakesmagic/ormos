@@ -2,7 +2,6 @@
 id: p7r85z3d
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-1-results
 title: Round 1 Results
 published: '2018-06-21'
 column_slug: null

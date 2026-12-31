@@ -2,7 +2,6 @@
 id: s7d23hxx
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-1-pairings-green
 title: Grand Prix Leipzig 05 - Round 1 Pairings (Green)
 published: null
 column_slug: null

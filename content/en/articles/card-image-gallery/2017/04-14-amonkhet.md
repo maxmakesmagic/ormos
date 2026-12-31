@@ -2,7 +2,6 @@
 id: s201v8c8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2017/04-14-amonkhet
 title: Amonkhet
 published: '2017-04-14'
 column_slug: card-image-gallery

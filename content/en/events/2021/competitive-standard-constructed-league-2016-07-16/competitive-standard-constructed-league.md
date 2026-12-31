@@ -2,7 +2,6 @@
 id: bdpvfp6b
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2016-07-16/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-07-16'
 column_slug: null

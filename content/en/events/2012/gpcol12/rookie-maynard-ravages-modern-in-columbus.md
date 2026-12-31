@@ -2,7 +2,6 @@
 id: k6btkwq0
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/rookie-maynard-ravages-modern-in-columbus
 title: Rookie Maynard Ravages Modern in Columbus
 published: '2012-07-22'
 column_slug: null

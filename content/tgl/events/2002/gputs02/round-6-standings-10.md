@@ -2,7 +2,6 @@
 id: ndpdk0p7
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/round-6-standings-10
 title: Round 6 Standings
 published: null
 column_slug: null

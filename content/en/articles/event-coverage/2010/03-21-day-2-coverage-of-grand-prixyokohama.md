@@ -2,7 +2,6 @@
 id: f1vwdh2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-21-day-2-coverage-of-grand-prixyokohama
 title: Day 2 Coverage of Grand Prix–Yokohama
 published: '2010-03-21'
 column_slug: event-coverage

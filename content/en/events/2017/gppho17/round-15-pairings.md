@@ -2,7 +2,6 @@
 id: k9m8m1mh
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-10-28'
 column_slug: null

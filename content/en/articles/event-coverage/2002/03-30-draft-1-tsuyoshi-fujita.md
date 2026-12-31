@@ -2,7 +2,6 @@
 id: dgbqympa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-30-draft-1-tsuyoshi-fujita
 title: 'Draft 1: Tsuyoshi Fujita'
 published: '2002-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4qv0mbfj
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-quarterfinal-match-the-dead
 title: '2010 Magic: The Gathering World Championships Quarterfinal Match: The Dead
   Vampires'
 published: '2010-12-12'

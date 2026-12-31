@@ -2,7 +2,6 @@
 id: p5seb70h
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-green
 title: 'Wise Words: Green'
 published: null
 column_slug: null

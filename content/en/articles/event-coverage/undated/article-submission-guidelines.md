@@ -2,7 +2,6 @@
 id: hk8erxrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/article-submission-guidelines
 title: Article Submission Guidelines
 published: null
 column_slug: event-coverage

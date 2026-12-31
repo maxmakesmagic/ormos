@@ -2,7 +2,6 @@
 id: 1vrp8hvp
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-an-average-army
 title: 'Feature: An Average Army'
 published: '2012-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g751njwv
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-1-standings
 title: Grand Prix Shanghai Round 1 Standings
 published: '2012-07-28'
 column_slug: null

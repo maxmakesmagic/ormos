@@ -2,7 +2,6 @@
 id: zja2ncvd
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-5-speedy-robots
 title: 'Pro Tour–Honolulu Round 5: Speedy Robots'
 published: '2009-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2dhjeh1v
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-22-announcing-cowboy-bebop-collaboration-promo-cards
 title: Announcing Cowboy Bebop Collaboration Promo Cards
 published: '2024-04-22'
 column_slug: announcements

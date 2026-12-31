@@ -2,7 +2,6 @@
 id: bs3dtjfz
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-17-the-secrets-of-the-cat-people
 title: The Secrets of the Cat People!
 published: '2008-04-17'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6wrm2fvg
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-08-05/standard-daily
 title: Standard Daily
 published: '2015-08-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 47gxm2tc
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-15-results
 title: Round 15 Results
 published: '2018-01-25'
 column_slug: null

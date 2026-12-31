@@ -2,7 +2,6 @@
 id: dwfdmyen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-video-deck-tech-junk-midrange-with-jake-van-lunen
 title: 'Video Deck Tech: Junk Midrange with Jake Van Lunen'
 published: '2013-10-12'
 column_slug: event-coverage

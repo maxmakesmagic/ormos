@@ -2,7 +2,6 @@
 id: zsb31abp
 kind: event
 lang: en
-path: /en/events/2022/pioneer-challenge-2022-01-10/pioneer-challenge
 title: Pioneer Challenge
 published: '2022-01-10'
 column_slug: null

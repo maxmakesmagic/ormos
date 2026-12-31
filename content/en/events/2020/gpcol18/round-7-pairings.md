@@ -2,7 +2,6 @@
 id: kbxzqesf
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-04-24'
 column_slug: null

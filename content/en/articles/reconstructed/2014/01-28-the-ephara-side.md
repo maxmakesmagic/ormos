@@ -2,7 +2,6 @@
 id: av434eq1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/01-28-the-ephara-side
 title: The Ephara Side
 published: '2014-01-28'
 column_slug: reconstructed

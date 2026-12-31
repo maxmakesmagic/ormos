@@ -2,7 +2,6 @@
 id: v0s0z5aq
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-10-19'
 column_slug: null

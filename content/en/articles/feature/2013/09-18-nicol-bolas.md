@@ -2,7 +2,6 @@
 id: 843vfz94
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-nicol-bolas
 title: NICOL BOLAS
 published: '2013-09-18'
 column_slug: feature

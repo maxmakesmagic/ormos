@@ -2,7 +2,6 @@
 id: dcpv4pt2
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-03-core-set-2020-update-bulletin
 title: Core Set 2020 Update Bulletin
 published: '2019-07-03'
 column_slug: feature

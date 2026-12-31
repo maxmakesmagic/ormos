@@ -2,7 +2,6 @@
 id: g76vm8s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-world-championships-team-2-standings
 title: '2008 World Championships: Team 2 Standings'
 published: '2008-12-11'
 column_slug: event-coverage

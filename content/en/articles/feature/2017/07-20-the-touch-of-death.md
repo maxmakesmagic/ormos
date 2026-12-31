@@ -2,7 +2,6 @@
 id: 9f0s1gsp
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-20-the-touch-of-death
 title: The Touch of Death
 published: '2017-07-20'
 column_slug: feature

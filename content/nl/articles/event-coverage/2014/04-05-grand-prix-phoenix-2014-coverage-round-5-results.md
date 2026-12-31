@@ -2,7 +2,6 @@
 id: 5km3f6tq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/04-05-grand-prix-phoenix-2014-coverage-round-5-results
 title: Grand Prix Phoenix 2014 Coverage Round 5 Results
 published: '2014-04-05'
 column_slug: event-coverage

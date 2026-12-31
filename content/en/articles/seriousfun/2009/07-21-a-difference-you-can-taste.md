@@ -2,7 +2,6 @@
 id: j231yn67
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/07-21-a-difference-you-can-taste
 title: A Difference You Can Taste
 published: '2009-07-21'
 column_slug: seriousfun

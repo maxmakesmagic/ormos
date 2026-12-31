@@ -2,7 +2,6 @@
 id: nv7xctvc
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-08-wallpaper-of-the-week-overbeing-of-myth
 title: 'Wallpaper of the Week: Overbeing of Myth'
 published: '2008-08-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qh4mg30g
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-05-16'
 column_slug: null

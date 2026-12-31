@@ -2,7 +2,6 @@
 id: e54q2d27
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-5-feature-match
 title: ROUND 5 FEATURE MATCH
 published: '2014-10-10'
 column_slug: null

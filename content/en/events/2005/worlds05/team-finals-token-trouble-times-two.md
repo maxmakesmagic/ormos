@@ -2,7 +2,6 @@
 id: 3jntbbrb
 kind: event
 lang: en
-path: /en/events/2005/worlds05/team-finals-token-trouble-times-two
 title: 'Team Finals: Token Trouble Times Two'
 published: null
 column_slug: null

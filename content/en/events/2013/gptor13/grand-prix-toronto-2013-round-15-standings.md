@@ -2,7 +2,6 @@
 id: ydrptsrf
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-15-standings
 title: Grand Prix Toronto 2013 Round 15 Standings
 published: '2013-12-01'
 column_slug: null

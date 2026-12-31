@@ -2,7 +2,6 @@
 id: wn53hk7n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-06-the-outfit
 title: The Outfit
 published: '2011-06-06'
 column_slug: daily-deck

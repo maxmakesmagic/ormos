@@ -2,7 +2,6 @@
 id: czssv5d7
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-12-results
 title: Round 12 Results
 published: '2015-11-01'
 column_slug: event-coverage

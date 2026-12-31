@@ -2,7 +2,6 @@
 id: mffg5z17
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-10-feature-match-mike-long-v-masahiko-morita
 title: 'Round 10 Feature Match: Mike Long v. Masahiko Morita'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cb3f94ee
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/03-04-tour-de-alara
 title: Tour de Alara
 published: '2009-03-04'
 column_slug: from-the-lab

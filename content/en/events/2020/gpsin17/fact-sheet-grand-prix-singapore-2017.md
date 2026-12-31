@@ -2,7 +2,6 @@
 id: 2zfgz0qz
 kind: event
 lang: en
-path: /en/events/2020/gpsin17/fact-sheet-grand-prix-singapore-2017
 title: FACT SHEET GRAND PRIX SINGAPORE 2017
 published: null
 column_slug: null

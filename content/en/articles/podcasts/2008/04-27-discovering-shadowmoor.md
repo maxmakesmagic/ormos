@@ -2,7 +2,6 @@
 id: 45p19czp
 kind: article
 lang: en
-path: /en/articles/podcasts/2008/04-27-discovering-shadowmoor
 title: Discovering Shadowmoor
 published: '2008-04-27'
 column_slug: podcasts

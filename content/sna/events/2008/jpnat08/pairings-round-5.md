@@ -2,7 +2,6 @@
 id: 8wefeykm
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-5
 title: Pairings Round 5
 published: '2008-09-13'
 column_slug: null

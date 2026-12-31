@@ -2,7 +2,6 @@
 id: txt9sbkz
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/05-01-saturday-school-76
 title: 'Saturday School #76'
 published: '2004-05-01'
 column_slug: saturdayschool

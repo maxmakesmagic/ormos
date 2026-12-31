@@ -2,7 +2,6 @@
 id: 3qhyy0yj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/12-25-the-value-of-x
 title: The Value of X
 published: '2007-12-25'
 column_slug: seriousfun

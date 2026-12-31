@@ -2,7 +2,6 @@
 id: ny8bnh22
 kind: event
 lang: en
-path: /en/events/2020/modern-ptq-2018-03-26/modern-ptq
 title: Modern PTQ
 published: '2018-03-26'
 column_slug: null

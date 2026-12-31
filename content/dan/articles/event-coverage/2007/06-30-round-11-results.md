@@ -2,7 +2,6 @@
 id: 3z6zyzba
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-11-results
 title: Round 11 Results
 published: '2007-06-30'
 column_slug: event-coverage

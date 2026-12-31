@@ -2,7 +2,6 @@
 id: 9rwxt2xs
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-18-croatia-toni-portolan-modern
 title: 'Croatia: Toni Portolan – Modern'
 published: '2014-11-18'
 column_slug: decks

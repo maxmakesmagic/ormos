@@ -2,7 +2,6 @@
 id: 0my3dbv0
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/2003-grand-prix-kyoto-top-8-decks
 title: 2003 Grand Prix Kyoto Top 8 Decks
 published: null
 column_slug: null

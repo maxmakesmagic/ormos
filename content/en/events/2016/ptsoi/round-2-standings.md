@@ -2,7 +2,6 @@
 id: fwzzvnfs
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-04-22'
 column_slug: null

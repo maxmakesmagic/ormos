@@ -2,7 +2,6 @@
 id: h0fgjtqy
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/09-07-the-boros-legion-brings-the-beatings
 title: The Boros Legion Brings the Beatings
 published: '2005-09-07'
 column_slug: theplaysthething

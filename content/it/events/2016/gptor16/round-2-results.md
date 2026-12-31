@@ -2,7 +2,6 @@
 id: yhdyhtx9
 kind: event
 lang: it
-path: /it/events/2016/gptor16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-04-30'
 column_slug: null

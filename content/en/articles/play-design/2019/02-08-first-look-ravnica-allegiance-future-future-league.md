@@ -2,7 +2,6 @@
 id: vmc9776j
 kind: article
 lang: en
-path: /en/articles/play-design/2019/02-08-first-look-ravnica-allegiance-future-future-league
 title: 'First Look: Ravnica Allegiance Future Future League'
 published: '2019-02-08'
 column_slug: play-design

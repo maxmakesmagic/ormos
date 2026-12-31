@@ -2,7 +2,6 @@
 id: qn8rq0z2
 kind: event
 lang: en
-path: /en/events/2015/gplon15/last-chance-gpt-winners-at-grand-prix-london-2015
 title: Last-Chance GPT Winners at Grand Prix London 2015
 published: '2015-08-15'
 column_slug: null

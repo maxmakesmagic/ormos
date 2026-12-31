@@ -2,7 +2,6 @@
 id: sjnpk71d
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/05-25-grand-prix-guadalajara-round-5-standings
 title: Grand Prix Guadalajara Round 5 Standings
 published: '2013-05-25'
 column_slug: event-coverage

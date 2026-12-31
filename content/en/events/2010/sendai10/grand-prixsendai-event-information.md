@@ -2,7 +2,6 @@
 id: nf9ybzj1
 kind: event
 lang: en
-path: /en/events/2010/sendai10/grand-prixsendai-event-information
 title: Grand Prix–Sendai Event Information
 published: '2010-04-02'
 column_slug: null

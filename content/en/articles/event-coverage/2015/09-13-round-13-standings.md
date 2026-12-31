@@ -2,7 +2,6 @@
 id: 8gxwdgsg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-09-13'
 column_slug: event-coverage

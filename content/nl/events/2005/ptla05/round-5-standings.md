@@ -2,7 +2,6 @@
 id: 8wgwb481
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

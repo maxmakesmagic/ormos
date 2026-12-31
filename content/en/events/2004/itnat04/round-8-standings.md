@@ -2,7 +2,6 @@
 id: zt2j9mhw
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

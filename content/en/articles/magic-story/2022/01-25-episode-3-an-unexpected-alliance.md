@@ -2,7 +2,6 @@
 id: s1g2e689
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/01-25-episode-3-an-unexpected-alliance
 title: 'Episode 3: An Unexpected Alliance'
 published: '2022-01-25'
 column_slug: magic-story

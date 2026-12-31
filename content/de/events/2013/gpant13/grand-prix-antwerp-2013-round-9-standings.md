@@ -2,7 +2,6 @@
 id: kyywmn6t
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-9-standings
 title: Grand Prix Antwerp 2013 Round 9 Standings
 published: '2013-10-26'
 column_slug: null

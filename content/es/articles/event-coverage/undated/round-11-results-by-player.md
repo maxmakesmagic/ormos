@@ -2,7 +2,6 @@
 id: jkjejrt1
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-11-results-by-player
 title: Round 11 Results (by Player)
 published: null
 column_slug: event-coverage

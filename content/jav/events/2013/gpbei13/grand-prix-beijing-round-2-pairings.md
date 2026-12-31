@@ -2,7 +2,6 @@
 id: 9hw48p29
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-2-pairings
 title: Grand Prix Beijing Round 2 Pairings
 published: '2013-05-11'
 column_slug: null

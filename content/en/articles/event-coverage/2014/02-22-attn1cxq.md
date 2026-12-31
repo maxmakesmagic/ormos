@@ -2,7 +2,6 @@
 id: attn1cxq
 kind: article
 lang: en
-path: /en/articles/event-coverage/2014/02-22-attn1cxq
 title: プロツアー『神々の軍勢』 成績優秀者デッキリスト（モダン）
 published: '2014-02-22'
 column_slug: event-coverage

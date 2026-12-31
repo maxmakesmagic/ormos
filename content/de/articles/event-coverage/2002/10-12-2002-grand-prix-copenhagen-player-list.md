@@ -2,7 +2,6 @@
 id: k1k7fve1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-2002-grand-prix-copenhagen-player-list
 title: 2002 Grand Prix Copenhagen Player List
 published: '2002-10-12'
 column_slug: event-coverage

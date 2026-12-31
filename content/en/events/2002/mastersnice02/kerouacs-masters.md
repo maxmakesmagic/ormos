@@ -2,7 +2,6 @@
 id: v17pc4tg
 kind: event
 lang: en
-path: /en/events/2002/mastersnice02/kerouacs-masters
 title: Kerouac's Masters
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0cvj02nj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/06-10-wise-words
 title: 'Wise Words: スカージ雑感'
 published: '2003-06-10'
 column_slug: event-coverage

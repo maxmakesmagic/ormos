@@ -2,7 +2,6 @@
 id: gcfszhs3
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-11-09'
 column_slug: null

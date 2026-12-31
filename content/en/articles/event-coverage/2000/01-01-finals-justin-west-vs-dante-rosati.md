@@ -2,7 +2,6 @@
 id: 4hq9vfss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-justin-west-vs-dante-rosati
 title: 'Finals: Justin West vs. Dante Rosati'
 published: '2000-01-01'
 column_slug: event-coverage

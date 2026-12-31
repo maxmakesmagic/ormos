@@ -2,7 +2,6 @@
 id: rhacfmed
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-2-results-4
 title: Round 2 Results
 published: null
 column_slug: null

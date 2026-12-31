@@ -2,7 +2,6 @@
 id: agjm8atb
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

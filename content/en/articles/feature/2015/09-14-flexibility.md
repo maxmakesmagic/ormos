@@ -2,7 +2,6 @@
 id: 75xe5kj9
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-14-flexibility
 title: Flexibility
 published: '2015-09-14'
 column_slug: feature

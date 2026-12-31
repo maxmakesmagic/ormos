@@ -2,7 +2,6 @@
 id: 95fwq769
 kind: event
 lang: en
-path: /en/events/2018/pt25a/top-stories-of-pro-tour-25th-anniversary
 title: Top Stories of Pro Tour 25th Anniversary
 published: '2018-08-05'
 column_slug: null

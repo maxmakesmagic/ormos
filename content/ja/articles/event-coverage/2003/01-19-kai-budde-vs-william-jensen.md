@@ -2,7 +2,6 @@
 id: ab4s22c8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/01-19-kai-budde-vs-william-jensen
 title: '準々決勝: Kai Budde vs. William Jensen'
 published: '2003-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6rxghyhn
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-6rxghyhn
 title: Top 8 Decklists
 published: 2015-11-22
 event_code: null

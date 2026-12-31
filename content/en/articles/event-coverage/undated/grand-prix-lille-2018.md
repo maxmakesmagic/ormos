@@ -2,7 +2,6 @@
 id: 4jhnrvbs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-lille-2018
 title: Grand Prix Lille 2018
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fgvt041t
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-03-grand-prix-melbourne
 title: Grand Prix - Melbourne
 published: '2002-09-03'
 column_slug: feature

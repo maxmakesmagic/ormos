@@ -2,7 +2,6 @@
 id: p4py6wb3
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-23-knights-vs-dragons-decklists
 title: Knights vs. Dragons Decklists
 published: '2011-03-23'
 column_slug: arcana

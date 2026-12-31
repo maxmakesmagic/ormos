@@ -2,7 +2,6 @@
 id: 04qjqcsv
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-2-pairings
 title: Grand Prix Manchester 2014 Coverage Round 2 Pairings
 published: '2014-05-31'
 column_slug: null

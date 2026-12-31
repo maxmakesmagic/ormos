@@ -2,7 +2,6 @@
 id: pj2ys4dd
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/semifinals-the-best-limited-player-alive
 title: 'Semifinals: The Best Limited Player Alive'
 published: null
 column_slug: null

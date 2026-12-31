@@ -2,7 +2,6 @@
 id: txn5xaxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-8-pairings
 title: Round 8 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

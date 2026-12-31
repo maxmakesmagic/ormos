@@ -2,7 +2,6 @@
 id: 0n4th6b6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/04-02-red-elemental-blast-from-the-past
 title: Red Elemental Blast from the Past
 published: '2013-04-02'
 column_slug: seriousfun

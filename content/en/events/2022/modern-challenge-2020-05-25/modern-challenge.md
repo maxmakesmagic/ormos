@@ -2,7 +2,6 @@
 id: h2v2v130
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2020-05-25/modern-challenge
 title: Modern Challenge
 published: '2020-05-25'
 column_slug: null

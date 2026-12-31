@@ -2,7 +2,6 @@
 id: y64sgv4k
 kind: event
 lang: cat
-path: /cat/events/2016/sealed-kld-block-champs-2016-11-06/sealed-kld-block-champs
 title: Sealed KLD Block Champs
 published: '2016-11-06'
 column_slug: null

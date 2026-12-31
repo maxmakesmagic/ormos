@@ -2,7 +2,6 @@
 id: j7gdnm20
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-29-plan-b
 title: Plan B
 published: '2010-01-29'
 column_slug: feature

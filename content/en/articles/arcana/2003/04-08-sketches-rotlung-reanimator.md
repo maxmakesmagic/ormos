@@ -2,7 +2,6 @@
 id: 0n36c7m6
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-08-sketches-rotlung-reanimator
 title: 'Sketches: Rotlung Reanimator'
 published: '2003-04-08'
 column_slug: arcana

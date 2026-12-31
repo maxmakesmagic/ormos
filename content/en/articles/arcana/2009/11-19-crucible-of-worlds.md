@@ -2,7 +2,6 @@
 id: pmf9rnt2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-19-crucible-of-worlds
 title: Crucible of Worlds
 published: '2009-11-19'
 column_slug: arcana

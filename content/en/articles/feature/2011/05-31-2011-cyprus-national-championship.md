@@ -2,7 +2,6 @@
 id: gk50h1hk
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-31-2011-cyprus-national-championship
 title: 2011 Cyprus National Championship
 published: '2011-05-31'
 column_slug: feature

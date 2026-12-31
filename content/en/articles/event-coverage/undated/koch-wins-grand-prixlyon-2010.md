@@ -2,7 +2,6 @@
 id: nmp6g9ad
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/koch-wins-grand-prixlyon-2010
 title: Koch Wins Grand Prix–Lyon 2010
 published: null
 column_slug: event-coverage

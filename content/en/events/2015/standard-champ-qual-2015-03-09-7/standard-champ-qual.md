@@ -2,7 +2,6 @@
 id: 6yvg90zy
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-03-09-7/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-09'
 column_slug: null

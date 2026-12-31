@@ -2,7 +2,6 @@
 id: p9qtrbx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-extended-trial-decklists
 title: Extended Trial Decklists
 published: '2000-01-01'
 column_slug: event-coverage

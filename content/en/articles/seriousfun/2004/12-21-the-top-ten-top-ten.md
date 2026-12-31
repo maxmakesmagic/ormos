@@ -2,7 +2,6 @@
 id: 0b24kpdh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/12-21-the-top-ten-top-ten
 title: The Top Ten Top Ten
 published: '2004-12-21'
 column_slug: seriousfun

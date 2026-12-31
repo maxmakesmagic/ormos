@@ -2,7 +2,6 @@
 id: mrjh567a
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-1-dromoka-results
 title: ROUND 1 DROMOKA RESULTS
 published: '2015-06-13'
 column_slug: null

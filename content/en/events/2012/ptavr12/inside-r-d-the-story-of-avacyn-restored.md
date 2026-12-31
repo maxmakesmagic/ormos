@@ -2,7 +2,6 @@
 id: hj8nxz28
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/inside-r-d-the-story-of-avacyn-restored
 title: 'Inside R&D: The Story of Avacyn Restored'
 published: '2012-05-11'
 column_slug: null

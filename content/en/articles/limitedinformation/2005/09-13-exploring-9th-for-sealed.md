@@ -2,7 +2,6 @@
 id: 47qb8bgs
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/09-13-exploring-9th-for-sealed
 title: Exploring 9th for Sealed
 published: '2005-09-13'
 column_slug: limitedinformation

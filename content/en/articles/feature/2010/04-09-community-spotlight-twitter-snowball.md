@@ -2,7 +2,6 @@
 id: 8b4j5p2q
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-09-community-spotlight-twitter-snowball
 title: 'Community Spotlight: Twitter Snowball'
 published: '2010-04-09'
 column_slug: feature

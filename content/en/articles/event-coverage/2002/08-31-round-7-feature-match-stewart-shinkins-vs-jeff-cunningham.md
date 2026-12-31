@@ -2,7 +2,6 @@
 id: 0cgvtynw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-7-feature-match-stewart-shinkins-vs-jeff-cunningham
 title: 'Round 7 Feature Match: Stewart Shinkins vs Jeff Cunningham'
 published: '2002-08-31'
 column_slug: event-coverage

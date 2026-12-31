@@ -2,7 +2,6 @@
 id: ef1d7e9c
 kind: article
 lang: en
-path: /en/articles/duelist-the-library-of-leng/1996/09-autumn-willow-caretaker-of-the-wood
 title: Autumn Willow, Caretaker of the Wood
 published: '1996'
 column_slug: duelist-the-library-of-leng

@@ -2,7 +2,6 @@
 id: zgkgsqe2
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-day-four-wrap-up
 title: 'Video Feature: Day Four Wrap-up'
 published: '2011-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p3yqjscz
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/01-02-from-the-grave-risen
 title: From the Grave Risen
 published: '2002-01-02'
 column_slug: uncommonknowledge

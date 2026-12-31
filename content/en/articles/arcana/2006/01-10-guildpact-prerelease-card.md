@@ -2,7 +2,6 @@
 id: mpsrkeq2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-10-guildpact-prerelease-card
 title: Guildpact Prerelease Card
 published: '2006-01-10'
 column_slug: arcana

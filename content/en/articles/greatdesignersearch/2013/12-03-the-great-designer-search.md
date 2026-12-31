@@ -2,7 +2,6 @@
 id: t313e01t
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-great-designer-search
 title: The Great Designer Search
 published: '2013-12-03'
 column_slug: greatdesignersearch

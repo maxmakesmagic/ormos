@@ -2,7 +2,6 @@
 id: 947gn1k1
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/05-14-all-about-the-windbrisk-heights
 title: All About the Windbrisk Heights
 published: '2009-05-14'
 column_slug: top-decks

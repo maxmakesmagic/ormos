@@ -2,7 +2,6 @@
 id: aj15y06j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-gary-wise-vs-antoine-ruel
 title: 'Round 1 Feature Match: Gary Wise vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

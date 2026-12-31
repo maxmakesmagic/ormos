@@ -2,7 +2,6 @@
 id: z1hwec8x
 kind: event
 lang: nl
-path: /nl/events/2006/gptoro06/live-coverage-of-2006-grand-prix-toronto-9
 title: Live Coverage of 2006 Grand Prix-Toronto
 published: null
 column_slug: null

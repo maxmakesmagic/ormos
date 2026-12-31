@@ -2,7 +2,6 @@
 id: zzvv8d0q
 kind: event
 lang: it
-path: /it/events/2013/gplou13/grand-prix-louisville-2013-round-14-standings
 title: Grand Prix Louisville 2013 Round 14 Standings
 published: '2013-10-20'
 column_slug: null

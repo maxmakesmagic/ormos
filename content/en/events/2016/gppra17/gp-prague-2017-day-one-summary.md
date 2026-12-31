@@ -2,7 +2,6 @@
 id: cxmzwzxk
 kind: event
 lang: en
-path: /en/events/2016/gppra17/gp-prague-2017-day-one-summary
 title: GP Prague 2017 Day One Summary
 published: '2017-01-28'
 column_slug: null

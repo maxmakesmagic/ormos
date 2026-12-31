@@ -2,7 +2,6 @@
 id: ms37a5sp
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/06-09-changes
 title: Changes
 published: '2017-06-09'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: c1s4fz3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-15-all-time-mvps-defined
 title: 'All-Time MVPs: Defined'
 published: '2003-08-15'
 column_slug: event-coverage

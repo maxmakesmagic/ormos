@@ -2,7 +2,6 @@
 id: fzaaefq1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/03-19-31-flavors-and-then-some
 title: 31 Flavors and Then Some
 published: '2002-03-19'
 column_slug: seriousfun

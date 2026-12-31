@@ -2,7 +2,6 @@
 id: 4qg2kxd5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/09-27-a-different-brand-of-flexible
 title: A Different Brand of Flexible
 published: '2007-09-27'
 column_slug: swimmingwithsharks

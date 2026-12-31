@@ -2,7 +2,6 @@
 id: sc5c036b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-round-4-feature-match-diyana-abdul-rahman-vs-tomoharu-saito-ub-vs-naya
 title: Round 4 Feature Match – Diyana Abdul Rahman vs Tomoharu Saito (UB vs Naya)
 published: '2014-01-26'
 column_slug: event-coverage

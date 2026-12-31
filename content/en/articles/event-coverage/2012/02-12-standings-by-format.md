@@ -2,7 +2,6 @@
 id: 71xpvs9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-12-standings-by-format
 title: Standings by Format
 published: '2012-02-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vwrncvv1
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2018-04-09/pauper-challenge
 title: Pauper Challenge
 published: '2018-04-09'
 column_slug: null

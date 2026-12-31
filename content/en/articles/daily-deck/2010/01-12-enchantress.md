@@ -2,7 +2,6 @@
 id: jv3fsf4c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-12-enchantress
 title: Enchantress
 published: '2010-01-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: tgx0v15k
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

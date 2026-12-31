@@ -2,7 +2,6 @@
 id: z7270k19
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-9-standings
 title: 'Grand-Prix Kobe: Round 9 Standings'
 published: null
 column_slug: null

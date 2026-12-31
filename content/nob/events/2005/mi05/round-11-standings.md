@@ -2,7 +2,6 @@
 id: 9yf2mxp6
 kind: event
 lang: nob
-path: /nob/events/2005/mi05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

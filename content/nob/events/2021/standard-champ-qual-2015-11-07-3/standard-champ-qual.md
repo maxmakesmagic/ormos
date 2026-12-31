@@ -2,7 +2,6 @@
 id: 28am86e3
 kind: event
 lang: nob
-path: /nob/events/2021/standard-champ-qual-2015-11-07-3/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-07'
 column_slug: null

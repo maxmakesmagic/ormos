@@ -2,7 +2,6 @@
 id: epwzkgm9
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-06-grand-prixoakland-event-information
 title: Grand Prix–Oakland Event Information
 published: '2010-01-06'
 column_slug: feature

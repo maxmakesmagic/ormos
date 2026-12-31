@@ -2,7 +2,6 @@
 id: zzerhspe
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-27-classic-challenge-106458610
 title: 'Classic Challenge #106458610'
 published: '2010-03-27'
 column_slug: magic-online-results

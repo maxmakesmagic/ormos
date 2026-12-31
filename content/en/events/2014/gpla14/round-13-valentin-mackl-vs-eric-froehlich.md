@@ -2,7 +2,6 @@
 id: vw32406v
 kind: event
 lang: en
-path: /en/events/2014/gpla14/round-13-valentin-mackl-vs-eric-froehlich
 title: 'ROUND 13: VALENTIN MACKL VS. ERIC FROEHLICH'
 published: '2014-10-19'
 column_slug: null

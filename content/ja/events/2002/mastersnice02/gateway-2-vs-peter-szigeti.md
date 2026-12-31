@@ -2,7 +2,6 @@
 id: akkd9y31
 kind: event
 lang: ja
-path: /ja/events/2002/mastersnice02/gateway-2-vs-peter-szigeti
 title: 'Gateway ラウンド 2: 岡本尋 vs. Peter Szigeti'
 published: null
 column_slug: null

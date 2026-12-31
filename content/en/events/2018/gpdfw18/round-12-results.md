@@ -2,7 +2,6 @@
 id: gp79qken
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-12-results
 title: Round 12 Results
 published: '2018-05-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m5g1s0zj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-round-10-pairings-by-player
 title: Round 10 Pairings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

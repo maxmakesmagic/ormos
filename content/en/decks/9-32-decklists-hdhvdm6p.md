@@ -2,7 +2,6 @@
 id: hdhvdm6p
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-hdhvdm6p
 title: 9-32 Decklists
 published: 2016-06-26
 event_code: null

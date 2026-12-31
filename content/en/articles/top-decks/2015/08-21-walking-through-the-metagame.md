@@ -2,7 +2,6 @@
 id: 7gmhc5pp
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/08-21-walking-through-the-metagame
 title: Walking Through the Metagame
 published: '2015-08-21'
 column_slug: top-decks

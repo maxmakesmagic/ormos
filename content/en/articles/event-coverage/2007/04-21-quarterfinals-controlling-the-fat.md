@@ -2,7 +2,6 @@
 id: q8vsf8x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-quarterfinals-controlling-the-fat
 title: 'Quarterfinals: Controlling the Fat'
 published: '2007-04-21'
 column_slug: event-coverage

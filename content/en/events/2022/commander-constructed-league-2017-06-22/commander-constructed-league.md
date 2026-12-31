@@ -2,7 +2,6 @@
 id: km34bshd
 kind: event
 lang: en
-path: /en/events/2022/commander-constructed-league-2017-06-22/commander-constructed-league
 title: Commander Constructed League
 published: '2017-06-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xhk2d494
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-08-announcement-the-block
 title: 'Announcement: The Block'
 published: '2004-04-08'
 column_slug: arcana

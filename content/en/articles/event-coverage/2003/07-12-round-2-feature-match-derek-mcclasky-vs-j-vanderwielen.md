@@ -2,7 +2,6 @@
 id: 13pgh7c9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-2-feature-match-derek-mcclasky-vs-j-vanderwielen
 title: 'Round 2 Feature Match: Derek McClasky vs. J Vanderwielen'
 published: '2003-07-12'
 column_slug: event-coverage

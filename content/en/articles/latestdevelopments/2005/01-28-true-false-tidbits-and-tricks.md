@@ -2,7 +2,6 @@
 id: ec2bc3ds
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/01-28-true-false-tidbits-and-tricks
 title: True, False, Tidbits, and Tricks
 published: '2005-01-28'
 column_slug: latestdevelopments

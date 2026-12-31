@@ -2,7 +2,6 @@
 id: 3mwg8g6g
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-09-question-marks-episode-two-dont-you-knowa-its-gomazoas
 title: 'Question Marks, Episode Two: Don''t You Knowa, It''s Gomazoas!'
 published: '2015-12-09'
 column_slug: arcana

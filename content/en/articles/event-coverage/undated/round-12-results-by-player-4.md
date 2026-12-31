@@ -2,7 +2,6 @@
 id: bnacx2j3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-results-by-player-4
 title: Round 12 Results (by Player)
 published: null
 column_slug: event-coverage

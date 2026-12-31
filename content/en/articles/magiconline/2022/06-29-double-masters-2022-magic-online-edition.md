@@ -2,7 +2,6 @@
 id: 4effa4b7
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/06-29-double-masters-2022-magic-online-edition
 title: 'Double Masters 2022: Magic Online Edition'
 published: '2022-06-29'
 column_slug: magiconline

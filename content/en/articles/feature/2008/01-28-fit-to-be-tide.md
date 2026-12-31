@@ -2,7 +2,6 @@
 id: fd64metc
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-28-fit-to-be-tide
 title: Fit To Be 'Tide
 published: '2008-01-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kwy8bzgy
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-14-results
 title: Grand Prix Taipei Round 14 Results
 published: '2012-11-25'
 column_slug: null

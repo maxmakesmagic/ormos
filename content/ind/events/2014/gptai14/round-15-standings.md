@@ -2,7 +2,6 @@
 id: 1kr6xj2c
 kind: event
 lang: ind
-path: /ind/events/2014/gptai14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-07-27'
 column_slug: null

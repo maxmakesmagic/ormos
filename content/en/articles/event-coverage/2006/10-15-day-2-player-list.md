@@ -2,7 +2,6 @@
 id: k8ew2waw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-15-day-2-player-list
 title: Day 2 Player List
 published: '2006-10-15'
 column_slug: event-coverage

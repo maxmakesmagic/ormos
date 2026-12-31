@@ -2,7 +2,6 @@
 id: 9v80e6xr
 kind: event
 lang: jav
-path: /jav/events/2007/gpkra07/round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: null
 column_slug: null

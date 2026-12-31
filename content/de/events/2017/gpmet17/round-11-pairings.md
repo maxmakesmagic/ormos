@@ -2,7 +2,6 @@
 id: zf8e4vf0
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-08-27'
 column_slug: null

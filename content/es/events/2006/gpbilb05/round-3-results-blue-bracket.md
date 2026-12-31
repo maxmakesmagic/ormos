@@ -2,7 +2,6 @@
 id: ks0wppr7
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-3-results-blue-bracket
 title: Round 3 Results (Blue Bracket)
 published: null
 column_slug: null

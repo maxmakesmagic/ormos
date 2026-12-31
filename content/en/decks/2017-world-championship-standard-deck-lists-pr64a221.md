@@ -2,7 +2,6 @@
 id: pr64a221
 kind: deck
 lang: en
-path: /en/decks/2017-world-championship-standard-deck-lists-pr64a221
 title: 2017 World Championship Standard Deck Lists
 published: 2017-10-06
 event_code: null

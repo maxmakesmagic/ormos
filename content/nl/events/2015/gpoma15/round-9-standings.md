@@ -2,7 +2,6 @@
 id: bqd4g8dw
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-01-10'
 column_slug: null

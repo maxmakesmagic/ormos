@@ -2,7 +2,6 @@
 id: 74s1q2mg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-11-pro-tour-houston
 title: Pro Tour - Houston
 published: '2002-11-11'
 column_slug: arcana

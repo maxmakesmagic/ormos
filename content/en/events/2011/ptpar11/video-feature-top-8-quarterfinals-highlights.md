@@ -2,7 +2,6 @@
 id: 6a9bd0b0
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-top-8-quarterfinals-highlights
 title: 'Video Feature: Top 8 Quarterfinals Highlights'
 published: '2011-02-13'
 column_slug: null

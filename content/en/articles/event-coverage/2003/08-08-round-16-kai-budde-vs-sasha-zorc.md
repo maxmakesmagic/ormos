@@ -2,7 +2,6 @@
 id: 6a9zhgrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-16-kai-budde-vs-sasha-zorc
 title: 'Round 16: Kai Budde vs. Sasha Zorc'
 published: '2003-08-08'
 column_slug: event-coverage

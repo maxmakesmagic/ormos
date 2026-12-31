@@ -2,7 +2,6 @@
 id: e6swt2qv
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-7-white-pairings
 title: ROUND 7 WHITE PAIRINGS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 19719ycr
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-14-results
 title: Round 14 Results
 published: '2006-08-12'
 column_slug: event-coverage

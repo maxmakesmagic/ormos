@@ -2,7 +2,6 @@
 id: sp9nahrk
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-02-a-first-look-pride-across-the-multiverse
 title: 'A First Look: Pride Across the Multiverse'
 published: '2022-05-02'
 column_slug: feature

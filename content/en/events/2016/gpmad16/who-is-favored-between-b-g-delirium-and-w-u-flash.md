@@ -2,7 +2,6 @@
 id: ee340qpk
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/who-is-favored-between-b-g-delirium-and-w-u-flash
 title: Who is favored between B/G Delirium and W/U Flash?
 published: '2016-12-03'
 column_slug: null

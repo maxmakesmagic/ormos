@@ -2,7 +2,6 @@
 id: qxxswqv5
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-2001-french-nationals
 title: 2001 French Nationals
 published: '2000-01-01'
 column_slug: event-coverage

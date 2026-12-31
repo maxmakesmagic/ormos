@@ -2,7 +2,6 @@
 id: nykyca6f
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-round-8-pairings
 title: Round 8 Pairings
 published: '2013-11-02'
 column_slug: feature

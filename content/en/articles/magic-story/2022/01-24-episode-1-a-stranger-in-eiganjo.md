@@ -2,7 +2,6 @@
 id: aq2dyjb8
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/01-24-episode-1-a-stranger-in-eiganjo
 title: 'Episode 1: A Stranger in Eiganjo'
 published: '2022-01-24'
 column_slug: magic-story

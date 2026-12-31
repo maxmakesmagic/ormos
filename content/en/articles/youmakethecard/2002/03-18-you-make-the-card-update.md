@@ -2,7 +2,6 @@
 id: k7838gj0
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/03-18-you-make-the-card-update
 title: You Make The Card Update
 published: '2002-03-18'
 column_slug: youmakethecard

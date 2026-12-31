@@ -2,7 +2,6 @@
 id: vsc4s3ft
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-06-09'
 column_slug: null

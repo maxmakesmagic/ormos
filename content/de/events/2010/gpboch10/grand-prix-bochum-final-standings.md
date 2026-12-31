@@ -2,7 +2,6 @@
 id: r2qxv6cb
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-final-standings
 title: 'Grand Prix Bochum: Final Standings'
 published: '2010-10-31'
 column_slug: null

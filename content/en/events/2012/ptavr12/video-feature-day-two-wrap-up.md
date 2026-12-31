@@ -2,7 +2,6 @@
 id: rk0t5nvr
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2012-05-12'
 column_slug: null

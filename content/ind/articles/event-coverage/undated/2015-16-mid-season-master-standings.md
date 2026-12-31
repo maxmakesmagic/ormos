@@ -2,7 +2,6 @@
 id: 3n5n8x18
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/undated/2015-16-mid-season-master-standings
 title: 2015-16 Mid-Season Master Standings
 published: null
 column_slug: event-coverage

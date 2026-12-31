@@ -2,7 +2,6 @@
 id: znjvptha
 kind: event
 lang: en
-path: /en/events/2002/usnat02/draft-2-pods-6
 title: Draft 2 Pods
 published: null
 column_slug: null

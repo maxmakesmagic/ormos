@@ -2,7 +2,6 @@
 id: mx2a2p4m
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-12-sol-malka-vs-noah-weil
 title: 'Round 12: Sol Malka vs. Noah Weil'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qh9dg0kj
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/decklists-a-d
 title: 'Decklists: A-D'
 published: null
 column_slug: null

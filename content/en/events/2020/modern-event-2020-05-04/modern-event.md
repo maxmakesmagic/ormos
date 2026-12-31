@@ -2,7 +2,6 @@
 id: 1c9vxms0
 kind: event
 lang: en
-path: /en/events/2020/modern-event-2020-05-04/modern-event
 title: Modern Event
 published: '2020-05-04'
 column_slug: null

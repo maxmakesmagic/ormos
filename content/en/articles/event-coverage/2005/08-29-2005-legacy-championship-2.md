@@ -2,7 +2,6 @@
 id: 1qed89ey
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-29-2005-legacy-championship-2
 title: 2005 Legacy Championship
 published: '2005-08-29'
 column_slug: event-coverage

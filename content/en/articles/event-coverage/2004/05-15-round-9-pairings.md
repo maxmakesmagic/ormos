@@ -2,7 +2,6 @@
 id: ba3ncyka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-9-pairings
 title: Round 9 Pairings
 published: '2004-05-15'
 column_slug: event-coverage

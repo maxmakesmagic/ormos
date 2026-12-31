@@ -2,7 +2,6 @@
 id: 8pze6yk0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-coverage-of-grand-prix-beijing
 title: Coverage of Grand Prix Beijing
 published: '2014-03-29'
 column_slug: event-coverage

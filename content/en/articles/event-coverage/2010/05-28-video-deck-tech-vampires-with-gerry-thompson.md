@@ -2,7 +2,6 @@
 id: b8ezm0bw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-video-deck-tech-vampires-with-gerry-thompson
 title: 'Video Deck Tech: Vampires with Gerry Thompson'
 published: '2010-05-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: yqah44nf
 kind: event
 lang: en
-path: /en/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-15-results
 title: Grand Prix Oklahoma City 2013 Round 15 Results
 published: '2013-10-06'
 column_slug: null

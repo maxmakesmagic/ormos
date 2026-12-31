@@ -2,7 +2,6 @@
 id: b5krc8q7
 kind: event
 lang: en
-path: /en/events/2010/ptams10/standard-saturday
 title: 'Standard: Saturday'
 published: '2010-09-04'
 column_slug: null

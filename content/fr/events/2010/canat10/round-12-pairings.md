@@ -2,7 +2,6 @@
 id: pznztptb
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-07-24'
 column_slug: null

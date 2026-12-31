@@ -2,7 +2,6 @@
 id: gmegjf5e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-24-a-vexing-proposition
 title: A Vexing Proposition
 published: '2008-09-24'
 column_slug: daily-deck

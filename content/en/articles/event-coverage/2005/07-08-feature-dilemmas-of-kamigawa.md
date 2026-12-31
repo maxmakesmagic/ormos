@@ -2,7 +2,6 @@
 id: z61vvptf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-dilemmas-of-kamigawa
 title: 'Feature: Dilemmas of Kamigawa'
 published: '2005-07-08'
 column_slug: event-coverage

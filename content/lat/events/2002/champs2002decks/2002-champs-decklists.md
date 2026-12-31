@@ -2,7 +2,6 @@
 id: 7n4rkk4k
 kind: event
 lang: lat
-path: /lat/events/2002/champs2002decks/2002-champs-decklists
 title: 2002 Champs Decklists
 published: '2002-11-12'
 column_slug: null

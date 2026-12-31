@@ -2,7 +2,6 @@
 id: 1q6cbg6m
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-07-how-to-build-midrange
 title: How to Build Midrange
 published: '2017-02-07'
 column_slug: feature

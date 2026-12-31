@@ -2,7 +2,6 @@
 id: bhhx2zhn
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-bhhx2zhn
 title: 9-32 Decklists
 published: 2017-05-21
 event_code: null

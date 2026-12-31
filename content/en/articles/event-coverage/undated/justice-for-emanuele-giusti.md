@@ -2,7 +2,6 @@
 id: rp8r9fg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/justice-for-emanuele-giusti
 title: Justice for Emanuele Giusti!
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qc5p34df
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-06-24'
 column_slug: null

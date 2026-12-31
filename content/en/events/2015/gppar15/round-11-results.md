@@ -2,7 +2,6 @@
 id: m1hwktyn
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-10'
 column_slug: null

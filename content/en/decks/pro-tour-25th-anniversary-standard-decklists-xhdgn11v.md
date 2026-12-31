@@ -2,7 +2,6 @@
 id: xhdgn11v
 kind: deck
 lang: en
-path: /en/decks/pro-tour-25th-anniversary-standard-decklists-xhdgn11v
 title: Pro Tour 25th Anniversary Standard Decklists
 published: 2018-08-05
 event_code: null

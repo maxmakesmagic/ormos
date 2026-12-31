@@ -2,7 +2,6 @@
 id: wr3qqaev
 kind: event
 lang: en
-path: /en/events/2016/gppor16/free-kittens-take-one
 title: Free Kittens, Take One!
 published: '2016-08-14'
 column_slug: null

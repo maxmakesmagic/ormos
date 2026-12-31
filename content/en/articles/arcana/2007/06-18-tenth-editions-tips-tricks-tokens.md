@@ -2,7 +2,6 @@
 id: kt2tf938
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-18-tenth-editions-tips-tricks-tokens
 title: Tenth Edition's Tips, Tricks, & Tokens
 published: '2007-06-18'
 column_slug: arcana

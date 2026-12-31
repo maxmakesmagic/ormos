@@ -2,7 +2,6 @@
 id: rzkwnf2b
 kind: event
 lang: en
-path: /en/events/2020/standard-showcase-challenge-2020-07-12/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2020-07-12'
 column_slug: null

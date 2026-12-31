@@ -2,7 +2,6 @@
 id: 1etmfp48
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-28-more-magic-2013-packaging
 title: More Magic 2013 Packaging
 published: '2012-06-28'
 column_slug: arcana

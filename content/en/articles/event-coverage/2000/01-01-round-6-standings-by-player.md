@@ -2,7 +2,6 @@
 id: 101vfevt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-standings-by-player
 title: Round 6 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

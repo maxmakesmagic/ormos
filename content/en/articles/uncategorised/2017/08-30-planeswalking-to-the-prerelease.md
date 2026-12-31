@@ -2,7 +2,6 @@
 id: s3v4jt2y
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/08-30-planeswalking-to-the-prerelease
 title: Planeswalking to the Prerelease
 published: '2017-08-30'
 column_slug: uncategorised

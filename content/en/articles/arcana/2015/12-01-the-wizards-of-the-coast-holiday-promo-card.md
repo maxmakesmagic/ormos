@@ -2,7 +2,6 @@
 id: byppr03h
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-01-the-wizards-of-the-coast-holiday-promo-card
 title: The Wizards of the Coast Holiday Promo Card
 published: '2015-12-01'
 column_slug: arcana

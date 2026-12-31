@@ -2,7 +2,6 @@
 id: ykk7479b
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/semifinals-aaron-breider-vs-matt-cory
 title: 'Semifinals: Aaron Breider vs. Matt Cory'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gc42cjwb
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-19-paupfinity
 title: Paupfinity
 published: '2009-05-19'
 column_slug: feature

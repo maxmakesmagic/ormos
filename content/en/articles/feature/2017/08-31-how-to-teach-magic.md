@@ -2,7 +2,6 @@
 id: mkdfgjvf
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-31-how-to-teach-magic
 title: How to Teach Magic
 published: '2017-08-31'
 column_slug: feature

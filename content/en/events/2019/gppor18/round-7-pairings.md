@@ -2,7 +2,6 @@
 id: p9vsfh62
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-12-06'
 column_slug: null

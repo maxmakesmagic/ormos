@@ -2,7 +2,6 @@
 id: wb682te3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-10-7-land-belcher
 title: 7-Land Belcher
 published: '2013-12-10'
 column_slug: daily-deck

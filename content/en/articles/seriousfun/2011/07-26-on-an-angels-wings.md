@@ -2,7 +2,6 @@
 id: 64s03vt4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/07-26-on-an-angels-wings
 title: On an Angel's Wings
 published: '2011-07-26'
 column_slug: seriousfun

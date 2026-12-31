@@ -2,7 +2,6 @@
 id: p2k4ycss
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/12-12-odds-ends-the-brothers-war
 title: 'Odds & Ends: The Brothers'' War'
 published: '2022-12-12'
 column_slug: makingmagic

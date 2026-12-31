@@ -2,7 +2,6 @@
 id: y30f2vkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-pairings-round-14
 title: Pairings Round 14
 published: '2011-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kgpzw93c
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/standings-round-10
 title: Standings Round 10
 published: '2008-11-21'
 column_slug: null

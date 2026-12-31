@@ -2,7 +2,6 @@
 id: nvy2082f
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-16-the-cluestones
 title: The Cluestones
 published: '2013-04-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wft5sk9f
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-29-born-of-the-gods-intro-pack-decklists
 title: Born of the Gods Intro Pack Decklists
 published: '2014-01-29'
 column_slug: arcana

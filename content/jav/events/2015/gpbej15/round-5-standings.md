@@ -2,7 +2,6 @@
 id: zas5v948
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-5-standings
 title: Round 5 Standings
 published: '2015-10-24'
 column_slug: null

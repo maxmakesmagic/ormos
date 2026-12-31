@@ -2,7 +2,6 @@
 id: e343ymj0
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-28-the-miniature-modern-metagame
 title: THE MINIATURE MODERN METAGAME
 published: '2014-03-28'
 column_slug: magiconline

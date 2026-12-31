@@ -2,7 +2,6 @@
 id: 9m1s5v2t
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/top-8-decks
 title: Top 8 Decks
 published: null
 column_slug: null

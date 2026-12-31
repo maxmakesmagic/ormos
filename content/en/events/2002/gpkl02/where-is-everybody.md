@@ -2,7 +2,6 @@
 id: knrjeahs
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/where-is-everybody
 title: Where Is Everybody?
 published: null
 column_slug: null

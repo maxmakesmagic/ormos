@@ -2,7 +2,6 @@
 id: zqbb4v7v
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-round-13-results
 title: Grand Prix Calgary Round 13 Results
 published: '2013-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c9pg7246
 kind: event
 lang: nob
-path: /nob/events/2015/gpoma15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2015-01-10'
 column_slug: null

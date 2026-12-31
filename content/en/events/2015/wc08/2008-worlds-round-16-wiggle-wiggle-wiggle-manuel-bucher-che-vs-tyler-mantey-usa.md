@@ -2,7 +2,6 @@
 id: 58ht9d3z
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-round-16-wiggle-wiggle-wiggle-manuel-bucher-che-vs-tyler-mantey-usa
 title: '2008 WORLDS ROUND 16: WIGGLE, WIGGLE, WIGGLE! - MANUEL BUCHER (CHE) VS TYLER
   MANTEY (USA)'
 published: '2008-12-13'

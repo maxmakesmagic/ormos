@@ -2,7 +2,6 @@
 id: jd84y2sf
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-4-standings
 title: Round 4 Standings
 published: '2019-01-09'
 column_slug: null

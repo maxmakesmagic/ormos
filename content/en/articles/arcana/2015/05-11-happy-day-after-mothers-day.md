@@ -2,7 +2,6 @@
 id: 6ztv7fa8
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-11-happy-day-after-mothers-day
 title: Happy (Day After) Mother's Day!
 published: '2015-05-11'
 column_slug: arcana

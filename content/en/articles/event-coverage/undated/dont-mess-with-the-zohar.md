@@ -2,7 +2,6 @@
 id: 6d63qdyz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dont-mess-with-the-zohar
 title: Don't Mess with the Zohar!
 published: null
 column_slug: event-coverage

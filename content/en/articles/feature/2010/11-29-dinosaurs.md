@@ -2,7 +2,6 @@
 id: rs49946w
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-29-dinosaurs
 title: Dinosaurs
 published: '2010-11-29'
 column_slug: feature

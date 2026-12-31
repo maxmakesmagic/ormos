@@ -2,7 +2,6 @@
 id: jtn46vgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-grand-prix-singapore-recap
 title: Grand Prix Singapore Recap
 published: '2015-12-16'
 column_slug: event-coverage

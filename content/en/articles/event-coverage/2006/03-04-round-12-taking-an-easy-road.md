@@ -2,7 +2,6 @@
 id: 336tf0c7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-12-taking-an-easy-road
 title: 'Round 12: Taking an Easy Road'
 published: '2006-03-04'
 column_slug: event-coverage

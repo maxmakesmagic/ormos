@@ -2,7 +2,6 @@
 id: 5qf5a6kb
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/draft-report
 title: Draft Report：大礒 正嗣
 published: null
 column_slug: null

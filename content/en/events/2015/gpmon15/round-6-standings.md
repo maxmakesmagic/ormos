@@ -2,7 +2,6 @@
 id: cc8h5g6a
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-07-04'
 column_slug: null

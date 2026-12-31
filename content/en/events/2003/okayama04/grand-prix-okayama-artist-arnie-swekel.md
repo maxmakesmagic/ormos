@@ -2,7 +2,6 @@
 id: 690zxqhd
 kind: event
 lang: en
-path: /en/events/2003/okayama04/grand-prix-okayama-artist-arnie-swekel
 title: 'Grand Prix Okayama Artist: Arnie Swekel'
 published: null
 column_slug: null

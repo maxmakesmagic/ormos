@@ -2,7 +2,6 @@
 id: 79ycs1mv
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2019-10-23/pauper-league
 title: Pauper League
 published: '2019-10-23'
 column_slug: null

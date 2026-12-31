@@ -2,7 +2,6 @@
 id: q2n7chr9
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/07-16-origins-evolutions
 title: Origins Evolutions
 published: '2015-07-16'
 column_slug: command-tower

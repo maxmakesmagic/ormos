@@ -2,7 +2,6 @@
 id: njadcss9
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-14-becoming-a-champion
 title: Becoming a Champion
 published: '2004-09-14'
 column_slug: feature

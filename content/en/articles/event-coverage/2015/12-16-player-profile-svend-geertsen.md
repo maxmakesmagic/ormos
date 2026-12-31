@@ -2,7 +2,6 @@
 id: nnbnf8jm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-svend-geertsen
 title: 'Player Profile: Svend Geertsen'
 published: '2015-12-16'
 column_slug: event-coverage

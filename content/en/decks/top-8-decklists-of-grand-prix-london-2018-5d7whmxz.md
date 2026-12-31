@@ -2,7 +2,6 @@
 id: 5d7whmxz
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-london-2018-5d7whmxz
 title: Top 8 Decklists of Grand Prix London 2018
 published: 2018-01-28
 event_code: null

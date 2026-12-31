@@ -2,7 +2,6 @@
 id: 7wewbeba
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-7-results
 title: Round 7 Results
 published: '2018-03-08'
 column_slug: null

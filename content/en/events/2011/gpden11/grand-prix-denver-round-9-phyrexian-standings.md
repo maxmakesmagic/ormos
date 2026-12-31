@@ -2,7 +2,6 @@
 id: 0a0yqvcq
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-9-phyrexian-standings
 title: Grand Prix Denver Round 9 Phyrexian Standings
 published: '2011-02-19'
 column_slug: null

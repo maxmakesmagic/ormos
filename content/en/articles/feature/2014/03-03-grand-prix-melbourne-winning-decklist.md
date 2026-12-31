@@ -2,7 +2,6 @@
 id: nc6yd71s
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-winning-decklist
 title: Grand Prix Melbourne Winning Decklist
 published: '2014-03-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hz9an5hj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2018/04-05-round-14-results
 title: Round 14 Results
 published: '2018-04-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4at198tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-3-lauren-passmore-vs-bradley-sherman
 title: 'Round 3: Lauren Passmore vs. Bradley Sherman'
 published: '2015-12-16'
 column_slug: event-coverage

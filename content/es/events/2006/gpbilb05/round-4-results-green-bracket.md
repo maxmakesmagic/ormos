@@ -2,7 +2,6 @@
 id: z1ymx4bs
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-4-results-green-bracket
 title: Round 4 Results (Green Bracket)
 published: null
 column_slug: null

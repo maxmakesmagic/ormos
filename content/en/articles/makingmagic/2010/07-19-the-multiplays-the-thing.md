@@ -2,7 +2,6 @@
 id: accd3ntj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/07-19-the-multiplays-the-thing
 title: The Multiplay's The Thing
 published: '2010-07-19'
 column_slug: makingmagic

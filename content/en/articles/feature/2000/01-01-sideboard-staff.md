@@ -2,7 +2,6 @@
 id: 21s60g6c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-sideboard-staff
 title: Sideboard Staff
 published: '2000-01-01'
 column_slug: feature

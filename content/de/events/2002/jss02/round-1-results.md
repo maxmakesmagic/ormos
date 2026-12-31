@@ -2,7 +2,6 @@
 id: m56gtwgb
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

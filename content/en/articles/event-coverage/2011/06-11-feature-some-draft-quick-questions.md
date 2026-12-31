@@ -2,7 +2,6 @@
 id: 3hsr4awe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-feature-some-draft-quick-questions
 title: 'Feature: Some Draft Quick Questions'
 published: '2011-06-11'
 column_slug: event-coverage

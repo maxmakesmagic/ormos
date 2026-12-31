@@ -2,7 +2,6 @@
 id: 4bs7v58n
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-31-the-future-is-bright
 title: The Future is Bright
 published: '2004-05-31'
 column_slug: feature

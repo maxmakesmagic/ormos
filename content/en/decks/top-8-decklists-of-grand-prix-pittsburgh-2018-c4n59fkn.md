@@ -2,7 +2,6 @@
 id: c4n59fkn
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-pittsburgh-2018-c4n59fkn
 title: Top 8 Decklists of Grand Prix Pittsburgh 2018
 published: 2018-06-24
 event_code: null

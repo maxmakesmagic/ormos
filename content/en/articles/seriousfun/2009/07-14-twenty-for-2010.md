@@ -2,7 +2,6 @@
 id: 9br359xz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/07-14-twenty-for-2010
 title: Twenty for 2010
 published: '2009-07-14'
 column_slug: seriousfun

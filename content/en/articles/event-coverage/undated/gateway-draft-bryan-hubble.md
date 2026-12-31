@@ -2,7 +2,6 @@
 id: 0dgkjk4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-draft-bryan-hubble
 title: 'Gateway Draft: Bryan Hubble'
 published: null
 column_slug: event-coverage

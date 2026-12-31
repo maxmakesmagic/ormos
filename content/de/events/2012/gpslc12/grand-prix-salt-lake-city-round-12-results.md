@@ -2,7 +2,6 @@
 id: eqvjb1kj
 kind: event
 lang: de
-path: /de/events/2012/gpslc12/grand-prix-salt-lake-city-round-12-results
 title: Grand Prix Salt Lake City Round 12 Results
 published: '2012-04-01'
 column_slug: null

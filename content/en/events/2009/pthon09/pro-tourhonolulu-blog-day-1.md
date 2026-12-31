@@ -2,7 +2,6 @@
 id: g04zed03
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-blog-day-1
 title: 'Pro Tour–Honolulu Blog: Day 1'
 published: '2009-06-05'
 column_slug: null

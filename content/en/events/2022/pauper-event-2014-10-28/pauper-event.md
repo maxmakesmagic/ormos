@@ -2,7 +2,6 @@
 id: c1gecxgb
 kind: event
 lang: en
-path: /en/events/2022/pauper-event-2014-10-28/pauper-event
 title: Pauper Event
 published: '2014-10-28'
 column_slug: null

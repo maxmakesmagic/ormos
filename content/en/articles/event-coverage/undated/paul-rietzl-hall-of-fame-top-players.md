@@ -2,7 +2,6 @@
 id: a2zj1rw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/paul-rietzl-hall-of-fame-top-players
 title: PAUL RIETZL - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

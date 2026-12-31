@@ -2,7 +2,6 @@
 id: r0260bhf
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-13-gustavo-chapela-vs-osyp-lebedowicz
 title: 'Round 13: Gustavo Chapela vs. Osyp Lebedowicz'
 published: null
 column_slug: null

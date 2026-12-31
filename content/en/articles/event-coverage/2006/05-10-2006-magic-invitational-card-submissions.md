@@ -2,7 +2,6 @@
 id: nx7c9jqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-2006-magic-invitational-card-submissions
 title: 2006 Magic Invitational Card Submissions
 published: '2006-05-10'
 column_slug: event-coverage

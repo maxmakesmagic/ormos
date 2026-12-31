@@ -2,7 +2,6 @@
 id: 224z9vy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-30-round-8-convokes-no-joke
 title: 'Round 8: Convoke''s No Joke'
 published: '2005-11-30'
 column_slug: event-coverage

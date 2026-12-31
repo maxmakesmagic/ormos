@@ -2,7 +2,6 @@
 id: gpkfq4pd
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/gateway-interview-ben-seck
 title: 'Gateway Interview: Ben Seck'
 published: null
 column_slug: null

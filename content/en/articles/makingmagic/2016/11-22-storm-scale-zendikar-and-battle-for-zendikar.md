@@ -2,7 +2,6 @@
 id: ftg96de9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/11-22-storm-scale-zendikar-and-battle-for-zendikar
 title: 'Storm Scale: Zendikar and Battle for Zendikar'
 published: '2016-11-22'
 column_slug: makingmagic

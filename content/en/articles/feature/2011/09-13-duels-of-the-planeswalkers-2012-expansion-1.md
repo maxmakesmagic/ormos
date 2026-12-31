@@ -2,7 +2,6 @@
 id: t3kex1tf
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-13-duels-of-the-planeswalkers-2012-expansion-1
 title: Duels of the Planeswalkers 2012 Expansion 1
 published: '2011-09-13'
 column_slug: feature

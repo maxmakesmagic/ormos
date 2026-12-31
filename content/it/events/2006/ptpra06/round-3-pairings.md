@@ -2,7 +2,6 @@
 id: e27xs3f0
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

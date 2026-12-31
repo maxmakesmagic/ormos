@@ -2,7 +2,6 @@
 id: 2q26ezr7
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-09-17'
 column_slug: null

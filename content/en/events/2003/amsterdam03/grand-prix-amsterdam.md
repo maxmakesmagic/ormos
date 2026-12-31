@@ -2,7 +2,6 @@
 id: c06m5jrh
 kind: event
 lang: en
-path: /en/events/2003/amsterdam03/grand-prix-amsterdam
 title: Grand Prix – Amsterdam
 published: '2003-04-29'
 column_slug: null

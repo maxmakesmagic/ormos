@@ -2,7 +2,6 @@
 id: 6z6749ts
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-king-yim-kingston-tong-hong-kong-vs-fumio-hoshino-japan
 title: 'Round 11 Feature Match: King Yim Kingston Tong (Hong Kong) vs. Fumio Hoshino
   (Japan)'
 published: null

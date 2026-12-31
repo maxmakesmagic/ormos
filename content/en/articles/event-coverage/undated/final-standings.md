@@ -2,7 +2,6 @@
 id: s3cr92cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings
 title: Final Standings
 published: null
 column_slug: event-coverage

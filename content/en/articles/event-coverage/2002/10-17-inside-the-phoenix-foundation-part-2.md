@@ -2,7 +2,6 @@
 id: heqeq8f3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-17-inside-the-phoenix-foundation-part-2
 title: 'Inside the Phoenix Foundation: Part 2'
 published: '2002-10-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ew13x9g
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-08-23'
 column_slug: null

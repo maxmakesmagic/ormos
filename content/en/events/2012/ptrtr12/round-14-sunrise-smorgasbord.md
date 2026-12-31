@@ -2,7 +2,6 @@
 id: 98qdnywe
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-14-sunrise-smorgasbord
 title: 'Round 14: Sunrise Smorgasbord'
 published: '2012-10-20'
 column_slug: null

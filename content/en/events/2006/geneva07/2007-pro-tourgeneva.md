@@ -2,7 +2,6 @@
 id: 0c1q1veg
 kind: event
 lang: en
-path: /en/events/2006/geneva07/2007-pro-tourgeneva
 title: 2007 Pro Tour–Geneva
 published: null
 column_slug: null

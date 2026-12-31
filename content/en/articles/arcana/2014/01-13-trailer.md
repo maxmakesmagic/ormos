@@ -2,7 +2,6 @@
 id: 30ez68jj
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-13-trailer
 title: Trailer
 published: '2014-01-13'
 column_slug: arcana

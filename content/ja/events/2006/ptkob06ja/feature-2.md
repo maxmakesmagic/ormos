@@ -2,7 +2,6 @@
 id: te70ctqy
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/feature-2
 title: 'Feature: 時のらせん'
 published: null
 column_slug: null

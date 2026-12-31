@@ -2,7 +2,6 @@
 id: v4pmwatp
 kind: event
 lang: fr
-path: /fr/events/2010/canat10/round-4-standings
 title: Round 4 Standings
 published: '2010-07-24'
 column_slug: null

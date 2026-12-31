@@ -2,7 +2,6 @@
 id: kcgds059
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-semifinals-will-levin-vs-robert-berni
 title: 'SEMIFINALS: WILL LEVIN VS. ROBERT BERNI'
 published: '2014-04-06'
 column_slug: feature

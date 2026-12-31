@@ -2,7 +2,6 @@
 id: d1v952md
 kind: event
 lang: en
-path: /en/events/2021/sealed-mid-block-super-qualifier-2021-10-17/sealed-mid-block-super-qualifier
 title: Sealed MID Block Super Qualifier
 published: '2021-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zwmx0fpn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/05-19-round-5-pairings
 title: Round 5 Pairings
 published: '2007-05-19'
 column_slug: event-coverage

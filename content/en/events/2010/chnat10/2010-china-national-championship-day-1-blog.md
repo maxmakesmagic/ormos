@@ -2,7 +2,6 @@
 id: mmpfq9ee
 kind: event
 lang: en
-path: /en/events/2010/chnat10/2010-china-national-championship-day-1-blog
 title: 2010 China National Championship Day 1 Blog
 published: '2010-08-14'
 column_slug: null

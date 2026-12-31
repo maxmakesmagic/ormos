@@ -2,7 +2,6 @@
 id: ap4sjst2
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-8-pairings
 title: Round 8 Pairings
 published: '2015-10-31'
 column_slug: null

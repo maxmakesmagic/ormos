@@ -2,7 +2,6 @@
 id: 568z16jx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-round-3-pierre-malherbaud-vs-albertus-hui-chin-law
 title: 'Round 3: Pierre Malherbaud vs. Albertus Hui Chin Law'
 published: '2002-05-03'
 column_slug: event-coverage

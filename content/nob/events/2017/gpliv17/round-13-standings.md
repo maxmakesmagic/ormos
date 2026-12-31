@@ -2,7 +2,6 @@
 id: fnfwn5pw
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-10-28'
 column_slug: null

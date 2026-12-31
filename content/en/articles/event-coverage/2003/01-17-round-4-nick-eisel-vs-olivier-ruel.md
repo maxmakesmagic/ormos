@@ -2,7 +2,6 @@
 id: gemca3tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-4-nick-eisel-vs-olivier-ruel
 title: 'Round 4: Nick Eisel vs. Olivier Ruel'
 published: '2003-01-17'
 column_slug: event-coverage

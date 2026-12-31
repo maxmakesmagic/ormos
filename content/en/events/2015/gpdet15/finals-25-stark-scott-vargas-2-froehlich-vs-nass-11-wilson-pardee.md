@@ -2,7 +2,6 @@
 id: pzs2t4y4
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/finals-25-stark-scott-vargas-2-froehlich-vs-nass-11-wilson-pardee
 title: 'Finals: (25) Stark/Scott-Vargas/(2)Froehlich vs. Nass/(11)Wilson/Pardee'
 published: '2015-08-16'
 column_slug: null

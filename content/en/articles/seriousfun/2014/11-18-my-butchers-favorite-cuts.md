@@ -2,7 +2,6 @@
 id: 1e78z755
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/11-18-my-butchers-favorite-cuts
 title: My Butcher's Favorite Cuts
 published: '2014-11-18'
 column_slug: seriousfun

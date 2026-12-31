@@ -2,7 +2,6 @@
 id: efbke28m
 kind: article
 lang: en
-path: /en/articles/player-rewards/undated/2011-04-24-player-rewards
 title: 'Magic Online Player Rewards: first seen April 24, 2011'
 column_slug: player-rewards
 column: Player Rewards

@@ -2,7 +2,6 @@
 id: q3t42tv6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/06-22-shuffle-up-for-summer
 title: Shuffle Up for Summer
 published: '2007-06-22'
 column_slug: theweekthatwas

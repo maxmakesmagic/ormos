@@ -2,7 +2,6 @@
 id: 7sb7zff8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-mocs-2013-championship-to-feature-cube-draft-magic-online-cube-begins-march-19
 title: MOCS 2013 Championship to Feature Cube Draft; Magic Online Cube begins March
   19
 published: '2014-03-03'

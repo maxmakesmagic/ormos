@@ -2,7 +2,6 @@
 id: zgyva4tx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-rory-walker-vs-jason-rose
 title: 'Round 1: Rory Walker vs. Jason Rose'
 published: '2000-01-01'
 column_slug: event-coverage

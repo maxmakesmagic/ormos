@@ -2,7 +2,6 @@
 id: 59x50nn3
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-13-standings
 title: 'Grand-Prix Kobe: Round 13 Standings'
 published: null
 column_slug: null

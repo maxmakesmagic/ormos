@@ -2,7 +2,6 @@
 id: nnnxmnw5
 kind: event
 lang: en
-path: /en/events/2016/ptemn/meet-team-mtg-mint-card
 title: Meet Team MTG Mint Card
 published: '2016-08-05'
 column_slug: null

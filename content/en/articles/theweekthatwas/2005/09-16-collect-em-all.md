@@ -2,7 +2,6 @@
 id: y7pc1jpw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/09-16-collect-em-all
 title: Collect 'em All!
 published: '2005-09-16'
 column_slug: theweekthatwas

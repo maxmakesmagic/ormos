@@ -2,7 +2,6 @@
 id: v8msx9d3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-12-the-first-creature-artifact-2
 title: The first "creature artifact"
 published: '2004-02-12'
 column_slug: arcana

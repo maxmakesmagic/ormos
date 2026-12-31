@@ -2,7 +2,6 @@
 id: 9hg7h8xd
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-9-pairings
 title: Round 9 Pairings
 published: '2019-01-09'
 column_slug: null

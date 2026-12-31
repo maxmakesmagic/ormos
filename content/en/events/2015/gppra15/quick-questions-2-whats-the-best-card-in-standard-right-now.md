@@ -2,7 +2,6 @@
 id: zbyba0yp
 kind: event
 lang: en
-path: /en/events/2015/gppra15/quick-questions-2-whats-the-best-card-in-standard-right-now
 title: 'Quick Questions #2: What''s the best card in standard right now?'
 published: '2015-08-29'
 column_slug: null

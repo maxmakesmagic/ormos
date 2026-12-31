@@ -2,7 +2,6 @@
 id: d1w8m8dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-round-1-feature-match-andre-muller-vs-denis-sinner
 title: 'Round 1: Feature Match – Andre Müller vs. Denis Sinner'
 published: '2011-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0ryj60aa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-04-counterpart-control
 title: Counterpart Control
 published: '2011-11-04'
 column_slug: daily-deck

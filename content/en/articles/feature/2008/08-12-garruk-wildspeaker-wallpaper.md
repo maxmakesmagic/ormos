@@ -2,7 +2,6 @@
 id: cfhdvvke
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-garruk-wildspeaker-wallpaper
 title: Garruk Wildspeaker Wallpaper
 published: '2008-08-12'
 column_slug: feature

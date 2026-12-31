@@ -2,7 +2,6 @@
 id: 9nk64ejq
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

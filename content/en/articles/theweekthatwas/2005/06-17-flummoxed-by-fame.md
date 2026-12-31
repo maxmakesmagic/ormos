@@ -2,7 +2,6 @@
 id: e31xe1jp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/06-17-flummoxed-by-fame
 title: Flummoxed by Fame
 published: '2005-06-17'
 column_slug: theweekthatwas

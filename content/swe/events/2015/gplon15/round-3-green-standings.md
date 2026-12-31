@@ -2,7 +2,6 @@
 id: qnnwd93m
 kind: event
 lang: swe
-path: /swe/events/2015/gplon15/round-3-green-standings
 title: ROUND 3 GREEN STANDINGS
 published: '2015-08-15'
 column_slug: null

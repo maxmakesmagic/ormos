@@ -2,7 +2,6 @@
 id: ywgeen38
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-03-grand-prix-lille-round-1-results-green-bracket
 title: Grand Prix Lille Round 1 Results Green Bracket
 published: '2012-03-03'
 column_slug: event-coverage

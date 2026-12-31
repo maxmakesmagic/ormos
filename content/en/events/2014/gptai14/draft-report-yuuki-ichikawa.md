@@ -2,7 +2,6 @@
 id: vhqjesv6
 kind: event
 lang: en
-path: /en/events/2014/gptai14/draft-report-yuuki-ichikawa
 title: 'Draft Report: Yuuki Ichikawa'
 published: '2014-07-27'
 column_slug: null

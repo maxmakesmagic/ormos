@@ -2,7 +2,6 @@
 id: kejt7h7q
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/semifinal-pierre-sommen-vs-carlos-ballester-garcia
 title: 'Semifinal: Pierre Sommen vs. Carlos Ballester García'
 published: '2015-02-15'
 column_slug: null

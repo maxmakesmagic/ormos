@@ -2,7 +2,6 @@
 id: 72e4g78j
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/10-frank-karsten-vs
 title: 第10回戦：活用、入り乱れ！ Frank Karsten(オランダ) vs. 彌永 淳也(日本)
 published: '2012-10-20'
 column_slug: null

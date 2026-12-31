@@ -2,7 +2,6 @@
 id: gtcqfvzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-16-chan-breaks-through
 title: 'Round 16: Chan Breaks Through'
 published: '2006-03-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dzcpx03a
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-05-your-favorite-cards-part-2
 title: Your favorite cards, Part 2
 published: '2002-12-05'
 column_slug: arcana

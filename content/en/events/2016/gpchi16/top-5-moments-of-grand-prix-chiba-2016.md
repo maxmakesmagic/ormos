@@ -2,7 +2,6 @@
 id: mznfydx4
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/top-5-moments-of-grand-prix-chiba-2016
 title: Top 5 Moments of Grand Prix Chiba 2016
 published: '2016-11-27'
 column_slug: null

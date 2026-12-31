@@ -2,7 +2,6 @@
 id: xz1k4xs3
 kind: article
 lang: en
-path: /en/articles/feature/undated/teams-round-2-usa-vs-spain
 title: 'Teams Round 2: USA vs. Spain'
 published: null
 column_slug: feature

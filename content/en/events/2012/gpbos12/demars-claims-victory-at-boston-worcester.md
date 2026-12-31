@@ -2,7 +2,6 @@
 id: 50j5wnf4
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/demars-claims-victory-at-boston-worcester
 title: Demars Claims Victory at Boston-Worcester
 published: '2012-08-26'
 column_slug: null

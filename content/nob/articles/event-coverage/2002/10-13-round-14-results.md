@@ -2,7 +2,6 @@
 id: kw52xs8n
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-14-results
 title: Round 14 Results
 published: '2002-10-13'
 column_slug: event-coverage

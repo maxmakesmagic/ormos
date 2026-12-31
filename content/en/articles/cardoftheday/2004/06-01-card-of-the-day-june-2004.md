@@ -2,7 +2,6 @@
 id: 8kw0m3xk
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/06-01-card-of-the-day-june-2004
 title: Card of the Day - June, 2004
 published: '2004-06-01'
 column_slug: cardoftheday

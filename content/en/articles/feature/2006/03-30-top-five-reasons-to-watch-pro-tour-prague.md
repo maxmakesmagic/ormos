@@ -2,7 +2,6 @@
 id: 4w22tv0b
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-30-top-five-reasons-to-watch-pro-tour-prague
 title: 'Top Five Reasons to Watch Pro Tour: Prague'
 published: '2006-03-30'
 column_slug: feature

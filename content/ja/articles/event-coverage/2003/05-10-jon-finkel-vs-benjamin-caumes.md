@@ -2,7 +2,6 @@
 id: p4rw6s59
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-jon-finkel-vs-benjamin-caumes
 title: '準々決勝: Jon Finkel vs. Benjamin Caumes'
 published: '2003-05-10'
 column_slug: event-coverage

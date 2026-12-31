@@ -2,7 +2,6 @@
 id: axptm37c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-1-pairings
 title: Round 1 Pairings
 published: '2002-10-18'
 column_slug: event-coverage

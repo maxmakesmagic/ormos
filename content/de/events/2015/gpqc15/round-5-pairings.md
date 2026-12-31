@@ -2,7 +2,6 @@
 id: xw1ns08d
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-5-pairings
 title: Round 5 Pairings
 published: '2015-10-24'
 column_slug: null

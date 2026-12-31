@@ -2,7 +2,6 @@
 id: z5c9avky
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/03-24-scanning-the-horizon-2
 title: Scanning the Horizon
 published: '2004-03-24'
 column_slug: swimmingwithsharks

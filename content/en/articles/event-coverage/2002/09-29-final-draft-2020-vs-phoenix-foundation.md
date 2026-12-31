@@ -2,7 +2,6 @@
 id: g5tf9xv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-final-draft-2020-vs-phoenix-foundation
 title: 'Final Draft: 2020 vs. Phoenix Foundation'
 published: '2002-09-29'
 column_slug: event-coverage

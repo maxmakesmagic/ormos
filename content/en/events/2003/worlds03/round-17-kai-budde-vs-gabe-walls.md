@@ -2,7 +2,6 @@
 id: jkm0hxr3
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-17-kai-budde-vs-gabe-walls
 title: 'Round 17: Kai Budde vs. Gabe Walls'
 published: null
 column_slug: null

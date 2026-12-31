@@ -2,7 +2,6 @@
 id: 6nzed8sc
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-19-more-merch
 title: More Merch
 published: '2013-07-19'
 column_slug: arcana

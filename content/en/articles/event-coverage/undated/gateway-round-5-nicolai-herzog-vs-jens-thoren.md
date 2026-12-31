@@ -2,7 +2,6 @@
 id: hcrsjz9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-5-nicolai-herzog-vs-jens-thoren
 title: 'Gateway Round 5: Nicolai Herzog vs. Jens Thoren'
 published: null
 column_slug: event-coverage

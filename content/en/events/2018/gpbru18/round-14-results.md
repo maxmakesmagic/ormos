@@ -2,7 +2,6 @@
 id: 5c5g887m
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/round-14-results
 title: Round 14 Results
 published: '2018-08-10'
 column_slug: null

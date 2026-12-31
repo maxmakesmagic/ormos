@@ -2,7 +2,6 @@
 id: aj0gpvwx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/05-16-developmental-eyes
 title: Developmental Eyes
 published: '2014-05-16'
 column_slug: latestdevelopments

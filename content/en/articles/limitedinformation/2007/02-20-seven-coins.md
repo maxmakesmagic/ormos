@@ -2,7 +2,6 @@
 id: 1zjqpvhb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/02-20-seven-coins
 title: Seven Coins
 published: '2007-02-20'
 column_slug: limitedinformation

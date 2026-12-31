@@ -2,7 +2,6 @@
 id: fdv88yyt
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-12-03'
 column_slug: null

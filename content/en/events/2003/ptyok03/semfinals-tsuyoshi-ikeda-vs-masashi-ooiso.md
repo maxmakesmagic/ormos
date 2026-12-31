@@ -2,7 +2,6 @@
 id: yz67mdk2
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/semfinals-tsuyoshi-ikeda-vs-masashi-ooiso
 title: 'Semfinals: Tsuyoshi Ikeda vs. Masashi Ooiso'
 published: null
 column_slug: null

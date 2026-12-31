@@ -2,7 +2,6 @@
 id: vypw8b6d
 kind: event
 lang: nob
-path: /nob/events/2017/gpdc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-09-02'
 column_slug: null

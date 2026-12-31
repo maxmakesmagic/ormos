@@ -2,7 +2,6 @@
 id: b63fnzhf
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-07-22/modern-preliminary
 title: Modern Preliminary
 published: '2022-07-22'
 column_slug: null

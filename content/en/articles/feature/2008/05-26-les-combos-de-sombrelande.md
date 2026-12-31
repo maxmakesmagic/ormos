@@ -2,7 +2,6 @@
 id: th26d7b8
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-26-les-combos-de-sombrelande
 title: Les combos de Sombrelande
 published: '2008-05-26'
 column_slug: feature

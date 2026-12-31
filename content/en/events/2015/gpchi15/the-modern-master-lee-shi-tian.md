@@ -2,7 +2,6 @@
 id: af1hj44a
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/the-modern-master-lee-shi-tian
 title: The Modern Master, Lee Shi Tian
 published: '2015-05-30'
 column_slug: null

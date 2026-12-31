@@ -2,7 +2,6 @@
 id: 6xkn2w9q
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/10-21-the-specter-of-change
 title: The Specter of Change
 published: '2009-10-21'
 column_slug: buildingonabudget

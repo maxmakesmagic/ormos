@@ -2,7 +2,6 @@
 id: c7y83qdr
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/quick-questions-4
 title: 'QUICK QUESTIONS #4'
 published: '2014-07-27'
 column_slug: null

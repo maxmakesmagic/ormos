@@ -2,7 +2,6 @@
 id: dw4zv9h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-friday-highlights-of-grand-prix-birmingham-2018
 title: Friday Highlights of Grand Prix Birmingham 2018
 published: '2018-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r0r4qgd7
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-6-feature-match-illuminati-vs-jbl
 title: 'Round 6 Feature Match: Illuminati vs. JBL'
 published: null
 column_slug: null

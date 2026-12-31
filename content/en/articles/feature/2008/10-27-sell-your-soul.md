@@ -2,7 +2,6 @@
 id: 75n76b3j
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-27-sell-your-soul
 title: Sell Your Soul
 published: '2008-10-27'
 column_slug: feature

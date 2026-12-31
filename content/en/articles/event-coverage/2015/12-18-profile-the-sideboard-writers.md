@@ -2,7 +2,6 @@
 id: 3rm1ewdv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-profile-the-sideboard-writers
 title: 'Profile: The Sideboard Writers'
 published: '2015-12-18'
 column_slug: event-coverage

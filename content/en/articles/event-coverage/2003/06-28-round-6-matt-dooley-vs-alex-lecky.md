@@ -2,7 +2,6 @@
 id: wnbfd267
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-6-matt-dooley-vs-alex-lecky
 title: 'Round 6: Matt Dooley vs. Alex Lecky'
 published: '2003-06-28'
 column_slug: event-coverage

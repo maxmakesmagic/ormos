@@ -2,7 +2,6 @@
 id: z8wqnw0f
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-7-blue-standings
 title: Grand Prix Paris Round 7 Blue Standings
 published: '2011-02-12'
 column_slug: null

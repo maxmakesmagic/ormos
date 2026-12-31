@@ -2,7 +2,6 @@
 id: 1enp0w91
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-01-magic-online-championship-series-2009-season-3-championship-coverage
 title: Magic Online Championship Series - 2009 Season 3 Championship Coverage
 published: '2009-07-01'
 column_slug: feature

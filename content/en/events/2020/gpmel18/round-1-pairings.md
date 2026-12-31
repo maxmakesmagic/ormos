@@ -2,7 +2,6 @@
 id: dfx2tfdd
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0w0rzbk9
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/live-coverage-of-2004-grand-prix-washington-d-c
 title: Live Coverage of 2004 Grand Prix Washington, D.C.
 published: null
 column_slug: null

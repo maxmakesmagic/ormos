@@ -2,7 +2,6 @@
 id: e6h0gv8k
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-12-theros-beyond-death-mechanics
 title: Theros Beyond Death Mechanics
 published: '2019-12-12'
 column_slug: feature

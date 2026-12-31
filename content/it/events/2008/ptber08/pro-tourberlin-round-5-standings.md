@@ -2,7 +2,6 @@
 id: 511x1h4v
 kind: event
 lang: it
-path: /it/events/2008/ptber08/pro-tourberlin-round-5-standings
 title: Pro Tour–Berlin Round 5 Standings
 published: null
 column_slug: null

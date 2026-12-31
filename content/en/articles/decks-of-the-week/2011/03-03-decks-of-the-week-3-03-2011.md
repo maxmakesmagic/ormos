@@ -2,7 +2,6 @@
 id: 2jsh29ta
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/03-03-decks-of-the-week-3-03-2011
 title: 'Decks of the Week: 3/03/2011'
 published: '2011-03-03'
 column_slug: decks-of-the-week

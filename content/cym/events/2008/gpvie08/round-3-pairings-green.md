@@ -2,7 +2,6 @@
 id: bh1348cj
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-3-pairings-green
 title: Round 3 Pairings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dxnhnvdw
 kind: event
 lang: en
-path: /en/events/2003/natus03/quarterfinals-michael-turian-vs-gabe-walls
 title: 'Quarterfinals: Michael Turian vs. Gabe Walls'
 published: null
 column_slug: null

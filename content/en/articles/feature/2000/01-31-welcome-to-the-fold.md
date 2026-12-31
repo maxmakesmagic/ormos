@@ -2,7 +2,6 @@
 id: a9nnfpg5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-31-welcome-to-the-fold
 title: Welcome to the Fold
 published: '2000-01-31'
 column_slug: feature

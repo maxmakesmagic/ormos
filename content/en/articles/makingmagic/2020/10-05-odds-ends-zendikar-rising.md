@@ -2,7 +2,6 @@
 id: nyrg5va5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/10-05-odds-ends-zendikar-rising
 title: 'Odds & Ends: Zendikar Rising'
 published: '2020-10-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0y0sqy6s
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/modern-event-deck-card-set-archive-products-game-info
 title: MODERN EVENT DECK - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

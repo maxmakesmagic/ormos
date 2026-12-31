@@ -2,7 +2,6 @@
 id: k8phn3wh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-2009-pro-touraustin-day-1-country-breakdown
 title: '2009 Pro Tour–Austin: Day 1 Country Breakdown'
 published: '2009-10-16'
 column_slug: event-coverage

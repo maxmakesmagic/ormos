@@ -2,7 +2,6 @@
 id: c618sevd
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-14-grand-prixportland-2010-trials
 title: Grand Prix–Portland 2010 Trials
 published: '2010-06-14'
 column_slug: feature

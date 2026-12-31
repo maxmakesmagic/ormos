@@ -2,7 +2,6 @@
 id: 40p5p7r5
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/info-day-two-introduction
 title: 'Info: Day Two Introduction'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pdfbah3j
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-02-pro-tourberlin-finale-luis-scott-vargas-vs-matej-zatlkaj
 title: Pro Tour–Berlin Finale – Luis Scott-Vargas vs. Matej Zatlkaj
 published: '2008-11-02'
 column_slug: event-coverage

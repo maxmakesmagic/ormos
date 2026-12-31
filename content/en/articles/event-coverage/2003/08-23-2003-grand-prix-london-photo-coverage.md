@@ -2,7 +2,6 @@
 id: ekjt5cmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-2003-grand-prix-london-photo-coverage
 title: 2003 Grand Prix London Photo Coverage
 published: '2003-08-23'
 column_slug: event-coverage

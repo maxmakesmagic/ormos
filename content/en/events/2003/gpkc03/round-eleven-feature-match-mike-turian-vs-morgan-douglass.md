@@ -2,7 +2,6 @@
 id: n6k54vyv
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-eleven-feature-match-mike-turian-vs-morgan-douglass
 title: 'Round Eleven Feature Match: Mike Turian vs. Morgan Douglass'
 published: null
 column_slug: null

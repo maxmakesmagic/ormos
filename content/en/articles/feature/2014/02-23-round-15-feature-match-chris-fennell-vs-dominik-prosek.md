@@ -2,7 +2,6 @@
 id: qvd3j8mb
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-15-feature-match-chris-fennell-vs-dominik-prosek
 title: ROUND 15 FEATURE MATCH - CHRIS FENNELL VS. DOMINIK PROSEK
 published: '2014-02-23'
 column_slug: feature

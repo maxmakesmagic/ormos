@@ -2,7 +2,6 @@
 id: dkx1p1va
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-05-green-white-survival
 title: Green-White Survival
 published: '2010-11-05'
 column_slug: daily-deck

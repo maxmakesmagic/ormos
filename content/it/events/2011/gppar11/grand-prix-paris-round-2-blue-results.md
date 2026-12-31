@@ -2,7 +2,6 @@
 id: fh9d4j4p
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-2-blue-results
 title: Grand Prix Paris Round 2 Blue Results
 published: '2011-02-12'
 column_slug: null

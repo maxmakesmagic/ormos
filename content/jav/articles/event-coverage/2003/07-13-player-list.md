@@ -2,7 +2,6 @@
 id: 97t8zcwn
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-13-player-list
 title: Player List
 published: '2003-07-13'
 column_slug: event-coverage

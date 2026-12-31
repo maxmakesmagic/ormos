@@ -2,7 +2,6 @@
 id: m9qq1q3h
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/04-24-2016-and-2017-premier-play-updates-announced-at-ptsoi
 title: 2016 and 2017 Premier Play Updates Announced at PTSOI
 published: '2016-04-24'
 column_slug: event-coverage

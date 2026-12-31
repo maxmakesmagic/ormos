@@ -2,7 +2,6 @@
 id: rrn1ayz6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-draft-2-pods
 title: Draft 2 Pods
 published: '2003-08-07'
 column_slug: event-coverage

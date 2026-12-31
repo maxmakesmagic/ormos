@@ -2,7 +2,6 @@
 id: 4tcsfsez
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-9-william-jensen-vs-steve-wolfman
 title: 'Round 9: William Jensen vs. Steve Wolfman'
 published: '2003-08-07'
 column_slug: event-coverage

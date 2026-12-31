@@ -2,7 +2,6 @@
 id: vx2ahrzz
 kind: event
 lang: en
-path: /en/events/2013/wc13/magic-2014-booster-draft-2-packs
 title: 'Magic 2014 Booster Draft 2: Packs'
 published: '2013-08-01'
 column_slug: null

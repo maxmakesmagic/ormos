@@ -2,7 +2,6 @@
 id: afajebr4
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-22-pairings
 title: Round 22 Pairings
 published: null
 column_slug: null

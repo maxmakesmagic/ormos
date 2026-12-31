@@ -2,7 +2,6 @@
 id: yj5fhwew
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-03-pro-tour-magic-2015-event-information
 title: Pro Tour Magic 2015 Event Information
 published: '2014-02-03'
 column_slug: feature

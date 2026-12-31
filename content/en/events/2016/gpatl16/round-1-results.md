@@ -2,7 +2,6 @@
 id: cb134hdn
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-10-08'
 column_slug: null

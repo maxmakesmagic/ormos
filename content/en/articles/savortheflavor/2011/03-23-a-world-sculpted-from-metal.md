@@ -2,7 +2,6 @@
 id: p4cd0sp7
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/03-23-a-world-sculpted-from-metal
 title: A World Sculpted from Metal
 published: '2011-03-23'
 column_slug: savortheflavor

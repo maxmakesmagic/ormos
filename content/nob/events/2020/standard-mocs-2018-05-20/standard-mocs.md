@@ -2,7 +2,6 @@
 id: qsr4vd6v
 kind: event
 lang: nob
-path: /nob/events/2020/standard-mocs-2018-05-20/standard-mocs
 title: Standard MOCS
 published: '2018-05-20'
 column_slug: null

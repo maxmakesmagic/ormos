@@ -2,7 +2,6 @@
 id: m27xj7r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-28-day-1-country-breakdown-blue
 title: Day 1 Country Breakdown Blue
 published: '2010-08-28'
 column_slug: event-coverage

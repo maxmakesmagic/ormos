@@ -2,7 +2,6 @@
 id: 2p1hm5xg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/05-24-cog-wild
 title: Cog Wild
 published: '2004-05-24'
 column_slug: makingmagic

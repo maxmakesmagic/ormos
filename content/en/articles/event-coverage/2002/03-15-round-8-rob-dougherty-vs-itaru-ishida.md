@@ -2,7 +2,6 @@
 id: qsha9grk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-round-8-rob-dougherty-vs-itaru-ishida
 title: 'Round 8: Rob Dougherty vs. Itaru Ishida'
 published: '2002-03-15'
 column_slug: event-coverage

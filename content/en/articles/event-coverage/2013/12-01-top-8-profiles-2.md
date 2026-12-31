@@ -2,7 +2,6 @@
 id: jp13838z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-top-8-profiles-2
 title: Top 8 Profiles
 published: '2013-12-01'
 column_slug: event-coverage

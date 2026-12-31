@@ -2,7 +2,6 @@
 id: gaf3w4rf
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-13-standings-by-player
 title: Round 13 Standings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

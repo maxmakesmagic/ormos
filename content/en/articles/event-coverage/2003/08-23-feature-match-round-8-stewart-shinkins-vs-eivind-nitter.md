@@ -2,7 +2,6 @@
 id: rmdxz06r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-feature-match-round-8-stewart-shinkins-vs-eivind-nitter
 title: 'Feature Match Round 8: Stewart Shinkins vs. Eivind Nitter'
 published: '2003-08-23'
 column_slug: event-coverage

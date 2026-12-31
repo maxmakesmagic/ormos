@@ -2,7 +2,6 @@
 id: 1xmhgxt3
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-14-sample-content-for-fonts
 title: Sample content for fonts
 published: '2014-07-14'
 column_slug: feature

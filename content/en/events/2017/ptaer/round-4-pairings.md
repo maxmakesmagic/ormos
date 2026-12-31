@@ -2,7 +2,6 @@
 id: b7kqzf6s
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wnthnfrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-10-gary-wise-vs-danny-mandel
 title: 'Round 10: Gary Wise vs. Danny Mandel'
 published: '2002-10-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q4vq03v1
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-9-green-standings
 title: Grand Prix Prague Round 9 Green Standings
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14yw47ts
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-5-standings
 title: Grand Prix Columbus Round 5 Standings
 published: '2012-07-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 87ymm7cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-24-round-10-results
 title: Round 10 Results
 published: '2008-08-24'
 column_slug: event-coverage

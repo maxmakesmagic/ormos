@@ -2,7 +2,6 @@
 id: yxjtd77y
 kind: event
 lang: tgl
-path: /tgl/events/2002/bigcup02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

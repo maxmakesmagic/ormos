@@ -2,7 +2,6 @@
 id: ktq53p2t
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-13-round-9-standings
 title: Round 9 Standings
 published: '2003-07-13'
 column_slug: event-coverage

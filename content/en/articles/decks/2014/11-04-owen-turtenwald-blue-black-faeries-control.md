@@ -2,7 +2,6 @@
 id: cnd734k8
 kind: article
 lang: en
-path: /en/articles/decks/2014/11-04-owen-turtenwald-blue-black-faeries-control
 title: Owen Turtenwald Blue-Black Faeries/Control
 published: '2014-11-04'
 column_slug: decks

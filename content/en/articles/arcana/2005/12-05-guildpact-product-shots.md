@@ -2,7 +2,6 @@
 id: awvcdqrp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-05-guildpact-product-shots
 title: Guildpact Product Shots
 published: '2005-12-05'
 column_slug: arcana

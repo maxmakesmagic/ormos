@@ -2,7 +2,6 @@
 id: z9jfxw0b
 kind: event
 lang: fr
-path: /fr/events/2011/gppar11/grand-prix-paris-round-9-green-standings
 title: Grand Prix Paris Round 9 Green Standings
 published: '2011-02-12'
 column_slug: null

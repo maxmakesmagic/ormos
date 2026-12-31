@@ -2,7 +2,6 @@
 id: star6h6v
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-18-the-world-of-avacyn-restored
 title: The World of Avacyn Restored
 published: '2012-04-18'
 column_slug: feature

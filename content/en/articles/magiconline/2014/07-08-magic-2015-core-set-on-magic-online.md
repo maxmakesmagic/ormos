@@ -2,7 +2,6 @@
 id: k6pht71w
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-08-magic-2015-core-set-on-magic-online
 title: Magic 2015 Core Set on Magic Online
 published: '2014-07-08'
 column_slug: magiconline

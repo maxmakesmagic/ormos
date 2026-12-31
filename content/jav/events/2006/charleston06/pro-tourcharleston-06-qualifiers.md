@@ -2,7 +2,6 @@
 id: 1dzagdsb
 kind: event
 lang: jav
-path: /jav/events/2006/charleston06/pro-tourcharleston-06-qualifiers
 title: Pro Tour–Charleston 06 Qualifiers
 published: null
 column_slug: null

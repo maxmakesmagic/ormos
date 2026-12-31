@@ -2,7 +2,6 @@
 id: 0xsz9qp8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-antoine-ruel-vs
 title: Antoine Ruel VS 森勝洋
 published: '2000-01-01'
 column_slug: event-coverage

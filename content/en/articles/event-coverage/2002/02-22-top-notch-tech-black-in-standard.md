@@ -2,7 +2,6 @@
 id: dap4a8z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-22-top-notch-tech-black-in-standard
 title: 'Top Notch Tech: Black in Standard'
 published: '2002-02-22'
 column_slug: event-coverage

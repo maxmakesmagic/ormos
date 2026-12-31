@@ -2,7 +2,6 @@
 id: 8618paa4
 kind: event
 lang: en
-path: /en/events/2007/tribalwars07/tribal-wars-2
 title: Tribal Wars
 published: null
 column_slug: null

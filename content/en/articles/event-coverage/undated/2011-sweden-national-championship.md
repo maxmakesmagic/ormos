@@ -2,7 +2,6 @@
 id: 4y5cyvg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-sweden-national-championship
 title: 2011 Sweden National Championship
 published: null
 column_slug: event-coverage

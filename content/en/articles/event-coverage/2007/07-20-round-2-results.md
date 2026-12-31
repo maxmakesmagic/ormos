@@ -2,7 +2,6 @@
 id: f2xmkp8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-20-round-2-results
 title: Round 2 Results
 published: '2007-07-20'
 column_slug: event-coverage

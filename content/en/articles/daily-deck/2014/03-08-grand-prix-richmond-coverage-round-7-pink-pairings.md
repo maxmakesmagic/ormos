@@ -2,7 +2,6 @@
 id: p9693wa7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-08-grand-prix-richmond-coverage-round-7-pink-pairings
 title: Grand Prix Richmond Coverage Round 7 Pink Pairings
 published: '2014-03-08'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 4k7wen9r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-top-modern-decks
 title: Top Modern Decks
 published: '2014-02-22'
 column_slug: daily-deck

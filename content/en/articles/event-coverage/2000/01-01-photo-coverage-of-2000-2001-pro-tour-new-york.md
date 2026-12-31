@@ -2,7 +2,6 @@
 id: t76ph9qb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-photo-coverage-of-2000-2001-pro-tour-new-york
 title: Photo Coverage of 2000-2001 Pro Tour New York
 published: '2000-01-01'
 column_slug: event-coverage

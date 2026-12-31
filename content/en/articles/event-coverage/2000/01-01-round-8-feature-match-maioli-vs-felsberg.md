@@ -2,7 +2,6 @@
 id: m76wd7vs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-maioli-vs-felsberg
 title: Round 8 Feature Match - Maioli vs. Felsberg
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rfwmq0h8
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

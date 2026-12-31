@@ -2,7 +2,6 @@
 id: sf492ct7
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-04-17'
 column_slug: null

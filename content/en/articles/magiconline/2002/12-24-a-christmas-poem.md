@@ -2,7 +2,6 @@
 id: pk7rsk6z
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-24-a-christmas-poem
 title: A Christmas Poem
 published: '2002-12-24'
 column_slug: magiconline

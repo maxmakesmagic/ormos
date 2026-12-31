@@ -2,7 +2,6 @@
 id: eved3519
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-the-state-of-the-art-at-worlds
 title: 'Feature: The State of the Art at Worlds'
 published: '2010-12-12'
 column_slug: null

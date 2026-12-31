@@ -2,7 +2,6 @@
 id: 3zgkvj3k
 kind: event
 lang: en
-path: /en/events/2013/gpbri13/day-2-coverage-of-grand-prix-brisbane-2013
 title: Day 2 Coverage of Grand Prix Brisbane 2013
 published: '2013-10-05'
 column_slug: null

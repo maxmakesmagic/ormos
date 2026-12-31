@@ -2,7 +2,6 @@
 id: xwzbaz95
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/feature-draft-4-2
 title: 'Feature: Draft #4'
 published: null
 column_slug: null

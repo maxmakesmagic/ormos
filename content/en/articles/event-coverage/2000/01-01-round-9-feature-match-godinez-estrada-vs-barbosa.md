@@ -2,7 +2,6 @@
 id: 98maj8w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-godinez-estrada-vs-barbosa
 title: Round 9 Feature Match - Godinez-Estrada vs. Barbosa
 published: '2000-01-01'
 column_slug: event-coverage

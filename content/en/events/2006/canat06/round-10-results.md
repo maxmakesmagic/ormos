@@ -2,7 +2,6 @@
 id: zmfmzg1j
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

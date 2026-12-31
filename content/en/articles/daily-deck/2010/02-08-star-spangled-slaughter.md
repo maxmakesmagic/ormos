@@ -2,7 +2,6 @@
 id: qqn0gnz1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-08-star-spangled-slaughter
 title: Star-Spangled Slaughter
 published: '2010-02-08'
 column_slug: daily-deck

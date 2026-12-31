@@ -2,7 +2,6 @@
 id: x64m9ttn
 kind: event
 lang: en
-path: /en/events/2016/gplou16/finals-20-sam-black-justin-cohen-and-matt-severa-vs-ben-rubin-matt-boccio-and
 title: 'Finals: (20) Sam Black, Justin Cohen and Matt Severa vs. Ben Rubin, Matt Boccio
   and Tillman Bragg'
 published: '2016-09-12'

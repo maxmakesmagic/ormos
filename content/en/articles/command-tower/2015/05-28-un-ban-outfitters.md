@@ -2,7 +2,6 @@
 id: 2qnd9911
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/05-28-un-ban-outfitters
 title: (Un)Ban Outfitters
 published: '2015-05-28'
 column_slug: command-tower

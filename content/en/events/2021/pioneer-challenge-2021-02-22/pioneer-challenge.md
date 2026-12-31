@@ -2,7 +2,6 @@
 id: t2ernd02
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-02-22/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: es18p7rf
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-6-standings
 title: Round 6 Standings
 published: '2006-09-09'
 column_slug: event-coverage

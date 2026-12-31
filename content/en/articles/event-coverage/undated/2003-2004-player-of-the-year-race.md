@@ -2,7 +2,6 @@
 id: dafapwr1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2003-2004-player-of-the-year-race
 title: 2003-2004 Player of the Year Race
 published: null
 column_slug: event-coverage

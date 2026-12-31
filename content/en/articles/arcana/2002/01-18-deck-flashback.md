@@ -2,7 +2,6 @@
 id: 1em2285z
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-18-deck-flashback
 title: Deck Flashback
 published: '2002-01-18'
 column_slug: arcana

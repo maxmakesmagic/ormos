@@ -2,7 +2,6 @@
 id: 891b0vcj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-lille-round-2-pairings-blue-bracket
 title: Grand Prix Lille Round 2 Pairings Blue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

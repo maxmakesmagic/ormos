@@ -2,7 +2,6 @@
 id: tkfaka2f
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-06-ornithopters
 title: Ornithopters!
 published: '2010-05-06'
 column_slug: arcana

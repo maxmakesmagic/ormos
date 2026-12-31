@@ -2,7 +2,6 @@
 id: gyxnn8cm
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/pairings-round-8
 title: Pairings Round 8
 published: '2008-11-21'
 column_slug: null

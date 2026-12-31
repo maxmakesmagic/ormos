@@ -2,7 +2,6 @@
 id: 7mhz7558
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2018/05-16-round-12-pairings
 title: Round 12 Pairings
 published: '2018-05-16'
 column_slug: event-coverage

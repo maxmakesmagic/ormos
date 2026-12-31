@@ -2,7 +2,6 @@
 id: 9d4grv4r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-day-1-grand-prix-warsaw-coverage
 title: Day 1 Grand Prix Warsaw Coverage
 published: '2014-05-10'
 column_slug: event-coverage

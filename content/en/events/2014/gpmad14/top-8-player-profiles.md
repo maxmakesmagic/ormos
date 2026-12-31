@@ -2,7 +2,6 @@
 id: e4dvma5m
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-11-16'
 column_slug: null

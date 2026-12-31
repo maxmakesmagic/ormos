@@ -2,7 +2,6 @@
 id: eb7rd3sf
 kind: event
 lang: dan
-path: /dan/events/2009/gpbos09/round-3-standings-blue-bracket-grand-prixboston
 title: Round 3 Standings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

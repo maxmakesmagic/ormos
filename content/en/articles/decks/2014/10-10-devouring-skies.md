@@ -2,7 +2,6 @@
 id: 04nnn0jj
 kind: article
 lang: en
-path: /en/articles/decks/2014/10-10-devouring-skies
 title: DEVOURING SKIES
 published: '2014-10-10'
 column_slug: decks

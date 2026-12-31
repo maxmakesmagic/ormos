@@ -2,7 +2,6 @@
 id: bj97xzb1
 kind: event
 lang: en
-path: /en/events/2005/usnat05/quarterfinals-blue-sunday-jon-sonne-vs-alex-lieberman
 title: 'Quarterfinals: Blue Sunday: Jon Sonne vs. Alex Lieberman'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dn6c5rtn
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-03-pro-tourhonolulu-artists
 title: Pro Tour–Honolulu Artists
 published: '2009-04-03'
 column_slug: feature

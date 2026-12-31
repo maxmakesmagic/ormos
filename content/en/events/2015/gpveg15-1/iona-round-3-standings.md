@@ -2,7 +2,6 @@
 id: ywkfvsjb
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-3-standings
 title: IONA ROUND 3 STANDINGS
 published: '2015-05-30'
 column_slug: null

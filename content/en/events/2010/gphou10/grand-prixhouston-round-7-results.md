@@ -2,7 +2,6 @@
 id: 18etv3b5
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-7-results
 title: 'Grand Prix–Houston: Round 7 Results'
 published: '2010-04-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 97g24tm3
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/day-2-coverage-of-grand-prix-atlanta
 title: Day 2 Coverage of Grand Prix Atlanta
 published: '2014-05-25'
 column_slug: null

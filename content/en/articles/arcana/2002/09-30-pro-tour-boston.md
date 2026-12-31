@@ -2,7 +2,6 @@
 id: ewzn6y0r
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-30-pro-tour-boston
 title: Pro Tour - Boston
 published: '2002-09-30'
 column_slug: arcana

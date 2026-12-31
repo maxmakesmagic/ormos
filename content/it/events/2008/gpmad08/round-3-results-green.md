@@ -2,7 +2,6 @@
 id: hdmh8zyw
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-3-results-green
 title: Round 3 Results (Green)
 published: null
 column_slug: null

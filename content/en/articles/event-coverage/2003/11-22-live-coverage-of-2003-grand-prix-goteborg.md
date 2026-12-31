@@ -2,7 +2,6 @@
 id: d4q00n75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-22-live-coverage-of-2003-grand-prix-goteborg
 title: Live Coverage of 2003 Grand Prix Goteborg
 published: '2003-11-22'
 column_slug: event-coverage

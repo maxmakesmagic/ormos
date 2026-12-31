@@ -2,7 +2,6 @@
 id: xwypgtyt
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-2011-world-championships-photo-essay
 title: 'Feature: 2011 World Championships Photo Essay'
 published: '2011-11-17'
 column_slug: null

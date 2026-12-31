@@ -2,7 +2,6 @@
 id: nmhk63j9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-12-the-changing-tap-symbol-2
 title: The Changing Tap Symbol
 published: '2004-07-12'
 column_slug: arcana

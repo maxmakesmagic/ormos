@@ -2,7 +2,6 @@
 id: 62vym52w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-26-grand-prix-anaheim-round-7-results
 title: Grand Prix Anaheim Round 7 Results
 published: '2012-05-26'
 column_slug: event-coverage

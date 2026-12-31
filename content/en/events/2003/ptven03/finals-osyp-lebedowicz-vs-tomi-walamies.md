@@ -2,7 +2,6 @@
 id: 81vtxc52
 kind: event
 lang: en
-path: /en/events/2003/ptven03/finals-osyp-lebedowicz-vs-tomi-walamies
 title: 'Finals: Osyp Lebedowicz vs. Tomi Walamies'
 published: null
 column_slug: null

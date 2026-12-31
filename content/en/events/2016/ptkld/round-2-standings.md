@@ -2,7 +2,6 @@
 id: 1y8vcq0d
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-10-14'
 column_slug: null

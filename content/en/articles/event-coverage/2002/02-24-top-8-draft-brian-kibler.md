@@ -2,7 +2,6 @@
 id: j6w072v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-top-8-draft-brian-kibler
 title: 'Top 8 Draft: Brian Kibler'
 published: '2002-02-24'
 column_slug: event-coverage

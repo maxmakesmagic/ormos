@@ -2,7 +2,6 @@
 id: 0xbcxxfr
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/03-14-making-the-jump-to-modern
 title: Making the Jump to Modern
 published: '2017-03-14'
 column_slug: how-to-build

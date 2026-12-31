@@ -2,7 +2,6 @@
 id: xt9436em
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/05-08-magic-online-avacyn-restored-release-events
 title: Magic Online Avacyn Restored Release Events
 published: '2012-05-08'
 column_slug: magiconline

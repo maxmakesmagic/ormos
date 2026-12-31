@@ -2,7 +2,6 @@
 id: 0bw7b304
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-16-the-magic-invitational
 title: The Magic Invitational
 published: '2005-05-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e5adzw5v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-champion-a-champion
 title: 'Round 9: Champion a Champion?'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ccn2ahxt
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-5-results
 title: 2004 Grand Prix Nagoya Round 5 Results
 published: '2004-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9fw9bhe5
 kind: event
 lang: es
-path: /es/events/2010/branat10/round-10-pairings
 title: Round 10 Pairings
 published: '2010-09-19'
 column_slug: null

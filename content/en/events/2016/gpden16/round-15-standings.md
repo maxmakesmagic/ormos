@@ -2,7 +2,6 @@
 id: gbywxqg4
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-12-04'
 column_slug: null

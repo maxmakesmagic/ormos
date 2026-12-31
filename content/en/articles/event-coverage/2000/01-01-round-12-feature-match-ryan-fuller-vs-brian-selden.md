@@ -2,7 +2,6 @@
 id: mfghgxf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-ryan-fuller-vs-brian-selden
 title: 'Round 12 Feature Match: Ryan Fuller vs. Brian Selden'
 published: '2000-01-01'
 column_slug: event-coverage

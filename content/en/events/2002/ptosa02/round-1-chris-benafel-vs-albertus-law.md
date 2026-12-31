@@ -2,7 +2,6 @@
 id: vst55amm
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-1-chris-benafel-vs-albertus-law
 title: 'Round 1: Chris Benafel vs. Albertus Law'
 published: null
 column_slug: null

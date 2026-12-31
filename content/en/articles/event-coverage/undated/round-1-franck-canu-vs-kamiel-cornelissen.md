@@ -2,7 +2,6 @@
 id: w105ay8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-franck-canu-vs-kamiel-cornelissen
 title: 'Round 1: Franck Canu vs. Kamiel Cornelissen'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 464drgcq
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-94
 title: 'Drive to Work: Episode 94'
 published: null
 column_slug: podcasts

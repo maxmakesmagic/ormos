@@ -2,7 +2,6 @@
 id: h0020cnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-round-one-ryan-nunn-vs-kyle-eden
 title: 'Round One: Ryan Nunn vs. Kyle Eden'
 published: '2003-08-17'
 column_slug: event-coverage

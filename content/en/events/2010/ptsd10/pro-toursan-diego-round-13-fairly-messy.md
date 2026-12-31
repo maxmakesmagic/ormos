@@ -2,7 +2,6 @@
 id: gre2fp48
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-13-fairly-messy
 title: 'Pro Tour–San Diego Round 13: Fairly Messy'
 published: '2010-02-20'
 column_slug: null

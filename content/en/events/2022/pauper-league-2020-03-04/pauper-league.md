@@ -2,7 +2,6 @@
 id: vf3kzps3
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-03-04/pauper-league
 title: Pauper League
 published: '2020-03-04'
 column_slug: null

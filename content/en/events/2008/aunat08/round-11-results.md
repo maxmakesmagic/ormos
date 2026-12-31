@@ -2,7 +2,6 @@
 id: n193axpf
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mcb4c4zs
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/longtime-friends
 title: Longtime Friends
 published: '2016-09-11'
 column_slug: null

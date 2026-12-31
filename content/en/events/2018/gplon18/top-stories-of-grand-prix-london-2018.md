@@ -2,7 +2,6 @@
 id: pegq74ay
 kind: event
 lang: en
-path: /en/events/2018/gplon18/top-stories-of-grand-prix-london-2018
 title: Top Stories of Grand Prix London 2018
 published: '2018-01-28'
 column_slug: null

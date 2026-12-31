@@ -2,7 +2,6 @@
 id: pc40mzj5
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/12-03-ask-wizards-december-2007
 title: Ask Wizards - December, 2007
 published: '2007-12-03'
 column_slug: askwizards

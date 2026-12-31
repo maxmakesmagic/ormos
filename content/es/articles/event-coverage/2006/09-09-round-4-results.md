@@ -2,7 +2,6 @@
 id: cyjxwvd8
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-4-results
 title: Round 4 Results
 published: '2006-09-09'
 column_slug: event-coverage

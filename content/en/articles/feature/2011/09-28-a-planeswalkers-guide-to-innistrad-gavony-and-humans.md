@@ -2,7 +2,6 @@
 id: fgphcs4j
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-28-a-planeswalkers-guide-to-innistrad-gavony-and-humans
 title: 'A Planeswalker''s Guide to Innistrad: Gavony and Humans'
 published: '2011-09-28'
 column_slug: feature

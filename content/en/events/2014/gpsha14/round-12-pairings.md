@@ -2,7 +2,6 @@
 id: wbf6fdr7
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-10-05'
 column_slug: null

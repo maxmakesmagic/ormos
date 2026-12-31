@@ -2,7 +2,6 @@
 id: ds5p8thd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-draften-und-spielen
 title: Team Profile - Draften und Spielen
 published: '2000-01-01'
 column_slug: event-coverage

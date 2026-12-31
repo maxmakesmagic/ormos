@@ -2,7 +2,6 @@
 id: b2nr6ehm
 kind: event
 lang: en
-path: /en/events/2003/natus03/grinder-2-finals-david-chung-vs-paul-rietzl
 title: 'Grinder 2 Finals: David Chung vs. Paul Rietzl'
 published: null
 column_slug: null

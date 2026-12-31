@@ -2,7 +2,6 @@
 id: z5nejj1q
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-national-team-player-lists
 title: '2008 World Championships: National Team Player Lists'
 published: '2008-10-18'
 column_slug: null

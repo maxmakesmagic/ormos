@@ -2,7 +2,6 @@
 id: hxwehjdb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/10-19-pro-tour-return-to-ravnica-pairings-round-4
 title: Pro Tour Return to Ravnica - Pairings Round 4
 published: '2012-10-19'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: kj3z8g0s
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-01-round-14-standings
 title: Round 14 Standings
 published: '2007-07-01'
 column_slug: event-coverage

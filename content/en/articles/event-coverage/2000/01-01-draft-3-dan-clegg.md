@@ -2,7 +2,6 @@
 id: sfq1tytj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-3-dan-clegg
 title: 'Draft 3: Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

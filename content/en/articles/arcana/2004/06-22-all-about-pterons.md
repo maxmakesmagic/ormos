@@ -2,7 +2,6 @@
 id: 3mr70jt7
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-22-all-about-pterons
 title: All about pterons
 published: '2004-06-22'
 column_slug: arcana

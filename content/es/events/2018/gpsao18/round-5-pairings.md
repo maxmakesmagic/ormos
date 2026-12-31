@@ -2,7 +2,6 @@
 id: 85h9a6sw
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-07-05'
 column_slug: null

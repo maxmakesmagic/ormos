@@ -2,7 +2,6 @@
 id: g10vfwc0
 kind: article
 lang: en
-path: /en/articles/feature/2017/02-20-modern-masters-2017-edition-and-amonkhet-packaging
 title: Modern Masters 2017 Edition and Amonkhet Packaging
 published: '2017-02-20'
 column_slug: feature

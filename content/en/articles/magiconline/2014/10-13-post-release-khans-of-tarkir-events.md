@@ -2,7 +2,6 @@
 id: 4h213y5e
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-13-post-release-khans-of-tarkir-events
 title: Post-Release Khans of Tarkir Events
 published: '2014-10-13'
 column_slug: magiconline

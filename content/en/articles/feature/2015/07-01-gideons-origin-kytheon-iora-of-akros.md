@@ -2,7 +2,6 @@
 id: ya13d2nh
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-01-gideons-origin-kytheon-iora-of-akros
 title: 'Gideon’s Origin: Kytheon Iora of Akros'
 published: '2015-07-01'
 column_slug: feature

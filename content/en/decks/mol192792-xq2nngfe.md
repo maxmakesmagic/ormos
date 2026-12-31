@@ -2,7 +2,6 @@
 id: xq2nngfe
 kind: deck
 lang: en
-path: /en/decks/mol192792-xq2nngfe
 title: Magic Online Premier Event Top 8 Decklists (mol192792)
 published: null
 event_code: null

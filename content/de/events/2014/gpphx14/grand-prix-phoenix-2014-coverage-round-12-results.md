@@ -2,7 +2,6 @@
 id: s0c4dt19
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-12-results
 title: Grand Prix Phoenix 2014 Coverage Round 12 Results
 published: '2014-04-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eeypwh1d
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-4-standings
 title: Round 4 Standings
 published: '2018-09-07'
 column_slug: null

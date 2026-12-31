@@ -2,7 +2,6 @@
 id: pdax2wxc
 kind: event
 lang: en
-path: /en/events/2006/gpsyd06/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

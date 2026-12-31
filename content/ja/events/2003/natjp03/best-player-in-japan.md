@@ -2,7 +2,6 @@
 id: ep42nxec
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/best-player-in-japan
 title: Best Player in Japan
 published: null
 column_slug: null

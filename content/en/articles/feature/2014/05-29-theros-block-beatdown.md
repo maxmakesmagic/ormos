@@ -2,7 +2,6 @@
 id: mpn7rvp2
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-29-theros-block-beatdown
 title: Theros Block Beatdown
 published: '2014-05-29'
 column_slug: feature

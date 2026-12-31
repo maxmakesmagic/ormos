@@ -2,7 +2,6 @@
 id: pm8ghpa1
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/06-28-magic-online-customer-service-survey
 title: Magic Online Customer Service Survey
 published: '2004-06-28'
 column_slug: magiconline

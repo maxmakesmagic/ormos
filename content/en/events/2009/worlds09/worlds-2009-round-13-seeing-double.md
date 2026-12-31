@@ -2,7 +2,6 @@
 id: 1mjhynv7
 kind: event
 lang: en
-path: /en/events/2009/worlds09/worlds-2009-round-13-seeing-double
 title: 'Worlds 2009 Round 13: Seeing Double'
 published: '2009-11-21'
 column_slug: null

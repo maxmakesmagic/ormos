@@ -2,7 +2,6 @@
 id: ne0tjn51
 kind: article
 lang: en
-path: /en/articles/play-design/2018/07-20-m-files-m19-edition-red-green-gold-and-artifacts
 title: 'M-Files: M19 Edition – Red, Green, Gold, and Artifacts'
 published: '2018-07-20'
 column_slug: play-design

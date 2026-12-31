@@ -2,7 +2,6 @@
 id: k2kf3gyy
 kind: event
 lang: en
-path: /en/events/2011/usnat11/2011-u-s-national-championship-round-11-results
 title: 2011 U.S. National Championship - Round 11 Results
 published: '2011-08-05'
 column_slug: null

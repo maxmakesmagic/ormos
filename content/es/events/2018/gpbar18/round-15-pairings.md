@@ -2,7 +2,6 @@
 id: xg2v1ab8
 kind: event
 lang: es
-path: /es/events/2018/gpbar18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-06-29'
 column_slug: null

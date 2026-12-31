@@ -2,7 +2,6 @@
 id: t4rry4te
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-4-results
 title: Grand Prix Minneapolis Round 4 Results
 published: '2012-05-19'
 column_slug: null

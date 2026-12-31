@@ -2,7 +2,6 @@
 id: 40gdpt30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-13-adam-prokopin-vs-nick-eisel
 title: 'Round 13: Adam Prokopin vs. Nick Eisel'
 published: '2002-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mhpyjkxs
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-08-03/pioneer-league
 title: Pioneer League
 published: '2020-08-03'
 column_slug: null

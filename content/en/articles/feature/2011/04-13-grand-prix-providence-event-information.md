@@ -2,7 +2,6 @@
 id: rb328syn
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-13-grand-prix-providence-event-information
 title: Grand Prix Providence Event Information
 published: '2011-04-13'
 column_slug: feature

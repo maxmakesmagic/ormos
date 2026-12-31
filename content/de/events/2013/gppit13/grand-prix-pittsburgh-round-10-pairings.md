@@ -2,7 +2,6 @@
 id: 7vvvam0j
 kind: event
 lang: de
-path: /de/events/2013/gppit13/grand-prix-pittsburgh-round-10-pairings
 title: Grand Prix Pittsburgh Round 10 Pairings
 published: '2013-03-23'
 column_slug: null

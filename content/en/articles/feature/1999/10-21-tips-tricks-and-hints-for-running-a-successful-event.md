@@ -2,7 +2,6 @@
 id: yyb7ctjc
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-21-tips-tricks-and-hints-for-running-a-successful-event
 title: Tips, Tricks, and Hints for Running a Successful Event
 published: '1999-10-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 08c5eynh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-amonkhet-pptq-locations
 title: Pro Tour Amonkhet PPTQ Locations
 published: null
 column_slug: event-coverage

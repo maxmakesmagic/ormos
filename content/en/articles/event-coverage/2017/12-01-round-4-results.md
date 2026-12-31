@@ -2,7 +2,6 @@
 id: 8x874ztn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-4-results
 title: ROUND 4 RESULTS
 published: '2017-12-01'
 column_slug: event-coverage

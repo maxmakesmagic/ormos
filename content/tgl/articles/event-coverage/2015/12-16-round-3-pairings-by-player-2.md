@@ -2,7 +2,6 @@
 id: 96tzz7ef
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-3-pairings-by-player-2
 title: Round 3 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

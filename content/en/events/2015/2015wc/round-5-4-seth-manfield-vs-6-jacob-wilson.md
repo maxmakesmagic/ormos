@@ -2,7 +2,6 @@
 id: kt5ckxqk
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-5-4-seth-manfield-vs-6-jacob-wilson
 title: 'Round 5: (4) Seth Manfield vs. (6) Jacob Wilson'
 published: '2015-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3xx6kctr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-21-building-the-new-extended-part-1
 title: 'Building the New Extended: Part 1'
 published: '2002-05-21'
 column_slug: event-coverage

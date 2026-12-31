@@ -2,7 +2,6 @@
 id: 1jqb2hnf
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-13-results
 title: Round 13 Results
 published: null
 column_slug: event-coverage

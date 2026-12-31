@@ -2,7 +2,6 @@
 id: ptch5axj
 kind: event
 lang: en
-path: /en/events/2015/ptbng/pro-tour-born-of-the-gods-event-information
 title: Pro Tour Born of the Gods Event Information
 published: '2013-11-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s4m04n8s
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-final-standings
 title: 'Australia Nationals: Final Standings'
 published: '2011-07-24'
 column_slug: null

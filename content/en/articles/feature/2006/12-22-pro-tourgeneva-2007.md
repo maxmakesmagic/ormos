@@ -2,7 +2,6 @@
 id: wt9pw7pg
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-22-pro-tourgeneva-2007
 title: Pro Tour–Geneva 2007
 published: '2006-12-22'
 column_slug: feature

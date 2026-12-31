@@ -2,7 +2,6 @@
 id: nmk0jw4v
 kind: event
 lang: en
-path: /en/events/2005/usnat05/decklists-u-s-nationals-grinders-decklists
 title: 'Decklists: U.S. Nationals Grinders Decklists'
 published: null
 column_slug: null

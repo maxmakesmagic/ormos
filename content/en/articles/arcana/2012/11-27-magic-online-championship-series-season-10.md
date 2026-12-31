@@ -2,7 +2,6 @@
 id: 1ja308dm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-27-magic-online-championship-series-season-10
 title: Magic Online Championship Series Season 10
 published: '2012-11-27'
 column_slug: arcana

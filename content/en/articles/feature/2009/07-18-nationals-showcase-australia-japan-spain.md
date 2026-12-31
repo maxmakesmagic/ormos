@@ -2,7 +2,6 @@
 id: 8zzy96em
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-18-nationals-showcase-australia-japan-spain
 title: 'Nationals Showcase: Australia, Japan, Spain'
 published: '2009-07-18'
 column_slug: feature

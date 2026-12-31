@@ -2,7 +2,6 @@
 id: yggz73az
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-video-deck-tech-frank-karsten
 title: '2008 Worlds Video Deck Tech: Frank Karsten'
 published: null
 column_slug: null

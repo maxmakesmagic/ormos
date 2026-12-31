@@ -2,7 +2,6 @@
 id: rwxdfx57
 kind: event
 lang: en
-path: /en/events/2012/anaheim12/grand-prix-anaheim-2012-trials
 title: Grand Prix Anaheim 2012 Trials
 published: null
 column_slug: null

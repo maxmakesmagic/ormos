@@ -2,7 +2,6 @@
 id: snzsrqgp
 kind: event
 lang: it
-path: /it/events/2009/ptaus09/2009-pro-touraustin-round-4-pairings
 title: '2009 Pro Tour–Austin: Round 4 Pairings'
 published: '2009-10-16'
 column_slug: null

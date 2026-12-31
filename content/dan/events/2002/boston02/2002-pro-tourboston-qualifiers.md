@@ -2,7 +2,6 @@
 id: mddebvdy
 kind: event
 lang: dan
-path: /dan/events/2002/boston02/2002-pro-tourboston-qualifiers
 title: 2002 Pro Tour–Boston Qualifiers
 published: null
 column_slug: null

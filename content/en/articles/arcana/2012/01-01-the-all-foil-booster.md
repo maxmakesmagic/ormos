@@ -2,7 +2,6 @@
 id: mxtma1a6
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-01-the-all-foil-booster
 title: The All-Foil Booster
 published: '2012-01-01'
 column_slug: arcana

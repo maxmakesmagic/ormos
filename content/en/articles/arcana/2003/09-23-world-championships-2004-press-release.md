@@ -2,7 +2,6 @@
 id: 1mhmxvbh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-23-world-championships-2004-press-release
 title: World Championships 2004 Press Release
 published: '2003-09-23'
 column_slug: arcana

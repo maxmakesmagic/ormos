@@ -2,7 +2,6 @@
 id: jegf9wes
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-13-theros-mythology-quiz
 title: Theros Mythology Quiz
 published: '2013-09-13'
 column_slug: arcana

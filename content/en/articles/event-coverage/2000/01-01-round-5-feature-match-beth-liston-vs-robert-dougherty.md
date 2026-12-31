@@ -2,7 +2,6 @@
 id: tbf77q00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-beth-liston-vs-robert-dougherty
 title: 'Round 5 Feature Match: Beth Liston vs. Robert Dougherty'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c6xf6e68
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-8-ben-rubin-vs-david-humpherys
 title: 'Round 8: Ben Rubin vs. David Humpherys'
 published: null
 column_slug: null

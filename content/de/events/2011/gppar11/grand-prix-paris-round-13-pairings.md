@@ -2,7 +2,6 @@
 id: x3f0g4yb
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-13-pairings
 title: Grand Prix Paris Round 13 Pairings
 published: '2011-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pg3pgmgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-2-team-standings
 title: Round 2 Team Standings
 published: '2003-08-06'
 column_slug: event-coverage

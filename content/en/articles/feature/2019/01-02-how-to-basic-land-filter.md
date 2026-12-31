@@ -2,7 +2,6 @@
 id: 15mkr2gy
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-02-how-to-basic-land-filter
 title: 'How to: Basic Land Filter'
 published: '2019-01-02'
 column_slug: feature

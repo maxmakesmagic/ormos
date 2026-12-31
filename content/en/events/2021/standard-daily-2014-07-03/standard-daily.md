@@ -2,7 +2,6 @@
 id: z177pkad
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2014-07-03/standard-daily
 title: Standard Daily
 published: '2014-07-03'
 column_slug: null

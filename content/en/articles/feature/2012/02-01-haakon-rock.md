@@ -2,7 +2,6 @@
 id: 8hxgw6vm
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-01-haakon-rock
 title: Haakon Rock
 published: '2012-02-01'
 column_slug: feature

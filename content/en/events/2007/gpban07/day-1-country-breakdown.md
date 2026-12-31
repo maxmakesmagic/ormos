@@ -2,7 +2,6 @@
 id: fj55fsap
 kind: event
 lang: en
-path: /en/events/2007/gpban07/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0xwzetmr
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-eight-john-brugman-vs-andrew-corney
 title: 'Feature Match Round Eight: John Brugman vs Andrew Corney'
 published: null
 column_slug: null

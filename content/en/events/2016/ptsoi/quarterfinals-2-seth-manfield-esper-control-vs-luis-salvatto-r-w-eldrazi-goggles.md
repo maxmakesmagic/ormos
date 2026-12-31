@@ -2,7 +2,6 @@
 id: tfbz6bqj
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/quarterfinals-2-seth-manfield-esper-control-vs-luis-salvatto-r-w-eldrazi-goggles
 title: 'Quarterfinals: (2) Seth Manfield (Esper Control) vs. Luis Salvatto (R/W Eldrazi
   Goggles)'
 published: '2016-04-24'

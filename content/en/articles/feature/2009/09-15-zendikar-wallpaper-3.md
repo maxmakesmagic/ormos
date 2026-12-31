@@ -2,7 +2,6 @@
 id: xy5pp012
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-15-zendikar-wallpaper-3
 title: Zendikar Wallpaper 3
 published: '2009-09-15'
 column_slug: feature

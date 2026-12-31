@@ -2,7 +2,6 @@
 id: q9hd4fsw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-05-the-lowest-dci-number
 title: The Lowest DCI Number
 published: '2009-03-05'
 column_slug: arcana

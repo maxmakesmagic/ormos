@@ -2,7 +2,6 @@
 id: mfs3mxv4
 kind: event
 lang: it
-path: /it/events/2002/gpnap02/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ydqwse8
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

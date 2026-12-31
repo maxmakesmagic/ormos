@@ -2,7 +2,6 @@
 id: njzyjryj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-ben-fleming-vs-daniel-clifton
 title: 'Quarterfinals: Ben Fleming vs. Daniel Clifton'
 published: '2000-01-01'
 column_slug: event-coverage

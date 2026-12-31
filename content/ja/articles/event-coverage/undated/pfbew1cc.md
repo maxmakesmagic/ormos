@@ -2,7 +2,6 @@
 id: pfbew1cc
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/pfbew1cc
 title: 日本勢参戦チーム紹介
 published: null
 column_slug: event-coverage

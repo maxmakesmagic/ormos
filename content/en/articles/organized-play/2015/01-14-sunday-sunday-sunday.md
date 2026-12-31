@@ -2,7 +2,6 @@
 id: pjqagrvq
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/01-14-sunday-sunday-sunday
 title: Sunday, Sunday, Sunday!
 published: '2015-01-14'
 column_slug: organized-play

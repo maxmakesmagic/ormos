@@ -2,7 +2,6 @@
 id: e1kpw4yr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-porto
 title: 2000 GRAND PRIX PORTO
 published: null
 column_slug: event-coverage

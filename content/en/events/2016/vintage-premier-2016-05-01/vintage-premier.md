@@ -2,7 +2,6 @@
 id: ftdbv7n0
 kind: event
 lang: en
-path: /en/events/2016/vintage-premier-2016-05-01/vintage-premier
 title: Vintage Premier
 published: '2016-05-01'
 column_slug: null

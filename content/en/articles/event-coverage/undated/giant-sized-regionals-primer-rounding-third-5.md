@@ -2,7 +2,6 @@
 id: wb4vhx07
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/giant-sized-regionals-primer-rounding-third-5
 title: 'Giant Sized Regionals Primer: Rounding Third'
 published: null
 column_slug: event-coverage

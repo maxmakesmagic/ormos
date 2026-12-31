@@ -2,7 +2,6 @@
 id: vgh4y4x8
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-01-running-the-gauntlet-pro-tour-hour-of-devastation
 title: 'Running the Gauntlet: Pro Tour Hour of Devastation'
 published: '2017-08-01'
 column_slug: feature

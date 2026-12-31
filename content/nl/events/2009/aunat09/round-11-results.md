@@ -2,7 +2,6 @@
 id: yy51vxhr
 kind: event
 lang: nl
-path: /nl/events/2009/aunat09/round-11-results
 title: Round 11 Results
 published: '2009-07-18'
 column_slug: null

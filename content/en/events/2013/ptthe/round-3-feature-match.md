@@ -2,7 +2,6 @@
 id: nbttv3q0
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-3-feature-match
 title: Round 3 Feature Match
 published: '2013-10-11'
 column_slug: null

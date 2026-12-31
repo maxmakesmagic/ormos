@@ -2,7 +2,6 @@
 id: bs531nm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rietzl-bumps-his-way-to-the-top
 title: Rietzl Bumps His Way to the Top
 published: null
 column_slug: event-coverage

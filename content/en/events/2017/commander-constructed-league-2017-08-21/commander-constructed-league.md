@@ -2,7 +2,6 @@
 id: y589cgvg
 kind: event
 lang: en
-path: /en/events/2017/commander-constructed-league-2017-08-21/commander-constructed-league
 title: Commander Constructed League
 published: '2017-08-21'
 column_slug: null

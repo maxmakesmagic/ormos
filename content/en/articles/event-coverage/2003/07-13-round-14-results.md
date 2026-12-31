@@ -2,7 +2,6 @@
 id: f8gjcess
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-14-results
 title: Round 14 Results
 published: '2003-07-13'
 column_slug: event-coverage

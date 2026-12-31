@@ -2,7 +2,6 @@
 id: 7823a6g3
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/10-26-wallpaper-of-the-week-planeswalkers
 title: 'Fond d''écran de la semaine : les Arpenteurs'
 published: '2007-10-26'
 column_slug: arcana

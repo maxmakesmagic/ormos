@@ -2,7 +2,6 @@
 id: 88a740ps
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/3-jens-thoren-vs-antoine-ruel
 title: 'ラウンド 3: Jens Thoren vs. Antoine Ruel'
 published: null
 column_slug: null

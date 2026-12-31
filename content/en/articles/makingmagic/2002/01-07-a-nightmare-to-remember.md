@@ -2,7 +2,6 @@
 id: hmgh6h24
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/01-07-a-nightmare-to-remember
 title: A Nightmare To Remember
 published: '2002-01-07'
 column_slug: makingmagic

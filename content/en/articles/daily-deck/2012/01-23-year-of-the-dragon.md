@@ -2,7 +2,6 @@
 id: penw1f6w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-23-year-of-the-dragon
 title: Year of the Dragon
 published: '2012-01-23'
 column_slug: daily-deck

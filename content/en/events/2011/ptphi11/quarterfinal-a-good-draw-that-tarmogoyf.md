@@ -2,7 +2,6 @@
 id: yqrfng9y
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/quarterfinal-a-good-draw-that-tarmogoyf
 title: 'Quarterfinal: A Good Draw, That Tarmogoyf'
 published: '2011-09-03'
 column_slug: null

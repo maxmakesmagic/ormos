@@ -2,7 +2,6 @@
 id: sv8rwx8t
 kind: event
 lang: en
-path: /en/events/2015/gppar15/deck-tech-in-good-company
 title: 'Deck Tech: In Good Company'
 published: '2015-05-10'
 column_slug: null

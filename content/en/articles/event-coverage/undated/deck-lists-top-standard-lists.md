@@ -2,7 +2,6 @@
 id: m2dkb1wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: null
 column_slug: event-coverage

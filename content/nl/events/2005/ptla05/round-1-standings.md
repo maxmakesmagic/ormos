@@ -2,7 +2,6 @@
 id: y1w1bxna
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5m891jhj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-22-round-14-kuo-tzu-ching-vs-chen-liang
 title: 'Round 14: Kuo Tzu Ching(台湾) vs. Chen Liang(台湾)'
 published: '2012-06-22'
 column_slug: event-coverage

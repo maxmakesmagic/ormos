@@ -2,7 +2,6 @@
 id: ae5rm9zz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/11-21-serious-fun
 title: Serious // Fun
 published: '2006-11-21'
 column_slug: seriousfun

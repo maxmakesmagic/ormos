@@ -2,7 +2,6 @@
 id: rkxh749f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-standings
 title: Final Standings
 published: '2000-01-01'
 column_slug: event-coverage

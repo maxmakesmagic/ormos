@@ -2,7 +2,6 @@
 id: nmakws2t
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-04-09'
 column_slug: null

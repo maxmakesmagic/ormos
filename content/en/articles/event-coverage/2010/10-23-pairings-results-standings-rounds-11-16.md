@@ -2,7 +2,6 @@
 id: che725wz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-pairings-results-standings-rounds-11-16
 title: Pairings, Results & Standings (Rounds 11-16)
 published: '2010-10-23'
 column_slug: event-coverage

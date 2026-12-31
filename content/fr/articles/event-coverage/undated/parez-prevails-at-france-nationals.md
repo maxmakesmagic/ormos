@@ -2,7 +2,6 @@
 id: 8ehbhhb3
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/parez-prevails-at-france-nationals
 title: Parez Prevails at France Nationals
 published: null
 column_slug: event-coverage

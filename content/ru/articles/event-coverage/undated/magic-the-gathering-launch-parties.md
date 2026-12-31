@@ -2,7 +2,6 @@
 id: rp2ze8za
 kind: event
 lang: ru
-path: /ru/articles/event-coverage/undated/magic-the-gathering-launch-parties
 title: 'Релизы Magic: The Gathering'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fnkjbzag
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-31-soratami-in-art
 title: Soratami in Art
 published: '2004-12-31'
 column_slug: arcana

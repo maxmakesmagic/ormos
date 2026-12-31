@@ -2,7 +2,6 @@
 id: 3zmy3rf0
 kind: event
 lang: nl
-path: /nl/events/2012/gpchi12/grand-prix-chicago-round-10-results
 title: Grand Prix Chicago Round 10 Results
 published: '2012-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rtp85c4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-gabriel-tsang-vs-dave-montreuil
 title: 'Round 9: Gabriel Tsang vs. Dave Montreuil'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 261wsbz6
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-5-feature-match-masahiko-morita-v-kenichi-fujita
 title: 'Round 5 Feature Match: Masahiko Morita v. Kenichi Fujita'
 published: null
 column_slug: null

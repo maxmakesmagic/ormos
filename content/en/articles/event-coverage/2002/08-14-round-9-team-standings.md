@@ -2,7 +2,6 @@
 id: 0jhwrta4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-round-9-team-standings
 title: Round 9 Team Standings
 published: '2002-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g800hg7p
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/quarterfinal-antonio-del-moral-leon-blue-red-twin-vs-6-lee-shi-tian-burn
 title: 'Quarterfinal: Antonio Del Moral León (Blue-Red Twin) vs. (6) Lee Shi Tian
   (Burn)'
 published: '2015-02-08'

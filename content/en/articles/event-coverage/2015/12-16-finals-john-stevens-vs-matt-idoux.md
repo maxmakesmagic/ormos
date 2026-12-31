@@ -2,7 +2,6 @@
 id: sq85mxyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-john-stevens-vs-matt-idoux
 title: 'Finals: John Stevens vs. Matt Idoux'
 published: '2015-12-16'
 column_slug: event-coverage

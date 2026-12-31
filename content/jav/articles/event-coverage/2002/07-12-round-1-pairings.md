@@ -2,7 +2,6 @@
 id: 9kns8erz
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-12-round-1-pairings
 title: Round 1 Pairings
 published: '2002-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a2f17a20
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-11-results
 title: Grand Prix Kuala Lumpur 2014 Round 11 Results
 published: '2014-01-25'
 column_slug: null

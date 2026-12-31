@@ -2,7 +2,6 @@
 id: 3s4kkd6m
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-8-tomoya-yamano-vs-kunisato-ebie
 title: 'Round 8: Tomoya Yamano vs. Kunisato Ebie'
 published: null
 column_slug: null

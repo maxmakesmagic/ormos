@@ -2,7 +2,6 @@
 id: 48zt27zx
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-01-11'
 column_slug: null

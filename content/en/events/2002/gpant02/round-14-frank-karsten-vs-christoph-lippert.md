@@ -2,7 +2,6 @@
 id: vp23x9dk
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-14-frank-karsten-vs-christoph-lippert
 title: 'Round 14: Frank Karsten vs. Christoph Lippert'
 published: null
 column_slug: null

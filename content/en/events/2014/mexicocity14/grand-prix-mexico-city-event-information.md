@@ -2,7 +2,6 @@
 id: x2hqf7e1
 kind: event
 lang: en
-path: /en/events/2014/mexicocity14/grand-prix-mexico-city-event-information
 title: Grand Prix Mexico City Event Information
 published: null
 column_slug: null

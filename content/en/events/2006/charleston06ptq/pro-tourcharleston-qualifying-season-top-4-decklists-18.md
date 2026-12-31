@@ -2,7 +2,6 @@
 id: tcesv9j8
 kind: event
 lang: en
-path: /en/events/2006/charleston06ptq/pro-tourcharleston-qualifying-season-top-4-decklists-18
 title: 'Pro Tour–Charleston Qualifying Season: Top 4 Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2xeysdgj
 kind: event
 lang: ind
-path: /ind/events/2008/gptai08/pairings-round-14
 title: Pairings Round 14
 published: '2008-11-27'
 column_slug: null

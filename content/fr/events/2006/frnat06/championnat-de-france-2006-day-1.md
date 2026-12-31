@@ -2,7 +2,6 @@
 id: yxhg6s2m
 kind: event
 lang: fr
-path: /fr/events/2006/frnat06/championnat-de-france-2006-day-1
 title: 'Championnat de France 2006: Day 1'
 published: null
 column_slug: null

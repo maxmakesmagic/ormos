@@ -2,7 +2,6 @@
 id: d6sw5sss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-antoine-ruel-vs-tommi-hovi
 title: 'Quarterfinals: Antoine Ruel vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

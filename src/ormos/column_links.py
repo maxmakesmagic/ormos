@@ -45,7 +45,7 @@ def column_urls(content: Path, data: Path) -> dict[str, str]:
         archive_name = component(row["archive_name"])
         prefix = component(row.get("selector", slug))
         for source in sorted((content / "en/articles" / slug).glob("*/*.md")):
-            article = ArticleSource.read(source).document
+            article = ArticleSource.read(source, content).document
             if article.lang != "en" or article.column_slug != slug:
                 continue
             add_selector(f"columnarchive&column={archive_name}", article.column_route())

@@ -2,7 +2,6 @@
 id: 147tsscd
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-05-draft-simulator-5-5-2014
 title: 'Draft Simulator: 5/5/2014'
 published: '2014-05-05'
 column_slug: feature

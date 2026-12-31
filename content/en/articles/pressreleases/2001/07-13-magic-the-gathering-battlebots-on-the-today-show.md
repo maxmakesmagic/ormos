@@ -2,7 +2,6 @@
 id: 00e68f1c
 kind: article
 lang: en
-path: /en/articles/pressreleases/2001/07-13-magic-the-gathering-battlebots-on-the-today-show
 title: 'Magic: The Gathering BattleBots on the Today Show'
 published: '2001-07-13'
 column_slug: pressreleases

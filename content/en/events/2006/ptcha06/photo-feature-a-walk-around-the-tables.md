@@ -2,7 +2,6 @@
 id: jk0dgb24
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/photo-feature-a-walk-around-the-tables
 title: 'Photo Feature: A Walk Around the Tables'
 published: null
 column_slug: null

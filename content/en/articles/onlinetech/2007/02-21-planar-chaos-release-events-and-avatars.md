@@ -2,7 +2,6 @@
 id: m0yayw30
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/02-21-planar-chaos-release-events-and-avatars
 title: Planar Chaos Release Events and Avatars
 published: '2007-02-21'
 column_slug: onlinetech

@@ -2,7 +2,6 @@
 id: 3shyzyr1
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/09-18-a-white-knight-so-green-its-almost-blue
 title: A White Knight So Green It's Almost Blue
 published: '2008-09-18'
 column_slug: top-decks

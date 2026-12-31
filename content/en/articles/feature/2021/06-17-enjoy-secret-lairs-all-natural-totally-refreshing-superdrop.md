@@ -2,7 +2,6 @@
 id: 0vya8zhk
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-17-enjoy-secret-lairs-all-natural-totally-refreshing-superdrop
 title: Enjoy Secret Lair's All-Natural, Totally Refreshing Superdrop
 published: '2021-06-17'
 column_slug: feature

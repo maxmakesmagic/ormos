@@ -2,7 +2,6 @@
 id: 7kb8pygj
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/01-12-the-kitchen-sink
 title: The Kitchen Sink
 published: '2006-01-12'
 column_slug: intotheaether

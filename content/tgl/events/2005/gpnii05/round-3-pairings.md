@@ -2,7 +2,6 @@
 id: 32m16q82
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpnii05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

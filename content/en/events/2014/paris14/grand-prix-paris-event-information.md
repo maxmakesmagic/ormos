@@ -2,7 +2,6 @@
 id: r4d9swan
 kind: event
 lang: en
-path: /en/events/2014/paris14/grand-prix-paris-event-information
 title: Grand Prix Paris Event Information
 published: null
 column_slug: null

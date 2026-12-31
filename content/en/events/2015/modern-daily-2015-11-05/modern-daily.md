@@ -2,7 +2,6 @@
 id: cbv5b2x8
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-11-05/modern-daily
 title: Modern Daily
 published: '2015-11-05'
 column_slug: null

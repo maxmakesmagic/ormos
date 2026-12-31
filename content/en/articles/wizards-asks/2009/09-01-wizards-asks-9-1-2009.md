@@ -2,7 +2,6 @@
 id: 1851m3r9
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2009/09-01-wizards-asks-9-1-2009
 title: 'Wizards Asks: 9/1/2009'
 published: '2009-09-01'
 column_slug: wizards-asks

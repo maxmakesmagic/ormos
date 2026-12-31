@@ -2,7 +2,6 @@
 id: 557wvq7d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-05-grand-prix-brisbane-2013-winning-decklist
 title: Grand Prix Brisbane 2013 Winning Decklist
 published: '2013-10-05'
 column_slug: daily-deck

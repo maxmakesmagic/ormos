@@ -2,7 +2,6 @@
 id: 5rtsprvr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/09-13-round-12-results
 title: ROUND 12 RESULTS
 published: '2015-09-13'
 column_slug: event-coverage

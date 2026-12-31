@@ -2,7 +2,6 @@
 id: e7qv58x6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/10-07-the-attack-of-captain-obvious
 title: The Attack of Captain Obvious
 published: '2004-10-07'
 column_slug: houseofcards

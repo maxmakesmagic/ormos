@@ -2,7 +2,6 @@
 id: 5zcentn0
 kind: article
 lang: en
-path: /en/articles/feature/2008/03-10-shadowing
 title: Shadowing
 published: '2008-03-10'
 column_slug: feature

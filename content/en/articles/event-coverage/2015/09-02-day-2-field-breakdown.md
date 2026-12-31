@@ -2,7 +2,6 @@
 id: wmjxqk6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-day-2-field-breakdown
 title: Day 2 Field Breakdown
 published: '2015-09-02'
 column_slug: event-coverage

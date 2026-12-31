@@ -2,7 +2,6 @@
 id: 6p8fnnxx
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-07-shadowmoor-pays-off
 title: Shadowmoor Pays Off!
 published: '2008-04-07'
 column_slug: feature

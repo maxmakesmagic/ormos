@@ -2,7 +2,6 @@
 id: na01ktky
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-10-innistrad-crimson-vow-release-notes
 title: 'Innistrad: Crimson Vow Release Notes'
 published: '2021-11-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v5260hj6
 kind: event
 lang: en
-path: /en/events/2021/vintage-showcase-challenge-2021-07-18/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2021-07-18'
 column_slug: null

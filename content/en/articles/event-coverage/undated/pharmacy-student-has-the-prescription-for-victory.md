@@ -2,7 +2,6 @@
 id: 1dd83h8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pharmacy-student-has-the-prescription-for-victory
 title: Pharmacy Student has the Prescription for Victory!
 published: null
 column_slug: event-coverage

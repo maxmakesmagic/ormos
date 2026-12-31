@@ -2,7 +2,6 @@
 id: fa9vecx1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-27-quck-questions-1-what-card-are-people-playing-in-standard-that-they-shouldnt-be
 title: 'Quck Questions #1: What card are people playing in Standard that they shouldn''t
   be?'
 published: '2014-01-27'

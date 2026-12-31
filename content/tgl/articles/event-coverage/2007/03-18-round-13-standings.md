@@ -2,7 +2,6 @@
 id: d192rq6w
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-18-round-13-standings
 title: Round 13 Standings
 published: '2007-03-18'
 column_slug: event-coverage

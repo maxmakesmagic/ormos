@@ -2,7 +2,6 @@
 id: 47pbyckk
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/quarterfinals-kenji-tsumura-vs-ryan-cimera-2-500-color-confusion-confounds
 title: 'Quarterfinals: Kenji Tsumura vs. Ryan Cimera ($2,500): Color Confusion Confounds'
 published: null
 column_slug: null

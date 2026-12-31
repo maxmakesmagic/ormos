@@ -2,7 +2,6 @@
 id: p712a1sh
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-08-elves
 title: ELVES!
 published: '2008-10-08'
 column_slug: feature

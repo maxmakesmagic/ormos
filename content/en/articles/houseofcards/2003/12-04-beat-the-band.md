@@ -2,7 +2,6 @@
 id: yj0mn10s
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/12-04-beat-the-band
 title: Beat the Band
 published: '2003-12-04'
 column_slug: houseofcards

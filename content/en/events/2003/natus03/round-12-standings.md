@@ -2,7 +2,6 @@
 id: peg5ryt2
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

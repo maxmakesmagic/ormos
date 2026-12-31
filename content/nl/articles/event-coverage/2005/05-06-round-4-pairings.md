@@ -2,7 +2,6 @@
 id: md3skfy6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-06-round-4-pairings
 title: Round 4 Pairings
 published: '2005-05-06'
 column_slug: event-coverage

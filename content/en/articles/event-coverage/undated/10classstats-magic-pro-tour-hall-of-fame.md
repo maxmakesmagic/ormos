@@ -2,7 +2,6 @@
 id: 65frm33x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/10classstats-magic-pro-tour-hall-of-fame
 title: '10classstats : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

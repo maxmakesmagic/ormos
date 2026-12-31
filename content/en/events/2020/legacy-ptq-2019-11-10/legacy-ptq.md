@@ -2,7 +2,6 @@
 id: 2phz2wrf
 kind: event
 lang: en
-path: /en/events/2020/legacy-ptq-2019-11-10/legacy-ptq
 title: Legacy PTQ
 published: '2019-11-10'
 column_slug: null

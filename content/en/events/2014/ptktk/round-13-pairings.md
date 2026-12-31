@@ -2,7 +2,6 @@
 id: nkjvh9a7
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-10-12'
 column_slug: null

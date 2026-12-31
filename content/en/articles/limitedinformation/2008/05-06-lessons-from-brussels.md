@@ -2,7 +2,6 @@
 id: 6mvdykmg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/05-06-lessons-from-brussels
 title: Lessons from Brussels
 published: '2008-05-06'
 column_slug: limitedinformation

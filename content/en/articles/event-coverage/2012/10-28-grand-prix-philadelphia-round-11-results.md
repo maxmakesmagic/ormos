@@ -2,7 +2,6 @@
 id: wzdsd05t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-11-results
 title: Grand Prix Philadelphia Round 11 Results
 published: '2012-10-28'
 column_slug: event-coverage

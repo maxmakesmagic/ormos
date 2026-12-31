@@ -2,7 +2,6 @@
 id: pqh15pdw
 kind: event
 lang: cat
-path: /cat/events/2014/gpbar14/grand-prix-barcelona-coverage-round-10-results
 title: Grand Prix Barcelona Coverage Round 10 Results
 published: '2014-03-02'
 column_slug: null

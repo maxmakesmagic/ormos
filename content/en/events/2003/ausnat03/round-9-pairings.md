@@ -2,7 +2,6 @@
 id: 7zbwmx0v
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

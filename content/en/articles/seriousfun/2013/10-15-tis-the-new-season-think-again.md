@@ -2,7 +2,6 @@
 id: 2b594v6t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/10-15-tis-the-new-season-think-again
 title: '''Tis the New Season? Think Again'
 published: '2013-10-15'
 column_slug: seriousfun

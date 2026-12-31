@@ -2,7 +2,6 @@
 id: mtgeqy6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-01-round-11-results
 title: Round 11 Results
 published: '2008-06-01'
 column_slug: event-coverage

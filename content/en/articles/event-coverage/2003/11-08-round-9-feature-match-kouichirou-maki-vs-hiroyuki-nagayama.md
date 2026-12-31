@@ -2,7 +2,6 @@
 id: ah0hpy7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-9-feature-match-kouichirou-maki-vs-hiroyuki-nagayama
 title: 'Round 9 Feature Match: Kouichirou Maki vs. Hiroyuki Nagayama'
 published: '2003-11-08'
 column_slug: event-coverage

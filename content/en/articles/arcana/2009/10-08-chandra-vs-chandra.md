@@ -2,7 +2,6 @@
 id: 65rsnkre
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-08-chandra-vs-chandra
 title: Chandra vs. Chandra
 published: '2009-10-08'
 column_slug: arcana

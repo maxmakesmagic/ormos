@@ -2,7 +2,6 @@
 id: s3x3sstt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-questions
 title: Questions
 published: '2000-01-01'
 column_slug: event-coverage

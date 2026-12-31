@@ -2,7 +2,6 @@
 id: daxrgwdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-11-jelger-wiegersma-vs-brian-kibler
 title: 'Round 11: Jelger Wiegersma vs. Brian Kibler'
 published: '2003-01-18'
 column_slug: event-coverage

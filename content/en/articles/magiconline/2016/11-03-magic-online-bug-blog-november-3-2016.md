@@ -2,7 +2,6 @@
 id: 5kp9a6ws
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-03-magic-online-bug-blog-november-3-2016
 title: Magic Online Bug Blog November 3, 2016
 published: '2016-11-03'
 column_slug: magiconline

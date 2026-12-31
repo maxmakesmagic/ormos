@@ -2,7 +2,6 @@
 id: 15mv9rjj
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/productpage-ancillaryevergreen-dueldecksjacevschandra
 title: ProductPage_AncillaryEvergreen_DuelDecksJaceVsChandra
 published: null
 column_slug: uncategorised

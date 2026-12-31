@@ -2,7 +2,6 @@
 id: cd2mfs6j
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-8-standings-green-bracket
 title: Round 8 Standings (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kf9m1zrj
 kind: event
 lang: dan
-path: /dan/events/2021/pauper-event-2014-09-30/pauper-event
 title: Pauper Event
 published: '2014-09-30'
 column_slug: null

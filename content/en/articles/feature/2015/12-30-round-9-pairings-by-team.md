@@ -2,7 +2,6 @@
 id: x0mbshb1
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-9-pairings-by-team
 title: Round 9 Pairings (by Team)
 published: '2015-12-30'
 column_slug: feature

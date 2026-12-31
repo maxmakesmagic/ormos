@@ -2,7 +2,6 @@
 id: 90zverhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-day-1-coverage
 title: Day 1 Coverage
 published: '2010-10-10'
 column_slug: event-coverage

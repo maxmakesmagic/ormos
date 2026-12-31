@@ -2,7 +2,6 @@
 id: 4h62qtc0
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-2-yellow-standings
 title: ROUND 2 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

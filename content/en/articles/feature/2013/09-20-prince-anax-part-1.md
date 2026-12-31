@@ -2,7 +2,6 @@
 id: wxfbnthz
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-20-prince-anax-part-1
 title: PRINCE ANAX, PART 1
 published: '2013-09-20'
 column_slug: feature

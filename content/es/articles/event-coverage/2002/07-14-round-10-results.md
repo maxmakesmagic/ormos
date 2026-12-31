@@ -2,7 +2,6 @@
 id: 1bvwn491
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-14-round-10-results
 title: Round 10 Results
 published: '2002-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xp0b7q7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rookie-sensation-shakes-athens
 title: Rookie Sensation Shakes Athens!
 published: null
 column_slug: event-coverage

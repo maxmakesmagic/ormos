@@ -2,7 +2,6 @@
 id: xj4vctvq
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-16-results
 title: Round 16 Results
 published: '2018-11-07'
 column_slug: null

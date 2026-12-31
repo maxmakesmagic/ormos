@@ -2,7 +2,6 @@
 id: 2y3a7wnx
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

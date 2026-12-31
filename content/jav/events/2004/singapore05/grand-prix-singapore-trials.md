@@ -2,7 +2,6 @@
 id: 3xtjy3pz
 kind: event
 lang: jav
-path: /jav/events/2004/singapore05/grand-prix-singapore-trials
 title: Grand Prix - Singapore Trials
 published: null
 column_slug: null

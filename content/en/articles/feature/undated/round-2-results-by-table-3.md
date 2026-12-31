@@ -2,7 +2,6 @@
 id: z0qh449m
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-2-results-by-table-3
 title: Round 2 Results by Table
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pm008t8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-quarterfinals-jeff-cunningham-vs-antonino-de-rosa
 title: 'Quarterfinals: Jeff Cunningham vs. Antonino De Rosa'
 published: '2002-02-24'
 column_slug: event-coverage

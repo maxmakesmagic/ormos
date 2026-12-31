@@ -2,7 +2,6 @@
 id: eddj39ae
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-4-results-blue
 title: Round 4 Results (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

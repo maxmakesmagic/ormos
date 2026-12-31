@@ -2,7 +2,6 @@
 id: zxqwk7j0
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

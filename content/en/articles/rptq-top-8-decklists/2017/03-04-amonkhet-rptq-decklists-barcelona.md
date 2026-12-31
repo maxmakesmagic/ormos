@@ -2,7 +2,6 @@
 id: ga4fgm3p
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-04-amonkhet-rptq-decklists-barcelona
 title: Amonkhet RPTQ Decklists Barcelona
 published: '2017-03-04'
 column_slug: rptq-top-8-decklists

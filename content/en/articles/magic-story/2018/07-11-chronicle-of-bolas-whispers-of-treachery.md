@@ -2,7 +2,6 @@
 id: s4n30t7d
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/07-11-chronicle-of-bolas-whispers-of-treachery
 title: 'Chronicle of Bolas: Whispers of Treachery'
 published: '2018-07-11'
 column_slug: magic-story

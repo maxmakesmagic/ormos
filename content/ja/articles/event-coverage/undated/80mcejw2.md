@@ -2,7 +2,6 @@
 id: 80mcejw2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/80mcejw2
 title: ～強迫するのも楽じゃない～ 第一回:グランプリ仙台
 published: null
 column_slug: event-coverage

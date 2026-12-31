@@ -2,7 +2,6 @@
 id: 53h4za9k
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-04-magazine-ads
 title: Magazine Ads
 published: '2012-04-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: q3snhzka
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2002/12-02-card-of-the-day-december-2002
 title: Card of the Day - December, 2002
 published: '2002-12-02'
 column_slug: cardoftheday

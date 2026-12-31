@@ -2,7 +2,6 @@
 id: kc02mect
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-top-8-decks-of-pro-tour-gatecrash
 title: Top 8 Decks of Pro Tour Gatecrash
 published: '2013-02-16'
 column_slug: event-coverage

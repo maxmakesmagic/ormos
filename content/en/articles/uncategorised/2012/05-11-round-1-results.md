@@ -2,7 +2,6 @@
 id: gdnpjmpr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/05-11-round-1-results
 title: Round 1 Results
 published: '2012-05-11'
 column_slug: uncategorised

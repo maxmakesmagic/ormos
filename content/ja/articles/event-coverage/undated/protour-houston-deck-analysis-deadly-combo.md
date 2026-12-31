@@ -2,7 +2,6 @@
 id: zvwkdm6n
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/protour-houston-deck-analysis-deadly-combo
 title: ProTour Houston Deck Analysis - Deadly Combo
 published: null
 column_slug: event-coverage

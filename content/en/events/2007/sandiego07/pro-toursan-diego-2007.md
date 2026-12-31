@@ -2,7 +2,6 @@
 id: 19z8nfs2
 kind: event
 lang: en
-path: /en/events/2007/sandiego07/pro-toursan-diego-2007
 title: Pro Tour–San Diego 2007
 published: null
 column_slug: null

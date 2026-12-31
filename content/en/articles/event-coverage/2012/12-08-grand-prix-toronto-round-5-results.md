@@ -2,7 +2,6 @@
 id: aam6pn2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-5-results
 title: Grand Prix Toronto Round 5 Results
 published: '2012-12-08'
 column_slug: event-coverage

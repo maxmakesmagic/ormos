@@ -2,7 +2,6 @@
 id: vc5e315a
 kind: event
 lang: es
-path: /es/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-9-standings
 title: Grand Prix Mexico City Coverage Round 9 Standings
 published: '2014-02-15'
 column_slug: null

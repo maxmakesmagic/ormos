@@ -2,7 +2,6 @@
 id: ftr4g1q3
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-04-25/modern-challenge
 title: Modern Challenge
 published: '2021-04-25'
 column_slug: null

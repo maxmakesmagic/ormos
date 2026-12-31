@@ -2,7 +2,6 @@
 id: 5mgdc031
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-19-holiday-cube-is-live
 title: Holiday Cube is Live!
 published: '2013-12-19'
 column_slug: arcana

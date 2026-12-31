@@ -2,7 +2,6 @@
 id: 171rkjfj
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-10-oracle-changes
 title: Oracle Changes
 published: '2020-01-10'
 column_slug: feature

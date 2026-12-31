@@ -2,7 +2,6 @@
 id: xhe397z5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-feature-quarterfinals-broken-ambitions
 title: '2008 Worlds Feature: Quarterfinals: Broken Ambitions'
 published: '2008-12-14'
 column_slug: event-coverage

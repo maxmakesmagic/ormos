@@ -2,7 +2,6 @@
 id: qsnqervy
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/top-32-decks
 title: Top 32 Decks
 published: null
 column_slug: null

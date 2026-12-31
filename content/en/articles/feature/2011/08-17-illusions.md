@@ -2,7 +2,6 @@
 id: 39h8a3h7
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-17-illusions
 title: Illusions
 published: '2011-08-17'
 column_slug: feature

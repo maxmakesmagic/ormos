@@ -2,7 +2,6 @@
 id: g31sv6ts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-8-pairings
 title: Grand Prix Warsaw Round 8 Pairings
 published: '2013-08-10'
 column_slug: event-coverage

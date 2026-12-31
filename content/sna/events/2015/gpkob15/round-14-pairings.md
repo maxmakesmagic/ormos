@@ -2,7 +2,6 @@
 id: dkpykzeh
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-11-23'
 column_slug: null

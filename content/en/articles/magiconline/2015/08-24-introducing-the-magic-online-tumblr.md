@@ -2,7 +2,6 @@
 id: dtrykfaa
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-24-introducing-the-magic-online-tumblr
 title: Introducing the Magic Online Tumblr
 published: '2015-08-24'
 column_slug: magiconline

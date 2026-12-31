@@ -2,7 +2,6 @@
 id: da7mgq2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-aw-yeong-weng-kwong-vs-doctor-wong
 title: 'Round 9: Aw Yeong Weng Kwong vs. Doctor Wong'
 published: '2000-01-01'
 column_slug: event-coverage

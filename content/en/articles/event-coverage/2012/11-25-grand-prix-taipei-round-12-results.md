@@ -2,7 +2,6 @@
 id: yxjhy1s2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-12-results
 title: Grand Prix Taipei Round 12 Results
 published: '2012-11-25'
 column_slug: event-coverage

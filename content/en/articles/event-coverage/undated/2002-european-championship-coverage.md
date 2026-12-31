@@ -2,7 +2,6 @@
 id: 6x238m6e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-european-championship-coverage
 title: 2002 European Championship Coverage
 published: null
 column_slug: event-coverage

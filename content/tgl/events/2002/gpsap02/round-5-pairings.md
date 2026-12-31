@@ -2,7 +2,6 @@
 id: j0j3cf26
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

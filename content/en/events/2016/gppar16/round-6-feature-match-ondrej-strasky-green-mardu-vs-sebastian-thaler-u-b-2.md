@@ -2,7 +2,6 @@
 id: 0qmntmf7
 kind: event
 lang: en
-path: /en/events/2016/gppar16/round-6-feature-match-ondrej-strasky-green-mardu-vs-sebastian-thaler-u-b-2
 title: 'Round 6 Feature Match: Ondřej Stráský (Green Mardu) vs. Sebastian Thaler (U/B
   Aristocrats)'
 published: '2016-03-19'

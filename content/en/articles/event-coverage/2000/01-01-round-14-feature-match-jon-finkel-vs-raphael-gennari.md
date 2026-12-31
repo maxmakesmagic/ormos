@@ -2,7 +2,6 @@
 id: g07ppma3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-jon-finkel-vs-raphael-gennari
 title: 'Round 14 Feature Match: Jon Finkel vs. Raphael Gennari'
 published: '2000-01-01'
 column_slug: event-coverage

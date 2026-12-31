@@ -2,7 +2,6 @@
 id: xwxv2zt3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm
 title: 'A Planeswalker''s Guide to New Phyrexia: The Vicious Swarm'
 published: '2011-04-27'
 column_slug: savortheflavor

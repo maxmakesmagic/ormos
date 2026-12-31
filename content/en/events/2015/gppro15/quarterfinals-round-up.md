@@ -2,7 +2,6 @@
 id: yskkhz5x
 kind: event
 lang: en
-path: /en/events/2015/gppro15/quarterfinals-round-up
 title: Quarterfinals Round-Up
 published: '2015-06-22'
 column_slug: null

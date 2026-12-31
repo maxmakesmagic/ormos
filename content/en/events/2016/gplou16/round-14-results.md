@@ -2,7 +2,6 @@
 id: 8v2231wb
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-09-11'
 column_slug: null

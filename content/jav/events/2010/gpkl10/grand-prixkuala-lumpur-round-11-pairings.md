@@ -2,7 +2,6 @@
 id: 3j8dh0tv
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-11-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 11 Pairings'
 published: '2010-03-14'
 column_slug: null

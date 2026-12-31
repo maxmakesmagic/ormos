@@ -2,7 +2,6 @@
 id: x1g28972
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-2-results
 title: Grand Prix Quebec City Round 2 Results
 published: '2013-02-23'
 column_slug: null

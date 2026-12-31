@@ -2,7 +2,6 @@
 id: wkm7714t
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/03-31-decks-of-the-week-3-31-2011
 title: 'Decks of the Week: 3/31/2011'
 published: '2011-03-31'
 column_slug: decks-of-the-week

@@ -2,7 +2,6 @@
 id: kfpfww1q
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-24-grand-prix-toronto-event-information
 title: Grand Prix Toronto Event Information
 published: '2013-09-24'
 column_slug: feature

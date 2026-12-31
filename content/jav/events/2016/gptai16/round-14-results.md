@@ -2,7 +2,6 @@
 id: jfrgeer6
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-06-26'
 column_slug: null

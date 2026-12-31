@@ -2,7 +2,6 @@
 id: wpt46r5p
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-20-the-art-of-ugins-fate
 title: The Art of Ugin's Fate
 published: '2015-01-20'
 column_slug: arcana

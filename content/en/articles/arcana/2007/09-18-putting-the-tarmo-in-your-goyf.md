@@ -2,7 +2,6 @@
 id: enrp2ab3
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-18-putting-the-tarmo-in-your-goyf
 title: Putting the Tarmo in your Goyf
 published: '2007-09-18'
 column_slug: arcana

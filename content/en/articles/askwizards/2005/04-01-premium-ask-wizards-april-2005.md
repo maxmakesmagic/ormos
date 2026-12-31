@@ -2,7 +2,6 @@
 id: d6zpfw7f
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/04-01-premium-ask-wizards-april-2005
 title: Premium Ask Wizards - April, 2005
 published: '2005-04-01'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: nmrgvtk9
 kind: article
 lang: en
-path: /en/articles/arcana/2006/06-06-stalking-vengeance
 title: Stalking Vengeance
 published: '2006-06-06'
 column_slug: arcana

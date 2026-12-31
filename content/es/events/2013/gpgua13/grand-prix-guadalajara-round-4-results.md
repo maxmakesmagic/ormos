@@ -2,7 +2,6 @@
 id: y865dbb3
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-4-results
 title: Grand Prix Guadalajara Round 4 Results
 published: '2013-05-25'
 column_slug: null

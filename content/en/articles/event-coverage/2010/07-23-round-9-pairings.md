@@ -2,7 +2,6 @@
 id: zynycp06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-9-pairings
 title: Round 9 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

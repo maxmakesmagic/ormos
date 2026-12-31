@@ -2,7 +2,6 @@
 id: j4rc40tp
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/top-8-profiles-twentieth-century-boys-and-beyond
 title: 'Top 8 Profiles: Twentieth Century Boys and Beyond'
 published: null
 column_slug: null

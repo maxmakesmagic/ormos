@@ -2,7 +2,6 @@
 id: qw9gdhve
 kind: article
 lang: en
-path: /en/articles/top-25/2014/07-31-top-25-rankings-july-31-2014
 title: Top 25 Rankings, July 31, 2014
 published: '2014-07-31'
 column_slug: top-25

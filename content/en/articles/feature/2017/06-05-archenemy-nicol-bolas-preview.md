@@ -2,7 +2,6 @@
 id: davqa9km
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-05-archenemy-nicol-bolas-preview
 title: 'Archenemy: Nicol Bolas Preview'
 published: '2017-06-05'
 column_slug: feature

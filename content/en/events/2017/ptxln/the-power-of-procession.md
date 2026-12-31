@@ -2,7 +2,6 @@
 id: zqby070j
 kind: event
 lang: en
-path: /en/events/2017/ptxln/the-power-of-procession
 title: The Power of Procession
 published: '2017-11-03'
 column_slug: null

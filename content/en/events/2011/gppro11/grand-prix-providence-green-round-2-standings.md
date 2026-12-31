@@ -2,7 +2,6 @@
 id: ghqh5e6s
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-2-standings
 title: Grand Prix Providence Green Round 2 Standings
 published: '2011-05-28'
 column_slug: null

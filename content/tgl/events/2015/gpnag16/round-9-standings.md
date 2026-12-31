@@ -2,7 +2,6 @@
 id: 0brcwtxj
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-01-30'
 column_slug: null

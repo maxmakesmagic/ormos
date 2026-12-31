@@ -2,7 +2,6 @@
 id: z88cnxw9
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-27-out-of-control
 title: Out of Control
 published: '2014-03-27'
 column_slug: top-decks

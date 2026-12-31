@@ -2,7 +2,6 @@
 id: gpm0vgfh
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-gpm0vgfh
 title: Top 8 Decklists
 published: 2017-05-28
 event_code: null

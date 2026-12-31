@@ -2,7 +2,6 @@
 id: jn82vsqy
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/08-24-introducing-supreme-draft
 title: Introducing Supreme Draft
 published: '2020-08-24'
 column_slug: magiconline

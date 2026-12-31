@@ -2,7 +2,6 @@
 id: n42re1v5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-10-results
 title: Round 10 Results
 published: '2003-08-07'
 column_slug: event-coverage

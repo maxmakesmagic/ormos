@@ -2,7 +2,6 @@
 id: zja4yp9y
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-12-standings
 title: Grand Prix Shanghai Round 12 Standings
 published: '2012-07-29'
 column_slug: null

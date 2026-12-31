@@ -2,7 +2,6 @@
 id: rrjyxtj7
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-4-chris-benafel-vs-william-jensen
 title: 'Round 4: Chris Benafel vs. William Jensen'
 published: null
 column_slug: null

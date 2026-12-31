@@ -2,7 +2,6 @@
 id: fd90xfa5
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-05-20'
 column_slug: null

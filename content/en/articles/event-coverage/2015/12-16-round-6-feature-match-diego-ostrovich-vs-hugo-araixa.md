@@ -2,7 +2,6 @@
 id: 9bc1ssmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-diego-ostrovich-vs-hugo-araixa
 title: 'Round 6 Feature Match: Diego Ostrovich vs. Hugo Araixa'
 published: '2015-12-16'
 column_slug: event-coverage

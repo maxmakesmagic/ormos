@@ -2,7 +2,6 @@
 id: p5c3xve0
 kind: article
 lang: en
-path: /en/articles/magic10/2003/07-11-anniversary-events-and-magic-online
 title: Anniversary Events And Magic Online
 published: '2003-07-11'
 column_slug: magic10

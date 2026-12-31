@@ -2,7 +2,6 @@
 id: kv8z84b2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-amiel-tenenbaum
 title: 'Top 8 Profile: Amiel Tenenbaum'
 published: '2002-06-29'
 column_slug: event-coverage

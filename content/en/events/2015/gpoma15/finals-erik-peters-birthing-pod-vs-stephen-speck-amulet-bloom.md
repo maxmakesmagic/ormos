@@ -2,7 +2,6 @@
 id: p8pv9n9n
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/finals-erik-peters-birthing-pod-vs-stephen-speck-amulet-bloom
 title: 'Finals: Erik Peters (Birthing Pod) vs Stephen Speck (Amulet Bloom)'
 published: '2015-01-11'
 column_slug: null

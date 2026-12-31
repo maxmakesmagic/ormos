@@ -2,7 +2,6 @@
 id: dc3gzeeq
 kind: event
 lang: en
-path: /en/events/2014/occ14/vintage-masters-roundup
 title: VINTAGE MASTERS ROUNDUP
 published: '2014-09-12'
 column_slug: null

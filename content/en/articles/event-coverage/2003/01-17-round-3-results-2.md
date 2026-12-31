@@ -2,7 +2,6 @@
 id: dyf4prw7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-3-results-2
 title: Round 3 Results
 published: '2003-01-17'
 column_slug: event-coverage

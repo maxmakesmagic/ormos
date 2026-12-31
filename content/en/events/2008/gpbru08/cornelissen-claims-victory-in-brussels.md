@@ -2,7 +2,6 @@
 id: 6n8q4vmf
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/cornelissen-claims-victory-in-brussels
 title: Cornelissen Claims Victory in Brussels
 published: null
 column_slug: null

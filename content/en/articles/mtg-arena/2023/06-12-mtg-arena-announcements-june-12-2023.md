@@ -2,7 +2,6 @@
 id: x4g8xeg1
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-12-mtg-arena-announcements-june-12-2023
 title: MTG Arena Announcements – June 12, 2023
 published: '2023-06-12'
 column_slug: mtg-arena

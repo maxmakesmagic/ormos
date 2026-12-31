@@ -2,7 +2,6 @@
 id: kpkczdkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/paradigm-shift-legions
 title: 'Paradigm Shift: Legions'
 published: null
 column_slug: event-coverage

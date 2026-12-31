@@ -2,7 +2,6 @@
 id: a8waskjs
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-04-19'
 column_slug: null

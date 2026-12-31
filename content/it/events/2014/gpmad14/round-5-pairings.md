@@ -2,7 +2,6 @@
 id: xqrq9m9k
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-11-15'
 column_slug: null

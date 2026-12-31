@@ -2,7 +2,6 @@
 id: rzgyha65
 kind: event
 lang: en
-path: /en/events/2011/gpmil11/innistrad-in-italy-sees-ricci-run-rampant
 title: Innistrad in Italy Sees Ricci Run Rampant
 published: '2011-10-09'
 column_slug: null

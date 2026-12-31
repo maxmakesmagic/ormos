@@ -2,7 +2,6 @@
 id: vs45wfk1
 kind: event
 lang: en
-path: /en/events/2002/gplon02/quarterfinals-christoph-haim-vs-craig-stevenson
 title: 'Quarterfinals: Christoph Haim vs Craig Stevenson'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: knsf003z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-seven-results-solomon-draft
 title: Round Seven Results (Solomon Draft)
 published: '2000-01-01'
 column_slug: event-coverage

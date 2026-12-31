@@ -2,7 +2,6 @@
 id: e4hg3msv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-28-death-cloud
 title: Death Cloud
 published: '2010-01-28'
 column_slug: daily-deck

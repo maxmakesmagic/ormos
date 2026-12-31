@@ -2,7 +2,6 @@
 id: bn67cnse
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-22-guess-the-playtest-name
 title: Guess the Playtest Name
 published: '2014-05-22'
 column_slug: arcana

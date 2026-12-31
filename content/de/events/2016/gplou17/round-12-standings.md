@@ -2,7 +2,6 @@
 id: 2c57ffgq
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-01-08'
 column_slug: null

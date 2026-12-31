@@ -2,7 +2,6 @@
 id: 6q4xaw8x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-11-round-1-pairings
 title: Round 1 Pairings
 published: '2002-05-11'
 column_slug: event-coverage

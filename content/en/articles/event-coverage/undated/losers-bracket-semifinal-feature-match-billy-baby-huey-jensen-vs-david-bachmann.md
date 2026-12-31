@@ -2,7 +2,6 @@
 id: qq260aec
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-semifinal-feature-match-billy-baby-huey-jensen-vs-david-bachmann
 title: 'Losers Bracket Semifinal Feature Match: Billy "Baby Huey" Jensen vs. David
   Bachmann'
 published: null

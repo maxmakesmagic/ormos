@@ -2,7 +2,6 @@
 id: 8v7kw77m
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-07-black-friday-treasure-chest-promotion
 title: Black Friday Treasure Chest Promotion
 published: '2017-11-07'
 column_slug: feature

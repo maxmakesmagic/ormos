@@ -2,7 +2,6 @@
 id: ysgbmeqn
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-27-planeswalkers-minisite
 title: Planeswalkers Minisite
 published: '2007-08-27'
 column_slug: feature

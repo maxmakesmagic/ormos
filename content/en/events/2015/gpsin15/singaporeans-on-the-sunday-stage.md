@@ -2,7 +2,6 @@
 id: 4fkwrqn9
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/singaporeans-on-the-sunday-stage
 title: Singaporeans on the Sunday Stage
 published: '2015-06-27'
 column_slug: null

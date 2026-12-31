@@ -2,7 +2,6 @@
 id: 2bsjk77s
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-vengevine-naya
 title: Vengevine Naya
 published: '2010-08-16'
 column_slug: feature

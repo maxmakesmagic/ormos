@@ -2,7 +2,6 @@
 id: dj39ar2p
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-3-pairings
 title: Grand Prix Bangkok Round 3 Pairings
 published: '2013-06-22'
 column_slug: null

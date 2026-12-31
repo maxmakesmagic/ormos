@@ -2,7 +2,6 @@
 id: bt6bfyqe
 kind: event
 lang: nl
-path: /nl/events/2009/gpla09/grand-prix-los-angeles-round-9-pairings
 title: 'Grand-Prix Los Angeles: Round 9 Pairings'
 published: '2008-10-18'
 column_slug: null

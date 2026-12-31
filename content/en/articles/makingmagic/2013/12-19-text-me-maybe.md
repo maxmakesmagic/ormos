@@ -2,7 +2,6 @@
 id: 7g2fpb2f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-19-text-me-maybe
 title: Text Me Maybe
 published: '2013-12-19'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: gpb1mvk1
 kind: event
 lang: en
-path: /en/events/2007/gpkit07/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

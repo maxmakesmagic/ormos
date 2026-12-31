@@ -2,7 +2,6 @@
 id: hvebrj0h
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-20-2003-champs-decklists-4
 title: 2003 Champs Decklists
 published: '2003-11-20'
 column_slug: feature

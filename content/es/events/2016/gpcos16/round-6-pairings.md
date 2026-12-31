@@ -2,7 +2,6 @@
 id: tcgyvw2f
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-06-05'
 column_slug: null

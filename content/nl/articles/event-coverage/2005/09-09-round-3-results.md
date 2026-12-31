@@ -2,7 +2,6 @@
 id: df0kmdvh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-09-round-3-results
 title: Round 3 Results
 published: '2005-09-09'
 column_slug: event-coverage

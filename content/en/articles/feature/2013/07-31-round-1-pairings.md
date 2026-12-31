@@ -2,7 +2,6 @@
 id: c25sy7pp
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2013-07-31'
 column_slug: feature

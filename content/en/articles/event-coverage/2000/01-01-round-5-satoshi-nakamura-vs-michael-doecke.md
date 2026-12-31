@@ -2,7 +2,6 @@
 id: 90ckrsj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-satoshi-nakamura-vs-michael-doecke
 title: 'Round 5: Satoshi Nakamura vs. Michael Doecke'
 published: '2000-01-01'
 column_slug: event-coverage

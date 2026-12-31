@@ -2,7 +2,6 @@
 id: z1xbbxj1
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

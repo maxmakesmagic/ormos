@@ -2,7 +2,6 @@
 id: 065vagzs
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2005/04-23-grand-prix-lisbon-05-round-8-standings-blue
 title: Grand Prix Lisbon 05 - Round 8 Standings (Blue)
 published: '2005-04-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gbj5sn5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-round-12-peer-kroger-vs-jeroen-remie
 title: 'Round 12: Peer Kröger vs. Jeroen Remie'
 published: '2003-08-07'
 column_slug: event-coverage

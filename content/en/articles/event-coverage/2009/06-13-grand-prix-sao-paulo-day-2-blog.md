@@ -2,7 +2,6 @@
 id: w3zq4tdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-day-2-blog
 title: 'Grand-Prix Sao Paulo: Day 2 Blog'
 published: '2009-06-13'
 column_slug: event-coverage

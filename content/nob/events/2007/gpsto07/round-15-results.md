@@ -2,7 +2,6 @@
 id: 241scwz0
 kind: event
 lang: nob
-path: /nob/events/2007/gpsto07/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

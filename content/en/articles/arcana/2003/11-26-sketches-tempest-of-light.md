@@ -2,7 +2,6 @@
 id: dz7fjv7h
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-26-sketches-tempest-of-light
 title: 'Sketches: Tempest of Light'
 published: '2003-11-26'
 column_slug: arcana

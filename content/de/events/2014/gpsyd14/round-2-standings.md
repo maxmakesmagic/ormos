@@ -2,7 +2,6 @@
 id: r54wm75g
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-08-24'
 column_slug: null

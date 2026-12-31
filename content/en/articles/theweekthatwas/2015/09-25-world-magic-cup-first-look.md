@@ -2,7 +2,6 @@
 id: qwzjstaj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/09-25-world-magic-cup-first-look
 title: 'World Magic Cup: First Look'
 published: '2015-09-25'
 column_slug: theweekthatwas

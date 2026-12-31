@@ -2,7 +2,6 @@
 id: bpx3766x
 kind: article
 lang: en
-path: /en/articles/play-design/2018/04-20-first-look-dominaria-future-future-league
 title: 'First Look: Dominaria Future Future League'
 published: '2018-04-20'
 column_slug: play-design

@@ -2,7 +2,6 @@
 id: d4njntf5
 kind: article
 lang: en
-path: /en/articles/feature/undated/il-mazzo-di-nicola-rebagliati
 title: Il Mazzo di Nicola Rebagliati
 published: null
 column_slug: feature

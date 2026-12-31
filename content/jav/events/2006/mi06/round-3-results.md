@@ -2,7 +2,6 @@
 id: z1p3yc8y
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

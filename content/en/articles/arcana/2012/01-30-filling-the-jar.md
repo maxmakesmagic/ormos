@@ -2,7 +2,6 @@
 id: vnsjex9c
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-30-filling-the-jar
 title: Filling the Jar
 published: '2012-01-30'
 column_slug: arcana

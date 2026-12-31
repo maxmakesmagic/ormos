@@ -2,7 +2,6 @@
 id: qacm8q2v
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-8-results
 title: Grand Prix Antwerp 2013 Round 8 Results
 published: '2013-10-26'
 column_slug: null

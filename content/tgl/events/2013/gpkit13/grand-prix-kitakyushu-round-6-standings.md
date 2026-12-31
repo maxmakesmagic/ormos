@@ -2,7 +2,6 @@
 id: g1f46ymc
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-6-standings
 title: Grand Prix Kitakyushu Round 6 Standings
 published: '2013-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 42vw1wpv
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-wizards-of-the-cats
 title: 'Feature: Wizards of the Cats'
 published: '2011-09-03'
 column_slug: feature

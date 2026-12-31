@@ -2,7 +2,6 @@
 id: tww5tf9p
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-06-24'
 column_slug: null

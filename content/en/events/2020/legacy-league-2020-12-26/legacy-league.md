@@ -2,7 +2,6 @@
 id: 8218vm3c
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-12-26/legacy-league
 title: Legacy League
 published: '2020-12-26'
 column_slug: null

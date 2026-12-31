@@ -2,7 +2,6 @@
 id: 4jp13nmw
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/grand-prix-kansas-city-round-15-pairings
 title: Grand Prix Kansas City Round 15 Pairings
 published: '2013-07-07'
 column_slug: null

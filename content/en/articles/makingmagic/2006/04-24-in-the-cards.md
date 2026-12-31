@@ -2,7 +2,6 @@
 id: ydwmjwrc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/04-24-in-the-cards
 title: In The Cards
 published: '2006-04-24'
 column_slug: makingmagic

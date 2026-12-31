@@ -2,7 +2,6 @@
 id: gzyn2m0d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-23-grand-prixnashville-champion
 title: Grand Prix–Nashville Champion
 published: '2010-11-23'
 column_slug: daily-deck

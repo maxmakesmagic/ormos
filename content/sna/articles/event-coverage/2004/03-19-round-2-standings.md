@@ -2,7 +2,6 @@
 id: 6q8wyz55
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-19-round-2-standings
 title: Round 2 Standings
 published: '2004-03-19'
 column_slug: event-coverage

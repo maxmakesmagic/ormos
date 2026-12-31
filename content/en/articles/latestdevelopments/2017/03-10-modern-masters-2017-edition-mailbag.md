@@ -2,7 +2,6 @@
 id: 63hvqx76
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/03-10-modern-masters-2017-edition-mailbag
 title: Modern Masters 2017 Edition Mailbag
 published: '2017-03-10'
 column_slug: latestdevelopments

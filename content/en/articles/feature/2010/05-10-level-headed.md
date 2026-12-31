@@ -2,7 +2,6 @@
 id: fe6dz7hq
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-10-level-headed
 title: Level Headed
 published: '2010-05-10'
 column_slug: feature

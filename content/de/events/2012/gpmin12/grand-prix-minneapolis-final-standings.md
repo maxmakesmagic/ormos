@@ -2,7 +2,6 @@
 id: mcgct1q1
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-final-standings
 title: Grand Prix Minneapolis Final Standings
 published: '2012-05-20'
 column_slug: null

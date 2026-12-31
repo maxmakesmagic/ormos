@@ -2,7 +2,6 @@
 id: xymp4c85
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-10-pairings
 title: Round 10 Pairings
 published: '2004-06-13'
 column_slug: event-coverage

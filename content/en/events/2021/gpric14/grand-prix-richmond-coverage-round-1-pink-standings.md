@@ -2,7 +2,6 @@
 id: nzz16b0r
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-1-pink-standings
 title: Grand Prix Richmond Coverage Round 1 Pink Standings
 published: '2014-03-08'
 column_slug: null

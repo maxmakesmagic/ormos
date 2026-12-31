@@ -2,7 +2,6 @@
 id: kphjrcbx
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-02-eventide-video-3-retrace-2
 title: 'Eventide Video #3: Retrace'
 published: '2008-07-02'
 column_slug: arcana

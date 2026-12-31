@@ -2,7 +2,6 @@
 id: gjxnmj5b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-2-mike-long-vs-noah-boeken
 title: 'Round 2: Mike Long vs. Noah Boeken'
 published: '2002-03-14'
 column_slug: event-coverage

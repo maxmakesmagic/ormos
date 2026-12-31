@@ -2,7 +2,6 @@
 id: b446627s
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-09-30'
 column_slug: null

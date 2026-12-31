@@ -2,7 +2,6 @@
 id: j167jdt1
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-14-casey-mccarrel-vs-niels-sanders-jensen-u-b-control-vs-rising-waters
 title: 'Round 14: Casey McCarrel vs. Niels Sanders Jensen U/B Control vs. Rising Waters'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: bx3m0hvk
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-5-lords-of-the-lands
 title: 'Round 5: Lords of the Lands'
 published: '2013-02-15'
 column_slug: null

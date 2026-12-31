@@ -2,7 +2,6 @@
 id: 53s49tvq
 kind: event
 lang: nl
-path: /nl/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-4-results
 title: Grand Prix Atlanta 2014 Coverage Round 4 Results
 published: '2014-05-24'
 column_slug: null

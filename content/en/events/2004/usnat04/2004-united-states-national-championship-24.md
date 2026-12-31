@@ -2,7 +2,6 @@
 id: f62gyfgf
 kind: event
 lang: en
-path: /en/events/2004/usnat04/2004-united-states-national-championship-24
 title: 2004 United States National Championship
 published: null
 column_slug: null

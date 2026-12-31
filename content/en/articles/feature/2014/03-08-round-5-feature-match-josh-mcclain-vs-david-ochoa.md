@@ -2,7 +2,6 @@
 id: zsnpgcwp
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-round-5-feature-match-josh-mcclain-vs-david-ochoa
 title: ROUND 5 FEATURE MATCH - JOSH MCCLAIN VS. DAVID OCHOA
 published: '2014-03-08'
 column_slug: feature

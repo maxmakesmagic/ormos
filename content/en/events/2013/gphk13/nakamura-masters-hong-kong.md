@@ -2,7 +2,6 @@
 id: zex77797
 kind: event
 lang: en
-path: /en/events/2013/gphk13/nakamura-masters-hong-kong
 title: Nakamura Masters Hong Kong
 published: '2013-10-20'
 column_slug: null

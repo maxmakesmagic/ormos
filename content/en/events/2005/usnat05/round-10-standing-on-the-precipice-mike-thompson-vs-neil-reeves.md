@@ -2,7 +2,6 @@
 id: b8y8h1f0
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-10-standing-on-the-precipice-mike-thompson-vs-neil-reeves
 title: 'Round 10: Standing on the Precipice: Mike Thompson vs. Neil Reeves'
 published: null
 column_slug: null

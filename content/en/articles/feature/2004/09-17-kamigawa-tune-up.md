@@ -2,7 +2,6 @@
 id: e57wqy1z
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-17-kamigawa-tune-up
 title: Kamigawa Tune-up
 published: '2004-09-17'
 column_slug: feature

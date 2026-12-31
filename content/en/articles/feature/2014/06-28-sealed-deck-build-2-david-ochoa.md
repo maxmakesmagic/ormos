@@ -2,7 +2,6 @@
 id: npa5esar
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-sealed-deck-build-2-david-ochoa
 title: 'SEALED DECK BUILD #2: DAVID OCHOA'
 published: '2014-06-28'
 column_slug: feature

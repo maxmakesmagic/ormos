@@ -2,7 +2,6 @@
 id: qra9ak9q
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/02-07-beware-his-wrath
 title: Beware His Wrath
 published: '2006-02-07'
 column_slug: theplaysthething

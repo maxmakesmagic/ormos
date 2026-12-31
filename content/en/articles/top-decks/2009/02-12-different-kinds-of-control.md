@@ -2,7 +2,6 @@
 id: 21v2c3nf
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/02-12-different-kinds-of-control
 title: Different Kinds of Control
 published: '2009-02-12'
 column_slug: top-decks

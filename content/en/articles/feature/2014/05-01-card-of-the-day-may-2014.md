@@ -2,7 +2,6 @@
 id: 4963hxz3
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-01-card-of-the-day-may-2014
 title: Card of the Day - May, 2014
 published: '2014-05-01'
 column_slug: feature

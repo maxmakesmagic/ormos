@@ -2,7 +2,6 @@
 id: 1xeap428
 kind: article
 lang: en
-path: /en/articles/feature/1999/07-20-how-to-adjudicate-card-misrepresentation
 title: How to Adjudicate Card Misrepresentation
 published: '1999-07-20'
 column_slug: feature

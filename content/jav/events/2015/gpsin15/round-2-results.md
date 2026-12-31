@@ -2,7 +2,6 @@
 id: smqwfmpq
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xehrb195
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-27-2005-champs-decklists-newfoundland
 title: '2005 Champs Decklists: Newfoundland'
 published: '2005-10-27'
 column_slug: event-coverage

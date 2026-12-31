@@ -2,7 +2,6 @@
 id: tjsk0b7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-potato-nation-vs-draften-und-spielen
 title: 'Round 5 Feature Match: Potato Nation vs. Draften und Spielen'
 published: null
 column_slug: event-coverage

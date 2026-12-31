@@ -2,7 +2,6 @@
 id: pa28ycdv
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-22-dragons-maze-prerelease-primer
 title: Dragon's Maze Prerelease Primer
 published: '2013-04-22'
 column_slug: feature

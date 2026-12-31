@@ -2,7 +2,6 @@
 id: t97y40yf
 kind: article
 lang: en
-path: /en/articles/media/undated/podcasts-media-articles
 title: PODCASTS - MEDIA - ARTICLES
 published: null
 column_slug: media

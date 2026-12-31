@@ -2,7 +2,6 @@
 id: 3t7whh8f
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-5-results
 title: Grand Prix Kobe Round 5 Results
 published: '2012-02-18'
 column_slug: null

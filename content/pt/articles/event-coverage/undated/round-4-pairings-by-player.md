@@ -2,7 +2,6 @@
 id: p4d9t78q
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: null
 column_slug: event-coverage

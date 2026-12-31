@@ -2,7 +2,6 @@
 id: c7htgny3
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-17-magic-origins-prerelease-themes-and-theme-weeks
 title: Magic Origins Prerelease Themes and Theme Weeks
 published: '2015-06-17'
 column_slug: arcana

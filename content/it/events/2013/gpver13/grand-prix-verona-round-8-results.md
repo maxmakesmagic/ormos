@@ -2,7 +2,6 @@
 id: 2rqk871n
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-8-results
 title: Grand Prix Verona Round 8 Results
 published: '2013-03-09'
 column_slug: null

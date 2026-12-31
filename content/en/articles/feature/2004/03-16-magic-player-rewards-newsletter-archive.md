@@ -2,7 +2,6 @@
 id: vaea3s3r
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-16-magic-player-rewards-newsletter-archive
 title: Magic Player Rewards Newsletter Archive
 published: '2004-03-16'
 column_slug: feature

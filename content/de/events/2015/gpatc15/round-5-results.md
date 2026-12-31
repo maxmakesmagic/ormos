@@ -2,7 +2,6 @@
 id: 0q2qmb5b
 kind: event
 lang: de
-path: /de/events/2015/gpatc15/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-05-09'
 column_slug: null

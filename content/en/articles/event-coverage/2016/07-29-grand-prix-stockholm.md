@@ -2,7 +2,6 @@
 id: 3ank8m0q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/07-29-grand-prix-stockholm
 title: Grand Prix Stockholm
 published: '2016-07-29'
 column_slug: event-coverage

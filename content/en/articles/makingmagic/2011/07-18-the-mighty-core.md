@@ -2,7 +2,6 @@
 id: dqcnaxx8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/07-18-the-mighty-core
 title: The Mighty Core
 published: '2011-07-18'
 column_slug: makingmagic

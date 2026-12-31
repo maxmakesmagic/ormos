@@ -2,7 +2,6 @@
 id: r4mqrn9a
 kind: event
 lang: en
-path: /en/events/2009/pthon09/feature-photo-essay-saturday-sights
 title: 'Feature: Photo Essay – Saturday Sights'
 published: '2009-06-06'
 column_slug: null

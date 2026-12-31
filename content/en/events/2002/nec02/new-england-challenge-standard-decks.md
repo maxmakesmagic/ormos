@@ -2,7 +2,6 @@
 id: a8m7rnp5
 kind: event
 lang: en
-path: /en/events/2002/nec02/new-england-challenge-standard-decks
 title: New England Challenge Standard Decks
 published: null
 column_slug: null

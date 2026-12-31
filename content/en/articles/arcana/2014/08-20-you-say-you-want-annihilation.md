@@ -2,7 +2,6 @@
 id: ap1ca0q5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-20-you-say-you-want-annihilation
 title: You Say You Want Annihilation
 published: '2014-08-20'
 column_slug: arcana

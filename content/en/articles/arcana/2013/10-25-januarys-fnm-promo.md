@@ -2,7 +2,6 @@
 id: gqedt4mr
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-25-januarys-fnm-promo
 title: January's FNM Promo
 published: '2013-10-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: v9v4c9y6
 kind: event
 lang: es
-path: /es/events/2014/gppor14/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2014-08-10'
 column_slug: null

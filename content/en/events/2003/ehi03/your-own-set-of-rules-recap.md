@@ -2,7 +2,6 @@
 id: baqc43v2
 kind: event
 lang: en
-path: /en/events/2003/ehi03/your-own-set-of-rules-recap
 title: Your Own Set of Rules Recap
 published: null
 column_slug: null

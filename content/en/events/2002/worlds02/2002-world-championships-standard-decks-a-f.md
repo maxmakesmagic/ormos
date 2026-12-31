@@ -2,7 +2,6 @@
 id: vmv478mm
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-standard-decks-a-f
 title: 2002 World Championships Standard Decks (A-F)
 published: null
 column_slug: null

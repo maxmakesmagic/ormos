@@ -2,7 +2,6 @@
 id: 107266pk
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-05-meddling-mage-control
 title: Meddling Mage Control
 published: '2009-06-05'
 column_slug: feature

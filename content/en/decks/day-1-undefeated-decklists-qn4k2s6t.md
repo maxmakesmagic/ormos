@@ -2,7 +2,6 @@
 id: qn4k2s6t
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-qn4k2s6t
 title: Day 1 Undefeated Decklists
 published: 2017-03-19
 event_code: null

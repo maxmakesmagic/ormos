@@ -2,7 +2,6 @@
 id: 9car3j55
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-09-16'
 column_slug: null

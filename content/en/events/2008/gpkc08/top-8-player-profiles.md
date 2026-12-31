@@ -2,7 +2,6 @@
 id: 8yvc3xar
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2008-10-18'
 column_slug: null

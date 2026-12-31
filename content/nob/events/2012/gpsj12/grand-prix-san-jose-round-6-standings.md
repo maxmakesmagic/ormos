@@ -2,7 +2,6 @@
 id: ras3s9jz
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-6-standings
 title: Grand Prix San Jose Round 6 Standings
 published: '2012-10-13'
 column_slug: null

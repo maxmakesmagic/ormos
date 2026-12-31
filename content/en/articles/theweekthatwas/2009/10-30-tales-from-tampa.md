@@ -2,7 +2,6 @@
 id: gvfhk9g8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/10-30-tales-from-tampa
 title: Tales from Tampa
 published: '2009-10-30'
 column_slug: theweekthatwas

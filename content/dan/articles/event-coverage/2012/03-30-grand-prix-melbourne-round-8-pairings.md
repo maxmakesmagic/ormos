@@ -2,7 +2,6 @@
 id: 0zk8ywdf
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-8-pairings
 title: Grand Prix Melbourne Round 8 Pairings
 published: '2012-03-30'
 column_slug: event-coverage

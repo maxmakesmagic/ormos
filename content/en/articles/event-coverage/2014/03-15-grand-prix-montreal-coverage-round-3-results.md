@@ -2,7 +2,6 @@
 id: 93yp8tan
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-3-results
 title: Grand Prix Montreal Coverage Round 3 Results
 published: '2014-03-15'
 column_slug: event-coverage

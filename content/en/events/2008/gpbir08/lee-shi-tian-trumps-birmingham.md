@@ -2,7 +2,6 @@
 id: gp4y7wjk
 kind: event
 lang: en
-path: /en/events/2008/gpbir08/lee-shi-tian-trumps-birmingham
 title: Lee Shi Tian Trumps Birmingham
 published: null
 column_slug: null

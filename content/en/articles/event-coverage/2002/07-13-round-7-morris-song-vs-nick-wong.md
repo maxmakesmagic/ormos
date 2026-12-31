@@ -2,7 +2,6 @@
 id: ft9133ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-7-morris-song-vs-nick-wong
 title: 'Round 7: Morris Song vs. Nick Wong'
 published: '2002-07-13'
 column_slug: event-coverage

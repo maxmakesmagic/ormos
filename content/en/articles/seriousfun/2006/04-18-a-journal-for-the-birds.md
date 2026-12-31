@@ -2,7 +2,6 @@
 id: z78fh832
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/04-18-a-journal-for-the-birds
 title: A Journal For The Birds
 published: '2006-04-18'
 column_slug: seriousfun

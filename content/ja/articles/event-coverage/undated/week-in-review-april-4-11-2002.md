@@ -2,7 +2,6 @@
 id: hmndw2ap
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/week-in-review-april-4-11-2002
 title: 'Week In Review: April 4-11, 2002'
 published: null
 column_slug: event-coverage

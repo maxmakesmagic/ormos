@@ -2,7 +2,6 @@
 id: caeyhg3f
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-9
 title: Standings Round 9
 published: '2008-09-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wts3j2sa
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-11-02'
 column_slug: null

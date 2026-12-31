@@ -2,7 +2,6 @@
 id: z3k3tr67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-18-round-8-standings
 title: Round 8 Standings
 published: '2009-07-18'
 column_slug: event-coverage

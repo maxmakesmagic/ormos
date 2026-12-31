@@ -2,7 +2,6 @@
 id: w4ez47c3
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/10-23-round-8-blue-results
 title: Round 8 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

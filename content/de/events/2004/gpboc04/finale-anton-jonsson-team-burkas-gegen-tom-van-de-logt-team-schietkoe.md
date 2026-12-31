@@ -2,7 +2,6 @@
 id: thddqtd3
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/finale-anton-jonsson-team-burkas-gegen-tom-van-de-logt-team-schietkoe
 title: 'Finale: Anton Jonsson (Team Burkas) gegen Tom van de Logt (Team Schietkoe)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7nf0qwpm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-ukraine
 title: 'Interview: Ukraine'
 published: '2000-01-01'
 column_slug: event-coverage

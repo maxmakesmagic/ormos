@@ -2,7 +2,6 @@
 id: vnsntqe8
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-japans-big-3-look-back-at-2013
 title: GRAND PRIX SHIZUOKA 2013 - JAPAN'S BIG 3 LOOK BACK AT 2013
 published: '2013-12-22'
 column_slug: feature

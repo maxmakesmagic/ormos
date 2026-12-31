@@ -2,7 +2,6 @@
 id: gaensy1d
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-03-worlds-playmats
 title: Worlds Playmats
 published: '2010-02-03'
 column_slug: feature

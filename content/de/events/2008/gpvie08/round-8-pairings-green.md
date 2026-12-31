@@ -2,7 +2,6 @@
 id: a4kygmfb
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

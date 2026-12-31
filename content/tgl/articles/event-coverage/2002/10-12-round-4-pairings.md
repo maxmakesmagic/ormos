@@ -2,7 +2,6 @@
 id: jh5j75cx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-4-pairings
 title: Round 4 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

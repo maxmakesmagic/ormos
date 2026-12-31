@@ -2,7 +2,6 @@
 id: g44qh0s0
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-10-results-by-table
 title: Round 10 Results (by Table)
 published: null
 column_slug: feature

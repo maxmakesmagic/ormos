@@ -2,7 +2,6 @@
 id: 3s0ad5hk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-national-champions
 title: National Champions
 published: '2002-06-29'
 column_slug: event-coverage

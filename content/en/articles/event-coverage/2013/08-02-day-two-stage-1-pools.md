@@ -2,7 +2,6 @@
 id: nksdmr59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-day-two-stage-1-pools
 title: Day Two Stage 1 Pools
 published: '2013-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gmncm78q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-jan-tomcani-vs-christoph-lippert
 title: 'Round 5: Jan Tomcani vs. Christoph Lippert'
 published: '2000-01-01'
 column_slug: event-coverage

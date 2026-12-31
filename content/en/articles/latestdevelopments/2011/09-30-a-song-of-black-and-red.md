@@ -2,7 +2,6 @@
 id: 0gbtaa15
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/09-30-a-song-of-black-and-red
 title: A Song of Black and Red
 published: '2011-09-30'
 column_slug: latestdevelopments

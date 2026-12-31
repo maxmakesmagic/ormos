@@ -2,7 +2,6 @@
 id: sngy1p9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-9-pairings
 title: Grand Prix Warsaw Round 9 Pairings
 published: '2013-08-10'
 column_slug: event-coverage

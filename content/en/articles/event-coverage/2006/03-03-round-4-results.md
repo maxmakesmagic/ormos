@@ -2,7 +2,6 @@
 id: jkssnh4c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-4-results
 title: 'Round 4: Results'
 published: '2006-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7ewsvn36
 kind: event
 lang: ja
-path: /ja/events/2005/ptatl05ja/7ewsvn36
 title: プロツアー・アトランタ・プレビュー
 published: null
 column_slug: null

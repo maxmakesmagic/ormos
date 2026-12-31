@@ -2,7 +2,6 @@
 id: rc0vc99k
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/03-12-fate-unraveled
 title: Fate Unraveled
 published: '2014-03-12'
 column_slug: limitedinformation

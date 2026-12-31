@@ -2,7 +2,6 @@
 id: m6zf589b
 kind: event
 lang: nob
-path: /nob/events/2020/gpliv18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9v21195a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-5-elspeth-pairings
 title: Grand Prix Montreal Round 5"Elspeth" Pairings
 published: '2011-09-17'
 column_slug: event-coverage

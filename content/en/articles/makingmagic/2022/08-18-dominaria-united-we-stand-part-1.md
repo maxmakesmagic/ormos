@@ -2,7 +2,6 @@
 id: zr2fv4f5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/08-18-dominaria-united-we-stand-part-1
 title: Dominaria United We Stand, Part 1
 published: '2022-08-18'
 column_slug: makingmagic

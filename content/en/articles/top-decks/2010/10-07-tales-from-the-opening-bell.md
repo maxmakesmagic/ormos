@@ -2,7 +2,6 @@
 id: erfhpgp9
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/10-07-tales-from-the-opening-bell
 title: Tales from the Opening Bell
 published: '2010-10-07'
 column_slug: top-decks

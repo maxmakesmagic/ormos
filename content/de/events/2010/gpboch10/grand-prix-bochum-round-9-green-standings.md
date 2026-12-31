@@ -2,7 +2,6 @@
 id: 9jz3wn7a
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-9-green-standings
 title: 'Grand-Prix Bochum: Round 9 Green Standings'
 published: '2010-10-30'
 column_slug: null

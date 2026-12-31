@@ -2,7 +2,6 @@
 id: jf9tky1x
 kind: event
 lang: nob
-path: /nob/events/2003/ptno03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

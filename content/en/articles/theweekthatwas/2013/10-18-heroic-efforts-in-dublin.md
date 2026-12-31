@@ -2,7 +2,6 @@
 id: 0xwwt0rt
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/10-18-heroic-efforts-in-dublin
 title: Heroic Efforts in Dublin
 published: '2013-10-18'
 column_slug: theweekthatwas

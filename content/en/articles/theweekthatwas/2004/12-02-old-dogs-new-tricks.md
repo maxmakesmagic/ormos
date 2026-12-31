@@ -2,7 +2,6 @@
 id: 2cd6e5zd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/12-02-old-dogs-new-tricks
 title: Old Dogs, New Tricks
 published: '2004-12-02'
 column_slug: theweekthatwas

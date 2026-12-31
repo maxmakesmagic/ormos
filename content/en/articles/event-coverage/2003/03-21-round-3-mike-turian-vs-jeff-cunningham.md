@@ -2,7 +2,6 @@
 id: pqpgjhgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-round-3-mike-turian-vs-jeff-cunningham
 title: 'Round 3: Mike Turian vs. Jeff Cunningham'
 published: '2003-03-21'
 column_slug: event-coverage

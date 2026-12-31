@@ -2,7 +2,6 @@
 id: vg5p5z5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-round-3-feature-match-jonathan-randle-vs-jack-kettle
 title: 'Round 3: Feature Match - Jonathan Randle vs. Jack Kettle'
 published: '2011-08-19'
 column_slug: event-coverage

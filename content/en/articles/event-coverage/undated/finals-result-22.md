@@ -2,7 +2,6 @@
 id: jeah7wrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-result-22
 title: Finals Result
 published: null
 column_slug: event-coverage

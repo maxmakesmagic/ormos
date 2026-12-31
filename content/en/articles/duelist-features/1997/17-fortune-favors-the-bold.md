@@ -2,7 +2,6 @@
 id: 511ce863
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/17-fortune-favors-the-bold
 title: 'Fortune Favors the Bold: Magic Sets Sail Aboard the Weatherlight'
 published: '1997'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: ervy4rp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-top-8-draft
 title: Top 8 Draft
 published: '2003-03-30'
 column_slug: event-coverage

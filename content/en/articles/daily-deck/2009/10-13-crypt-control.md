@@ -2,7 +2,6 @@
 id: r871brdn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-13-crypt-control
 title: Crypt Control
 published: '2009-10-13'
 column_slug: daily-deck

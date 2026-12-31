@@ -2,7 +2,6 @@
 id: svnkv87q
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2019/04-24-card-list
 title: 'Magic Online Treasure Chests: April 24, 2019'
 column_slug: treasure-chests
 column: Treasure Chests

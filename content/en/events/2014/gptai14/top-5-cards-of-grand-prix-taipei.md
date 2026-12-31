@@ -2,7 +2,6 @@
 id: j2r5n4pq
 kind: event
 lang: en
-path: /en/events/2014/gptai14/top-5-cards-of-grand-prix-taipei
 title: Top 5 Cards of Grand Prix Taipei
 published: '2014-07-27'
 column_slug: null

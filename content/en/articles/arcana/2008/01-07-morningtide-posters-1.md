@@ -2,7 +2,6 @@
 id: 5md2qaew
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-07-morningtide-posters-1
 title: Morningtide Posters 1
 published: '2008-01-07'
 column_slug: arcana

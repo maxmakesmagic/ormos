@@ -2,7 +2,6 @@
 id: s21bbjdr
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-12-download-magic-online
 title: Download Magic Online
 published: '2012-07-12'
 column_slug: feature

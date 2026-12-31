@@ -2,7 +2,6 @@
 id: kqbsf4rm
 kind: event
 lang: nl
-path: /nl/events/2018/gpsac18/final-standings
 title: Final Standings
 published: '2018-07-23'
 column_slug: null

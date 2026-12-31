@@ -2,7 +2,6 @@
 id: c8c664w5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/07-03-you-might-be-a-combo
 title: You Might Be a Combo
 published: '2007-07-03'
 column_slug: seriousfun

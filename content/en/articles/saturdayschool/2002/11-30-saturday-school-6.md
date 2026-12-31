@@ -2,7 +2,6 @@
 id: 5g17ha7r
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/11-30-saturday-school-6
 title: 'Saturday School #6'
 published: '2002-11-30'
 column_slug: saturdayschool

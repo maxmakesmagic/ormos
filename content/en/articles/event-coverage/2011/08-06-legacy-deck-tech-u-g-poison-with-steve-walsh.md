@@ -2,7 +2,6 @@
 id: nfzxrc55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-legacy-deck-tech-u-g-poison-with-steve-walsh
 title: Legacy Deck Tech – U/G Poison with Steve Walsh
 published: '2011-08-06'
 column_slug: event-coverage

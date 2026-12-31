@@ -2,7 +2,6 @@
 id: sayk6ysg
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-05-12'
 column_slug: null

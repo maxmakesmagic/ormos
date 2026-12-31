@@ -2,7 +2,6 @@
 id: 98fr3es0
 kind: event
 lang: en
-path: /en/events/2015/ptori/magic-origins-impact-on-the-pro-tour
 title: Magic Origins' Impact on the Pro Tour
 published: '2015-07-31'
 column_slug: null

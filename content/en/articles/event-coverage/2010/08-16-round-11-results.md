@@ -2,7 +2,6 @@
 id: knebq8v7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-16-round-11-results
 title: Round 11 Results
 published: '2010-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qkv4nkrw
 kind: event
 lang: en
-path: /en/events/2002/pthou02/quarterfinals-justin-gary-vs-jeroen-remie
 title: 'Quarterfinals: Justin Gary vs. Jeroen Remie'
 published: null
 column_slug: null

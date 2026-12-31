@@ -2,7 +2,6 @@
 id: 084bbkyn
 kind: deck
 lang: en
-path: /en/decks/9-64-decklists-084bbkyn
 title: 9-64 Decklists
 published: 2016-10-23
 event_code: null

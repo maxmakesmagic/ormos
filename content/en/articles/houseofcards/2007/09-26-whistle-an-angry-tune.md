@@ -2,7 +2,6 @@
 id: 888mj7c0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/09-26-whistle-an-angry-tune
 title: Whistle an Angry Tune
 published: '2007-09-26'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: vdgb46aw
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-2
 title: '準々決勝: 森 勝洋(東京) vs. 中村 修平（大阪）'
 published: null
 column_slug: null

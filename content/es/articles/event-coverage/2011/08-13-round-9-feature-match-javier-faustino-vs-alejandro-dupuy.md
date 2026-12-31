@@ -2,7 +2,6 @@
 id: msegwv60
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-9-feature-match-javier-faustino-vs-alejandro-dupuy
 title: 'Round 9: Feature Match - Javier Faustino vs. Alejandro Dupuy'
 published: '2011-08-13'
 column_slug: event-coverage

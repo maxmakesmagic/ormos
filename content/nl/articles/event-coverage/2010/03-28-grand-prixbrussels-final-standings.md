@@ -2,7 +2,6 @@
 id: 3jewvbxn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-final-standings
 title: 'Grand Prix–Brussels: Final Standings'
 published: '2010-03-28'
 column_slug: event-coverage

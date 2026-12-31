@@ -2,7 +2,6 @@
 id: 8z5cbevy
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-5-welcome-to-the-bubble
 title: 'Round 5: Welcome to the Bubble'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 491jt0tb
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/03-05-time-spiral-remastered-promo-and-bonus-sheet
 title: Time Spiral Remastered Promo and Bonus Sheet
 published: '2021-03-05'
 column_slug: card-image-gallery

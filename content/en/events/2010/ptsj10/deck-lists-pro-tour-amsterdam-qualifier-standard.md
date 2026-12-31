@@ -2,7 +2,6 @@
 id: aavzdb6y
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/deck-lists-pro-tour-amsterdam-qualifier-standard
 title: 'Deck Lists: Pro Tour-Amsterdam Qualifier (Standard)'
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e5x2xtsn
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/06-28-one-fine-twine
 title: One Fine Twine
 published: '2012-06-28'
 column_slug: from-the-lab

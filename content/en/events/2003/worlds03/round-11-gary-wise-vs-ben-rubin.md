@@ -2,7 +2,6 @@
 id: fabjhwzk
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-11-gary-wise-vs-ben-rubin
 title: 'Round 11: Gary Wise vs. Ben Rubin'
 published: null
 column_slug: null

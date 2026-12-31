@@ -2,7 +2,6 @@
 id: 7735sjsy
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-20-wallpaper-of-the-week-malfegor
 title: 'Wallpaper of the Week: Malfegor'
 published: '2009-03-20'
 column_slug: feature

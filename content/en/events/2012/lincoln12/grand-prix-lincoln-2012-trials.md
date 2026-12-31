@@ -2,7 +2,6 @@
 id: gn0keqwv
 kind: event
 lang: en
-path: /en/events/2012/lincoln12/grand-prix-lincoln-2012-trials
 title: Grand Prix Lincoln 2012 Trials
 published: null
 column_slug: null

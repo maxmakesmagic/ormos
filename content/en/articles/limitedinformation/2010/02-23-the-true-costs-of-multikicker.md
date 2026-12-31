@@ -2,7 +2,6 @@
 id: 2f8vt8js
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/02-23-the-true-costs-of-multikicker
 title: The True Costs of Multikicker
 published: '2010-02-23'
 column_slug: limitedinformation

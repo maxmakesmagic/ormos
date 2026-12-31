@@ -2,7 +2,6 @@
 id: gkr0jraz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-zvi-mowshowitz-usa-vs-ben-ronaldson-england
 title: 'Round 9 Feature Match: Zvi Mowshowitz (USA) vs. Ben Ronaldson (England)'
 published: null
 column_slug: event-coverage

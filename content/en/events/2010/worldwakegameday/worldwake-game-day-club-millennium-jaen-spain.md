@@ -2,7 +2,6 @@
 id: gqsrn8w4
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-club-millennium-jaen-spain
 title: 'Worldwake Game Day: Club Millennium, Jaen, Spain'
 published: null
 column_slug: null

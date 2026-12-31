@@ -2,7 +2,6 @@
 id: bj9vszyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-finals-marcelino-freeman-w-r-g-vs-marc-lalague-u-r
 title: Finals – Marcelino Freeman (W/R/G) vs. Marc Lalague (U/R)
 published: '2014-02-15'
 column_slug: event-coverage

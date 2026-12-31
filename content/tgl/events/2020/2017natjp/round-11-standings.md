@@ -2,7 +2,6 @@
 id: 65174btf
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-09-10'
 column_slug: null

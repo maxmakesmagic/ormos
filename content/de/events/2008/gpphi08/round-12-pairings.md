@@ -2,7 +2,6 @@
 id: skstqt1f
 kind: event
 lang: de
-path: /de/events/2008/gpphi08/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

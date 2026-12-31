@@ -2,7 +2,6 @@
 id: c90071f6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-robert-dougherty-vs-ben-ronaldson
 title: 'Round 4 Feature Match: Robert Dougherty vs. Ben Ronaldson'
 published: '2000-01-01'
 column_slug: event-coverage

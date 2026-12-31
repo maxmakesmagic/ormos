@@ -2,7 +2,6 @@
 id: 33aq0dq8
 kind: event
 lang: de
-path: /de/events/2006/ptkob06/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

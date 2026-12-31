@@ -2,7 +2,6 @@
 id: cydb0mbh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/05-05-birth-of-a-notion
 title: Birth of a Notion
 published: '2003-05-05'
 column_slug: makingmagic

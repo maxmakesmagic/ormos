@@ -2,7 +2,6 @@
 id: cg832145
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-14-primal-plays
 title: 'Round 14: Primal Plays'
 published: null
 column_slug: null

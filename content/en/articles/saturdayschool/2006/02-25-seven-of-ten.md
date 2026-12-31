@@ -2,7 +2,6 @@
 id: s95c6a32
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/02-25-seven-of-ten
 title: Seven of Ten
 published: '2006-02-25'
 column_slug: saturdayschool

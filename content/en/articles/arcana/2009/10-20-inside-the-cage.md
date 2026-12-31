@@ -2,7 +2,6 @@
 id: 1kp1a0sg
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-20-inside-the-cage
 title: Inside the Cage
 published: '2009-10-20'
 column_slug: arcana

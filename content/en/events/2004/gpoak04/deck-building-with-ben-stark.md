@@ -2,7 +2,6 @@
 id: d9ny14h5
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/deck-building-with-ben-stark
 title: Deck Building With Ben Stark
 published: null
 column_slug: null

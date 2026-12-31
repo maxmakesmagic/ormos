@@ -2,7 +2,6 @@
 id: dvahn1tv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-20-grand-prix-singapore-05-final-standings
 title: Grand Prix Singapore 05 - Final Standings
 published: '2005-03-20'
 column_slug: event-coverage

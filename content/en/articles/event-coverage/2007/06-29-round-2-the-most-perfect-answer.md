@@ -2,7 +2,6 @@
 id: 07sewnrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-2-the-most-perfect-answer
 title: 'Round 2: The Most Perfect Answer'
 published: '2007-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e197xvzb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-8-masahiko-morita-vs-jordan-berkowitz
 title: 'Round 8: Masahiko Morita vs. Jordan Berkowitz'
 published: '2003-03-22'
 column_slug: event-coverage

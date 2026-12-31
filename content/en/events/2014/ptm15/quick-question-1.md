@@ -2,7 +2,6 @@
 id: 59kdgv8x
 kind: event
 lang: en
-path: /en/events/2014/ptm15/quick-question-1
 title: 'QUICK QUESTION #1'
 published: '2014-08-02'
 column_slug: null

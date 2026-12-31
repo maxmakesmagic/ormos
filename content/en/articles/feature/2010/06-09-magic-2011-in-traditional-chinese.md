@@ -2,7 +2,6 @@
 id: 2yaskmy7
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-09-magic-2011-in-traditional-chinese
 title: Magic 2011 in Traditional Chinese
 published: '2010-06-09'
 column_slug: feature

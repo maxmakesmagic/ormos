@@ -2,7 +2,6 @@
 id: 75tex66t
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-7-pairing
 title: 'Grand-Prix Sao Paulo: Round 7 Pairing'
 published: '2009-06-13'
 column_slug: null

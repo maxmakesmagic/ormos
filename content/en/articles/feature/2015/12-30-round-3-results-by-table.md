@@ -2,7 +2,6 @@
 id: ht2f9tf5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-3-results-by-table
 title: Round 3 Results (by Table)
 published: '2015-12-30'
 column_slug: feature

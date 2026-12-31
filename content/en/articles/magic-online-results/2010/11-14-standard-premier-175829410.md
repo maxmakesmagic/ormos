@@ -2,7 +2,6 @@
 id: sajbvcs1
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/11-14-standard-premier-175829410
 title: 'Standard Premier #175829410'
 published: '2010-11-14'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: hcn01re4
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/interesting-decks-interesting-configurations
 title: Interesting Decks, Interesting Configurations
 published: '2016-11-18'
 column_slug: null

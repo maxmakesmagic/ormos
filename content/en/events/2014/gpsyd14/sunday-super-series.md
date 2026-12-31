@@ -2,7 +2,6 @@
 id: tfrmjnbp
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/sunday-super-series
 title: SUNDAY SUPER SERIES
 published: '2014-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s2yhk1sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-22-week-in-review-march-14-march-20-2002
 title: 'Week In Review: March 14 - March 20, 2002'
 published: '2002-03-22'
 column_slug: event-coverage

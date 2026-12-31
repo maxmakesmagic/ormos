@@ -2,7 +2,6 @@
 id: 58bsfp8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-vienna
 title: 2001 Grand Prix Vienna
 published: '2000-01-01'
 column_slug: event-coverage

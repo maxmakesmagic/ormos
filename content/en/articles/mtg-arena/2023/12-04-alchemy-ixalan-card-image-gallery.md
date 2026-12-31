@@ -2,7 +2,6 @@
 id: mh518v56
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/12-04-alchemy-ixalan-card-image-gallery
 title: 'Alchemy: Ixalan Card Image Gallery'
 published: '2023-12-04'
 column_slug: mtg-arena

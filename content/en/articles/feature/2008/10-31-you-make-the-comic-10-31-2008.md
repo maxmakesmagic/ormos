@@ -2,7 +2,6 @@
 id: kb021pjm
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-31-you-make-the-comic-10-31-2008
 title: 'You Make the Comic: 10/31/2008'
 published: '2008-10-31'
 column_slug: feature

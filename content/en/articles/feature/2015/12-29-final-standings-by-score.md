@@ -2,7 +2,6 @@
 id: 259zfg99
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-final-standings-by-score
 title: Final Standings (by Score)
 published: '2015-12-29'
 column_slug: feature

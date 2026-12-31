@@ -2,7 +2,6 @@
 id: t7shaqwk
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-2012-season
 title: 'Pro Tour Gatecrash Statistics: 2012 Season'
 published: null
 column_slug: null

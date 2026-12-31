@@ -2,7 +2,6 @@
 id: 53rvyrwf
 kind: event
 lang: en
-path: /en/events/2022/competitive-legacy-constructed-league-2018-01-02/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-01-02'
 column_slug: null

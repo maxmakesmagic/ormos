@@ -2,7 +2,6 @@
 id: h0s34qaq
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-05-07'
 column_slug: null

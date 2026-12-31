@@ -2,7 +2,6 @@
 id: kwrvg7z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-florida
 title: '2004 Champs: Florida'
 published: '2004-10-26'
 column_slug: event-coverage

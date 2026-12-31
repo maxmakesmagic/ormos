@@ -2,7 +2,6 @@
 id: 2f01b885
 kind: article
 lang: en
-path: /en/articles/vanguard/undated/2006-11-16-magic-online-vanguard
 title: Magic Online Vanguard (first seen November 16, 2006)
 column_slug: vanguard
 column: Vanguard

@@ -2,7 +2,6 @@
 id: x9pxx13m
 kind: deck
 lang: en
-path: /en/decks/top-9-16-decklists-x9pxx13m
 title: TOP 9-16 DECKLISTS
 published: 2014-08-24
 event_code: null

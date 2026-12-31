@@ -2,7 +2,6 @@
 id: r8pg8kcm
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

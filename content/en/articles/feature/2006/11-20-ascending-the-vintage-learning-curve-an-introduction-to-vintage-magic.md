@@ -2,7 +2,6 @@
 id: 0ne05qmb
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-20-ascending-the-vintage-learning-curve-an-introduction-to-vintage-magic
 title: 'Ascending the Vintage Learning Curve: An Introduction to Vintage Magic'
 published: '2006-11-20'
 column_slug: feature

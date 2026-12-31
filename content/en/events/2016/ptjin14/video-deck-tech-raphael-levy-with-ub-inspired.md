@@ -2,7 +2,6 @@
 id: 7q3rtpb5
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-raphael-levy-with-ub-inspired
 title: 'Video Deck Tech: Raphael Levy with UB Inspired'
 published: '2014-05-17'
 column_slug: null

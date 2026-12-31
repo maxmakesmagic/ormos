@@ -2,7 +2,6 @@
 id: 03f346v5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-detroit-2018-day-1-undefeated-team-unified-modern-decklists-03f346v5
 title: Grand Prix Detroit 2018 Day 1 Undefeated Team Unified Modern Decklists
 published: 2018-09-09
 event_code: null

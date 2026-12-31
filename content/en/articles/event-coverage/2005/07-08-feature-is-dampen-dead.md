@@ -2,7 +2,6 @@
 id: x217s64w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-feature-is-dampen-dead
 title: 'Feature: Is Dampen Dead?'
 published: '2005-07-08'
 column_slug: event-coverage

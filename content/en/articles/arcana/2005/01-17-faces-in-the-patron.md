@@ -2,7 +2,6 @@
 id: a335rz95
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-17-faces-in-the-patron
 title: Faces in the Patron
 published: '2005-01-17'
 column_slug: arcana

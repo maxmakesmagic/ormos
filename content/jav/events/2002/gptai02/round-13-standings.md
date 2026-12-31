@@ -2,7 +2,6 @@
 id: azy17ry1
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

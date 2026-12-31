@@ -2,7 +2,6 @@
 id: 5hxbgswn
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/11-27-the-november-27-2017-update
 title: The November 27, 2017 Update
 published: '2017-11-27'
 column_slug: daily-magic-update

@@ -2,7 +2,6 @@
 id: xr0b7xmc
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-1-red-results
 title: ROUND 1 RED RESULTS
 published: '2015-08-15'
 column_slug: null

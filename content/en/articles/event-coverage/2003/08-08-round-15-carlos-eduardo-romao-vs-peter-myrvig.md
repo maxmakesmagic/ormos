@@ -2,7 +2,6 @@
 id: pz6fqd4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-15-carlos-eduardo-romao-vs-peter-myrvig
 title: 'Round 15: Carlos Eduardo Romao vs. Peter Myrvig'
 published: '2003-08-08'
 column_slug: event-coverage

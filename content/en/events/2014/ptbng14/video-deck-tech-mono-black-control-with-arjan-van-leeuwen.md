@@ -2,7 +2,6 @@
 id: 6hhm981x
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-mono-black-control-with-arjan-van-leeuwen
 title: 'Video Deck Tech: Mono-Black Control with Arjan Van Leeuwen'
 published: '2014-02-22'
 column_slug: null

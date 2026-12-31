@@ -2,7 +2,6 @@
 id: qsd6e03n
 kind: article
 lang: en
-path: /en/articles/event-coverage/2002/03-15-all-decks-n-r
 title: All Decks N-R
 published: '2002-03-15'
 column_slug: event-coverage

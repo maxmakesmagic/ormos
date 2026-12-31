@@ -2,7 +2,6 @@
 id: 3d3grj4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-steve-omahoney-schwartz-vs-bill-stead
 title: 'Semifinal Feature Match: Steve O''Mahoney-Schwartz vs. Bill Stead'
 published: null
 column_slug: event-coverage

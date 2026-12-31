@@ -2,7 +2,6 @@
 id: 28rg93gp
 kind: event
 lang: en
-path: /en/events/2020/gpams18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-03-30'
 column_slug: null

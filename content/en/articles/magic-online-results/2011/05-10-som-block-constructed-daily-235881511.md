@@ -2,7 +2,6 @@
 id: vgetkbhf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/05-10-som-block-constructed-daily-235881511
 title: 'SOM Block Constructed Daily #235881511'
 published: '2011-05-10'
 column_slug: magic-online-results

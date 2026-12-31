@@ -2,7 +2,6 @@
 id: wtm1gb7m
 kind: event
 lang: es
-path: /es/events/2013/gprio13/grand-prix-rio-de-janeiro-round-2-pairings
 title: Grand Prix Rio De Janeiro Round 2 Pairings
 published: '2013-03-09'
 column_slug: null

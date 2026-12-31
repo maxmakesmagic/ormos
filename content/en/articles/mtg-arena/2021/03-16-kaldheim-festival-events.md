@@ -2,7 +2,6 @@
 id: fkpttwqp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-16-kaldheim-festival-events
 title: Kaldheim Festival Events
 published: '2021-03-16'
 column_slug: mtg-arena

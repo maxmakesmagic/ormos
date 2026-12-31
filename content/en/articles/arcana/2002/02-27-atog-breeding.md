@@ -2,7 +2,6 @@
 id: nchbpkak
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-27-atog-breeding
 title: Atog breeding
 published: '2002-02-27'
 column_slug: arcana

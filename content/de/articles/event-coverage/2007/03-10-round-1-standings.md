@@ -2,7 +2,6 @@
 id: 2brk48rh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-10-round-1-standings
 title: Round 1 Standings
 published: '2007-03-10'
 column_slug: event-coverage

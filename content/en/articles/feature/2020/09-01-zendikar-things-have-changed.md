@@ -2,7 +2,6 @@
 id: cacxevyy
 kind: article
 lang: en
-path: /en/articles/feature/2020/09-01-zendikar-things-have-changed
 title: 'Zendikar: Things Have Changed'
 published: '2020-09-01'
 column_slug: feature

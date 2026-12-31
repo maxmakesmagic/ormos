@@ -2,7 +2,6 @@
 id: qjzcp8nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-day-2-card-statistics
 title: Pro Tour Chicago Day 2 Card Statistics
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ft5rc4ww
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2016-01-13/standard-daily
 title: Standard Daily
 published: '2016-01-13'
 column_slug: null

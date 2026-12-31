@@ -2,7 +2,6 @@
 id: armam7z5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/01-13-what-do-you-prefer
 title: What Do You Prefer?
 published: '2009-01-13'
 column_slug: limitedinformation

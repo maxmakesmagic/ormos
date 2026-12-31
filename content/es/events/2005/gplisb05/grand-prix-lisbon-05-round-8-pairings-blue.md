@@ -2,7 +2,6 @@
 id: hfzdf75g
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-8-pairings-blue
 title: Grand Prix Lisbon 05 - Round 8 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7y8wtha5
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-shards-of-alara-boosters
 title: Shards of Alara Boosters
 published: '2008-08-26'
 column_slug: feature

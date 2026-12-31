@@ -2,7 +2,6 @@
 id: ngtm8hwe
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-feature-match-mike-turian-vs-chris-benafel
 title: Semifinals Feature Match - Mike Turian vs. Chris Benafel
 published: '2000-01-01'
 column_slug: feature

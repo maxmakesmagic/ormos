@@ -2,7 +2,6 @@
 id: kyfrmfhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-feature-match-jesper-thrane-denmark-vs-jos-schreurs-netherlands
 title: 'Finals Feature Match: Jesper Thrane (Denmark) vs. Jos Schreurs (Netherlands)'
 published: '2015-09-02'
 column_slug: event-coverage

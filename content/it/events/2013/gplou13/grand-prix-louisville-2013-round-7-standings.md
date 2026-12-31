@@ -2,7 +2,6 @@
 id: b80qaztb
 kind: event
 lang: it
-path: /it/events/2013/gplou13/grand-prix-louisville-2013-round-7-standings
 title: Grand Prix Louisville 2013 Round 7 Standings
 published: '2013-10-19'
 column_slug: null

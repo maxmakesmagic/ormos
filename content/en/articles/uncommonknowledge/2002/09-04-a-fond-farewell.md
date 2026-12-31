@@ -2,7 +2,6 @@
 id: znqr90md
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/09-04-a-fond-farewell
 title: A Fond Farewell
 published: '2002-09-04'
 column_slug: uncommonknowledge

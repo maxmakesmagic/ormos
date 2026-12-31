@@ -2,7 +2,6 @@
 id: 6h9s9ytt
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

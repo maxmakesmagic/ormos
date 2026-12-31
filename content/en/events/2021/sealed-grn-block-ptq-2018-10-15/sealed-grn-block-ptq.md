@@ -2,7 +2,6 @@
 id: are8670a
 kind: event
 lang: en
-path: /en/events/2021/sealed-grn-block-ptq-2018-10-15/sealed-grn-block-ptq
 title: Sealed GRN Block PTQ
 published: '2018-10-15'
 column_slug: null

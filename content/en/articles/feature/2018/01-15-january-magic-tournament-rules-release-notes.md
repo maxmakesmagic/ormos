@@ -2,7 +2,6 @@
 id: zgrh6xtp
 kind: article
 lang: en
-path: /en/articles/feature/2018/01-15-january-magic-tournament-rules-release-notes
 title: January Magic Tournament Rules Release Notes
 published: '2018-01-15'
 column_slug: feature

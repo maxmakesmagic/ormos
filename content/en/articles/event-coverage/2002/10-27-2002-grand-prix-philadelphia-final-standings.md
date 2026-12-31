@@ -2,7 +2,6 @@
 id: 7x2n1syd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-2002-grand-prix-philadelphia-final-standings
 title: 2002 Grand Prix Philadelphia Final Standings
 published: '2002-10-27'
 column_slug: event-coverage

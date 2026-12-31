@@ -2,7 +2,6 @@
 id: ftf84sjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-super-fnm
 title: 'Feature: Super FNM!'
 published: null
 column_slug: event-coverage

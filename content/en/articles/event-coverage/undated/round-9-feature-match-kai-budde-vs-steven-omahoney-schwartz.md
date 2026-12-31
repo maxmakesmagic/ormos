@@ -2,7 +2,6 @@
 id: hx5ngfg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-feature-match-kai-budde-vs-steven-omahoney-schwartz
 title: 'Round 9 Feature Match: Kai Budde vs. Steven O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

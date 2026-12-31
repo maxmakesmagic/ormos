@@ -2,7 +2,6 @@
 id: 651gtf24
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-12-17'
 column_slug: null

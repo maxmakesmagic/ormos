@@ -2,7 +2,6 @@
 id: txvce97p
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-9-results
 title: Round 9 Results
 published: '2015-11-01'
 column_slug: null

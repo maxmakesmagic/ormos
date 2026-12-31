@@ -2,7 +2,6 @@
 id: 4vq5d50w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-2003-junior-super-series-top-24-decks
 title: 2003 Junior Super Series Top 24 Decks
 published: '2003-06-29'
 column_slug: event-coverage

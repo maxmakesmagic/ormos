@@ -2,7 +2,6 @@
 id: 8q19h3vd
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-19-fuel-for-the-fire-part-3
 title: Fuel for the Fire, Part 3
 published: '2008-11-19'
 column_slug: feature

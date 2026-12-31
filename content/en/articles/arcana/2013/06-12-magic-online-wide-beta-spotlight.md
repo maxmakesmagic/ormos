@@ -2,7 +2,6 @@
 id: bdjhps23
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-12-magic-online-wide-beta-spotlight
 title: Magic Online Wide Beta Spotlight
 published: '2013-06-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 263tnv8k
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-no-fires-vs-no-fires
 title: 黒田 正城（No Fires) VS 原田 洋 (No Fires)
 published: '2000-01-01'
 column_slug: event-coverage

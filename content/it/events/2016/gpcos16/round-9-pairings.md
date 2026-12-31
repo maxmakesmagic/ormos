@@ -2,7 +2,6 @@
 id: 69evzsv4
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-06-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sq5ftxfg
 kind: deck
 lang: en
-path: /en/decks/pro-tour-hour-of-devastation-top-8-decklists-sq5ftxfg
 title: Pro Tour Hour of Devastation Top 8 Decklists
 published: 2017-07-29
 event_code: null

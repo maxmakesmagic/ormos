@@ -2,7 +2,6 @@
 id: 1gq3t9f3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-5-julien-nuijten-vs-gerard-fabiano
 title: 'Round 5: Julien Nuijten(オランダ) vs. Gerard Fabiano(アメリカ)'
 published: '2005-11-30'
 column_slug: event-coverage

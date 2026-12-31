@@ -2,7 +2,6 @@
 id: 375c9zch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-don-gallitz-vs-brian-selden
 title: 'Round 7 Feature Match: Don Gallitz vs. Brian Selden'
 published: '2000-01-01'
 column_slug: event-coverage

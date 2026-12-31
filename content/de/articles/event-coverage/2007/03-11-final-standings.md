@@ -2,7 +2,6 @@
 id: v12jab0d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/03-11-final-standings
 title: Final Standings
 published: '2007-03-11'
 column_slug: event-coverage

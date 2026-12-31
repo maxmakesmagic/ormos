@@ -2,7 +2,6 @@
 id: kfmf0vhq
 kind: event
 lang: tgl
-path: /tgl/events/2020/gpkyo18/round-5-results
 title: Round 5 Results
 published: '2018-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jr0zz1qk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-16-in-the-trenches-of-new-england
 title: In the Trenches of New England
 published: '2002-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mm1tqy6k
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-day-2-wrap-up
 title: 'Video Feature: Day 2 Wrap-up'
 published: '2010-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bc8vh4a3
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-round-round-6-impressinos-from-the-top-tables
 title: GRAND PRIX SHIZUOKA 2013 - ROUND Round 6 - IMPRESSINOS FROM THE TOP TABLES
 published: '2013-12-22'
 column_slug: feature

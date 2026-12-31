@@ -2,7 +2,6 @@
 id: jmd9aaxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-06-2006-champs-decklists-2
 title: 2006 Champs Decklists
 published: '2006-11-06'
 column_slug: event-coverage

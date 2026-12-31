@@ -2,7 +2,6 @@
 id: hdxzbttv
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-17-grand-prix-nagoya-event-information
 title: Grand Prix Nagoya Event Information
 published: '2014-02-17'
 column_slug: feature

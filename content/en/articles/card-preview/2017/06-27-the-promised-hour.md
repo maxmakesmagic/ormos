@@ -2,7 +2,6 @@
 id: ta8hfk57
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-27-the-promised-hour
 title: The Promised Hour
 published: '2017-06-27'
 column_slug: card-preview

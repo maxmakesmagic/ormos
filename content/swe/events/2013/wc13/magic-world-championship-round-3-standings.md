@@ -2,7 +2,6 @@
 id: 83knq720
 kind: event
 lang: swe
-path: /swe/events/2013/wc13/magic-world-championship-round-3-standings
 title: Magic World Championship Round 3 Standings
 published: '2013-07-31'
 column_slug: null

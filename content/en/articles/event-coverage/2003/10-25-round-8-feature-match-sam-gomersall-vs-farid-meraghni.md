@@ -2,7 +2,6 @@
 id: w3k4nsfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-round-8-feature-match-sam-gomersall-vs-farid-meraghni
 title: 'Round 8 Feature Match: Sam Gomersall vs Farid Meraghni'
 published: '2003-10-25'
 column_slug: event-coverage

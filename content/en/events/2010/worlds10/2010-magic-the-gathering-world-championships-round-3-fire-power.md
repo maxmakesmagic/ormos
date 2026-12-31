@@ -2,7 +2,6 @@
 id: avsh2y3a
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-3-fire-power
 title: '2010 Magic: The Gathering World Championships Round 3: Fire Power'
 published: '2010-12-09'
 column_slug: null

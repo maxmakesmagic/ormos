@@ -2,7 +2,6 @@
 id: 21bb247q
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/07-06-axing-questions
 title: Axing Questions
 published: '2010-07-06'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: akqf0zwf
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-19-ravnica-fat-pack
 title: Ravnica Fat Pack
 published: '2005-09-19'
 column_slug: arcana

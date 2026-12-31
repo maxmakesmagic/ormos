@@ -2,7 +2,6 @@
 id: 3h76sgaw
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/10-24-draft-zen-zen-zen-boosters-premier-63898509
 title: 'Draft ZEN ZEN ZEN Boosters Premier #63898509'
 published: '2009-10-24'
 column_slug: magic-online-results

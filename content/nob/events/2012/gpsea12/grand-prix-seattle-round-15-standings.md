@@ -2,7 +2,6 @@
 id: txd0jt38
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-15-standings
 title: Grand Prix Seattle Round 15 Standings
 published: '2012-03-04'
 column_slug: null

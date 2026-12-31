@@ -2,7 +2,6 @@
 id: mcdcm3c7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-5-bas-knapen-vs-jelger-wiegersma
 title: 'Round 5: Bas Knapen vs Jelger Wiegersma'
 published: '2003-04-27'
 column_slug: event-coverage

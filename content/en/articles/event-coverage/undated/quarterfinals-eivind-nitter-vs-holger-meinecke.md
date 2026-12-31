@@ -2,7 +2,6 @@
 id: qj8217fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-eivind-nitter-vs-holger-meinecke
 title: 'Quarterfinals: Eivind Nitter vs. Holger Meinecke'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x553e57b
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-1-report-mattias-jorstedt
 title: 'Draft 1 Report: Mattias Jorstedt'
 published: null
 column_slug: null

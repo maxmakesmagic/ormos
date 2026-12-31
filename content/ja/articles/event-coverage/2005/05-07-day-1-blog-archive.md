@@ -2,7 +2,6 @@
 id: wvzy98cj
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2005/05-07-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2005-05-07'
 column_slug: event-coverage

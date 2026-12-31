@@ -2,7 +2,6 @@
 id: mxc8p6ew
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-02-16/vintage-daily
 title: Vintage Daily
 published: '2015-02-16'
 column_slug: null

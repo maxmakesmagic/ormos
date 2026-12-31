@@ -2,7 +2,6 @@
 id: 94gemyag
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-19-round-3-standings
 title: Round 3 Standings
 published: '2004-03-19'
 column_slug: event-coverage

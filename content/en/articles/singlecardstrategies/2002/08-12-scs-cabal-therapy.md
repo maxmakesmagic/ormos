@@ -2,7 +2,6 @@
 id: 5xw1qfwh
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2002/08-12-scs-cabal-therapy
 title: 'SCS: Cabal Therapy'
 published: '2002-08-12'
 column_slug: singlecardstrategies

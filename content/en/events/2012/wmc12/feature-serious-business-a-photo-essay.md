@@ -2,7 +2,6 @@
 id: 382zc5vq
 kind: event
 lang: en
-path: /en/events/2012/wmc12/feature-serious-business-a-photo-essay
 title: 'Feature: Serious Business, a Photo Essay'
 published: '2012-08-18'
 column_slug: null

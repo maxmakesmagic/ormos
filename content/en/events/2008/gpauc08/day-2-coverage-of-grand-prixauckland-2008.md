@@ -2,7 +2,6 @@
 id: k32cvkk2
 kind: event
 lang: en
-path: /en/events/2008/gpauc08/day-2-coverage-of-grand-prixauckland-2008
 title: Day 2 Coverage of Grand Prix–Auckland 2008
 published: '2008-12-05'
 column_slug: null

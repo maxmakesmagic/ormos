@@ -2,7 +2,6 @@
 id: dg7q1f1m
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/top-8-draft-decks
 title: Top 8 Draft Decks
 published: null
 column_slug: null

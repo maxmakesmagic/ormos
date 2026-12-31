@@ -2,7 +2,6 @@
 id: 1j1dr7wj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/11-27-rtr-block-constructed-daily-463352912
 title: 'RTR Block Constructed Daily #463352912'
 published: '2012-11-27'
 column_slug: magic-online-results

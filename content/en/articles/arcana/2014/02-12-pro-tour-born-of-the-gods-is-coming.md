@@ -2,7 +2,6 @@
 id: v2fg8byn
 kind: article
 lang: en
-path: /en/articles/arcana/2014/02-12-pro-tour-born-of-the-gods-is-coming
 title: Pro Tour Born of the Gods is Coming
 published: '2014-02-12'
 column_slug: arcana

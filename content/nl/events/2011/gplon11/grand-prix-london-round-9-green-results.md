@@ -2,7 +2,6 @@
 id: p1zyb8by
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-9-green-results
 title: Grand Prix London Round 9 Green Results
 published: '2011-04-29'
 column_slug: null

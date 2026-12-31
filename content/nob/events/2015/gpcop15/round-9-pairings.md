@@ -2,7 +2,6 @@
 id: bkph54cb
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-06-20'
 column_slug: null

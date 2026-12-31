@@ -2,7 +2,6 @@
 id: v8xp25eq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-7-pairings
 title: Round 7 Pairings
 published: '2006-05-05'
 column_slug: event-coverage

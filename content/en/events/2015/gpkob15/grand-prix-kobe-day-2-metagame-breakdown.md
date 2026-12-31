@@ -2,7 +2,6 @@
 id: rw21q060
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/grand-prix-kobe-day-2-metagame-breakdown
 title: Grand Prix Kobe Day 2 Metagame Breakdown
 published: '2015-11-21'
 column_slug: null

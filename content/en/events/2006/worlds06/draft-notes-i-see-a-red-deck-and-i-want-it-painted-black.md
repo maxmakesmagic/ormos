@@ -2,7 +2,6 @@
 id: me6fg18j
 kind: event
 lang: en
-path: /en/events/2006/worlds06/draft-notes-i-see-a-red-deck-and-i-want-it-painted-black
 title: 'Draft Notes: I See A Red Deck And I Want It Painted Black'
 published: null
 column_slug: null

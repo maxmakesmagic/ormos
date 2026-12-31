@@ -2,7 +2,6 @@
 id: b7f54n0e
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-12-top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2014-10-12'
 column_slug: uncategorised

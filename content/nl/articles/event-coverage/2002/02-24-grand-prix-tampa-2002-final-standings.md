@@ -2,7 +2,6 @@
 id: 7s2465xe
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/02-24-grand-prix-tampa-2002-final-standings
 title: Grand Prix Tampa 2002 Final Standings
 published: '2002-02-24'
 column_slug: event-coverage

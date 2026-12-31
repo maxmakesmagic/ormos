@@ -2,7 +2,6 @@
 id: 2y8chdsk
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-3-standings-blue
 title: Grand Prix Turin Round 3 Standings (Blue)
 published: '2012-03-31'
 column_slug: null

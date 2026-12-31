@@ -2,7 +2,6 @@
 id: xywq7zeb
 kind: event
 lang: en
-path: /en/events/2009/austin09-artists/pro-touraustin-artists
 title: Pro Tour–Austin Artists
 published: null
 column_slug: null

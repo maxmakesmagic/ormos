@@ -2,7 +2,6 @@
 id: a0kb79jp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-24-magic-2013-event-deck-decklists
 title: Magic 2013 Event Deck Decklists
 published: '2012-07-24'
 column_slug: arcana

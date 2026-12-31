@@ -2,7 +2,6 @@
 id: 2tvqdavp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-02-saturday-9-30-p-m-building-a-community-interview-with-willy-edel
 title: 'Saturday, 9:30 p.m. – Building a Community: Interview with Willy Edel'
 published: '2014-06-02'
 column_slug: event-coverage

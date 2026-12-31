@@ -2,7 +2,6 @@
 id: bghkmc0j
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/05-08-well-well-well
 title: Well, Well, Well
 published: '2003-05-08'
 column_slug: houseofcards

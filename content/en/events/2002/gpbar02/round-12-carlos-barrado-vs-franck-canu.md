@@ -2,7 +2,6 @@
 id: 8tzf2k0f
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-12-carlos-barrado-vs-franck-canu
 title: 'Round 12: Carlos Barrado vs. Franck Canu'
 published: null
 column_slug: null

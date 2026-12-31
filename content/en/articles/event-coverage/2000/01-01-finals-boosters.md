@@ -2,7 +2,6 @@
 id: rwphj2qd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-boosters
 title: Finals Boosters
 published: '2000-01-01'
 column_slug: event-coverage

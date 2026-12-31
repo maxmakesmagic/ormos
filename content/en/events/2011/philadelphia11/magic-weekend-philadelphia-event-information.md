@@ -2,7 +2,6 @@
 id: ayggtw47
 kind: event
 lang: en
-path: /en/events/2011/philadelphia11/magic-weekend-philadelphia-event-information
 title: Magic Weekend Philadelphia Event Information
 published: '2011-07-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1xzdjhcg
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-9-standings
 title: Round 9 Standings
 published: '2018-12-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k77x07nx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/phoenix-foundation
 title: Phoenix Foundation
 published: null
 column_slug: event-coverage

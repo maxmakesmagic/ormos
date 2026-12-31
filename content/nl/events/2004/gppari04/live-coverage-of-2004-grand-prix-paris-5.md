@@ -2,7 +2,6 @@
 id: 4k88yphf
 kind: event
 lang: nl
-path: /nl/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-5
 title: Live Coverage of 2004 Grand Prix Paris
 published: null
 column_slug: null

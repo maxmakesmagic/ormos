@@ -2,7 +2,6 @@
 id: chvwmnrn
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-14-a-floozie-with-an-oozie
 title: 'Round 14: A Floozie with an Oozie'
 published: '2010-12-11'
 column_slug: null

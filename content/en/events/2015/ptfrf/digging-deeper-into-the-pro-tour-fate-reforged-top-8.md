@@ -2,7 +2,6 @@
 id: kzpxsqnt
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/digging-deeper-into-the-pro-tour-fate-reforged-top-8
 title: Digging Deeper into the Pro Tour Fate Reforged Top 8
 published: '2015-02-08'
 column_slug: null

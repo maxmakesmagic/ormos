@@ -2,7 +2,6 @@
 id: 3qakdyp2
 kind: event
 lang: en
-path: /en/events/2005/gpphi05/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

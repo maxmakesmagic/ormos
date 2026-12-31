@@ -2,7 +2,6 @@
 id: nfh36vvs
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/12-06-decks-of-the-week-12-6-2013
 title: 'Decks of the Week: 12/6/2013'
 published: '2013-12-06'
 column_slug: decks-of-the-week

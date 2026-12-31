@@ -2,7 +2,6 @@
 id: a2r56mjm
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-14-the-umezawas-jitte-effect
 title: 'Pro Tour–Austin Round 14: The Umezawa''s Jitte Effect'
 published: '2009-10-17'
 column_slug: null

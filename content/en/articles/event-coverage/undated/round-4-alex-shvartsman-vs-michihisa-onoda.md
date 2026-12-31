@@ -2,7 +2,6 @@
 id: z808mb54
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-alex-shvartsman-vs-michihisa-onoda
 title: 'Round 4: Alex Shvartsman vs. Michihisa Onoda'
 published: null
 column_slug: event-coverage

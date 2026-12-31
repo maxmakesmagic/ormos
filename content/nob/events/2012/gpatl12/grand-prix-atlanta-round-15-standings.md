@@ -2,7 +2,6 @@
 id: sbq4t1t5
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-15-standings
 title: Grand Prix Atlanta Round 15 Standings
 published: '2012-07-01'
 column_slug: null

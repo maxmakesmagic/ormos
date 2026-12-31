@@ -2,7 +2,6 @@
 id: 9y39k3gp
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-6-pairings
 title: Grand Prix Baltimore Round 6 Pairings
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z22rcmra
 kind: event
 lang: en
-path: /en/events/2016/modern-mocs-2016-10-02/modern-mocs
 title: Modern MOCS
 published: '2016-10-02'
 column_slug: null

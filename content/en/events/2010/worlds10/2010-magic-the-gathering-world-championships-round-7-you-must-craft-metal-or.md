@@ -2,7 +2,6 @@
 id: h8gz3ew9
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-7-you-must-craft-metal-or
 title: '2010 Magic: The Gathering World Championships Round 7: You Must Craft Metal,
   or Metal Will Craft You'
 published: '2010-12-09'

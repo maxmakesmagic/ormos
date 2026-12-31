@@ -2,7 +2,6 @@
 id: x1194w0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-justin-gary-vs-benedikt-klauser
 title: 'Round 13 Feature Match: Justin Gary vs. Benedikt Klauser'
 published: '2000-01-01'
 column_slug: event-coverage

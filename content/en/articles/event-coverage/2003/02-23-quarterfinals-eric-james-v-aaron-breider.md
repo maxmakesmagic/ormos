@@ -2,7 +2,6 @@
 id: gypxxvdh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-quarterfinals-eric-james-v-aaron-breider
 title: 'Quarterfinals: Eric James v. Aaron Breider'
 published: '2003-02-23'
 column_slug: event-coverage

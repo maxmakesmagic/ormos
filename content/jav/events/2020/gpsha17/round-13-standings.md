@@ -2,7 +2,6 @@
 id: dn7c40z5
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-11-12'
 column_slug: null

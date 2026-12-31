@@ -2,7 +2,6 @@
 id: x3fam74f
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2014/03-30-grand-prix-beijing-2014-coverage-final-standings
 title: Grand Prix Beijing 2014 Coverage Final Standings
 published: '2014-03-30'
 column_slug: event-coverage

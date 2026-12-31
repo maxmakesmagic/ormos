@@ -2,7 +2,6 @@
 id: bkfk9b8p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-auction-kai-budde-vs-dan-clegg
 title: 'Finals (Auction): Kai Budde vs. Dan Clegg'
 published: '2015-09-02'
 column_slug: event-coverage

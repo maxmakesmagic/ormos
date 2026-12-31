@@ -2,7 +2,6 @@
 id: 6mfdkm2w
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-26-arcana-no-conspiracies-allowed
 title: Arcana No Conspiracies Allowed
 published: '2014-05-26'
 column_slug: arcana

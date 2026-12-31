@@ -2,7 +2,6 @@
 id: 39n0gt6m
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-11-rise-to-your-responsibility-judge-program-2005
 title: Rise to your Responsibility – Judge Program 2005
 published: '2004-11-11'
 column_slug: feature

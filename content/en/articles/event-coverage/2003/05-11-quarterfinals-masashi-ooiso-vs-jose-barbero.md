@@ -2,7 +2,6 @@
 id: vfpd389b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-11-quarterfinals-masashi-ooiso-vs-jose-barbero
 title: 'Quarterfinals: Masashi Ooiso vs. Jose Barbero'
 published: '2003-05-11'
 column_slug: event-coverage

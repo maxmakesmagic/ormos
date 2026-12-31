@@ -2,7 +2,6 @@
 id: ftxtqs4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-04-modern-deck-lists-s-z
 title: Modern Deck Lists, S-Z
 published: '2011-09-04'
 column_slug: event-coverage

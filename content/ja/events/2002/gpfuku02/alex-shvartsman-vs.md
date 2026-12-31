@@ -2,7 +2,6 @@
 id: gq4whx16
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/alex-shvartsman-vs
 title: '準々決勝: Alex Shvartsman vs. 中村修平'
 published: null
 column_slug: null

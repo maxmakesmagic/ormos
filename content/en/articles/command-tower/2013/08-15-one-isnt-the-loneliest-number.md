@@ -2,7 +2,6 @@
 id: am2sy913
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/08-15-one-isnt-the-loneliest-number
 title: One isn't the Loneliest Number
 published: '2013-08-15'
 column_slug: command-tower

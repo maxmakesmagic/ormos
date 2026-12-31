@@ -2,7 +2,6 @@
 id: vw4qdfnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-ben-martins-top-tips
 title: Ben Martin’s Top Tips
 published: '2002-09-01'
 column_slug: event-coverage

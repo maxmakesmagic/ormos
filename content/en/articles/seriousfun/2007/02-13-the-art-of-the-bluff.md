@@ -2,7 +2,6 @@
 id: hhjyhse3
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/02-13-the-art-of-the-bluff
 title: The Art of the Bluff
 published: '2007-02-13'
 column_slug: seriousfun

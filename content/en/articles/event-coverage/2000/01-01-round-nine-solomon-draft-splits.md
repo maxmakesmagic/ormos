@@ -2,7 +2,6 @@
 id: ansgpa36
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-nine-solomon-draft-splits
 title: Round Nine Solomon Draft Splits
 published: '2000-01-01'
 column_slug: event-coverage

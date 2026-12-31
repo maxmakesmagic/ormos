@@ -2,7 +2,6 @@
 id: 5174sxny
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-08-22'
 column_slug: null

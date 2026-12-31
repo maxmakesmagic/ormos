@@ -2,7 +2,6 @@
 id: 8a7tntqa
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-10-pairings
 title: Round 10 Pairings
 published: '2016-01-04'
 column_slug: feature

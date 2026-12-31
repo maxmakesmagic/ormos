@@ -2,7 +2,6 @@
 id: 8362djp8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-16-abzan-aggro-at-gp-miami
 title: Abzan Aggro at GP Miami
 published: '2015-03-16'
 column_slug: daily-deck

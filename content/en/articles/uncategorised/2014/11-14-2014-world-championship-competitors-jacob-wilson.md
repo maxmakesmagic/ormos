@@ -2,7 +2,6 @@
 id: bejfdq3h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-14-2014-world-championship-competitors-jacob-wilson
 title: '2014 World Championship Competitors: Jacob Wilson'
 published: '2014-11-14'
 column_slug: uncategorised

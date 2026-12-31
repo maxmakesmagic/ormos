@@ -2,7 +2,6 @@
 id: bgxcrf02
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/07-15-building-the-myth
 title: Building the Myth
 published: '2008-07-15'
 column_slug: seriousfun

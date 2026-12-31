@@ -2,7 +2,6 @@
 id: mrcyp9n4
 kind: deck
 lang: en
-path: /en/decks/24-26-point-modern-decklists-mrcyp9n4
 title: 24-26 Point Modern Decklists
 published: 2018-02-03
 event_code: null

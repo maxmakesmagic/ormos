@@ -2,7 +2,6 @@
 id: vbp4y3a4
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/semifinals-paul-dean-abzan-vs-takimura-kazuyuki-abzan
 title: 'Semifinals: Paul Dean (Abzan) vs. Takimura Kazuyuki (Abzan)'
 published: '2015-10-18'
 column_slug: null

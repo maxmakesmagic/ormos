@@ -2,7 +2,6 @@
 id: tq9tybb3
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-28-the-vampires-back
 title: The Vampire's Back
 published: '2011-09-28'
 column_slug: arcana

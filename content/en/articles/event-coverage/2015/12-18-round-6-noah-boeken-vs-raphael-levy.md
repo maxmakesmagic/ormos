@@ -2,7 +2,6 @@
 id: yzvddznx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-noah-boeken-vs-raphael-levy
 title: 'Round 6: Noah Boeken vs. Raphael Levy'
 published: '2015-12-18'
 column_slug: event-coverage

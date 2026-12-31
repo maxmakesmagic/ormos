@@ -2,7 +2,6 @@
 id: a51pq5ha
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/top-8-player-profiles
 title: TOP 8 PLAYER PROFILES
 published: '2015-02-22'
 column_slug: null

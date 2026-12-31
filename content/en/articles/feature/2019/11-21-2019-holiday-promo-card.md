@@ -2,7 +2,6 @@
 id: 42amej05
 kind: article
 lang: en
-path: /en/articles/feature/2019/11-21-2019-holiday-promo-card
 title: 2019 Holiday Promo Card
 published: '2019-11-21'
 column_slug: feature

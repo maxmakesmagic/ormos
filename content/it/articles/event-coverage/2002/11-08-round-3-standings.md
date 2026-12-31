@@ -2,7 +2,6 @@
 id: vm46dvkt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-08-round-3-standings
 title: Round 3 Standings
 published: '2002-11-08'
 column_slug: event-coverage

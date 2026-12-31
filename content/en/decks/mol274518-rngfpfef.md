@@ -2,7 +2,6 @@
 id: rngfpfef
 kind: deck
 lang: en
-path: /en/decks/mol274518-rngfpfef
 title: Magic Online Premier Event Top 8 Decklists (mol274518)
 published: null
 event_code: null

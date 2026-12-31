@@ -2,7 +2,6 @@
 id: ahzqrftg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-31-march-invitational-20114111
 title: 'March Invitational #20114111'
 published: '2011-03-31'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 03jz7g2z
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/03-16-almost-there-faeries
 title: 'Almost There: Faeries'
 published: '2018-03-16'
 column_slug: how-to-build

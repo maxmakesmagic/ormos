@@ -2,7 +2,6 @@
 id: xjxr2gmg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-cologne-coverage
 title: 2001 Grand Prix Cologne Coverage
 published: '2000-01-01'
 column_slug: event-coverage

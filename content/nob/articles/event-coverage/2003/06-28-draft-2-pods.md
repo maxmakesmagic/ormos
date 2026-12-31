@@ -2,7 +2,6 @@
 id: hrb7a26q
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/06-28-draft-2-pods
 title: Draft 2 Pods
 published: '2003-06-28'
 column_slug: event-coverage

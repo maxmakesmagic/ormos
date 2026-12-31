@@ -2,7 +2,6 @@
 id: 0002ahe9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/05-02-shadowmoorsels
 title: ShadowMoorsels
 published: '2008-05-02'
 column_slug: theweekthatwas

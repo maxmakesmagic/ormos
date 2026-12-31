@@ -2,7 +2,6 @@
 id: 1z4zvgbz
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/07-08-resonant-frequency
 title: Resonant Frequency
 published: '2013-07-08'
 column_slug: from-the-lab

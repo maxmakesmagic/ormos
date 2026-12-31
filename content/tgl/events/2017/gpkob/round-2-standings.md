@@ -2,7 +2,6 @@
 id: v2td31fb
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-05-27'
 column_slug: null

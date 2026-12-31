@@ -2,7 +2,6 @@
 id: zgs8amm7
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

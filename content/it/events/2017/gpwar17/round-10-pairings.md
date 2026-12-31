@@ -2,7 +2,6 @@
 id: p8jxv071
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-11-12'
 column_slug: null

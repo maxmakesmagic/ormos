@@ -2,7 +2,6 @@
 id: vwx0hqr1
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-01-wallpaper-of-the-week-devastating-dreams
 title: 'Wallpaper of the Week: Devastating Dreams'
 published: '2003-12-01'
 column_slug: feature

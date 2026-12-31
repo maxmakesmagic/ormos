@@ -2,7 +2,6 @@
 id: b2bmjyvd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-19-2003-japan-national-championships-photo-coverage
 title: 2003 Japan National Championships Photo Coverage
 published: '2003-06-19'
 column_slug: event-coverage

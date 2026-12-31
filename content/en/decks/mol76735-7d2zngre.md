@@ -2,7 +2,6 @@
 id: 7d2zngre
 kind: deck
 lang: en
-path: /en/decks/mol76735-7d2zngre
 title: Magic Online Premiere Event Top 8 Decklists (mol76735)
 published: null
 event_code: null

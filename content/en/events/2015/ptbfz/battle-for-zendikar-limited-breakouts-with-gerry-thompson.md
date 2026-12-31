@@ -2,7 +2,6 @@
 id: r1gzk1f2
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/battle-for-zendikar-limited-breakouts-with-gerry-thompson
 title: Battle for Zendikar Limited Breakouts with Gerry Thompson
 published: '2015-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xvjpye5e
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-5-green-standings
 title: Round 5 Green Standings
 published: '2010-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6m8t0fys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-06-2004-grand-prix-oakland-test-page
 title: 2004 Grand Prix Oakland Test Page
 published: '2004-02-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eegn8q1v
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/eegn8q1v
 title: オンスロートリミテッドレビュー：エルフ
 published: null
 column_slug: event-coverage

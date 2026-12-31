@@ -2,7 +2,6 @@
 id: 98ev5x1t
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-15-pairings
 title: Grand Prix Strasbourg Round 15 Pairings
 published: '2013-04-14'
 column_slug: null

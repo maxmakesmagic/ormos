@@ -2,7 +2,6 @@
 id: 2ykcmced
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/03-22-burgeon-taiga-aquamoeba
 title: bur·geon, tai·ga, a·qua·moe·ba
 published: '2002-03-22'
 column_slug: thelexicon

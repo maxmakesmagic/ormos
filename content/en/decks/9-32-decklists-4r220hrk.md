@@ -2,7 +2,6 @@
 id: 4r220hrk
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-4r220hrk
 title: 9-32 Decklists
 published: 2017-02-19
 event_code: null

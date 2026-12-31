@@ -2,7 +2,6 @@
 id: n7fy4qxq
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-4-willy-edel-vs-ervin-tormos
 title: 'Round 4 : Willy Edel（ブラジル） vs. Ervin Tormos（アメリカ）'
 published: null
 column_slug: null

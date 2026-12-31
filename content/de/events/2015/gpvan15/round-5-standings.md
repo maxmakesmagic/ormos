@@ -2,7 +2,6 @@
 id: sxt0cf36
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-02-22'
 column_slug: null

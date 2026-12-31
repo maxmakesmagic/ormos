@@ -2,7 +2,6 @@
 id: qfvj8fpm
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/9-vs
 title: 'ラウンド 9: 真木 孝一郎 vs. 永山 裕之'
 published: null
 column_slug: null

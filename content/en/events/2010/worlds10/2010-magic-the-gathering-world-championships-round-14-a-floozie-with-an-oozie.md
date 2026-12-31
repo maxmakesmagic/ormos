@@ -2,7 +2,6 @@
 id: p5cj5czh
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-14-a-floozie-with-an-oozie
 title: '2010 Magic: The Gathering World Championships Round 14: A Floozie with an
   Oozie'
 published: '2010-12-11'

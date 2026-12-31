@@ -2,7 +2,6 @@
 id: xm71n5k8
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-4-feature-match-osamu-fujita-v-kouichirou-maki
 title: 'Round 4 Feature Match: Osamu Fujita v. Kouichirou Maki'
 published: null
 column_slug: null

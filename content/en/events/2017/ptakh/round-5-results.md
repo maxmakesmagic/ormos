@@ -2,7 +2,6 @@
 id: 5bj7sx13
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-05-12'
 column_slug: null

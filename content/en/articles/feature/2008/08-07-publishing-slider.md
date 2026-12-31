@@ -2,7 +2,6 @@
 id: 5nhap4qr
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-publishing-slider
 title: Publishing Slider
 published: '2008-08-07'
 column_slug: feature

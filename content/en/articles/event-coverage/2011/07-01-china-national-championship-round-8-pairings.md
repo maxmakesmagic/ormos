@@ -2,7 +2,6 @@
 id: evs0fb0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-8-pairings
 title: China National Championship Round 8 Pairings
 published: '2011-07-01'
 column_slug: event-coverage

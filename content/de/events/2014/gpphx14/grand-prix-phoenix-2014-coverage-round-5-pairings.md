@@ -2,7 +2,6 @@
 id: 52t2n0tv
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-5-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 5 Pairings
 published: '2014-04-05'
 column_slug: null

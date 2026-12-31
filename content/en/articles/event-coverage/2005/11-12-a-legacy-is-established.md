@@ -2,7 +2,6 @@
 id: 8esyyad7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-12-a-legacy-is-established
 title: A Legacy is Established!
 published: '2005-11-12'
 column_slug: event-coverage

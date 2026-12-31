@@ -2,7 +2,6 @@
 id: whspxqda
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-4-phyrexian-pairings
 title: Grand Prix Denver Round 4 Phyrexian Pairings
 published: '2011-02-19'
 column_slug: null

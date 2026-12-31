@@ -2,7 +2,6 @@
 id: 8apt8emg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-06-round-13-standings
 title: Round 13 Standings
 published: '2005-11-06'
 column_slug: event-coverage

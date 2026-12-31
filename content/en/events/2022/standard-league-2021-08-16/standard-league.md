@@ -2,7 +2,6 @@
 id: rpfz68m5
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2021-08-16/standard-league
 title: Standard League
 published: '2021-08-16'
 column_slug: null

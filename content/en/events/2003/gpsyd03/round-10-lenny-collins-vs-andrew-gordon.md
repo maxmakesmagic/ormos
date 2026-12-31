@@ -2,7 +2,6 @@
 id: 2d5ak7by
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-lenny-collins-vs-andrew-gordon
 title: 'Round 10: Lenny Collins vs Andrew Gordon'
 published: null
 column_slug: null

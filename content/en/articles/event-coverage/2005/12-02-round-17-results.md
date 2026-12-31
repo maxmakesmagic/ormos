@@ -2,7 +2,6 @@
 id: rfqkghf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-17-results
 title: Round 17 Results
 published: '2005-12-02'
 column_slug: event-coverage

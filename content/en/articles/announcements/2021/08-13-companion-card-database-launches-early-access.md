@@ -2,7 +2,6 @@
 id: fpkyf33a
 kind: article
 lang: en
-path: /en/articles/announcements/2021/08-13-companion-card-database-launches-early-access
 title: 'Companion: Card Database Launches Early Access'
 published: '2021-08-13'
 column_slug: announcements

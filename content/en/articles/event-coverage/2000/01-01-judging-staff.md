@@ -2,7 +2,6 @@
 id: c9zs6ar8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-judging-staff
 title: Judging Staff
 published: '2000-01-01'
 column_slug: event-coverage

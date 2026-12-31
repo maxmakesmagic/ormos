@@ -2,7 +2,6 @@
 id: pzh9jcc8
 kind: event
 lang: en
-path: /en/events/2017/commander-challenge-2017-06-25/commander-challenge
 title: Commander Challenge
 published: '2017-06-25'
 column_slug: null

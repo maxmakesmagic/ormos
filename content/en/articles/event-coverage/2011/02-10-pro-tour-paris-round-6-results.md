@@ -2,7 +2,6 @@
 id: xj3mcc9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-pro-tour-paris-round-6-results
 title: Pro Tour Paris Round 6 Results
 published: '2011-02-10'
 column_slug: event-coverage

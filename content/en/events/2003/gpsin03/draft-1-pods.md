@@ -2,7 +2,6 @@
 id: 5zn4t7pe
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

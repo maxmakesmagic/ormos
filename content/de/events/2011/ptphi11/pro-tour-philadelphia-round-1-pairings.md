@@ -2,7 +2,6 @@
 id: yxmp9cda
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-1-pairings
 title: Pro Tour Philadelphia Round 1 Pairings
 published: '2011-09-02'
 column_slug: null

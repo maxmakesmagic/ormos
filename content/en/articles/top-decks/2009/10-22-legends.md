@@ -2,7 +2,6 @@
 id: 63fdh72m
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/10-22-legends
 title: Legends
 published: '2009-10-22'
 column_slug: top-decks

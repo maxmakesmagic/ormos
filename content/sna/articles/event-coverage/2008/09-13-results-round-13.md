@@ -2,7 +2,6 @@
 id: gfyhh11s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/09-13-results-round-13
 title: Results Round 13
 published: '2008-09-13'
 column_slug: event-coverage

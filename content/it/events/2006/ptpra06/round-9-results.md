@@ -2,7 +2,6 @@
 id: 9gy9sr2d
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

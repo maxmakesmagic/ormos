@@ -2,7 +2,6 @@
 id: 7cv4p231
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/12-11-hidden-treasures
 title: Hidden Treasures
 published: '2006-12-11'
 column_slug: makingmagic

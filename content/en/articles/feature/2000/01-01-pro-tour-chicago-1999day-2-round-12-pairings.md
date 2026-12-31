@@ -2,7 +2,6 @@
 id: a1b6vnxf
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999day-2-round-12-pairings
 title: Pro Tour-Chicago 1999Day 2 Round 12 Pairings
 published: '2000-01-01'
 column_slug: feature

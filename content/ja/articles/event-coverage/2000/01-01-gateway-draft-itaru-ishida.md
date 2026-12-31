@@ -2,7 +2,6 @@
 id: wvthbk88
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-gateway-draft-itaru-ishida
 title: 'Gateway Draft: Itaru Ishida'
 published: '2000-01-01'
 column_slug: event-coverage

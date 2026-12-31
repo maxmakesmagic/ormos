@@ -2,7 +2,6 @@
 id: kjvqebt8
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-8-solomon-selectionsdave-humpherys-vs
 title: 'Magic: The Gathering Invitational 2000Round 8 Solomon SelectionsDave Humpherys
   vs. Koichiro Maki'
 published: null

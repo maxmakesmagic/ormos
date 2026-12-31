@@ -2,7 +2,6 @@
 id: f0xmb9hr
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-19-happy-holidays
 title: Happy Holidays
 published: '2011-12-19'
 column_slug: feature

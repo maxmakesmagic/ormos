@@ -2,7 +2,6 @@
 id: 5pdje3db
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/08-10-back-to-the-future-sight-part-2
 title: Back to the Future Sight, Part 2
 published: '2020-08-10'
 column_slug: makingmagic

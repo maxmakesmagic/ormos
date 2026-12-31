@@ -2,7 +2,6 @@
 id: 92advjbf
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-2-results
 title: Round 2 Results
 published: '2003-04-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sg96y4ym
 kind: event
 lang: en
-path: /en/events/2016/gpla16/semifinals-javier-dominguez-jund-vs-simon-slutsky-merfolk
 title: 'Semifinals: Javier Dominguez (Jund) vs. Simon Slutsky (Merfolk)'
 published: '2016-05-23'
 column_slug: null

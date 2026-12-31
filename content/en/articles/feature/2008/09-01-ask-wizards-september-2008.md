@@ -2,7 +2,6 @@
 id: czsz8075
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-01-ask-wizards-september-2008
 title: Ask Wizards - September, 2008
 published: '2008-09-01'
 column_slug: feature

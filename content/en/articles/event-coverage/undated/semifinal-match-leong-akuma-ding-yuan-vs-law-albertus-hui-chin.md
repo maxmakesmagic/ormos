@@ -2,7 +2,6 @@
 id: m1yx3r75
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-match-leong-akuma-ding-yuan-vs-law-albertus-hui-chin
 title: 'Semifinal Match: Leong, Akuma Ding Yuan vs. Law, Albertus Hui Chin'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6n9raapt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-feature-match-jon-finkel-usa-vs-mike-pustilnik-usa
 title: 'Round 7 Feature Match: Jon Finkel (USA) vs. Mike Pustilnik (USA)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p2ftjydm
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/finals-alberto-mattioli-w-u-eldrazi-vs-kayure-patel-w-u-eldrazi
 title: 'Finals: Alberto Mattioli (W/U Eldrazi) vs. Kayure Patel (W/U Eldrazi)'
 published: '2016-03-06'
 column_slug: null

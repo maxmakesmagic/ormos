@@ -2,7 +2,6 @@
 id: gdmk586y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-08-archenemy-trample-civilization-underfoot
 title: 'Archenemy : Trample Civilization Underfoot'
 published: '2010-06-08'
 column_slug: arcana

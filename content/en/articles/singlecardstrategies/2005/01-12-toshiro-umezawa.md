@@ -2,7 +2,6 @@
 id: pcjx9sx8
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/01-12-toshiro-umezawa
 title: Toshiro Umezawa
 published: '2005-01-12'
 column_slug: singlecardstrategies

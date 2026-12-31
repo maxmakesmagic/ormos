@@ -2,7 +2,6 @@
 id: y5ajbvvy
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2010/03-08-worldwake-game-day-club-millennium-jaen-spain
 title: 'Worldwake Game Day: Club Millennium, Jaen, Spain'
 published: '2010-03-08'
 column_slug: event-coverage

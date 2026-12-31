@@ -2,7 +2,6 @@
 id: y5ag7rxg
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/11-01-prismatic-in-the-champions-era
 title: Prismatic in the Champions Era
 published: '2004-11-01'
 column_slug: magiconline

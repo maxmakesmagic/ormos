@@ -2,7 +2,6 @@
 id: c8em7fdg
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d8g22415
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-11-results
 title: Grand Prix Portland Round 11 Results
 published: '2013-05-12'
 column_slug: event-coverage

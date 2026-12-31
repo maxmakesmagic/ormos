@@ -2,7 +2,6 @@
 id: j9rzpwwa
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-jonathan-sonne
 title: '団体戦決勝: 志村 一郎(日本) vs. Jonathan Sonne(アメリカ)'
 published: null
 column_slug: null

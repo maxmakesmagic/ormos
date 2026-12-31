@@ -2,7 +2,6 @@
 id: eeyevpqz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-five-up-and-five-down-in-theros
 title: Five up and Five down in Theros
 published: '2014-02-21'
 column_slug: daily-deck

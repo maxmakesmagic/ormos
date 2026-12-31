@@ -2,7 +2,6 @@
 id: 641h3dwh
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-06-wallpaper-of-the-week-demonic
 title: 'Wallpaper of the Week: Demonic'
 published: '2009-03-06'
 column_slug: arcana

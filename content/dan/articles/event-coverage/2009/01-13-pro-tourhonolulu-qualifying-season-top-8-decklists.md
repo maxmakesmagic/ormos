@@ -2,7 +2,6 @@
 id: kzppbrg6
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2009/01-13-pro-tourhonolulu-qualifying-season-top-8-decklists
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: '2009-01-13'
 column_slug: event-coverage

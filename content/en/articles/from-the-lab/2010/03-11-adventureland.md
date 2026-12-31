@@ -2,7 +2,6 @@
 id: 1x0s6x5j
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/03-11-adventureland
 title: Adventureland
 published: '2010-03-11'
 column_slug: from-the-lab

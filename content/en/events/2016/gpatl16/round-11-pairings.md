@@ -2,7 +2,6 @@
 id: 8v1jdj8d
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-10-09'
 column_slug: null

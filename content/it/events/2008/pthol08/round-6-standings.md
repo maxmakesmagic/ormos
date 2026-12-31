@@ -2,7 +2,6 @@
 id: nf0j0kch
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

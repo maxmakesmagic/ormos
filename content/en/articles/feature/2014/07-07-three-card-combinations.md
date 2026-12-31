@@ -2,7 +2,6 @@
 id: zezq0emr
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-07-three-card-combinations
 title: Three-Card Combinations
 published: '2014-07-07'
 column_slug: feature

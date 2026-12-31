@@ -2,7 +2,6 @@
 id: 528aq4gn
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-3-ojutai-results
 title: ROUND 3 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

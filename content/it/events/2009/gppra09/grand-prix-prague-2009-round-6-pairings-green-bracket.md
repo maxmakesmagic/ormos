@@ -2,7 +2,6 @@
 id: aj9wk2kr
 kind: event
 lang: it
-path: /it/events/2009/gppra09/grand-prix-prague-2009-round-6-pairings-green-bracket
 title: 'Grand Prix Prague 2009: Round 6 Pairings, Green Bracket'
 published: '2009-09-05'
 column_slug: null

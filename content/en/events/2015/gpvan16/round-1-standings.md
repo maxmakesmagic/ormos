@@ -2,7 +2,6 @@
 id: 3ncsfags
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-01-30'
 column_slug: null

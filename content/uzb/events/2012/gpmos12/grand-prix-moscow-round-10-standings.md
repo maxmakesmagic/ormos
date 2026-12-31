@@ -2,7 +2,6 @@
 id: t0jnb51n
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-10-standings
 title: Grand Prix Moscow Round 10 Standings
 published: '2012-09-16'
 column_slug: null

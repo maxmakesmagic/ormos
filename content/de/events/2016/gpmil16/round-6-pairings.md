@@ -2,7 +2,6 @@
 id: 5nn50ga4
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-12-10'
 column_slug: null

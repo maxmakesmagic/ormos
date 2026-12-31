@@ -2,7 +2,6 @@
 id: ayk66sxc
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-day-1-blog
 title: Grand Prix Melbourne Day 1 Blog
 published: '2012-03-31'
 column_slug: null

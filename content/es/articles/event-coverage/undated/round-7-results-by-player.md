@@ -2,7 +2,6 @@
 id: 3w0deq0c
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-7-results-by-player
 title: Round 7 Results (by Player)
 published: null
 column_slug: event-coverage

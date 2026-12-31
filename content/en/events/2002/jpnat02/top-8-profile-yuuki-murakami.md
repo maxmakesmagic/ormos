@@ -2,7 +2,6 @@
 id: pkejdndp
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-yuuki-murakami
 title: Top 8 Profile：Yuuki Murakami
 published: '2002-06-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hadrh518
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/01-30-the-gods-of-born-of-the-gods
 title: The Gods of Born of the Gods
 published: '2014-01-30'
 column_slug: magic-story

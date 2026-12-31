@@ -2,7 +2,6 @@
 id: sy70gq2g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-18-troll-a-tog
 title: Troll-a-Tog
 published: '2009-09-18'
 column_slug: daily-deck

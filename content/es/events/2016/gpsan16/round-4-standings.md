@@ -2,7 +2,6 @@
 id: 1swe1z07
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-10-26'
 column_slug: null

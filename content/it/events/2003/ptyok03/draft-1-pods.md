@@ -2,7 +2,6 @@
 id: haw45gt8
 kind: event
 lang: it
-path: /it/events/2003/ptyok03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

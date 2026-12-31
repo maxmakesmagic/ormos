@@ -2,7 +2,6 @@
 id: d4b51y2s
 kind: event
 lang: nl
-path: /nl/events/2010/gpbru10/grand-prixbrussels-round-1-green-results
 title: 'Grand Prix–Brussels: Round 1 Green Results'
 published: '2010-03-27'
 column_slug: null

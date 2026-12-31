@@ -2,7 +2,6 @@
 id: g464qj8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-tokyo-masters
 title: 2001 Tokyo Masters
 published: '2000-01-01'
 column_slug: event-coverage

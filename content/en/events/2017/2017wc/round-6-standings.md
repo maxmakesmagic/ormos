@@ -2,7 +2,6 @@
 id: 5v10gc0e
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-10-06'
 column_slug: null

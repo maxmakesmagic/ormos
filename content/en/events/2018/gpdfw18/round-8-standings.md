@@ -2,7 +2,6 @@
 id: h1w2vg6v
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/round-8-standings
 title: Round 8 Standings
 published: '2018-05-04'
 column_slug: null

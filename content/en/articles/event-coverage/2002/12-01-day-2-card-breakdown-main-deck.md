@@ -2,7 +2,6 @@
 id: gnwxsbe7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-day-2-card-breakdown-main-deck
 title: Day 2 Card Breakdown (Main Deck)
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rj4rv3mk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-13-rw-beatdown-at-the-world-championship
 title: RW Beatdown at the World Championship
 published: '2015-01-13'
 column_slug: daily-deck

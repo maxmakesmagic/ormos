@@ -2,7 +2,6 @@
 id: gpmbee8z
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-4-results
 title: Round 4 Results
 published: '2018-02-02'
 column_slug: null

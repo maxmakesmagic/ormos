@@ -2,7 +2,6 @@
 id: jbmhe1gv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-pods-5
 title: Draft 1 Pods
 published: null
 column_slug: event-coverage

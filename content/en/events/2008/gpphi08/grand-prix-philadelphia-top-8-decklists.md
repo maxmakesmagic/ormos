@@ -2,7 +2,6 @@
 id: 8kwxe3bq
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/grand-prix-philadelphia-top-8-decklists
 title: Grand Prix Philadelphia Top 8 Decklists
 published: null
 column_slug: null

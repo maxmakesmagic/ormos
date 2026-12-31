@@ -2,7 +2,6 @@
 id: vvx8mxw1
 kind: event
 lang: en
-path: /en/events/2016/gppro16/grand-prix-providence-2016-fact-sheet
 title: GRAND PRIX PROVIDENCE 2016 FACT SHEET
 published: null
 column_slug: null

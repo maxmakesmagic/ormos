@@ -2,7 +2,6 @@
 id: k8crjwmv
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

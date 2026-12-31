@@ -2,7 +2,6 @@
 id: e6e3z7jf
 kind: event
 lang: en
-path: /en/events/2002/houston02/2002-pro-tourhouston
 title: 2002 Pro Tour–Houston
 published: null
 column_slug: null

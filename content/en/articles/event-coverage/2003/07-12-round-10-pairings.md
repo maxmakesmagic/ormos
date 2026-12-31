@@ -2,7 +2,6 @@
 id: pb7panhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-10-pairings
 title: Round 10 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

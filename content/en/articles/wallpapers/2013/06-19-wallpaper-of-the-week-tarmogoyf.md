@@ -2,7 +2,6 @@
 id: 2jfwsz96
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/06-19-wallpaper-of-the-week-tarmogoyf
 title: 'Wallpaper of the Week: Tarmogoyf'
 published: '2013-06-19'
 column_slug: wallpapers

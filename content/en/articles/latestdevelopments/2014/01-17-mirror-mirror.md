@@ -2,7 +2,6 @@
 id: 5grbt89y
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/01-17-mirror-mirror
 title: Mirror, Mirror
 published: '2014-01-17'
 column_slug: latestdevelopments

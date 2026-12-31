@@ -2,7 +2,6 @@
 id: mfjv2g8r
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/11-15-standard-decks-you-may-have-missed-from-the-pro-tour
 title: Standard Decks You May Have Missed from the Pro Tour
 published: '2018-11-15'
 column_slug: how-to-build

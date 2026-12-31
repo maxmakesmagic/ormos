@@ -2,7 +2,6 @@
 id: 716gz0aw
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-decklists-national-team-top-4
 title: '2008 Worlds Decklists: National Team Top 4'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zvcqeze3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-21-round-12-naoki-shimizu-vs-xin-jin
 title: 'ROUND 12: NAOKI SHIMIZU VS. XIN JIN'
 published: '2014-08-21'
 column_slug: uncategorised

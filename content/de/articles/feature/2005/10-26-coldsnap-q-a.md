@@ -2,7 +2,6 @@
 id: f52brhp8
 kind: article
 lang: de
-path: /de/articles/feature/2005/10-26-coldsnap-q-a
 title: Coldsnap Fragen & Antworten
 published: '2005-10-26'
 column_slug: feature

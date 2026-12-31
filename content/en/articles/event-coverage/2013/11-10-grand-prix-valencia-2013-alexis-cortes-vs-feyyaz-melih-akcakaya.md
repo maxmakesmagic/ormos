@@ -2,7 +2,6 @@
 id: rdha17f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-alexis-cortes-vs-feyyaz-melih-akcakaya
 title: Grand Prix Valencia 2013 - Alexis Cortes vs. Feyyaz Melih Akcakaya
 published: '2013-11-10'
 column_slug: event-coverage

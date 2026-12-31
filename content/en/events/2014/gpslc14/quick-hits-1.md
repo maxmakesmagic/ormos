@@ -2,7 +2,6 @@
 id: he0x95v0
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/quick-hits-1
 title: 'QUICK HITS #1'
 published: '2014-09-06'
 column_slug: null

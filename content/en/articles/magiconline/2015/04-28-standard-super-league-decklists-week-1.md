@@ -2,7 +2,6 @@
 id: 45mnpb3d
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-28-standard-super-league-decklists-week-1
 title: 'Standard Super League Decklists: Week 1'
 published: '2015-04-28'
 column_slug: magiconline

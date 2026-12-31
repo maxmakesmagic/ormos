@@ -2,7 +2,6 @@
 id: 2zqxtnqj
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/09-16-oozin-for-a-bruisin
 title: Oozin' For a Bruisin'
 published: '2010-09-16'
 column_slug: from-the-lab

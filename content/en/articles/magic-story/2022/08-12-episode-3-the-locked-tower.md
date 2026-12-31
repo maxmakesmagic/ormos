@@ -2,7 +2,6 @@
 id: 4x8qtmag
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-12-episode-3-the-locked-tower
 title: 'Episode 3: The Locked Tower'
 published: '2022-08-12'
 column_slug: magic-story

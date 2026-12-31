@@ -2,7 +2,6 @@
 id: 82sxhjgx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-14-standard-green-white-starfield
 title: Standard Green-White Starfield
 published: '2015-08-14'
 column_slug: daily-deck

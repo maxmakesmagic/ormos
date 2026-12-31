@@ -2,7 +2,6 @@
 id: rta69wfe
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/9-vs
 title: 'ラウンド 9: 森勝洋 vs 湯浅謙太郎'
 published: null
 column_slug: null

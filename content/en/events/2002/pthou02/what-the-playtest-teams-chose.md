@@ -2,7 +2,6 @@
 id: 6v4xqded
 kind: event
 lang: en
-path: /en/events/2002/pthou02/what-the-playtest-teams-chose
 title: What the Playtest Teams Chose
 published: null
 column_slug: null

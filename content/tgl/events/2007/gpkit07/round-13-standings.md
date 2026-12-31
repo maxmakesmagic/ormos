@@ -2,7 +2,6 @@
 id: 90atra36
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

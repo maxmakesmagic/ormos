@@ -2,7 +2,6 @@
 id: 6ck4wn5h
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-09-16'
 column_slug: null

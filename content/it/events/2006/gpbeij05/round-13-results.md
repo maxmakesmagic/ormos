@@ -2,7 +2,6 @@
 id: fn4ws5ph
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

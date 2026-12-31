@@ -2,7 +2,6 @@
 id: v9xhyh6n
 kind: event
 lang: cat
-path: /cat/events/2017/competitive-legacy-constructed-league-2016-11-06/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-11-06'
 column_slug: null

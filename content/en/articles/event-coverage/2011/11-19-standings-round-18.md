@@ -2,7 +2,6 @@
 id: 9kjg4t30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-standings-round-18
 title: Standings Round 18
 published: '2011-11-19'
 column_slug: event-coverage

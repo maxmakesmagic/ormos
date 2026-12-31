@@ -2,7 +2,6 @@
 id: 4a00w3hw
 kind: event
 lang: en
-path: /en/events/2003/gpams03/finals-rankko-bongo-wheshiwheshi-vs-ace-ten-off-2
 title: 'Finals: Rankko Bongo Wheshiwheshi vs. Ace Ten Off'
 published: null
 column_slug: null

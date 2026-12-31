@@ -2,7 +2,6 @@
 id: e7v9y103
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/08-30-delvers-secrets
 title: Delver's Secrets
 published: '2012-08-30'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: vff72kk1
 kind: event
 lang: en
-path: /en/events/2004/worlds04/2004-world-championships-feature-24
 title: 2004 World Championships Feature
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ss15p1vm
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-12-pairings
 title: Round 12 Pairings
 published: '2009-07-18'
 column_slug: null

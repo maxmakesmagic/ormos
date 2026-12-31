@@ -2,7 +2,6 @@
 id: nekrqknk
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-19-the-pro-club-transforms-after-201718
 title: The Pro Club Transforms after 2017–18
 published: '2017-07-19'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 0tnvreg2
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-13-owen-turtenwald-vs-tom-martell
 title: 'ROUND 13: OWEN TURTENWALD VS. TOM MARTELL'
 published: '2014-05-17'
 column_slug: feature

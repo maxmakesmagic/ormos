@@ -2,7 +2,6 @@
 id: 29ket8xt
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-13-undefeated-decks-draft-1-at-grand-prix-madrid-2015
 title: Undefeated Decks - Draft 1 at Grand Prix Madrid 2015
 published: '2015-09-13'
 column_slug: uncategorised

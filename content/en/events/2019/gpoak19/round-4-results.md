@@ -2,7 +2,6 @@
 id: d49186xh
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-4-results
 title: Round 4 Results
 published: '2019-01-03'
 column_slug: null

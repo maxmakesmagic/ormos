@@ -2,7 +2,6 @@
 id: k7cdk8zv
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-03-11'
 column_slug: null

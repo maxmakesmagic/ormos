@@ -2,7 +2,6 @@
 id: q6hq038d
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/08-28-rule-1-read-the-card
 title: 'Rule #1: Read the Card'
 published: '2004-08-28'
 column_slug: saturdayschool

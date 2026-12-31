@@ -2,7 +2,6 @@
 id: hae1dabh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2013-players-committee
 title: PRO TOUR HALL OF FAME 2013 PLAYERS COMMITTEE
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q2ncnehf
 kind: article
 lang: fr
-path: /fr/articles/feature/2003/01-20-lets-talk-about-stops-pt-ii
 title: Let's Talk About Stops, Pt. II
 published: '2003-01-20'
 column_slug: feature

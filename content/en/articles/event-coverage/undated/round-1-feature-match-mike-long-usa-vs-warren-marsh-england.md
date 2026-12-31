@@ -2,7 +2,6 @@
 id: 0fnpkn3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-mike-long-usa-vs-warren-marsh-england
 title: 'Round 1 Feature Match: Mike Long (USA)vs. Warren Marsh (England)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xx7bz28s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-tech-blue-white-aggro-with-jon-finkel-and-brian-kibler
 title: 'Video Deck Tech: Blue-White Aggro with Jon Finkel and Brian Kibler'
 published: '2012-08-29'
 column_slug: event-coverage

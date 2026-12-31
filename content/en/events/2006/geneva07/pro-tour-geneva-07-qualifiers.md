@@ -2,7 +2,6 @@
 id: vvtgd6wa
 kind: event
 lang: en
-path: /en/events/2006/geneva07/pro-tour-geneva-07-qualifiers
 title: Pro Tour Geneva '07 - Qualifiers
 published: null
 column_slug: null

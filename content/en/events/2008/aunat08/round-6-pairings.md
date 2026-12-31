@@ -2,7 +2,6 @@
 id: 8c515jft
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

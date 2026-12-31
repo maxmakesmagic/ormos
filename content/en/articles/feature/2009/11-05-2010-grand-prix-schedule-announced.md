@@ -2,7 +2,6 @@
 id: e7fpdxhj
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-05-2010-grand-prix-schedule-announced
 title: 2010 Grand Prix Schedule Announced
 published: '2009-11-05'
 column_slug: feature

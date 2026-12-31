@@ -2,7 +2,6 @@
 id: hznv77gk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-25-day-1-coverage-of-grand-prix-vancouver-2014
 title: Day 1 Coverage of Grand Prix Vancouver 2014
 published: '2014-01-25'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: wadtr774
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/05-24-latest-developments-new-necro-still-potent
 title: 'Latest Developments: New Necro, Still Potent'
 published: '2024-05-24'
 column_slug: card-preview

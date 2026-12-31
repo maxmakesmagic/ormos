@@ -2,7 +2,6 @@
 id: 7c3yayt4
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-09-04'
 column_slug: null

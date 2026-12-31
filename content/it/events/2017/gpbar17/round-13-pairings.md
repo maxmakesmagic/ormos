@@ -2,7 +2,6 @@
 id: gr26k2ye
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-03-12'
 column_slug: null

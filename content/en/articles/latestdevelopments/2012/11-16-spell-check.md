@@ -2,7 +2,6 @@
 id: 98d0rvew
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/11-16-spell-check
 title: Spell Check
 published: '2012-11-16'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: b2stk6g7
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-final-standings
 title: Grand Prix New Jersey Final Standings
 published: null
 column_slug: null

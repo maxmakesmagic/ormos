@@ -2,7 +2,6 @@
 id: qq6jvysg
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/grand-prix-columbus-day-1-coverage
 title: Grand Prix Columbus Day 1 Coverage
 published: '2012-07-21'
 column_slug: null

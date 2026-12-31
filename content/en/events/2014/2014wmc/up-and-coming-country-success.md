@@ -2,7 +2,6 @@
 id: kmk88jr3
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/up-and-coming-country-success
 title: UP AND COMING COUNTRY SUCCESS
 published: '2014-12-06'
 column_slug: null

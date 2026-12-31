@@ -2,7 +2,6 @@
 id: nmpbnndb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/09-30-keeping-busy
 title: Keeping Busy
 published: '2008-09-30'
 column_slug: seriousfun

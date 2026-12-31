@@ -2,7 +2,6 @@
 id: k7n0gv5m
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-08-05/legacy-challenge
 title: Legacy Challenge
 published: '2019-08-05'
 column_slug: null

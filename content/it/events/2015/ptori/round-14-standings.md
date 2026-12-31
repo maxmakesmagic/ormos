@@ -2,7 +2,6 @@
 id: fgjf1dzw
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-08-01'
 column_slug: null

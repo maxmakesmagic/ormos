@@ -2,7 +2,6 @@
 id: 1rs2hkth
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-sussex
 title: '2004 Champs: Sussex'
 published: null
 column_slug: null

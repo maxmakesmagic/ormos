@@ -2,7 +2,6 @@
 id: 7c69r5bb
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-12-results
 title: 'Grand Prix–Houston: Round 12 Results'
 published: '2010-04-03'
 column_slug: null

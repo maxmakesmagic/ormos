@@ -2,7 +2,6 @@
 id: qwmrvrxd
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpnii09/grand-prix-niigata-2009-round-7-pairings
 title: 'Grand Prix Niigata 2009: Round 7 Pairings'
 published: '2009-05-23'
 column_slug: null

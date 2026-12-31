@@ -2,7 +2,6 @@
 id: fsnhns4c
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/2010-japan-national-championship-round-2-results
 title: 2010 Japan National Championship Round 2 Results
 published: '2010-07-02'
 column_slug: null

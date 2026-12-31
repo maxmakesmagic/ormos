@@ -2,7 +2,6 @@
 id: jqew4c25
 kind: event
 lang: it
-path: /it/events/2017/gpsao17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-08-12'
 column_slug: null

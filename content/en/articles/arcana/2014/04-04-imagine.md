@@ -2,7 +2,6 @@
 id: htr964xv
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-04-imagine
 title: Imagine
 published: '2014-04-04'
 column_slug: arcana

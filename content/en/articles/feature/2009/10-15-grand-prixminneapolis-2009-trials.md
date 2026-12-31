@@ -2,7 +2,6 @@
 id: rm6t0jzb
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-15-grand-prixminneapolis-2009-trials
 title: Grand Prix–Minneapolis 2009 Trials
 published: '2009-10-15'
 column_slug: feature

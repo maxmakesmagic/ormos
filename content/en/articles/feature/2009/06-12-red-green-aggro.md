@@ -2,7 +2,6 @@
 id: 66gg65pd
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-12-red-green-aggro
 title: Red-Green Aggro
 published: '2009-06-12'
 column_slug: feature

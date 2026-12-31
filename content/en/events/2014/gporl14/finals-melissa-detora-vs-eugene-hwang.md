@@ -2,7 +2,6 @@
 id: vtm8hfdn
 kind: event
 lang: en
-path: /en/events/2014/gporl14/finals-melissa-detora-vs-eugene-hwang
 title: 'FINALS: MELISSA DETORA VS. EUGENE HWANG'
 published: '2014-10-06'
 column_slug: null

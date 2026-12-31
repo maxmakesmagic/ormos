@@ -2,7 +2,6 @@
 id: 6xby6drw
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-01-16/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-01-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qht029y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-1999-magic-the-gathering-world-championshipsdraft-1-pictures
 title: '1999 Magic: The Gathering World ChampionshipsDraft 1 Pictures'
 published: '2000-01-01'
 column_slug: event-coverage

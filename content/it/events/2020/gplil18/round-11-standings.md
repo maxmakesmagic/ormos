@@ -2,7 +2,6 @@
 id: chr1tf28
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-11-standings
 title: Round 11 Standings
 published: '2018-10-25'
 column_slug: null

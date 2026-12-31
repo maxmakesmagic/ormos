@@ -2,7 +2,6 @@
 id: 0mjrv76j
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/06-27-putting-on-a-core-set
 title: Putting On a Core Set
 published: '2011-06-27'
 column_slug: makingmagic

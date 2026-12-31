@@ -2,7 +2,6 @@
 id: 9dx74kc3
 kind: event
 lang: en
-path: /en/events/2003/ehi03/4-way-solomon-draft-rules
 title: 4-way Solomon Draft Rules
 published: null
 column_slug: null

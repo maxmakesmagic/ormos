@@ -2,7 +2,6 @@
 id: 5z1y8y0s
 kind: event
 lang: nob
-path: /nob/events/2018/gpdc18/round-2-results
 title: Round 2 Results
 published: '2018-05-24'
 column_slug: null

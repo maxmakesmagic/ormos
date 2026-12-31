@@ -2,7 +2,6 @@
 id: g7adqzcy
 kind: article
 lang: en
-path: /en/articles/feature/2020/10-01-jumpstart-tabletop-release-eu
 title: Jumpstart Tabletop Release (EU)
 published: '2020-10-01'
 column_slug: feature

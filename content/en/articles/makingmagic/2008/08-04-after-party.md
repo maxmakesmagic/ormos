@@ -2,7 +2,6 @@
 id: nrzzkvmn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/08-04-after-party
 title: After Party
 published: '2008-08-04'
 column_slug: makingmagic

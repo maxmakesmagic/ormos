@@ -2,7 +2,6 @@
 id: mmr9vbxa
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-2-standings-blue
 title: Grand Prix Lisbon 05 - Round 2 Standings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6g590ypn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-14-results
 title: Round 14 Results
 published: '2003-08-08'
 column_slug: event-coverage

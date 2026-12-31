@@ -2,7 +2,6 @@
 id: 3xwyvmf2
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-04-10'
 column_slug: null

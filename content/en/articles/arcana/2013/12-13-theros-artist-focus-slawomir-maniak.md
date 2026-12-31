@@ -2,7 +2,6 @@
 id: 76crcpwa
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-13-theros-artist-focus-slawomir-maniak
 title: 'Theros Artist Focus: Slawomir Maniak'
 published: '2013-12-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8q6vv1y8
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/09-10-two-weeks-until-ravnica
 title: Two Weeks Until Ravnica
 published: '2005-09-10'
 column_slug: saturdayschool

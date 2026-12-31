@@ -2,7 +2,6 @@
 id: hksw2ytr
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-9-where-nomad-has-gone-before
 title: 'Round 9: Where Nomad Has Gone Before'
 published: '2010-05-29'
 column_slug: null

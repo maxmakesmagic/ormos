@@ -2,7 +2,6 @@
 id: 8cbpdvr7
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-13-hiroki-hayashi-vs-kiyotomo-kageyama
 title: 'Round 13: Hiroki Hayashi vs. Kiyotomo Kageyama'
 published: null
 column_slug: null

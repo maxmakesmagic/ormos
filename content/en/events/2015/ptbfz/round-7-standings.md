@@ -2,7 +2,6 @@
 id: zhhjh3sf
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-10-16'
 column_slug: null

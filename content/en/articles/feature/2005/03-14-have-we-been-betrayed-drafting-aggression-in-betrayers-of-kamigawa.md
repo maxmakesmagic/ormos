@@ -2,7 +2,6 @@
 id: 09yd8rrg
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-14-have-we-been-betrayed-drafting-aggression-in-betrayers-of-kamigawa
 title: Have We Been Betrayed? Drafting Aggression in Betrayers of Kamigawa
 published: '2005-03-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q9vxdqmm
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/09-19-polishing-up-for-the-prerelease-theros
 title: Polishing Up For The Prerelease (Theros)
 published: '2013-09-19'
 column_slug: perilous-research

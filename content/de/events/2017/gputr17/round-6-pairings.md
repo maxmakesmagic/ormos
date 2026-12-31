@@ -2,7 +2,6 @@
 id: www6jw1f
 kind: event
 lang: de
-path: /de/events/2017/gputr17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8ansy4y7
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

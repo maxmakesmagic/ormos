@@ -2,7 +2,6 @@
 id: e1mpepa2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-23-child-of-alara-commander
 title: Child of Alara Commander
 published: '2012-02-23'
 column_slug: daily-deck

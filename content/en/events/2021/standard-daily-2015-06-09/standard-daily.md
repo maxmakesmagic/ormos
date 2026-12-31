@@ -2,7 +2,6 @@
 id: fm8902mm
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-06-09/standard-daily
 title: Standard Daily
 published: '2015-06-09'
 column_slug: null

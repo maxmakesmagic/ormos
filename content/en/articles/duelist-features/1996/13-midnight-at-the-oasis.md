@@ -2,7 +2,6 @@
 id: dd53fff8
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/13-midnight-at-the-oasis
 title: 'Midnight at the Oasis: A Playtester''s-Eye View of Mirage'
 published: '1996'
 column_slug: duelist-features

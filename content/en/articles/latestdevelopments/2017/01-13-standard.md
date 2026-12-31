@@ -2,7 +2,6 @@
 id: ybjmpj5t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/01-13-standard
 title: Standard
 published: '2017-01-13'
 column_slug: latestdevelopments

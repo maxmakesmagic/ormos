@@ -2,7 +2,6 @@
 id: kpqw480t
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-17-zoomed-guildgates
 title: Zoomed Guildgates
 published: '2013-04-17'
 column_slug: arcana

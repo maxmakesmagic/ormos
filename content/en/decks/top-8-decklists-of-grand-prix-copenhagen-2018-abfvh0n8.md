@@ -2,7 +2,6 @@
 id: abfvh0n8
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-copenhagen-2018-abfvh0n8
 title: Top 8 Decklists of Grand Prix Copenhagen 2018
 published: 2018-06-10
 event_code: null

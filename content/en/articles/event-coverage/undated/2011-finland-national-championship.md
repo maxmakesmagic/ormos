@@ -2,7 +2,6 @@
 id: g7k186pn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-finland-national-championship
 title: 2011 Finland National Championship
 published: null
 column_slug: event-coverage

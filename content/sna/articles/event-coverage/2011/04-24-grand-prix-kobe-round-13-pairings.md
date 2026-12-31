@@ -2,7 +2,6 @@
 id: gss6tmr7
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-24-grand-prix-kobe-round-13-pairings
 title: Grand Prix Kobe Round 13 Pairings
 published: '2011-04-24'
 column_slug: event-coverage

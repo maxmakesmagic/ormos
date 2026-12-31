@@ -2,7 +2,6 @@
 id: rvra919e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-11-magic-the-gathering-2
 title: '| MAGIC: THE GATHERING'
 published: '2012-10-11'
 column_slug: event-coverage

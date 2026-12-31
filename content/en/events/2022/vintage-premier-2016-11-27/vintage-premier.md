@@ -2,7 +2,6 @@
 id: qwvmazk5
 kind: event
 lang: en
-path: /en/events/2022/vintage-premier-2016-11-27/vintage-premier
 title: Vintage Premier
 published: '2016-11-27'
 column_slug: null

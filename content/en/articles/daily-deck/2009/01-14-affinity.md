@@ -2,7 +2,6 @@
 id: 3g8zxjvm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-14-affinity
 title: Affinity
 published: '2009-01-14'
 column_slug: daily-deck

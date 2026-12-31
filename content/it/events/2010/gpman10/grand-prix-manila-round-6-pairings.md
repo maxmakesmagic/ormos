@@ -2,7 +2,6 @@
 id: 4k4hx30p
 kind: event
 lang: it
-path: /it/events/2010/gpman10/grand-prix-manila-round-6-pairings
 title: Grand Prix-Manila Round 6 Pairings
 published: '2010-06-12'
 column_slug: null

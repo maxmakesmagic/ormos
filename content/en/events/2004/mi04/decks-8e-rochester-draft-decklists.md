@@ -2,7 +2,6 @@
 id: kn7jtdst
 kind: event
 lang: en
-path: /en/events/2004/mi04/decks-8e-rochester-draft-decklists
 title: 'Decks: 8E Rochester Draft Decklists'
 published: null
 column_slug: null

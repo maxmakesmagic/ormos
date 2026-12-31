@@ -2,7 +2,6 @@
 id: tmd8zkp3
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-six-feature-match
 title: 'Round Six Feature Match:'
 published: null
 column_slug: null

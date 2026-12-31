@@ -2,7 +2,6 @@
 id: 6qhpaa6b
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-11-05'
 column_slug: null

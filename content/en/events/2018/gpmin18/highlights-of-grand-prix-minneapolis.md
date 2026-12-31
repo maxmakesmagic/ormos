@@ -2,7 +2,6 @@
 id: 3nda9v7k
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/highlights-of-grand-prix-minneapolis
 title: Highlights of Grand Prix Minneapolis
 published: '2018-07-30'
 column_slug: null

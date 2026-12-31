@@ -2,7 +2,6 @@
 id: x1z6e5v5
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-10-standings
 title: Round 10 Standings
 published: '2019-02-19'
 column_slug: null

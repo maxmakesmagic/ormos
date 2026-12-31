@@ -2,7 +2,6 @@
 id: 0431b4hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-finals-a-champion-crowned
 title: 'Finals: A Champion Crowned'
 published: '2006-07-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qrw8hd7f
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-03-07'
 column_slug: null

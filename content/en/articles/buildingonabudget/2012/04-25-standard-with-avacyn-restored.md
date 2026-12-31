@@ -2,7 +2,6 @@
 id: 7kcf3728
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/04-25-standard-with-avacyn-restored
 title: Standard With Avacyn Restored
 published: '2012-04-25'
 column_slug: buildingonabudget

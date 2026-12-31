@@ -2,7 +2,6 @@
 id: tefv2c98
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-13-standings
 title: 'Grand-Prix Bochum: Round 13 Standings'
 published: '2010-10-31'
 column_slug: null

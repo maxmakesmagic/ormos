@@ -2,7 +2,6 @@
 id: rgyse8mg
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-3-vs-2
 title: 'Feature Match Round 3: 石川和人 vs. 東野将幸'
 published: null
 column_slug: null

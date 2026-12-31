@@ -2,7 +2,6 @@
 id: w3r2m4n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/selcommittee-magic-pro-tour-hall-of-fame
 title: 'Selcommittee : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

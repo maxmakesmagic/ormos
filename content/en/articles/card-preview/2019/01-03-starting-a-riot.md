@@ -2,7 +2,6 @@
 id: 6eamb9jn
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/01-03-starting-a-riot
 title: Starting a Riot
 published: '2019-01-03'
 column_slug: card-preview

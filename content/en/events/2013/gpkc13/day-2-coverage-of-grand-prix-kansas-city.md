@@ -2,7 +2,6 @@
 id: 9np2g0wx
 kind: event
 lang: en
-path: /en/events/2013/gpkc13/day-2-coverage-of-grand-prix-kansas-city
 title: Day 2 Coverage of Grand Prix Kansas City
 published: '2013-07-07'
 column_slug: null

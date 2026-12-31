@@ -2,7 +2,6 @@
 id: wfphbafp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-three-bye-players
 title: The Three-Bye Players
 published: '2000-01-01'
 column_slug: feature

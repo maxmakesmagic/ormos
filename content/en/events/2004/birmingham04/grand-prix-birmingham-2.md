@@ -2,7 +2,6 @@
 id: yb5z9tx7
 kind: event
 lang: en
-path: /en/events/2004/birmingham04/grand-prix-birmingham-2
 title: Grand Prix - Birmingham
 published: null
 column_slug: null

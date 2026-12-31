@@ -2,7 +2,6 @@
 id: 3xeek0xe
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/03-27-slivers-on-a-budget
 title: Slivers on a Budget
 published: '2003-03-27'
 column_slug: houseofcards

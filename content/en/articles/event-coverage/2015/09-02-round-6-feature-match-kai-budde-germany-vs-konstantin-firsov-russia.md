@@ -2,7 +2,6 @@
 id: cgmbpm59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-feature-match-kai-budde-germany-vs-konstantin-firsov-russia
 title: 'Round 6 Feature Match: Kai Budde (Germany) vs. Konstantin Firsov (Russia)'
 published: '2015-09-02'
 column_slug: event-coverage

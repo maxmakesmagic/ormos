@@ -2,7 +2,6 @@
 id: jpk9rfgb
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-28-magic-dossier-joe-hauck
 title: 'Magic Dossier: Joe Hauck'
 published: '2003-08-28'
 column_slug: arcana

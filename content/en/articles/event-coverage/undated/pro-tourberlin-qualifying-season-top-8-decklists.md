@@ -2,7 +2,6 @@
 id: w7sfxmc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-qualifying-season-top-8-decklists
 title: 'Pro Tour–Berlin Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: event-coverage

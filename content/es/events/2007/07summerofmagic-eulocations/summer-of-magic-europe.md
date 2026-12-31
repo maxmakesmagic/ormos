@@ -2,7 +2,6 @@
 id: 6q2zq5pr
 kind: event
 lang: es
-path: /es/events/2007/07summerofmagic-eulocations/summer-of-magic-europe
 title: 'Summer of Magic: Europe'
 published: null
 column_slug: null

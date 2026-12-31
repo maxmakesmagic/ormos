@@ -2,7 +2,6 @@
 id: jjcaqg3m
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-03-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h61js0z5
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/a-quick-look-at-the-fate-reforged-standard-metagame
 title: A Quick Look at the Fate Reforged Standard Metagame
 published: '2015-02-21'
 column_slug: null

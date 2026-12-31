@@ -2,7 +2,6 @@
 id: 576h4gw1
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-28-eldritch-moon-update-bulletincomprehensive-rules-changes
 title: Eldritch Moon Update Bulletin—Comprehensive Rules Changes
 published: '2016-07-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: jqcw04nc
 kind: event
 lang: it
-path: /it/events/2006/gpbeij05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

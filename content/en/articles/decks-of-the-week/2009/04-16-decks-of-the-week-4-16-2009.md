@@ -2,7 +2,6 @@
 id: 65r9pesq
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/04-16-decks-of-the-week-4-16-2009
 title: 'Decks of the Week: 4/16/2009'
 published: '2009-04-16'
 column_slug: decks-of-the-week

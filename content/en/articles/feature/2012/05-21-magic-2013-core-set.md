@@ -2,7 +2,6 @@
 id: 5jpqpfq2
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-21-magic-2013-core-set
 title: Magic 2013 Core Set
 published: '2012-05-21'
 column_slug: feature

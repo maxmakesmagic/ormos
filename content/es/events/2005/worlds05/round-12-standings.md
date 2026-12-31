@@ -2,7 +2,6 @@
 id: 9nhh0pdz
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

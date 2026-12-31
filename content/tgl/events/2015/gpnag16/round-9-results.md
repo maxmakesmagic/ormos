@@ -2,7 +2,6 @@
 id: ynf78fcn
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-01-30'
 column_slug: null

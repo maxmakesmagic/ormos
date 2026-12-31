@@ -2,7 +2,6 @@
 id: bgjypvw6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/10-03-colorflux
 title: Colorflux
 published: '2012-10-03'
 column_slug: limitedinformation

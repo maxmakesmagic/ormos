@@ -2,7 +2,6 @@
 id: 9cbrnf29
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/10-17-bear-with-me
 title: Bear With Me
 published: '2008-10-17'
 column_slug: latestdevelopments

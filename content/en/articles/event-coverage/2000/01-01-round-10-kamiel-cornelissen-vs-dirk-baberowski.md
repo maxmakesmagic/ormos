@@ -2,7 +2,6 @@
 id: xa78fn6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-kamiel-cornelissen-vs-dirk-baberowski
 title: 'Round 10: Kamiel Cornelissen vs. Dirk Baberowski'
 published: '2000-01-01'
 column_slug: event-coverage

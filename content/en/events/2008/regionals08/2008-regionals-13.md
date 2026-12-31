@@ -2,7 +2,6 @@
 id: 5we22wsp
 kind: event
 lang: en
-path: /en/events/2008/regionals08/2008-regionals-13
 title: 2008 Regionals
 published: null
 column_slug: null

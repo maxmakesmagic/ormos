@@ -2,7 +2,6 @@
 id: 4rqtfgn5
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/5-vs-albertus-law
 title: 'ラウンド 5: 森勝洋 vs. Albertus Law'
 published: null
 column_slug: null

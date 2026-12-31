@@ -2,7 +2,6 @@
 id: cf7g2xb2
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-2-standings-by-score
 title: Round 2 Standings (By Score)
 published: '2000-10-29'
 column_slug: event-coverage

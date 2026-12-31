@@ -2,7 +2,6 @@
 id: v4nmnhmc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-world-championships-round-14-results
 title: World Championships Round 14 Results
 published: '2011-11-19'
 column_slug: event-coverage

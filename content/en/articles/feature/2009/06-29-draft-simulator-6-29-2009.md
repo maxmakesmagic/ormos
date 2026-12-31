@@ -2,7 +2,6 @@
 id: f55papv6
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-29-draft-simulator-6-29-2009
 title: 'Draft Simulator: 6/29/2009'
 published: '2009-06-29'
 column_slug: feature

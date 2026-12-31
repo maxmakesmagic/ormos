@@ -2,7 +2,6 @@
 id: r4z8bysm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-18-mark-ziegner-vs-dave-humpherys
 title: '準決勝: Mark Ziegner vs. Dave Humpherys'
 published: '2002-08-18'
 column_slug: event-coverage

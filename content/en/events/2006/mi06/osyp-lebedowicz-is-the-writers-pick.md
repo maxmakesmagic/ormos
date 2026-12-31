@@ -2,7 +2,6 @@
 id: 1nmjjbke
 kind: event
 lang: en
-path: /en/events/2006/mi06/osyp-lebedowicz-is-the-writers-pick
 title: Osyp Lebedowicz is the Writers' Pick!
 published: '2006-03-10'
 column_slug: null

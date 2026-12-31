@@ -2,7 +2,6 @@
 id: p4y9feqq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/06-20-commitment-issues-part-1
 title: Commitment Issues, Part 1
 published: '2006-06-20'
 column_slug: limitedinformation

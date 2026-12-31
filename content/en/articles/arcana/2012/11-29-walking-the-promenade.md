@@ -2,7 +2,6 @@
 id: t4kj5b6r
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-29-walking-the-promenade
 title: Walking the Promenade
 published: '2012-11-29'
 column_slug: arcana

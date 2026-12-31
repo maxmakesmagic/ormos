@@ -2,7 +2,6 @@
 id: jwn3exdp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-16-round-11-feature-match-paulo-vitor-damo-da-rosa-vs-maxime-gilles
 title: Round 11 Feature Match – Paulo Vitor Damo da Rosa vs. Maxime Gilles
 published: '2014-02-16'
 column_slug: event-coverage

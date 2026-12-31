@@ -2,7 +2,6 @@
 id: 2d2ttmdt
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-1-results
 title: Round 1 Results
 published: '2018-04-24'
 column_slug: null

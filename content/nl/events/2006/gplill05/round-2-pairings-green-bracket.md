@@ -2,7 +2,6 @@
 id: dwe2brdn
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-2-pairings-green-bracket
 title: Round 2 Pairings (Green Bracket)
 published: null
 column_slug: null

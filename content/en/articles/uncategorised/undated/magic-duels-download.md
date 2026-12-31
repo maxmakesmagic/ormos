@@ -2,7 +2,6 @@
 id: ek96shs0
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-duels-download
 title: Magic Duels Download
 published: null
 column_slug: uncategorised

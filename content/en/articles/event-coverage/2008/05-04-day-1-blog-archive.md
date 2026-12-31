@@ -2,7 +2,6 @@
 id: vcq5qzpn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-04-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-05-04'
 column_slug: event-coverage

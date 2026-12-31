@@ -2,7 +2,6 @@
 id: 8a4h48mr
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-2-blue-pairings
 title: Grand Prix-Florence Round 2 Blue Pairings
 published: '2010-11-27'
 column_slug: null

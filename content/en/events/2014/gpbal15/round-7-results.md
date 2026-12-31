@@ -2,7 +2,6 @@
 id: s6twb02w
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 57e1rzgg
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/9-eric-froehlich-vs-olivieri-ruel
 title: 'ラウンド 9: Eric Froehlich vs. Olivieri Ruel'
 published: null
 column_slug: null

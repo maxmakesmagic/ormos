@@ -2,7 +2,6 @@
 id: 41ejpmk8
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-08-09'
 column_slug: null

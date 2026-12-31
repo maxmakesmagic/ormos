@@ -2,7 +2,6 @@
 id: er046kb2
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-3-hisaya-tanaka-vs-kiyoshi-sasanuma
 title: 'Round 3: Hisaya Tanaka vs. Kiyoshi Sasanuma'
 published: null
 column_slug: null

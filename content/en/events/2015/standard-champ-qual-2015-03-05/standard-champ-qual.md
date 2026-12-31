@@ -2,7 +2,6 @@
 id: psk47s19
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-03-05/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-03-05'
 column_slug: null

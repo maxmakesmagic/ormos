@@ -2,7 +2,6 @@
 id: 7hk9w1mv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-17-sneaky-steel
 title: Sneaky Steel
 published: '2012-08-17'
 column_slug: daily-deck

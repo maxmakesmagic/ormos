@@ -2,7 +2,6 @@
 id: 1qfrwktp
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-2-brian-davis-vs-bob-maher
 title: 'Round 2: Brian Davis vs. Bob Maher'
 published: null
 column_slug: null

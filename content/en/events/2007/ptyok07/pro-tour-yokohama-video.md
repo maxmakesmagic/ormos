@@ -2,7 +2,6 @@
 id: t2pm4j53
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/pro-tour-yokohama-video
 title: Pro Tour Yokohama Video
 published: '2007-04-19'
 column_slug: null

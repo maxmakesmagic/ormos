@@ -2,7 +2,6 @@
 id: j45xz4ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-20-finals-decklists
 title: Finals Decklists
 published: '2005-05-20'
 column_slug: event-coverage

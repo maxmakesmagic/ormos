@@ -2,7 +2,6 @@
 id: gpaha92z
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-magic-world-championships-tournament-format
 title: 2009 Magic World Championships Tournament Format
 published: null
 column_slug: event-coverage

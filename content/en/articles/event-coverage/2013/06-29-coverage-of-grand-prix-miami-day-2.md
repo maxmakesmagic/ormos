@@ -2,7 +2,6 @@
 id: 7z06azm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-coverage-of-grand-prix-miami-day-2
 title: Coverage of Grand Prix Miami Day 2
 published: '2013-06-29'
 column_slug: event-coverage

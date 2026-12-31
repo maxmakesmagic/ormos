@@ -2,7 +2,6 @@
 id: e39zpr98
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-deck-tech-midnight-special-with-conley-woods
 title: 'Video Deck Tech: Midnight Special with Conley Woods'
 published: '2010-09-03'
 column_slug: null

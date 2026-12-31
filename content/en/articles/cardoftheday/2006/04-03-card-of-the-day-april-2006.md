@@ -2,7 +2,6 @@
 id: 6c4cvf4d
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/04-03-card-of-the-day-april-2006
 title: Card of the Day - April, 2006
 published: '2006-04-03'
 column_slug: cardoftheday

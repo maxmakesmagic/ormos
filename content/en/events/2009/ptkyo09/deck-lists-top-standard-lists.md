@@ -2,7 +2,6 @@
 id: y882ej9r
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: '2009-03-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ts2f8j28
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-19-white-black-dead-guy-ale
 title: White-Black Dead Guy Ale
 published: '2011-01-19'
 column_slug: feature

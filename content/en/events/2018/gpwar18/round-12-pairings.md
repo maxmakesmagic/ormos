@@ -2,7 +2,6 @@
 id: s75y21q7
 kind: event
 lang: en
-path: /en/events/2018/gpwar18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b2ba434n
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-24-otarian-dwarves
 title: Otarian Dwarves
 published: '2005-11-24'
 column_slug: feature

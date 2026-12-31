@@ -2,7 +2,6 @@
 id: zs5pfxpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/wpn-organizer-resource-page
 title: WPN Organizer Resource Page
 published: null
 column_slug: event-coverage

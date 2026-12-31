@@ -2,7 +2,6 @@
 id: ffrsa95d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-8-vs-jon-finkel
 title: 'ラウンド 8: 檜垣貴生 vs. Jon Finkel'
 published: '2000-01-01'
 column_slug: event-coverage

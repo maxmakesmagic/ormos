@@ -2,7 +2,6 @@
 id: 1zqq5qqa
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

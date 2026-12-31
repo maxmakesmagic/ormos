@@ -2,7 +2,6 @@
 id: 7cm572z0
 kind: event
 lang: en
-path: /en/events/2013/wc13/teaming-up-preparing-for-the-best-in-the-world
 title: 'Teaming up: Preparing for the Best in the World'
 published: '2013-07-31'
 column_slug: null

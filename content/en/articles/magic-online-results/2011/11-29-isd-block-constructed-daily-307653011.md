@@ -2,7 +2,6 @@
 id: 5jscz2ys
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-29-isd-block-constructed-daily-307653011
 title: 'ISD Block Constructed Daily #307653011'
 published: '2011-11-29'
 column_slug: magic-online-results

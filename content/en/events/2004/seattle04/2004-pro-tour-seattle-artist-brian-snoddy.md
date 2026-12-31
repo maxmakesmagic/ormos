@@ -2,7 +2,6 @@
 id: kytb5btk
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tour-seattle-artist-brian-snoddy
 title: '2004 Pro Tour Seattle Artist: Brian Snoddy'
 published: null
 column_slug: null

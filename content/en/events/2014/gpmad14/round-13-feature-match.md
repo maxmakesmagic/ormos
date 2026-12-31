@@ -2,7 +2,6 @@
 id: 9zrf0e03
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/round-13-feature-match
 title: ROUND 13 FEATURE MATCH
 published: '2014-11-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b92rnhtn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/steven-omahoney-schwartz-magic-pro-tour-hall-of-fame
 title: 'Steven OMahoney Schwartz : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

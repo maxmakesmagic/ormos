@@ -2,7 +2,6 @@
 id: qjchv7q6
 kind: event
 lang: it
-path: /it/events/2002/euro02/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

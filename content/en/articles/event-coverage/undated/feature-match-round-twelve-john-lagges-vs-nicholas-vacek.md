@@ -2,7 +2,6 @@
 id: 92att621
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-twelve-john-lagges-vs-nicholas-vacek
 title: Feature Match Round Twelve - John Lagges vs Nicholas Vacek
 published: null
 column_slug: event-coverage

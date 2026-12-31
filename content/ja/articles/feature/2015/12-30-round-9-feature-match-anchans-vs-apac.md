@@ -2,7 +2,6 @@
 id: 2q3mpzg7
 kind: article
 lang: ja
-path: /ja/articles/feature/2015/12-30-round-9-feature-match-anchans-vs-apac
 title: 'Round 9 Feature Match: Anchans VS APAC'
 published: '2015-12-30'
 column_slug: feature

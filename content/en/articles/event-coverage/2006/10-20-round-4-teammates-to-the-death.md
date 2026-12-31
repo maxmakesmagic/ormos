@@ -2,7 +2,6 @@
 id: pej6n3s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-round-4-teammates-to-the-death
 title: 'Round 4: Teammates to the Death'
 published: '2006-10-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1crjjkch
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-2003-kentucky-open-photo-coverage
 title: 2003 Kentucky Open Photo Coverage
 published: '2003-08-17'
 column_slug: event-coverage

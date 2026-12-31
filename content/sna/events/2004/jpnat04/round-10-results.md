@@ -2,7 +2,6 @@
 id: 8qefpw8c
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

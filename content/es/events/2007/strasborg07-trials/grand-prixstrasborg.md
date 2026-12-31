@@ -2,7 +2,6 @@
 id: ywtqpe4f
 kind: event
 lang: es
-path: /es/events/2007/strasborg07-trials/grand-prixstrasborg
 title: Grand Prix–Strasborg
 published: null
 column_slug: null

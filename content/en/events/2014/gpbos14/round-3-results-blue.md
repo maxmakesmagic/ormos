@@ -2,7 +2,6 @@
 id: xebrdk8t
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-3-results-blue
 title: ROUND 3 RESULTS - BLUE
 published: '2014-07-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wt58grhg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-grand-prix-montreal-coverage-round-15-results
 title: Grand Prix Montreal Coverage Round 15 Results
 published: '2014-03-16'
 column_slug: daily-deck

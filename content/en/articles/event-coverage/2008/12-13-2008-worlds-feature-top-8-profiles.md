@@ -2,7 +2,6 @@
 id: xe285ejt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-feature-top-8-profiles
 title: '2008 Worlds Feature: Top 8 Profiles'
 published: '2008-12-13'
 column_slug: event-coverage

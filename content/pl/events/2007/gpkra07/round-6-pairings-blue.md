@@ -2,7 +2,6 @@
 id: mm1pgrss
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-6-pairings-blue
 title: Round 6 Pairings (Blue)
 published: null
 column_slug: null

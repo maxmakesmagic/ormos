@@ -2,7 +2,6 @@
 id: 3zhr1eyz
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/09-10-a-mana-for-your-thoughts
 title: A Mana for Your Thoughts
 published: '2003-09-10'
 column_slug: learningcurve

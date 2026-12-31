@@ -2,7 +2,6 @@
 id: nb89sqjj
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-01-the-first-class
 title: The First Class
 published: '2005-08-01'
 column_slug: feature

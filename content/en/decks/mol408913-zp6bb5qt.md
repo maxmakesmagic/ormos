@@ -2,7 +2,6 @@
 id: zp6bb5qt
 kind: deck
 lang: en
-path: /en/decks/mol408913-zp6bb5qt
 title: Magic Online Premier Event Top 8 Decklists (mol408913)
 published: null
 event_code: null

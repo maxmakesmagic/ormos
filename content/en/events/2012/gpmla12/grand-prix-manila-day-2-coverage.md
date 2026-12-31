@@ -2,7 +2,6 @@
 id: nc721ng9
 kind: event
 lang: en
-path: /en/events/2012/gpmla12/grand-prix-manila-day-2-coverage
 title: Grand Prix Manila Day 2 Coverage
 published: '2012-06-17'
 column_slug: null

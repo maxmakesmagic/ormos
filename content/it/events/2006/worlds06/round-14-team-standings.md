@@ -2,7 +2,6 @@
 id: bx2rr4xh
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-14-team-standings
 title: Round 14 Team Standings
 published: null
 column_slug: null

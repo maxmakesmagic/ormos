@@ -2,7 +2,6 @@
 id: xw2ahnvf
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2020-11-16/pauper-challenge
 title: Pauper Challenge
 published: '2020-11-16'
 column_slug: null

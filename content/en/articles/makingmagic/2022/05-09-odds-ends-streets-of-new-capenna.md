@@ -2,7 +2,6 @@
 id: dnf5d52s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/05-09-odds-ends-streets-of-new-capenna
 title: 'Odds & Ends: Streets of New Capenna'
 published: '2022-05-09'
 column_slug: makingmagic

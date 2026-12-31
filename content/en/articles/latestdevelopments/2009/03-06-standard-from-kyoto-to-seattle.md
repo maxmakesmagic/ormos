@@ -2,7 +2,6 @@
 id: 4cdnyk5x
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/03-06-standard-from-kyoto-to-seattle
 title: Standard from Kyoto to Seattle
 published: '2009-03-06'
 column_slug: latestdevelopments

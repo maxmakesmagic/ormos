@@ -2,7 +2,6 @@
 id: bhrcresr
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/09-06-kaladesh-rptq-decklists-quezon-city
 title: Kaladesh RPTQ Decklists - Quezon City
 published: '2016-09-06'
 column_slug: rptq-top-8-decklists

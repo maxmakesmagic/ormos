@@ -2,7 +2,6 @@
 id: 4081t9xv
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-16-april-2015-event-changes
 title: April 2015 Event Changes
 published: '2015-03-16'
 column_slug: magiconline

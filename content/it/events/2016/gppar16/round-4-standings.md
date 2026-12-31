@@ -2,7 +2,6 @@
 id: gf71zycc
 kind: event
 lang: it
-path: /it/events/2016/gppar16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-03-20'
 column_slug: null

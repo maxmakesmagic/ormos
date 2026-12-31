@@ -2,7 +2,6 @@
 id: mdq5jdhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-round-8-feature-match-david-ochoa-vs-matt-mccullough
 title: Round 8 Feature Match – David Ochoa vs Matt McCullough
 published: '2014-05-10'
 column_slug: event-coverage

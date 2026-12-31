@@ -2,7 +2,6 @@
 id: brxqe0hh
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-03-19/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-03-19'
 column_slug: null

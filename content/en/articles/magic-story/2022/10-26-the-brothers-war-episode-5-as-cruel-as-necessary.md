@@ -2,7 +2,6 @@
 id: cs17f83f
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-26-the-brothers-war-episode-5-as-cruel-as-necessary
 title: 'The Brothers'' War | Episode 5: As Cruel, As Necessary'
 published: '2022-10-26'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: pa6rc2n8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-2-results
 title: Round 2 Results
 published: '2005-11-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x79p5hvc
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/angine-ma-tuer
 title: Angine m’a tuer
 published: null
 column_slug: null

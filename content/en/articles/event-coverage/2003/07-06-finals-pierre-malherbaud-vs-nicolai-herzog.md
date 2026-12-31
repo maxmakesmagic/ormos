@@ -2,7 +2,6 @@
 id: 0psyz5vp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-06-finals-pierre-malherbaud-vs-nicolai-herzog
 title: 'Finals: Pierre Malherbaud vs. Nicolai Herzog'
 published: '2003-07-06'
 column_slug: event-coverage

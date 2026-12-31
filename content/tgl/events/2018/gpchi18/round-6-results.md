@@ -2,7 +2,6 @@
 id: bcwm7adc
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-6-results
 title: Round 6 Results
 published: '2018-07-18'
 column_slug: null

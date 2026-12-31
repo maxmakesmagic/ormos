@@ -2,7 +2,6 @@
 id: 7z1fsedw
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-13-2003-grand-prix-bangkok-final-standings
 title: 2003 Grand Prix Bangkok Final Standings
 published: '2003-07-13'
 column_slug: event-coverage

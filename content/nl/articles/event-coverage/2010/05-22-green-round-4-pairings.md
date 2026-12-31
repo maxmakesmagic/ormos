@@ -2,7 +2,6 @@
 id: y1m3p48v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-green-round-4-pairings
 title: Green Round 4 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a86d1nr6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: null
 column_slug: event-coverage

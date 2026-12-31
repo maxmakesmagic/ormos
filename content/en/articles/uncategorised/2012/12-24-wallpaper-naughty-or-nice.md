@@ -2,7 +2,6 @@
 id: ay6r884s
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/12-24-wallpaper-naughty-or-nice
 title: 'Wallpaper: Naughty or Nice'
 published: '2012-12-24'
 column_slug: uncategorised

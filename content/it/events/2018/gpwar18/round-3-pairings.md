@@ -2,7 +2,6 @@
 id: tk5zskcb
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-11-21'
 column_slug: null

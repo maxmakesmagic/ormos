@@ -2,7 +2,6 @@
 id: wz8mbb8z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/07-31-the-m-files-magic-origins-part-2
 title: 'The M Files: Magic Origins, Part 2'
 published: '2015-07-31'
 column_slug: latestdevelopments

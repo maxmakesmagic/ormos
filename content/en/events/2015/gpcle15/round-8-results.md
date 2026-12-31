@@ -2,7 +2,6 @@
 id: sxp128ex
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-03-14'
 column_slug: null

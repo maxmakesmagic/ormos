@@ -2,7 +2,6 @@
 id: 1tyd0had
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-20-grand-prix-sydney-final-standings
 title: Grand Prix Sydney Final Standings
 published: '2013-01-20'
 column_slug: event-coverage

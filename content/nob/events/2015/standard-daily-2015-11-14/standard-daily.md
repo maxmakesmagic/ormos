@@ -2,7 +2,6 @@
 id: 58k7s5c7
 kind: event
 lang: nob
-path: /nob/events/2015/standard-daily-2015-11-14/standard-daily
 title: Standard Daily
 published: '2015-11-14'
 column_slug: null

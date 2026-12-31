@@ -2,7 +2,6 @@
 id: 081p1jme
 kind: deck
 lang: en
-path: /en/decks/day-1s-undefeated-decks-081p1jme
 title: Day 1's Undefeated Decks
 published: 2018-03-11
 event_code: null

@@ -2,7 +2,6 @@
 id: 48j7efde
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-140-character-recap-cube-draft-rounds-10-12
 title: '140 Character Recap: Cube Draft Rounds 10-12'
 published: '2013-08-31'
 column_slug: feature

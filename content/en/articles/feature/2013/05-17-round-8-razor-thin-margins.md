@@ -2,7 +2,6 @@
 id: z26wypng
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-round-8-razor-thin-margins
 title: 'Round 8: Razor-Thin Margins'
 published: '2013-05-17'
 column_slug: feature

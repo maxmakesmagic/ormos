@@ -2,7 +2,6 @@
 id: ct24zx0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-feature-drafting-with-reid-duke
 title: 'Video Feature: Drafting with Reid Duke'
 published: '2012-02-10'
 column_slug: event-coverage

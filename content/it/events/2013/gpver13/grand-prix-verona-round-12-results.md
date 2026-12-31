@@ -2,7 +2,6 @@
 id: wtvr4xed
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-12-results
 title: Grand Prix Verona Round 12 Results
 published: '2013-03-10'
 column_slug: null

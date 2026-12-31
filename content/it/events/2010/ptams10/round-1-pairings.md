@@ -2,7 +2,6 @@
 id: sp7y158s
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-09-03'
 column_slug: null

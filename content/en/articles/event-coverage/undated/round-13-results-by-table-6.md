@@ -2,7 +2,6 @@
 id: ccfwepwq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-table-6
 title: Round 13 Results (by Table)
 published: null
 column_slug: event-coverage

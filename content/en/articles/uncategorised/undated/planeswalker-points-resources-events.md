@@ -2,7 +2,6 @@
 id: ch13tzvs
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/planeswalker-points-resources-events
 title: PLANESWALKER POINTS - RESOURCES - EVENTS
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 1sm51fgx
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-10-the-fastest-players-in-the-room
 title: 'Round 10: The Fastest Players in the Room'
 published: null
 column_slug: null

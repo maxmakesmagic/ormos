@@ -2,7 +2,6 @@
 id: 8anw91k6
 kind: event
 lang: en
-path: /en/events/2012/wmc12/chinese-taipei-claims-first-world-magic-cup
 title: Chinese Taipei Claims First World Magic Cup
 published: '2012-08-19'
 column_slug: null

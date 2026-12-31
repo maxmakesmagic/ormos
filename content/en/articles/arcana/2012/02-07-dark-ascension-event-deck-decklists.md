@@ -2,7 +2,6 @@
 id: 235qx6nf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-07-dark-ascension-event-deck-decklists
 title: Dark Ascension Event Deck Decklists
 published: '2012-02-07'
 column_slug: arcana

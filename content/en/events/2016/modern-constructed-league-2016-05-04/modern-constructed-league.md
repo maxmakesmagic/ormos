@@ -2,7 +2,6 @@
 id: txkyygms
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-05-04/modern-constructed-league
 title: Modern Constructed League
 published: '2016-05-04'
 column_slug: null

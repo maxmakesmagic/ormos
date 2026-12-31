@@ -2,7 +2,6 @@
 id: 3r1b5hv2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-10-vintage-masters-to-retain-original-events-and-product-schedule
 title: Vintage Masters to Retain Original Events and Product Schedule
 published: '2014-07-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: cnraga9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-finals-mihara-rides-storm-to-victory
 title: 'Finals: Mihara Rides Storm to Victory'
 published: '2006-12-03'
 column_slug: event-coverage

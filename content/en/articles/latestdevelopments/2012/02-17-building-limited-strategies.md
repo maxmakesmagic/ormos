@@ -2,7 +2,6 @@
 id: q7fdszrv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/02-17-building-limited-strategies
 title: Building Limited Strategies
 published: '2012-02-17'
 column_slug: latestdevelopments

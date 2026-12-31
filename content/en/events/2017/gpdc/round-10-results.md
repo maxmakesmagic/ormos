@@ -2,7 +2,6 @@
 id: 5bzg8dp4
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-09-03'
 column_slug: null

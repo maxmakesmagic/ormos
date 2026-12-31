@@ -2,7 +2,6 @@
 id: jqj1j27m
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-12-midnight-reaper
 title: Midnight Reaper
 published: '2018-09-12'
 column_slug: card-preview

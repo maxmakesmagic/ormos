@@ -2,7 +2,6 @@
 id: 562fnq4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-5-feature-match-antonino-de-la-rosa-vs-pierre-malherbaud
 title: 'Round 5 Feature Match: Antonino de la Rosa vs. Pierre Malherbaud'
 published: '2004-05-29'
 column_slug: event-coverage

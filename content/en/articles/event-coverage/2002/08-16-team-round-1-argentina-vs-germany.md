@@ -2,7 +2,6 @@
 id: aebydey7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-round-1-argentina-vs-germany
 title: 'Team Round 1: Argentina vs. Germany'
 published: '2002-08-16'
 column_slug: event-coverage

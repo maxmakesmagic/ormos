@@ -2,7 +2,6 @@
 id: t7h4rhkj
 kind: event
 lang: en
-path: /en/events/2009/kyoto09-invitations/pro-tourkyoto-2009
 title: Pro Tour–Kyoto 2009
 published: null
 column_slug: null

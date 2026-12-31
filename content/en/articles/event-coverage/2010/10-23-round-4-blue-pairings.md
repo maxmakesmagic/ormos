@@ -2,7 +2,6 @@
 id: a0abedx5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-4-blue-pairings
 title: Round 4 Blue Pairings
 published: '2010-10-23'
 column_slug: event-coverage

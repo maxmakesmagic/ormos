@@ -2,7 +2,6 @@
 id: 7cd1kn19
 kind: event
 lang: en
-path: /en/events/2003/ptno03/vive-la-france
 title: Vive La France
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mrpgp5bk
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/final-standings
 title: Final Standings
 published: '2015-02-08'
 column_slug: null

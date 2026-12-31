@@ -2,7 +2,6 @@
 id: y2qcw174
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-6-feature-match-david-williams-vs-douglas-maoli
 title: 'Round 6 Feature Match: David Williams vs. Douglas Maoli'
 published: '2015-12-16'
 column_slug: event-coverage

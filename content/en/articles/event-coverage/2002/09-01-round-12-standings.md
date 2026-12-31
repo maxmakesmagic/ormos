@@ -2,7 +2,6 @@
 id: gdz6rvx2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-12-standings
 title: Round 12 Standings
 published: '2002-09-01'
 column_slug: event-coverage

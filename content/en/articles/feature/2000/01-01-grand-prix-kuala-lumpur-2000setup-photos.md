@@ -2,7 +2,6 @@
 id: xrj1rrsk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpur-2000setup-photos
 title: Grand Prix Kuala Lumpur 2000Setup Photos
 published: '2000-01-01'
 column_slug: feature

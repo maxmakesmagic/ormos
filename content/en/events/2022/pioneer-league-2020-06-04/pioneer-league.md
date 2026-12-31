@@ -2,7 +2,6 @@
 id: hm35b4a3
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-06-04/pioneer-league
 title: Pioneer League
 published: '2020-06-04'
 column_slug: null

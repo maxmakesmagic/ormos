@@ -2,7 +2,6 @@
 id: rq6960q1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/06-11-after-the-kami-war-comes-regionals
 title: After the Kami War comes Regionals
 published: '2005-06-11'
 column_slug: saturdayschool

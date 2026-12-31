@@ -2,7 +2,6 @@
 id: szgmwyjy
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-12-outlaws-of-thunder-junction-no-tells
 title: Outlaws of Thunder Junction | No Tells
 published: '2024-03-12'
 column_slug: magic-story

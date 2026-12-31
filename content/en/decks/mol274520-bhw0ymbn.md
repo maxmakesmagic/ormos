@@ -2,7 +2,6 @@
 id: bhw0ymbn
 kind: deck
 lang: en
-path: /en/decks/mol274520-bhw0ymbn
 title: Magic Online Premier Event Top 8 Decklists (mol274520)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: atqw5dvn
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-7-7-paulo-vitor-damo-da-rosa-atarka-red-vs-yuta-takahashi-red-abzan
 title: 'Round 7: (7) Paulo Vitor Damo da Rosa (Atarka Red) vs. Yuta Takahashi (Red
   Abzan)'
 published: '2015-10-16'

@@ -2,7 +2,6 @@
 id: p100tetq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/09-05-pauper-challenge-155495410
 title: 'Pauper Challenge #155495410'
 published: '2010-09-05'
 column_slug: magic-online-results

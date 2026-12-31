@@ -2,7 +2,6 @@
 id: rr3gnw9a
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/11-16-almost-there-golgari-midrange
 title: 'Almost There: Golgari Midrange'
 published: '2018-11-16'
 column_slug: how-to-build

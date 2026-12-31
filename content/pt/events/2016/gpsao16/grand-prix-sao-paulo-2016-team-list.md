@@ -2,7 +2,6 @@
 id: 4zb189hd
 kind: event
 lang: pt
-path: /pt/events/2016/gpsao16/grand-prix-sao-paulo-2016-team-list
 title: Grand Prix São Paulo 2016 Team List
 published: '2016-07-03'
 column_slug: null

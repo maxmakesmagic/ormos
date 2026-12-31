@@ -2,7 +2,6 @@
 id: 6aq2b6m8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/10-13-round-12-pairings
 title: Round 12 Pairings
 published: '2002-10-13'
 column_slug: event-coverage

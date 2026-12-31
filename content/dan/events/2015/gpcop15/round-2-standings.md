@@ -2,7 +2,6 @@
 id: dwr8nagx
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-06-20'
 column_slug: null

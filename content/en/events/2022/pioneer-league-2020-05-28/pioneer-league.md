@@ -2,7 +2,6 @@
 id: 5rdtaj4c
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-05-28/pioneer-league
 title: Pioneer League
 published: '2020-05-28'
 column_slug: null

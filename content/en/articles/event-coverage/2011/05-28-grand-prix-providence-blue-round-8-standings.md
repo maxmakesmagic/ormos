@@ -2,7 +2,6 @@
 id: 1h8we0hc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-8-standings
 title: Grand Prix Providence Blue Round 8 Standings
 published: '2011-05-28'
 column_slug: event-coverage

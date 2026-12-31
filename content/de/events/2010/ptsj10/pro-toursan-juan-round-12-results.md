@@ -2,7 +2,6 @@
 id: g67h5e2x
 kind: event
 lang: de
-path: /de/events/2010/ptsj10/pro-toursan-juan-round-12-results
 title: Pro Tour–San Juan Round 12 Results
 published: '2010-05-28'
 column_slug: null

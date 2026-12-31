@@ -2,7 +2,6 @@
 id: 6mybr7wm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

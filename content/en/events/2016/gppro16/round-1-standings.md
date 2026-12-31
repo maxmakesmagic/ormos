@@ -2,7 +2,6 @@
 id: x570dyj8
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-10-22'
 column_slug: null

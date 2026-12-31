@@ -2,7 +2,6 @@
 id: k6wesgf4
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/finals-gerardo-godinez-vs-matias-gabrenja
 title: 'Finals: Gerardo Godinez vs. Matias Gabrenja'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sdmbwn0v
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2018/11-08-pro-tour-guilds-of-ravnica-faq
 title: Pro Tour Guilds of Ravnica FAQ
 published: '2018-11-08'
 column_slug: competitive-gaming

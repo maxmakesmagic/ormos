@@ -2,7 +2,6 @@
 id: qxa1a52x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-sunday-7-00-p-m-top-4-draft-with-tulio-jaudy
 title: Sunday, 7:00 p.m. – Top 4 Draft with Tulio Jaudy
 published: '2014-06-01'
 column_slug: event-coverage

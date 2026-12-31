@@ -2,7 +2,6 @@
 id: 4drsqs3e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2010-season-gateway-1-winners
 title: The Limits 2010 Season Gateway 1 Winners
 published: null
 column_slug: event-coverage

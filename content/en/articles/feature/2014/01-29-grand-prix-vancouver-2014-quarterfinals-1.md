@@ -2,7 +2,6 @@
 id: c7hqy1xn
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-quarterfinals-1
 title: GRAND PRIX VANCOUVER 2014 - QUARTERFINALS 1
 published: '2014-01-29'
 column_slug: feature

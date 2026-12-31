@@ -2,7 +2,6 @@
 id: aw1rdhy7
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-2-darwin-kastle-vs-alan-comer
 title: 'Round 2: Darwin Kastle (アメリカ) vs. Alan Comer（アメリカ）'
 published: null
 column_slug: null

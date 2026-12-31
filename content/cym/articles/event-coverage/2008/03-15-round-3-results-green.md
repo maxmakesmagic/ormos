@@ -2,7 +2,6 @@
 id: m09zqp3j
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-3-results-green
 title: Round 3 Results (Green)
 published: '2008-03-15'
 column_slug: event-coverage

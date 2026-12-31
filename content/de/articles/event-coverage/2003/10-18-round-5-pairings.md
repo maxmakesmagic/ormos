@@ -2,7 +2,6 @@
 id: cwt8h9h7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/10-18-round-5-pairings
 title: Round 5 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

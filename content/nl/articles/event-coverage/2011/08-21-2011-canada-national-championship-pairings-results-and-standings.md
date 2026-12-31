@@ -2,7 +2,6 @@
 id: 5h4zqb66
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/08-21-2011-canada-national-championship-pairings-results-and-standings
 title: 2011 Canada National Championship - Pairings, Results, and Standings
 published: '2011-08-21'
 column_slug: event-coverage

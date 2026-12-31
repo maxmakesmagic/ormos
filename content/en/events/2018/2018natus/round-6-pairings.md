@@ -2,7 +2,6 @@
 id: 95mmqpyq
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-6-pairings
 title: Round 6 Pairings
 published: '2018-06-29'
 column_slug: null

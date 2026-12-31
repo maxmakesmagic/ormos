@@ -2,7 +2,6 @@
 id: va4mbhn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-8-like-looking-in-a-mirror
 title: 'Round 8: Like Looking in a Mirror'
 published: '2008-02-15'
 column_slug: event-coverage

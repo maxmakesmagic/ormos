@@ -2,7 +2,6 @@
 id: mt29ycm2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/strategy
 title: Strategy
 published: null
 column_slug: uncategorised

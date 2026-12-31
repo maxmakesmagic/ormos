@@ -2,7 +2,6 @@
 id: fgnxzw13
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-14-lost-and-foundry
 title: 'Pro Tour–Honolulu Round 14: Lost and Foundry'
 published: '2009-06-06'
 column_slug: null

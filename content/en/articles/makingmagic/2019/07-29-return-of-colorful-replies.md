@@ -2,7 +2,6 @@
 id: dm3rbxck
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/07-29-return-of-colorful-replies
 title: Return of Colorful Replies
 published: '2019-07-29'
 column_slug: makingmagic

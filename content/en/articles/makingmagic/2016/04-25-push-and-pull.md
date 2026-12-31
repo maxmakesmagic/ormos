@@ -2,7 +2,6 @@
 id: sec2bxnx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/04-25-push-and-pull
 title: Push and Pull
 published: '2016-04-25'
 column_slug: makingmagic

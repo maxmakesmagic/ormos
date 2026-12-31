@@ -2,7 +2,6 @@
 id: fdq6cqx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-12-romuald-balluais-vs-nicolas-labarre
 title: 'Round 12: Romuald Balluais vs. Nicolas Labarre'
 published: '2015-12-18'
 column_slug: event-coverage

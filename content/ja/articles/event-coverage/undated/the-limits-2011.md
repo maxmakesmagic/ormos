@@ -2,7 +2,6 @@
 id: qqyqq7f8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/the-limits-2011
 title: The Limits 2011 チャンピオンシップ開催案内
 published: null
 column_slug: event-coverage

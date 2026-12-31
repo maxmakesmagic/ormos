@@ -2,7 +2,6 @@
 id: ybdkgfmf
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fsr80amw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-top-64-deck-lists
 title: Top 64 Deck Lists
 published: '2002-09-29'
 column_slug: event-coverage

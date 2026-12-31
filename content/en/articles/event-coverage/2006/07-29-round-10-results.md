@@ -2,7 +2,6 @@
 id: 5g21vj58
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-10-results
 title: Round 10 Results
 published: '2006-07-29'
 column_slug: event-coverage

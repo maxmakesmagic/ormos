@@ -2,7 +2,6 @@
 id: rzjete3w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-01-hexproof
 title: Hexproof
 published: '2013-04-01'
 column_slug: daily-deck

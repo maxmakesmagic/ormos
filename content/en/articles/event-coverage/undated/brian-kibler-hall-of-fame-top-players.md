@@ -2,7 +2,6 @@
 id: cpr64b0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/brian-kibler-hall-of-fame-top-players
 title: BRIAN KIBLER - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

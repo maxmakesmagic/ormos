@@ -2,7 +2,6 @@
 id: arbx0mvk
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/01-28-what-to-play-at-your-oath-fnmin-every-format-ever
 title: What to Play at Your Oath FNM—In Every Format Ever
 published: '2016-01-28'
 column_slug: uncategorised

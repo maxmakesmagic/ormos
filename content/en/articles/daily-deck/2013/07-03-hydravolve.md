@@ -2,7 +2,6 @@
 id: 71jts11p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-03-hydravolve
 title: Hydravolve
 published: '2013-07-03'
 column_slug: daily-deck

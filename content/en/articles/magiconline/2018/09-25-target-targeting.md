@@ -2,7 +2,6 @@
 id: 9vp9fyf8
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-25-target-targeting
 title: 'Target: Targeting'
 published: '2018-09-25'
 column_slug: magiconline

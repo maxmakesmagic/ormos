@@ -2,7 +2,6 @@
 id: 7kh7hrae
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-12-team-standings
 title: Round 12 Team Standings
 published: null
 column_slug: null

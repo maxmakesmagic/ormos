@@ -2,7 +2,6 @@
 id: cgmb3x17
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

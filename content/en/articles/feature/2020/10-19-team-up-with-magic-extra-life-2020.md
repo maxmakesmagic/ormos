@@ -2,7 +2,6 @@
 id: bzjeqdst
 kind: article
 lang: en
-path: /en/articles/feature/2020/10-19-team-up-with-magic-extra-life-2020
 title: Team up with Magic Extra Life 2020
 published: '2020-10-19'
 column_slug: feature

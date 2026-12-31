@@ -2,7 +2,6 @@
 id: 6mv39rvs
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/08-13-cloistered
 title: Cloistered
 published: '2012-08-13'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: fma8p88m
 kind: event
 lang: en
-path: /en/events/2022/sealed-dtk-block-champ-qual-2015-06-15-1/sealed-dtk-block-champ-qual
 title: Sealed DTK Block Champ Qual
 published: '2015-06-15'
 column_slug: null

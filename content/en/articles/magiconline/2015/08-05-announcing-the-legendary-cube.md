@@ -2,7 +2,6 @@
 id: h3hdzv2f
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-05-announcing-the-legendary-cube
 title: Announcing the Legendary Cube
 published: '2015-08-05'
 column_slug: magiconline

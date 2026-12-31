@@ -2,7 +2,6 @@
 id: 0wqrep06
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-3-results
 title: Round 3 Results
 published: '2019-02-19'
 column_slug: null

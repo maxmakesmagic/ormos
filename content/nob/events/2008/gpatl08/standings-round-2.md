@@ -2,7 +2,6 @@
 id: chd9pq48
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-2
 title: Standings Round 2
 published: '2008-10-18'
 column_slug: null

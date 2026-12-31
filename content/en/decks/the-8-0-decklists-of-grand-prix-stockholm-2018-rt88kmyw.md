@@ -2,7 +2,6 @@
 id: rt88kmyw
 kind: deck
 lang: en
-path: /en/decks/the-8-0-decklists-of-grand-prix-stockholm-2018-rt88kmyw
 title: The 8-0 Decklists of Grand Prix Stockholm 2018
 published: 2018-09-16
 event_code: null

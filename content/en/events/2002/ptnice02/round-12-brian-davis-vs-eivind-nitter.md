@@ -2,7 +2,6 @@
 id: yjrm33m4
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-12-brian-davis-vs-eivind-nitter
 title: 'Round 12: Brian Davis vs. Eivind Nitter'
 published: null
 column_slug: null

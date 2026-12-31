@@ -2,7 +2,6 @@
 id: d0j2v2bx
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-7-results
 title: Round 7 Results
 published: '2018-03-30'
 column_slug: null

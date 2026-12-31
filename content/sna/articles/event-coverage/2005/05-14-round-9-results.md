@@ -2,7 +2,6 @@
 id: ttf69bd3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-14-round-9-results
 title: Round 9 Results
 published: '2005-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0x5nejts
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-27-wallpaper-of-the-week-moltensteel-dragon
 title: 'Wallpaper of the Week: Moltensteel Dragon'
 published: '2011-05-27'
 column_slug: arcana

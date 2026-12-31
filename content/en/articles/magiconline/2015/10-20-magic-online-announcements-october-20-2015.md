@@ -2,7 +2,6 @@
 id: qw5x61rx
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-20-magic-online-announcements-october-20-2015
 title: Magic Online Announcements October 20, 2015
 published: '2015-10-20'
 column_slug: magiconline

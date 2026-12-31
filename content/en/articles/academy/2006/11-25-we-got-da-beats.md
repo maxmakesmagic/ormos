@@ -2,7 +2,6 @@
 id: d2fd2chz
 kind: article
 lang: en
-path: /en/articles/academy/2006/11-25-we-got-da-beats
 title: We Got Da Beats
 published: '2006-11-25'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: t1a9e6a3
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

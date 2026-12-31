@@ -2,7 +2,6 @@
 id: zxe2dnaz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-type-1-decklists
 title: Type 1 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

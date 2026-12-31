@@ -2,7 +2,6 @@
 id: jbz29p1p
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-10-form-of-the-vanguard
 title: Form of the Vanguard
 published: '2008-11-10'
 column_slug: feature

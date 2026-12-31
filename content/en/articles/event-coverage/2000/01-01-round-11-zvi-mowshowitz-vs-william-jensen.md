@@ -2,7 +2,6 @@
 id: bqv7fz1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-zvi-mowshowitz-vs-william-jensen
 title: 'Round 11: Zvi Mowshowitz vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

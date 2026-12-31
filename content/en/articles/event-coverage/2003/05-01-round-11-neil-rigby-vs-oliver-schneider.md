@@ -2,7 +2,6 @@
 id: rp7exvz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-11-neil-rigby-vs-oliver-schneider
 title: 'Round 11: Neil Rigby vs Oliver Schneider'
 published: '2003-05-01'
 column_slug: event-coverage

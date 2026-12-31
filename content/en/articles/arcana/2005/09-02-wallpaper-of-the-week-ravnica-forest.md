@@ -2,7 +2,6 @@
 id: acyh1sgt
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-02-wallpaper-of-the-week-ravnica-forest
 title: 'Wallpaper of the Week: Ravnica Forest'
 published: '2005-09-02'
 column_slug: arcana

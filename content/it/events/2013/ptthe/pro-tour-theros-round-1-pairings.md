@@ -2,7 +2,6 @@
 id: tbt716h2
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-1-pairings
 title: Pro Tour Theros Round 1 Pairings
 published: '2013-10-11'
 column_slug: null

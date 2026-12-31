@@ -2,7 +2,6 @@
 id: wx7wrc8h
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-02-core-set-2020-prerelease-primer
 title: Core Set 2020 Prerelease Primer
 published: '2019-07-02'
 column_slug: feature

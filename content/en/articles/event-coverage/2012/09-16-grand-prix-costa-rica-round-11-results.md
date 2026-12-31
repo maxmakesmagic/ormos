@@ -2,7 +2,6 @@
 id: epstxx7f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-costa-rica-round-11-results
 title: Grand Prix Costa Rica Round 11 Results
 published: '2012-09-16'
 column_slug: event-coverage

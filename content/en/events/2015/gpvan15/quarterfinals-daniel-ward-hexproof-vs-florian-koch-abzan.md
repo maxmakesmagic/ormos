@@ -2,7 +2,6 @@
 id: n26v2v5t
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/quarterfinals-daniel-ward-hexproof-vs-florian-koch-abzan
 title: Quarterfinals Daniel Ward (Hexproof) vs. Florian Koch (Abzan)
 published: '2015-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jeswjw30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-11-results
 title: Magic World Championship Round 11 Results
 published: '2013-08-01'
 column_slug: event-coverage

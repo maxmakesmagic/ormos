@@ -2,7 +2,6 @@
 id: dcjamh2p
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-03-wallpaper-of-the-week-azumi-the-last-visitor-and-skyfire-kirin
 title: 'Wallpaper of the Week: Azumi, the Last Visitor and Skyfire Kirin'
 published: '2005-06-03'
 column_slug: arcana

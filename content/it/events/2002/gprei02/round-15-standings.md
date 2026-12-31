@@ -2,7 +2,6 @@
 id: j3zzwzca
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

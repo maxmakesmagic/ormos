@@ -2,7 +2,6 @@
 id: 7k3g4sf5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/06-20-what-they-teach-you
 title: What They Teach You
 published: '2006-06-20'
 column_slug: seriousfun

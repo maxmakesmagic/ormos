@@ -2,7 +2,6 @@
 id: t4ac9ztj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-mike-flores-vs-dan-clegg
 title: Round 4 Feature Match - Mike Flores vs. Dan Clegg
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r9abs836
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/a-matter-of-pride
 title: A MATTER OF PRIDE
 published: '2014-12-05'
 column_slug: null

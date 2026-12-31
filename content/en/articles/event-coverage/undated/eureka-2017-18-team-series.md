@@ -2,7 +2,6 @@
 id: 1yn63kcy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/eureka-2017-18-team-series
 title: EUreka | 2017-18 Team Series
 published: null
 column_slug: event-coverage

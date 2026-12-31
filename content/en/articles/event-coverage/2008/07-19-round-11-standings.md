@@ -2,7 +2,6 @@
 id: gsy7yp79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-11-standings
 title: Round 11 Standings
 published: '2008-07-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: spen1hvz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-18-take-the-plunge
 title: Take the Plunge
 published: '2012-04-18'
 column_slug: daily-deck

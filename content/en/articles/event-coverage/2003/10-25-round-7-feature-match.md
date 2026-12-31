@@ -2,7 +2,6 @@
 id: spdfsk8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-25-round-7-feature-match
 title: 'Round 7 Feature Match:'
 published: '2003-10-25'
 column_slug: event-coverage

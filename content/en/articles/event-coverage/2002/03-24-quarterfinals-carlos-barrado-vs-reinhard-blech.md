@@ -2,7 +2,6 @@
 id: 6p5wpmsh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-quarterfinals-carlos-barrado-vs-reinhard-blech
 title: 'Quarterfinals: Carlos Barrado vs. Reinhard Blech'
 published: '2002-03-24'
 column_slug: event-coverage

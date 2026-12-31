@@ -2,7 +2,6 @@
 id: 5w8d14ms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-12-pairings
 title: Grand Prix Taipei Round 12 Pairings
 published: '2012-11-25'
 column_slug: event-coverage

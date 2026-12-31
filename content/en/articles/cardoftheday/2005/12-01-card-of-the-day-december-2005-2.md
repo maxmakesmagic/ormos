@@ -2,7 +2,6 @@
 id: tgvfnevs
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/12-01-card-of-the-day-december-2005-2
 title: Card of the Day - December, 2005
 published: '2005-12-01'
 column_slug: cardoftheday

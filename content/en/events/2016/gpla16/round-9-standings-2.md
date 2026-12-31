@@ -2,7 +2,6 @@
 id: yem3aqt5
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-9-standings-2
 title: ROUND 9 STANDINGS
 published: '2016-05-22'
 column_slug: null

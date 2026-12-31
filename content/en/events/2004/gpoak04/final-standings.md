@@ -2,7 +2,6 @@
 id: m6844q27
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/final-standings
 title: Final Standings
 published: null
 column_slug: null

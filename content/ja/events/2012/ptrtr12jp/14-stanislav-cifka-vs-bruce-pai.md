@@ -2,7 +2,6 @@
 id: 6t316yxf
 kind: event
 lang: ja
-path: /ja/events/2012/ptrtr12jp/14-stanislav-cifka-vs-bruce-pai
 title: 第14回戦：日の出の盛り合わせ Stanislav Cifka(チェコ) vs. Bruce Pai(台湾)
 published: '2012-10-20'
 column_slug: null

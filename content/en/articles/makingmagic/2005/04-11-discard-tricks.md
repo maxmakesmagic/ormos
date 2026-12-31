@@ -2,7 +2,6 @@
 id: m341kz78
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/04-11-discard-tricks
 title: Discard Tricks
 published: '2005-04-11'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 0ft0q21e
 kind: event
 lang: en
-path: /en/events/2012/gpcha12/grand-prix-charleston-round-4-results
 title: Grand Prix Charleston Round 4 Results
 published: '2012-11-17'
 column_slug: null

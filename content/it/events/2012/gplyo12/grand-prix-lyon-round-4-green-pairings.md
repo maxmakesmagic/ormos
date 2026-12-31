@@ -2,7 +2,6 @@
 id: anxnytac
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-4-green-pairings
 title: Grand Prix Lyon Round 4 Green Pairings
 published: '2012-11-03'
 column_slug: null

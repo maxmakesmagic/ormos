@@ -2,7 +2,6 @@
 id: e2d88naq
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

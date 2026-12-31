@@ -2,7 +2,6 @@
 id: 3vk6e1tm
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-06-09-1/modern-premier
 title: Modern Premier
 published: '2014-06-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r441a0rr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-12-anton-jonsson-vs-jelger-wiegersma
 title: 'Round 12: Anton Jonsson vs. Jelger Wiegersma'
 published: '2003-04-13'
 column_slug: event-coverage

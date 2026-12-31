@@ -2,7 +2,6 @@
 id: jf167cqe
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-05-counter-development
 title: Counter Development
 published: '2018-09-05'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: y5jze2yf
 kind: event
 lang: de
-path: /de/events/2013/gpque13/grand-prix-quebec-city-round-15-pairings
 title: Grand Prix Quebec City Round 15 Pairings
 published: '2013-02-24'
 column_slug: null

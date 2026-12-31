@@ -2,7 +2,6 @@
 id: gxv7vjy2
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-08-22'
 column_slug: null

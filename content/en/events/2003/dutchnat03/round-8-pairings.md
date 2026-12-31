@@ -2,7 +2,6 @@
 id: e9e2mb2z
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y58nmmrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-feature-getting-to-know-your-role
 title: 'Feature: Getting to Know Your Role'
 published: '2004-04-17'
 column_slug: event-coverage

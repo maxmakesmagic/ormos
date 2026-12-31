@@ -2,7 +2,6 @@
 id: 8ccwc4wq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-9
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

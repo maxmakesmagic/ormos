@@ -2,7 +2,6 @@
 id: c96r50ty
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/09-09-out-on-the-township
 title: Out on the Township
 published: '2011-09-09'
 column_slug: latestdevelopments

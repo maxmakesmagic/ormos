@@ -2,7 +2,6 @@
 id: 9kefc85w
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-21-tezzerator
 title: Tezzerator
 published: '2009-07-21'
 column_slug: feature

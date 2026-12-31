@@ -2,7 +2,6 @@
 id: 7s9ccezq
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-04-11'
 column_slug: null

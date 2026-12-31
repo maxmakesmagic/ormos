@@ -2,7 +2,6 @@
 id: 1pjb1g6f
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-2-results
 title: Pro Tour Philadelphia Round 2 Results
 published: '2011-09-02'
 column_slug: null

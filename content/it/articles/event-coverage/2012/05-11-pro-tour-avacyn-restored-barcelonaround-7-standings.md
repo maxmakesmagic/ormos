@@ -2,7 +2,6 @@
 id: tfxvphme
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/05-11-pro-tour-avacyn-restored-barcelonaround-7-standings
 title: Pro Tour Avacyn Restored BarcelonaRound 7 Standings
 published: '2012-05-11'
 column_slug: event-coverage

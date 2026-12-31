@@ -2,7 +2,6 @@
 id: txqs1k3z
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-14-its-just-too-good-to-be-true
 title: It's Just Too Good to Be True!
 published: '2017-11-14'
 column_slug: card-preview

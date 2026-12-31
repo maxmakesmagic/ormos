@@ -2,7 +2,6 @@
 id: gz98ck1y
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-3-results
 title: Round 3 Results
 published: '2018-07-26'
 column_slug: null

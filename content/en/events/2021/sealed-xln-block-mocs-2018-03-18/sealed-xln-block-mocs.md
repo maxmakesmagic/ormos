@@ -2,7 +2,6 @@
 id: c7cybaty
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-mocs-2018-03-18/sealed-xln-block-mocs
 title: Sealed XLN Block MOCS
 published: '2018-03-18'
 column_slug: null

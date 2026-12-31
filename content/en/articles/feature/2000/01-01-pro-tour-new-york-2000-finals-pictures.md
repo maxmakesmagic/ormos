@@ -2,7 +2,6 @@
 id: 80b9q98z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-new-york-2000-finals-pictures
 title: Pro Tour-New York 2000 Finals Pictures
 published: '2000-01-01'
 column_slug: feature

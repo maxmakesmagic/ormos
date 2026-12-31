@@ -2,7 +2,6 @@
 id: abyw7bty
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-pairings-by-team
 title: Round 8 Pairings (by Team)
 published: null
 column_slug: event-coverage

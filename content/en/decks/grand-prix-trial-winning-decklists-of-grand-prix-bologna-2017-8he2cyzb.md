@@ -2,7 +2,6 @@
 id: 8he2cyzb
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-bologna-2017-8he2cyzb
 title: Grand Prix Trial Winning Decklists of Grand Prix Bologna 2017
 published: 2017-05-06
 event_code: null

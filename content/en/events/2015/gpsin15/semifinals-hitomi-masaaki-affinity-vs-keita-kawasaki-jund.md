@@ -2,7 +2,6 @@
 id: sgvacyhg
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/semifinals-hitomi-masaaki-affinity-vs-keita-kawasaki-jund
 title: 'Semifinals: Hitomi Masaaki (Affinity) vs. Keita Kawasaki (Jund)'
 published: '2015-06-28'
 column_slug: null

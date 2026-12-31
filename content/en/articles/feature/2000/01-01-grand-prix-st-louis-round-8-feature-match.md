@@ -2,7 +2,6 @@
 id: phtr9a8y
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-8-feature-match
 title: Grand Prix St. Louis Round 8 Feature Match
 published: '2000-01-01'
 column_slug: feature

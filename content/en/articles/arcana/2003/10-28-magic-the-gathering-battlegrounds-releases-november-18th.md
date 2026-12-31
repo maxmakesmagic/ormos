@@ -2,7 +2,6 @@
 id: mnxhgwad
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-28-magic-the-gathering-battlegrounds-releases-november-18th
 title: 'Magic: The Gathering - Battlegrounds releases November 18th'
 published: '2003-10-28'
 column_slug: arcana

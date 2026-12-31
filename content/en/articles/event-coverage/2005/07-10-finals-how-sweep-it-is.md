@@ -2,7 +2,6 @@
 id: wtes7q9z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-finals-how-sweep-it-is
 title: 'Finals: How Sweep It Is!'
 published: '2005-07-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e5f34j3j
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-06-24'
 column_slug: null

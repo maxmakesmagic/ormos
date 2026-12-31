@@ -2,7 +2,6 @@
 id: t30ssh4p
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-03-grand-prix-oakland
 title: Grand Prix - Oakland
 published: '2003-12-03'
 column_slug: feature

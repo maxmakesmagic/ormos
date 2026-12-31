@@ -2,7 +2,6 @@
 id: ft8dqt0f
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/10-29-card-of-the-day-week-of-october-29-2007-2
 title: Card of the Day - Week of October 29, 2007
 published: '2007-10-29'
 column_slug: cardoftheday

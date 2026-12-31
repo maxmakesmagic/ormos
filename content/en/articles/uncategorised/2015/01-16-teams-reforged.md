@@ -2,7 +2,6 @@
 id: j4rbfh1a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/01-16-teams-reforged
 title: Teams Reforged
 published: '2015-01-16'
 column_slug: uncategorised

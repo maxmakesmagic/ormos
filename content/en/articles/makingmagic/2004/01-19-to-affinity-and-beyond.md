@@ -2,7 +2,6 @@
 id: ne0xyack
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/01-19-to-affinity-and-beyond
 title: To Affinity And Beyond
 published: '2004-01-19'
 column_slug: makingmagic

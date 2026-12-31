@@ -2,7 +2,6 @@
 id: 886pxm7p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-07-round-9-standings
 title: Round 9 Standings
 published: '2003-08-07'
 column_slug: event-coverage

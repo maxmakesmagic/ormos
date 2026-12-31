@@ -2,7 +2,6 @@
 id: jyn2smnp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-05-interview-bob-maher-part-2
 title: 'Interview: Bob Maher Part 2'
 published: '2003-02-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 52t00yjr
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-7-results-green-bracket
 title: Round 7 Results (Green Bracket)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m1yqz154
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-finals-rankko-bongo-wheshiwheshi-vs-ace-ten-off-2
 title: 'Finals: Rankko Bongo Wheshiwheshi vs. Ace Ten Off'
 published: '2003-06-08'
 column_slug: event-coverage

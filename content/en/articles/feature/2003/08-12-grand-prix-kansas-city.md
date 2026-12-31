@@ -2,7 +2,6 @@
 id: 8p9aztrs
 kind: article
 lang: en
-path: /en/articles/feature/2003/08-12-grand-prix-kansas-city
 title: Grand Prix - Kansas City
 published: '2003-08-12'
 column_slug: feature

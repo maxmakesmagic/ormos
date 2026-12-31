@@ -2,7 +2,6 @@
 id: yc2qneyw
 kind: event
 lang: it
-path: /it/events/2003/masterschi03/round-1-results-4
 title: Round 1 Results
 published: null
 column_slug: null

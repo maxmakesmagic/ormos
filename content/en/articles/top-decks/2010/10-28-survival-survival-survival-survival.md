@@ -2,7 +2,6 @@
 id: 5h243yap
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/10-28-survival-survival-survival-survival
 title: Survival Survival Survival Survival
 published: '2010-10-28'
 column_slug: top-decks

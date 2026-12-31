@@ -2,7 +2,6 @@
 id: g6j9mbtm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-10-results-2
 title: Round 10 Results
 published: '2002-05-12'
 column_slug: event-coverage

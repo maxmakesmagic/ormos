@@ -2,7 +2,6 @@
 id: gk6k0n18
 kind: event
 lang: en
-path: /en/events/2020/vintage-preliminary-2020-08-08/vintage-preliminary
 title: Vintage Preliminary
 published: '2020-08-08'
 column_slug: null

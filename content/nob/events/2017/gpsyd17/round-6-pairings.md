@@ -2,7 +2,6 @@
 id: vbtn8sky
 kind: event
 lang: nob
-path: /nob/events/2017/gpsyd17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-06-24'
 column_slug: null

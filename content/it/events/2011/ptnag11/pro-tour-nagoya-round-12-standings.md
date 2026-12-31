@@ -2,7 +2,6 @@
 id: 5ssmrrqv
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-12-standings
 title: Pro Tour Nagoya Round 12 Standings
 published: '2011-06-11'
 column_slug: null

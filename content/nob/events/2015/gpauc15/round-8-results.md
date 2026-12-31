@@ -2,7 +2,6 @@
 id: 5mdjb9q0
 kind: event
 lang: nob
-path: /nob/events/2015/gpauc15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-03-13'
 column_slug: null

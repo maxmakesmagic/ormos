@@ -2,7 +2,6 @@
 id: 4m8103ch
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-09-sketches-willbender
 title: 'Sketches: Willbender'
 published: '2003-01-09'
 column_slug: arcana

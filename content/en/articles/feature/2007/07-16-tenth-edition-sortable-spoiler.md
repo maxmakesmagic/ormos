@@ -2,7 +2,6 @@
 id: 5hk3dk2e
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-16-tenth-edition-sortable-spoiler
 title: Tenth Edition Sortable Spoiler
 published: '2007-07-16'
 column_slug: feature

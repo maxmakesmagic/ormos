@@ -2,7 +2,6 @@
 id: pnd98s52
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/final-draft-report-michael-turian
 title: Final Draft Report：Michael Turian
 published: null
 column_slug: null

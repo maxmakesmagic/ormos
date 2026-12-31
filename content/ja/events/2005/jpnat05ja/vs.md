@@ -2,7 +2,6 @@
 id: 862r1vgt
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/vs
 title: '決勝: 彌永 淳也 vs 諸藤 拓馬'
 published: '2005-09-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7kwf3pnw
 kind: article
 lang: en
-path: /en/articles/feature/2006/11-08-2007-magic-scholarship-series
 title: 2007 Magic Scholarship Series
 published: '2006-11-08'
 column_slug: feature

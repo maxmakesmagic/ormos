@@ -2,7 +2,6 @@
 id: yfpkbq0v
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-four-feature-match-neil-reeves-vs-brad-taulbee
 title: 'Round Four Feature Match: Neil Reeves vs. Brad Taulbee'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0nx61dw3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-05-draft-3x-isd-boosters-champs-298186011
 title: 'Draft 3x ISD Boosters Champs #298186011'
 published: '2011-11-05'
 column_slug: magic-online-results

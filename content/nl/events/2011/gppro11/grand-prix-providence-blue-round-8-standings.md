@@ -2,7 +2,6 @@
 id: bkqexcpb
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-8-standings
 title: Grand Prix Providence Blue Round 8 Standings
 published: '2011-05-28'
 column_slug: null

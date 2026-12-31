@@ -2,7 +2,6 @@
 id: 7en45mqt
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/04-25-time-to-enter-the-battlefield
 title: Time to Enter the Battlefield
 published: '2016-04-25'
 column_slug: magic-lifestyle

@@ -2,7 +2,6 @@
 id: rv3f6g14
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-6-pairings
 title: '2009 Pro Tour–Honolulu: Round 6 Pairings'
 published: '2009-06-05'
 column_slug: null

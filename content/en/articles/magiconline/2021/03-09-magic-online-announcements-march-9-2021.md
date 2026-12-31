@@ -2,7 +2,6 @@
 id: yf3astdy
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/03-09-magic-online-announcements-march-9-2021
 title: Magic Online Announcements, March 9, 2021
 published: '2021-03-09'
 column_slug: magiconline

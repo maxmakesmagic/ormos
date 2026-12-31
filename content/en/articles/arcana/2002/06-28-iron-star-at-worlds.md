@@ -2,7 +2,6 @@
 id: ckbamyxq
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-28-iron-star-at-worlds
 title: Iron Star at Worlds
 published: '2002-06-28'
 column_slug: arcana

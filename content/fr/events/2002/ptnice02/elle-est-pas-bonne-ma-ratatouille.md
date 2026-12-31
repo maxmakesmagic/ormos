@@ -2,7 +2,6 @@
 id: waf618z2
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/elle-est-pas-bonne-ma-ratatouille
 title: Elle est pas bonne ma ratatouille?
 published: null
 column_slug: null

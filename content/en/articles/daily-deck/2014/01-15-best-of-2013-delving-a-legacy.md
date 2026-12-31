@@ -2,7 +2,6 @@
 id: t3d27nm8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-15-best-of-2013-delving-a-legacy
 title: 'Best of 2013: Delving a Legacy'
 published: '2014-01-15'
 column_slug: daily-deck

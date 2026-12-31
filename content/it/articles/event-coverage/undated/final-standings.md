@@ -2,7 +2,6 @@
 id: mthkcp7h
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/final-standings
 title: Final Standings
 published: null
 column_slug: event-coverage

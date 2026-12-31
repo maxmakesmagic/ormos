@@ -2,7 +2,6 @@
 id: 2vmk8mm1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-22-pro-tour-born-of-the-gods-round-11-pairings
 title: Pro Tour Born of the Gods Round 11 Pairings
 published: '2014-02-22'
 column_slug: event-coverage

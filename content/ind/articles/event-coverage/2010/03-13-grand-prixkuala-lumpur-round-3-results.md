@@ -2,7 +2,6 @@
 id: xtbkb5mx
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2010/03-13-grand-prixkuala-lumpur-round-3-results
 title: 'Grand Prix–Kuala Lumpur: Round 3 Results'
 published: '2010-03-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g1q5cd8t
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-quarterfinals-maxime-reichman-vs-farid-meraghni
 title: Quarterfinals - Maxime Reichman vs. Farid Meraghni
 published: '2000-01-01'
 column_slug: event-coverage

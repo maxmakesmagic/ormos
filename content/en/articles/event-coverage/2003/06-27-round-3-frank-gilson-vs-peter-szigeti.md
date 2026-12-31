@@ -2,7 +2,6 @@
 id: fzzex8s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-3-frank-gilson-vs-peter-szigeti
 title: 'Round 3: Frank Gilson vs. Peter Szigeti'
 published: '2003-06-27'
 column_slug: event-coverage

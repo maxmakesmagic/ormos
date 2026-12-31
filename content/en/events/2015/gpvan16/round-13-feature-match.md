@@ -2,7 +2,6 @@
 id: 7jxa14wb
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/round-13-feature-match
 title: Round 13 Feature Match
 published: '2016-02-01'
 column_slug: null

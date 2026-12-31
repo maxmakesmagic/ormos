@@ -2,7 +2,6 @@
 id: 71b91639
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/master-series-prize-distribution-change
 title: Master Series Prize Distribution Change
 published: null
 column_slug: null

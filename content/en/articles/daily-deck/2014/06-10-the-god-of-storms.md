@@ -2,7 +2,6 @@
 id: espm8apr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-10-the-god-of-storms
 title: The God of Storms
 published: '2014-06-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jda7wxv2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-3-standings
 title: Round 3 Standings
 published: '2003-08-21'
 column_slug: event-coverage

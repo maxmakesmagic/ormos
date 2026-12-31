@@ -2,7 +2,6 @@
 id: 9hd38b2y
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-16-return-of-playtest-cards
 title: Return of Playtest Cards
 published: '2010-12-16'
 column_slug: arcana

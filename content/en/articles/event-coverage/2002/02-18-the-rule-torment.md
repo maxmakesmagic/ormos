@@ -2,7 +2,6 @@
 id: wcc7vgf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-18-the-rule-torment
 title: 'The Rule: Torment'
 published: '2002-02-18'
 column_slug: event-coverage

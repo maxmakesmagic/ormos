@@ -2,7 +2,6 @@
 id: bstsazrb
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/modern-masters-2015-edition-card-set-archive-products-game-info
 title: MODERN MASTERS (2015 EDITION) - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

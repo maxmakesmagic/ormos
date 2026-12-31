@@ -2,7 +2,6 @@
 id: f3hp61a0
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-04-14/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-04-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v0zre9tj
 kind: article
 lang: en
-path: /en/articles/feature/2023/02-02-the-legends-of-phyrexia-all-will-be-one
 title: 'The Legends of Phyrexia: All Will Be One'
 published: '2023-02-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9xtd2yvd
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-14-magic-online-championship-series-2011-season-2
 title: Magic Online Championship Series - 2011 Season 2
 published: '2011-02-14'
 column_slug: magic-online-results

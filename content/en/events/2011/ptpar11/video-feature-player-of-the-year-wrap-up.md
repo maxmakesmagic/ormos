@@ -2,7 +2,6 @@
 id: 3exwhccn
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-feature-player-of-the-year-wrap-up
 title: 'Video Feature: Player of the Year Wrap-up'
 published: '2011-02-12'
 column_slug: null

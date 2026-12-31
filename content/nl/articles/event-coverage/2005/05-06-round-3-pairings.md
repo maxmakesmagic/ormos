@@ -2,7 +2,6 @@
 id: pcdgc9dx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/05-06-round-3-pairings
 title: Round 3 Pairings
 published: '2005-05-06'
 column_slug: event-coverage

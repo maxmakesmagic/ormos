@@ -2,7 +2,6 @@
 id: wk1rc6w8
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-results-3
 title: Round 11 Results
 published: null
 column_slug: null

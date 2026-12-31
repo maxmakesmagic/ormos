@@ -2,7 +2,6 @@
 id: 6kct562s
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-14
 title: Standings Round 14
 published: null
 column_slug: null

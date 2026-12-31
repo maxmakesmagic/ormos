@@ -2,7 +2,6 @@
 id: gcggsz61
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/06-23-devastation-funnies
 title: Devastation Funnies
 published: '2017-06-23'
 column_slug: the-inkwell

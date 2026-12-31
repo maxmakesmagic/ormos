@@ -2,7 +2,6 @@
 id: tx817km1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-day-one-recap
 title: Day One Recap
 published: '2002-05-11'
 column_slug: event-coverage

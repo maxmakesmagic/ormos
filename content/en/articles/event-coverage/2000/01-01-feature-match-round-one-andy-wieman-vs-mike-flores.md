@@ -2,7 +2,6 @@
 id: 5kx6pdr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-one-andy-wieman-vs-mike-flores
 title: Feature Match Round One - Andy Wieman vs Mike Flores
 published: '2000-01-01'
 column_slug: event-coverage

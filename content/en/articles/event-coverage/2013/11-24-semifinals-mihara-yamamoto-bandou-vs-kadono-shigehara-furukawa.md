@@ -2,7 +2,6 @@
 id: c2006wzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-semifinals-mihara-yamamoto-bandou-vs-kadono-shigehara-furukawa
 title: Semifinals - Mihara/Yamamoto/Bandou vs. Kadono/Shigehara/Furukawa
 published: '2013-11-24'
 column_slug: event-coverage

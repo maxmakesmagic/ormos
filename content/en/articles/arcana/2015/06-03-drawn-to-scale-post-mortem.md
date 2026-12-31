@@ -2,7 +2,6 @@
 id: h1n23xtg
 kind: article
 lang: en
-path: /en/articles/arcana/2015/06-03-drawn-to-scale-post-mortem
 title: 'Drawn to Scale: Post Mortem'
 published: '2015-06-03'
 column_slug: arcana

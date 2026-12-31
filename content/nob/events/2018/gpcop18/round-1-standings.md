@@ -2,7 +2,6 @@
 id: ejfd986s
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-1-standings
 title: Round 1 Standings
 published: '2018-06-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gnexh0dn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-05-standard-daily-92780110
 title: 'Standard Daily #92780110'
 published: '2010-02-05'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 4je3hn4f
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-06-top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-06-06'
 column_slug: event-coverage

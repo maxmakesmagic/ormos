@@ -2,7 +2,6 @@
 id: s8ttd6h6
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/coveritlive-day-one-session
 title: 'CoverItLive: Day One Session'
 published: '2012-10-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vac0vtn5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-04-grand-prix-seattleround-10-results
 title: Grand Prix SeattleRound 10 Results
 published: '2012-03-04'
 column_slug: event-coverage

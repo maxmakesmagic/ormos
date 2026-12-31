@@ -2,7 +2,6 @@
 id: r8xc1d97
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-1-white-pairings
 title: ROUND 1 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null

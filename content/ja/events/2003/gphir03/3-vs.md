@@ -2,7 +2,6 @@
 id: 8bpqzcp9
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/3-vs
 title: 'ラウンド 3: 田中久也 vs. 笹沼希予志'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vq7014hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-quarterfinals-match-3
 title: 'Quarterfinals Match:'
 published: '2003-12-07'
 column_slug: event-coverage

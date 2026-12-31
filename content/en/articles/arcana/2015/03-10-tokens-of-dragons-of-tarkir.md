@@ -2,7 +2,6 @@
 id: gfb3q8fm
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-10-tokens-of-dragons-of-tarkir
 title: Tokens of Dragons of Tarkir
 published: '2015-03-10'
 column_slug: arcana

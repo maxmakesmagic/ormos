@@ -2,7 +2,6 @@
 id: qenkp854
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-03-14'
 column_slug: null

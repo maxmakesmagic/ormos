@@ -2,7 +2,6 @@
 id: ss5mr1ke
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-09-17'
 column_slug: null

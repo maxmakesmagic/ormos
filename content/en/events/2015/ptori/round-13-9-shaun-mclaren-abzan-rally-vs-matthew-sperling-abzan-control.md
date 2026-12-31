@@ -2,7 +2,6 @@
 id: deedzw9t
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-13-9-shaun-mclaren-abzan-rally-vs-matthew-sperling-abzan-control
 title: 'Round 13: (9) Shaun McLaren (Abzan Rally) vs. Matthew Sperling (Abzan Control)'
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w27fjrss
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-08-guild-letters
 title: Guild Letters
 published: '2013-02-08'
 column_slug: arcana

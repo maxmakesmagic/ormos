@@ -2,7 +2,6 @@
 id: g2fq6yrv
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-08-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a50vexfg
 kind: article
 lang: en
-path: /en/articles/feature/1999/06-17-how-classic-sixth-edition-rules-and-50-minute-rounds-will-make-me-fatter
 title: How Classic (Sixth Edition) Rules and 50-Minute Rounds Will Make Me Fatter
 published: '1999-06-17'
 column_slug: feature

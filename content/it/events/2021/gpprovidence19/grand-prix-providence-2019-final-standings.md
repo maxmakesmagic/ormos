@@ -2,7 +2,6 @@
 id: kqgexcxc
 kind: event
 lang: it
-path: /it/events/2021/gpprovidence19/grand-prix-providence-2019-final-standings
 title: Grand Prix Providence 2019 Final Standings
 published: '2019-05-28'
 column_slug: null

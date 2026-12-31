@@ -2,7 +2,6 @@
 id: dp5qhs81
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/12-10-big-plans
 title: Big Plans
 published: '2014-12-10'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 78zf45ab
 kind: event
 lang: en
-path: /en/events/2019/gppra19/top-8-draft-decks-of-grand-prix-prague-2019
 title: Top 8 Draft Decks of Grand Prix Prague 2019
 published: '2019-01-13'
 column_slug: null

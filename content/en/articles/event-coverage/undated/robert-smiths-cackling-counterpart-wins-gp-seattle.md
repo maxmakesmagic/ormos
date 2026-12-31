@@ -2,7 +2,6 @@
 id: 605ddenz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/robert-smiths-cackling-counterpart-wins-gp-seattle
 title: Robert Smith's Cackling Counterpart Wins GP Seattle
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kgsyzyda
 kind: event
 lang: fr
-path: /fr/events/2010/frnat10/le-top-8-du-ptq-amsterdam
 title: Le top 8 du PTQ Amsterdam
 published: '2010-07-23'
 column_slug: null

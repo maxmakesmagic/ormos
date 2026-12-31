@@ -2,7 +2,6 @@
 id: 5mtfgbcm
 kind: article
 lang: en
-path: /en/articles/columns/undated/reconstructed-archive
 title: ReConstructed Archive
 published: null
 column_slug: columns

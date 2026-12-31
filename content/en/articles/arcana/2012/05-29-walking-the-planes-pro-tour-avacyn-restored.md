@@ -2,7 +2,6 @@
 id: 6d9d3r27
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-29-walking-the-planes-pro-tour-avacyn-restored
 title: 'Walking the Planes: Pro Tour Avacyn Restored'
 published: '2012-05-29'
 column_slug: arcana

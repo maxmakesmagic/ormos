@@ -2,7 +2,6 @@
 id: dr9jzdc5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-10-yuki-murakami-vs-kazuya-hirabayashi
 title: 'Feature Match Round 10: Yuki Murakami vs. Kazuya Hirabayashi'
 published: '2015-12-16'
 column_slug: event-coverage

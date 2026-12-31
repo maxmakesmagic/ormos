@@ -2,7 +2,6 @@
 id: 0b3za67z
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2014/01-25-grand-prix-kuala-lumpur-2014-round-2-standings
 title: Grand Prix Kuala Lumpur 2014 Round 2 Standings
 published: '2014-01-25'
 column_slug: event-coverage

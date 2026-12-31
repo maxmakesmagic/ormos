@@ -2,7 +2,6 @@
 id: 5a8j09z6
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-5-results
 title: Grand Prix Columbus Round 5 Results
 published: '2012-07-21'
 column_slug: null

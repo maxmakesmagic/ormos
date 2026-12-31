@@ -2,7 +2,6 @@
 id: nb87jfbp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-23-magic-2015-mono-green
 title: Magic 2015 Mono-Green
 published: '2014-07-23'
 column_slug: daily-deck

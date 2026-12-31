@@ -2,7 +2,6 @@
 id: xqspen4x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/06-27-2006-champs-limited
 title: '2006 Champs: Limited'
 published: '2006-06-27'
 column_slug: event-coverage

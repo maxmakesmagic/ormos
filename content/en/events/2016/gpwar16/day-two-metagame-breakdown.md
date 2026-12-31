@@ -2,7 +2,6 @@
 id: dtpz8aw6
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/day-two-metagame-breakdown
 title: Day Two Metagame Breakdown
 published: '2016-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eq0b8hmv
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-17-wallpaper-of-the-week-vampire-nocturnus
 title: 'Wallpaper of the Week: Vampire Nocturnus'
 published: '2009-07-17'
 column_slug: arcana

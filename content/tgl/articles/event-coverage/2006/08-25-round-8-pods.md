@@ -2,7 +2,6 @@
 id: nz7patmx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-25-round-8-pods
 title: Round 8 Pods
 published: '2006-08-25'
 column_slug: event-coverage

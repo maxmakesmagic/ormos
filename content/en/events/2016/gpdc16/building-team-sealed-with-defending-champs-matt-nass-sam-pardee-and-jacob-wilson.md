@@ -2,7 +2,6 @@
 id: cb6hgpys
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/building-team-sealed-with-defending-champs-matt-nass-sam-pardee-and-jacob-wilson
 title: Building Team Sealed with Defending Champs Matt Nass, Sam Pardee and Jacob
   Wilson
 published: '2016-03-12'

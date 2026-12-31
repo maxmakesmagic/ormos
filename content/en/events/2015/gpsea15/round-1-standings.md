@@ -2,7 +2,6 @@
 id: 42twxny2
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-11-08'
 column_slug: null

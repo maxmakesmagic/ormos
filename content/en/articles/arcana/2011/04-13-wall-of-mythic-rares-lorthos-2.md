@@ -2,7 +2,6 @@
 id: xmzkwt93
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-13-wall-of-mythic-rares-lorthos-2
 title: 'Wall of Mythic Rares: Lorthos'
 published: '2011-04-13'
 column_slug: arcana

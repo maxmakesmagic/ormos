@@ -2,7 +2,6 @@
 id: jtcr240t
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/07-27-primed-for-seven-to-eleven
 title: Primed For Seven To Eleven
 published: '2004-07-27'
 column_slug: seriousfun

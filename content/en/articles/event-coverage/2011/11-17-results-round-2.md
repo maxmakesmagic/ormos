@@ -2,7 +2,6 @@
 id: m7gw2qcx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-results-round-2
 title: Results Round 2
 published: '2011-11-17'
 column_slug: event-coverage

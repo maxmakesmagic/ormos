@@ -2,7 +2,6 @@
 id: y6netwa7
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/green-round-1-pairings
 title: Green Round 1 Pairings
 published: '2010-05-22'
 column_slug: null

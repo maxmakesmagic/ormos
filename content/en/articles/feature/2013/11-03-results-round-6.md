@@ -2,7 +2,6 @@
 id: vzaevkzx
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-6
 title: Results Round 6
 published: '2013-11-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: met8ks66
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/08-26-six-hundred-and-counting
 title: Six Hundred and Counting
 published: '2013-08-26'
 column_slug: uncategorised

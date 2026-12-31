@@ -2,7 +2,6 @@
 id: why4x5k5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/04-06-round-4-pairings
 title: Round 4 Pairings
 published: '2002-04-06'
 column_slug: event-coverage

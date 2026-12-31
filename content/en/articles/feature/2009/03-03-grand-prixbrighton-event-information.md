@@ -2,7 +2,6 @@
 id: jtxakp8m
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-03-grand-prixbrighton-event-information
 title: Grand Prix–Brighton Event Information
 published: '2009-03-03'
 column_slug: feature

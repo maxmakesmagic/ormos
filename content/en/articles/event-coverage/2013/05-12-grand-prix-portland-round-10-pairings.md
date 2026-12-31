@@ -2,7 +2,6 @@
 id: b006ab1w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-portland-round-10-pairings
 title: Grand Prix Portland Round 10 Pairings
 published: '2013-05-12'
 column_slug: event-coverage

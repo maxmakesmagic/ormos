@@ -2,7 +2,6 @@
 id: 52yg5cwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-4-hobby-one-vs-phoenix-foundation
 title: 'Draft 4: Hobby One vs. Phoenix Foundation'
 published: '2002-09-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ak7e8k3n
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

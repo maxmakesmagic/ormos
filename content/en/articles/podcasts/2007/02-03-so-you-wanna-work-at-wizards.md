@@ -2,7 +2,6 @@
 id: 0rb2phsd
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/02-03-so-you-wanna-work-at-wizards
 title: So You Wanna Work at Wizards?
 published: '2007-02-03'
 column_slug: podcasts

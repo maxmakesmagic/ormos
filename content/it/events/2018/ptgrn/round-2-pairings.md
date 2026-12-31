@@ -2,7 +2,6 @@
 id: kr31rbtd
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-2-pairings
 title: Round 2 Pairings
 published: '2018-11-07'
 column_slug: null

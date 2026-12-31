@@ -2,7 +2,6 @@
 id: s6ccwfe9
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-14-mtgcom-protour-berlin08-2hgchallenge
 title: mtgcom_protour_berlin08-2hgchallenge
 published: '2008-07-14'
 column_slug: feature

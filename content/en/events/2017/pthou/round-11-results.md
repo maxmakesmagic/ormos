@@ -2,7 +2,6 @@
 id: g8wfjq47
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-07-29'
 column_slug: null

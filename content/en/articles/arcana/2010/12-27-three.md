@@ -2,7 +2,6 @@
 id: 2k9d36sv
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-27-three
 title: Three
 published: '2010-12-27'
 column_slug: arcana

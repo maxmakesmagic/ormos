@@ -2,7 +2,6 @@
 id: 84eph827
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-carlos-barrado
 title: 'Top 8 Profile: Carlos Barrado'
 published: null
 column_slug: null

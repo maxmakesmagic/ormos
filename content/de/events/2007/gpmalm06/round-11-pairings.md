@@ -2,7 +2,6 @@
 id: t417x95w
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

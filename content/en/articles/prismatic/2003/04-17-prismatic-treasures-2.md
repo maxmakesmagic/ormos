@@ -2,7 +2,6 @@
 id: xt3j2j6t
 kind: article
 lang: en
-path: /en/articles/prismatic/2003/04-17-prismatic-treasures-2
 title: Prismatic Treasures 2
 published: '2003-04-17'
 column_slug: prismatic

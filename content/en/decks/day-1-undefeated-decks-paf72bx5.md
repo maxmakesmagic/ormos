@@ -2,7 +2,6 @@
 id: paf72bx5
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decks-paf72bx5
 title: Day 1 Undefeated Decks
 published: 2015-10-10
 event_code: null

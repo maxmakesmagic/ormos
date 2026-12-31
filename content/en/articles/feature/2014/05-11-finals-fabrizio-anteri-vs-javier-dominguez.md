@@ -2,7 +2,6 @@
 id: wbb3sdac
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-11-finals-fabrizio-anteri-vs-javier-dominguez
 title: FINALS - FABRIZIO ANTERI VS. JAVIER DOMINGUEZ
 published: '2014-05-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g5y1awfx
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-06-28'
 column_slug: null

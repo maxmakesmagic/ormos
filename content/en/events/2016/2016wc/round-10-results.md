@@ -2,7 +2,6 @@
 id: a3e8znss
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-09-02'
 column_slug: null

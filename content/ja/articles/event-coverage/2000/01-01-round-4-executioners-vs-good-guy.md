@@ -2,7 +2,6 @@
 id: sbhyew74
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-4-executioners-vs-good-guy
 title: 'Round 4: Executioners vs. Good Guy'
 published: '2000-01-01'
 column_slug: event-coverage

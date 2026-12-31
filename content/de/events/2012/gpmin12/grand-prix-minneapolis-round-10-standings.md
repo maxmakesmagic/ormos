@@ -2,7 +2,6 @@
 id: dn2z8a2j
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-10-standings
 title: Grand Prix Minneapolis Round 10 Standings
 published: '2012-05-19'
 column_slug: null

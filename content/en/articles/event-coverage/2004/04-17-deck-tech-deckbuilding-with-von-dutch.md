@@ -2,7 +2,6 @@
 id: t0w8c458
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-deck-tech-deckbuilding-with-von-dutch
 title: 'Deck Tech: Deckbuilding With Von Dutch'
 published: '2004-04-17'
 column_slug: event-coverage

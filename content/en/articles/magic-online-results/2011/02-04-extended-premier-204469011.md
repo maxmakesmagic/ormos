@@ -2,7 +2,6 @@
 id: 6ppms4wf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-04-extended-premier-204469011
 title: 'Extended Premier #204469011'
 published: '2011-02-04'
 column_slug: magic-online-results

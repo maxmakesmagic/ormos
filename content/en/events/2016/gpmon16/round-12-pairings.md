@@ -2,7 +2,6 @@
 id: x6wqqgry
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-07-31'
 column_slug: null

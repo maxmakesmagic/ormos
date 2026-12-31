@@ -2,7 +2,6 @@
 id: 4g2qf7nd
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-11-wallpaper-of-the-week-stromgald-crusader
 title: 'Wallpaper of the Week: Stromgald Crusader'
 published: '2006-08-11'
 column_slug: arcana

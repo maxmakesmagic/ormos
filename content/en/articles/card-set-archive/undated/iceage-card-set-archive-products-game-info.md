@@ -2,7 +2,6 @@
 id: vbkfjr9v
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/iceage-card-set-archive-products-game-info
 title: ICEAGE - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

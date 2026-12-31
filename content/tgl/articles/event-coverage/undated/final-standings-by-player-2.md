@@ -2,7 +2,6 @@
 id: zf36bf7s
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/final-standings-by-player-2
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6df528nj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-10-pairings
 title: Round 10 Pairings
 published: '2003-10-04'
 column_slug: event-coverage

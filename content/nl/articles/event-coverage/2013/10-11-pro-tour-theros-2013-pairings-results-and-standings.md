@@ -2,7 +2,6 @@
 id: 7mcckjpe
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/10-11-pro-tour-theros-2013-pairings-results-and-standings
 title: Pro Tour Theros 2013 - Pairings, Results and Standings
 published: '2013-10-11'
 column_slug: event-coverage

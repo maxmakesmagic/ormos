@@ -2,7 +2,6 @@
 id: s29yft9y
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/09-16-lile-de-mulligan
 title: L'île de Mulligan
 published: '2006-09-16'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: b7v1th4w
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-7-standings-green
 title: Round 7 Standings (Green)
 published: null
 column_slug: null

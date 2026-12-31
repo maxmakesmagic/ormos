@@ -2,7 +2,6 @@
 id: ecc0a0nn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-4-feature-match-bob-maher-vs-andrew-nishioka
 title: Round 4 Feature Match - Bob Maher vs. Andrew Nishioka
 published: '2000-01-01'
 column_slug: feature

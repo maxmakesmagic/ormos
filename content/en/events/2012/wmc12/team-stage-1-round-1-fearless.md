@@ -2,7 +2,6 @@
 id: x5jdepyq
 kind: event
 lang: en
-path: /en/events/2012/wmc12/team-stage-1-round-1-fearless
 title: 'Team Stage 1 Round 1: Fearless'
 published: '2012-08-17'
 column_slug: null

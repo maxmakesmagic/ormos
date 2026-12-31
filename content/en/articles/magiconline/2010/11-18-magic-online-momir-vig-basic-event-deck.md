@@ -2,7 +2,6 @@
 id: 6hr6d1vy
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/11-18-magic-online-momir-vig-basic-event-deck
 title: Magic Online Momir Vig Basic Event Deck
 published: '2010-11-18'
 column_slug: magiconline

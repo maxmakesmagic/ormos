@@ -2,7 +2,6 @@
 id: q3z8w4wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/smarty-marti-vanquishes-valencia
 title: Smarty Marti Vanquishes Valencia
 published: null
 column_slug: event-coverage

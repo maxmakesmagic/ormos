@@ -2,7 +2,6 @@
 id: s107a76e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-round-1-permanents-to-pachyderms-2
 title: 'Round 1: Permanents to Pachyderms'
 published: '2011-09-02'
 column_slug: event-coverage

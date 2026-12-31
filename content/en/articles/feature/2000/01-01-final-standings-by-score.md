@@ -2,7 +2,6 @@
 id: 6f0qten9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-final-standings-by-score
 title: Final Standings (By Score)
 published: '2000-01-01'
 column_slug: feature

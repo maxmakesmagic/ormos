@@ -2,7 +2,6 @@
 id: bg6kjgfk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-20-goblin-grenade-secret
 title: Goblin Grenade Secret
 published: '2004-07-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: cs1ayare
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-07-02/modern-daily
 title: Modern Daily
 published: '2014-07-02'
 column_slug: null

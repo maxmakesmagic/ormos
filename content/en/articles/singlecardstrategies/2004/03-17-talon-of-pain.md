@@ -2,7 +2,6 @@
 id: d7vdcak3
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/03-17-talon-of-pain
 title: Talon of Pain
 published: '2004-03-17'
 column_slug: singlecardstrategies

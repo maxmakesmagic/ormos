@@ -2,7 +2,6 @@
 id: cn5gxn7e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/02-04-the-space-between-the-notes
 title: The Space Between The Notes
 published: '2008-02-04'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: cqs4gep1
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-16-100-card-singleton-challenge-121200510
 title: '100 Card Singleton Challenge #121200510'
 published: '2010-05-16'
 column_slug: magic-online-results

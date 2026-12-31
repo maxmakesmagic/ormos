@@ -2,7 +2,6 @@
 id: 8yynbn5w
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/03-26-immortality-at-any-cost
 title: Immortality, at Any Cost
 published: '2013-03-26'
 column_slug: reconstructed

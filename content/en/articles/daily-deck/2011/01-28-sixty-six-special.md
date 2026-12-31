@@ -2,7 +2,6 @@
 id: kpmf0w9g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-28-sixty-six-special
 title: Sixty-Six Special
 published: '2011-01-28'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: cg3s0vm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-8-results
 title: Pro Tour Philadelphia Round 8 Results
 published: '2011-09-02'
 column_slug: event-coverage

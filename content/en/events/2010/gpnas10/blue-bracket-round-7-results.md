@@ -2,7 +2,6 @@
 id: 3m27wjee
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-7-results
 title: BLUE BRACKET ROUND 7 RESULTS
 published: '2010-11-21'
 column_slug: null

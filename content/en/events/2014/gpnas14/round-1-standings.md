@@ -2,7 +2,6 @@
 id: 4gr7rmwn
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8eny89v6
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/10-02-this-is-no-treasure-cruise
 title: This is No Treasure Cruise
 published: '2014-10-02'
 column_slug: command-tower

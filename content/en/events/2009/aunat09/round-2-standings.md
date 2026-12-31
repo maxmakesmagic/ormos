@@ -2,7 +2,6 @@
 id: ztszckr5
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-2-standings
 title: Round 2 Standings
 published: '2009-07-17'
 column_slug: null

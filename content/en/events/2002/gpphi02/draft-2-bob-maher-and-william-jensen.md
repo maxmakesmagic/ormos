@@ -2,7 +2,6 @@
 id: 7hhyhvq4
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/draft-2-bob-maher-and-william-jensen
 title: 'Draft 2: Bob Maher and William Jensen'
 published: null
 column_slug: null

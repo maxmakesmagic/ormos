@@ -2,7 +2,6 @@
 id: tvezwemz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-patrick-mello
 title: 'Top 8: Patrick Mello'
 published: '2000-01-01'
 column_slug: event-coverage

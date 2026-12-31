@@ -2,7 +2,6 @@
 id: h8jgncsn
 kind: event
 lang: nob
-path: /nob/events/2022/standard-daily-2015-10-19/standard-daily
 title: Standard Daily
 published: '2015-10-19'
 column_slug: null

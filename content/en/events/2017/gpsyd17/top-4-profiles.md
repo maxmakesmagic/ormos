@@ -2,7 +2,6 @@
 id: nf0rzwk5
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/top-4-profiles
 title: Top 4 Profiles
 published: '2017-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: weg8xnvt
 kind: article
 lang: en
-path: /en/articles/askwizards/2013/07-23-ask-wizards
 title: Ask Wizards
 published: '2013-07-23'
 column_slug: askwizards

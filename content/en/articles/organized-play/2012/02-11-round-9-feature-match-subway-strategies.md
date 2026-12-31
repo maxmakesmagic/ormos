@@ -2,7 +2,6 @@
 id: c8jf6rec
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-round-9-feature-match-subway-strategies
 title: 'Round 9 Feature Match: Subway Strategies'
 published: '2012-02-11'
 column_slug: organized-play

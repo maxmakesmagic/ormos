@@ -2,7 +2,6 @@
 id: 66hh6n7k
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-6-standings-temur
 title: ROUND 6 STANDINGS - TEMUR
 published: '2014-11-16'
 column_slug: null

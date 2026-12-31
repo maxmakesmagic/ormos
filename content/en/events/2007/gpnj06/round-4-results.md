@@ -2,7 +2,6 @@
 id: mkykv2rj
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

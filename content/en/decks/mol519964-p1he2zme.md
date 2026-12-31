@@ -2,7 +2,6 @@
 id: p1he2zme
 kind: deck
 lang: en
-path: /en/decks/mol519964-p1he2zme
 title: Magic Online Premier Event Top 8 Decklists (mol519964)
 published: null
 event_code: null

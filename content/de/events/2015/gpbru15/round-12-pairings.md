@@ -2,7 +2,6 @@
 id: 06wfww61
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-11-15'
 column_slug: null

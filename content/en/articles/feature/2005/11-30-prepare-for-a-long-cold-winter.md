@@ -2,7 +2,6 @@
 id: 5sh80e50
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-30-prepare-for-a-long-cold-winter
 title: Prepare for a Long, Cold Winter
 published: '2005-11-30'
 column_slug: feature

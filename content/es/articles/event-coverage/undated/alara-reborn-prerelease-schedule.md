@@ -2,7 +2,6 @@
 id: eqbpg9dp
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/alara-reborn-prerelease-schedule
 title: Alara Reborn Prerelease Schedule
 published: null
 column_slug: event-coverage

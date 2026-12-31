@@ -2,7 +2,6 @@
 id: 99fh7pyy
 kind: event
 lang: en
-path: /en/events/2014/gpsac14/grand-prix-sacramento-2014-final-standings
 title: Grand Prix Sacramento 2014 Final Standings
 published: '2014-01-18'
 column_slug: null

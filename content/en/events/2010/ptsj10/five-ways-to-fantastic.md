@@ -2,7 +2,6 @@
 id: 4e33chfe
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/five-ways-to-fantastic
 title: Five Ways to Fantastic
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 57wfdvv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-the-gathering-prereleases-2
 title: 'Magic: The Gathering Prereleases'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6q0crtgk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/03-25-winston-draft
 title: Winston Draft
 published: '2005-03-25'
 column_slug: latestdevelopments

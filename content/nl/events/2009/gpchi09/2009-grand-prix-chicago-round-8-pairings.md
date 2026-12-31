@@ -2,7 +2,6 @@
 id: gws8n9ca
 kind: event
 lang: nl
-path: /nl/events/2009/gpchi09/2009-grand-prix-chicago-round-8-pairings
 title: '2009 Grand Prix Chicago: Round 8 Pairings'
 published: '2009-03-07'
 column_slug: null

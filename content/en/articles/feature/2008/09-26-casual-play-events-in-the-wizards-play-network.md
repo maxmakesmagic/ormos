@@ -2,7 +2,6 @@
 id: 6akkxavc
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-26-casual-play-events-in-the-wizards-play-network
 title: Casual Play Events in the Wizards Play Network
 published: '2008-09-26'
 column_slug: feature

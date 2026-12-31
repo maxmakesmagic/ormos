@@ -2,7 +2,6 @@
 id: phnasav3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-round-11-good-ol-rock
 title: 'Round 11: Good Ol'' Rock'
 published: '2013-08-01'
 column_slug: event-coverage

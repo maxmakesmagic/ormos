@@ -2,7 +2,6 @@
 id: d1y2dbrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-17-video-quick-questions-origin-stories
 title: 'Video Quick Questions: Origin Stories'
 published: '2009-10-17'
 column_slug: event-coverage

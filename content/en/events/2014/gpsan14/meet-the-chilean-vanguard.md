@@ -2,7 +2,6 @@
 id: hcrbbqsk
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/meet-the-chilean-vanguard
 title: MEET THE CHILEAN VANGUARD
 published: '2014-11-01'
 column_slug: null

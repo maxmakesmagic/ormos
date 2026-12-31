@@ -2,7 +2,6 @@
 id: ppf5tdte
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-29-propheting-wildly
 title: Propheting Wildly
 published: '2013-10-29'
 column_slug: daily-deck

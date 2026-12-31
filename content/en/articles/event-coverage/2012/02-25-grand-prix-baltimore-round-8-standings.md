@@ -2,7 +2,6 @@
 id: pa0wfsme
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-25-grand-prix-baltimore-round-8-standings
 title: Grand Prix Baltimore Round 8 Standings
 published: '2012-02-25'
 column_slug: event-coverage

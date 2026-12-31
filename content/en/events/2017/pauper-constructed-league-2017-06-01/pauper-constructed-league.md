@@ -2,7 +2,6 @@
 id: 50mvwry6
 kind: event
 lang: en
-path: /en/events/2017/pauper-constructed-league-2017-06-01/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-06-01'
 column_slug: null

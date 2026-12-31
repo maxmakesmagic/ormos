@@ -2,7 +2,6 @@
 id: m87mej2r
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-new-mexico-standard
 title: '2010 National Qualifiers: New Mexico, Standard'
 published: null
 column_slug: null

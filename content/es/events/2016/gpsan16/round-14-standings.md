@@ -2,7 +2,6 @@
 id: vr977gtq
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-26'
 column_slug: null

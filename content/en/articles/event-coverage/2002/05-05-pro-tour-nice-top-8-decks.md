@@ -2,7 +2,6 @@
 id: agjk07f4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-pro-tour-nice-top-8-decks
 title: Pro Tour Nice Top 8 Decks
 published: '2002-05-05'
 column_slug: event-coverage

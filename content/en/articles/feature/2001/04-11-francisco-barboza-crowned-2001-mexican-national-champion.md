@@ -2,7 +2,6 @@
 id: raq5z38b
 kind: article
 lang: en
-path: /en/articles/feature/2001/04-11-francisco-barboza-crowned-2001-mexican-national-champion
 title: Francisco Barboza crowned 2001 Mexican National Champion
 published: '2001-04-11'
 column_slug: feature

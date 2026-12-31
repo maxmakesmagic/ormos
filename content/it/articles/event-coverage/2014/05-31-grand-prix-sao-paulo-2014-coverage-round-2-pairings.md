@@ -2,7 +2,6 @@
 id: y6w6ka36
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/05-31-grand-prix-sao-paulo-2014-coverage-round-2-pairings
 title: Grand Prix São Paulo 2014 Coverage Round 2 Pairings
 published: '2014-05-31'
 column_slug: event-coverage

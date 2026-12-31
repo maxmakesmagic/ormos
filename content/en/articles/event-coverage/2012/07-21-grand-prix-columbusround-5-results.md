@@ -2,7 +2,6 @@
 id: 9fgbnx89
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-21-grand-prix-columbusround-5-results
 title: Grand Prix ColumbusRound 5 Results
 published: '2012-07-21'
 column_slug: event-coverage

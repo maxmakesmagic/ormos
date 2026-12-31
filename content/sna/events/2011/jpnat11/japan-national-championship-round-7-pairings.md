@@ -2,7 +2,6 @@
 id: 7db91bec
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-7-pairings
 title: Japan National Championship Round 7 Pairings
 published: '2011-07-16'
 column_slug: null

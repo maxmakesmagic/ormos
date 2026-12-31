@@ -2,7 +2,6 @@
 id: maz5mbds
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2017-09-24/modern-challenge
 title: Modern Challenge
 published: '2017-09-24'
 column_slug: null

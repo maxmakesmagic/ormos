@@ -2,7 +2,6 @@
 id: 1kfgdpv9
 kind: event
 lang: de
-path: /de/events/2017/gpden17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-08-19'
 column_slug: null

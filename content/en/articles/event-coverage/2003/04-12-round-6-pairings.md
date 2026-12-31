@@ -2,7 +2,6 @@
 id: f7dk1fba
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-round-6-pairings
 title: Round 6 Pairings
 published: '2003-04-12'
 column_slug: event-coverage

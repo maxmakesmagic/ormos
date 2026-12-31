@@ -2,7 +2,6 @@
 id: r717rj3v
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/tarmogoyf-round-2-pairings
 title: TARMOGOYF ROUND 2 PAIRINGS
 published: '2015-05-30'
 column_slug: null

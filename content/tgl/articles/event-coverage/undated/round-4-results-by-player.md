@@ -2,7 +2,6 @@
 id: gv2y4sdx
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-4-results-by-player
 title: Round 4 Results (by Player)
 published: null
 column_slug: event-coverage

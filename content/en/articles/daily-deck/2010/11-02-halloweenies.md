@@ -2,7 +2,6 @@
 id: 5x37cfy1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-02-halloweenies
 title: Halloweenies
 published: '2010-11-02'
 column_slug: daily-deck

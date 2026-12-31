@@ -2,7 +2,6 @@
 id: cy1nxrmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-09-2010-magic-the-gathering-world-championships-round-6-results
 title: '2010 Magic: The Gathering World Championships Round 6 Results'
 published: '2010-12-09'
 column_slug: event-coverage

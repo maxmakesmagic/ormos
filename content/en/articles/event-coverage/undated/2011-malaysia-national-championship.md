@@ -2,7 +2,6 @@
 id: aqah3aj6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-malaysia-national-championship
 title: 2011 Malaysia National Championship
 published: null
 column_slug: event-coverage

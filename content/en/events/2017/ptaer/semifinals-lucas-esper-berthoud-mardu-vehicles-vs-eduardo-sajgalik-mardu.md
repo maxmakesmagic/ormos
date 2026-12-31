@@ -2,7 +2,6 @@
 id: pq86jpkb
 kind: event
 lang: en
-path: /en/events/2017/ptaer/semifinals-lucas-esper-berthoud-mardu-vehicles-vs-eduardo-sajgalik-mardu
 title: 'Semifinals: Lucas Esper Berthoud (Mardu Vehicles) vs. Eduardo Sajgalik (Mardu
   Vehicles)'
 published: '2017-02-05'

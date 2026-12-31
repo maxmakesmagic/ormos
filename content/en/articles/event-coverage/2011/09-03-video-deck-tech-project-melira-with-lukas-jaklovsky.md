@@ -2,7 +2,6 @@
 id: 2vxjejw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-deck-tech-project-melira-with-lukas-jaklovsky
 title: 'Video Deck Tech: Project Melira with Lukas Jaklovsky'
 published: '2011-09-03'
 column_slug: event-coverage

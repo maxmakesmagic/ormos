@@ -2,7 +2,6 @@
 id: x9atpr4w
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

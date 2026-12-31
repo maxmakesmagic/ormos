@@ -2,7 +2,6 @@
 id: 8wrzxhwt
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-8wrzxhwt
 title: Grand Prix Trial Winning Decklists
 published: 2017-03-11
 event_code: null

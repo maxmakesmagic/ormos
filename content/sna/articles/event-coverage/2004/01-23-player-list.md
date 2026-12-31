@@ -2,7 +2,6 @@
 id: 2132sm61
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-23-player-list
 title: Player List
 published: '2004-01-23'
 column_slug: event-coverage

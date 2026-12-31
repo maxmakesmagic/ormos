@@ -2,7 +2,6 @@
 id: c9345drr
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0r64z4kg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-michael-doecke
 title: 'Draft 2: Michael Doecke'
 published: null
 column_slug: event-coverage

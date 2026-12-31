@@ -2,7 +2,6 @@
 id: cc8hc6cx
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-7-feature-match-jos-schreurs-vs-christoph-lippert
 title: 'Round 7 Feature Match: Jos Schreurs vs. Christoph Lippert'
 published: null
 column_slug: null

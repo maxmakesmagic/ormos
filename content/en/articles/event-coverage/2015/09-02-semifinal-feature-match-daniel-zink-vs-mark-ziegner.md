@@ -2,7 +2,6 @@
 id: d064ay03
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinal-feature-match-daniel-zink-vs-mark-ziegner
 title: 'Semifinal Feature Match: Daniel Zink vs. Mark Ziegner'
 published: '2015-09-02'
 column_slug: event-coverage

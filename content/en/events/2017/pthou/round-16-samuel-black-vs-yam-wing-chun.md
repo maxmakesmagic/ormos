@@ -2,7 +2,6 @@
 id: fxpegy2v
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-16-samuel-black-vs-yam-wing-chun
 title: 'Round 16: Samuel Black vs. Yam Wing Chun'
 published: '2017-07-29'
 column_slug: null

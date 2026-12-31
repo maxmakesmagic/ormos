@@ -2,7 +2,6 @@
 id: 86f6xy08
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/12-19-folk-of-the-non-pines
 title: Folk of the Non-Pines
 published: '2007-12-19'
 column_slug: savortheflavor

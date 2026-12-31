@@ -2,7 +2,6 @@
 id: kfqehej6
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-12-the-january-12-2017-update
 title: The January 12, 2017 Update
 published: '2017-01-12'
 column_slug: daily-magic-update

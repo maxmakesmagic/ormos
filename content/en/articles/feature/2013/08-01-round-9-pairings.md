@@ -2,7 +2,6 @@
 id: yk1cx410
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2013-08-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2a6qw9x2
 kind: event
 lang: it
-path: /it/events/2018/gptur18/final-standings
 title: Final Standings
 published: '2018-07-30'
 column_slug: null

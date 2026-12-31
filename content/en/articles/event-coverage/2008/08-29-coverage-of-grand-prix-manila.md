@@ -2,7 +2,6 @@
 id: 0zt0k05m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-coverage-of-grand-prix-manila
 title: Coverage of Grand Prix-Manila
 published: '2008-08-29'
 column_slug: event-coverage

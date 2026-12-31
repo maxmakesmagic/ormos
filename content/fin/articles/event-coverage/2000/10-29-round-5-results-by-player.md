@@ -2,7 +2,6 @@
 id: t43gjhhg
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-5-results-by-player
 title: Round 5 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cfsvaf5h
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-17-lurker-of-nivix
 title: Lurker of Nivix
 published: '2006-01-17'
 column_slug: arcana

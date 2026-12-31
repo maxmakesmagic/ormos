@@ -2,7 +2,6 @@
 id: y4k7gkpy
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/09-25-weapons-of-the-gods
 title: Weapons of the Gods
 published: '2013-09-25'
 column_slug: limitedinformation

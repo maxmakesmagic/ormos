@@ -2,7 +2,6 @@
 id: qhq5y8c2
 kind: event
 lang: en
-path: /en/events/2012/gplis12/floch-reins-supreme-in-lisbon
 title: Floch Reins Supreme in Lisbon
 published: '2012-12-02'
 column_slug: null

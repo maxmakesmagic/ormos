@@ -2,7 +2,6 @@
 id: 8svqa4tn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-11-ouphe-affection
 title: Ouphe Affection
 published: '2010-08-11'
 column_slug: arcana

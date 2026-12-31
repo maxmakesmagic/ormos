@@ -2,7 +2,6 @@
 id: cqjjbejh
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/09-10-not-just-for-kicks
 title: Not Just for Kicks
 published: '2009-09-10'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 34edv2t8
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-05-06'
 column_slug: null

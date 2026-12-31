@@ -2,7 +2,6 @@
 id: se00dhp0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-21-hero-complex
 title: Hero Complex
 published: '2013-10-21'
 column_slug: makingmagic

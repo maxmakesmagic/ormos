@@ -2,7 +2,6 @@
 id: 1nn2grr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-14-kyle-rose-vs-kamiel-cornelissen
 title: 'Round 14: Kyle Rose vs. Kamiel Cornelissen'
 published: '2002-11-09'
 column_slug: event-coverage

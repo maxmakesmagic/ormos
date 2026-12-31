@@ -2,7 +2,6 @@
 id: 5dp7gfd6
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/12-09-pro-tour-cup-holders
 title: Pro Tour Cup Holders
 published: '2011-12-09'
 column_slug: theweekthatwas

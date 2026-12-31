@@ -2,7 +2,6 @@
 id: wvgt04hj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-sealed-deck-sam-lau
 title: 'Sealed Deck: Sam Lau'
 published: '2003-03-29'
 column_slug: event-coverage

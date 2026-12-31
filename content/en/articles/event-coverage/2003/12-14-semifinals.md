@@ -2,7 +2,6 @@
 id: fkh83wsr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-semifinals
 title: 'Semifinals:'
 published: '2003-12-14'
 column_slug: event-coverage

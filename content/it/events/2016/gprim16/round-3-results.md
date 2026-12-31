@@ -2,7 +2,6 @@
 id: 92x399wm
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-08-13'
 column_slug: null

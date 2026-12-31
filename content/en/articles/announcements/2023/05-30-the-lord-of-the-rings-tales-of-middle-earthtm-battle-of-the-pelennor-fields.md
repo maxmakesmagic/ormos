@@ -2,7 +2,6 @@
 id: nrq8vky4
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-battle-of-the-pelennor-fields
 title: 'The Lord of the Rings: Tales of Middle-earth™ Battle of the Pelennor Fields
   Statement'
 published: '2023-05-30'

@@ -2,7 +2,6 @@
 id: 5zfv6ym3
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-23-noah-bradleys-notebook
 title: Noah Bradley's Notebook
 published: '2013-05-23'
 column_slug: arcana

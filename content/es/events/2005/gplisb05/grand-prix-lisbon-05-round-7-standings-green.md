@@ -2,7 +2,6 @@
 id: yetc563c
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-7-standings-green
 title: Grand Prix Lisbon 05 - Round 7 Standings (Green)
 published: null
 column_slug: null

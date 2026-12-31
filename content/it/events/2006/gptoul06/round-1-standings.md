@@ -2,7 +2,6 @@
 id: nt3qmwcn
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

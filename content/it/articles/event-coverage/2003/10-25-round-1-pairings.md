@@ -2,7 +2,6 @@
 id: ty55ysfe
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-1-pairings
 title: Round 1 Pairings
 published: '2003-10-25'
 column_slug: event-coverage

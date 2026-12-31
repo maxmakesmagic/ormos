@@ -2,7 +2,6 @@
 id: zs1q4b9z
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

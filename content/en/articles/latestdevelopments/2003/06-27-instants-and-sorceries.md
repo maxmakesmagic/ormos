@@ -2,7 +2,6 @@
 id: 32ryhgpr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/06-27-instants-and-sorceries
 title: Instants and Sorceries
 published: '2003-06-27'
 column_slug: latestdevelopments

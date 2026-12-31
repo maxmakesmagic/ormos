@@ -2,7 +2,6 @@
 id: dpbwnra7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-03-grand-prix-lille-round-6-resultsblue-bracket
 title: Grand Prix Lille Round 6 ResultsBlue Bracket
 published: '2012-03-03'
 column_slug: event-coverage

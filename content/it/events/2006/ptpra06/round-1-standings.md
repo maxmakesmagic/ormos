@@ -2,7 +2,6 @@
 id: rx4t8p1h
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

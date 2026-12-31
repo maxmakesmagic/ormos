@@ -2,7 +2,6 @@
 id: tbv63h8b
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-11-07/vintage-daily
 title: Vintage Daily
 published: '2015-11-07'
 column_slug: null

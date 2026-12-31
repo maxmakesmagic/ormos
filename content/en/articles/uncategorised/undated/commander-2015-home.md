@@ -2,7 +2,6 @@
 id: jj7dvh1w
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/commander-2015-home
 title: Commander 2015 Home
 published: null
 column_slug: uncategorised

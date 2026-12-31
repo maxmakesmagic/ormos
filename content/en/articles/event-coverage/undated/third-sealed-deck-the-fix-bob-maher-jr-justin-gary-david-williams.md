@@ -2,7 +2,6 @@
 id: v628smqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/third-sealed-deck-the-fix-bob-maher-jr-justin-gary-david-williams
 title: 'Third Sealed Deck: The Fix (Bob Maher, Jr.; Justin Gary; David Williams)'
 published: null
 column_slug: event-coverage

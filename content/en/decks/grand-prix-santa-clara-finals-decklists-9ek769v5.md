@@ -2,7 +2,6 @@
 id: 9ek769v5
 kind: deck
 lang: en
-path: /en/decks/grand-prix-santa-clara-finals-decklists-9ek769v5
 title: Grand Prix Santa Clara Finals Decklists
 published: 2018-01-08
 event_code: null

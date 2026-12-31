@@ -2,7 +2,6 @@
 id: gvp8dccq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-asia-pacific-championship-2000-fact-sheet
 title: Asia Pacific Championship 2000 Fact Sheet
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k7mptrak
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-12-vs-wessel-oomens
 title: 'Round 12: 鍛冶 友浩(埼玉) vs. Wessel Oomens(オランダ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: t1vmdzh6
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-10-designing-magic-the-gathering-doctor-whotm
 title: 'Designing Magic: The Gathering® – Doctor Who™'
 published: '2023-10-10'
 column_slug: feature

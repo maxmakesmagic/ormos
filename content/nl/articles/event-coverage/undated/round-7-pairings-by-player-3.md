@@ -2,7 +2,6 @@
 id: qpck4xhs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-pairings-by-player-3
 title: Round 7 Pairings (by Player)
 published: null
 column_slug: event-coverage

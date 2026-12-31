@@ -2,7 +2,6 @@
 id: asn59dcd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/03-29-week-in-review-219-26
 title: 'Week in Review: ２月19日～26日'
 published: '2003-03-29'
 column_slug: event-coverage

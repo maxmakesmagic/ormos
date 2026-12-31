@@ -2,7 +2,6 @@
 id: sfw91qhg
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-12
 title: Pairings Round 12
 published: '2008-11-21'
 column_slug: event-coverage

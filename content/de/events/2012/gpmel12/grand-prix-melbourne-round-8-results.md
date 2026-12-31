@@ -2,7 +2,6 @@
 id: tx20a1w5
 kind: event
 lang: de
-path: /de/events/2012/gpmel12/grand-prix-melbourne-round-8-results
 title: Grand Prix Melbourne Round 8 Results
 published: '2012-03-30'
 column_slug: null

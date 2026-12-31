@@ -2,7 +2,6 @@
 id: 9nghh7g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/01-21-worldwake-buy-a-box-promotion
 title: Worldwake Buy a Box Promotion
 published: '2010-01-21'
 column_slug: event-coverage

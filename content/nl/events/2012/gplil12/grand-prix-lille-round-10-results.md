@@ -2,7 +2,6 @@
 id: 1ssj496y
 kind: event
 lang: nl
-path: /nl/events/2012/gplil12/grand-prix-lille-round-10-results
 title: Grand Prix Lille Round 10 Results
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w7avp6e2
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/eternal-masters-information
 title: Eternal Masters Information
 published: null
 column_slug: uncategorised

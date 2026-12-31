@@ -2,7 +2,6 @@
 id: 64tqn3ht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-14-good-start-poor-finish
 title: 'Round 14: Good Start, Poor Finish'
 published: '2006-05-06'
 column_slug: event-coverage

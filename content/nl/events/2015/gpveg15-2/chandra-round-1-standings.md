@@ -2,7 +2,6 @@
 id: h644nnmh
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/chandra-round-1-standings
 title: CHANDRA ROUND 1 STANDINGS
 published: '2015-05-30'
 column_slug: null

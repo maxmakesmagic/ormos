@@ -2,7 +2,6 @@
 id: 9n8xxnwd
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-06-21'
 column_slug: null

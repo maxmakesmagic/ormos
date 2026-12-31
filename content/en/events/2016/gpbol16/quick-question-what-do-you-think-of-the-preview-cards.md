@@ -2,7 +2,6 @@
 id: e7eh338z
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/quick-question-what-do-you-think-of-the-preview-cards
 title: 'Quick Question: What Do You Think of the Preview Cards?'
 published: '2016-03-06'
 column_slug: null

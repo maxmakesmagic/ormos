@@ -2,7 +2,6 @@
 id: 0p5t3gve
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-kyle-rose-vs-darwin-kastle
 title: 'Round 10: Kyle Rose vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

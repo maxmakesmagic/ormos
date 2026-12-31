@@ -2,7 +2,6 @@
 id: 0g8yt089
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-4-nicolai-herzog-vs-mattias-jorstedt
 title: 'Gateway Round 4: Nicolai Herzog vs. Mattias Jorstedt'
 published: '2000-01-01'
 column_slug: event-coverage

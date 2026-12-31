@@ -2,7 +2,6 @@
 id: vrbmgpef
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-draft-report-vs-2
 title: 'Draft Report: 日本代表 vs. 中国代表と、チームロチェスターの基本概念'
 published: '2005-12-03'
 column_slug: event-coverage

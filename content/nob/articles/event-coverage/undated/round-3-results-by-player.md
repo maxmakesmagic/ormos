@@ -2,7 +2,6 @@
 id: 5bjqb24t
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-3-results-by-player
 title: Round 3 Results (by Player)
 published: null
 column_slug: event-coverage

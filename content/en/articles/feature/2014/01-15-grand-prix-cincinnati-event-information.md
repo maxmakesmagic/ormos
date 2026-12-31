@@ -2,7 +2,6 @@
 id: jadjh1s9
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-15-grand-prix-cincinnati-event-information
 title: Grand Prix Cincinnati Event Information
 published: '2014-01-15'
 column_slug: feature

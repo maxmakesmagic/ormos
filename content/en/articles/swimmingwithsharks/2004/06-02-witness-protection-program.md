@@ -2,7 +2,6 @@
 id: xa4h2m76
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/06-02-witness-protection-program
 title: Witness Protection Program
 published: '2004-06-02'
 column_slug: swimmingwithsharks

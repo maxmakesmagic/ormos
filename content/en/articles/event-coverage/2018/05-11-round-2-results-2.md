@@ -2,7 +2,6 @@
 id: w6xkk219
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-2-results-2
 title: Round 2 Results
 published: '2018-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g23fx2k9
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/09-25-wallpaper-of-the-week-nykthos-shrine-to-nyx
 title: 'Wallpaper of the Week: Nykthos, Shrine to Nyx'
 published: '2013-09-25'
 column_slug: wallpapers

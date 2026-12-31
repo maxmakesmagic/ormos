@@ -2,7 +2,6 @@
 id: vr971bc3
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

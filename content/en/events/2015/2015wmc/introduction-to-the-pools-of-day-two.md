@@ -2,7 +2,6 @@
 id: v0g4p82j
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/introduction-to-the-pools-of-day-two
 title: Introduction to the Pools of Day Two
 published: '2015-12-12'
 column_slug: null

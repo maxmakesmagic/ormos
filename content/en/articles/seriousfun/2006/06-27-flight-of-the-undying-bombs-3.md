@@ -2,7 +2,6 @@
 id: zmqb6shf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs-3
 title: Flight Of The Undying Bombs
 published: '2006-06-27'
 column_slug: seriousfun

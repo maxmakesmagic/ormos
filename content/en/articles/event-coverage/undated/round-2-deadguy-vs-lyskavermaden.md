@@ -2,7 +2,6 @@
 id: 1megk92t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-deadguy-vs-lyskavermaden
 title: 'Round 2: Deadguy vs. Lyskavermaden'
 published: null
 column_slug: event-coverage

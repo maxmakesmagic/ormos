@@ -2,7 +2,6 @@
 id: 312d5pc5
 kind: article
 lang: en
-path: /en/articles/rules-update/2003/09-02-rules-for-equipment
 title: Rules for Equipment
 published: '2003-09-02'
 column_slug: rules-update

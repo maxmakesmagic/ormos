@@ -2,7 +2,6 @@
 id: wkdvzzfn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-2-standings
 title: PINK ROUND 2 STANDINGS
 published: '2014-03-09'
 column_slug: feature

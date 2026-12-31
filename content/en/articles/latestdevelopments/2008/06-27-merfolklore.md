@@ -2,7 +2,6 @@
 id: n3bczdmn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/06-27-merfolklore
 title: MerFolklore
 published: '2008-06-27'
 column_slug: latestdevelopments

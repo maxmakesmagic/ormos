@@ -2,7 +2,6 @@
 id: drcg9cw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-16-round-1-pairings
 title: Round 1 Pairings
 published: '2005-07-16'
 column_slug: event-coverage

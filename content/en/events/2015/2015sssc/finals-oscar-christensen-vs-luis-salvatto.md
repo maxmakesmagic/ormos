@@ -2,7 +2,6 @@
 id: 27hay374
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/finals-oscar-christensen-vs-luis-salvatto
 title: 'FINALS: OSCAR CHRISTENSEN VS. LUIS SALVATTO'
 published: '2015-01-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v9qhpskv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-12-standings
 title: Round 12 Standings
 published: '2005-12-01'
 column_slug: event-coverage

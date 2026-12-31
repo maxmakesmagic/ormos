@@ -2,7 +2,6 @@
 id: mx65x7en
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-07-18'
 column_slug: null

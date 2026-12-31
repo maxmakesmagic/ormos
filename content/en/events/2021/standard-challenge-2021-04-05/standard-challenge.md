@@ -2,7 +2,6 @@
 id: nym0v9sn
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-04-05/standard-challenge
 title: Standard Challenge
 published: '2021-04-05'
 column_slug: null

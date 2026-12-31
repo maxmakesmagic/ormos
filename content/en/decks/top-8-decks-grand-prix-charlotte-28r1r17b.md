@@ -2,7 +2,6 @@
 id: 28r1r17b
 kind: deck
 lang: en
-path: /en/decks/top-8-decks-grand-prix-charlotte-28r1r17b
 title: Top 8 Decks - Grand Prix Charlotte
 published: 2016-05-22
 event_code: null

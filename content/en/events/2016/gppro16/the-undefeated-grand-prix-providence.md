@@ -2,7 +2,6 @@
 id: 8g5q6t9n
 kind: event
 lang: en
-path: /en/events/2016/gppro16/the-undefeated-grand-prix-providence
 title: The Undefeated – Grand Prix Providence
 published: '2016-10-22'
 column_slug: null

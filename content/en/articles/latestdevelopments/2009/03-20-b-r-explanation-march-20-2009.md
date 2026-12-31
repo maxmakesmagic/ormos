@@ -2,7 +2,6 @@
 id: 64t09t6t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/03-20-b-r-explanation-march-20-2009
 title: 'B&R Explanation: March 20, 2009'
 published: '2009-03-20'
 column_slug: latestdevelopments

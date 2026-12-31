@@ -2,7 +2,6 @@
 id: 28a3rzt1
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-semifinals-brian-kibler-vs-william-jensen
 title: 'Semifinals: Brian Kibler vs. William Jensen'
 published: '2016-01-04'
 column_slug: feature

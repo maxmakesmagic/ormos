@@ -2,7 +2,6 @@
 id: eyvez99d
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/02-07-mtg-arena-state-of-the-game-february-2020
 title: 'MTG Arena: State of the Game – February 2020'
 published: '2020-02-07'
 column_slug: mtg-arena

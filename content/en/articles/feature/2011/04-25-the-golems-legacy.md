@@ -2,7 +2,6 @@
 id: 50ykzycd
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-25-the-golems-legacy
 title: The Golem's Legacy
 published: '2011-04-25'
 column_slug: feature

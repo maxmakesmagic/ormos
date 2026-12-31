@@ -2,7 +2,6 @@
 id: gebwcgkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/martells-victory-lingers-in-indianapolis
 title: Martell’s Victory Lingers in Indianapolis
 published: null
 column_slug: event-coverage

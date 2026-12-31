@@ -2,7 +2,6 @@
 id: p3p8vs29
 kind: event
 lang: de
-path: /de/events/2020/gplyo17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-11-25'
 column_slug: null

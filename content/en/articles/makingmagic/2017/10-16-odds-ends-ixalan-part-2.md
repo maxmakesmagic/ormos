@@ -2,7 +2,6 @@
 id: hz1bs4k8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/10-16-odds-ends-ixalan-part-2
 title: 'Odds & Ends: Ixalan, Part 2'
 published: '2017-10-16'
 column_slug: makingmagic

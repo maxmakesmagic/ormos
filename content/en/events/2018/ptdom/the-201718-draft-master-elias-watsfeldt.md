@@ -2,7 +2,6 @@
 id: pxhnnc50
 kind: event
 lang: en
-path: /en/events/2018/ptdom/the-201718-draft-master-elias-watsfeldt
 title: 'The 2017–18 Draft Master: Elias Watsfeldt'
 published: '2018-06-02'
 column_slug: null

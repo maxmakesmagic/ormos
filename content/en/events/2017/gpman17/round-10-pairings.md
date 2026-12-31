@@ -2,7 +2,6 @@
 id: 2wex9n9d
 kind: event
 lang: en
-path: /en/events/2017/gpman17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-06-04'
 column_slug: null

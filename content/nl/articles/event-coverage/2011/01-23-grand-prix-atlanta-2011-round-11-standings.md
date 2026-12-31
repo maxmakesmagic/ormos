@@ -2,7 +2,6 @@
 id: k76949a6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/01-23-grand-prix-atlanta-2011-round-11-standings
 title: Grand Prix Atlanta 2011 Round 11 Standings
 published: '2011-01-23'
 column_slug: event-coverage

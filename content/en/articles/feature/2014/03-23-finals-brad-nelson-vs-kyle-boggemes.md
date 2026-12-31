@@ -2,7 +2,6 @@
 id: ex2amm6z
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-finals-brad-nelson-vs-kyle-boggemes
 title: FINALS - BRAD NELSON VS. KYLE BOGGEMES
 published: '2014-03-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e6p0z06b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-22-deck-breakdown-card-counts-of-the-top-50-decks
 title: 'Deck Breakdown: Card Counts of the Top 50 Decks'
 published: '2007-04-22'
 column_slug: event-coverage

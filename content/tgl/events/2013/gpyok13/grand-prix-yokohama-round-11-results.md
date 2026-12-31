@@ -2,7 +2,6 @@
 id: w7zz2rzj
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-11-results
 title: Grand Prix Yokohama Round 11 Results
 published: '2013-03-03'
 column_slug: null

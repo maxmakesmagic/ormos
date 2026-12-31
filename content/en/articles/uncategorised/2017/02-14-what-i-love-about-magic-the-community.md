@@ -2,7 +2,6 @@
 id: 4k7w4c15
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-14-what-i-love-about-magic-the-community
 title: 'What I Love About Magic: The Community'
 published: '2017-02-14'
 column_slug: uncategorised

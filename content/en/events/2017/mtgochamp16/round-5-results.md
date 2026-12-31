@@ -2,7 +2,6 @@
 id: wfb6n676
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-03-03'
 column_slug: null

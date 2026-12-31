@@ -2,7 +2,6 @@
 id: q28jttwb
 kind: event
 lang: it
-path: /it/events/2002/euro02/european-championship-player-list
 title: European Championship Player List
 published: null
 column_slug: null

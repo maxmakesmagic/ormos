@@ -2,7 +2,6 @@
 id: gjzf9gk0
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-7-results
 title: Round 7 Results
 published: '2018-11-15'
 column_slug: null

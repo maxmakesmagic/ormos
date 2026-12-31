@@ -2,7 +2,6 @@
 id: rnadqc8q
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-10-28'
 column_slug: null

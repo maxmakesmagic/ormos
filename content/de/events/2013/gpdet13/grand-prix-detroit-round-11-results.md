@@ -2,7 +2,6 @@
 id: gvwjqhx8
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-11-results
 title: Grand Prix Detroit Round 11 Results
 published: '2013-09-15'
 column_slug: null

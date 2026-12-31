@@ -2,7 +2,6 @@
 id: xc6xsr5s
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-14-standings
 title: 'Grand-Prix Hanover: Round 14 Standings'
 published: '2009-02-21'
 column_slug: null

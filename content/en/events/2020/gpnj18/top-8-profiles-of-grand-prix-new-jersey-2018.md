@@ -2,7 +2,6 @@
 id: t6czsvfw
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/top-8-profiles-of-grand-prix-new-jersey-2018
 title: Top 8 Profiles of Grand Prix New Jersey 2018
 published: '2018-10-28'
 column_slug: null

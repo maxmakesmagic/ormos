@@ -2,7 +2,6 @@
 id: hactg7yk
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-03-duel-decks-knights-vs-dragons
 title: 'Duel Decks: Knights vs. Dragons'
 published: '2010-11-03'
 column_slug: feature

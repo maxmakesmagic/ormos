@@ -2,7 +2,6 @@
 id: ps54wa1g
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-07-28/legacy-daily
 title: Legacy Daily
 published: '2015-07-28'
 column_slug: null

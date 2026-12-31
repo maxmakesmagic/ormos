@@ -2,7 +2,6 @@
 id: 96fq3erb
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-9-matias-bollati-vs-rodrigo-sanchez
 title: 'Ronda 9: Matias Bollati vs. Rodrigo Sanchez'
 published: '2000-01-01'
 column_slug: event-coverage

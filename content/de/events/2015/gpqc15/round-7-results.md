@@ -2,7 +2,6 @@
 id: j9bd3018
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-7-results
 title: Round 7 Results
 published: '2015-10-24'
 column_slug: null

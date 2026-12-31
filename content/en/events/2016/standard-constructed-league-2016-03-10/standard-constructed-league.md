@@ -2,7 +2,6 @@
 id: em6ycz8c
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-03-10/standard-constructed-league
 title: Standard Constructed League
 published: '2016-03-10'
 column_slug: null

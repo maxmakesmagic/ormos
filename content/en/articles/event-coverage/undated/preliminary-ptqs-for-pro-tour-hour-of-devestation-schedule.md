@@ -2,7 +2,6 @@
 id: bj5y22f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-hour-of-devestation-schedule
 title: Preliminary PTQs for Pro Tour Hour of Devestation Schedule
 published: null
 column_slug: event-coverage

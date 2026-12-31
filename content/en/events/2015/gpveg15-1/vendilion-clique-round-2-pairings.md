@@ -2,7 +2,6 @@
 id: ph0ky7xr
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/vendilion-clique-round-2-pairings
 title: VENDILION CLIQUE ROUND 2 PAIRINGS
 published: '2015-05-30'
 column_slug: null

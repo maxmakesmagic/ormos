@@ -2,7 +2,6 @@
 id: sj45reby
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-grand-prix-melbourne-2014-round-10-standings
 title: GRAND PRIX MELBOURNE 2014 ROUND 10 STANDINGS
 published: '2014-03-03'
 column_slug: feature

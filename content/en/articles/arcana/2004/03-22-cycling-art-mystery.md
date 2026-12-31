@@ -2,7 +2,6 @@
 id: 48pddgpw
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-22-cycling-art-mystery
 title: Cycling art mystery
 published: '2004-03-22'
 column_slug: arcana

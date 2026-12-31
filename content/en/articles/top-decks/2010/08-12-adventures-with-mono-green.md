@@ -2,7 +2,6 @@
 id: vdg9sqrj
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/08-12-adventures-with-mono-green
 title: Adventures with Mono-Green
 published: '2010-08-12'
 column_slug: top-decks

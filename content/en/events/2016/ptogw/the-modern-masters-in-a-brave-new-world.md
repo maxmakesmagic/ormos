@@ -2,7 +2,6 @@
 id: a713bfvh
 kind: event
 lang: en
-path: /en/events/2016/ptogw/the-modern-masters-in-a-brave-new-world
 title: The Modern Masters in a Brave New World
 published: '2016-02-06'
 column_slug: null

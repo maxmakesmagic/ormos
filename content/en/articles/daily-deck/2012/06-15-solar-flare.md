@@ -2,7 +2,6 @@
 id: g34jh6t0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-15-solar-flare
 title: Solar Flare
 published: '2012-06-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8a8qr5fq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentblue-bracket-round-4-standings
 title: Grand Prix GhentBlue Bracket Round 4 Standings
 published: '2012-07-21'
 column_slug: event-coverage

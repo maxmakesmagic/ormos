@@ -2,7 +2,6 @@
 id: d3aysnht
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-02-28/modern-preliminary
 title: Modern Preliminary
 published: '2020-02-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jwb3ehn2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-01-haakon-rock
 title: Haakon Rock
 published: '2012-02-01'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1q6wvkgj
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-4-blue-standings
 title: Grand Prix Paris Round 4 Blue Standings
 published: '2011-02-12'
 column_slug: null

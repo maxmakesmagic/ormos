@@ -2,7 +2,6 @@
 id: b1f09n54
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 758hdasg
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-10-the-ikoria-lair-of-behemoths-story-on-cards
 title: 'The Ikoria: Lair of Behemoths Story on Cards'
 published: '2020-04-10'
 column_slug: feature

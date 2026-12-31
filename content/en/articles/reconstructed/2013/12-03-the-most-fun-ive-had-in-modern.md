@@ -2,7 +2,6 @@
 id: rh1f9p8v
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/12-03-the-most-fun-ive-had-in-modern
 title: The Most Fun I've Had in Modern
 published: '2013-12-03'
 column_slug: reconstructed

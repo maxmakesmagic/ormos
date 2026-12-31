@@ -2,7 +2,6 @@
 id: v7zsezw4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-2002-world-championships-judge-list
 title: 2002 World Championships Judge List
 published: '2002-08-13'
 column_slug: event-coverage

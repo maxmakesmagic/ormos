@@ -2,7 +2,6 @@
 id: nm7rad6r
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-09-11'
 column_slug: null

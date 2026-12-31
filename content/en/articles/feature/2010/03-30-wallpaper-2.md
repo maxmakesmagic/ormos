@@ -2,7 +2,6 @@
 id: dragkpwa
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-30-wallpaper-2
 title: Wallpaper 2
 published: '2010-03-30'
 column_slug: feature

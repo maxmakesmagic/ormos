@@ -2,7 +2,6 @@
 id: zznj2exn
 kind: event
 lang: en
-path: /en/events/2007/usnat07/quarterfinals-the-big-topdeck
 title: 'Quarterfinals: The Big Topdeck'
 published: null
 column_slug: null

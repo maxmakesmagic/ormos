@@ -2,7 +2,6 @@
 id: vjs3jvrg
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/deck-tech-jacob-wilson
 title: 'DECK TECH: JACOB WILSON'
 published: '2014-09-07'
 column_slug: null

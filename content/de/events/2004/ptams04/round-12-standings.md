@@ -2,7 +2,6 @@
 id: mpfg14ev
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

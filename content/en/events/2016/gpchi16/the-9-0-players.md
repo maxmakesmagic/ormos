@@ -2,7 +2,6 @@
 id: wa36bjv2
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/the-9-0-players
 title: The 9-0 Players
 published: '2016-11-26'
 column_slug: null

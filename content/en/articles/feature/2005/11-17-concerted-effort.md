@@ -2,7 +2,6 @@
 id: k3crnmwp
 kind: article
 lang: en
-path: /en/articles/feature/2005/11-17-concerted-effort
 title: Concerted Effort
 published: '2005-11-17'
 column_slug: feature

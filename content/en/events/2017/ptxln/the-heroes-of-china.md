@@ -2,7 +2,6 @@
 id: r53tdjqh
 kind: event
 lang: en
-path: /en/events/2017/ptxln/the-heroes-of-china
 title: The Heroes of China
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hm2tcmx5
 kind: event
 lang: de
-path: /de/events/2012/gpind12/grand-prix-indianapolis-round-8-pairings
 title: Grand Prix Indianapolis Round 8 Pairings
 published: '2012-03-10'
 column_slug: null

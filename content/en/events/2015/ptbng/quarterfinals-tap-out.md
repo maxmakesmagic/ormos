@@ -2,7 +2,6 @@
 id: g0dvqgfp
 kind: event
 lang: en
-path: /en/events/2015/ptbng/quarterfinals-tap-out
 title: 'Quarterfinals: Tap Out'
 published: '2014-02-22'
 column_slug: null

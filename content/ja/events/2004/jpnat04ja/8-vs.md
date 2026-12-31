@@ -2,7 +2,6 @@
 id: 5xtf16j4
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/8-vs
 title: 'ラウンド 8: 黒田 正城 vs. 森田 雅彦'
 published: null
 column_slug: null

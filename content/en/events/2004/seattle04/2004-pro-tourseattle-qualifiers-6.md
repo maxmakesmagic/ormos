@@ -2,7 +2,6 @@
 id: f2kq0ceh
 kind: event
 lang: en
-path: /en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6
 title: 2004 Pro Tour–Seattle Qualifiers
 published: null
 column_slug: null

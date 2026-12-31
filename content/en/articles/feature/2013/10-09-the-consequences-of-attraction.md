@@ -2,7 +2,6 @@
 id: sahs5b6z
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-09-the-consequences-of-attraction
 title: The Consequences of Attraction
 published: '2013-10-09'
 column_slug: feature

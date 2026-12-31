@@ -2,7 +2,6 @@
 id: ep03zj2n
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/04-13-magic-online-announcements-april-13-2021
 title: Magic Online Announcements, April 13, 2021
 published: '2021-04-13'
 column_slug: magiconline

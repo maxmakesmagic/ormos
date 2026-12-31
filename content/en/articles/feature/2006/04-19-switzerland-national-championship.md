@@ -2,7 +2,6 @@
 id: 5jfr0y25
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-19-switzerland-national-championship
 title: Switzerland National Championship
 published: '2006-04-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wf5hqp05
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-13-introducing-the-pit-fighter-legends
 title: Introducing the Pit Fighter Legends
 published: '2002-09-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n5j28xj1
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-02-ach-hans-run-its-the-sneaky-people-from-magicthe-gathering-com
 title: Ach! Hans, run! It's the sneaky people from magicthe gathering.com!
 published: '2004-04-02'
 column_slug: feature

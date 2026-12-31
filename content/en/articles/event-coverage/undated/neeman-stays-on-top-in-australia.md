@@ -2,7 +2,6 @@
 id: axrjnf37
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/neeman-stays-on-top-in-australia
 title: Neeman Stays on Top in Australia
 published: null
 column_slug: event-coverage

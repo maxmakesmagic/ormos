@@ -2,7 +2,6 @@
 id: v618604c
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-15-results
 title: Grand Prix Atlanta 2014 Coverage Round 15 Results
 published: '2014-05-25'
 column_slug: null

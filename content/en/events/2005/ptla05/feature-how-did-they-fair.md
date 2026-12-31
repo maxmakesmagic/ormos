@@ -2,7 +2,6 @@
 id: cjst6t5k
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-how-did-they-fair
 title: 'Feature: How Did They Fair ?'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e2x7w6de
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-1-pairings-by-player
 title: Round 1 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

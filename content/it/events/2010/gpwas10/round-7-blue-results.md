@@ -2,7 +2,6 @@
 id: 1nw83857
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-7-blue-results
 title: Round 7 Blue Results
 published: '2010-05-22'
 column_slug: null

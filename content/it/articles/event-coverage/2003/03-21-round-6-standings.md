@@ -2,7 +2,6 @@
 id: xt015jmy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/03-21-round-6-standings
 title: Round 6 Standings
 published: '2003-03-21'
 column_slug: event-coverage

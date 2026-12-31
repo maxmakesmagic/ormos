@@ -2,7 +2,6 @@
 id: mhx6bx9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-live-coverage-of-2003-wizards-of-the-coast-invitational
 title: Live Coverage of 2003 Wizards of the Coast Invitational
 published: '2003-02-28'
 column_slug: event-coverage

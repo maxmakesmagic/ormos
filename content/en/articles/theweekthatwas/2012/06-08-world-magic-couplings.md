@@ -2,7 +2,6 @@
 id: 7vtzfxrv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/06-08-world-magic-couplings
 title: World Magic Couplings
 published: '2012-06-08'
 column_slug: theweekthatwas

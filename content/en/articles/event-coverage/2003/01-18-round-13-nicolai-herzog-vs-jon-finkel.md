@@ -2,7 +2,6 @@
 id: xp1v11w8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-13-nicolai-herzog-vs-jon-finkel
 title: 'Round 13: Nicolai Herzog vs. Jon Finkel'
 published: '2003-01-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: emdcw69t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-20-round-13-standings
 title: Round 13 Standings
 published: '2007-10-20'
 column_slug: event-coverage

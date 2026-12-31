@@ -2,7 +2,6 @@
 id: pj58t7zb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-video-deck-tech-elves-with-gaudenis-vidugiris
 title: Video Deck Tech - Elves with Gaudenis Vidugiris
 published: '2013-08-02'
 column_slug: event-coverage

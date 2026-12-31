@@ -2,7 +2,6 @@
 id: gyehywh9
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-10-nathan-holiday-vs-william-jensen
 title: 'ROUND 10: NATHAN HOLIDAY VS. WILLIAM JENSEN'
 published: '2014-05-25'
 column_slug: feature

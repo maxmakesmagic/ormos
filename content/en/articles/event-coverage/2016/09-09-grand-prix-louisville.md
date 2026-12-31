@@ -2,7 +2,6 @@
 id: eeg36012
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/09-09-grand-prix-louisville
 title: Grand Prix Louisville
 published: '2016-09-09'
 column_slug: event-coverage

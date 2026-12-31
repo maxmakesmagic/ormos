@@ -2,7 +2,6 @@
 id: my9ykky4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/yukuhiro-smashes-singapore
 title: Yukuhiro Smashes Singapore!
 published: null
 column_slug: event-coverage

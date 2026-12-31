@@ -2,7 +2,6 @@
 id: 6b6gb7tc
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

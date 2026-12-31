@@ -2,7 +2,6 @@
 id: fgd7s508
 kind: event
 lang: en
-path: /en/events/2003/ehi03/build-a-better-mousetrap-recap
 title: Build a Better Mousetrap Recap
 published: null
 column_slug: null

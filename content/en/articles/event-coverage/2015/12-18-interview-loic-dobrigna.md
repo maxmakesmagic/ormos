@@ -2,7 +2,6 @@
 id: 0f790xnv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-interview-loic-dobrigna
 title: 'Interview: Loic Dobrigna'
 published: '2015-12-18'
 column_slug: event-coverage

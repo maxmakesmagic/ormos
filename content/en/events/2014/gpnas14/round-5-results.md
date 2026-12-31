@@ -2,7 +2,6 @@
 id: t8167vqf
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-11-02'
 column_slug: null

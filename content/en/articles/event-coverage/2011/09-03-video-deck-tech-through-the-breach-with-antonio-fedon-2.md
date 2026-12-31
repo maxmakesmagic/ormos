@@ -2,7 +2,6 @@
 id: g72m1yg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-video-deck-tech-through-the-breach-with-antonio-fedon-2
 title: 'Video Deck Tech: Through the Breach with Antonio Fedon'
 published: '2011-09-03'
 column_slug: event-coverage

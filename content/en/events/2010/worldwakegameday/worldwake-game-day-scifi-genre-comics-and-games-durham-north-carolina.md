@@ -2,7 +2,6 @@
 id: 33ys436g
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-scifi-genre-comics-and-games-durham-north-carolina
 title: 'Worldwake Game Day: SciFi Genre Comics and Games, Durham, North Carolina'
 published: null
 column_slug: null

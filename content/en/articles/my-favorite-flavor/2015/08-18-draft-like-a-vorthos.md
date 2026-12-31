@@ -2,7 +2,6 @@
 id: 13w1xgd2
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/08-18-draft-like-a-vorthos
 title: Draft Like a Vorthos
 published: '2015-08-18'
 column_slug: my-favorite-flavor

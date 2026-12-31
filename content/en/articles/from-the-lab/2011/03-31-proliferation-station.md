@@ -2,7 +2,6 @@
 id: hj55f8qd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/03-31-proliferation-station
 title: Proliferation Station
 published: '2011-03-31'
 column_slug: from-the-lab

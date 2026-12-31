@@ -2,7 +2,6 @@
 id: cd8zq8bh
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/08-12-modern-comes-to-magic-online
 title: Modern Comes to Magic Online
 published: '2011-08-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: hhwp9knv
 kind: event
 lang: de
-path: /de/events/2007/gernat07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

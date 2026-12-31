@@ -2,7 +2,6 @@
 id: za8j70c1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-sigurd-eskeland-norway-vs-jan-tomcani-slovakia
 title: 'Round 10: Sigurd Eskeland (Norway) vs. Jan Tomcani (Slovakia)'
 published: '2015-12-16'
 column_slug: event-coverage

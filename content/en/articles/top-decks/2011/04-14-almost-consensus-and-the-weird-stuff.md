@@ -2,7 +2,6 @@
 id: 5j0ts4w8
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/04-14-almost-consensus-and-the-weird-stuff
 title: Almost Consensus... And the Weird Stuff
 published: '2011-04-14'
 column_slug: top-decks

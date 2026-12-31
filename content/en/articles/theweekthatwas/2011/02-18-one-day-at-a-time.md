@@ -2,7 +2,6 @@
 id: 55ts2z6y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/02-18-one-day-at-a-time
 title: One Day At a Time
 published: '2011-02-18'
 column_slug: theweekthatwas

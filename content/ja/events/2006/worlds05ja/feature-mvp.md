@@ -2,7 +2,6 @@
 id: rd1wbk1z
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-mvp
 title: 'Feature: 勝負駆けとMVP争い'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rd4zn6e4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-round-2-pairings
 title: Round 2 Pairings
 published: '2004-08-14'
 column_slug: event-coverage

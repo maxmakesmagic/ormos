@@ -2,7 +2,6 @@
 id: 72vd1wqc
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-for-yokohama
 title: Fantasy Pro Tour for Yokohama
 published: '2003-05-05'
 column_slug: null

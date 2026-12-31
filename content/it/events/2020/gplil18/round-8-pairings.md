@@ -2,7 +2,6 @@
 id: k7gs074e
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 87cg33md
 kind: event
 lang: en
-path: /en/events/2003/natfra03/quarterfinals-antoine-menard-vs-farid-meraghni
 title: 'Quarterfinals: Antoine Menard vs. Farid Meraghni'
 published: null
 column_slug: null

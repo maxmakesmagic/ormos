@@ -2,7 +2,6 @@
 id: 7xs8excw
 kind: event
 lang: it
-path: /it/events/2006/torino06/grand-prix-torino
 title: Grand Prix - Torino
 published: null
 column_slug: null

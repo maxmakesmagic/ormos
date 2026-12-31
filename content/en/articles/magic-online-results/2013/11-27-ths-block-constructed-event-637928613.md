@@ -2,7 +2,6 @@
 id: cezzcfnd
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/11-27-ths-block-constructed-event-637928613
 title: 'THS Block Constructed Event #637928613'
 published: '2013-11-27'
 column_slug: magic-online-results

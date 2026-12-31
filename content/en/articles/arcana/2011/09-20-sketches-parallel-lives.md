@@ -2,7 +2,6 @@
 id: pef631pm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-20-sketches-parallel-lives
 title: 'Sketches: Parallel Lives'
 published: '2011-09-20'
 column_slug: arcana

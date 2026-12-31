@@ -2,7 +2,6 @@
 id: 9501fgw2
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/10-17-digging-through-jeskai
 title: Digging Through Jeskai
 published: '2014-10-17'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: y1s98j4g
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-pairings-5
 title: Round 3 Pairings
 published: null
 column_slug: null

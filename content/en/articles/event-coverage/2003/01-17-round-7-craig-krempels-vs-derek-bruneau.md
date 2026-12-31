@@ -2,7 +2,6 @@
 id: vba61pbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-7-craig-krempels-vs-derek-bruneau
 title: 'Round 7: Craig Krempels vs. Derek Bruneau'
 published: '2003-01-17'
 column_slug: event-coverage

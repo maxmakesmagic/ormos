@@ -2,7 +2,6 @@
 id: ab4prmjp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-rochester-or-no
 title: Rochester or No?
 published: '2003-01-17'
 column_slug: event-coverage

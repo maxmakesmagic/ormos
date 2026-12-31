@@ -2,7 +2,6 @@
 id: xrzt1f7r
 kind: event
 lang: en
-path: /en/events/2012/gporl12/its-a-brewers-world-at-grand-prix-orlando
 title: It's a Brewer's World at Grand Prix Orlando
 published: '2012-01-15'
 column_slug: null

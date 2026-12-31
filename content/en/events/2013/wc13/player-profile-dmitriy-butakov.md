@@ -2,7 +2,6 @@
 id: wdhezhya
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-dmitriy-butakov
 title: 'Player Profile: Dmitriy Butakov'
 published: null
 column_slug: null

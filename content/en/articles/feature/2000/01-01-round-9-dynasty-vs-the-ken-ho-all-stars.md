@@ -2,7 +2,6 @@
 id: p47en9f8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-dynasty-vs-the-ken-ho-all-stars
 title: 'Round 9: Dynasty vs. The Ken Ho All-Stars'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k5z8h296
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-02-03'
 column_slug: null

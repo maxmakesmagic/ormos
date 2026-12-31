@@ -2,7 +2,6 @@
 id: e26p5330
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-12-standings
 title: Grand Prix Lisbon 05 - Round 12 Standings
 published: null
 column_slug: null

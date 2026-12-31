@@ -2,7 +2,6 @@
 id: 1qmfrf41
 kind: event
 lang: es
-path: /es/events/2012/gpcr12/grand-prix-costa-rica-final-standings
 title: Grand Prix Costa Rica Final Standings
 published: '2012-09-16'
 column_slug: null

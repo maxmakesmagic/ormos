@@ -2,7 +2,6 @@
 id: 34xtsdbv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-03-born-to-be-compiled-part-2
 title: Born to be Compiled, Part 2
 published: '2014-02-03'
 column_slug: makingmagic

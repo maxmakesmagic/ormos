@@ -2,7 +2,6 @@
 id: pcyhje6f
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

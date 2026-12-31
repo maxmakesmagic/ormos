@@ -2,7 +2,6 @@
 id: ssfs5x9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-pro-tour-osaka-photos
 title: Pro Tour Osaka Photos
 published: '2002-03-14'
 column_slug: event-coverage

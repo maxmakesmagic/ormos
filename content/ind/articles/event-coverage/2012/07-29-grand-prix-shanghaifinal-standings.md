@@ -2,7 +2,6 @@
 id: 3yes41wy
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-29-grand-prix-shanghaifinal-standings
 title: Grand Prix ShanghaiFinal Standings
 published: '2012-07-29'
 column_slug: event-coverage

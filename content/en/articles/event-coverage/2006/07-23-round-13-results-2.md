@@ -2,7 +2,6 @@
 id: dbdrpdgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-23-round-13-results-2
 title: Round 13 Results
 published: '2006-07-23'
 column_slug: event-coverage

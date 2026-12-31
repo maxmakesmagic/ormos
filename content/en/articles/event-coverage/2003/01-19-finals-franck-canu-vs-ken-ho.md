@@ -2,7 +2,6 @@
 id: 55ktf63c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-finals-franck-canu-vs-ken-ho
 title: 'Finals: Franck Canu vs. Ken Ho'
 published: '2003-01-19'
 column_slug: event-coverage

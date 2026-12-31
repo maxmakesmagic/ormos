@@ -2,7 +2,6 @@
 id: c4bg7w4t
 kind: article
 lang: en
-path: /en/articles/askwizards/2002/03-01-ask-wizards-march-2002
 title: Ask Wizards - March, 2002
 published: '2002-03-01'
 column_slug: askwizards

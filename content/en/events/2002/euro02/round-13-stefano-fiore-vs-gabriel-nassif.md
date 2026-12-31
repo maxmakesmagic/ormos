@@ -2,7 +2,6 @@
 id: bg5ppv5e
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-13-stefano-fiore-vs-gabriel-nassif
 title: 'Round 13: Stefano Fiore vs. Gabriel Nassif'
 published: null
 column_slug: null

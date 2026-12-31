@@ -2,7 +2,6 @@
 id: 943zyt0y
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-03-magic-the-gathering-doctor-whotm-mechanics
 title: 'Magic: The Gathering® – Doctor Who™ Mechanics'
 published: '2023-10-03'
 column_slug: feature

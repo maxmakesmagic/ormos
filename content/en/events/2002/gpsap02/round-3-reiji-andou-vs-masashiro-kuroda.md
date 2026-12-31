@@ -2,7 +2,6 @@
 id: 6d3jz7q4
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-3-reiji-andou-vs-masashiro-kuroda
 title: 'Round 3: Reiji Andou vs. Masashiro Kuroda'
 published: null
 column_slug: null

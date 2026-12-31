@@ -2,7 +2,6 @@
 id: p5aatd9c
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-20'
 column_slug: null

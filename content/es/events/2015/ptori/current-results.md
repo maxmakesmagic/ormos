@@ -2,7 +2,6 @@
 id: rz3cjj1z
 kind: event
 lang: es
-path: /es/events/2015/ptori/current-results
 title: CURRENT RESULTS
 published: '2015-07-31'
 column_slug: null

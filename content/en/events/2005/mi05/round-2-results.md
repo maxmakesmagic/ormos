@@ -2,7 +2,6 @@
 id: z949bj88
 kind: event
 lang: en
-path: /en/events/2005/mi05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k7xhdysc
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-13
 title: Standings Round 13
 published: '2008-08-29'
 column_slug: null

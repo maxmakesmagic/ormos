@@ -2,7 +2,6 @@
 id: hp4hvwnw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-03-wise-words
 title: 'Wise Words: カナダ選手権'
 published: '2003-07-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gkm50mte
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/zendikar-booster-box-promotion-locations
 title: Zendikar Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

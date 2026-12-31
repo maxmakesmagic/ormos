@@ -2,7 +2,6 @@
 id: 22qr4ssm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-9-pairings
 title: Round 9 Pairings
 published: '2004-03-20'
 column_slug: event-coverage

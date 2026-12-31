@@ -2,7 +2,6 @@
 id: 8036km4k
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/01-17-reporting-from-ghirapur
 title: Reporting from Ghirapur
 published: '2017-01-17'
 column_slug: the-inkwell

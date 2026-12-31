@@ -2,7 +2,6 @@
 id: n11ma83f
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-03-submitting-content-for-the-judge-center
 title: Submitting Content for the Judge Center
 published: '2007-07-03'
 column_slug: feature

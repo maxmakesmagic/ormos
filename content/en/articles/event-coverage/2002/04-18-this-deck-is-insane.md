@@ -2,7 +2,6 @@
 id: jwzb8bc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-18-this-deck-is-insane
 title: This Deck is Insane!
 published: '2002-04-18'
 column_slug: event-coverage

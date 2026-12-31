@@ -2,7 +2,6 @@
 id: cxv1avcb
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/10-08-decks-of-the-week-10-8-2009
 title: 'Decks of the Week: 10/8/2009'
 published: '2009-10-08'
 column_slug: decks-of-the-week

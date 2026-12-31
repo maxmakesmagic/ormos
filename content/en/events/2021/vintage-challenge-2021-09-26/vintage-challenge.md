@@ -2,7 +2,6 @@
 id: tvdshs6n
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2021-09-26/vintage-challenge
 title: Vintage Challenge
 published: '2021-09-26'
 column_slug: null

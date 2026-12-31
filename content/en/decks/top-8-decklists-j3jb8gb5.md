@@ -2,7 +2,6 @@
 id: j3jb8gb5
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-j3jb8gb5
 title: Top 8 Decklists
 published: 2015-08-16
 event_code: null

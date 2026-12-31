@@ -2,7 +2,6 @@
 id: 510z74am
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-21-grand-prix-helsinki
 title: Grand Prix - Helsinki
 published: '2004-09-21'
 column_slug: feature

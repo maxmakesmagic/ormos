@@ -2,7 +2,6 @@
 id: w0vw1q1p
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04/day-two-wrap-up
 title: 'Day Two: Wrap-Up'
 published: null
 column_slug: null

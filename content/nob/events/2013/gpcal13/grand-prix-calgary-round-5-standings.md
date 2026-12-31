@@ -2,7 +2,6 @@
 id: as1bnwdw
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-5-standings
 title: Grand Prix Calgary Round 5 Standings
 published: '2013-07-27'
 column_slug: null

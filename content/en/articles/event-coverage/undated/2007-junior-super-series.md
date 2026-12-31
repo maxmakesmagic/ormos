@@ -2,7 +2,6 @@
 id: 0fa4m5fg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2007-junior-super-series
 title: 2007 Junior Super Series
 published: null
 column_slug: event-coverage

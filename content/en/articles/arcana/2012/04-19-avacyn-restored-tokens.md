@@ -2,7 +2,6 @@
 id: 4trp5t8a
 kind: article
 lang: en
-path: /en/articles/arcana/2012/04-19-avacyn-restored-tokens
 title: Avacyn Restored Tokens
 published: '2012-04-19'
 column_slug: arcana

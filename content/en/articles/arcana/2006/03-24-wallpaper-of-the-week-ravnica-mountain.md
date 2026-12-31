@@ -2,7 +2,6 @@
 id: bw8f81v1
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-24-wallpaper-of-the-week-ravnica-mountain
 title: 'Wallpaper of the Week: Ravnica Mountain'
 published: '2006-03-24'
 column_slug: arcana

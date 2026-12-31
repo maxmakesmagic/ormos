@@ -2,7 +2,6 @@
 id: cxv8gty1
 kind: event
 lang: swe
-path: /swe/events/2003/ptven03/player-list
 title: Player List
 published: null
 column_slug: null

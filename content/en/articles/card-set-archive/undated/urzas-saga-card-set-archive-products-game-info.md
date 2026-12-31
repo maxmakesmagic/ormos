@@ -2,7 +2,6 @@
 id: vsdyvatq
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/urzas-saga-card-set-archive-products-game-info
 title: URZA'S SAGA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

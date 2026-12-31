@@ -2,7 +2,6 @@
 id: 009wxga9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-08-live-coverage-of-2005-grand-prix-osaka
 title: Live Coverage of 2005 Grand Prix Osaka
 published: '2005-01-08'
 column_slug: event-coverage

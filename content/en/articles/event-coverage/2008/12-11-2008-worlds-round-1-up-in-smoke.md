@@ -2,7 +2,6 @@
 id: cqw9qpqh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-round-1-up-in-smoke
 title: '2008 Worlds Round 1: Up in Smoke'
 published: '2008-12-11'
 column_slug: event-coverage

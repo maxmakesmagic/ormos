@@ -2,7 +2,6 @@
 id: ss13caqp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/06-05-magic-in-paradise
 title: Magic in Paradise
 published: '2009-06-05'
 column_slug: theweekthatwas

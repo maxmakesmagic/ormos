@@ -2,7 +2,6 @@
 id: nda8690z
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-18-the-may-18-2017-update
 title: The May 18, 2017 Update
 published: '2017-05-18'
 column_slug: daily-magic-update

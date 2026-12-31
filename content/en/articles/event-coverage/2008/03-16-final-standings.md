@@ -2,7 +2,6 @@
 id: 3ksfwgyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-16-final-standings
 title: Final Standings
 published: '2008-03-16'
 column_slug: event-coverage

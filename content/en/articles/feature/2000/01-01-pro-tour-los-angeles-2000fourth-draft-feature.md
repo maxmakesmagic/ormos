@@ -2,7 +2,6 @@
 id: wh1nje2r
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000fourth-draft-feature
 title: Pro Tour-Los Angeles 2000Fourth Draft Feature
 published: '2000-01-01'
 column_slug: feature

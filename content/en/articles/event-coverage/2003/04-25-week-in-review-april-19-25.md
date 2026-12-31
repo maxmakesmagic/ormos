@@ -2,7 +2,6 @@
 id: cw8gvd12
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-25-week-in-review-april-19-25
 title: 'Week in Review: April 19-25'
 published: '2003-04-25'
 column_slug: event-coverage

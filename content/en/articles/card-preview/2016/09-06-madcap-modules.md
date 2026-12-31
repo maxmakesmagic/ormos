@@ -2,7 +2,6 @@
 id: afd8sv47
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-06-madcap-modules
 title: Madcap Modules
 published: '2016-09-06'
 column_slug: card-preview

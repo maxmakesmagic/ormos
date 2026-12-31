@@ -2,7 +2,6 @@
 id: cvnnbrfh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-18-green-bracket-pairings-round-3
 title: 'Green Bracket: Pairings Round 3'
 published: '2008-10-18'
 column_slug: event-coverage

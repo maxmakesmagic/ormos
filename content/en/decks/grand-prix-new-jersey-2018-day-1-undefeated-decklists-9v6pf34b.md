@@ -2,7 +2,6 @@
 id: 9v6pf34b
 kind: deck
 lang: en
-path: /en/decks/grand-prix-new-jersey-2018-day-1-undefeated-decklists-9v6pf34b
 title: Grand Prix New Jersey 2018 Day 1 Undefeated Decklists
 published: 2018-10-28
 event_code: null

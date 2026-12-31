@@ -2,7 +2,6 @@
 id: cxpxnsv3
 kind: event
 lang: de
-path: /de/events/2016/gpvan17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-02-18'
 column_slug: null

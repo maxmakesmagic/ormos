@@ -2,7 +2,6 @@
 id: 0pgrbnsb
 kind: event
 lang: en
-path: /en/events/2005/philadelphia05/pro-tourphiladelphia-05-qualifiers
 title: Pro Tour–Philadelphia 05 Qualifiers
 published: null
 column_slug: null

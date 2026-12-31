@@ -2,7 +2,6 @@
 id: e2n9135h
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

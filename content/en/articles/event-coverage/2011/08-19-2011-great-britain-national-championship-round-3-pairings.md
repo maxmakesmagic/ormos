@@ -2,7 +2,6 @@
 id: 5bwhpwwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-2011-great-britain-national-championship-round-3-pairings
 title: 2011 Great Britain National Championship - Round 3 Pairings
 published: '2011-08-19'
 column_slug: event-coverage

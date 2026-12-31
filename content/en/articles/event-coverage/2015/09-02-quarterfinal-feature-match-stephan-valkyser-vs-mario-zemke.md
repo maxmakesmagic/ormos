@@ -2,7 +2,6 @@
 id: vayzxkx9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-quarterfinal-feature-match-stephan-valkyser-vs-mario-zemke
 title: 'Quarterfinal Feature Match: Stephan Valkyser vs. Mario Zemke'
 published: '2015-09-02'
 column_slug: event-coverage

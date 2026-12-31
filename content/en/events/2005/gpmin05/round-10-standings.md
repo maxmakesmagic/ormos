@@ -2,7 +2,6 @@
 id: 8sv3sdw6
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

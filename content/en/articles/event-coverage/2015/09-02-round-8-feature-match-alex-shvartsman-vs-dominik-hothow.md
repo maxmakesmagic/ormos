@@ -2,7 +2,6 @@
 id: 40rh7m30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-feature-match-alex-shvartsman-vs-dominik-hothow
 title: 'Round 8 Feature Match: Alex Shvartsman vs. Dominik Hothow'
 published: '2015-09-02'
 column_slug: event-coverage

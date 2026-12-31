@@ -2,7 +2,6 @@
 id: 5pt57v3a
 kind: event
 lang: nl
-path: /nl/events/2015/gpsd15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-08-08'
 column_slug: null

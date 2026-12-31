@@ -2,7 +2,6 @@
 id: 1n9g037r
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-26-meeting-room-themes
 title: Meeting Room Themes
 published: '2008-06-26'
 column_slug: arcana

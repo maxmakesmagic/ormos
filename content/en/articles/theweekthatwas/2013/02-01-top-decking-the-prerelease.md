@@ -2,7 +2,6 @@
 id: 9db097xp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/02-01-top-decking-the-prerelease
 title: Top Decking the Prerelease
 published: '2013-02-01'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: dka63s74
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-the-view-from-the-top
 title: 'Feature: The View from the Top'
 published: null
 column_slug: null

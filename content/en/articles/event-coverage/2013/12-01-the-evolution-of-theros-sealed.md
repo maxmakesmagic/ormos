@@ -2,7 +2,6 @@
 id: 33ad5c42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-the-evolution-of-theros-sealed
 title: The Evolution of Theros Sealed
 published: '2013-12-01'
 column_slug: event-coverage

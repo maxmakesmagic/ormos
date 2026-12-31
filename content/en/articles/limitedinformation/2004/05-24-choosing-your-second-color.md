@@ -2,7 +2,6 @@
 id: e1qsxcj7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/05-24-choosing-your-second-color
 title: Choosing Your Second Color
 published: '2004-05-24'
 column_slug: limitedinformation

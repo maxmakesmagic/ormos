@@ -2,7 +2,6 @@
 id: 2cqfq3jy
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/05-14-must-attack
 title: Must…Attack
 published: '2004-05-14'
 column_slug: buildingonabudget

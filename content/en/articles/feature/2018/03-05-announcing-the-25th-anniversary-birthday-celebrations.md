@@ -2,7 +2,6 @@
 id: byfey9dk
 kind: article
 lang: en
-path: /en/articles/feature/2018/03-05-announcing-the-25th-anniversary-birthday-celebrations
 title: Announcing the 25th Anniversary Birthday Celebrations
 published: '2018-03-05'
 column_slug: feature

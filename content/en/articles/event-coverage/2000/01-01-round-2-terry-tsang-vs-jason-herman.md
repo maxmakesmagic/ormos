@@ -2,7 +2,6 @@
 id: jwdpp77s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-terry-tsang-vs-jason-herman
 title: 'Round 2: Terry Tsang vs. Jason Herman'
 published: '2000-01-01'
 column_slug: event-coverage

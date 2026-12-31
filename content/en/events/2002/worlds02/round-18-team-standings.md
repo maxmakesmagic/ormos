@@ -2,7 +2,6 @@
 id: 7zwmaabk
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-18-team-standings
 title: Round 18 Team Standings
 published: null
 column_slug: null

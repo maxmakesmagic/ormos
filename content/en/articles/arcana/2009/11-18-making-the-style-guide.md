@@ -2,7 +2,6 @@
 id: 1pdd30z6
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-18-making-the-style-guide
 title: Making the Style Guide
 published: '2009-11-18'
 column_slug: arcana

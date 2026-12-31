@@ -2,7 +2,6 @@
 id: svakav5g
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

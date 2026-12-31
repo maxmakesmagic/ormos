@@ -2,7 +2,6 @@
 id: x5dx1cb1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/01-17-card-evaluation
 title: Card Evaluation
 published: '2005-01-17'
 column_slug: limitedinformation

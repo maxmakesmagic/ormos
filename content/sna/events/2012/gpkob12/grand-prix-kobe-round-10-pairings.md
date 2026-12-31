@@ -2,7 +2,6 @@
 id: sngme12t
 kind: event
 lang: sna
-path: /sna/events/2012/gpkob12/grand-prix-kobe-round-10-pairings
 title: Grand Prix Kobe Round 10 Pairings
 published: '2012-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jhrw94pd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/02-14-odds-ends-aether-revolt-part-2
 title: 'Odds & Ends: Aether Revolt, Part 2'
 published: '2017-02-14'
 column_slug: makingmagic

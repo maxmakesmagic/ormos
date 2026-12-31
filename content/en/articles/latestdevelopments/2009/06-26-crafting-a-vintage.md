@@ -2,7 +2,6 @@
 id: hqtefqt5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/06-26-crafting-a-vintage
 title: Crafting a Vintage
 published: '2009-06-26'
 column_slug: latestdevelopments

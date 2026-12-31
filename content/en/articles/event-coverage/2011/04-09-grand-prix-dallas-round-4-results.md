@@ -2,7 +2,6 @@
 id: x55ge85s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-09-grand-prix-dallas-round-4-results
 title: Grand Prix Dallas Round 4 Results
 published: '2011-04-09'
 column_slug: event-coverage

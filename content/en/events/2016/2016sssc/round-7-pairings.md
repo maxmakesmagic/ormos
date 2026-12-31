@@ -2,7 +2,6 @@
 id: vnfgg7qw
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9s0xq8hj
 kind: event
 lang: de
-path: /de/events/2012/gplin12/grand-prix-lincoln-2012-round-8-standings
 title: Grand Prix Lincoln 2012 - Round 8 Standings
 published: '2012-02-18'
 column_slug: null

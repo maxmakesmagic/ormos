@@ -2,7 +2,6 @@
 id: 1cxzccqt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-09-2014-magic-online-player-of-the-year-standings
 title: 2014 Magic Online Player of the Year Standings
 published: '2009-04-09'
 column_slug: daily-deck

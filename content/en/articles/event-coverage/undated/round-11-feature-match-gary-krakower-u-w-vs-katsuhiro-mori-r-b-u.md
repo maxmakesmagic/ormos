@@ -2,7 +2,6 @@
 id: qyf7ddnk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-gary-krakower-u-w-vs-katsuhiro-mori-r-b-u
 title: 'Round 11 Feature Match: Gary Krakower (U/W) vs. Katsuhiro Mori (R/B/u)'
 published: null
 column_slug: event-coverage

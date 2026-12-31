@@ -2,7 +2,6 @@
 id: hkmr5xpt
 kind: event
 lang: fr
-path: /fr/events/2002/venice02/2002-pro-tourvenice-qualifiers-8
 title: 2002 Pro Tour–Venice Qualifiers
 published: null
 column_slug: null

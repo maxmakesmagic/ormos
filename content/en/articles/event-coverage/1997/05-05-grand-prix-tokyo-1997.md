@@ -2,7 +2,6 @@
 id: 5e6bzawn
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/05-05-grand-prix-tokyo-1997
 title: Grand Prix Tokyo 1997
 published: '1997-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 56hgmmvr
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pods-draft-2
 title: 'Pods: Draft 2'
 published: '2014-02-22'
 column_slug: null

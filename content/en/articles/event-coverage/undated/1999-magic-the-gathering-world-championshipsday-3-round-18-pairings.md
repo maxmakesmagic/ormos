@@ -2,7 +2,6 @@
 id: tdc32dfs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-3-round-18-pairings
 title: '1999 Magic: The Gathering World ChampionshipsDay 3 Round 18 Pairings'
 published: null
 column_slug: event-coverage

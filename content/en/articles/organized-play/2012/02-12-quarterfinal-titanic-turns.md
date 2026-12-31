@@ -2,7 +2,6 @@
 id: t60bwkh6
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-12-quarterfinal-titanic-turns
 title: 'Quarterfinal: Titanic Turns'
 published: '2012-02-12'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 342q08qz
 kind: event
 lang: en
-path: /en/events/2015/2015wc/the-art-of-war
 title: The Art of War
 published: '2015-08-28'
 column_slug: null

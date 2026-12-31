@@ -2,7 +2,6 @@
 id: 7dm317wa
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/campionato-nazionale-italiano-2011
 title: Campionato Nazionale Italiano 2011
 published: null
 column_slug: event-coverage

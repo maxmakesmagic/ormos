@@ -2,7 +2,6 @@
 id: hssnkdvx
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-13-gabe-walls-vs-jeremy-pinter
 title: 'Round 13: Gabe Walls vs. Jeremy Pinter'
 published: null
 column_slug: null

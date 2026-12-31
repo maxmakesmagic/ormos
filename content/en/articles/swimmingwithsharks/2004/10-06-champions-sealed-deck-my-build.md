@@ -2,7 +2,6 @@
 id: k781x5d5
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/10-06-champions-sealed-deck-my-build
 title: 'Champions Sealed Deck: My Build'
 published: '2004-10-06'
 column_slug: swimmingwithsharks

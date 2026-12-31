@@ -2,7 +2,6 @@
 id: mtwf543p
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/2014/06-15-grand-prix-moscow-2014-coverage-round-13-standings
 title: Grand Prix Moscow 2014 Coverage Round 13 Standings
 published: '2014-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gm43jn2d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-archive
 title: Archive
 published: '2000-01-01'
 column_slug: feature

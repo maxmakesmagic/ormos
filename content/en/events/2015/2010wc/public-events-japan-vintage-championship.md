@@ -2,7 +2,6 @@
 id: 90x5ebn9
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-japan-vintage-championship
 title: 'Public Events: Japan Vintage Championship'
 published: '2010-12-13'
 column_slug: null

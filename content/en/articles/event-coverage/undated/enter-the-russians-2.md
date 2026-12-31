@@ -2,7 +2,6 @@
 id: xbcekzpk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/enter-the-russians-2
 title: Enter the Russians
 published: null
 column_slug: event-coverage

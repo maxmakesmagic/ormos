@@ -2,7 +2,6 @@
 id: kqhx1rv2
 kind: event
 lang: est
-path: /est/events/2007/gpkra07/final-standings
 title: Final Standings
 published: null
 column_slug: null

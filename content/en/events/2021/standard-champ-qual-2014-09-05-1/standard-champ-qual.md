@@ -2,7 +2,6 @@
 id: vmrfadms
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2014-09-05-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2014-09-05'
 column_slug: null

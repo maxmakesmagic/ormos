@@ -2,7 +2,6 @@
 id: d1ja4h6c
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-16-standings
 title: 'Round 16: Standings'
 published: null
 column_slug: null

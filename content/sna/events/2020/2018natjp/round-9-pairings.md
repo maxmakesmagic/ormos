@@ -2,7 +2,6 @@
 id: 1h3k8jbm
 kind: event
 lang: sna
-path: /sna/events/2020/2018natjp/round-9-pairings
 title: Round 9 Pairings
 published: '2018-09-07'
 column_slug: null

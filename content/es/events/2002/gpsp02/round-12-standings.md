@@ -2,7 +2,6 @@
 id: 855p2ap4
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

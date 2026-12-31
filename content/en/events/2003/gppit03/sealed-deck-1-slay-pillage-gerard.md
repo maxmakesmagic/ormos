@@ -2,7 +2,6 @@
 id: kjay96gk
 kind: event
 lang: en
-path: /en/events/2003/gppit03/sealed-deck-1-slay-pillage-gerard
 title: 'Sealed Deck 1: Slay-Pillage-Gerard'
 published: null
 column_slug: null

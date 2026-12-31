@@ -2,7 +2,6 @@
 id: 4hagaxbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-3-top-4-decklists
 title: Grinder 3 Top 4 Decklists
 published: '2003-06-27'
 column_slug: event-coverage

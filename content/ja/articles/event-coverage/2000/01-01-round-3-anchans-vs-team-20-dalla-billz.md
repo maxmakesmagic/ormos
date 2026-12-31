@@ -2,7 +2,6 @@
 id: 9fmm2nk3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-3-anchans-vs-team-20-dalla-billz
 title: 'Round 3: Anchans vs. Team $20 Dalla Billz'
 published: '2000-01-01'
 column_slug: event-coverage

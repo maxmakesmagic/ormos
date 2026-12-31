@@ -2,7 +2,6 @@
 id: 1zdxs5wa
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-16-duels-of-the-planeswalkers-launch-promotion
 title: Duels of the Planeswalkers Launch Promotion
 published: '2010-06-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: rv5cq1bs
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2019-10-16/pauper-league
 title: Pauper League
 published: '2019-10-16'
 column_slug: null

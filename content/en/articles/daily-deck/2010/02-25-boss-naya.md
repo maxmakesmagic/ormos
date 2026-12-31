@@ -2,7 +2,6 @@
 id: e19jzwx9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-25-boss-naya
 title: Boss Naya
 published: '2010-02-25'
 column_slug: daily-deck

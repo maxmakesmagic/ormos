@@ -2,7 +2,6 @@
 id: ww0jwx56
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/10-25-lessons-from-santiago
 title: Lessons from Santiago
 published: '2011-10-25'
 column_slug: limitedinformation

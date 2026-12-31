@@ -2,7 +2,6 @@
 id: 4hr5kjmc
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-01-aarons-random-card-comment-archive
 title: Aaron's Random Card Comment Archive
 published: '2011-08-01'
 column_slug: feature

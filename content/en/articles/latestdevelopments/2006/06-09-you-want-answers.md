@@ -2,7 +2,6 @@
 id: sr47mgye
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/06-09-you-want-answers
 title: You Want Answers?
 published: '2006-06-09'
 column_slug: latestdevelopments

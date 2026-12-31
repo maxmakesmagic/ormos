@@ -2,7 +2,6 @@
 id: 9e4qzrrf
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-07-the-electronic-judge
 title: The Electronic Judge
 published: '2015-12-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7k10qbyf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-deck-tech-deckbuilding-with-phoenix-foundation
 title: 'Deck Tech: Deckbuilding With Phoenix Foundation'
 published: '2004-04-17'
 column_slug: event-coverage

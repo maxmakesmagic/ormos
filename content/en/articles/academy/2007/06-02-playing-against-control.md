@@ -2,7 +2,6 @@
 id: 5fp5r003
 kind: article
 lang: en
-path: /en/articles/academy/2007/06-02-playing-against-control
 title: Playing Against Control
 published: '2007-06-02'
 column_slug: academy

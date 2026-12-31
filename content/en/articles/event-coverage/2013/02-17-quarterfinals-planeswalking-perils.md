@@ -2,7 +2,6 @@
 id: t76zancc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-quarterfinals-planeswalking-perils
 title: 'Quarterfinals: Planeswalking Perils'
 published: '2013-02-17'
 column_slug: event-coverage

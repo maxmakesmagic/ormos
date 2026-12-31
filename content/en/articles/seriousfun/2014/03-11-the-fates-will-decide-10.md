@@ -2,7 +2,6 @@
 id: m82mj9g8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/03-11-the-fates-will-decide-10
 title: The Fates Will Decide
 published: '2014-03-11'
 column_slug: seriousfun

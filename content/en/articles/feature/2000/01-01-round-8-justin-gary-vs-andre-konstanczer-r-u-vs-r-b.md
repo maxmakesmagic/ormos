@@ -2,7 +2,6 @@
 id: wwradfc1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-8-justin-gary-vs-andre-konstanczer-r-u-vs-r-b
 title: 'Round 8: Justin Gary vs. Andre Konstanczer R/U vs. R/B'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gqbcyncj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/09-25-dinosaurs-and-vampires-and-pirates-and-merfolk-oh-my-part-1
 title: Dinosaurs and Vampires and Pirates (and Merfolk), Oh My, Part 1
 published: '2017-09-25'
 column_slug: makingmagic

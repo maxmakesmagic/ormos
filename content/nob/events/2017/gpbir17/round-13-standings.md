@@ -2,7 +2,6 @@
 id: 83v0vf72
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-08-13'
 column_slug: null

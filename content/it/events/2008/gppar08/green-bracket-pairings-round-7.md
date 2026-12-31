@@ -2,7 +2,6 @@
 id: nf6td1kj
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-pairings-round-7
 title: 'Green Bracket: Pairings Round 7'
 published: '2008-10-18'
 column_slug: null

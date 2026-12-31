@@ -2,7 +2,6 @@
 id: w945hqmr
 kind: event
 lang: en
-path: /en/events/2002/gplon02/day-2-sideboard-breakdown
 title: Day 2 Sideboard Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jjk6mgvk
 kind: event
 lang: en
-path: /en/events/2005/slc05/grand-prix-salt-lake-city
 title: Grand Prix - Salt Lake City
 published: null
 column_slug: null

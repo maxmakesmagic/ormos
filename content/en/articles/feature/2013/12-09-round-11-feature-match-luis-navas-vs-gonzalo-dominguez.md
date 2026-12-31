@@ -2,7 +2,6 @@
 id: ejzhxqhp
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-11-feature-match-luis-navas-vs-gonzalo-dominguez
 title: ROUND 11 FEATURE MATCH - LUIS NAVAS VS. GONZALO DOMINGUEZ
 published: '2013-12-09'
 column_slug: feature

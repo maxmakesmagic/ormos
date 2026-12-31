@@ -2,7 +2,6 @@
 id: y30p866g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-adam-prokopin-vs-matt-vienneau
 title: 'Quarterfinals: Adam Prokopin vs. Matt Vienneau'
 published: '2000-01-01'
 column_slug: event-coverage

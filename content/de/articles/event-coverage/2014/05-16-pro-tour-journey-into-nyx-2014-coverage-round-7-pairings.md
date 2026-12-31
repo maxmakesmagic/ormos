@@ -2,7 +2,6 @@
 id: bzpr4ar9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/05-16-pro-tour-journey-into-nyx-2014-coverage-round-7-pairings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 7 Pairings
 published: '2014-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2v78771x
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-05-magic-the-gathering-chandra-1-preview
 title: 'Magic: The Gathering – Chandra #1 Preview'
 published: '2018-12-05'
 column_slug: feature

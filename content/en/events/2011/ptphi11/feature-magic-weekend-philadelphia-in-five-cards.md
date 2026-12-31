@@ -2,7 +2,6 @@
 id: gtm4gbdj
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-magic-weekend-philadelphia-in-five-cards
 title: 'Feature: Magic Weekend Philadelphia in Five Cards'
 published: '2011-09-04'
 column_slug: null

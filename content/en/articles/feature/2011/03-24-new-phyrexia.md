@@ -2,7 +2,6 @@
 id: 7vk36ra4
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-24-new-phyrexia
 title: New Phyrexia
 published: '2011-03-24'
 column_slug: feature

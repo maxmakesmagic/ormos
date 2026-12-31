@@ -2,7 +2,6 @@
 id: e7g63sxp
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/09-19-2005-world-championship-qualifier
 title: 2005 World Championship Qualifier
 published: '2005-09-19'
 column_slug: magiconline

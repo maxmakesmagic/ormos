@@ -2,7 +2,6 @@
 id: 5ytwxsre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-3-results
 title: Round 3 Results
 published: '2013-08-02'
 column_slug: event-coverage

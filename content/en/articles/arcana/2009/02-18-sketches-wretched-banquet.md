@@ -2,7 +2,6 @@
 id: 057v48j2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-18-sketches-wretched-banquet
 title: 'Sketches: Wretched Banquet'
 published: '2009-02-18'
 column_slug: arcana

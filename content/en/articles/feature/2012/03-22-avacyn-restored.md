@@ -2,7 +2,6 @@
 id: c6cypkk0
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-22-avacyn-restored
 title: Avacyn Restored
 published: '2012-03-22'
 column_slug: feature

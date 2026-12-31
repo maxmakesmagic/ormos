@@ -2,7 +2,6 @@
 id: x2yz91kq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-11-white-black-tokens-at-pro-tour-fate-reforged
 title: White-Black Tokens at Pro Tour Fate Reforged
 published: '2015-03-11'
 column_slug: daily-deck

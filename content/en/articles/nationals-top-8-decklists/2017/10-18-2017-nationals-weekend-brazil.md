@@ -2,7 +2,6 @@
 id: z3snxg89
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-18-2017-nationals-weekend-brazil
 title: 2017 Nationals Weekend Brazil
 published: '2017-10-18'
 column_slug: nationals-top-8-decklists

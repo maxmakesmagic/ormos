@@ -2,7 +2,6 @@
 id: d4a2sjwr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-5-pairings
 title: Round 5 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

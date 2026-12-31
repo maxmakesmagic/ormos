@@ -2,7 +2,6 @@
 id: ddekz29q
 kind: article
 lang: en
-path: /en/articles/level-one/2014/12-15-what-is-magic
 title: What is Magic?
 published: '2014-12-15'
 column_slug: level-one

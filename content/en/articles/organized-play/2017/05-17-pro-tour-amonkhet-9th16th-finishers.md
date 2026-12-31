@@ -2,7 +2,6 @@
 id: wnh0bphv
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-17-pro-tour-amonkhet-9th16th-finishers
 title: 'Pro Tour Amonkhet: 9th–16th Finishers'
 published: '2017-05-17'
 column_slug: organized-play

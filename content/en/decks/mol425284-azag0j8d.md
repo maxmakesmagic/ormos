@@ -2,7 +2,6 @@
 id: azag0j8d
 kind: deck
 lang: en
-path: /en/decks/mol425284-azag0j8d
 title: Magic Online Premier Event Top 8 Decklists (mol425284)
 published: null
 event_code: null

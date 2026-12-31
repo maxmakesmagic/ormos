@@ -2,7 +2,6 @@
 id: ds3f7cvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-cole-swannack-vs-chris-nadebaum
 title: 'Round 10: Cole Swannack vs. Chris Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

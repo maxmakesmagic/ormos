@@ -2,7 +2,6 @@
 id: msg663wt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-5-pairings
 title: Grand Prix ManilaRound 5 Pairings
 published: '2012-06-16'
 column_slug: event-coverage

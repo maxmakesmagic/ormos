@@ -2,7 +2,6 @@
 id: yfkg80qh
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-12-draft-simulator-7-12-2010
 title: 'Draft Simulator: 7/12/2010'
 published: '2010-07-12'
 column_slug: feature

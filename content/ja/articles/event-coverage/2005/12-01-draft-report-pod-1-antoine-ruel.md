@@ -2,7 +2,6 @@
 id: wah4kkzp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-draft-report-pod-1-antoine-ruel
 title: 'Draft Report: Pod 1 鍛冶 友浩&Antoine Ruel'
 published: '2005-12-01'
 column_slug: event-coverage

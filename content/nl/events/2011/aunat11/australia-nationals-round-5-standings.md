@@ -2,7 +2,6 @@
 id: q8mwznqh
 kind: event
 lang: nl
-path: /nl/events/2011/aunat11/australia-nationals-round-5-standings
 title: 'Australia Nationals: Round 5 Standings'
 published: '2011-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nz3ghe79
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/quarterfinals-match-3
 title: 'Quarterfinals Match:'
 published: null
 column_slug: null

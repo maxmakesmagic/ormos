@@ -2,7 +2,6 @@
 id: m7evb2mm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-five-aziz-al-doory-vs-mike-turian
 title: Feature Match Round Five - Aziz al-Doory vs. Mike Turian
 published: '2000-01-01'
 column_slug: event-coverage

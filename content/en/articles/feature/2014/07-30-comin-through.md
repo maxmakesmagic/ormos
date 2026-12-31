@@ -2,7 +2,6 @@
 id: 1m7sb7ng
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-30-comin-through
 title: Comin' Through!
 published: '2014-07-30'
 column_slug: feature

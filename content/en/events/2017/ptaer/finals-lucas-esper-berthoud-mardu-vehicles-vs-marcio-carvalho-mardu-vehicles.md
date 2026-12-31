@@ -2,7 +2,6 @@
 id: zy1gkm1k
 kind: event
 lang: en
-path: /en/events/2017/ptaer/finals-lucas-esper-berthoud-mardu-vehicles-vs-marcio-carvalho-mardu-vehicles
 title: 'Finals: Lucas Esper Berthoud (Mardu Vehicles) vs. Márcio Carvalho (Mardu Vehicles)'
 published: '2017-02-05'
 column_slug: null

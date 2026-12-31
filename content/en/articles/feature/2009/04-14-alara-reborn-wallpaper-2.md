@@ -2,7 +2,6 @@
 id: 0c6cjc18
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-14-alara-reborn-wallpaper-2
 title: Alara Reborn Wallpaper 2
 published: '2009-04-14'
 column_slug: feature

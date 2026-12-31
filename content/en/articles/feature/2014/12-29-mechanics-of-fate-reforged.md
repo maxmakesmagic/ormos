@@ -2,7 +2,6 @@
 id: pn3249cx
 kind: article
 lang: en
-path: /en/articles/feature/2014/12-29-mechanics-of-fate-reforged
 title: Mechanics of Fate Reforged
 published: '2014-12-29'
 column_slug: feature

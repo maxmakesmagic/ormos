@@ -2,7 +2,6 @@
 id: 6phs634j
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-23-announcing-the-magic-the-gathering-creator-program
 title: 'Announcing the Magic: The Gathering Creator Program'
 published: '2020-01-23'
 column_slug: feature

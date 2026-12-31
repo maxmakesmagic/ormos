@@ -2,7 +2,6 @@
 id: et55vzpa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-18-grand-prix-kansas-city-round-9-results
 title: Grand Prix Kansas City Round 9 Results
 published: '2011-06-18'
 column_slug: event-coverage

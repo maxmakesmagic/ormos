@@ -2,7 +2,6 @@
 id: c6jx272a
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-1-pairings-temur
 title: ROUND 1 PAIRINGS - TEMUR
 published: '2014-11-15'
 column_slug: null

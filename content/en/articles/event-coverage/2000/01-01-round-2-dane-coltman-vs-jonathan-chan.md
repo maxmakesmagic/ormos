@@ -2,7 +2,6 @@
 id: 8yef9fjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-dane-coltman-vs-jonathan-chan
 title: 'Round 2: Dane Coltman vs. Jonathan Chan'
 published: '2000-01-01'
 column_slug: event-coverage

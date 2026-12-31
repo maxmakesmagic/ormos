@@ -2,7 +2,6 @@
 id: thtnfjs7
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/07-17-the-fifth-element-of-commander
 title: The Fifth Element (of Commander)
 published: '2014-07-17'
 column_slug: command-tower

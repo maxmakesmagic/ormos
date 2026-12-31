@@ -2,7 +2,6 @@
 id: 4rj19b05
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-16-fight-club
 title: Fight Club
 published: '2012-05-16'
 column_slug: feature

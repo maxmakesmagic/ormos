@@ -2,7 +2,6 @@
 id: 52t24ck1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-25-round-1-standings
 title: Round 1 Standings
 published: '2006-03-25'
 column_slug: event-coverage

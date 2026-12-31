@@ -2,7 +2,6 @@
 id: 703q8myh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-21-xwalk
 title: Xwalk
 published: '2009-08-21'
 column_slug: daily-deck

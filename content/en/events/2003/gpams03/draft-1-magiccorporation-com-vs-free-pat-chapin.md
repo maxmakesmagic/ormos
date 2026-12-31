@@ -2,7 +2,6 @@
 id: jhwhqwj2
 kind: event
 lang: en
-path: /en/events/2003/gpams03/draft-1-magiccorporation-com-vs-free-pat-chapin
 title: 'Draft 1: magiccorporation.com vs. Free Pat Chapin'
 published: null
 column_slug: null

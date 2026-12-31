@@ -2,7 +2,6 @@
 id: grb884ww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-draft-analysis
 title: Top 8 Draft Analysis
 published: '2015-12-18'
 column_slug: event-coverage

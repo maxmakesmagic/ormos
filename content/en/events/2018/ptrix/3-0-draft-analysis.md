@@ -2,7 +2,6 @@
 id: xngn0maa
 kind: event
 lang: en
-path: /en/events/2018/ptrix/3-0-draft-analysis
 title: 3-0 Draft Analysis
 published: '2018-02-02'
 column_slug: null

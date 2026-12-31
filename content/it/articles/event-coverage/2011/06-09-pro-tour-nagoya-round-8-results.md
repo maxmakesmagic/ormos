@@ -2,7 +2,6 @@
 id: w05twbqv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-09-pro-tour-nagoya-round-8-results
 title: Pro Tour Nagoya Round 8 Results
 published: '2011-06-09'
 column_slug: event-coverage

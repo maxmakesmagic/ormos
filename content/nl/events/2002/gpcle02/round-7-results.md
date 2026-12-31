@@ -2,7 +2,6 @@
 id: t8g4a3vm
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

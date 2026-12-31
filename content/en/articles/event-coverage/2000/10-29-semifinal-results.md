@@ -2,7 +2,6 @@
 id: yewvhxay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-semifinal-results
 title: Semifinal Results
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eff8y1fh
 kind: event
 lang: lat
-path: /lat/events/2008/kyoto08-aunz/pro-tour-kyoto-2009-qualifiers
 title: Pro Tour Kyoto 2009 - Qualifiers
 published: null
 column_slug: null

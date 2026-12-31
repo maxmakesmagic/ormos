@@ -2,7 +2,6 @@
 id: 6wremm4p
 kind: event
 lang: en
-path: /en/events/2008/gptai08/day-2-coverage
 title: Day 2 Coverage
 published: '2008-11-27'
 column_slug: null

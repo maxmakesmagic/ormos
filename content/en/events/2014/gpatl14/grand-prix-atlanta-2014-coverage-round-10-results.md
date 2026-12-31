@@ -2,7 +2,6 @@
 id: vexdk4my
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/grand-prix-atlanta-2014-coverage-round-10-results
 title: Grand Prix Atlanta 2014 Coverage Round 10 Results
 published: '2014-05-25'
 column_slug: null

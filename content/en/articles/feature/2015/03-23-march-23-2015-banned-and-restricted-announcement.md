@@ -2,7 +2,6 @@
 id: w26b6f5r
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-23-march-23-2015-banned-and-restricted-announcement
 title: March 23, 2015, Banned and Restricted Announcement
 published: '2015-03-23'
 column_slug: feature

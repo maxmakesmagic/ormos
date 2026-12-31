@@ -2,7 +2,6 @@
 id: 1bgwhr8j
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-10-kai-budde-vs-petr-nahodil
 title: 'Round 10: Kai Budde vs. Petr Nahodil'
 published: null
 column_slug: null

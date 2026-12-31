@@ -2,7 +2,6 @@
 id: w50k88tn
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/magic-the-gathering-spindowntm-promotion-official-terms
 title: 'Magic: The Gathering® Spindown™ Promotion – Official Terms'
 published: null
 column_slug: uncategorised

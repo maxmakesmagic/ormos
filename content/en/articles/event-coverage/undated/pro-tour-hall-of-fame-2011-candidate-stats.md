@@ -2,7 +2,6 @@
 id: xjjx1h4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2011-candidate-stats
 title: PRO TOUR HALL OF FAME 2011 CANDIDATE STATS
 published: null
 column_slug: event-coverage

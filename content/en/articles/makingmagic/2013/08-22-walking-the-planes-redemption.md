@@ -2,7 +2,6 @@
 id: wd6wzd7p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-22-walking-the-planes-redemption
 title: 'Walking the Planes: Redemption'
 published: '2013-08-22'
 column_slug: makingmagic

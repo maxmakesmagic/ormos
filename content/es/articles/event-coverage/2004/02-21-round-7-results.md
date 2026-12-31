@@ -2,7 +2,6 @@
 id: yq10f0sf
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-7-results
 title: Round 7 Results
 published: '2004-02-21'
 column_slug: event-coverage

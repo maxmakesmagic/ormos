@@ -2,7 +2,6 @@
 id: 67e255pt
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-24-before-the-storm
 title: Before the Storm
 published: '2008-11-24'
 column_slug: feature

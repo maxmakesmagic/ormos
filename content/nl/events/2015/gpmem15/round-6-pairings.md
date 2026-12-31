@@ -2,7 +2,6 @@
 id: 2mef02nm
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-02-21'
 column_slug: null

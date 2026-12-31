@@ -2,7 +2,6 @@
 id: zb629zs5
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-9-results
 title: Grand Prix Moscow Round 9 Results
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mrtpefw5
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-14-mtg-event-protour-bornofthegods14
 title: mtg_event_protour_bornofthegods14
 published: '2013-11-14'
 column_slug: feature

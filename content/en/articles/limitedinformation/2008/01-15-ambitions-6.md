@@ -2,7 +2,6 @@
 id: mfbxctna
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/01-15-ambitions-6
 title: Ambitions
 published: '2008-01-15'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: z7nxca09
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-5-17-patrick-chapin-esper-delve-vs-matthew-sperling-affinity
 title: 'Round 5: (17) Patrick Chapin (Esper Delve) vs. Matthew Sperling (Affinity)'
 published: '2015-02-06'
 column_slug: null

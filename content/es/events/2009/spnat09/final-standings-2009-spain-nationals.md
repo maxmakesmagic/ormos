@@ -2,7 +2,6 @@
 id: gwg150x7
 kind: event
 lang: es
-path: /es/events/2009/spnat09/final-standings-2009-spain-nationals
 title: 'Final Standings: 2009 Spain Nationals'
 published: '2009-07-19'
 column_slug: null

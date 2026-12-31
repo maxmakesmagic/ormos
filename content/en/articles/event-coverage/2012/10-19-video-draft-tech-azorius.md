@@ -2,7 +2,6 @@
 id: 5cmzb82a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-draft-tech-azorius
 title: 'Video Draft Tech: Azorius'
 published: '2012-10-19'
 column_slug: event-coverage

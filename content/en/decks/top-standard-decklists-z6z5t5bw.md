@@ -2,7 +2,6 @@
 id: z6z5t5bw
 kind: deck
 lang: en
-path: /en/decks/top-standard-decklists-z6z5t5bw
 title: Top Standard Decklists
 published: 2013-10-13
 event_code: null

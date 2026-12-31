@@ -2,7 +2,6 @@
 id: 14jc398f
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-10-sam-gomersall-vs-dominik-hothow
 title: 'Feature Match Round 10: Sam Gomersall vs. Dominik Hothow'
 published: null
 column_slug: null

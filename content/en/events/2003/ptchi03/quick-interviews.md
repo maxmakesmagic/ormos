@@ -2,7 +2,6 @@
 id: ge4t81cf
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eckxq6f1
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/11-04-dark-lining
 title: Dark Lining
 published: '2004-11-04'
 column_slug: theweekthatwas

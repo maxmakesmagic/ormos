@@ -2,7 +2,6 @@
 id: 4n9st2c4
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-planeswalker-liliana
 title: mtgrelaunch_planeswalker_liliana
 published: '2008-07-15'
 column_slug: feature

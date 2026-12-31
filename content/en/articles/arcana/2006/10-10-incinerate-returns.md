@@ -2,7 +2,6 @@
 id: hrrb3e9n
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-10-incinerate-returns
 title: Incinerate Returns
 published: '2006-10-10'
 column_slug: arcana

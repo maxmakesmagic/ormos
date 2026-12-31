@@ -2,7 +2,6 @@
 id: nrhcmfa1
 kind: event
 lang: de
-path: /de/events/2002/usnat02/nrhcmfa1
 title: Untitled document
 published: null
 column_slug: null

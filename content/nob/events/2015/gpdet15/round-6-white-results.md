@@ -2,7 +2,6 @@
 id: dgzgvx2v
 kind: event
 lang: nob
-path: /nob/events/2015/gpdet15/round-6-white-results
 title: ROUND 6 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null

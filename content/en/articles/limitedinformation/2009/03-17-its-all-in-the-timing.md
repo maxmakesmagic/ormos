@@ -2,7 +2,6 @@
 id: kfx00gy6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/03-17-its-all-in-the-timing
 title: It's All in the Timing
 published: '2009-03-17'
 column_slug: limitedinformation

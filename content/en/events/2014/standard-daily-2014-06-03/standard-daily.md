@@ -2,7 +2,6 @@
 id: fkqk05t4
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-06-03/standard-daily
 title: Standard Daily
 published: '2014-06-03'
 column_slug: null

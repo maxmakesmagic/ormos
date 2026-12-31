@@ -2,7 +2,6 @@
 id: 56qcq8jc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-20-doran-doran
 title: Doran Doran
 published: '2008-11-20'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 1ye17e9h
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5b6yhgb
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

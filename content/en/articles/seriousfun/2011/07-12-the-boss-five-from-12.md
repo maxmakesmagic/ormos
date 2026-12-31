@@ -2,7 +2,6 @@
 id: 80d9fme8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/07-12-the-boss-five-from-12
 title: The Boss Five From 12
 published: '2011-07-12'
 column_slug: seriousfun

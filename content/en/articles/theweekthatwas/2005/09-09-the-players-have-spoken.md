@@ -2,7 +2,6 @@
 id: 4a44140b
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/09-09-the-players-have-spoken
 title: The Players Have Spoken
 published: '2005-09-09'
 column_slug: theweekthatwas

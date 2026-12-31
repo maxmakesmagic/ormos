@@ -2,7 +2,6 @@
 id: 5mtrd4mr
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-top-tables-metagame-round-7
 title: TOP TABLES METAGAME - ROUND 7
 published: '2014-04-06'
 column_slug: feature

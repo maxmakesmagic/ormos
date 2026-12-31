@@ -2,7 +2,6 @@
 id: s2xgq9em
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/01-01-a-new-tarkir-of-old
 title: A New Tarkir of Old
 published: '2015-01-01'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: b385ygyx
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-saskatchewan-standard
 title: '2010 National Qualifiers: Saskatchewan, Standard'
 published: null
 column_slug: null

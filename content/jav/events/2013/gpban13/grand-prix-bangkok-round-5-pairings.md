@@ -2,7 +2,6 @@
 id: f629vwmz
 kind: event
 lang: jav
-path: /jav/events/2013/gpban13/grand-prix-bangkok-round-5-pairings
 title: Grand Prix Bangkok Round 5 Pairings
 published: '2013-06-22'
 column_slug: null

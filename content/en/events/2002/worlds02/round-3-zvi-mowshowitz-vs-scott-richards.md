@@ -2,7 +2,6 @@
 id: 7gefnfe5
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-3-zvi-mowshowitz-vs-scott-richards
 title: 'Round 3: Zvi Mowshowitz vs. Scott Richards'
 published: null
 column_slug: null

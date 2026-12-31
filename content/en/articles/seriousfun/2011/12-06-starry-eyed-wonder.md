@@ -2,7 +2,6 @@
 id: t9hnmsbh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/12-06-starry-eyed-wonder
 title: Starry-Eyed Wonder
 published: '2011-12-06'
 column_slug: seriousfun

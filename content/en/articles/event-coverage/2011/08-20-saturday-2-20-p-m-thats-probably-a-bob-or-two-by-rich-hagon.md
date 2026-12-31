@@ -2,7 +2,6 @@
 id: gpqz1jbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-saturday-2-20-p-m-thats-probably-a-bob-or-two-by-rich-hagon
 title: Saturday, 2:20 p.m. - That's Probably a Bob or Two by Rich Hagon
 published: '2011-08-20'
 column_slug: event-coverage

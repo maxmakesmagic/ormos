@@ -2,7 +2,6 @@
 id: 1ratcfs5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/12-23-unsealing-shadowmoor-eventide
 title: Unsealing Shadowmoor/Eventide
 published: '2008-12-23'
 column_slug: limitedinformation

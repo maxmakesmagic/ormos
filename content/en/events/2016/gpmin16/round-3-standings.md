@@ -2,7 +2,6 @@
 id: 6rh89x35
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-05-29'
 column_slug: null

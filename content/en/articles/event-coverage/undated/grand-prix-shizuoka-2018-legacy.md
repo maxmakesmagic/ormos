@@ -2,7 +2,6 @@
 id: 8w6n6e02
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-shizuoka-2018-legacy
 title: Grand Prix Shizuoka 2018 Legacy
 published: null
 column_slug: event-coverage

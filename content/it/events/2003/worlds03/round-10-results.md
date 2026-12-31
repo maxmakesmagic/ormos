@@ -2,7 +2,6 @@
 id: ngd9skzh
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rqmwpawf
 kind: event
 lang: en
-path: /en/events/2009/rotterdam09-pwchallenge/grand-prixrotterdam-planeswalkers-challenges
 title: Grand Prix–Rotterdam Planeswalkers Challenges
 published: null
 column_slug: null

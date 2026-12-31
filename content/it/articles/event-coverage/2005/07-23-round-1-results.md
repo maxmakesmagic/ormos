@@ -2,7 +2,6 @@
 id: 1wmspyxn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-23-round-1-results
 title: Round 1 Results
 published: '2005-07-23'
 column_slug: event-coverage

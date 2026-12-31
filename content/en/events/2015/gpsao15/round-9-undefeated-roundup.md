@@ -2,7 +2,6 @@
 id: 726n0qgd
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/round-9-undefeated-roundup
 title: Round 9 Undefeated Roundup
 published: '2015-05-02'
 column_slug: null

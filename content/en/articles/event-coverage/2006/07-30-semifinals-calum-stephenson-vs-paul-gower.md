@@ -2,7 +2,6 @@
 id: xxbw2qa3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-semifinals-calum-stephenson-vs-paul-gower
 title: 'Semifinals: Calum Stephenson vs. Paul Gower'
 published: '2006-07-30'
 column_slug: event-coverage

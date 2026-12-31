@@ -2,7 +2,6 @@
 id: ezpz2v4w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-17-ryan-spains-ironroot-chef-decklist
 title: Ryan Spain's Ironroot Chef Decklist
 published: '2014-09-17'
 column_slug: daily-deck

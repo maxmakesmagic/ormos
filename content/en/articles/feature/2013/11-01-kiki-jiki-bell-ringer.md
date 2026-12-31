@@ -2,7 +2,6 @@
 id: 9qd4arja
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-01-kiki-jiki-bell-ringer
 title: Kiki-Jiki, Bell-Ringer
 published: '2013-11-01'
 column_slug: feature

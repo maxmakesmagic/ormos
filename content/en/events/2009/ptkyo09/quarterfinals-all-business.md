@@ -2,7 +2,6 @@
 id: vcrchrdq
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/quarterfinals-all-business
 title: 'Quarterfinals: All Business'
 published: '2009-02-28'
 column_slug: null

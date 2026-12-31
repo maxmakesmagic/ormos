@@ -2,7 +2,6 @@
 id: jk9d448f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-blue-round-3-pairings
 title: Blue Round 3 Pairings
 published: '2010-05-22'
 column_slug: event-coverage

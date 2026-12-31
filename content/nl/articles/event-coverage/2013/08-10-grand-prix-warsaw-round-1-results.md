@@ -2,7 +2,6 @@
 id: vxyy3ja8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-1-results
 title: Grand Prix Warsaw Round 1 Results
 published: '2013-08-10'
 column_slug: event-coverage

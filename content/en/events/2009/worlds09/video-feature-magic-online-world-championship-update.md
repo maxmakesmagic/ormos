@@ -2,7 +2,6 @@
 id: 367n8psk
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-feature-magic-online-world-championship-update
 title: 'Video Feature: Magic Online World Championship Update'
 published: '2009-11-21'
 column_slug: null

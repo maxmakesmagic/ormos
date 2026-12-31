@@ -2,7 +2,6 @@
 id: r8sxmq2t
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-18-broken-cycles
 title: Broken Cycles
 published: '2015-05-18'
 column_slug: arcana

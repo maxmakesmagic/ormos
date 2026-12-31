@@ -2,7 +2,6 @@
 id: nnexqgpz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/02-12-double-vision
 title: Double Vision
 published: '2008-02-12'
 column_slug: limitedinformation

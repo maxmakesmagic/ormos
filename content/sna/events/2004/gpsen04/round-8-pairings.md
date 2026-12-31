@@ -2,7 +2,6 @@
 id: 8nxssct8
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

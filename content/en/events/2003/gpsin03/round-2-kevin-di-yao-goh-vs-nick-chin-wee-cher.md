@@ -2,7 +2,6 @@
 id: c9nwwayy
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-2-kevin-di-yao-goh-vs-nick-chin-wee-cher
 title: 'Round 2: Kevin Di Yao Goh vs. Nick Chin Wee Cher'
 published: null
 column_slug: null

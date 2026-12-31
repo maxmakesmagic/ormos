@@ -2,7 +2,6 @@
 id: sggnnds0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-peer-kroeger
 title: 'Player Profile: Peer Kroeger'
 published: '2015-12-16'
 column_slug: event-coverage

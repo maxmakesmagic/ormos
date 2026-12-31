@@ -2,7 +2,6 @@
 id: r5fvva6k
 kind: event
 lang: nob
-path: /nob/events/2016/gpsyd16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-07-30'
 column_slug: null

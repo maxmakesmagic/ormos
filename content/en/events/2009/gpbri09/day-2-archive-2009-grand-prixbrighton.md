@@ -2,7 +2,6 @@
 id: 7h3xsk0m
 kind: event
 lang: en
-path: /en/events/2009/gpbri09/day-2-archive-2009-grand-prixbrighton
 title: 'Day 2 Archive: 2009 Grand Prix–Brighton'
 published: '2009-07-17'
 column_slug: null

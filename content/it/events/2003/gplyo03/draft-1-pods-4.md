@@ -2,7 +2,6 @@
 id: hfe38fte
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/draft-1-pods-4
 title: Draft 1 Pods
 published: null
 column_slug: null

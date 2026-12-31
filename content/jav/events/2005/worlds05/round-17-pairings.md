@@ -2,7 +2,6 @@
 id: eyy6a6dn
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-17-pairings
 title: Round 17 Pairings
 published: null
 column_slug: null

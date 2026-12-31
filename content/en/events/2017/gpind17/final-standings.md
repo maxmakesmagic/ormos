@@ -2,7 +2,6 @@
 id: e8p9205v
 kind: event
 lang: en
-path: /en/events/2017/gpind17/final-standings
 title: Final Standings
 published: '2017-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jaynbmh2
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-9-standings
 title: Grand Prix Barcelona Coverage Round 9 Standings
 published: '2014-03-01'
 column_slug: null

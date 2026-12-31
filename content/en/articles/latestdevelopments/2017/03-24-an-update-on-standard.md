@@ -2,7 +2,6 @@
 id: 4q004dm6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/03-24-an-update-on-standard
 title: An Update on Standard
 published: '2017-03-24'
 column_slug: latestdevelopments

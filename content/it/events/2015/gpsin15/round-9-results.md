@@ -2,7 +2,6 @@
 id: 7k57hppx
 kind: event
 lang: it
-path: /it/events/2015/gpsin15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-06-27'
 column_slug: null

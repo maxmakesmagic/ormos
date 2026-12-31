@@ -2,7 +2,6 @@
 id: 5v184jkn
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-04-09'
 column_slug: null

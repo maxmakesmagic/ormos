@@ -2,7 +2,6 @@
 id: ddb3cype
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-08-14'
 column_slug: null

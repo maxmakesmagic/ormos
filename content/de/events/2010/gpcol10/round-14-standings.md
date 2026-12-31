@@ -2,7 +2,6 @@
 id: ts869fq0
 kind: event
 lang: de
-path: /de/events/2010/gpcol10/round-14-standings
 title: Round 14 Standings
 published: '2010-08-01'
 column_slug: null

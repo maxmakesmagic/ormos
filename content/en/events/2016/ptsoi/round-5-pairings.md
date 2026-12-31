@@ -2,7 +2,6 @@
 id: 5t1azt8v
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-04-22'
 column_slug: null

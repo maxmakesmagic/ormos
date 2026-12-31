@@ -2,7 +2,6 @@
 id: xc7ad27c
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-31-round-3-standings
 title: Round 3 Standings
 published: '2008-05-31'
 column_slug: event-coverage

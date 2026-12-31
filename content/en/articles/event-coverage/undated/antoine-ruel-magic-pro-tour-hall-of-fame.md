@@ -2,7 +2,6 @@
 id: xs6tjrgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/antoine-ruel-magic-pro-tour-hall-of-fame
 title: 'Antoine Ruel : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

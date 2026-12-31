@@ -2,7 +2,6 @@
 id: rf75mkf9
 kind: event
 lang: nob
-path: /nob/events/2009/gpbos09/round-4-results-blue-bracket-grand-prixboston
 title: Round 4 Results - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

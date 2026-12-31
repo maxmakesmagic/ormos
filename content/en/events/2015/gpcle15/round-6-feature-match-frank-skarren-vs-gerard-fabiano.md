@@ -2,7 +2,6 @@
 id: g312659w
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-6-feature-match-frank-skarren-vs-gerard-fabiano
 title: 'Round 6 Feature Match: Frank Skarren vs. Gerard Fabiano'
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t8kv7tw8
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-7-results
 title: Grand Prix Orlando Round 7 Results
 published: '2012-01-14'
 column_slug: null

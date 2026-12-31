@@ -2,7 +2,6 @@
 id: 0wwweamq
 kind: event
 lang: en
-path: /en/events/2005/matsuyama05/grand-prix-matsuyama-byes
 title: Grand Prix Matsuyama Byes
 published: null
 column_slug: null

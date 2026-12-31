@@ -2,7 +2,6 @@
 id: 55d5vn48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-17-quarterfinals-adam-yang-vs-david-snow
 title: 'Quarterfinals: Adam Yang vs. David Snow'
 published: '2003-08-17'
 column_slug: event-coverage

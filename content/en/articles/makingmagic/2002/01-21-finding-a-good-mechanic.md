@@ -2,7 +2,6 @@
 id: wx4rgd6p
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/01-21-finding-a-good-mechanic
 title: Finding a Good Mechanic
 published: '2002-01-21'
 column_slug: makingmagic

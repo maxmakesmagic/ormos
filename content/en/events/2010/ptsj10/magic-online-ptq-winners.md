@@ -2,7 +2,6 @@
 id: j4rkf6kj
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/magic-online-ptq-winners
 title: Magic Online PTQ Winners
 published: '2010-05-29'
 column_slug: null

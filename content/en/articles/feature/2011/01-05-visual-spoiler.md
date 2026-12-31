@@ -2,7 +2,6 @@
 id: wgfj8pbp
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-05-visual-spoiler
 title: Visual Spoiler
 published: '2011-01-05'
 column_slug: feature

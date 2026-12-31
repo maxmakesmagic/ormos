@@ -2,7 +2,6 @@
 id: 8zdvah6w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/12-03-daily-devotion
 title: Daily Devotion
 published: '2013-12-03'
 column_slug: seriousfun

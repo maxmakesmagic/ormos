@@ -2,7 +2,6 @@
 id: d3mry7ar
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-3-pairings-blue
 title: ROUND 3 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: null

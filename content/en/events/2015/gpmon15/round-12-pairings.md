@@ -2,7 +2,6 @@
 id: 7yh1hnq9
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-07-06'
 column_slug: null

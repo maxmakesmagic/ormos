@@ -2,7 +2,6 @@
 id: 2e73791w
 kind: event
 lang: es
-path: /es/events/2007/valencia07/pro-tourvalencia-2007
 title: Pro Tour–Valencia 2007
 published: null
 column_slug: null

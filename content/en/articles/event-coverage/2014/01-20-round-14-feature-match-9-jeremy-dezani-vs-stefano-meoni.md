@@ -2,7 +2,6 @@
 id: 00wznk7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-round-14-feature-match-9-jeremy-dezani-vs-stefano-meoni
 title: Round 14 Feature Match - (9) Jeremy Dezani vs. Stefano Meoni
 published: '2014-01-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8rvjyrzv
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-12-standings-6
 title: Round 12 Standings
 published: null
 column_slug: null

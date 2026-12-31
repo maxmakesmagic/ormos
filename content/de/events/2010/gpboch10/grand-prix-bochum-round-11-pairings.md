@@ -2,7 +2,6 @@
 id: axnwfgxm
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-11-pairings
 title: 'Grand-Prix Bochum: Round 11 Pairings'
 published: '2010-10-31'
 column_slug: null

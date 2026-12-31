@@ -2,7 +2,6 @@
 id: 3x3y6x5x
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/deck-tech-bant-mastery-with-craig-wescoe
 title: 'Deck Tech: Bant Mastery with Craig Wescoe'
 published: '2015-04-18'
 column_slug: null

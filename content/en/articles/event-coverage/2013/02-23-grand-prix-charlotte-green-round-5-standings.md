@@ -2,7 +2,6 @@
 id: ep9v0xk4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-23-grand-prix-charlotte-green-round-5-standings
 title: Grand Prix Charlotte Green Round 5 Standings
 published: '2013-02-23'
 column_slug: event-coverage

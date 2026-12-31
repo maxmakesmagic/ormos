@@ -2,7 +2,6 @@
 id: 94wzdm8b
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2013-02-15'
 column_slug: feature

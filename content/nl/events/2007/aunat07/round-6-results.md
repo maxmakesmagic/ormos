@@ -2,7 +2,6 @@
 id: mk21pefr
 kind: event
 lang: nl
-path: /nl/events/2007/aunat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

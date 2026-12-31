@@ -2,7 +2,6 @@
 id: 9swwsj68
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/12-09-what-developers-do
 title: What Developers Do
 published: '2011-12-09'
 column_slug: latestdevelopments

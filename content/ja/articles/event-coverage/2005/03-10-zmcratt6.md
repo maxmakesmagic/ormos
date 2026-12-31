@@ -2,7 +2,6 @@
 id: zmcratt6
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/03-10-zmcratt6
 title: プロツアー・アトランタ・プレビュー
 published: '2005-03-10'
 column_slug: event-coverage

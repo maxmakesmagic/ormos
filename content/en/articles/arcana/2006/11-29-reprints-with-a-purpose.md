@@ -2,7 +2,6 @@
 id: t38c5g8d
 kind: article
 lang: en
-path: /en/articles/arcana/2006/11-29-reprints-with-a-purpose
 title: Reprints with a Purpose
 published: '2006-11-29'
 column_slug: arcana

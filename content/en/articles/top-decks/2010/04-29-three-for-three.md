@@ -2,7 +2,6 @@
 id: 68f6v4m9
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/04-29-three-for-three
 title: Three for Three
 published: '2010-04-29'
 column_slug: top-decks

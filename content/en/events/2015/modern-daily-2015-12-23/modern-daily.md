@@ -2,7 +2,6 @@
 id: 3qxw025b
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-12-23/modern-daily
 title: Modern Daily
 published: '2015-12-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5edyaqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-23-wednesday-cube-draft-recap
 title: 'Wednesday: Cube Draft Recap'
 published: '2012-10-23'
 column_slug: event-coverage

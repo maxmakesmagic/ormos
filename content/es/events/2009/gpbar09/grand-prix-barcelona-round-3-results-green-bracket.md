@@ -2,7 +2,6 @@
 id: 6kgf9cxy
 kind: event
 lang: es
-path: /es/events/2009/gpbar09/grand-prix-barcelona-round-3-results-green-bracket
 title: 'Grand-Prix Barcelona: Round 3 Results (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zg7x5hq4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/10-15-finding-the-multiplayer-sweet-spot
 title: Finding the Multiplayer Sweet Spot
 published: '2014-10-15'
 column_slug: limitedinformation

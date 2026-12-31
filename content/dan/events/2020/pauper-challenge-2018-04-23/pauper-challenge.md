@@ -2,7 +2,6 @@
 id: 5dnwtfnn
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-challenge-2018-04-23/pauper-challenge
 title: Pauper Challenge
 published: '2018-04-23'
 column_slug: null

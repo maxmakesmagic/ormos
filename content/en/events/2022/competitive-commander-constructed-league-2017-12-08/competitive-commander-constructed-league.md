@@ -2,7 +2,6 @@
 id: 694yfy74
 kind: event
 lang: en
-path: /en/events/2022/competitive-commander-constructed-league-2017-12-08/competitive-commander-constructed-league
 title: Competitive Commander Constructed League
 published: '2017-12-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j9g4v2wz
 kind: event
 lang: en
-path: /en/events/2013/lasvegas13/grand-prix-las-vegas-2013-trials
 title: Grand Prix Las Vegas 2013 Trials
 published: null
 column_slug: null

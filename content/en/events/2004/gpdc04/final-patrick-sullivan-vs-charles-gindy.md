@@ -2,7 +2,6 @@
 id: aa6ygdcz
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/final-patrick-sullivan-vs-charles-gindy
 title: 'Final: Patrick Sullivan vs. Charles Gindy'
 published: null
 column_slug: null

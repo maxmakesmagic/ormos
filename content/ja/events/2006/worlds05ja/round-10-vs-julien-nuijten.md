@@ -2,7 +2,6 @@
 id: emwxj4vm
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-10-vs-julien-nuijten
 title: 'Round 10: 藤田 剛史(大阪) vs. Julien Nuijten(オランダ)'
 published: null
 column_slug: null

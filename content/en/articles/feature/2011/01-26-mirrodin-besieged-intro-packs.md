@@ -2,7 +2,6 @@
 id: 71f6ne05
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-26-mirrodin-besieged-intro-packs
 title: Mirrodin Besieged Intro Packs
 published: '2011-01-26'
 column_slug: feature

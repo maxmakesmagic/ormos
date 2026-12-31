@@ -2,7 +2,6 @@
 id: 12x1rw07
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2012-08-29'
 column_slug: event-coverage

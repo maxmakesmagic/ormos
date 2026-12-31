@@ -2,7 +2,6 @@
 id: 5nprtny0
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-18-countdown-to-ninth-edition-4
 title: Countdown to Ninth Edition 4
 published: '2005-07-18'
 column_slug: feature

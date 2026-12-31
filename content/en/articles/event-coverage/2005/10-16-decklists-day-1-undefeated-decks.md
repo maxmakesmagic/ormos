@@ -2,7 +2,6 @@
 id: vr88hm38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-decklists-day-1-undefeated-decks
 title: 'Decklists: Day 1 Undefeated Decks'
 published: '2005-10-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7k2ste61
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-4-zvi-mowshowitz-vs-justin-gary
 title: 'Round 4: Zvi Mowshowitz vs. Justin Gary'
 published: null
 column_slug: null

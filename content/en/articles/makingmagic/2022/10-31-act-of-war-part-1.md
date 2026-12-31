@@ -2,7 +2,6 @@
 id: 1k93jvp0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/10-31-act-of-war-part-1
 title: Act of War, Part 1
 published: '2022-10-31'
 column_slug: makingmagic

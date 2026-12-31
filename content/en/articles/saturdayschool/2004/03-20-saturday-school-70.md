@@ -2,7 +2,6 @@
 id: 2f8g135q
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/03-20-saturday-school-70
 title: 'Saturday School #70'
 published: '2004-03-20'
 column_slug: saturdayschool

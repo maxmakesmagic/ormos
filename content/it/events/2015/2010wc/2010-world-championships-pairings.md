@@ -2,7 +2,6 @@
 id: h7xpbse8
 kind: event
 lang: it
-path: /it/events/2015/2010wc/2010-world-championships-pairings
 title: '2010 WORLD CHAMPIONSHIPS: PAIRINGS'
 published: '2010-12-11'
 column_slug: null

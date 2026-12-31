@@ -2,7 +2,6 @@
 id: 4yv3qa2p
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-15-standings
 title: Grand Prix Kobe Round 15 Standings
 published: '2012-02-19'
 column_slug: null

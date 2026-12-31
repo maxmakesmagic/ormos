@@ -2,7 +2,6 @@
 id: kfvhepda
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-video-draft-tech-with-craig-wescoe
 title: Video Draft Tech with Craig Wescoe
 published: '2013-05-18'
 column_slug: feature

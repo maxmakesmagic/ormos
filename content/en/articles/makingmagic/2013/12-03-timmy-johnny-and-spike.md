@@ -2,7 +2,6 @@
 id: 3snmvwen
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-03-timmy-johnny-and-spike
 title: Timmy, Johnny, and Spike
 published: '2013-12-03'
 column_slug: makingmagic

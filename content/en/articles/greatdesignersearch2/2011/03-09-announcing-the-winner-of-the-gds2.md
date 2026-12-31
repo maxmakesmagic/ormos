@@ -2,7 +2,6 @@
 id: pwsjkbqc
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/03-09-announcing-the-winner-of-the-gds2
 title: Announcing the Winner of the GDS2
 published: '2011-03-09'
 column_slug: greatdesignersearch2

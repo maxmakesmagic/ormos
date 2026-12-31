@@ -2,7 +2,6 @@
 id: cvanzkf4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-day-1-top-22-decks
 title: Day 1 Top 22 Decks
 published: '2003-07-12'
 column_slug: event-coverage

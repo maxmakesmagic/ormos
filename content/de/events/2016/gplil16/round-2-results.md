@@ -2,7 +2,6 @@
 id: 51c9m4vq
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-08-24'
 column_slug: null

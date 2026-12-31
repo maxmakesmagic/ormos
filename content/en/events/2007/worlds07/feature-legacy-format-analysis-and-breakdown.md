@@ -2,7 +2,6 @@
 id: 29z04xc1
 kind: event
 lang: en
-path: /en/events/2007/worlds07/feature-legacy-format-analysis-and-breakdown
 title: 'Feature: Legacy Format Analysis and Breakdown'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ytqnq122
 kind: event
 lang: en
-path: /en/events/2004/rimini04/grand-prix-rimini-byes
 title: Grand Prix Rimini Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: h1g5ea1c
 kind: article
 lang: en
-path: /en/articles/uncategorised/2004/11-22-deck-checks
 title: Deck Checks
 published: '2004-11-22'
 column_slug: uncategorised

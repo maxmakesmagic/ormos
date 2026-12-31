@@ -2,7 +2,6 @@
 id: hgx6jvrk
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-15-pairings
 title: Round 15 Pairings
 published: '2018-02-21'
 column_slug: null

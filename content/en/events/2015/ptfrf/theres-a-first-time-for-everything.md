@@ -2,7 +2,6 @@
 id: 1bjysn7r
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/theres-a-first-time-for-everything
 title: There's a First Time for Everything
 published: '2015-02-07'
 column_slug: null

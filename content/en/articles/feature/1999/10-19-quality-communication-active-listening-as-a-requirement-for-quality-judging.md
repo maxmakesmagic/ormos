@@ -2,7 +2,6 @@
 id: jhhwbdd3
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-19-quality-communication-active-listening-as-a-requirement-for-quality-judging
 title: Quality Communication - Active Listening as a Requirement for Quality Judging
 published: '1999-10-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: msz7twmg
 kind: article
 lang: en
-path: /en/articles/arcana/2015/07-30-ama-with-origins-lead-designer-shawn-main
 title: AMA with Origins Lead Designer Shawn Main
 published: '2015-07-30'
 column_slug: arcana

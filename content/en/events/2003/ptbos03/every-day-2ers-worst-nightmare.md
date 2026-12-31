@@ -2,7 +2,6 @@
 id: g9tjqtz7
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/every-day-2ers-worst-nightmare
 title: Every Day 2'ers Worst Nightmare
 published: null
 column_slug: null

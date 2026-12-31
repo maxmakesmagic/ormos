@@ -2,7 +2,6 @@
 id: 7e8s8hmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-2002-grand-prix-cleveland-day-2-decks
 title: 2002 Grand Prix Cleveland Day 2 Decks
 published: '2002-09-08'
 column_slug: event-coverage

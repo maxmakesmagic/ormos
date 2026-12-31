@@ -2,7 +2,6 @@
 id: epdn0k8e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-16-grand-prix-paris-coverage-deck-standings
 title: Grand Prix Paris Coverage Deck Standings
 published: '2014-02-16'
 column_slug: daily-deck

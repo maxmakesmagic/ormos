@@ -2,7 +2,6 @@
 id: 3d9rfjmz
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ke4dr570
 kind: event
 lang: de
-path: /de/events/2016/gppra17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-01-28'
 column_slug: null

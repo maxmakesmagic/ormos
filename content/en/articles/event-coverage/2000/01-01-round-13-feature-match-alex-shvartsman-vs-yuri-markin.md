@@ -2,7 +2,6 @@
 id: 37x31rb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-alex-shvartsman-vs-yuri-markin
 title: 'Round 13 Feature Match: Alex Shvartsman vs. Yuri Markin'
 published: '2000-01-01'
 column_slug: event-coverage

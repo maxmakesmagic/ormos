@@ -2,7 +2,6 @@
 id: 4933d0my
 kind: event
 lang: es
-path: /es/events/2008/gpatl08/pairings-round-14
 title: Pairings Round 14
 published: '2008-10-18'
 column_slug: null

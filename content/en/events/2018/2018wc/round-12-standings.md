@@ -2,7 +2,6 @@
 id: 1csbkfk6
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-12-standings
 title: Round 12 Standings
 published: '2018-09-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dyffb6gk
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6aanr0ew
 kind: event
 lang: en
-path: /en/events/2014/occ14/cube-draft-with-stipulations-roundup
 title: CUBE DRAFT WITH STIPULATIONS ROUNDUP
 published: '2014-09-14'
 column_slug: null

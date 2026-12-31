@@ -2,7 +2,6 @@
 id: dee5y4e8
 kind: event
 lang: en
-path: /en/events/2007/kualalumpur08-europe/pro-tour-kuala-lumpur-08-qualifiers
 title: Pro Tour Kuala Lumpur '08 - Qualifiers
 published: null
 column_slug: null

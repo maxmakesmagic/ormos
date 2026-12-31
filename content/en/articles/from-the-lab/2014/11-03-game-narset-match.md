@@ -2,7 +2,6 @@
 id: gsfjbgdd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/11-03-game-narset-match
 title: Game, Narset, Match
 published: '2014-11-03'
 column_slug: from-the-lab

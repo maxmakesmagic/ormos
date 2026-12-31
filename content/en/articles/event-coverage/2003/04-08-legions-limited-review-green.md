@@ -2,7 +2,6 @@
 id: h3z3b70b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-08-legions-limited-review-green
 title: 'Legions Limited Review: Green'
 published: '2003-04-08'
 column_slug: event-coverage

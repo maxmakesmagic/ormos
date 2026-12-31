@@ -2,7 +2,6 @@
 id: pas2qkfy
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-28-some-number-of-questions-about-knights-vs-dragons
 title: Some Number of Questions about Knights vs. Dragons
 published: '2011-03-28'
 column_slug: feature

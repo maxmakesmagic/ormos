@@ -2,7 +2,6 @@
 id: 9g1mjemj
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-11-allies-in-conflict
 title: Allies in Conflict
 published: '2008-06-11'
 column_slug: feature

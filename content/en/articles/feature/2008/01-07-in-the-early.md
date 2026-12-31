@@ -2,7 +2,6 @@
 id: 5hdwtshj
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-07-in-the-early
 title: In the Early
 published: '2008-01-07'
 column_slug: feature

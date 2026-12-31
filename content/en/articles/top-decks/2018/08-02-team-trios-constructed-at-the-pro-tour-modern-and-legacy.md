@@ -2,7 +2,6 @@
 id: nrwdqq5h
 kind: article
 lang: en
-path: /en/articles/top-decks/2018/08-02-team-trios-constructed-at-the-pro-tour-modern-and-legacy
 title: Team Trios Constructed at the Pro Tour – Modern and Legacy
 published: '2018-08-02'
 column_slug: top-decks

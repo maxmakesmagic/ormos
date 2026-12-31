@@ -2,7 +2,6 @@
 id: c377g8e4
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-6-results
 title: Super Sunday Series Championship Round 6 Results
 published: '2014-02-08'
 column_slug: null

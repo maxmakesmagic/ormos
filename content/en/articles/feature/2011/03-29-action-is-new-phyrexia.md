@@ -2,7 +2,6 @@
 id: ac5m5kqb
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-29-action-is-new-phyrexia
 title: Action Is New Phyrexia
 published: '2011-03-29'
 column_slug: feature

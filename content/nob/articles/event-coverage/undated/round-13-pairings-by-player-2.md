@@ -2,7 +2,6 @@
 id: qte323fg
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/round-13-pairings-by-player-2
 title: Round 13 Pairings (by Player)
 published: null
 column_slug: event-coverage

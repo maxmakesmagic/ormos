@@ -2,7 +2,6 @@
 id: x5h2bn4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-17-coverage-of-grand-prix-charleston-day-1
 title: Coverage of Grand Prix Charleston Day 1
 published: '2012-11-17'
 column_slug: event-coverage

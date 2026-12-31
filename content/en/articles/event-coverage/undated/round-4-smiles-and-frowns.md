@@ -2,7 +2,6 @@
 id: 8jjgds6k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-smiles-and-frowns
 title: 'Round 4: Smiles and Frowns'
 published: null
 column_slug: event-coverage

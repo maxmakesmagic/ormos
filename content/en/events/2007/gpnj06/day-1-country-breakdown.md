@@ -2,7 +2,6 @@
 id: 0jbzfjz2
 kind: event
 lang: en
-path: /en/events/2007/gpnj06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

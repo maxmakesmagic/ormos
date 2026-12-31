@@ -2,7 +2,6 @@
 id: 5gzsnxcb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/05-21-exploding-phytohydras-part-1
 title: Exploding Phytohydras! (Part 1)
 published: '2008-05-21'
 column_slug: buildingonabudget

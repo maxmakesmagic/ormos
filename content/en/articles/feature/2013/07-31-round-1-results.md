@@ -2,7 +2,6 @@
 id: kq9npxhn
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-1-results
 title: ROUND 1 RESULTS
 published: '2013-07-31'
 column_slug: feature

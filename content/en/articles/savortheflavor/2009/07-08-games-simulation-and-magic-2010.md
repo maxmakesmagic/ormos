@@ -2,7 +2,6 @@
 id: 73qsz7t9
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/07-08-games-simulation-and-magic-2010
 title: Games, Simulation, and Magic 2010
 published: '2009-07-08'
 column_slug: savortheflavor

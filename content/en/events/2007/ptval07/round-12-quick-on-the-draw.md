@@ -2,7 +2,6 @@
 id: rzgfgvzs
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-12-quick-on-the-draw
 title: 'Round 12: Quick on the Draw'
 published: null
 column_slug: null

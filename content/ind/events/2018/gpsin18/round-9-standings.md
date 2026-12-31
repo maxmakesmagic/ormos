@@ -2,7 +2,6 @@
 id: cvtq060r
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-9-standings
 title: Round 9 Standings
 published: '2018-06-21'
 column_slug: null

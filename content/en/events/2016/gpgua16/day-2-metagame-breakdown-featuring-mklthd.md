@@ -2,7 +2,6 @@
 id: 6s6r00qa
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/day-2-metagame-breakdown-featuring-mklthd
 title: Day 2 Metagame Breakdown (featuring Mklthd)
 published: '2016-08-28'
 column_slug: null

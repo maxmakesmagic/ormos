@@ -2,7 +2,6 @@
 id: 6x0q02qf
 kind: event
 lang: ja
-path: /ja/events/2008/gpkob08/photo-essay
 title: Photo Essay
 published: null
 column_slug: null

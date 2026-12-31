@@ -2,7 +2,6 @@
 id: cvzzbtxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-round-13-results
 title: Round 13 Results
 published: '2002-03-16'
 column_slug: event-coverage

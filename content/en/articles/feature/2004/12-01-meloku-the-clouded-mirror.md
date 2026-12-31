@@ -2,7 +2,6 @@
 id: a5d7anf9
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-01-meloku-the-clouded-mirror
 title: Meloku the Clouded Mirror
 published: '2004-12-01'
 column_slug: feature

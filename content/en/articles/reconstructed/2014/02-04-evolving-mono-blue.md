@@ -2,7 +2,6 @@
 id: 5hhwn2bk
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/02-04-evolving-mono-blue
 title: Evolving Mono-Blue
 published: '2014-02-04'
 column_slug: reconstructed

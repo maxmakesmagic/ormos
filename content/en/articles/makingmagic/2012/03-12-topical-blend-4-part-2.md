@@ -2,7 +2,6 @@
 id: hyfmfk9r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-12-topical-blend-4-part-2
 title: 'Topical Blend #4, Part 2'
 published: '2012-03-12'
 column_slug: makingmagic

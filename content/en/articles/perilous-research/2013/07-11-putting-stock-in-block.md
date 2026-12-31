@@ -2,7 +2,6 @@
 id: dyz8sb9x
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/07-11-putting-stock-in-block
 title: Putting Stock in Block
 published: '2013-07-11'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: nma1rh79
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-1-john-larkin-vs-jeff-cunningham
 title: 'Round 1: John Larkin vs. Jeff Cunningham'
 published: null
 column_slug: null

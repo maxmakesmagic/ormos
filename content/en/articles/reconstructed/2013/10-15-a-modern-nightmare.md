@@ -2,7 +2,6 @@
 id: 4gxdtc6y
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/10-15-a-modern-nightmare
 title: A Modern Nightmare
 published: '2013-10-15'
 column_slug: reconstructed

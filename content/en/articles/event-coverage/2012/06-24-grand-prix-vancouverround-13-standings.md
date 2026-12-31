@@ -2,7 +2,6 @@
 id: vdy757a0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-13-standings
 title: Grand Prix VancouverRound 13 Standings
 published: '2012-06-24'
 column_slug: event-coverage

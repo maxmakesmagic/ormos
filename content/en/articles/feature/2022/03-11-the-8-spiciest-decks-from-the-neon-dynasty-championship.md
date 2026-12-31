@@ -2,7 +2,6 @@
 id: ngtahcxh
 kind: article
 lang: en
-path: /en/articles/feature/2022/03-11-the-8-spiciest-decks-from-the-neon-dynasty-championship
 title: The 8 Spiciest Decks from the Neon Dynasty Championship
 published: '2022-03-11'
 column_slug: feature

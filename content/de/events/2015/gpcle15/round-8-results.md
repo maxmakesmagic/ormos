@@ -2,7 +2,6 @@
 id: ffkb4cmq
 kind: event
 lang: de
-path: /de/events/2015/gpcle15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-03-14'
 column_slug: null

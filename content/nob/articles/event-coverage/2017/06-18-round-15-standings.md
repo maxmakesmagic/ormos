@@ -2,7 +2,6 @@
 id: 8nbwamfh
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

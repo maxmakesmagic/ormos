@@ -2,7 +2,6 @@
 id: 40s9p263
 kind: article
 lang: ja
-path: /ja/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: プレリリースの変更
 published: '2008-06-18'
 column_slug: feature

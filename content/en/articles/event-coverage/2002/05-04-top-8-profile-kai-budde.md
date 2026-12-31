@@ -2,7 +2,6 @@
 id: d7anxy25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-top-8-profile-kai-budde
 title: 'Top 8 Profile: Kai Budde'
 published: '2002-05-04'
 column_slug: event-coverage

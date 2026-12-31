@@ -2,7 +2,6 @@
 id: 762kve93
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/six-unique-standard-decks-from-the-2018-world-magic-cup
 title: Six Unique Standard decks from the 2018 World Magic Cup
 published: '2018-12-15'
 column_slug: null

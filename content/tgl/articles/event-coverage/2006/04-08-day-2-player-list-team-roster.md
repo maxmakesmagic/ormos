@@ -2,7 +2,6 @@
 id: m95yknys
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/04-08-day-2-player-list-team-roster
 title: Day 2 Player List / Team Roster
 published: '2006-04-08'
 column_slug: event-coverage

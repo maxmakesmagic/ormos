@@ -2,7 +2,6 @@
 id: 3zg8j61h
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/08-22-latest-develfopments
 title: Latest Develfopments
 published: '2008-08-22'
 column_slug: latestdevelopments

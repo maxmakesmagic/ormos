@@ -2,7 +2,6 @@
 id: hhkf6qnv
 kind: event
 lang: nl
-path: /nl/events/2016/gpmil16/final-standings
 title: FINAL STANDINGS
 published: '2016-12-11'
 column_slug: null

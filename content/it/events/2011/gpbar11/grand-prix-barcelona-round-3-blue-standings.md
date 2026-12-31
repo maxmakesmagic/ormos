@@ -2,7 +2,6 @@
 id: 31phktjw
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-3-blue-standings
 title: Grand Prix Barcelona Round 3 Blue Standings
 published: '2011-03-26'
 column_slug: null

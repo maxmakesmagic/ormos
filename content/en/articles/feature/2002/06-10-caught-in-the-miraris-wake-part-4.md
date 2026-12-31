@@ -2,7 +2,6 @@
 id: 7ynhpq83
 kind: article
 lang: en
-path: /en/articles/feature/2002/06-10-caught-in-the-miraris-wake-part-4
 title: Caught in the Mirari's Wake, Part 4
 published: '2002-06-10'
 column_slug: feature

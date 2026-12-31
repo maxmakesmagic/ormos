@@ -2,7 +2,6 @@
 id: 7mg6ks8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-2-victor-van-den-broek-vs-jens-thoren
 title: 'Round 2: Victor van den Broek vs. Jens Thoren'
 published: '2003-05-09'
 column_slug: event-coverage

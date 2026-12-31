@@ -2,7 +2,6 @@
 id: e0qqs4s6
 kind: article
 lang: en
-path: /en/articles/walking-the-planes/2014/09-26-walking-the-planes-community-uprising
 title: 'Walking the Planes: Community Uprising'
 published: '2014-09-26'
 column_slug: walking-the-planes

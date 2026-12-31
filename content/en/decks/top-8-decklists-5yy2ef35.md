@@ -2,7 +2,6 @@
 id: 5yy2ef35
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-5yy2ef35
 title: TOP 8 DECKLISTS
 published: 2014-10-06
 event_code: null

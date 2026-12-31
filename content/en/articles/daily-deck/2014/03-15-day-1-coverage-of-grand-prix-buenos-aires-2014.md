@@ -2,7 +2,6 @@
 id: 2prj6x80
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-15-day-1-coverage-of-grand-prix-buenos-aires-2014
 title: Day 1 Coverage of Grand Prix Buenos Aires 2014
 published: '2014-03-15'
 column_slug: daily-deck

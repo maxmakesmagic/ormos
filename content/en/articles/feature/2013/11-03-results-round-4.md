@@ -2,7 +2,6 @@
 id: f1zdbbj7
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-results-round-4
 title: Results Round 4
 published: '2013-11-03'
 column_slug: feature

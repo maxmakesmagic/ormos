@@ -2,7 +2,6 @@
 id: f1q74tmh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-1-standings-blue
 title: Round 1 Standings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

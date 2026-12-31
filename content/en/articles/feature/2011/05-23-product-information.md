@@ -2,7 +2,6 @@
 id: aqkp6cxg
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-23-product-information
 title: Product Information
 published: '2011-05-23'
 column_slug: feature

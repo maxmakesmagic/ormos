@@ -2,7 +2,6 @@
 id: bw5bbcwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-quarterfinals-rickard-osterberg-vs-joost-winter
 title: 'Quarterfinals: Rickard Osterberg vs. Joost Winter'
 published: '2015-12-18'
 column_slug: event-coverage

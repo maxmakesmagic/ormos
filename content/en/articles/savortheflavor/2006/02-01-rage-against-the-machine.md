@@ -2,7 +2,6 @@
 id: fhamxa74
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/02-01-rage-against-the-machine
 title: Rage Against the Machine
 published: '2006-02-01'
 column_slug: savortheflavor

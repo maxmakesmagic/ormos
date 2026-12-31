@@ -2,7 +2,6 @@
 id: m7rn45vz
 kind: event
 lang: swe
-path: /swe/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-2
 title: Live Coverage of 2005 Pro Tour Columbus
 published: null
 column_slug: null

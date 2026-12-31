@@ -2,7 +2,6 @@
 id: ap8gb3r7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-26-adam-prosaks-blue-green-threshold
 title: Adam Prosak’s Blue-Green Threshold
 published: '2015-06-26'
 column_slug: daily-deck

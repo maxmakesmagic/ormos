@@ -2,7 +2,6 @@
 id: eszp8zz5
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/05-10-magic-online-format-challenges
 title: Magic Online Format Challenges
 published: '2017-05-10'
 column_slug: magiconline

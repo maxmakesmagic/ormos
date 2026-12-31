@@ -2,7 +2,6 @@
 id: cp1m5j9t
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-05-02'
 column_slug: null

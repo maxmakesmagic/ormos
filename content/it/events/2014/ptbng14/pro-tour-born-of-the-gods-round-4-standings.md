@@ -2,7 +2,6 @@
 id: 126k2ab5
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-4-standings
 title: Pro Tour Born of the Gods Round 4 Standings
 published: '2014-02-21'
 column_slug: null

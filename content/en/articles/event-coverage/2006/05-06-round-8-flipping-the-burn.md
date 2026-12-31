@@ -2,7 +2,6 @@
 id: mg1vefk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-06-round-8-flipping-the-burn
 title: 'Round 8: Flipping the Burn'
 published: '2006-05-06'
 column_slug: event-coverage

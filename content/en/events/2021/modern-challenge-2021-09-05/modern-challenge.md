@@ -2,7 +2,6 @@
 id: qvt890hr
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-09-05/modern-challenge
 title: Modern Challenge
 published: '2021-09-05'
 column_slug: null

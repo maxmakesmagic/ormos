@@ -2,7 +2,6 @@
 id: z9ta0nxb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-23-transcendent
 title: Transcendent!
 published: '2010-06-23'
 column_slug: arcana

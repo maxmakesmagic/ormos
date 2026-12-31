@@ -2,7 +2,6 @@
 id: 970qmefm
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-15-qualifiers-for-pro-tour-return-to-ravnica-in-seattle
 title: Qualifiers for Pro Tour Return to Ravnica in Seattle
 published: '2012-03-15'
 column_slug: feature

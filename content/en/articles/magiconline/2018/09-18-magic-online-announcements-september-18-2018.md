@@ -2,7 +2,6 @@
 id: agwar584
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-18-magic-online-announcements-september-18-2018
 title: Magic Online Announcements, September 18, 2018
 published: '2018-09-18'
 column_slug: magiconline

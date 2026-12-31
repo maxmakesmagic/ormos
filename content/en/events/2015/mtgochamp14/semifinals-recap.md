@@ -2,7 +2,6 @@
 id: 1aqt0nyd
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/semifinals-recap
 title: Semifinals Recap
 published: '2015-05-17'
 column_slug: null

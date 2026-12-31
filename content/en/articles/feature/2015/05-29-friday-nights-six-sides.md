@@ -2,7 +2,6 @@
 id: gc1qbqj2
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-29-friday-nights-six-sides
 title: 'Friday Nights: Six Sides'
 published: '2015-05-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k29adtfv
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-1-tom-van-de-logt-and-eugene-harvey
 title: 'Draft 1: Tom van de Logt and Eugene Harvey'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 67djjhpf
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2020-03-05/standard-league
 title: Standard League
 published: '2020-03-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8328gdbs
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/04-25-the-make-shift-deck
 title: The Make-Shift Deck
 published: '2002-04-25'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: kty3emkv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nicastri-conquers-australia-nats-2
 title: Nicastri Conquers Australia Nats
 published: null
 column_slug: event-coverage

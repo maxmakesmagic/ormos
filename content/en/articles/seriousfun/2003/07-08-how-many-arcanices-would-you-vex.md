@@ -2,7 +2,6 @@
 id: jhcah0r8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/07-08-how-many-arcanices-would-you-vex
 title: How Many Arcanices Would You Vex
 published: '2003-07-08'
 column_slug: seriousfun

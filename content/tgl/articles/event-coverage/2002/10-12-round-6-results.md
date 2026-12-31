@@ -2,7 +2,6 @@
 id: m4sfxyk0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-6-results
 title: Round 6 Results
 published: '2002-10-12'
 column_slug: event-coverage

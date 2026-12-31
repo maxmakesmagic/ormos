@@ -2,7 +2,6 @@
 id: 38e7d0n7
 kind: story
 lang: en
-path: /story/planeswalkers/tamiyo
 title: TAMIYO
 published: null
 authors: []

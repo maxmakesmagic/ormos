@@ -2,7 +2,6 @@
 id: 7c3qhqb5
 kind: event
 lang: en
-path: /en/events/2007/gbnat07/live-coverage-of-the-2007-great-britain-national-championships
 title: Live Coverage of the 2007 Great Britain National Championships
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z6k34mgn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-27-2004-grand-prix-nagoya-round-3-results
 title: 2004 Grand Prix Nagoya Round 3 Results
 published: '2004-08-27'
 column_slug: event-coverage

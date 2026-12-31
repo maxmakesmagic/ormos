@@ -2,7 +2,6 @@
 id: bx2cdkky
 kind: event
 lang: nob
-path: /nob/events/2022/standard-champ-qual-2015-08-26-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-08-26'
 column_slug: null

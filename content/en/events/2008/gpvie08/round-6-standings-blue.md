@@ -2,7 +2,6 @@
 id: m1yev374
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: null
 column_slug: null

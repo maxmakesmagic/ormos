@@ -2,7 +2,6 @@
 id: 3x57n9w1
 kind: event
 lang: en
-path: /en/events/2007/europe2008/european-grand-prix-2008-season
 title: European Grand Prix - 2008 Season
 published: null
 column_slug: null

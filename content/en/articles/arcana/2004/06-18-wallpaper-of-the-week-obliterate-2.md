@@ -2,7 +2,6 @@
 id: phqwv755
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-18-wallpaper-of-the-week-obliterate-2
 title: 'Wallpaper of the Week: Obliterate'
 published: '2004-06-18'
 column_slug: arcana

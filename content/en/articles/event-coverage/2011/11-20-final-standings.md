@@ -2,7 +2,6 @@
 id: mem6re2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-final-standings
 title: Final Standings
 published: '2011-11-20'
 column_slug: event-coverage

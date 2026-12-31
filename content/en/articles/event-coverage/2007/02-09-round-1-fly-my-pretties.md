@@ -2,7 +2,6 @@
 id: kdkzvbre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-1-fly-my-pretties
 title: 'Round 1: Fly, My Pretties!'
 published: '2007-02-09'
 column_slug: event-coverage

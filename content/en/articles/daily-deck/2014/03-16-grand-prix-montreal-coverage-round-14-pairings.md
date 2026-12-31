@@ -2,7 +2,6 @@
 id: t1527vf0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-16-grand-prix-montreal-coverage-round-14-pairings
 title: Grand Prix Montreal Coverage Round 14 Pairings
 published: '2014-03-16'
 column_slug: daily-deck

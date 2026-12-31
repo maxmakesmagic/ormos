@@ -2,7 +2,6 @@
 id: vc8nsb7a
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n0y1kn9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-grand-prix-warsaw-2014-coverage-round-15-pairings
 title: Grand Prix Warsaw 2014 Coverage Round 15 Pairings
 published: '2014-05-11'
 column_slug: event-coverage

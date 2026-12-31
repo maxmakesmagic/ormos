@@ -2,7 +2,6 @@
 id: 577has0p
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/04-29-april-magic-tournament-rules-release-notes
 title: April Magic Tournament Rules Release Notes
 published: '2019-04-29'
 column_slug: competitive-gaming

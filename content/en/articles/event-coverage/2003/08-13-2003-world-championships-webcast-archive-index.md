@@ -2,7 +2,6 @@
 id: fbptvjr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-13-2003-world-championships-webcast-archive-index
 title: 2003 World Championships Webcast Archive Index
 published: '2003-08-13'
 column_slug: event-coverage

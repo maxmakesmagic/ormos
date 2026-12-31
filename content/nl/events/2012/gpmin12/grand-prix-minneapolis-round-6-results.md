@@ -2,7 +2,6 @@
 id: va0py7wh
 kind: event
 lang: nl
-path: /nl/events/2012/gpmin12/grand-prix-minneapolis-round-6-results
 title: Grand Prix Minneapolis Round 6 Results
 published: '2012-05-19'
 column_slug: null

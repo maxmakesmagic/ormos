@@ -2,7 +2,6 @@
 id: mp94p1ca
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-11-08'
 column_slug: null

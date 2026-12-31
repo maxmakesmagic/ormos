@@ -2,7 +2,6 @@
 id: f6nj8x8h
 kind: event
 lang: de
-path: /de/events/2009/gernat09/round-13-results-2009-germany-national-championship
 title: Round 13 Results-- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: null

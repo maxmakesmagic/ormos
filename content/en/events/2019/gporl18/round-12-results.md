@@ -2,7 +2,6 @@
 id: 2a5acf56
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-12-results
 title: Round 12 Results
 published: '2018-08-10'
 column_slug: null

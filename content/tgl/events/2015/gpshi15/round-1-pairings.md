@@ -2,7 +2,6 @@
 id: f0kv6cbv
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-10'
 column_slug: null

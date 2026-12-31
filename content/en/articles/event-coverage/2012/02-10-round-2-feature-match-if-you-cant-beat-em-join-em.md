@@ -2,7 +2,6 @@
 id: arq4s106
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-round-2-feature-match-if-you-cant-beat-em-join-em
 title: 'Round 2 Feature Match: If You Can''t Beat ''em, Join ''em'
 published: '2012-02-10'
 column_slug: event-coverage

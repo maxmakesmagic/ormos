@@ -2,7 +2,6 @@
 id: 0mmh8pbz
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2sbptbp8
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-23-kuala-lumpur-in-review
 title: Kuala Lumpur in Review
 published: '2008-02-23'
 column_slug: feature

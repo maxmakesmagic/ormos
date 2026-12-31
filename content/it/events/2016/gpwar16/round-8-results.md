@@ -2,7 +2,6 @@
 id: dwq9n4ay
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-10-29'
 column_slug: null

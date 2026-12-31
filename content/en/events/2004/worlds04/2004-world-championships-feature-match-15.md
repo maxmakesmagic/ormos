@@ -2,7 +2,6 @@
 id: kz71n5nv
 kind: event
 lang: en
-path: /en/events/2004/worlds04/2004-world-championships-feature-match-15
 title: 2004 World Championships Feature Match
 published: null
 column_slug: null

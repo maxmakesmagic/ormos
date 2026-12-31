@@ -2,7 +2,6 @@
 id: h67b4z2v
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/round-13-results
 title: Round 13 Results
 published: '2015-10-26'
 column_slug: null

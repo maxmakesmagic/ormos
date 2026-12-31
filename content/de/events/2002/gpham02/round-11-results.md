@@ -2,7 +2,6 @@
 id: 95f6fwvx
 kind: event
 lang: de
-path: /de/events/2002/gpham02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

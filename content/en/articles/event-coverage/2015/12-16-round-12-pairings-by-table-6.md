@@ -2,7 +2,6 @@
 id: q27q2b4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-pairings-by-table-6
 title: Round 12 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

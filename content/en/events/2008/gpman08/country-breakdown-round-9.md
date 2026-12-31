@@ -2,7 +2,6 @@
 id: ata1qwpf
 kind: event
 lang: en
-path: /en/events/2008/gpman08/country-breakdown-round-9
 title: Country Breakdown Round 9
 published: '2008-08-29'
 column_slug: null

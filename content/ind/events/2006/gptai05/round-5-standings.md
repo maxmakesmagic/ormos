@@ -2,7 +2,6 @@
 id: mgqkpaqh
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

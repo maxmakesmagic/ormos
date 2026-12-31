@@ -2,7 +2,6 @@
 id: sp2ns7pe
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/09-18-magic-online-weekend-premier-events
 title: Magic Online Weekend Premier Events
 published: '2008-09-18'
 column_slug: buildingonabudget

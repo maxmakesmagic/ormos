@@ -2,7 +2,6 @@
 id: rwpah44x
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-05-17'
 column_slug: null

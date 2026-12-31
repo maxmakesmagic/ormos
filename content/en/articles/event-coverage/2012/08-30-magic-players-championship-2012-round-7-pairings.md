@@ -2,7 +2,6 @@
 id: b3ks7xb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-magic-players-championship-2012-round-7-pairings
 title: Magic Players Championship 2012 Round 7 Pairings
 published: '2012-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m7g8s82p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-individual-finals-results
 title: Individual Finals Results
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xxp98g5n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-30-dragons
 title: Dragons!
 published: '2008-10-30'
 column_slug: daily-deck

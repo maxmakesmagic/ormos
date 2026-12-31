@@ -2,7 +2,6 @@
 id: whm6an1z
 kind: event
 lang: en
-path: /en/events/2017/ptakh/quarterfinals-gerry-thompson-vs-marc-tobiasch
 title: 'Quarterfinals: Gerry Thompson vs. Marc Tobiasch'
 published: '2017-05-14'
 column_slug: null

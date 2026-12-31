@@ -2,7 +2,6 @@
 id: xwhpbnzn
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-13-standings
 title: Grand Prix Melbourne Coverage Round 13 Standings
 published: '2014-03-02'
 column_slug: null

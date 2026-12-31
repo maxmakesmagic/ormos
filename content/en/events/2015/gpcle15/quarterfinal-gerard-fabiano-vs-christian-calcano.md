@@ -2,7 +2,6 @@
 id: v1dnnzb0
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/quarterfinal-gerard-fabiano-vs-christian-calcano
 title: 'QUARTERFINAL: GERARD FABIANO VS CHRISTIAN CALCANO'
 published: '2015-03-15'
 column_slug: null

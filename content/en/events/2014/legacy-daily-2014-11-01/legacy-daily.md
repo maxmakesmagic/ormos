@@ -2,7 +2,6 @@
 id: a20py1vj
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-11-01/legacy-daily
 title: Legacy Daily
 published: '2014-11-01'
 column_slug: null

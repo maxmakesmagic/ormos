@@ -2,7 +2,6 @@
 id: 8zzwb8k5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/01-31-ninjas-pirates-myrs-oh-my
 title: Ninjas & Pirates & Myrs… Oh My!
 published: '2005-01-31'
 column_slug: makingmagic

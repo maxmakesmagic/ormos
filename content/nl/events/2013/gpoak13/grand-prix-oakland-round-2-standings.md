@@ -2,7 +2,6 @@
 id: whhtke6s
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-2-standings
 title: Grand Prix Oakland Round 2 Standings
 published: '2013-08-24'
 column_slug: null

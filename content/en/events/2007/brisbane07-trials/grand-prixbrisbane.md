@@ -2,7 +2,6 @@
 id: e0zvxsv3
 kind: event
 lang: en
-path: /en/events/2007/brisbane07-trials/grand-prixbrisbane
 title: Grand Prix–Brisbane
 published: null
 column_slug: null

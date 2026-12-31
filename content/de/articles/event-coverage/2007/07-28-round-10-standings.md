@@ -2,7 +2,6 @@
 id: za9mthpc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-28-round-10-standings
 title: Round 10 Standings
 published: '2007-07-28'
 column_slug: event-coverage

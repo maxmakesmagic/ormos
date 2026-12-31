@@ -2,7 +2,6 @@
 id: 21f8zhpx
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

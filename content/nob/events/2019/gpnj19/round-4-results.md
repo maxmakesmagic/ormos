@@ -2,7 +2,6 @@
 id: 7ep8zej3
 kind: event
 lang: nob
-path: /nob/events/2019/gpnj19/round-4-results
 title: Round 4 Results
 published: '2019-01-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ym5qyap3
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-07-worldbuilding-ikoria
 title: Worldbuilding Ikoria
 published: '2020-04-07'
 column_slug: feature

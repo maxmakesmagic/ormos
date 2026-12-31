@@ -2,7 +2,6 @@
 id: 2hh75why
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-first-draft-itaru-ishida
 title: 'First Draft: Itaru Ishida'
 published: '2002-05-31'
 column_slug: event-coverage

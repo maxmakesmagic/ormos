@@ -2,7 +2,6 @@
 id: 0r86mvt9
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-16-wallpaper-of-the-week-aeon-chronicler
 title: 'Wallpaper of the Week: Aeon Chronicler'
 published: '2007-02-16'
 column_slug: arcana

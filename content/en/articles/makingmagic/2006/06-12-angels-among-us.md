@@ -2,7 +2,6 @@
 id: jh8cexxx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/06-12-angels-among-us
 title: Angels Among Us
 published: '2006-06-12'
 column_slug: makingmagic

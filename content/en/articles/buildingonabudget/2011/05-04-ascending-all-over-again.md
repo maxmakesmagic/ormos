@@ -2,7 +2,6 @@
 id: 1ahdxsxd
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/05-04-ascending-all-over-again
 title: Ascending All Over Again
 published: '2011-05-04'
 column_slug: buildingonabudget

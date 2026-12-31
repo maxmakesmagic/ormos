@@ -2,7 +2,6 @@
 id: j78jqjdp
 kind: event
 lang: en
-path: /en/events/2003/natcan03/player-list
 title: Player List
 published: null
 column_slug: null

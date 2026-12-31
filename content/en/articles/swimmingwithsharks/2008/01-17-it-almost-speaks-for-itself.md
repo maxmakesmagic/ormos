@@ -2,7 +2,6 @@
 id: asktxvyc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/01-17-it-almost-speaks-for-itself
 title: It Almost Speaks for Itself
 published: '2008-01-17'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: jqp32kpr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-3-pairings
 title: Round 3 Pairings
 published: '2006-05-05'
 column_slug: event-coverage

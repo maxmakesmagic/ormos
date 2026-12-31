@@ -2,7 +2,6 @@
 id: b884er4e
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/12-05-variety-killed-the-commander-star
 title: Variety Killed the Commander Star
 published: '2013-12-05'
 column_slug: command-tower

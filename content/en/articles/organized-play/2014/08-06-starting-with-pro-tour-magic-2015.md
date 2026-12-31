@@ -2,7 +2,6 @@
 id: rz2rf27h
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/08-06-starting-with-pro-tour-magic-2015
 title: Starting with Pro Tour Magic 2015
 published: '2014-08-06'
 column_slug: organized-play

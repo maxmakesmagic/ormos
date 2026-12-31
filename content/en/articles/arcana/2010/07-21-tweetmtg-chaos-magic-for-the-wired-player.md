@@ -2,7 +2,6 @@
 id: vpptwvvt
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-21-tweetmtg-chaos-magic-for-the-wired-player
 title: 'TweetMTG: Chaos Magic for the Wired Player'
 published: '2010-07-21'
 column_slug: arcana

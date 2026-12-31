@@ -2,7 +2,6 @@
 id: 08hcpg0p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-22-snow-place-like-gnome
 title: Snow Place Like Gnome
 published: '2008-12-22'
 column_slug: daily-deck

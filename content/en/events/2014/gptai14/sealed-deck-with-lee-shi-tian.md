@@ -2,7 +2,6 @@
 id: ejhd2h75
 kind: event
 lang: en
-path: /en/events/2014/gptai14/sealed-deck-with-lee-shi-tian
 title: Sealed Deck with Lee Shi Tian
 published: '2014-07-26'
 column_slug: null

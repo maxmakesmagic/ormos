@@ -2,7 +2,6 @@
 id: d7hqb0v7
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-08-going-rogue-going-for-gold
 title: Going Rogue – Going for Gold
 published: '2009-06-08'
 column_slug: feature

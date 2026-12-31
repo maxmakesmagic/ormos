@@ -2,7 +2,6 @@
 id: kr1y3jmc
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/07-06-rise-of-the-sliver-surfers
 title: Rise of the Sliver Surfers
 published: '2007-07-06'
 column_slug: theweekthatwas

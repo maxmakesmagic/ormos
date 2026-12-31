@@ -2,7 +2,6 @@
 id: g157h064
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-4-katsuhiro-mori-vs-osamu-fujita
 title: 'Round 4: Katsuhiro Mori vs. Osamu Fujita'
 published: null
 column_slug: null

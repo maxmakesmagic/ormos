@@ -2,7 +2,6 @@
 id: 43jvd2kf
 kind: event
 lang: it
-path: /it/events/2018/ptdom/current-pairings
 title: Current Pairings
 published: '2018-06-01'
 column_slug: null

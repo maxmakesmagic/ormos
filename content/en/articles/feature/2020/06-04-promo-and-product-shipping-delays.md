@@ -2,7 +2,6 @@
 id: rr9r7kph
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-04-promo-and-product-shipping-delays
 title: Promo and Product Shipping Delays
 published: '2020-06-04'
 column_slug: feature

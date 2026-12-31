@@ -2,7 +2,6 @@
 id: 5wpsqxvz
 kind: event
 lang: ja
-path: /ja/events/2007/gpkit07/photo-essay
 title: 'Photo Essay : グランプリ北九州会場より'
 published: null
 column_slug: null

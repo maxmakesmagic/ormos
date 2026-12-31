@@ -2,7 +2,6 @@
 id: 9g8d6fcz
 kind: event
 lang: en
-path: /en/events/2018/ptrix/quarterfinals-2-reid-duke-vs-ken-yukuhiro
 title: 'Quarterfinals: (2) Reid Duke vs. Ken Yukuhiro'
 published: '2018-02-04'
 column_slug: null

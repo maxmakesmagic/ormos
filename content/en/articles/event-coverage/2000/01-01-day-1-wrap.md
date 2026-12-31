@@ -2,7 +2,6 @@
 id: 5ysxcrv7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-1-wrap
 title: Day 1 Wrap
 published: '2000-01-01'
 column_slug: event-coverage

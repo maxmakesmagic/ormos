@@ -2,7 +2,6 @@
 id: p8a5m88m
 kind: event
 lang: en
-path: /en/events/2011/paris11-public/magic-weekend-paris-2011-public-event-information
 title: Magic Weekend Paris 2011 Public Event Information
 published: '2011-01-18'
 column_slug: null

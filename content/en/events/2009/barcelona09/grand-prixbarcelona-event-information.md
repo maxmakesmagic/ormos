@@ -2,7 +2,6 @@
 id: ecd0wxmt
 kind: event
 lang: en
-path: /en/events/2009/barcelona09/grand-prixbarcelona-event-information
 title: Grand Prix–Barcelona Event Information
 published: '2009-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5w27w750
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-24-2009-block-championship-top-8-deck-lists
 title: 2009 Block Championship Top 8 Deck Lists
 published: '2009-08-24'
 column_slug: feature

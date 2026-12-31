@@ -2,7 +2,6 @@
 id: vd9jf1a5
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-12-community-spotlight-podcasts
 title: 'Community Spotlight: Podcasts'
 published: '2010-02-12'
 column_slug: feature

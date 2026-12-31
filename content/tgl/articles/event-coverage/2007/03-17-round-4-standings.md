@@ -2,7 +2,6 @@
 id: k0vc48xd
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2007/03-17-round-4-standings
 title: Round 4 Standings
 published: '2007-03-17'
 column_slug: event-coverage

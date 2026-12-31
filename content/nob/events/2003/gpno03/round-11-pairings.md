@@ -2,7 +2,6 @@
 id: 8x5xycnt
 kind: event
 lang: nob
-path: /nob/events/2003/gpno03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

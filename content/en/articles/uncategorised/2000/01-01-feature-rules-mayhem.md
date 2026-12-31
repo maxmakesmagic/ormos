@@ -2,7 +2,6 @@
 id: g5t5dmsn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2000/01-01-feature-rules-mayhem
 title: 'Feature: Rules Mayhem!'
 published: '2000-01-01'
 column_slug: uncategorised

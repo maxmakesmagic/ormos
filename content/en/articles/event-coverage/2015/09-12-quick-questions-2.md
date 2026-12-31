@@ -2,7 +2,6 @@
 id: ngz1rdjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-quick-questions-2
 title: 'Quick Questions #2'
 published: '2015-09-12'
 column_slug: event-coverage

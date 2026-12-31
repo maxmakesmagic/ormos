@@ -2,7 +2,6 @@
 id: 8d7qvfwj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-16-leveler-art-secret
 title: Leveler art secret
 published: '2005-03-16'
 column_slug: arcana

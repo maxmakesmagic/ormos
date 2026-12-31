@@ -2,7 +2,6 @@
 id: p9yj62v8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-jon-finkel-usa-vs-brian-kibler-usa
 title: 'Round 10 Feature Match: Jon Finkel (USA) vs. Brian Kibler (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jhehm47g
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/02-27-juicing-creative-2
 title: Juicing Creative
 published: '2014-02-27'
 column_slug: command-tower

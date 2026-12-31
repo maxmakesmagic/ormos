@@ -2,7 +2,6 @@
 id: cwsr598n
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/1-vs
 title: 'ラウンド 1: 木下淳一 vs. 廣澤遊太'
 published: null
 column_slug: null

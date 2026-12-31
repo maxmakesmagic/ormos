@@ -2,7 +2,6 @@
 id: ksje0b8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-12-feature-match-2
 title: 'Round 12 Feature Match:'
 published: '2003-10-26'
 column_slug: event-coverage

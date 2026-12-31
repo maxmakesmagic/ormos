@@ -2,7 +2,6 @@
 id: awjtm8x1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-top-8-decks
 title: Top 8 Decks
 published: '2002-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5932zztj
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-3-standings-blue
 title: Grand Prix Leipzig 05 - Round 3 Standings (Blue)
 published: null
 column_slug: null

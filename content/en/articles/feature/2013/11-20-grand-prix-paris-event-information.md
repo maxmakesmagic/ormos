@@ -2,7 +2,6 @@
 id: mc079bfk
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-20-grand-prix-paris-event-information
 title: Grand Prix Paris Event Information
 published: '2013-11-20'
 column_slug: feature

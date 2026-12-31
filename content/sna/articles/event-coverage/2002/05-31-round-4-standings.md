@@ -2,7 +2,6 @@
 id: 3tnssrbr
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/05-31-round-4-standings
 title: Round 4 Standings
 published: '2002-05-31'
 column_slug: event-coverage

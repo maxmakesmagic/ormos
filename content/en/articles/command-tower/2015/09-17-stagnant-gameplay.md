@@ -2,7 +2,6 @@
 id: q7746hy7
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/09-17-stagnant-gameplay
 title: Stagnant Gameplay
 published: '2015-09-17'
 column_slug: command-tower

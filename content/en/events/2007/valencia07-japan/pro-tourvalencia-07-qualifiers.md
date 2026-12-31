@@ -2,7 +2,6 @@
 id: dc33a96r
 kind: event
 lang: en
-path: /en/events/2007/valencia07-japan/pro-tourvalencia-07-qualifiers
 title: Pro Tour–Valencia 07 Qualifiers
 published: null
 column_slug: null

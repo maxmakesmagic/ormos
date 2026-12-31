@@ -2,7 +2,6 @@
 id: 48esw7yv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/08-08-round-18-pairings
 title: Round 18 Pairings
 published: '2003-08-08'
 column_slug: event-coverage

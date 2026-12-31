@@ -2,7 +2,6 @@
 id: kqvw9a8e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-darwin-kastle-vs-bob-maher
 title: '準決勝: Darwin Kastle vs. Bob Maher'
 published: '2003-05-09'
 column_slug: event-coverage

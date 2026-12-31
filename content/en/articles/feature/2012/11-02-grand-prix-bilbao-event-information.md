@@ -2,7 +2,6 @@
 id: 2qj1a4kq
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-02-grand-prix-bilbao-event-information
 title: Grand Prix Bilbao Event Information
 published: '2012-11-02'
 column_slug: feature

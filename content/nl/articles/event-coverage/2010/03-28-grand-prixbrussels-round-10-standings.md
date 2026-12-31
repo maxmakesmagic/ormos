@@ -2,7 +2,6 @@
 id: g0qje8av
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-28-grand-prixbrussels-round-10-standings
 title: 'Grand Prix–Brussels: Round 10 Standings'
 published: '2010-03-28'
 column_slug: event-coverage

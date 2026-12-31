@@ -2,7 +2,6 @@
 id: amd5ktwj
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-17-analyzing-a-judges-attitude
 title: Analyzing a Judge's Attitude
 published: '2000-07-17'
 column_slug: feature

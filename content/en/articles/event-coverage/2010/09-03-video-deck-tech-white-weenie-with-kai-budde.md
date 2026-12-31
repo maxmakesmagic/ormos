@@ -2,7 +2,6 @@
 id: hdtc5n53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-deck-tech-white-weenie-with-kai-budde
 title: 'Video Deck Tech: White Weenie with Kai Budde'
 published: '2010-09-03'
 column_slug: event-coverage

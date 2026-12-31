@@ -2,7 +2,6 @@
 id: z3d81mda
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-7-dromoka-results
 title: ROUND 7 DROMOKA RESULTS
 published: '2015-06-13'
 column_slug: null

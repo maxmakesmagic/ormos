@@ -2,7 +2,6 @@
 id: dsngjs44
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/semifinals-christian-calcano-grixis-delver-vs-chase-hansen-reanimator
 title: 'Semifinals: Christian Calcano (Grixis Delver ) vs. Chase Hansen (Reanimator)'
 published: '2015-11-09'
 column_slug: null

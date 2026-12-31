@@ -2,7 +2,6 @@
 id: 0zg9sbye
 kind: event
 lang: it
-path: /it/events/2017/gpsao17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 37dk2hsm
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/05-19-what-we-learned-at-pro-tour-amonkhet
 title: What We Learned at Pro Tour Amonkhet
 published: '2017-05-19'
 column_slug: top-decks

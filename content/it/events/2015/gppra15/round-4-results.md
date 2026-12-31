@@ -2,7 +2,6 @@
 id: j1m9r43r
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-08-30'
 column_slug: null

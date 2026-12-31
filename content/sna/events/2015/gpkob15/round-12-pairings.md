@@ -2,7 +2,6 @@
 id: psts0gp2
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-11-23'
 column_slug: null

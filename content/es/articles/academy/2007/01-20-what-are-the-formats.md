@@ -2,7 +2,6 @@
 id: ctwhm6vw
 kind: article
 lang: es
-path: /es/articles/academy/2007/01-20-what-are-the-formats
 title: ¿Qué son los formatos?
 published: '2007-01-20'
 column_slug: academy

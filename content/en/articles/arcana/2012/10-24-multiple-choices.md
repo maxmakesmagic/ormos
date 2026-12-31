@@ -2,7 +2,6 @@
 id: df8de33w
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-24-multiple-choices
 title: Multiple Choices
 published: '2012-10-24'
 column_slug: arcana

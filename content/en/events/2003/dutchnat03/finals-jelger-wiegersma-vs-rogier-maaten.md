@@ -2,7 +2,6 @@
 id: 3pvsgv2h
 kind: event
 lang: en
-path: /en/events/2003/dutchnat03/finals-jelger-wiegersma-vs-rogier-maaten
 title: 'Finals: Jelger Wiegersma vs Rogier Maaten'
 published: null
 column_slug: null

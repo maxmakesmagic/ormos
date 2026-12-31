@@ -2,7 +2,6 @@
 id: w5q745sb
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/two-card-synergies-in-shadows-over-innistrad-draft
 title: Two-Card Synergies in Shadows over Innistrad Draft
 published: '2016-04-23'
 column_slug: null

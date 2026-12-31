@@ -2,7 +2,6 @@
 id: vc46bynf
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-20-ghost-lit-kami-2
 title: Ghost-Lit Kami
 published: '2005-06-20'
 column_slug: arcana

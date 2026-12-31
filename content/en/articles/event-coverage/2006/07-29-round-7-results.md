@@ -2,7 +2,6 @@
 id: 6kaby6jt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-7-results
 title: Round 7 Results
 published: '2006-07-29'
 column_slug: event-coverage

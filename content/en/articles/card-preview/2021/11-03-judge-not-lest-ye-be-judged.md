@@ -2,7 +2,6 @@
 id: 7enn0ggp
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/11-03-judge-not-lest-ye-be-judged
 title: Judge Not, Lest Ye Be Judged
 published: '2021-11-03'
 column_slug: card-preview

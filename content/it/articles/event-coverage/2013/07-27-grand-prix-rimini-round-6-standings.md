@@ -2,7 +2,6 @@
 id: 8fcj6kr8
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-6-standings
 title: Grand Prix Rimini Round 6 Standings
 published: '2013-07-27'
 column_slug: event-coverage

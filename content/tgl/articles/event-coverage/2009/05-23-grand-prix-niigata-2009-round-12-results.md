@@ -2,7 +2,6 @@
 id: bfcxs7ta
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/05-23-grand-prix-niigata-2009-round-12-results
 title: 'Grand Prix Niigata 2009: Round 12 Results'
 published: '2009-05-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7tdpsn0q
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-10-06'
 column_slug: null

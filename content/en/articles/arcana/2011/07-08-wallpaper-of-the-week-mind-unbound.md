@@ -2,7 +2,6 @@
 id: 63fzxwhe
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-08-wallpaper-of-the-week-mind-unbound
 title: 'Wallpaper of the Week: Mind Unbound'
 published: '2011-07-08'
 column_slug: arcana

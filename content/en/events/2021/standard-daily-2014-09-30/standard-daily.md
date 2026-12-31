@@ -2,7 +2,6 @@
 id: 8fhmxhy2
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2014-09-30/standard-daily
 title: Standard Daily
 published: '2014-09-30'
 column_slug: null

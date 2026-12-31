@@ -2,7 +2,6 @@
 id: gnaggsfw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-09-ezuri-commander
 title: Ezuri Commander
 published: '2012-02-09'
 column_slug: daily-deck

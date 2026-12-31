@@ -2,7 +2,6 @@
 id: xtp0ny2a
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/round-10-feature-match-kazuyuki-momose-vs-yuusuke-wakisaka
 title: 'Round 10 Feature Match: Kazuyuki Momose vs. Yuusuke Wakisaka'
 published: '2002-06-01'
 column_slug: null

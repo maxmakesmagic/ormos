@@ -2,7 +2,6 @@
 id: 3d8xhbaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-2011-u-s-national-championship-day-1-blog
 title: 2011 U.S. National Championship - Day 1 Blog
 published: '2011-08-05'
 column_slug: event-coverage

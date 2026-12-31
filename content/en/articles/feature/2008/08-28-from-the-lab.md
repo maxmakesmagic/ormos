@@ -2,7 +2,6 @@
 id: wxs0cpfc
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-28-from-the-lab
 title: From the Lab
 published: '2008-08-28'
 column_slug: feature

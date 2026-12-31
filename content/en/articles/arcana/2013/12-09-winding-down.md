@@ -2,7 +2,6 @@
 id: kth8bw5h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-09-winding-down
 title: Winding Down
 published: '2013-12-09'
 column_slug: arcana

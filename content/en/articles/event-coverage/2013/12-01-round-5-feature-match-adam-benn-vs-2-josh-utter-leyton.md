@@ -2,7 +2,6 @@
 id: b9pkg96c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-5-feature-match-adam-benn-vs-2-josh-utter-leyton
 title: Round 5 Feature Match - Adam Benn vs. (2) Josh Utter-Leyton
 published: '2013-12-01'
 column_slug: event-coverage

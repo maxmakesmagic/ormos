@@ -2,7 +2,6 @@
 id: h9cj92gx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-video-draft-tech-five-color-with-zac-hill
 title: 'Video Draft Tech: Five-Color with Zac Hill'
 published: '2009-06-06'
 column_slug: event-coverage

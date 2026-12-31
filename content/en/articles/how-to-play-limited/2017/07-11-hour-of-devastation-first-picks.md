@@ -2,7 +2,6 @@
 id: ppy41fen
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/07-11-hour-of-devastation-first-picks
 title: Hour of Devastation First Picks
 published: '2017-07-11'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: ck7w4k8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-kazuhiko-mitsuya
 title: Top 8 Profile：Kazuhiko Mitsuya
 published: '2002-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2jekprrf
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/11-07-what-is-booster-draft-and-how-is-it-done
 title: What Is Booster Draft and How Is It Done?
 published: '2017-11-07'
 column_slug: how-to-play-limited

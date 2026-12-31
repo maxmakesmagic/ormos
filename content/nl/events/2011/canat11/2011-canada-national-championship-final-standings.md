@@ -2,7 +2,6 @@
 id: 8nvb1q9f
 kind: event
 lang: nl
-path: /nl/events/2011/canat11/2011-canada-national-championship-final-standings
 title: 2011 Canada National Championship - Final Standings
 published: '2011-08-21'
 column_slug: null

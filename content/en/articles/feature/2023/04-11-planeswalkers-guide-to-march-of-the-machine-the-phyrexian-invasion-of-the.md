@@ -2,7 +2,6 @@
 id: eane1wzx
 kind: article
 lang: en
-path: /en/articles/feature/2023/04-11-planeswalkers-guide-to-march-of-the-machine-the-phyrexian-invasion-of-the
 title: 'Planeswalker''s Guide to March of the Machine: The Phyrexian Invasion of the
   Multiverse'
 published: '2023-04-11'

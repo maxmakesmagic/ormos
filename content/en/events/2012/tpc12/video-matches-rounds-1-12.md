@@ -2,7 +2,6 @@
 id: 685je65h
 kind: event
 lang: en
-path: /en/events/2012/tpc12/video-matches-rounds-1-12
 title: 'Video Matches: Rounds 1-12'
 published: '2012-08-29'
 column_slug: null

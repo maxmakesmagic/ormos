@@ -2,7 +2,6 @@
 id: dbmyrycd
 kind: event
 lang: de
-path: /de/events/2014/ptjou14/pro-tour-journey-into-nyx-2014-coverage-round-5-standings
 title: Pro Tour Journey into Nyx 2014 Coverage Round 5 Standings
 published: '2014-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ca17fpnw
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-11-pairings-4
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ef0mjwsq
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/09-19-here-there-be-dragons
 title: Here There Be Dragons
 published: '2002-09-19'
 column_slug: houseofcards

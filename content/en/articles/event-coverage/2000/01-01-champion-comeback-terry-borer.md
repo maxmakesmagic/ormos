@@ -2,7 +2,6 @@
 id: f4kpymyw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-champion-comeback-terry-borer
 title: 'Champion Comeback: Terry Borer'
 published: '2000-01-01'
 column_slug: event-coverage

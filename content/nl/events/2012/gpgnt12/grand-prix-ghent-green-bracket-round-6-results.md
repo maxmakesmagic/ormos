@@ -2,7 +2,6 @@
 id: ep16jycc
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-6-results
 title: Grand Prix Ghent Green Bracket Round 6 Results
 published: '2012-07-21'
 column_slug: null

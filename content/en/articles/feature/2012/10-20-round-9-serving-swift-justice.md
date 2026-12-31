@@ -2,7 +2,6 @@
 id: 6kx9fp2h
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-round-9-serving-swift-justice
 title: 'Round 9: Serving Swift Justice'
 published: '2012-10-20'
 column_slug: feature

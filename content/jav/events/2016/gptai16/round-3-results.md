@@ -2,7 +2,6 @@
 id: snxpem75
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-06-25'
 column_slug: null

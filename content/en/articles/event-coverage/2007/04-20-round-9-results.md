@@ -2,7 +2,6 @@
 id: w15jz08a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-9-results
 title: Round 9 Results
 published: '2007-04-20'
 column_slug: event-coverage

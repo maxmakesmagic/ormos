@@ -2,7 +2,6 @@
 id: ngtx8x8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-jon-finkel-vs-gab-tsang
 title: 'Round 13: Jon Finkel vs. Gab Tsang'
 published: '2000-01-01'
 column_slug: event-coverage

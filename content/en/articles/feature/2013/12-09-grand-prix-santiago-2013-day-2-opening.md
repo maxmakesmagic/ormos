@@ -2,7 +2,6 @@
 id: szdybk73
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-grand-prix-santiago-2013-day-2-opening
 title: GRAND PRIX SANTIAGO 2013 DAY 2 OPENING
 published: '2013-12-09'
 column_slug: feature

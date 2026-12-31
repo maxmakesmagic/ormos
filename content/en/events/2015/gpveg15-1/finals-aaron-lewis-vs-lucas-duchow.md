@@ -2,7 +2,6 @@
 id: sp10dj2j
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/finals-aaron-lewis-vs-lucas-duchow
 title: Finals – Aaron Lewis vs. Lucas Duchow
 published: '2015-05-31'
 column_slug: null

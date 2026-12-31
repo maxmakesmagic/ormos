@@ -2,7 +2,6 @@
 id: 1s5zt84n
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/09-06-a-royal-recipe-for-dinosaur-tribal
 title: A Royal Recipe for Dinosaur Tribal
 published: '2017-09-06'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: h7rc0knd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-draft-2-www-starmaker-nl-lap-vs-panzer-hunter
 title: 'Draft 2: www.starmaker.nl/lap vs. Panzer Hunter'
 published: '2002-03-14'
 column_slug: event-coverage

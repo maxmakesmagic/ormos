@@ -2,7 +2,6 @@
 id: qbhmxqqy
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/05-23-may-standard-compendium
 title: May Standard Compendium
 published: '2013-05-23'
 column_slug: perilous-research

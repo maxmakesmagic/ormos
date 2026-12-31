@@ -2,7 +2,6 @@
 id: 1yn6akkf
 kind: event
 lang: en
-path: /en/events/2004/gprim04/2004-grand-prix-rimini-decklists
 title: 2004 Grand Prix Rimini Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xgpgag6x
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-4-dave-williams-vs-danny-mandel
 title: 'Round 4: Dave Williams vs. Danny Mandel'
 published: null
 column_slug: null

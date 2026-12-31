@@ -2,7 +2,6 @@
 id: zmyy578t
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-01-25/vintage-daily
 title: Vintage Daily
 published: '2017-01-25'
 column_slug: null

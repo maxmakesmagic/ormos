@@ -2,7 +2,6 @@
 id: c26v3v0d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-16-intervista-ad-marco-makuz
 title: Intervista ad Marco Makuz
 published: '2015-12-16'
 column_slug: event-coverage

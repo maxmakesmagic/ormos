@@ -2,7 +2,6 @@
 id: rq0jx72f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-12-froggers-revenge
 title: Frogger's Revenge
 published: '2011-05-12'
 column_slug: daily-deck

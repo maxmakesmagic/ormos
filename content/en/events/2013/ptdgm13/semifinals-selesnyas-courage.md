@@ -2,7 +2,6 @@
 id: 2gjcsv3x
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/semifinals-selesnyas-courage
 title: 'Semifinals: Selesnya''s Courage'
 published: '2013-05-19'
 column_slug: null

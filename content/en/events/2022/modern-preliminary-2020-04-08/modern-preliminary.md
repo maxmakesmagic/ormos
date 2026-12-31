@@ -2,7 +2,6 @@
 id: w301db2a
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2020-04-08/modern-preliminary
 title: Modern Preliminary
 published: '2020-04-08'
 column_slug: null

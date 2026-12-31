@@ -2,7 +2,6 @@
 id: bx6m4pb9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/witton-wins-it
 title: Witton Wins It
 published: null
 column_slug: event-coverage

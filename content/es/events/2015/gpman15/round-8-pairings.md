@@ -2,7 +2,6 @@
 id: r3tpaw96
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-03'
 column_slug: null

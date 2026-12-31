@@ -2,7 +2,6 @@
 id: 7v77gyh3
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-plano
 title: Eldritch Moon RPTQ Decklists Plano
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

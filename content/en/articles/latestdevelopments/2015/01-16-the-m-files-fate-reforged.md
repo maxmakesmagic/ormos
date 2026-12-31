@@ -2,7 +2,6 @@
 id: 8zev6m30
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/01-16-the-m-files-fate-reforged
 title: 'The M Files: Fate Reforged'
 published: '2015-01-16'
 column_slug: latestdevelopments

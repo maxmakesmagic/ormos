@@ -2,7 +2,6 @@
 id: fa9h781v
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/final-standings
 title: Final Standings
 published: null
 column_slug: null

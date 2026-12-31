@@ -2,7 +2,6 @@
 id: d0cf2x0z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/10-08-not-as-good-as-we-thought
 title: Not As Good As We Thought
 published: '2004-10-08'
 column_slug: latestdevelopments

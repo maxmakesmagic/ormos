@@ -2,7 +2,6 @@
 id: j75rk0s0
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-17-magicthegathering-coms-searchable-decklist-archive
 title: MagicTheGathering.com's Searchable Decklist Archive
 published: '2003-04-17'
 column_slug: feature

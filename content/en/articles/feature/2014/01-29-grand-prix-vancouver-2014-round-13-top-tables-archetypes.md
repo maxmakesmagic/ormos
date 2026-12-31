@@ -2,7 +2,6 @@
 id: ce68z4sq
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-round-13-top-tables-archetypes
 title: GRAND PRIX VANCOUVER 2014 - ROUND 13 TOP TABLES ARCHETYPES
 published: '2014-01-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8yjd2nam
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/quick-questions-1
 title: 'Quick Questions #1'
 published: '2015-06-27'
 column_slug: null

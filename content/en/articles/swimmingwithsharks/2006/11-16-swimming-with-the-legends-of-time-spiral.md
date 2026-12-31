@@ -2,7 +2,6 @@
 id: e27meygp
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/11-16-swimming-with-the-legends-of-time-spiral
 title: Swimming with the Legends of Time Spiral
 published: '2006-11-16'
 column_slug: swimmingwithsharks

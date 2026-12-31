@@ -2,7 +2,6 @@
 id: 0dj668q7
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-0dj668q7
 title: Top 8 Decklists
 published: 2018-02-25
 event_code: null

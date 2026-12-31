@@ -2,7 +2,6 @@
 id: 3qy6nnz6
 kind: event
 lang: en
-path: /en/events/2004/austin04/grand-prix-austin-byes
 title: Grand Prix Austin Byes
 published: null
 column_slug: null

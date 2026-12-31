@@ -2,7 +2,6 @@
 id: v9nmvra9
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/07-09-bloodbraided-ideas
 title: Bloodbraided Ideas
 published: '2015-07-09'
 column_slug: command-tower

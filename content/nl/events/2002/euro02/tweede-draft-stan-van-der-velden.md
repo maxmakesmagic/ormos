@@ -2,7 +2,6 @@
 id: 0497ewtf
 kind: event
 lang: nl
-path: /nl/events/2002/euro02/tweede-draft-stan-van-der-velden
 title: Tweede Draft Stan van der Velden
 published: null
 column_slug: null

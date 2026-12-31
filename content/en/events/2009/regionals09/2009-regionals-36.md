@@ -2,7 +2,6 @@
 id: tfxg1e1n
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-36
 title: 2009 Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vp2e0f7q
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-17-commanding-the-ravnica-allegiance
 title: Commanding the Ravnica Allegiance
 published: '2019-01-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8ffevgs3
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/05-05-decks-of-the-week-5-05-2011
 title: 'Decks of the Week: 5/05/2011'
 published: '2011-05-05'
 column_slug: decks-of-the-week

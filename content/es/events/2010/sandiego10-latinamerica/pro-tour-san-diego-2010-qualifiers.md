@@ -2,7 +2,6 @@
 id: a6agb2qk
 kind: event
 lang: es
-path: /es/events/2010/sandiego10-latinamerica/pro-tour-san-diego-2010-qualifiers
 title: Pro Tour San Diego 2010 - Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yc56htm8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/12-01-semifinals-round-up
 title: Semifinals Round-Up
 published: '2014-12-01'
 column_slug: event-coverage

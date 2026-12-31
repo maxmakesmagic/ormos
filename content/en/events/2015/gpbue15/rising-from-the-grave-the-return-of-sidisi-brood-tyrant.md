@@ -2,7 +2,6 @@
 id: 8kdbtckw
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/rising-from-the-grave-the-return-of-sidisi-brood-tyrant
 title: Rising from the Grave, the Return of Sidisi, Brood Tyrant
 published: '2015-06-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f0a2wnh3
 kind: event
 lang: nl
-path: /nl/events/2009/gptam09/grand-prix-tampa-2009-round-4-results
 title: 'Grand Prix Tampa 2009: Round 4 Results'
 published: '2009-10-24'
 column_slug: null

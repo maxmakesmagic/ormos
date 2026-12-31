@@ -2,7 +2,6 @@
 id: as9tk1hc
 kind: event
 lang: de
-path: /de/events/2003/gpbos03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

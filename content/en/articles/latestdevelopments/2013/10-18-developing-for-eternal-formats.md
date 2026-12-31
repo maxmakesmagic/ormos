@@ -2,7 +2,6 @@
 id: x89r3gv9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/10-18-developing-for-eternal-formats
 title: Developing for Eternal Formats
 published: '2013-10-18'
 column_slug: latestdevelopments

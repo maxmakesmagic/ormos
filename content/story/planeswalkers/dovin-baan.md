@@ -2,7 +2,6 @@
 id: 95c2b07a
 kind: story
 lang: en
-path: /story/planeswalkers/dovin-baan
 title: Dovin Baan
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: 4zqkzgg0
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-9-results
 title: Round 9 Results
 published: '2010-08-01'
 column_slug: null

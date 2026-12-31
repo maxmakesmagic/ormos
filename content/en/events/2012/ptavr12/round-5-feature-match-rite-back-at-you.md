@@ -2,7 +2,6 @@
 id: hh0bfcxq
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-5-feature-match-rite-back-at-you
 title: 'Round 5 Feature Match: Rite Back At You!'
 published: '2012-05-11'
 column_slug: null

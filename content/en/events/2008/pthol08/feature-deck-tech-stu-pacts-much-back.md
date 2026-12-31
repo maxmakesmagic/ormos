@@ -2,7 +2,6 @@
 id: x2zfp280
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-deck-tech-stu-pacts-much-back
 title: 'Feature: Deck Tech -- Stu Pacts Much Back?'
 published: null
 column_slug: null

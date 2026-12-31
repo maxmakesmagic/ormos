@@ -2,7 +2,6 @@
 id: rzxk5jtb
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vhtgjx3h
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-08-09'
 column_slug: null

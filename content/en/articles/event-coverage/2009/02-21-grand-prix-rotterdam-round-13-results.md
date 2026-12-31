@@ -2,7 +2,6 @@
 id: d6w1we5g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-13-results
 title: 'Grand-Prix Rotterdam: Round 13 Results'
 published: '2009-02-21'
 column_slug: event-coverage

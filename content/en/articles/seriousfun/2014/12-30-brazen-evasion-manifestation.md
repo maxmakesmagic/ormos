@@ -2,7 +2,6 @@
 id: 82hwxh96
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/12-30-brazen-evasion-manifestation
 title: Brazen Evasion Manifestation
 published: '2014-12-30'
 column_slug: seriousfun

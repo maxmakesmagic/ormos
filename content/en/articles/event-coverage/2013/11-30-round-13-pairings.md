@@ -2,7 +2,6 @@
 id: pf16kj66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-30-round-13-pairings
 title: Round 13 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

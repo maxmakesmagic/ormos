@@ -2,7 +2,6 @@
 id: 0ate9ga7
 kind: article
 lang: de
-path: /de/articles/feature/2003/07-25-eighth-edition-product-information
 title: Achte Edition Produkt Informationen
 published: '2003-07-25'
 column_slug: feature

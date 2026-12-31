@@ -2,7 +2,6 @@
 id: 1pwfqs8j
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-03-05'
 column_slug: null

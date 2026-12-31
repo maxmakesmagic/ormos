@@ -2,7 +2,6 @@
 id: 2ywzdbhw
 kind: event
 lang: en
-path: /en/events/2020/sealed-soi-block-champ-qual-2016-08-22-2/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-08-22'
 column_slug: null

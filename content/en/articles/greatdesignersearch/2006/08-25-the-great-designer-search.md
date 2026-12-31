@@ -2,7 +2,6 @@
 id: 75gpyb6v
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2006/08-25-the-great-designer-search
 title: The Great Designer Search
 published: '2006-08-25'
 column_slug: greatdesignersearch

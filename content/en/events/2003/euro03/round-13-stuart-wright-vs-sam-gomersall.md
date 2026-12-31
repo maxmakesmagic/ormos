@@ -2,7 +2,6 @@
 id: 7nh8pvj9
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-13-stuart-wright-vs-sam-gomersall
 title: 'Round 13: Stuart Wright vs. Sam Gomersall'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8wr38dqd
 kind: event
 lang: ron
-path: /ron/events/2004/ptsd04/8wr38dqd
 title: Untitled document
 published: null
 column_slug: null

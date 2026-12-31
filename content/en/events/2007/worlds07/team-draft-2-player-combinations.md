@@ -2,7 +2,6 @@
 id: s57rma7y
 kind: event
 lang: en
-path: /en/events/2007/worlds07/team-draft-2-player-combinations
 title: 'Team Draft 2: Player Combinations'
 published: null
 column_slug: null

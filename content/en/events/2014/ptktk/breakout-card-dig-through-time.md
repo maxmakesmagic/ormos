@@ -2,7 +2,6 @@
 id: 1ghr177v
 kind: event
 lang: en
-path: /en/events/2014/ptktk/breakout-card-dig-through-time
 title: 'BREAKOUT CARD: DIG THROUGH TIME'
 published: '2014-10-12'
 column_slug: null

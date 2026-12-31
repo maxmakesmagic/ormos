@@ -2,7 +2,6 @@
 id: 2k320q8a
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-08-01'
 column_slug: null

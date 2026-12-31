@@ -2,7 +2,6 @@
 id: 169xzrbh
 kind: event
 lang: en
-path: /en/events/2018/gpsin18/round-10-results
 title: Round 10 Results
 published: '2018-06-21'
 column_slug: null

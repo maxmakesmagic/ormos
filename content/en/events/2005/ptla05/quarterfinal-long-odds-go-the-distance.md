@@ -2,7 +2,6 @@
 id: hx2da7ae
 kind: event
 lang: en
-path: /en/events/2005/ptla05/quarterfinal-long-odds-go-the-distance
 title: 'Quarterfinal: Long Odds Go the Distance'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6yp0e577
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-kyle-rose-vs-kurtis-hahn
 title: 'Round 12: Kyle Rose vs. Kurtis Hahn'
 published: '2000-01-01'
 column_slug: event-coverage

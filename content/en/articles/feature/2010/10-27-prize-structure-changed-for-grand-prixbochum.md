@@ -2,7 +2,6 @@
 id: 6wt4xnyr
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-27-prize-structure-changed-for-grand-prixbochum
 title: Prize Structure Changed for Grand Prix–Bochum
 published: '2010-10-27'
 column_slug: feature

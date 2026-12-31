@@ -2,7 +2,6 @@
 id: df246tq8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-2-results
 title: Round 2 Results
 published: '2004-06-26'
 column_slug: event-coverage

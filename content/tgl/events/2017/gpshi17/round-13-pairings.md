@@ -2,7 +2,6 @@
 id: yzhhvk3y
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-03-19'
 column_slug: null

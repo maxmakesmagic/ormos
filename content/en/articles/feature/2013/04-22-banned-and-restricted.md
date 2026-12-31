@@ -2,7 +2,6 @@
 id: 0535w2gb
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-22-banned-and-restricted
 title: Banned and Restricted
 published: '2013-04-22'
 column_slug: feature

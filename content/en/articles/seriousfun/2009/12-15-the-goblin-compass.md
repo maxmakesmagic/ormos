@@ -2,7 +2,6 @@
 id: 6f1b3q5y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/12-15-the-goblin-compass
 title: The Goblin Compass
 published: '2009-12-15'
 column_slug: seriousfun

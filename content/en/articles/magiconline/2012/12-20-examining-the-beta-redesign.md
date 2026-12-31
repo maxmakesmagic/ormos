@@ -2,7 +2,6 @@
 id: 3v205sdt
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-20-examining-the-beta-redesign
 title: Examining the Beta Redesign
 published: '2012-12-20'
 column_slug: magiconline

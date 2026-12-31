@@ -2,7 +2,6 @@
 id: pkewxcjf
 kind: event
 lang: it
-path: /it/events/2013/gpsd13/grand-prix-san-diego-round-9-results
 title: Grand Prix San Diego Round 9 Results
 published: '2013-03-16'
 column_slug: null

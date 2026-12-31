@@ -2,7 +2,6 @@
 id: h0njexq4
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-17-sketches-seedborn-muse
 title: 'Sketches: Seedborn Muse'
 published: '2003-01-17'
 column_slug: arcana

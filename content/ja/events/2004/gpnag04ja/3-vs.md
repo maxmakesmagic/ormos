@@ -2,7 +2,6 @@
 id: jpw2mgkm
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/3-vs
 title: 'ラウンド 3: 阿南 剛 vs. 岡田 宏晃'
 published: null
 column_slug: null

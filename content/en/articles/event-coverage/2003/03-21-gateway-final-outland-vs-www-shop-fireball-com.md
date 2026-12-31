@@ -2,7 +2,6 @@
 id: cmned7f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-21-gateway-final-outland-vs-www-shop-fireball-com
 title: 'Gateway Final: Outland vs. www.shop-fireball.com'
 published: '2003-03-21'
 column_slug: event-coverage

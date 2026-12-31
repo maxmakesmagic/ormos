@@ -2,7 +2,6 @@
 id: mne81zxb
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-19-magic-at-pax-east
 title: Magic at PAX East
 published: '2015-02-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6n8e78ga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-shizuoka
 title: 2001 Grand Prix Shizuoka
 published: '2000-01-01'
 column_slug: event-coverage

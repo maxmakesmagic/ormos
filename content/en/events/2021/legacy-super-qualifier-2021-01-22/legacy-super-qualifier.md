@@ -2,7 +2,6 @@
 id: 2mhz69nz
 kind: event
 lang: en
-path: /en/events/2021/legacy-super-qualifier-2021-01-22/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2021-01-22'
 column_slug: null

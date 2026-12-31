@@ -2,7 +2,6 @@
 id: n9bd7dwn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/05-03-feel-the-burn
 title: Feel the Burn
 published: '2005-05-03'
 column_slug: latestdevelopments

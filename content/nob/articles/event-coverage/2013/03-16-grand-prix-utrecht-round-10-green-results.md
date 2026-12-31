@@ -2,7 +2,6 @@
 id: xavqj0z4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-10-green-results
 title: Grand Prix Utrecht Round 10 Green Results
 published: '2013-03-16'
 column_slug: event-coverage

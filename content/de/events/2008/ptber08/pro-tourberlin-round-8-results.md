@@ -2,7 +2,6 @@
 id: 48jw9q09
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-8-results
 title: Pro Tour–Berlin Round 8 Results
 published: null
 column_slug: null

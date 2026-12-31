@@ -2,7 +2,6 @@
 id: dhnbxt33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-1-stan-van-der-velden-vs-jelger-wiegersma
 title: 'Round 1: Stan van der Velden vs. Jelger Wiegersma'
 published: '2003-07-04'
 column_slug: event-coverage

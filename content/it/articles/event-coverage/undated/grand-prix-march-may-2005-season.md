@@ -2,7 +2,6 @@
 id: 3f5577d5
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/grand-prix-march-may-2005-season
 title: Grand Prix March-May 2005 Season
 published: null
 column_slug: event-coverage

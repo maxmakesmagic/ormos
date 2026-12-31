@@ -2,7 +2,6 @@
 id: 5q8a8qjt
 kind: event
 lang: nob
-path: /nob/events/2019/gprichmond19/grand-prix-richmond-2019-final-standings
 title: Grand Prix Richmond 2019 Final Standings
 published: '2019-11-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 65tg1nwj
 kind: event
 lang: en
-path: /en/events/2003/20030501b/worlds-qualifier-recap
 title: Worlds Qualifier Recap
 published: '2003-05-01'
 column_slug: null

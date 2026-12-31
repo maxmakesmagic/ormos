@@ -2,7 +2,6 @@
 id: h28mcbdg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-tom-guevin-vs-ben-ronaldson
 title: 'Round 7: Tom Guevin vs. Ben Ronaldson'
 published: '2000-01-01'
 column_slug: event-coverage

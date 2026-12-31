@@ -2,7 +2,6 @@
 id: wem7z6r3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-kai-budde-vs-matt-henstra
 title: 'Semifinal: Kai Budde vs. Matt Henstra'
 published: '2000-01-01'
 column_slug: event-coverage

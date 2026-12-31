@@ -2,7 +2,6 @@
 id: 8cxz5b07
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-world-championships-coverage
 title: 2001 World Championships Coverage
 published: null
 column_slug: event-coverage

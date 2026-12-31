@@ -2,7 +2,6 @@
 id: p2dcrgyh
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-4-pairings
 title: Pro Tour Nagoya Round 4 Pairings
 published: '2011-06-10'
 column_slug: null

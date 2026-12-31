@@ -2,7 +2,6 @@
 id: 21jqrv3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kasuga-drops-the-hammer-in-nagoya
 title: Kasuga Drops the Hammer in Nagoya
 published: null
 column_slug: event-coverage

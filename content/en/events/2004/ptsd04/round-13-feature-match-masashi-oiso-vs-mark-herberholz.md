@@ -2,7 +2,6 @@
 id: 3tvn73ks
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-13-feature-match-masashi-oiso-vs-mark-herberholz
 title: 'Round 13 Feature Match: Masashi Oiso vs. Mark Herberholz'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zwhhn4f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-16-parallel-lives
 title: Parallel Lives
 published: '2011-12-16'
 column_slug: daily-deck

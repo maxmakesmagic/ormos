@@ -2,7 +2,6 @@
 id: kjqt9w6j
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-4-standings
 title: Round 4 Standings
 published: '2019-01-03'
 column_slug: null

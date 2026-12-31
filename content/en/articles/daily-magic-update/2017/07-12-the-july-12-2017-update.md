@@ -2,7 +2,6 @@
 id: zdgsw4x8
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/07-12-the-july-12-2017-update
 title: The July 12, 2017 Update
 published: '2017-07-12'
 column_slug: daily-magic-update

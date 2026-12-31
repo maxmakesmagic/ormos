@@ -2,7 +2,6 @@
 id: xrzz3zx3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/03-01-backwards-through-the-looking-glass
 title: Backwards Through the Looking Glass
 published: '2007-03-01'
 column_slug: savortheflavor

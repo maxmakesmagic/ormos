@@ -2,7 +2,6 @@
 id: kzftc5pn
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-7-green-results
 title: Grand Prix Lisbon Round 7 Green Results
 published: '2012-12-01'
 column_slug: null

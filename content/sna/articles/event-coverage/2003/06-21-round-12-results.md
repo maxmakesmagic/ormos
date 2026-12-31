@@ -2,7 +2,6 @@
 id: zwcqhqgz
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-21-round-12-results
 title: Round 12 Results
 published: '2003-06-21'
 column_slug: event-coverage

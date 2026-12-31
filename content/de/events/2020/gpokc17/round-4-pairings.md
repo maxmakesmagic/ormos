@@ -2,7 +2,6 @@
 id: eqywfjkp
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-12-09'
 column_slug: null

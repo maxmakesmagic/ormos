@@ -2,7 +2,6 @@
 id: 13m651ez
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-18-magnus-lanttos-origin-story
 title: Magnus Lantto's Origin Story
 published: '2015-08-18'
 column_slug: feature

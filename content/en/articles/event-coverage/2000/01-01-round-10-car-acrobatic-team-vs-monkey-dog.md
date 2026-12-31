@@ -2,7 +2,6 @@
 id: aezhkkvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-car-acrobatic-team-vs-monkey-dog
 title: 'Round 10: Car Acrobatic Team vs. Monkey Dog'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xtx3cb30
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

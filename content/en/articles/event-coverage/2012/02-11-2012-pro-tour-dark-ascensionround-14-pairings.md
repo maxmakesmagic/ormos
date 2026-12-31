@@ -2,7 +2,6 @@
 id: zx40tb7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-2012-pro-tour-dark-ascensionround-14-pairings
 title: 2012 Pro Tour Dark AscensionRound 14 Pairings
 published: '2012-02-11'
 column_slug: event-coverage

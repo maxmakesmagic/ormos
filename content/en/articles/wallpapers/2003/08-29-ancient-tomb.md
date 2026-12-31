@@ -2,7 +2,6 @@
 id: 4htvsyd9
 kind: article
 lang: en
-path: /en/articles/wallpapers/2003/08-29-ancient-tomb
 title: Ancient Tomb
 published: '2003-08-29'
 column_slug: wallpapers

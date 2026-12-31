@@ -2,7 +2,6 @@
 id: 4yd8dzbb
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-8-pairings
 title: Round 8 Pairings
 published: '2009-07-18'
 column_slug: null

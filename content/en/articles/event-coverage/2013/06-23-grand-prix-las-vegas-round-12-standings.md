@@ -2,7 +2,6 @@
 id: xmfhv5yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-12-standings
 title: Grand Prix Las Vegas Round 12 Standings
 published: '2013-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 13sawre4
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/09-10-khans-of-tarkir-key-art
 title: Khans of Tarkir Key Art
 published: '2014-09-10'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: sj2kxf1e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-19-modern-ww
 title: Modern WW
 published: '2011-08-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: r2k13qa5
 kind: event
 lang: en
-path: /en/events/2021/standard-premier-2020-02-03/standard-premier
 title: Standard Premier
 published: '2020-02-03'
 column_slug: null

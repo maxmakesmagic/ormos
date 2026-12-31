@@ -2,7 +2,6 @@
 id: q7z71mkb
 kind: event
 lang: it
-path: /it/events/2003/bangkok03/grand-prix-bangkok-trial-schedule
 title: Grand Prix - Bangkok Trial Schedule
 published: null
 column_slug: null

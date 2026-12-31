@@ -2,7 +2,6 @@
 id: vsgxqctg
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-11-pairings
 title: Japan National Championship Round 11 Pairings
 published: '2011-07-17'
 column_slug: null

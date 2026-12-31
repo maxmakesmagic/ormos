@@ -2,7 +2,6 @@
 id: x4hqcr58
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-06-from-marseilles-to-montreala-look-at-wmcqs-2
 title: From Marseilles to Montreal—A Look at WMCQs
 published: '2013-06-06'
 column_slug: top-decks

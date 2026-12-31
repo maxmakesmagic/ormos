@@ -2,7 +2,6 @@
 id: 9m6ej4jp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-03-chinese-wmcq-winning-decklist
 title: Chinese WMCQ Winning Decklist
 published: '2014-09-03'
 column_slug: daily-deck

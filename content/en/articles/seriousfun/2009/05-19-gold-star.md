@@ -2,7 +2,6 @@
 id: 52mhjq6f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/05-19-gold-star
 title: Gold Star!
 published: '2009-05-19'
 column_slug: seriousfun

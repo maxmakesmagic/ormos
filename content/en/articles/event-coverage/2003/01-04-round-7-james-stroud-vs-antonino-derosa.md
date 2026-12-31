@@ -2,7 +2,6 @@
 id: wpeyf4m4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-7-james-stroud-vs-antonino-derosa
 title: 'Round 7: James Stroud vs. Antonino DeRosa'
 published: '2003-01-04'
 column_slug: event-coverage

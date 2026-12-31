@@ -2,7 +2,6 @@
 id: yfxxxv1g
 kind: event
 lang: en
-path: /en/events/2010/atlanta11/grand-prix-atlanta-event-information
 title: Grand Prix Atlanta Event Information
 published: '2010-12-16'
 column_slug: null

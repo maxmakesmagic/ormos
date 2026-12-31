@@ -2,7 +2,6 @@
 id: 8079yv7d
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-7-feature-match
 title: ROUND 7 FEATURE MATCH
 published: '2014-10-10'
 column_slug: null

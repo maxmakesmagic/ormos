@@ -2,7 +2,6 @@
 id: 7t5rs7n7
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/07-21-deepest-night
 title: Deepest Night
 published: '2021-07-21'
 column_slug: magic-story

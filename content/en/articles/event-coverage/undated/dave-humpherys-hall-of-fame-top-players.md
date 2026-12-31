@@ -2,7 +2,6 @@
 id: 32f0ftrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dave-humpherys-hall-of-fame-top-players
 title: DAVE HUMPHERYS - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

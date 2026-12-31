@@ -2,7 +2,6 @@
 id: tasg4k1t
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-19-magic-pro-tour-podcast
 title: Magic Pro Tour Podcast
 published: '2006-01-19'
 column_slug: arcana

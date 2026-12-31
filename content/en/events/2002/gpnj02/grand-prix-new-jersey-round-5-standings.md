@@ -2,7 +2,6 @@
 id: watx69mp
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-5-standings
 title: Grand Prix New Jersey Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8dzazf67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-antoine-ruel-vs-tomihiro-maruyama
 title: 'Round 11 Feature Match: Antoine Ruel vs. Tomihiro Maruyama'
 published: '2000-01-01'
 column_slug: event-coverage

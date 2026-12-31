@@ -2,7 +2,6 @@
 id: pv3z8pqn
 kind: event
 lang: en
-path: /en/events/2005/ptla96/pro-tour-los-angeles-1996-results
 title: Pro Tour-Los Angeles 1996 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: s6e4bjhx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-09-round-12-pairings
 title: Round 12 Pairings
 published: '2007-09-09'
 column_slug: event-coverage

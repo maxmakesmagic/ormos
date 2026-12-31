@@ -2,7 +2,6 @@
 id: 57ynb54t
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/11-29-saturday-school-54
 title: 'Saturday School #54'
 published: '2003-11-29'
 column_slug: saturdayschool

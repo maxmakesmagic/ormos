@@ -2,7 +2,6 @@
 id: txf0kyck
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-04-01'
 column_slug: null

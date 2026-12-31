@@ -2,7 +2,6 @@
 id: 006260b0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-grand-prix-beijing-2014-coverage-round-14-pairings
 title: Grand Prix Beijing 2014 Coverage Round 14 Pairings
 published: '2014-03-30'
 column_slug: event-coverage

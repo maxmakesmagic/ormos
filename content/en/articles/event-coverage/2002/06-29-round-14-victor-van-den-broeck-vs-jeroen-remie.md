@@ -2,7 +2,6 @@
 id: g8x1p777
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-14-victor-van-den-broeck-vs-jeroen-remie
 title: 'Round 14: Victor van den Broeck vs Jeroen Remie'
 published: '2002-06-29'
 column_slug: event-coverage

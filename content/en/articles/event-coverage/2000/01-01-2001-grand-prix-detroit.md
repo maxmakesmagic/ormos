@@ -2,7 +2,6 @@
 id: zpvksbz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-detroit
 title: 2001 Grand Prix Detroit
 published: '2000-01-01'
 column_slug: event-coverage

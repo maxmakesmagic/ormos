@@ -2,7 +2,6 @@
 id: ak1b45xa
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-5-green-pairings
 title: 'Grand-Prix Bochum: Round 5 Green Pairings'
 published: '2010-10-30'
 column_slug: null

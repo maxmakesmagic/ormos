@@ -2,7 +2,6 @@
 id: 412vyfhg
 kind: event
 lang: nl
-path: /nl/events/2004/gpbris04/live-coverage-of-2004-grand-prix-brisbane
 title: Live Coverage of 2004 Grand Prix Brisbane
 published: null
 column_slug: null

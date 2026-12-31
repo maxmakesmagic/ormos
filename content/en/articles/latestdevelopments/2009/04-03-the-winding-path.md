@@ -2,7 +2,6 @@
 id: gbh5ndxd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/04-03-the-winding-path
 title: The Winding Path
 published: '2009-04-03'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 3s8118jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-benedikt-klauser-and-chris-benafel
 title: 'Draft 4: Benedikt Klauser and Chris Benafel'
 published: '2000-01-01'
 column_slug: event-coverage

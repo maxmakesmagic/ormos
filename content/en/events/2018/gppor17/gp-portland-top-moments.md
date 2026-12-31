@@ -2,7 +2,6 @@
 id: z3khv16j
 kind: event
 lang: en
-path: /en/events/2018/gppor17/gp-portland-top-moments
 title: GP Portland Top Moments
 published: '2017-11-20'
 column_slug: null

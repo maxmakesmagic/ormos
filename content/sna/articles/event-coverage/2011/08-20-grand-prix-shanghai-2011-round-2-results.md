@@ -2,7 +2,6 @@
 id: asjrd5ft
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-2-results
 title: Grand Prix Shanghai 2011 - Round 2 Results
 published: '2011-08-20'
 column_slug: event-coverage

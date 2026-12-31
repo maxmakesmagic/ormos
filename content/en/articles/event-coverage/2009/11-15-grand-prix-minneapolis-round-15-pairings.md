@@ -2,7 +2,6 @@
 id: qpck0r3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-15-grand-prix-minneapolis-round-15-pairings
 title: 'Grand Prix Minneapolis: Round 15 Pairings'
 published: '2009-11-15'
 column_slug: event-coverage

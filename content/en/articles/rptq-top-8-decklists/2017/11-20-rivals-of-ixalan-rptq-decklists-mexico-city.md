@@ -2,7 +2,6 @@
 id: 09kaz3zz
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-20-rivals-of-ixalan-rptq-decklists-mexico-city
 title: Rivals of Ixalan RPTQ Decklists Mexico City
 published: '2017-11-20'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: zjm4jfck
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-loren-l-coleman-2
 title: Loren L. Coleman
 published: '2009-09-03'
 column_slug: feature

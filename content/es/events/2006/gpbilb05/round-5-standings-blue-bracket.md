@@ -2,7 +2,6 @@
 id: nsz72a8z
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-5-standings-blue-bracket
 title: Round 5 Standings (Blue Bracket)
 published: null
 column_slug: null

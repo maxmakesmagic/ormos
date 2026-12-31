@@ -2,7 +2,6 @@
 id: j7ean6qj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-11-violet-johns
 title: Violet Johns
 published: '2005-04-11'
 column_slug: arcana

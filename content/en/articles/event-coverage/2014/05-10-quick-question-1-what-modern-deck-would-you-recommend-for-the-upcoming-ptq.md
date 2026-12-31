@@ -2,7 +2,6 @@
 id: 6vq88jkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-10-quick-question-1-what-modern-deck-would-you-recommend-for-the-upcoming-ptq
 title: 'Quick Question #1 – What Modern Deck Would You Recommend for the Upcoming
   PTQ Season?'
 published: '2014-05-10'

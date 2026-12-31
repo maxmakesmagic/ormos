@@ -2,7 +2,6 @@
 id: j8h833h4
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/03-31-casting-call
 title: Casting Call
 published: '2017-03-31'
 column_slug: the-inkwell

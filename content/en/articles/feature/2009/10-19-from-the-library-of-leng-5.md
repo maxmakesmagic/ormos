@@ -2,7 +2,6 @@
 id: xce3mq4g
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-19-from-the-library-of-leng-5
 title: From the Library of Leng
 published: '2009-10-19'
 column_slug: feature

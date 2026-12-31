@@ -2,7 +2,6 @@
 id: dmcnz933
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-11-feature-match
 title: Round 11 Feature Match
 published: '2013-10-12'
 column_slug: null

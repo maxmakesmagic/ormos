@@ -2,7 +2,6 @@
 id: fjytp08e
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-18/standard-daily
 title: Standard Daily
 published: '2016-02-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qaa356h1
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-1-results
 title: Round 1 Results
 published: '2015-10-31'
 column_slug: null

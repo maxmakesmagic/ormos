@@ -2,7 +2,6 @@
 id: wmawj422
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-11-feature-match-exhisposition-center-v-illuminati
 title: 'Round 11 Feature Match: Exhisposition Center v. Illuminati'
 published: '2002-06-30'
 column_slug: event-coverage

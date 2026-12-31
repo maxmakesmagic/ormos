@@ -2,7 +2,6 @@
 id: pacbd0b4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-09-friday-nights-time-walking
 title: 'Friday Nights: — "Time Walking"'
 published: '2014-06-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: jst1fec0
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/semifinal-21-andrew-cuneo-vs-bill-tsang
 title: 'SEMIFINAL: (21) ANDREW CUNEO VS BILL TSANG'
 published: '2015-03-15'
 column_slug: null

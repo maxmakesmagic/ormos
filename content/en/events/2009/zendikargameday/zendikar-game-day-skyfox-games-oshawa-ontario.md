@@ -2,7 +2,6 @@
 id: 18e1zxjs
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-skyfox-games-oshawa-ontario
 title: 'Zendikar Game Day: Skyfox Games, Oshawa, Ontario'
 published: null
 column_slug: null

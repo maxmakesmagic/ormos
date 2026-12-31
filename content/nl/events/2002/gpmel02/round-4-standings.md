@@ -2,7 +2,6 @@
 id: 43g2yd6y
 kind: event
 lang: nl
-path: /nl/events/2002/gpmel02/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

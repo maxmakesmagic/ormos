@@ -2,7 +2,6 @@
 id: d66myq3b
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-1-pairings
 title: Pro Tour Avacyn Restored Barcelona Round 1 Pairings
 published: '2012-05-11'
 column_slug: null

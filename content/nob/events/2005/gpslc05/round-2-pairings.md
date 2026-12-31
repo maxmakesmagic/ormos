@@ -2,7 +2,6 @@
 id: 61yjpyj9
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

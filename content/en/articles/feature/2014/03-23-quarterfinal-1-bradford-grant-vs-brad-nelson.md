@@ -2,7 +2,6 @@
 id: kre6vp3k
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-quarterfinal-1-bradford-grant-vs-brad-nelson
 title: QUARTERFINAL 1 - BRADFORD GRANT VS. BRAD NELSON
 published: '2014-03-23'
 column_slug: feature

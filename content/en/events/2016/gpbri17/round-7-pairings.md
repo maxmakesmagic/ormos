@@ -2,7 +2,6 @@
 id: 6sayr5cp
 kind: event
 lang: en
-path: /en/events/2016/gpbri17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-02-18'
 column_slug: null

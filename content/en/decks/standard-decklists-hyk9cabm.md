@@ -2,7 +2,6 @@
 id: hyk9cabm
 kind: deck
 lang: en
-path: /en/decks/standard-decklists-hyk9cabm
 title: STANDARD DECKLISTS
 published: 2014-12-03
 event_code: null

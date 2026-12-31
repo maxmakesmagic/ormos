@@ -2,7 +2,6 @@
 id: 7dnyepe8
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/07-26-commander-masters-art-cards
 title: Commander Masters Art Cards
 published: '2023-07-26'
 column_slug: card-image-gallery

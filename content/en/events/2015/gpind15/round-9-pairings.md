@@ -2,7 +2,6 @@
 id: rsksw8hk
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-9-pairings
 title: Round 9 Pairings
 published: '2015-10-31'
 column_slug: null

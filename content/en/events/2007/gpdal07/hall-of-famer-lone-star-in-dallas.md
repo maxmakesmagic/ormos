@@ -2,7 +2,6 @@
 id: xszykd1r
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/hall-of-famer-lone-star-in-dallas
 title: Hall of Famer Lone Star in Dallas!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gpm0hwdx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-pods-9
 title: Draft 2 Pods
 published: null
 column_slug: event-coverage

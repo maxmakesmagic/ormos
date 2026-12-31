@@ -2,7 +2,6 @@
 id: nterfmym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-04-archenemy-release-events
 title: Archenemy Release Events
 published: '2010-06-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kfz8rssp
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-22-community-spotlight-1-22-2009
 title: 'Community Spotlight: 1/22/2009'
 published: '2010-01-22'
 column_slug: feature

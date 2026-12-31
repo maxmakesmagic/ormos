@@ -2,7 +2,6 @@
 id: 96qqbcw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-saturday-1-55-p-m-metagame-of-the-three-and-a-half-percent
 title: Saturday, 1:55 p.m. – Metagame of the Three-and-a-Half Percent
 published: '2014-01-11'
 column_slug: event-coverage

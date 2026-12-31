@@ -2,7 +2,6 @@
 id: p7zwef2n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-23-modern-white-black-tokens
 title: Modern White-Black Tokens
 published: '2015-09-23'
 column_slug: daily-deck

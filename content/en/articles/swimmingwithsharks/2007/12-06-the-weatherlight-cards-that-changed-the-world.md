@@ -2,7 +2,6 @@
 id: expygxhf
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/12-06-the-weatherlight-cards-that-changed-the-world
 title: The Weatherlight Cards that Changed the World
 published: '2007-12-06'
 column_slug: swimmingwithsharks

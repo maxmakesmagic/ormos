@@ -2,7 +2,6 @@
 id: ypcr02vw
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2014-09-04/modern-daily
 title: Modern Daily
 published: '2014-09-04'
 column_slug: null

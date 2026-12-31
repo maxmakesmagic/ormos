@@ -2,7 +2,6 @@
 id: fv5s66wz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

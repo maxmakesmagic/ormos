@@ -2,7 +2,6 @@
 id: cpb7w23h
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-28-the-dragons-maze-prerelease
 title: The Dragon's Maze Prerelease
 published: '2013-01-28'
 column_slug: arcana

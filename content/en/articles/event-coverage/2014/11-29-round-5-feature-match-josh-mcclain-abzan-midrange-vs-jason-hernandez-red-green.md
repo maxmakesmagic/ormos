@@ -2,7 +2,6 @@
 id: smmyhrft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-round-5-feature-match-josh-mcclain-abzan-midrange-vs-jason-hernandez-red-green
 title: Round 5 Feature Match Josh McClain (Abzan Midrange) vs. Jason Hernandez (Red-Green
   Monsters)
 published: '2014-11-29'

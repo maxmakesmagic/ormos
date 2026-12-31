@@ -2,7 +2,6 @@
 id: wyt72f6m
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-16-2007-magic-weekend
 title: 2007 Magic Weekend
 published: '2007-07-16'
 column_slug: feature

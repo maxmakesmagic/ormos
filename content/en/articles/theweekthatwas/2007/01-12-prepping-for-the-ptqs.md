@@ -2,7 +2,6 @@
 id: 2mbgtfka
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/01-12-prepping-for-the-ptqs
 title: Prepping for the PTQs
 published: '2007-01-12'
 column_slug: theweekthatwas

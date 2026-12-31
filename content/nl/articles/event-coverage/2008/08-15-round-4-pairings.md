@@ -2,7 +2,6 @@
 id: qq8rvs3k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-15-round-4-pairings
 title: Round 4 Pairings
 published: '2008-08-15'
 column_slug: event-coverage

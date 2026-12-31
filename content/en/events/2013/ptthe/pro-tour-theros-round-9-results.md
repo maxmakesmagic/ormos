@@ -2,7 +2,6 @@
 id: a511harb
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-9-results
 title: Pro Tour Theros Round 9 Results
 published: '2013-10-12'
 column_slug: null

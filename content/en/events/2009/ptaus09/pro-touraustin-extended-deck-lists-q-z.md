@@ -2,7 +2,6 @@
 id: w29r8tc8
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-extended-deck-lists-q-z
 title: 'Pro Tour–Austin: Extended Deck Lists Q-Z'
 published: '2009-10-18'
 column_slug: null

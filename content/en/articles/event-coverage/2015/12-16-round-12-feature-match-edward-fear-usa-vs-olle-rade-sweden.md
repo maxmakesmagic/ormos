@@ -2,7 +2,6 @@
 id: 4pkhhkjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-feature-match-edward-fear-usa-vs-olle-rade-sweden
 title: 'Round 12 Feature Match: Edward Fear (USA) vs. Olle Rade (Sweden)'
 published: '2015-12-16'
 column_slug: event-coverage

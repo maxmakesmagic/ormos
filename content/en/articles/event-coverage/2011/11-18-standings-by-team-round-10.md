@@ -2,7 +2,6 @@
 id: yz289jby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-by-team-round-10
 title: 'Standings by Team: Round 10'
 published: '2011-11-18'
 column_slug: event-coverage

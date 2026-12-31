@@ -2,7 +2,6 @@
 id: f9r8vg75
 kind: event
 lang: en
-path: /en/events/2007/sandiego07ptq/pro-toursan-diego-qualifying-season-top-4-decklists-11
 title: 'Pro Tour–San Diego Qualifying Season: Top 4 Decklists'
 published: null
 column_slug: null

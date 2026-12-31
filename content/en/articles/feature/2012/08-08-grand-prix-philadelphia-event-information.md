@@ -2,7 +2,6 @@
 id: tj6jnraw
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-08-grand-prix-philadelphia-event-information
 title: Grand Prix Philadelphia Event Information
 published: '2012-08-08'
 column_slug: feature

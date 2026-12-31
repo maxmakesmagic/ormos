@@ -2,7 +2,6 @@
 id: wf6w9rt9
 kind: event
 lang: en
-path: /en/events/2007/prereleases-eu/shadowmoor-prereleases-europe
 title: Shadowmoor Prereleases - Europe
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mk8m413z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-01-magic-pro-tour-hall-of-fame-ballot
 title: Magic Pro Tour Hall of Fame Ballot
 published: '2009-07-01'
 column_slug: event-coverage

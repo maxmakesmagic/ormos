@@ -2,7 +2,6 @@
 id: bbe25av2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-20-round-14-pairings
 title: Round 14 Pairings
 published: '2007-05-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mrzddysz
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/09-27-unfinity-card-image-gallery
 title: Unfinity Card Image Gallery
 published: '2022-09-27'
 column_slug: card-image-gallery

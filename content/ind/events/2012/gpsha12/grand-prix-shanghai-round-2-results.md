@@ -2,7 +2,6 @@
 id: p6jnnv4e
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-2-results
 title: Grand Prix Shanghai Round 2 Results
 published: '2012-07-28'
 column_slug: null

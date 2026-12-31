@@ -2,7 +2,6 @@
 id: nr1zye1z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-4-standings
 title: Round 4 Standings
 published: '2004-06-11'
 column_slug: event-coverage

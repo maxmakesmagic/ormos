@@ -2,7 +2,6 @@
 id: gxr0kn8c
 kind: event
 lang: en
-path: /en/events/2015/ptbng/pro-tour-born-of-the-gods-metagame-analysis
 title: Pro Tour Born of the Gods Metagame Analysis
 published: '2014-02-22'
 column_slug: null

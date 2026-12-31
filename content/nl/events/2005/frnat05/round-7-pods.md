@@ -2,7 +2,6 @@
 id: 6svg645q
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

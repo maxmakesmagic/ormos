@@ -2,7 +2,6 @@
 id: g2bpq7a1
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/day-1-undefeated-decklist
 title: Day 1 Undefeated Decklist
 published: null
 column_slug: null

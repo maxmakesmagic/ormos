@@ -2,7 +2,6 @@
 id: 4z8zrky3
 kind: event
 lang: nob
-path: /nob/events/2020/gplil18/round-14-results
 title: Round 14 Results
 published: '2018-10-25'
 column_slug: null

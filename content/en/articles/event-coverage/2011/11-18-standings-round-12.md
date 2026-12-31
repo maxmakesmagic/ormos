@@ -2,7 +2,6 @@
 id: mm05yxxz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-standings-round-12
 title: Standings Round 12
 published: '2011-11-18'
 column_slug: event-coverage

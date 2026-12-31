@@ -2,7 +2,6 @@
 id: qv2nj9gg
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/12-01-armee-de-munich-bourgogne-soutenue-par-armee-ruhr
 title: Armée de Munich – Bourgogne soutenue par Armée Ruhr
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 96z2btgf
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-05-07/pioneer-league
 title: Pioneer League
 published: '2020-05-07'
 column_slug: null

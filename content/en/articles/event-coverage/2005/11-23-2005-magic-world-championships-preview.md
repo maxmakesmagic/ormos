@@ -2,7 +2,6 @@
 id: d32jqe4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-23-2005-magic-world-championships-preview
 title: 2005 Magic World Championships Preview
 published: '2005-11-23'
 column_slug: event-coverage

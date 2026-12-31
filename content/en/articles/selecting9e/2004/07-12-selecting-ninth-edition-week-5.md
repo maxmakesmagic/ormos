@@ -2,7 +2,6 @@
 id: 15ep7md5
 kind: article
 lang: en
-path: /en/articles/selecting9e/2004/07-12-selecting-ninth-edition-week-5
 title: Selecting Ninth Edition Week 5
 published: '2004-07-12'
 column_slug: selecting9e

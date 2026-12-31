@@ -2,7 +2,6 @@
 id: 74rr0c1z
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/13-craig-krempels-vs-dario-parazzoli
 title: 'ラウンド 13: Craig Krempels vs. Dario Parazzoli'
 published: null
 column_slug: null

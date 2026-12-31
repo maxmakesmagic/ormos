@@ -2,7 +2,6 @@
 id: jxdv454z
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

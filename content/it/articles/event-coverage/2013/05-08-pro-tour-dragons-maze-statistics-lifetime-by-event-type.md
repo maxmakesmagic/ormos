@@ -2,7 +2,6 @@
 id: 4wbz1eja
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/05-08-pro-tour-dragons-maze-statistics-lifetime-by-event-type
 title: 'Pro Tour Dragon''s Maze Statistics: Lifetime by Event Type'
 published: '2013-05-08'
 column_slug: event-coverage

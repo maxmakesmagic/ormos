@@ -2,7 +2,6 @@
 id: n8fbwfvx
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-6-mind-the-glare
 title: 'Round 6: Mind the Glare'
 published: null
 column_slug: null

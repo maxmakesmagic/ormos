@@ -2,7 +2,6 @@
 id: h17tvr7y
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2014-06-23/modern-premier
 title: Modern Premier
 published: '2014-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yzh0zjqh
 kind: event
 lang: it
-path: /it/events/2006/ptpra06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

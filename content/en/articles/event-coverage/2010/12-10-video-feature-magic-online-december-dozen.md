@@ -2,7 +2,6 @@
 id: 2xk1aypd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-video-feature-magic-online-december-dozen
 title: 'Video Feature: Magic Online December Dozen'
 published: '2010-12-10'
 column_slug: event-coverage

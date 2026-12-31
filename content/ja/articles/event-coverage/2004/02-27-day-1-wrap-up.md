@@ -2,7 +2,6 @@
 id: ha2qhkh8
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/02-27-day-1-wrap-up
 title: Day 1 Wrap-Up
 published: '2004-02-27'
 column_slug: event-coverage

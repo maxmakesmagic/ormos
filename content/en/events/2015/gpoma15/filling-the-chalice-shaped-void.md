@@ -2,7 +2,6 @@
 id: k4193f3m
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/filling-the-chalice-shaped-void
 title: Filling the Chalice-Shaped Void
 published: '2015-01-11'
 column_slug: null

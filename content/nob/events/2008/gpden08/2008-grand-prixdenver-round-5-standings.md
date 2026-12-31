@@ -2,7 +2,6 @@
 id: 4sr835ye
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-5-standings
 title: 2008 Grand Prix–Denver Round 5 Standings
 published: null
 column_slug: null

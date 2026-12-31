@@ -2,7 +2,6 @@
 id: b08w82rq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-05-2004-champs-kyoto-fu
 title: '2004 Champs: Kyoto-fu'
 published: '2004-11-05'
 column_slug: event-coverage

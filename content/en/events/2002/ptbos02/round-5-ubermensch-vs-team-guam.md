@@ -2,7 +2,6 @@
 id: s8j9pkf0
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-5-ubermensch-vs-team-guam
 title: 'Round 5: Ubermensch vs. Team Guam'
 published: null
 column_slug: null

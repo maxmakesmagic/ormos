@@ -2,7 +2,6 @@
 id: wfayqz59
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/08-29-burn-baby-burn
 title: Burn Baby Burn!
 published: '2008-08-29'
 column_slug: daily-deck

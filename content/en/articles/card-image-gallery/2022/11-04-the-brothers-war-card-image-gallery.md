@@ -2,7 +2,6 @@
 id: gaevskge
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/11-04-the-brothers-war-card-image-gallery
 title: The Brothers' War Card Image Gallery
 published: '2022-11-04'
 column_slug: card-image-gallery

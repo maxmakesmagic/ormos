@@ -2,7 +2,6 @@
 id: 47rtwy83
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/04-15-diving-back-into-sealed
 title: Diving Back into Sealed
 published: '2008-04-15'
 column_slug: limitedinformation

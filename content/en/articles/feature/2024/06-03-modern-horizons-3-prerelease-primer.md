@@ -2,7 +2,6 @@
 id: 2e059std
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-03-modern-horizons-3-prerelease-primer
 title: Modern Horizons 3 Prerelease Primer
 published: '2024-06-03'
 column_slug: feature

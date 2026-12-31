@@ -2,7 +2,6 @@
 id: 08t414h5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-pairings-by-table
 title: Round 6 Pairings (by Table)
 published: null
 column_slug: event-coverage

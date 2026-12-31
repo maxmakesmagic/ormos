@@ -2,7 +2,6 @@
 id: 3b266q2m
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2014-10-25'
 column_slug: null

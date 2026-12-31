@@ -2,7 +2,6 @@
 id: yghyfrj1
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-9-results
 title: Round 9 Results
 published: '2018-10-11'
 column_slug: null

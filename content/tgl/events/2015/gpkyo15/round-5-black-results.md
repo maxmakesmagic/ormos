@@ -2,7 +2,6 @@
 id: x985s5s1
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-5-black-results
 title: ROUND 5 BLACK RESULTS
 published: '2015-04-17'
 column_slug: null

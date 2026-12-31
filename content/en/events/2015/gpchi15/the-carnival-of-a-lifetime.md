@@ -2,7 +2,6 @@
 id: pd9f65yf
 kind: event
 lang: en
-path: /en/events/2015/gpchi15/the-carnival-of-a-lifetime
 title: The Carnival of a Lifetime
 published: '2015-05-30'
 column_slug: null

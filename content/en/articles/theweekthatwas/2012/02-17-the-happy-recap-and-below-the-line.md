@@ -2,7 +2,6 @@
 id: 074hx30d
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/02-17-the-happy-recap-and-below-the-line
 title: The Happy Recap and Below the Line
 published: '2012-02-17'
 column_slug: theweekthatwas

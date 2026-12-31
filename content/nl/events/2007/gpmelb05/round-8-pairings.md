@@ -2,7 +2,6 @@
 id: 6nqqnfhv
 kind: event
 lang: nl
-path: /nl/events/2007/gpmelb05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

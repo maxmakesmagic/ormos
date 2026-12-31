@@ -2,7 +2,6 @@
 id: mx6tqeyn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-16-2005-champs-decklists-tokyo
 title: '2005 Champs Decklists: Tokyo'
 published: '2005-11-16'
 column_slug: event-coverage

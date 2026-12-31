@@ -2,7 +2,6 @@
 id: vn02gefj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/12-10-around-the-worlds-2010-edition
 title: 'Around the Worlds: 2010 Edition'
 published: '2010-12-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: y9rn2kjq
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-10-decks-of-the-week-3-10-2011
 title: 'Decks of the Week: 3/10/2011'
 published: '2011-03-10'
 column_slug: feature

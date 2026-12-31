@@ -2,7 +2,6 @@
 id: 32ggy0x6
 kind: event
 lang: en
-path: /en/events/2018/ptrix/day-two-metagame-breakdown
 title: Day Two Metagame Breakdown
 published: '2018-02-03'
 column_slug: null

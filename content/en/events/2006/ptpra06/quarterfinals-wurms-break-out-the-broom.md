@@ -2,7 +2,6 @@
 id: kaqfwn1s
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/quarterfinals-wurms-break-out-the-broom
 title: 'Quarterfinals: Wurms Break out the Broom'
 published: null
 column_slug: null

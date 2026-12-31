@@ -2,7 +2,6 @@
 id: xdky59ja
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-07-duels-of-the-planeswalkers-steam-official-terms
 title: Duels of the Planeswalkers Steam Official Terms
 published: '2011-06-07'
 column_slug: feature

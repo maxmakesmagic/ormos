@@ -2,7 +2,6 @@
 id: f6ndkkw7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/11-30-a-forge-well-stoked
 title: A Forge Well Stoked
 published: '2010-11-30'
 column_slug: seriousfun

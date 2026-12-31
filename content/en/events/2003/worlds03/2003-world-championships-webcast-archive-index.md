@@ -2,7 +2,6 @@
 id: 2g8rr2pq
 kind: event
 lang: en
-path: /en/events/2003/worlds03/2003-world-championships-webcast-archive-index
 title: 2003 World Championships Webcast Archive Index
 published: '2003-08-13'
 column_slug: null

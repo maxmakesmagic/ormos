@@ -2,7 +2,6 @@
 id: 3ap92k3f
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-20-aether-revolt-update-bulletincomprehensive-rules-changes
 title: Aether Revolt Update Bulletin—Comprehensive Rules Changes
 published: '2017-01-20'
 column_slug: feature

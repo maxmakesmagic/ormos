@@ -2,7 +2,6 @@
 id: ev64374d
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-05-exclusive-cards-in-the-aether-revolt-planeswalker-decks
 title: Exclusive Cards in the Aether Revolt Planeswalker Decks
 published: '2017-01-05'
 column_slug: feature

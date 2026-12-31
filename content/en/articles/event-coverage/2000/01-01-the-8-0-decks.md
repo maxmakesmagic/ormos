@@ -2,7 +2,6 @@
 id: zr2ph3gm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-8-0-decks
 title: The 8-0 Decks
 published: '2000-01-01'
 column_slug: event-coverage

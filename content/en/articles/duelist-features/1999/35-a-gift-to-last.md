@@ -2,7 +2,6 @@
 id: 6c55455e
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/35-a-gift-to-last
 title: 'A Gift to Last: Urza''s Legacy Preview'
 published: '1999'
 column_slug: duelist-features

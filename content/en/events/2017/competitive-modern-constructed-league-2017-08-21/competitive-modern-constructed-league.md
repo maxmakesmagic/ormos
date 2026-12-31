@@ -2,7 +2,6 @@
 id: 18ptr6pv
 kind: event
 lang: en
-path: /en/events/2017/competitive-modern-constructed-league-2017-08-21/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-08-21'
 column_slug: null

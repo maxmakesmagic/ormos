@@ -2,7 +2,6 @@
 id: tp3d4vs2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-7-results
 title: Round 7 Results
 published: '2007-10-19'
 column_slug: event-coverage

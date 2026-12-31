@@ -2,7 +2,6 @@
 id: ekw996bn
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-21-2011-world-championships-invitation-list
 title: 2011 World Championships Invitation List
 published: '2011-07-21'
 column_slug: feature

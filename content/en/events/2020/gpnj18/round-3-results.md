@@ -2,7 +2,6 @@
 id: s9v71tqc
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-3-results
 title: Round 3 Results
 published: '2018-10-25'
 column_slug: null

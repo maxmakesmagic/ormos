@@ -2,7 +2,6 @@
 id: r2547rdk
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/ronde-11-francis-cormier-contre-guillaume-cardin
 title: 'Ronde 11 : Francis Cormier contre Guillaume Cardin'
 published: null
 column_slug: null

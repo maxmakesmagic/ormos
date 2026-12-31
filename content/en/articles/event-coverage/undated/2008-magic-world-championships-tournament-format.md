@@ -2,7 +2,6 @@
 id: f2fh213q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-magic-world-championships-tournament-format
 title: 2008 Magic World Championships Tournament Format
 published: null
 column_slug: event-coverage

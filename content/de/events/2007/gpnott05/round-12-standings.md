@@ -2,7 +2,6 @@
 id: r75s8x1f
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

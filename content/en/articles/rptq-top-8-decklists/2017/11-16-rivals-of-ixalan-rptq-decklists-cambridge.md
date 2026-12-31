@@ -2,7 +2,6 @@
 id: 2bgbw6ds
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/11-16-rivals-of-ixalan-rptq-decklists-cambridge
 title: Rivals of Ixalan RPTQ Decklists Cambridge
 published: '2017-11-16'
 column_slug: rptq-top-8-decklists

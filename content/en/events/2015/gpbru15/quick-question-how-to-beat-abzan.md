@@ -2,7 +2,6 @@
 id: hbtm8gfn
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/quick-question-how-to-beat-abzan
 title: 'Quick Question: How to Beat Abzan?'
 published: '2015-11-14'
 column_slug: null

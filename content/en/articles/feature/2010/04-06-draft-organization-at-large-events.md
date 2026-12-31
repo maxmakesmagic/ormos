@@ -2,7 +2,6 @@
 id: v52twgp1
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-06-draft-organization-at-large-events
 title: Draft organization at large events
 published: '2010-04-06'
 column_slug: feature

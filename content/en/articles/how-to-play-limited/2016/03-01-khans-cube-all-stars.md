@@ -2,7 +2,6 @@
 id: 6gmcncm8
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/03-01-khans-cube-all-stars
 title: Khans Cube All-Stars
 published: '2016-03-01'
 column_slug: how-to-play-limited

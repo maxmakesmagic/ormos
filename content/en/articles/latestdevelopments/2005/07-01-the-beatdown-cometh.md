@@ -2,7 +2,6 @@
 id: 63rykr3j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/07-01-the-beatdown-cometh
 title: The Beatdown Cometh
 published: '2005-07-01'
 column_slug: latestdevelopments

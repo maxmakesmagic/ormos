@@ -2,7 +2,6 @@
 id: a2tszpr3
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-deck-tech-scapeshift-with-ben-stark-extended
 title: 'Video Deck Tech: Scapeshift with Ben Stark (Extended)'
 published: '2009-11-21'
 column_slug: null

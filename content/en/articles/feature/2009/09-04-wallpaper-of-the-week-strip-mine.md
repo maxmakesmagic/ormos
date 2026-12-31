@@ -2,7 +2,6 @@
 id: 2emhk97a
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-04-wallpaper-of-the-week-strip-mine
 title: 'Wallpaper of the Week: Strip Mine'
 published: '2009-09-04'
 column_slug: feature

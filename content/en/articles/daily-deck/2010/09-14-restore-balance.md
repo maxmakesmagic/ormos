@@ -2,7 +2,6 @@
 id: 8494j53x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-14-restore-balance
 title: Restore Balance
 published: '2010-09-14'
 column_slug: daily-deck

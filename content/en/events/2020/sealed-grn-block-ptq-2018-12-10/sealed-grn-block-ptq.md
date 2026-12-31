@@ -2,7 +2,6 @@
 id: kxdtn9x9
 kind: event
 lang: en
-path: /en/events/2020/sealed-grn-block-ptq-2018-12-10/sealed-grn-block-ptq
 title: Sealed GRN Block PTQ
 published: '2018-12-10'
 column_slug: null

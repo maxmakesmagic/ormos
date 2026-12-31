@@ -2,7 +2,6 @@
 id: 0v0js0wd
 kind: event
 lang: dan
-path: /dan/events/2020/gpsto18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-09-11'
 column_slug: null

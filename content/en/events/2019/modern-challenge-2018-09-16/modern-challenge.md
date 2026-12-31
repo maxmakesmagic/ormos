@@ -2,7 +2,6 @@
 id: sv80vsw2
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-09-16/modern-challenge
 title: Modern Challenge
 published: '2018-09-16'
 column_slug: null

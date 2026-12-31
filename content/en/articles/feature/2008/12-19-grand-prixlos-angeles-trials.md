@@ -2,7 +2,6 @@
 id: cfpsmv3r
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-19-grand-prixlos-angeles-trials
 title: Grand Prix–Los Angeles Trials
 published: '2008-12-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: gr04pg4w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/02-15-this-is-an-arms-race
 title: This is an Arms Race
 published: '2011-02-15'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: recm1exg
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-15-world-magic-cup-preview
 title: World Magic Cup Preview
 published: '2016-11-15'
 column_slug: organized-play

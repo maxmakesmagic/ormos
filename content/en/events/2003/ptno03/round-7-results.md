@@ -2,7 +2,6 @@
 id: 4t4mgdbj
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

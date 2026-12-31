@@ -2,7 +2,6 @@
 id: 59zqkbza
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-2-feature-match-taco-fresca-vs-ccghouse-com
 title: 'Round 2 Feature Match: Taco Fresca vs. CCGHouse.com'
 published: null
 column_slug: null

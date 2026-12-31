@@ -2,7 +2,6 @@
 id: 1y194a3j
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-14-grand-prix-kobe-postponed-2
 title: Grand Prix Kobe Postponed
 published: '2011-03-14'
 column_slug: feature

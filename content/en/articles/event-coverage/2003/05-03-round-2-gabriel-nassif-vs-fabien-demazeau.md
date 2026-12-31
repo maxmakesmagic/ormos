@@ -2,7 +2,6 @@
 id: 3h6xwdhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-2-gabriel-nassif-vs-fabien-demazeau
 title: 'Round 2: Gabriel Nassif vs. Fabien Demazeau'
 published: '2003-05-03'
 column_slug: event-coverage

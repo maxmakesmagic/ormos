@@ -2,7 +2,6 @@
 id: c1vz7cth
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-montreal-2016
 title: GRAND PRIX MONTREAL 2016
 published: null
 column_slug: event-coverage

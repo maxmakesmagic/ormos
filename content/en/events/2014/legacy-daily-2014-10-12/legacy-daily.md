@@ -2,7 +2,6 @@
 id: qb9f1656
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-10-12/legacy-daily
 title: Legacy Daily
 published: '2014-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ggvabhxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-8-satoshi-nakamura-vs-tsuyoshi-fujita
 title: 'Round 8: Satoshi Nakamura vs. Tsuyoshi Fujita'
 published: '2002-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9rg2afw9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-16-unglued-art-parodies
 title: Unglued Art Parodies
 published: '2004-08-16'
 column_slug: arcana

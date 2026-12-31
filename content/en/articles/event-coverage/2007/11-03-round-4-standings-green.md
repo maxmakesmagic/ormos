@@ -2,7 +2,6 @@
 id: 1rrbd0rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-4-standings-green
 title: Round 4 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

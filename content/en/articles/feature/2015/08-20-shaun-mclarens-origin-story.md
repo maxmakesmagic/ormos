@@ -2,7 +2,6 @@
 id: q5dxf30x
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-20-shaun-mclarens-origin-story
 title: Shaun McLaren's Origin Story
 published: '2015-08-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f72hb939
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-31-magic-online-mid-year-update
 title: Magic Online Mid-Year Update
 published: '2018-07-31'
 column_slug: magiconline

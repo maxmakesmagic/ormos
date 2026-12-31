@@ -2,7 +2,6 @@
 id: 91n6p5y1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/10-11-lunch-a-gathering-for-magic
 title: 'Lunch: A Gathering for Magic'
 published: '2011-10-11'
 column_slug: seriousfun

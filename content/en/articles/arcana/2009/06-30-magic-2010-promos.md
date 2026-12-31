@@ -2,7 +2,6 @@
 id: sdgdh1px
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-30-magic-2010-promos
 title: Magic 2010 Promos
 published: '2009-06-30'
 column_slug: arcana

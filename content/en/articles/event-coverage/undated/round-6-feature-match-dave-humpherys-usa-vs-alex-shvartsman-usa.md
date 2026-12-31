@@ -2,7 +2,6 @@
 id: 8b7rb6sm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-feature-match-dave-humpherys-usa-vs-alex-shvartsman-usa
 title: 'Round 6 Feature Match: Dave Humpherys (USA)vs. Alex Shvartsman (USA)'
 published: null
 column_slug: event-coverage

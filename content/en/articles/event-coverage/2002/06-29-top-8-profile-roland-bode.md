@@ -2,7 +2,6 @@
 id: r6xt2wq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-top-8-profile-roland-bode
 title: 'Top 8 Profile: Roland Bode'
 published: '2002-06-29'
 column_slug: event-coverage

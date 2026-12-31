@@ -2,7 +2,6 @@
 id: a3vpenw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-08-regionals-tech-battle-of-wits
 title: 'Regionals Tech: Battle of Wits'
 published: '2002-03-08'
 column_slug: event-coverage

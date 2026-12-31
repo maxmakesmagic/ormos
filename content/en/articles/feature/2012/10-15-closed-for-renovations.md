@@ -2,7 +2,6 @@
 id: ekj5nz8f
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-15-closed-for-renovations
 title: Closed for Renovations
 published: '2012-10-15'
 column_slug: feature

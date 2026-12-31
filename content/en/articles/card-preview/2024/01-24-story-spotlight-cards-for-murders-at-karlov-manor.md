@@ -2,7 +2,6 @@
 id: 39htf4p6
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/01-24-story-spotlight-cards-for-murders-at-karlov-manor
 title: Story Spotlight Cards for Murders at Karlov Manor
 published: '2024-01-24'
 column_slug: card-preview

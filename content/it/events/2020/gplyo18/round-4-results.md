@@ -2,7 +2,6 @@
 id: 803gpbab
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-4-results
 title: Round 4 Results
 published: '2018-02-14'
 column_slug: null

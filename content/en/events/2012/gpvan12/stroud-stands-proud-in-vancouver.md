@@ -2,7 +2,6 @@
 id: e62gnnfm
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/stroud-stands-proud-in-vancouver
 title: Stroud Stands Proud in Vancouver
 published: '2012-06-24'
 column_slug: null

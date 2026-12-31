@@ -2,7 +2,6 @@
 id: 0gc1p2p1
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/09-24-pro-tour-khans-of-tarkir-spectator-events
 title: Pro Tour Khans of Tarkir Spectator Events
 published: '2014-09-24'
 column_slug: organized-play

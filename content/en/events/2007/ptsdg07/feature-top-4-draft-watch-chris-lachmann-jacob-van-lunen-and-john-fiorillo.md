@@ -2,7 +2,6 @@
 id: 6dqchfsz
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/feature-top-4-draft-watch-chris-lachmann-jacob-van-lunen-and-john-fiorillo
 title: 'Feature: Top 4 Draft Watch - Chris Lachmann / Jacob Van Lunen and John Fiorillo
   / Eugene Harvey'
 published: null

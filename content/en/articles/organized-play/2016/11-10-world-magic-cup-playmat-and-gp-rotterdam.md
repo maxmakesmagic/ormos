@@ -2,7 +2,6 @@
 id: m28ekfjp
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-10-world-magic-cup-playmat-and-gp-rotterdam
 title: World Magic Cup Playmat and GP Rotterdam
 published: '2016-11-10'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 2b6rav56
 kind: event
 lang: en
-path: /en/events/2006/legacy06/2006-legacy-championship-repeat-after-me
 title: '2006 Legacy Championship: Repeat After Me'
 published: null
 column_slug: null

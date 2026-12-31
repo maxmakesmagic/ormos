@@ -2,7 +2,6 @@
 id: kr48gx55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-archetype-breakdown-for-pro-tour-dragons-maze
 title: Archetype Breakdown for Pro Tour Dragon's Maze
 published: '2013-05-19'
 column_slug: event-coverage

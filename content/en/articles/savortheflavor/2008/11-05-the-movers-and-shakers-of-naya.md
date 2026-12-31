@@ -2,7 +2,6 @@
 id: 643mn358
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/11-05-the-movers-and-shakers-of-naya
 title: The Movers and Shakers of Naya
 published: '2008-11-05'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: mcg85bqd
 kind: deck
 lang: en
-path: /en/decks/grand-prix-detroit-2018-top-4-decklists-mcg85bqd
 title: Grand Prix Detroit 2018 Top 4 Decklists
 published: 2018-09-09
 event_code: null

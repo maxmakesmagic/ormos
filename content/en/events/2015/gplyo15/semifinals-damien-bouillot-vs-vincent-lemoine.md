@@ -2,7 +2,6 @@
 id: jtvymvnh
 kind: event
 lang: en
-path: /en/events/2015/gplyo15/semifinals-damien-bouillot-vs-vincent-lemoine
 title: 'Semifinals: Damien Bouillot vs. Vincent Lemoine'
 published: '2015-11-01'
 column_slug: null

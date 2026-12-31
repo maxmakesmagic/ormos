@@ -2,7 +2,6 @@
 id: 3cx4174p
 kind: article
 lang: ja
-path: /ja/articles/makingmagic/2006/01-09-if-you-guild-it-they-will-come
 title: ギルド作らば、彼らは来たる
 published: '2006-01-09'
 column_slug: makingmagic

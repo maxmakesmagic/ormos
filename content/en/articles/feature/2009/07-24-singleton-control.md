@@ -2,7 +2,6 @@
 id: m3tx50bj
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-24-singleton-control
 title: Singleton Control
 published: '2009-07-24'
 column_slug: feature

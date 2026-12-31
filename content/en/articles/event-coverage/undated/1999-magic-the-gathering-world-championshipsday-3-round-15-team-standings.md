@@ -2,7 +2,6 @@
 id: mdnnvq3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-3-round-15-team-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 3 Round 15 Team Standings'
 published: null
 column_slug: event-coverage

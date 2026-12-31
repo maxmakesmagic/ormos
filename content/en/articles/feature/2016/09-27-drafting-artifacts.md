@@ -2,7 +2,6 @@
 id: qhmc0z9c
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-27-drafting-artifacts
 title: Drafting Artifacts
 published: '2016-09-27'
 column_slug: feature

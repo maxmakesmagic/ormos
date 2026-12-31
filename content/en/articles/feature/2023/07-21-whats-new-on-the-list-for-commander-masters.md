@@ -2,7 +2,6 @@
 id: t2nre8jc
 kind: article
 lang: en
-path: /en/articles/feature/2023/07-21-whats-new-on-the-list-for-commander-masters
 title: What's New on The List for Commander Masters
 published: '2023-07-21'
 column_slug: feature

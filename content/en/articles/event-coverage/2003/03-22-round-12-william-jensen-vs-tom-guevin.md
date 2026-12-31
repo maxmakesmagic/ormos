@@ -2,7 +2,6 @@
 id: f7zd498n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-12-william-jensen-vs-tom-guevin
 title: 'Round 12: William Jensen vs. Tom Guevin'
 published: '2003-03-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ebren916
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-01-29'
 column_slug: null

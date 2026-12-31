@@ -2,7 +2,6 @@
 id: cf1ht1na
 kind: event
 lang: en
-path: /en/events/2022/standard-regional-ptq-2018-09-10/standard-regional-ptq
 title: Standard Regional PTQ
 published: '2018-09-10'
 column_slug: null

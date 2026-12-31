@@ -2,7 +2,6 @@
 id: ydknhpww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-kai-budde-vs-noah-boeken
 title: 'Round 5 Feature Match: Kai Budde vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

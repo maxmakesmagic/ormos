@@ -2,7 +2,6 @@
 id: ckp7xv02
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-04-18'
 column_slug: null

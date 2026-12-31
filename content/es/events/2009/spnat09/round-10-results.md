@@ -2,7 +2,6 @@
 id: zejwq2ak
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-10-results
 title: Round 10 Results
 published: '2009-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9e2zf8r5
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-03-commander-2013-product-info
 title: Commander 2013 Product Info
 published: '2013-10-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xarx8z8a
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-5-a-decade-of-drawing-cards
 title: 'Round 5: A Decade of Drawing Cards'
 published: '2013-05-17'
 column_slug: null

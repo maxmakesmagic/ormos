@@ -2,7 +2,6 @@
 id: rk1ewrm7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-2-i-got-the-magic-stick-vs-pattys-boys
 title: 'Round 2: I Got The Magic Stick vs. Patty’s Boys'
 published: '2003-05-31'
 column_slug: event-coverage

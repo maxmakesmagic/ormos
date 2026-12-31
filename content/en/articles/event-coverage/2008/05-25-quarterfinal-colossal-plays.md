@@ -2,7 +2,6 @@
 id: 7cntty9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-25-quarterfinal-colossal-plays
 title: 'Quarterfinal: Colossal Plays'
 published: '2008-05-25'
 column_slug: event-coverage

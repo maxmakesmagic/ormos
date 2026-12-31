@@ -2,7 +2,6 @@
 id: ha5se5xg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-3-results
 title: Round 3 Results
 published: '2004-01-16'
 column_slug: event-coverage

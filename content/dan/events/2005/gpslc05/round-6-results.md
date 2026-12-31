@@ -2,7 +2,6 @@
 id: tjewzp5m
 kind: event
 lang: dan
-path: /dan/events/2005/gpslc05/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

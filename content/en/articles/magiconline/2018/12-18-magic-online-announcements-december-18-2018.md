@@ -2,7 +2,6 @@
 id: 0tvb1my3
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/12-18-magic-online-announcements-december-18-2018
 title: Magic Online Announcements, December 18, 2018
 published: '2018-12-18'
 column_slug: magiconline

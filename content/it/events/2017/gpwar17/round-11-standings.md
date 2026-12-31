@@ -2,7 +2,6 @@
 id: wh8gq8eg
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-11-13'
 column_slug: null

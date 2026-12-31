@@ -2,7 +2,6 @@
 id: kq9q11dv
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-03-grand-prix-rimini-event-information
 title: Grand Prix Rimini Event Information
 published: '2013-04-03'
 column_slug: feature

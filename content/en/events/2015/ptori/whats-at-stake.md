@@ -2,7 +2,6 @@
 id: sd5qj2eh
 kind: event
 lang: en
-path: /en/events/2015/ptori/whats-at-stake
 title: What's at Stake?
 published: '2015-07-31'
 column_slug: null

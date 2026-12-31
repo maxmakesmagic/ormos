@@ -2,7 +2,6 @@
 id: 8m5h0c0m
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2014-08-10'
 column_slug: null

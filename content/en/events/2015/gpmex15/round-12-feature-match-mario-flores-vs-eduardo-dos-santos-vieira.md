@@ -2,7 +2,6 @@
 id: p48fx64d
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/round-12-feature-match-mario-flores-vs-eduardo-dos-santos-vieira
 title: 'ROUND 12 FEATURE MATCH: Mario Flores vs. Eduardo dos Santos Vieira'
 published: '2015-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dhcb2rah
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-30-identifying-azorius
 title: Identifying Azorius
 published: '2012-10-30'
 column_slug: arcana

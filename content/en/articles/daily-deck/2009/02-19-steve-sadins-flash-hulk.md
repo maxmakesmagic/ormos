@@ -2,7 +2,6 @@
 id: pepb8q0b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-19-steve-sadins-flash-hulk
 title: Steve Sadin's Flash Hulk
 published: '2009-02-19'
 column_slug: daily-deck

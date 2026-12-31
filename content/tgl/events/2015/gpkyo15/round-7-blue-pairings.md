@@ -2,7 +2,6 @@
 id: rxk2kzb3
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-7-blue-pairings
 title: ROUND 7 BLUE PAIRINGS
 published: '2015-04-18'
 column_slug: null

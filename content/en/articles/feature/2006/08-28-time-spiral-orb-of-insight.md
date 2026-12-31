@@ -2,7 +2,6 @@
 id: mv7fc4en
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-28-time-spiral-orb-of-insight
 title: Time Spiral Orb of Insight
 published: '2006-08-28'
 column_slug: feature

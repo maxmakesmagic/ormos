@@ -2,7 +2,6 @@
 id: k3y4tags
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-04-going-rogue-curse-of-the-stromgald-knights
 title: 'Going Rogue: Curse of the Stromgald Knights'
 published: '2006-12-04'
 column_slug: feature

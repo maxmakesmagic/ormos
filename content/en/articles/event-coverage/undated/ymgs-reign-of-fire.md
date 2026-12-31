@@ -2,7 +2,6 @@
 id: np31nvkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ymgs-reign-of-fire
 title: YMG's Reign of Fire
 published: null
 column_slug: event-coverage

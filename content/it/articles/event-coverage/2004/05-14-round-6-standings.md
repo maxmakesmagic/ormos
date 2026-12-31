@@ -2,7 +2,6 @@
 id: 6nzv2dyg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/05-14-round-6-standings
 title: Round 6 Standings
 published: '2004-05-14'
 column_slug: event-coverage

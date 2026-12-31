@@ -2,7 +2,6 @@
 id: gqtmf20h
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-7-standings
 title: Grand Prix Prague Round 7 Standings
 published: '2013-08-31'
 column_slug: null

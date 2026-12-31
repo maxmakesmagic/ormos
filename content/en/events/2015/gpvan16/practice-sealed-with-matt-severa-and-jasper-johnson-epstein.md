@@ -2,7 +2,6 @@
 id: cw6bjhd0
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/practice-sealed-with-matt-severa-and-jasper-johnson-epstein
 title: Practice Sealed with Matt Severa and Jasper Johnson-Epstein
 published: '2016-01-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kgxfpzpv
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/05-15-magic-online-announcements-may-15-2018
 title: Magic Online Announcements, May 15, 2018
 published: '2018-05-15'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: vycbkw8v
 kind: deck
 lang: en
-path: /en/decks/mol176890-vycbkw8v
 title: Magic Online Premier Event Top 8 Decklists (mol176890)
 published: null
 event_code: null

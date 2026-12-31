@@ -2,7 +2,6 @@
 id: bvqgc1dk
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-bvqgc1dk
 title: TOP 8 DECKLISTS
 published: 2016-03-06
 event_code: null

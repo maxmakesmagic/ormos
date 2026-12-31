@@ -2,7 +2,6 @@
 id: 0v2phx9t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/02-16-pro-tour-fate-reforged-deck-diaries-ari-lax-part-1
 title: 'Pro Tour Fate Reforged Deck Diaries: Ari Lax (Part 1)'
 published: '2015-02-16'
 column_slug: uncategorised

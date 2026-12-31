@@ -2,7 +2,6 @@
 id: 2x1dkez5
 kind: event
 lang: en
-path: /en/events/2015/gppit15/deck-tech-protean-hulk-combo
 title: 'Deck Tech: Protean Hulk Combo'
 published: '2015-11-21'
 column_slug: null

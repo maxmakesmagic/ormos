@@ -2,7 +2,6 @@
 id: px3t2vpq
 kind: event
 lang: nob
-path: /nob/events/2013/gplou13/grand-prix-louisville-2013-round-13-pairings
 title: Grand Prix Louisville 2013 Round 13 Pairings
 published: '2013-10-20'
 column_slug: null

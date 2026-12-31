@@ -2,7 +2,6 @@
 id: vnyar92s
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/04-12-the-tokens-of-dominaria
 title: The Tokens of Dominaria
 published: '2018-04-12'
 column_slug: card-preview

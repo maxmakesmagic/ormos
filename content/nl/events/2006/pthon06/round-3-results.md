@@ -2,7 +2,6 @@
 id: 9txwpe5s
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-3-results
 title: 'Round 3: Results'
 published: null
 column_slug: null

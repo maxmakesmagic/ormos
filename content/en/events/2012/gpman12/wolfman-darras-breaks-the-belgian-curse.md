@@ -2,7 +2,6 @@
 id: 6kdyynce
 kind: event
 lang: en
-path: /en/events/2012/gpman12/wolfman-darras-breaks-the-belgian-curse
 title: Wolfman Darras Breaks the Belgian Curse!
 published: '2012-04-22'
 column_slug: null

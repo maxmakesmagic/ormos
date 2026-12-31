@@ -2,7 +2,6 @@
 id: 31sgxasb
 kind: article
 lang: en
-path: /en/articles/boards/2003/08-18-on-the-boards-gainsay-at-worlds
 title: On The Boards - Gainsay At Worlds
 published: '2003-08-18'
 column_slug: boards

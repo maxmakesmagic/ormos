@@ -2,7 +2,6 @@
 id: ycp3xcnj
 kind: event
 lang: en
-path: /en/events/2022/legacy-constructed-league-2016-03-27/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-27'
 column_slug: null

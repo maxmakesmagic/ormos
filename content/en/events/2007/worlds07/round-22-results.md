@@ -2,7 +2,6 @@
 id: abjt8b58
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-22-results
 title: Round 22 Results
 published: null
 column_slug: null

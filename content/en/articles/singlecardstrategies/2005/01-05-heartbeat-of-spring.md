@@ -2,7 +2,6 @@
 id: k7tp0gj3
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/01-05-heartbeat-of-spring
 title: Heartbeat of Spring
 published: '2005-01-05'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: me164c0a
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-7-feature-match-royce-chai-vs-kouichirou-maki
 title: 'Round 7 Feature Match: Royce Chai vs. Kouichirou Maki'
 published: null
 column_slug: null

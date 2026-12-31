@@ -2,7 +2,6 @@
 id: tq4y48wk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-quarterfinal-3-gerard-fabiano-vs-benjamin-gomes
 title: QUARTERFINAL 3 - GERARD FABIANO VS. BENJAMIN GOMES
 published: '2014-03-16'
 column_slug: feature

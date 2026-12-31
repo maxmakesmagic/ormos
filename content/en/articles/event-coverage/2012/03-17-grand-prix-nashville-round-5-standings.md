@@ -2,7 +2,6 @@
 id: cp7p9ryk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-17-grand-prix-nashville-round-5-standings
 title: Grand Prix Nashville Round 5 Standings
 published: '2012-03-17'
 column_slug: event-coverage

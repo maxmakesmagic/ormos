@@ -2,7 +2,6 @@
 id: 6ak15087
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-07-31/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-07-31'
 column_slug: null

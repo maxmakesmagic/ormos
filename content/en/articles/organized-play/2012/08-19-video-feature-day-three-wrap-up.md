@@ -2,7 +2,6 @@
 id: 9c95f9ye
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-19-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2012-08-19'
 column_slug: organized-play

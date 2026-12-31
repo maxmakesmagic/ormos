@@ -2,7 +2,6 @@
 id: hpaqdt6s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/11-24-ten-commander-commandments
 title: Ten Commander Commandments
 published: '2013-11-24'
 column_slug: seriousfun

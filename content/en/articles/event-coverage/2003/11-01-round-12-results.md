@@ -2,7 +2,6 @@
 id: e2d9k5z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-round-12-results
 title: Round 12 Results
 published: '2003-11-01'
 column_slug: event-coverage

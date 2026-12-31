@@ -2,7 +2,6 @@
 id: fy44atvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-feature-match-potato-nation-vs-car-acrobatic-team-scott-johns-vs-andrew
 title: 'Finals Feature Match: Potato Nation vs. Car Acrobatic Team: Scott Johns vs.
   Andrew Johnson'
 published: null

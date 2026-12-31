@@ -2,7 +2,6 @@
 id: 9pt41kns
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/11-26-the-needs-of-cards-and-beyond
 title: The Needs of Cards and Beyond
 published: '2008-11-26'
 column_slug: savortheflavor

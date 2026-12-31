@@ -2,7 +2,6 @@
 id: cjgck0vj
 kind: article
 lang: en
-path: /en/articles/askthepro/2006/12-01-ask-the-pro-december
 title: 'Ask the Pro: December'
 published: '2006-12-01'
 column_slug: askthepro
