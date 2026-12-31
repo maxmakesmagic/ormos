@@ -2,7 +2,6 @@
 id: 0meahyhg
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-24-draft-simulator-9-24-2012
 title: 'Draft Simulator: 9/24/2012'
 published: '2012-09-24'
 column_slug: feature

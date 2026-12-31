@@ -2,7 +2,6 @@
 id: vfvs7a09
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/02-21-the-ledger-of-hidden-fortunes
 title: The Ledger of Hidden Fortunes
 published: '2019-02-21'
 column_slug: magic-story

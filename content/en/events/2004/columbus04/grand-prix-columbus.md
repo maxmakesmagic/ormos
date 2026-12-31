@@ -2,7 +2,6 @@
 id: b2k4fg07
 kind: event
 lang: en
-path: /en/events/2004/columbus04/grand-prix-columbus
 title: Grand Prix - Columbus
 published: null
 column_slug: null

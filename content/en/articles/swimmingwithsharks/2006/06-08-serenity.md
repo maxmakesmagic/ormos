@@ -2,7 +2,6 @@
 id: v624717c
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/06-08-serenity
 title: Serenity
 published: '2006-06-08'
 column_slug: swimmingwithsharks

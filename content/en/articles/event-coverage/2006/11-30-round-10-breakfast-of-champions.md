@@ -2,7 +2,6 @@
 id: fkw57zpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-10-breakfast-of-champions
 title: 'Round 10: Breakfast of Champions'
 published: '2006-11-30'
 column_slug: event-coverage

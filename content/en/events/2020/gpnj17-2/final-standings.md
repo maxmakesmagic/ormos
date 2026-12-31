@@ -2,7 +2,6 @@
 id: mp8kzv9s
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/final-standings
 title: Final Standings
 published: '2017-12-18'
 column_slug: null

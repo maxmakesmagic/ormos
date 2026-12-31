@@ -2,7 +2,6 @@
 id: tfb0hy3c
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-07-pro-tourkyoto-2009-format-schedule-and-prizes
 title: Pro Tour–Kyoto 2009 Format, Schedule, and Prizes
 published: '2009-01-07'
 column_slug: feature

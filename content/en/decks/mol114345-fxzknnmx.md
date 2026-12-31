@@ -2,7 +2,6 @@
 id: fxzknnmx
 kind: deck
 lang: en
-path: /en/decks/mol114345-fxzknnmx
 title: Magic Online Premier Event Top 8 Decklists (mol114345)
 published: null
 event_code: null

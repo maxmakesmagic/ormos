@@ -2,7 +2,6 @@
 id: 6bc2dg4e
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k3qhv7w6
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-12-results
 title: Round 12 Results
 published: '2018-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rdjk4etw
 kind: event
 lang: de
-path: /de/events/2016/ptkld/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-10-04'
 column_slug: null

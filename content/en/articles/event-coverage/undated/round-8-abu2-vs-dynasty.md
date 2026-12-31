@@ -2,7 +2,6 @@
 id: e50e19ne
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-abu2-vs-dynasty
 title: 'Round 8: ABU2 vs Dynasty'
 published: null
 column_slug: event-coverage

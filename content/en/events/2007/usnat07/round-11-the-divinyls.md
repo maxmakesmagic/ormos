@@ -2,7 +2,6 @@
 id: b8z0eetn
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-11-the-divinyls
 title: 'Round 11: The Divinyls'
 published: null
 column_slug: null

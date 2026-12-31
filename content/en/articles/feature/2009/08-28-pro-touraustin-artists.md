@@ -2,7 +2,6 @@
 id: br6bf5n2
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-28-pro-touraustin-artists
 title: Pro Tour–Austin Artists
 published: '2009-08-28'
 column_slug: feature

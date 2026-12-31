@@ -2,7 +2,6 @@
 id: s2084nq4
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-2-blue-pairings
 title: 'Grand Prix–Brussels: Round 2 Blue Pairings'
 published: '2010-03-27'
 column_slug: null

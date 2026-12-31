@@ -2,7 +2,6 @@
 id: gzz9hhcf
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/draft-1-pods-3
 title: Draft 1 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ne9kkwtt
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/buenos-aires-grinders
 title: Buenos Aires Grinders
 published: '2015-06-27'
 column_slug: null

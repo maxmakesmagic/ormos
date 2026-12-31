@@ -2,7 +2,6 @@
 id: ss7dwb0f
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/grand-prix-san-antonio-final-standings
 title: Grand Prix San Antonio Final Standings
 published: '2012-11-25'
 column_slug: null

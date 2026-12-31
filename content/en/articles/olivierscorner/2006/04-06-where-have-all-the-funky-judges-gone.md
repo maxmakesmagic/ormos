@@ -2,7 +2,6 @@
 id: mm2fmbsj
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-06-where-have-all-the-funky-judges-gone
 title: Where have all the funky judges gone?
 published: '2006-04-06'
 column_slug: olivierscorner

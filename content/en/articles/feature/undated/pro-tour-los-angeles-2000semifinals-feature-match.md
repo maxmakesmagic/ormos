@@ -2,7 +2,6 @@
 id: zajdy1kj
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-los-angeles-2000semifinals-feature-match
 title: Pro Tour-Los Angeles 2000Semifinals Feature Match
 published: null
 column_slug: feature

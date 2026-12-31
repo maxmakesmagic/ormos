@@ -41,7 +41,7 @@ def test_partial_build(
         file = source / f"content{path}.md"
         write_new(
             file,
-            f"---\nid: {name}\nkind: article\npath: {path}\ntitle: {name}\n"
+            f"---\nid: {name}\nkind: article\ntitle: {name}\n"
             "authors: [{slug: writer, name: Writer}]\ncolumn_slug: vanguard\n"
             "column: Vanguard\npublished: '2005-04-28'\n"
             f"history:\n  series: vanguard\n  first_seen: '2005-05-{day:02d}'\n---\n"

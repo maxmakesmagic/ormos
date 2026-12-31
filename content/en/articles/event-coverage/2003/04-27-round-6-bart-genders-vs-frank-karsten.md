@@ -2,7 +2,6 @@
 id: gq7y8w4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-27-round-6-bart-genders-vs-frank-karsten
 title: 'Round 6: Bart Genders vs Frank Karsten'
 published: '2003-04-27'
 column_slug: event-coverage

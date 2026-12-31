@@ -2,7 +2,6 @@
 id: gz5ax5rm
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-12-16'
 column_slug: null

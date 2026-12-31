@@ -2,7 +2,6 @@
 id: jespz1db
 kind: article
 lang: en
-path: /en/articles/arcana/2006/01-24-guildpacts-leyline-cycle-2
 title: Guildpact's Leyline Cycle
 published: '2006-01-24'
 column_slug: arcana

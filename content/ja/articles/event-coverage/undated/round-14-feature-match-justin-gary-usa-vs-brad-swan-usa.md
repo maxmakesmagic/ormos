@@ -2,7 +2,6 @@
 id: jqgm06r0
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/undated/round-14-feature-match-justin-gary-usa-vs-brad-swan-usa
 title: 'Round 14 Feature Match: Justin Gary(USA) vs Brad Swan(USA)'
 published: null
 column_slug: event-coverage

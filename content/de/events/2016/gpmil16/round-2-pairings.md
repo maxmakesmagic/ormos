@@ -2,7 +2,6 @@
 id: vajptb55
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-12-10'
 column_slug: null

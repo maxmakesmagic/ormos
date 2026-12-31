@@ -2,7 +2,6 @@
 id: 98kg9j3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-gary-wise-vs-tommi-hovi
 title: 'Round 8 Feature Match: Gary Wise vs. Tommi Hovi'
 published: '2000-01-01'
 column_slug: event-coverage

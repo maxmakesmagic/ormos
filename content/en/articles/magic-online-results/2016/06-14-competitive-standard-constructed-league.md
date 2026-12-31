@@ -2,7 +2,6 @@
 id: 72se6pgk
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2016/06-14-competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-06-14'
 column_slug: magic-online-results

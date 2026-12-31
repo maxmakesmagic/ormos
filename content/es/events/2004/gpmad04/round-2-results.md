@@ -2,7 +2,6 @@
 id: 8b964d4y
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

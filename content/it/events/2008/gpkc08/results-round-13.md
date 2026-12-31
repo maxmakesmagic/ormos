@@ -2,7 +2,6 @@
 id: nn1z0pz5
 kind: event
 lang: it
-path: /it/events/2008/gpkc08/results-round-13
 title: Results Round 13
 published: '2008-10-18'
 column_slug: null

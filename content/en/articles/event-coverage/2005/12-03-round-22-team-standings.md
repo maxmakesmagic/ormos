@@ -2,7 +2,6 @@
 id: ytdqkzbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-22-team-standings
 title: Round 22 Team Standings
 published: '2005-12-03'
 column_slug: event-coverage

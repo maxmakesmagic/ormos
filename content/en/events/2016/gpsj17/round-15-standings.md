@@ -2,7 +2,6 @@
 id: tnp7jk4z
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-01-29'
 column_slug: null

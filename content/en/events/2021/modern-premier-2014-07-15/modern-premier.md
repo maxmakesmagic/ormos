@@ -2,7 +2,6 @@
 id: wdd73k3w
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-07-15/modern-premier
 title: Modern Premier
 published: '2014-07-15'
 column_slug: null

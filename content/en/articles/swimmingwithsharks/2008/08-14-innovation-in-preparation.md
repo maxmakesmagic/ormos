@@ -2,7 +2,6 @@
 id: 77x750de
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/08-14-innovation-in-preparation
 title: Innovation in Preparation
 published: '2008-08-14'
 column_slug: swimmingwithsharks

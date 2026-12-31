@@ -2,7 +2,6 @@
 id: 4btysmhy
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/07-23-the-great-dredge-contest-part-2-of-3
 title: The Great Dredge Contest! (Part 2 of 3)
 published: '2007-07-23'
 column_slug: buildingonabudget

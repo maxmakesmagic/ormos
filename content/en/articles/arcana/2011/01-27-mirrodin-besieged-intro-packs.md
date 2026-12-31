@@ -2,7 +2,6 @@
 id: gymxrc04
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-27-mirrodin-besieged-intro-packs
 title: Mirrodin Besieged Intro Packs
 published: '2011-01-27'
 column_slug: arcana

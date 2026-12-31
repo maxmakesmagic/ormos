@@ -2,7 +2,6 @@
 id: 7qadgvkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/standard-archetype-breakdown
 title: Standard Archetype Breakdown
 published: null
 column_slug: event-coverage

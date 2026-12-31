@@ -2,7 +2,6 @@
 id: 5szgzrmn
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-03-19'
 column_slug: null

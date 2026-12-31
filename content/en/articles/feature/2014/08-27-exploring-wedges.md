@@ -2,7 +2,6 @@
 id: 233r5x06
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-27-exploring-wedges
 title: Exploring Wedges
 published: '2014-08-27'
 column_slug: feature

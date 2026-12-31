@@ -2,7 +2,6 @@
 id: 54y9qfjd
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/undefeated-draft-decklists-draft-1
 title: Undefeated Draft Decklists Draft 1
 published: null
 column_slug: null

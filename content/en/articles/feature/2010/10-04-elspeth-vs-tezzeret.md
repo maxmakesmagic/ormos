@@ -2,7 +2,6 @@
 id: kj7dsgnw
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-04-elspeth-vs-tezzeret
 title: Elspeth vs. Tezzeret
 published: '2010-10-04'
 column_slug: feature

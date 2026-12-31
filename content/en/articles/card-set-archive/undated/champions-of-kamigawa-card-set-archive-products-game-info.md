@@ -2,7 +2,6 @@
 id: eb2f3e1s
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/champions-of-kamigawa-card-set-archive-products-game-info
 title: CHAMPIONS OF KAMIGAWA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

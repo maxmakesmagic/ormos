@@ -2,7 +2,6 @@
 id: zf4v6mdb
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/feature-the-top-43
 title: 'Feature: The Top 43'
 published: null
 column_slug: null

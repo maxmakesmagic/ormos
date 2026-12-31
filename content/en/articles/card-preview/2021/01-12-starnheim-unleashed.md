@@ -2,7 +2,6 @@
 id: 0rypfrzw
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/01-12-starnheim-unleashed
 title: Starnheim Unleashed
 published: '2021-01-12'
 column_slug: card-preview

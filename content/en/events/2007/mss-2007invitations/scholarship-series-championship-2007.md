@@ -2,7 +2,6 @@
 id: bm501tga
 kind: event
 lang: en
-path: /en/events/2007/mss-2007invitations/scholarship-series-championship-2007
 title: Scholarship Series Championship 2007
 published: null
 column_slug: null

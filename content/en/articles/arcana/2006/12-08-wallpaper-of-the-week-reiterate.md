@@ -2,7 +2,6 @@
 id: 7kn6d9mt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/12-08-wallpaper-of-the-week-reiterate
 title: 'Wallpaper of the Week: Reiterate'
 published: '2006-12-08'
 column_slug: arcana

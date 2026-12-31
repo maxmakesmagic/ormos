@@ -2,7 +2,6 @@
 id: 7jh34e83
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/semifinals-brian-kibler-vs-antonino-de-rosa
 title: 'Semifinals: Brian Kibler vs. Antonino De Rosa'
 published: null
 column_slug: null

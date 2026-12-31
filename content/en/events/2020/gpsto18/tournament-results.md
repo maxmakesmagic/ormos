@@ -2,7 +2,6 @@
 id: f0z0dx1n
 kind: event
 lang: en
-path: /en/events/2020/gpsto18/tournament-results
 title: Tournament Results
 published: null
 column_slug: null

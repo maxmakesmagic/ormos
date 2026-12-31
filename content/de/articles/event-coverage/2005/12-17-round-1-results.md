@@ -2,7 +2,6 @@
 id: vc6w7hxd
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-1-results
 title: Round 1 Results
 published: '2005-12-17'
 column_slug: event-coverage

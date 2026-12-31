@@ -2,7 +2,6 @@
 id: zj15qk5k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-1-results
 title: Round 1 Results
 published: '2003-04-27'
 column_slug: event-coverage

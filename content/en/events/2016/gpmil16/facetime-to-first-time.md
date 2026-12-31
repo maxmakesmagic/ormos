@@ -2,7 +2,6 @@
 id: vfvzk7ee
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/facetime-to-first-time
 title: Facetime to First Time
 published: '2016-12-12'
 column_slug: null

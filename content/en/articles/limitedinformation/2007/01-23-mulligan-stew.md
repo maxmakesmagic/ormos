@@ -2,7 +2,6 @@
 id: vzqz7d6m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/01-23-mulligan-stew
 title: Mulligan Stew
 published: '2007-01-23'
 column_slug: limitedinformation

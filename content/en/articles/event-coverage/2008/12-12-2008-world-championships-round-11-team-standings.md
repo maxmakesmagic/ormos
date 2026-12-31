@@ -2,7 +2,6 @@
 id: beeynw6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-world-championships-round-11-team-standings
 title: '2008 World Championships: Round 11 Team Standings'
 published: '2008-12-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mpygs6g8
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

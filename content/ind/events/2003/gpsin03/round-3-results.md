@@ -2,7 +2,6 @@
 id: 461jh9v7
 kind: event
 lang: ind
-path: /ind/events/2003/gpsin03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

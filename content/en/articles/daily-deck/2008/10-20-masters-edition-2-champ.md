@@ -2,7 +2,6 @@
 id: 3jz0z7b9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-20-masters-edition-2-champ
 title: Masters Edition 2 Champ
 published: '2008-10-20'
 column_slug: daily-deck

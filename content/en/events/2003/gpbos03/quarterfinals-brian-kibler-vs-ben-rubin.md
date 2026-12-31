@@ -2,7 +2,6 @@
 id: ex860drj
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/quarterfinals-brian-kibler-vs-ben-rubin
 title: 'Quarterfinals: Brian Kibler vs. Ben Rubin'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0qd9emxv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-21-mirage-black-text-quiz
 title: Mirage black text quiz
 published: '2004-12-21'
 column_slug: arcana

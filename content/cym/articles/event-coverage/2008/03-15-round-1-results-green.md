@@ -2,7 +2,6 @@
 id: kb5sk7bz
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-1-results-green
 title: Round 1 Results (Green)
 published: '2008-03-15'
 column_slug: event-coverage

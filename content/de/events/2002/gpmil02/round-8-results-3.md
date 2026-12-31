@@ -2,7 +2,6 @@
 id: kmkhx5h5
 kind: event
 lang: de
-path: /de/events/2002/gpmil02/round-8-results-3
 title: Round 8 Results
 published: null
 column_slug: null

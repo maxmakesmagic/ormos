@@ -2,7 +2,6 @@
 id: vda8y26k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-02-cyclops-strike
 title: Cyclops Strike
 published: '2013-07-02'
 column_slug: daily-deck

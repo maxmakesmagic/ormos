@@ -2,7 +2,6 @@
 id: htmy13wy
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-3-results
 title: Round 3 Results
 published: '2018-01-25'
 column_slug: null

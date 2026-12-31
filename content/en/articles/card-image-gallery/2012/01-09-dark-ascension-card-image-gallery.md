@@ -2,7 +2,6 @@
 id: jmchm90m
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2012/01-09-dark-ascension-card-image-gallery
 title: Dark Ascension Card Image Gallery
 published: '2012-01-09'
 column_slug: card-image-gallery

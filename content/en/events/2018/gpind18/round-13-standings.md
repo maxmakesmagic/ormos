@@ -2,7 +2,6 @@
 id: 5gafhr4c
 kind: event
 lang: en
-path: /en/events/2018/gpind18/round-13-standings
 title: Round 13 Standings
 published: '2018-01-17'
 column_slug: null

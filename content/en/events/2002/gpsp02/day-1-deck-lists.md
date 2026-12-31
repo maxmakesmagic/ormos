@@ -2,7 +2,6 @@
 id: av4mvtd1
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/day-1-deck-lists
 title: Day 1 Deck Lists
 published: null
 column_slug: null

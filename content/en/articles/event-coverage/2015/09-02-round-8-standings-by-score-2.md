@@ -2,7 +2,6 @@
 id: gpcf6pw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-standings-by-score-2
 title: Round 8 Standings by Score
 published: '2015-09-02'
 column_slug: event-coverage

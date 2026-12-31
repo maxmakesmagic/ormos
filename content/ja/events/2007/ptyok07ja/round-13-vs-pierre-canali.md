@@ -2,7 +2,6 @@
 id: bk4q3t98
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-13-vs-pierre-canali
 title: 'Round 13 : 浅原 晃（神奈川） vs. Pierre Canali（フランス）'
 published: null
 column_slug: null

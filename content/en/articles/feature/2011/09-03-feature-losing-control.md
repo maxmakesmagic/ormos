@@ -2,7 +2,6 @@
 id: qbr6ha8j
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-03-feature-losing-control
 title: 'Feature: Losing Control'
 published: '2011-09-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k87d5r0w
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2016-08-14/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-08-14'
 column_slug: null

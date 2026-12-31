@@ -2,7 +2,6 @@
 id: ayrj1h6p
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-06-magic-origins-prerelease-primer
 title: Magic Origins Prerelease Primer
 published: '2015-07-06'
 column_slug: feature

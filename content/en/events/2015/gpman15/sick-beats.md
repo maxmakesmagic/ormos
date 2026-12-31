@@ -2,7 +2,6 @@
 id: gj88bgz8
 kind: event
 lang: en
-path: /en/events/2015/gpman15/sick-beats
 title: SICK BEATS
 published: '2015-01-03'
 column_slug: null

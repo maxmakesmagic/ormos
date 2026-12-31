@@ -2,7 +2,6 @@
 id: ty2t98cs
 kind: event
 lang: en
-path: /en/events/2022/pauper-constructed-league-2017-06-02/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-06-02'
 column_slug: null

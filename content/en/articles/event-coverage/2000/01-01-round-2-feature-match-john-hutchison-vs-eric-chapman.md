@@ -2,7 +2,6 @@
 id: 8r1fw0at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-john-hutchison-vs-eric-chapman
 title: 'Round 2 Feature Match: John Hutchison vs. Eric Chapman'
 published: '2000-01-01'
 column_slug: event-coverage

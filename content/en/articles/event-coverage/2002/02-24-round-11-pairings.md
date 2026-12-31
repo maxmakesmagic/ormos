@@ -2,7 +2,6 @@
 id: 3wqhkjdb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-round-11-pairings
 title: Round 11 Pairings
 published: '2002-02-24'
 column_slug: event-coverage

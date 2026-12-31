@@ -2,7 +2,6 @@
 id: ymw907d4
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

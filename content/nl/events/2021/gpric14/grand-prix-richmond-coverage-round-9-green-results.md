@@ -2,7 +2,6 @@
 id: 94a30b2z
 kind: event
 lang: nl
-path: /nl/events/2021/gpric14/grand-prix-richmond-coverage-round-9-green-results
 title: Grand Prix Richmond Coverage Round 9 Green Results
 published: '2014-03-08'
 column_slug: null

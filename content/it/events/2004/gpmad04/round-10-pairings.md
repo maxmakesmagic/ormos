@@ -2,7 +2,6 @@
 id: 5bckzd4s
 kind: event
 lang: it
-path: /it/events/2004/gpmad04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

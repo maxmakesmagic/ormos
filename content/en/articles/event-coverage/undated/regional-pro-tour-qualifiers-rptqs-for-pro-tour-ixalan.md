@@ -2,7 +2,6 @@
 id: vnnt1jzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-pro-tour-qualifiers-rptqs-for-pro-tour-ixalan
 title: Regional Pro Tour Qualifiers (RPTQs) for Pro Tour Ixalan
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3vz4hnvy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/11-17-worlds-together
 title: Worlds Together
 published: '2009-11-17'
 column_slug: seriousfun

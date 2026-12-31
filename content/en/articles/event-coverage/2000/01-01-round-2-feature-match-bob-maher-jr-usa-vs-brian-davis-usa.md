@@ -2,7 +2,6 @@
 id: 0z5sxgs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-bob-maher-jr-usa-vs-brian-davis-usa
 title: 'Round 2 Feature Match: Bob Maher, Jr. (USA) vs. Brian Davis (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

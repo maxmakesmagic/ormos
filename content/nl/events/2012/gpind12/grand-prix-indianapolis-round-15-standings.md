@@ -2,7 +2,6 @@
 id: nmwnz59q
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-15-standings
 title: Grand Prix Indianapolis Round 15 Standings
 published: '2012-03-11'
 column_slug: null

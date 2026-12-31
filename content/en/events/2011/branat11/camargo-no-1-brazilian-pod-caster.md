@@ -2,7 +2,6 @@
 id: 05tarnnv
 kind: event
 lang: en
-path: /en/events/2011/branat11/camargo-no-1-brazilian-pod-caster
 title: Camargo No. 1 Brazilian Pod Caster
 published: '2011-09-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jv44ppgt
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/semifinals-alex-shvartsman-vs-mike-landers
 title: 'Semifinals: Alex Shvartsman vs Mike Landers'
 published: null
 column_slug: null

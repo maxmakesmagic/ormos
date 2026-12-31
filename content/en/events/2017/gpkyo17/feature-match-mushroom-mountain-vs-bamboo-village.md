@@ -2,7 +2,6 @@
 id: w76yv1xt
 kind: event
 lang: en
-path: /en/events/2017/gpkyo17/feature-match-mushroom-mountain-vs-bamboo-village
 title: 'Feature Match: Mushroom Mountain vs. Bamboo Village'
 published: '2017-07-23'
 column_slug: null

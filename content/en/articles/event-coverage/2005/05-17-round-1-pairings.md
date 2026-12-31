@@ -2,7 +2,6 @@
 id: jrdxd2bb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-17-round-1-pairings
 title: Round 1 Pairings
 published: '2005-05-17'
 column_slug: event-coverage

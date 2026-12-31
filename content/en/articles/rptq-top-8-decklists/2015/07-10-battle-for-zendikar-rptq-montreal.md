@@ -2,7 +2,6 @@
 id: psdc1vgn
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/07-10-battle-for-zendikar-rptq-montreal
 title: Battle for Zendikar RPTQ Montreal
 published: '2015-07-10'
 column_slug: rptq-top-8-decklists

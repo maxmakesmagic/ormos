@@ -2,7 +2,6 @@
 id: azsvh294
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-12-09'
 column_slug: null

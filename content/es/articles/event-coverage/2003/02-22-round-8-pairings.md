@@ -2,7 +2,6 @@
 id: 9aa3x5t0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2003/02-22-round-8-pairings
 title: Round 8 Pairings
 published: '2003-02-22'
 column_slug: event-coverage

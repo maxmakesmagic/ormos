@@ -2,7 +2,6 @@
 id: ke462cfv
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-03-06'
 column_slug: null

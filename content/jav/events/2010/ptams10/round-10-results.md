@@ -2,7 +2,6 @@
 id: a4xwpahr
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-10-results
 title: Round 10 Results
 published: '2010-09-04'
 column_slug: null

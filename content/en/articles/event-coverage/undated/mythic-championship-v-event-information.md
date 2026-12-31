@@ -2,7 +2,6 @@
 id: 8k3f6jvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-v-event-information
 title: Mythic Championship V Event Information
 published: null
 column_slug: event-coverage

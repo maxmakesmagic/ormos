@@ -2,7 +2,6 @@
 id: ffq1zv2g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-14-feature-match-tadayoshi-komiya-v-toshiyuki-kuroda
 title: 'Round 14 Feature Match: Tadayoshi Komiya v. Toshiyuki Kuroda'
 published: '2002-10-13'
 column_slug: event-coverage

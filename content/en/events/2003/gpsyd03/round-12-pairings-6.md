@@ -2,7 +2,6 @@
 id: rsr5qm5w
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-12-pairings-6
 title: Round 12 Pairings
 published: null
 column_slug: null

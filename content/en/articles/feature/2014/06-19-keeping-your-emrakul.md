@@ -2,7 +2,6 @@
 id: 6gmb9vxs
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-19-keeping-your-emrakul
 title: Keeping Your Emrakul
 published: '2014-06-19'
 column_slug: feature

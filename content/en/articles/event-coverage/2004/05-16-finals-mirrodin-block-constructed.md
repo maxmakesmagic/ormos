@@ -2,7 +2,6 @@
 id: q176jmyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-finals-mirrodin-block-constructed
 title: 'Finals: Mirrodin Block Constructed'
 published: '2004-05-16'
 column_slug: event-coverage

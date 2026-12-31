@@ -2,7 +2,6 @@
 id: 46ckqh26
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-10-10/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-10-10'
 column_slug: null

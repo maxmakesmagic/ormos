@@ -2,7 +2,6 @@
 id: ndgfn4bk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-feature-auction-of-the-people-wrap-up
 title: 'Feature: Auction of the People Wrap-Up'
 published: '2004-05-11'
 column_slug: event-coverage

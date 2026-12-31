@@ -2,7 +2,6 @@
 id: d6jdgxnh
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-2-standings
 title: STAGE TWO ROUND 2 STANDINGS
 published: '2017-12-02'
 column_slug: null

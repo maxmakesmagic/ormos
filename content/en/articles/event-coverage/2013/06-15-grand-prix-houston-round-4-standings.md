@@ -2,7 +2,6 @@
 id: e6phrb9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-15-grand-prix-houston-round-4-standings
 title: Grand Prix Houston Round 4 Standings
 published: '2013-06-15'
 column_slug: event-coverage

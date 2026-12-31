@@ -2,7 +2,6 @@
 id: m5wgrpj3
 kind: event
 lang: it
-path: /it/events/2009/itnat09/ravagli-ravages-italy
 title: Ravagli Ravages Italy
 published: '2009-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 68dg34at
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/10-06-land-ho
 title: Land Ho!
 published: '2009-10-06'
 column_slug: seriousfun

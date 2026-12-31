@@ -2,7 +2,6 @@
 id: repdtg8y
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/05-25-magic-online-announcements-may-25-2021
 title: Magic Online Announcements, May 25, 2021
 published: '2021-05-25'
 column_slug: magiconline

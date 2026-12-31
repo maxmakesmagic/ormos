@@ -2,7 +2,6 @@
 id: 8b2k36n4
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-14-pairings
 title: Pro Tour Paris Round 14 Pairings
 published: '2011-02-11'
 column_slug: null

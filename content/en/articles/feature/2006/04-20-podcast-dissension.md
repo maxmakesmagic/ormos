@@ -2,7 +2,6 @@
 id: a5zn81bn
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-20-podcast-dissension
 title: 'Podcast: Dissension!'
 published: '2006-04-20'
 column_slug: feature

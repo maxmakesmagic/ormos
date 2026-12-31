@@ -2,7 +2,6 @@
 id: kd5kdn8v
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-10-26'
 column_slug: null

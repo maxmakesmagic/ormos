@@ -2,7 +2,6 @@
 id: pp1ezkyz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-29-infectious
 title: Infectious
 published: '2010-09-29'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: s6k3w3ae
 kind: event
 lang: nob
-path: /nob/events/2007/gpphx06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

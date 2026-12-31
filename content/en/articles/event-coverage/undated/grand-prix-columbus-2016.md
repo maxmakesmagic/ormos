@@ -2,7 +2,6 @@
 id: 3x7ha73b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-columbus-2016
 title: GRAND PRIX COLUMBUS 2016
 published: null
 column_slug: event-coverage

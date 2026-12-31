@@ -2,7 +2,6 @@
 id: y9a1zf06
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-9-results
 title: 'Grand-Prix Kobe: Round 9 Results'
 published: null
 column_slug: event-coverage

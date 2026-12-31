@@ -2,7 +2,6 @@
 id: jny1gw01
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/12-21-kind-acts-of-randomness-3
 title: Kind Acts of Randomness
 published: '2009-12-21'
 column_slug: makingmagic

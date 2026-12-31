@@ -2,7 +2,6 @@
 id: zgza5tkh
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/undated/2013-2014-pro-players-club-standings
 title: 2013-2014 Pro Players Club Standings
 published: null
 column_slug: event-coverage

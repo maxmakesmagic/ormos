@@ -2,7 +2,6 @@
 id: 741re87c
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-17-pro-tour-nagoya-in-review
 title: Pro Tour Nagoya in Review
 published: '2011-06-17'
 column_slug: feature

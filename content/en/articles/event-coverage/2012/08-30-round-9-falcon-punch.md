@@ -2,7 +2,6 @@
 id: tt2rc7qf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-round-9-falcon-punch
 title: Round 9:Falcon Punch
 published: '2012-08-30'
 column_slug: event-coverage

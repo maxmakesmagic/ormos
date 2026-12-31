@@ -2,7 +2,6 @@
 id: 1d8rswfz
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-08-grand-prix-seattle-tacoma-2012-trials
 title: Grand Prix Seattle-Tacoma 2012 Trials
 published: '2011-12-08'
 column_slug: feature

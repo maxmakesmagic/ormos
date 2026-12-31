@@ -2,7 +2,6 @@
 id: a13c8zjs
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/new-to-magic
 title: New To Magic
 published: null
 column_slug: uncategorised

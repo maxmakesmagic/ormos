@@ -2,7 +2,6 @@
 id: tctb6ars
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-7-clone-wars
 title: 'Round 7: Clone Wars'
 published: '2009-02-27'
 column_slug: null

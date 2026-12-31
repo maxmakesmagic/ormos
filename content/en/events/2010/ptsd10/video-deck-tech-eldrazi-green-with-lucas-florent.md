@@ -2,7 +2,6 @@
 id: nzb51ktn
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-deck-tech-eldrazi-green-with-lucas-florent
 title: 'Video Deck Tech: Eldrazi Green with Lucas Florent'
 published: '2010-02-20'
 column_slug: null

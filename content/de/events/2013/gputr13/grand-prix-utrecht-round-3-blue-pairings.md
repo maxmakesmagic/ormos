@@ -2,7 +2,6 @@
 id: rnp4ntsz
 kind: event
 lang: de
-path: /de/events/2013/gputr13/grand-prix-utrecht-round-3-blue-pairings
 title: Grand Prix Utrecht Round 3 Blue Pairings
 published: '2013-03-16'
 column_slug: null

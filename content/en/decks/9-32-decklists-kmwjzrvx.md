@@ -2,7 +2,6 @@
 id: kmwjzrvx
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-kmwjzrvx
 title: 9-32 Decklists
 published: 2017-11-12
 event_code: null

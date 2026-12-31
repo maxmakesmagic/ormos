@@ -2,7 +2,6 @@
 id: 36k11zqd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/02-05-opposite-day
 title: Opposite Day
 published: '2008-02-05'
 column_slug: limitedinformation

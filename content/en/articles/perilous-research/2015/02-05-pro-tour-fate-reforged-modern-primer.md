@@ -2,7 +2,6 @@
 id: 8qyad9zy
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/02-05-pro-tour-fate-reforged-modern-primer
 title: Pro Tour Fate Reforged Modern Primer
 published: '2015-02-05'
 column_slug: perilous-research

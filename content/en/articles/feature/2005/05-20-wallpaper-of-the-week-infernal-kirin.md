@@ -2,7 +2,6 @@
 id: eb62q5gp
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-20-wallpaper-of-the-week-infernal-kirin
 title: 'Wallpaper of the Week: Infernal Kirin'
 published: '2005-05-20'
 column_slug: feature

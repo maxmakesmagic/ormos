@@ -2,7 +2,6 @@
 id: nncnjne5
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-03-14'
 column_slug: null

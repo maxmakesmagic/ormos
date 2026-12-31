@@ -2,7 +2,6 @@
 id: xd33bhnq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-lawrence-creech-more-than-satisfied
 title: 'Lawrence Creech: More Than Satisfied'
 published: '2000-01-01'
 column_slug: event-coverage

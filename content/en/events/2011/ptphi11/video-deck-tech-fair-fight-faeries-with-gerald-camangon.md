@@ -2,7 +2,6 @@
 id: h494vq7e
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-fair-fight-faeries-with-gerald-camangon
 title: 'Video Deck Tech: Fair-fight Faeries with Gerald Camangon'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: knhryx15
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-kazakhstan-national-championship
 title: 2010 Kazakhstan National Championship
 published: null
 column_slug: event-coverage

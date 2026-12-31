@@ -2,7 +2,6 @@
 id: y9w24c2r
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-12-challenger-decks-2021
 title: Challenger Decks 2021
 published: '2021-02-12'
 column_slug: feature

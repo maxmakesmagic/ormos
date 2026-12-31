@@ -2,7 +2,6 @@
 id: d0qwz5kp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/05-04-avacyn-roster-ed
 title: Avacyn Roster-ed
 published: '2012-05-04'
 column_slug: theweekthatwas

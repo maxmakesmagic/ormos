@@ -2,7 +2,6 @@
 id: x6j9peae
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-22-ixalan-rptq-decklists-sao-paulo
 title: Ixalan RPTQ Decklists São Paulo
 published: '2017-08-22'
 column_slug: rptq-top-8-decklists

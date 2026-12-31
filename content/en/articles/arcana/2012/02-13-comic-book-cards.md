@@ -2,7 +2,6 @@
 id: fz175bhg
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-13-comic-book-cards
 title: Comic Book Cards
 published: '2012-02-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hxzbewrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-quarterfinals-morgan-douglass-vs-nick-eisel
 title: 'Quarterfinals: Morgan Douglass vs. Nick Eisel'
 published: '2002-10-27'
 column_slug: event-coverage

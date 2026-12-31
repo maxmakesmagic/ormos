@@ -2,7 +2,6 @@
 id: hds3gw36
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hour-of-devastation
 title: Pro Tour Hour of Devastation
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 80sqp4f4
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/04-10-the-april-10-2017-update
 title: The April 10, 2017 Update
 published: '2017-04-10'
 column_slug: daily-magic-update

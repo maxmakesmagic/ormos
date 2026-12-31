@@ -2,7 +2,6 @@
 id: ytqa6sp6
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-04-17'
 column_slug: null

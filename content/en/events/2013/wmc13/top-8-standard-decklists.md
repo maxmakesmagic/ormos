@@ -2,7 +2,6 @@
 id: 3zfyhxa4
 kind: event
 lang: en
-path: /en/events/2013/wmc13/top-8-standard-decklists
 title: Top 8 Standard Decklists
 published: '2013-08-03'
 column_slug: null

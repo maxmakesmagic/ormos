@@ -2,7 +2,6 @@
 id: yfcnkhed
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/07-17-prestige-in-2015
 title: Prestige in 2015
 published: '2015-07-17'
 column_slug: organized-play

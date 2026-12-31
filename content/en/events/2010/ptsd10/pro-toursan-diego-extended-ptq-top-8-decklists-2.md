@@ -2,7 +2,6 @@
 id: r015vh5h
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-extended-ptq-top-8-decklists-2
 title: Pro Tour–San Diego Extended PTQ Top 8 Decklists
 published: '2010-02-21'
 column_slug: null

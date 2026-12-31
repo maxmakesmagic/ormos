@@ -2,7 +2,6 @@
 id: 4ctjg0z8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-11-kraj-sketches-and-lore
 title: 'Kraj: Sketches and Lore'
 published: '2006-04-11'
 column_slug: arcana

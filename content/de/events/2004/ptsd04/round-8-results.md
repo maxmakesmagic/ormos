@@ -2,7 +2,6 @@
 id: 3z2hb15c
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

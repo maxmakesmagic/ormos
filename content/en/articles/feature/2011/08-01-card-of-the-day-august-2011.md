@@ -2,7 +2,6 @@
 id: 6mp4m7v9
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-01-card-of-the-day-august-2011
 title: Card of the Day - August, 2011
 published: '2011-08-01'
 column_slug: feature

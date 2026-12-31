@@ -2,7 +2,6 @@
 id: df8cfghz
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/07-14-magic-online-magic-2011-prerelease-events
 title: Magic Online Magic 2011 Prerelease Events
 published: '2010-07-14'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ck29vysf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/10-31-two-hundred-and-counting
 title: Two Hundred and Counting
 published: '2005-10-31'
 column_slug: makingmagic

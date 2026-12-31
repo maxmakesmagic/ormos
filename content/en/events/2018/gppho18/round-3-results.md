@@ -2,7 +2,6 @@
 id: myyk8pz2
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-3-results
 title: Round 3 Results
 published: '2018-03-15'
 column_slug: null

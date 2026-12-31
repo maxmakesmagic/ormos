@@ -2,7 +2,6 @@
 id: s5669950
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-21-four-short-stories-about-eventide
 title: Four Short Stories about Eventide
 published: '2008-07-21'
 column_slug: feature

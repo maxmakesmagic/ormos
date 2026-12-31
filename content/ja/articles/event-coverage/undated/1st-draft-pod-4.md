@@ -2,7 +2,6 @@
 id: 1pbrfyhp
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/1st-draft-pod-4
 title: '1st Draft:Pod # 4'
 published: null
 column_slug: event-coverage

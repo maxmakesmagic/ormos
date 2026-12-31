@@ -2,7 +2,6 @@
 id: z1cac84g
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-08'
 column_slug: null

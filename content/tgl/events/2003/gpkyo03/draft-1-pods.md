@@ -2,7 +2,6 @@
 id: re3va391
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

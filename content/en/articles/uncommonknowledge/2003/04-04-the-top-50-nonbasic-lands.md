@@ -2,7 +2,6 @@
 id: a4rqvt3y
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2003/04-04-the-top-50-nonbasic-lands
 title: The Top 50 Nonbasic Lands
 published: '2003-04-04'
 column_slug: uncommonknowledge

@@ -2,7 +2,6 @@
 id: 22pjqtp5
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-3-results
 title: GREEN ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

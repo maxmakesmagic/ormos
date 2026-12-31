@@ -2,7 +2,6 @@
 id: 653dedd8
 kind: story
 lang: en
-path: /story/planeswalkers/serra
 title: Serra
 published: null
 authors: []

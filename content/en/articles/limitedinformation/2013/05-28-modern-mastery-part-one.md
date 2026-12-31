@@ -2,7 +2,6 @@
 id: r9sck386
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/05-28-modern-mastery-part-one
 title: Modern Mastery, Part One
 published: '2013-05-28'
 column_slug: limitedinformation

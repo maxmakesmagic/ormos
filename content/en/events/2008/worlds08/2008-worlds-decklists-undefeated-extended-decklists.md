@@ -2,7 +2,6 @@
 id: zvhc16qj
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-decklists-undefeated-extended-decklists
 title: '2008 Worlds Decklists: Undefeated Extended Decklists'
 published: null
 column_slug: null

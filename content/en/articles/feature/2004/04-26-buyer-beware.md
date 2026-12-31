@@ -2,7 +2,6 @@
 id: g7k3j8c7
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-26-buyer-beware
 title: Buyer Beware
 published: '2004-04-26'
 column_slug: feature

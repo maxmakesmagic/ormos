@@ -2,7 +2,6 @@
 id: 5jhptbs9
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/10-08-the-champions-path
 title: The Champion's Path
 published: '2013-10-08'
 column_slug: reconstructed

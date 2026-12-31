@@ -2,7 +2,6 @@
 id: r9c4r97s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/08-07-2009-pro-tour-hall-of-fame-class
 title: 2009 Pro Tour Hall of Fame Class
 published: '2009-08-07'
 column_slug: theweekthatwas

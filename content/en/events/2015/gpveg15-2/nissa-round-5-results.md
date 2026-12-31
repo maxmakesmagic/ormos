@@ -2,7 +2,6 @@
 id: vtra9p83
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-5-results
 title: NISSA ROUND 5 RESULTS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w70zeaa1
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-02-24/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-02-24'
 column_slug: null

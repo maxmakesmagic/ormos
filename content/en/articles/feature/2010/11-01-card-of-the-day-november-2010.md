@@ -2,7 +2,6 @@
 id: wk8fv785
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-01-card-of-the-day-november-2010
 title: Card of the Day - November, 2010
 published: '2010-11-01'
 column_slug: feature

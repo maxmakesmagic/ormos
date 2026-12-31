@@ -2,7 +2,6 @@
 id: 03xsxm2x
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/07-02-round-6-results
 title: Round 6 Results
 published: '2010-07-02'
 column_slug: event-coverage

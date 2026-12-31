@@ -2,7 +2,6 @@
 id: df1br9y9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-12-photo-essay-sunday-at-the-pro-tour
 title: 'Photo Essay: Sunday at the Pro Tour'
 published: '2011-06-12'
 column_slug: event-coverage

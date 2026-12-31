@@ -2,7 +2,6 @@
 id: y9xfn7t0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-07-bant-aggro-flash
 title: Bant Aggro Flash
 published: '2013-06-07'
 column_slug: daily-deck

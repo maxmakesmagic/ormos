@@ -2,7 +2,6 @@
 id: qfq58k08
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/02-04-kaldheim-art-cards
 title: Kaldheim Art Cards
 published: '2021-02-04'
 column_slug: card-image-gallery

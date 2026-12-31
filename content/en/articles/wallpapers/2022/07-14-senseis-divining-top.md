@@ -2,7 +2,6 @@
 id: fkpy2tkf
 kind: article
 lang: en
-path: /en/articles/wallpapers/2022/07-14-senseis-divining-top
 title: Sensei's Divining Top
 published: '2022-07-14'
 column_slug: wallpapers

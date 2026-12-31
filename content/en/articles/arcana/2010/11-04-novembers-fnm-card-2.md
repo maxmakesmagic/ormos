@@ -2,7 +2,6 @@
 id: s58r13w9
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-04-novembers-fnm-card-2
 title: November's FNM Card
 published: '2010-11-04'
 column_slug: arcana

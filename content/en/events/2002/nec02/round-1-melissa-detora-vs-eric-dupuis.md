@@ -2,7 +2,6 @@
 id: rmcvn6wt
 kind: event
 lang: en
-path: /en/events/2002/nec02/round-1-melissa-detora-vs-eric-dupuis
 title: 'Round 1: Melissa Detora vs. Eric Dupuis'
 published: null
 column_slug: null

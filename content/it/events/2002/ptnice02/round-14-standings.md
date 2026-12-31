@@ -2,7 +2,6 @@
 id: 0vf5jkdt
 kind: event
 lang: it
-path: /it/events/2002/ptnice02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

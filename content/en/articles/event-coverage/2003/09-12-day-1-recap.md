@@ -2,7 +2,6 @@
 id: acdqpc3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-day-1-recap
 title: Day 1 Recap
 published: '2003-09-12'
 column_slug: event-coverage

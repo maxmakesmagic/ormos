@@ -2,7 +2,6 @@
 id: y4y45hjp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-10-pairings
 title: Round 10 Pairings
 published: '2004-06-11'
 column_slug: event-coverage

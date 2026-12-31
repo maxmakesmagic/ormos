@@ -2,7 +2,6 @@
 id: devpr5cv
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-11-07'
 column_slug: null

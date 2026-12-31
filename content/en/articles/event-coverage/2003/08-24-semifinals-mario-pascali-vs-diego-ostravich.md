@@ -2,7 +2,6 @@
 id: bhv32nq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-semifinals-mario-pascali-vs-diego-ostravich
 title: 'Semifinals: Mario Pascali vs. Diego Ostravich'
 published: '2003-08-24'
 column_slug: event-coverage

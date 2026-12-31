@@ -2,7 +2,6 @@
 id: b0nxgr41
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/sometimes-no-means-no
 title: Sometimes No Means No
 published: null
 column_slug: magicplayerrewards

@@ -2,7 +2,6 @@
 id: 04rtn479
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-28-a-divine-gift
 title: A Divine Gift
 published: '2014-04-28'
 column_slug: arcana

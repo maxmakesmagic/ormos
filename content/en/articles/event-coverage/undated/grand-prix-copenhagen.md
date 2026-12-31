@@ -2,7 +2,6 @@
 id: v98kqqv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-copenhagen
 title: Grand Prix Copenhagen
 published: null
 column_slug: event-coverage

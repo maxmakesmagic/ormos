@@ -2,7 +2,6 @@
 id: 6w5gesgp
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/fact-sheet-grand-prix-columbus-2016
 title: FACT SHEET GRAND PRIX COLUMBUS 2016
 published: null
 column_slug: null

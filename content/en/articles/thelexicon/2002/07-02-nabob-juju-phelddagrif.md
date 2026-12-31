@@ -2,7 +2,6 @@
 id: h282qek9
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/07-02-nabob-juju-phelddagrif
 title: na·bob, ju·ju, Pheld·da·grif
 published: '2002-07-02'
 column_slug: thelexicon

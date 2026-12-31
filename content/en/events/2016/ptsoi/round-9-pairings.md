@@ -2,7 +2,6 @@
 id: s9a9keby
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-04-23'
 column_slug: null

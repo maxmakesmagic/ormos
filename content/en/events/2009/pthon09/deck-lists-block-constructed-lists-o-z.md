@@ -2,7 +2,6 @@
 id: p9x8pqcw
 kind: event
 lang: en
-path: /en/events/2009/pthon09/deck-lists-block-constructed-lists-o-z
 title: 'Deck Lists: Block Constructed Lists O-Z'
 published: '2009-06-07'
 column_slug: null

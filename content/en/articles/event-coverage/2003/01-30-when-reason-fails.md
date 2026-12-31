@@ -2,7 +2,6 @@
 id: q06nn28w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-30-when-reason-fails
 title: When Reason Fails
 published: '2003-01-30'
 column_slug: event-coverage

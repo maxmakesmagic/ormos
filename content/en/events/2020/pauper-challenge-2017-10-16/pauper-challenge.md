@@ -2,7 +2,6 @@
 id: a2xrctav
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2017-10-16/pauper-challenge
 title: Pauper Challenge
 published: '2017-10-16'
 column_slug: null

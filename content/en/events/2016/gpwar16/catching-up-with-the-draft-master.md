@@ -2,7 +2,6 @@
 id: rn41ntre
 kind: event
 lang: en
-path: /en/events/2016/gpwar16/catching-up-with-the-draft-master
 title: Catching up with the Draft Master
 published: '2016-10-29'
 column_slug: null

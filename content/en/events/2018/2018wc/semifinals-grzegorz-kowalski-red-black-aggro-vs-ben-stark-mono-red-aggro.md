@@ -2,7 +2,6 @@
 id: kdng5103
 kind: event
 lang: en
-path: /en/events/2018/2018wc/semifinals-grzegorz-kowalski-red-black-aggro-vs-ben-stark-mono-red-aggro
 title: 'Semifinals: Grzegorz Kowalski (Red-black Aggro) vs. Ben Stark (Mono-Red Aggro)'
 published: '2018-09-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qg24bswz
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-18-tezzeret-combo
 title: Tezzeret Combo
 published: '2011-07-18'
 column_slug: feature

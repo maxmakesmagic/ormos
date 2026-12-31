@@ -2,7 +2,6 @@
 id: 8m3bab42
 kind: event
 lang: en
-path: /en/events/2017/pthou/pthou-day-one-standard-metagame-breakdown
 title: PTHOU Day One Standard Metagame Breakdown
 published: '2017-07-28'
 column_slug: null

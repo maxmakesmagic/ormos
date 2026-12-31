@@ -2,7 +2,6 @@
 id: 35p3400q
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-19-draft-simulator-03-19-2012
 title: 'Draft Simulator: 03/19/2012'
 published: '2012-03-19'
 column_slug: feature

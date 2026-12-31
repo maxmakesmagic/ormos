@@ -2,7 +2,6 @@
 id: bb6hnxet
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/08-17-sympathy-for-the-demon
 title: Sympathy for the Demon
 published: '2006-08-17'
 column_slug: savortheflavor

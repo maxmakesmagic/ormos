@@ -2,7 +2,6 @@
 id: z71083qg
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-v-s-jeff-cunningham-2
 title: 第十七局焦点对战：任建明（台湾） v.s. Jeff Cunningham（加拿大）
 published: '2000-01-01'
 column_slug: event-coverage

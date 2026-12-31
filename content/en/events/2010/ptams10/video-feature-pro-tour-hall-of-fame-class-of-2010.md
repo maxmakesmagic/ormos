@@ -2,7 +2,6 @@
 id: s2dka4xx
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-pro-tour-hall-of-fame-class-of-2010
 title: 'Video Feature: Pro Tour Hall of Fame Class of 2010'
 published: '2010-09-05'
 column_slug: null

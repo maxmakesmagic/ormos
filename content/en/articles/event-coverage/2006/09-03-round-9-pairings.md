@@ -2,7 +2,6 @@
 id: 8babxrqb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-9-pairings
 title: Round 9 Pairings
 published: '2006-09-03'
 column_slug: event-coverage

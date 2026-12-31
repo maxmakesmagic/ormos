@@ -2,7 +2,6 @@
 id: yawksahe
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/top-5-moments-of-pro-tour-shadows-over-innistrad
 title: Top 5 Moments of Pro Tour Shadows over Innistrad
 published: '2016-04-24'
 column_slug: null

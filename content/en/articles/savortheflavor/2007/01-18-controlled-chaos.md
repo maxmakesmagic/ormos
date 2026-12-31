@@ -2,7 +2,6 @@
 id: 5cdvgy1t
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/01-18-controlled-chaos
 title: Controlled Chaos
 published: '2007-01-18'
 column_slug: savortheflavor

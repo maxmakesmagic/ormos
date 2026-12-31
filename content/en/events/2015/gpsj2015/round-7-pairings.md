@@ -2,7 +2,6 @@
 id: a13wpdbp
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-01-31'
 column_slug: null

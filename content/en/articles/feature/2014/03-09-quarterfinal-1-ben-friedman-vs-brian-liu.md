@@ -2,7 +2,6 @@
 id: 5wv5mvjm
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-quarterfinal-1-ben-friedman-vs-brian-liu
 title: QUARTERFINAL 1 - BEN FRIEDMAN VS. BRIAN LIU
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1rgatb6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kuala-lumpur
 title: Grand Prix-Kuala Lumpur
 published: null
 column_slug: event-coverage

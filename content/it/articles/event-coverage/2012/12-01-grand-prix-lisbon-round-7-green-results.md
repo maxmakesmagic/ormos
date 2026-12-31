@@ -2,7 +2,6 @@
 id: h08fb5mt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/12-01-grand-prix-lisbon-round-7-green-results
 title: Grand Prix Lisbon Round 7 Green Results
 published: '2012-12-01'
 column_slug: event-coverage

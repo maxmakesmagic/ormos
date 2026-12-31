@@ -2,7 +2,6 @@
 id: vcehsx7d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/03-28-counter-intelligence
 title: Counter Intelligence
 published: '2005-03-28'
 column_slug: makingmagic

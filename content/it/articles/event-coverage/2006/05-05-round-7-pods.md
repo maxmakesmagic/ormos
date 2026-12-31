@@ -2,7 +2,6 @@
 id: 11vk11y2
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-7-pods
 title: Round 7 Pods
 published: '2006-05-05'
 column_slug: event-coverage

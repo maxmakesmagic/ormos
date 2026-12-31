@@ -2,7 +2,6 @@
 id: 5tzdjre9
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-07-aprils-fnm-card
 title: April's FNM Card
 published: '2011-04-07'
 column_slug: arcana

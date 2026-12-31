@@ -2,7 +2,6 @@
 id: 3fdcf762
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/04-10-mental-locks-of-magic
 title: 10 Mental Locks of Magic
 published: '1995'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: dge8pg1s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/09-27-combo-platter
 title: Combo Platter
 published: '2004-09-27'
 column_slug: makingmagic

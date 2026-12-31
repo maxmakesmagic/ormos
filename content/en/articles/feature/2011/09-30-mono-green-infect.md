@@ -2,7 +2,6 @@
 id: 5g239v80
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-30-mono-green-infect
 title: Mono-Green Infect
 published: '2011-09-30'
 column_slug: feature

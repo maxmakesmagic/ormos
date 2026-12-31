@@ -2,7 +2,6 @@
 id: nc522c8w
 kind: deck
 lang: en
-path: /en/decks/standard-grand-prix-trial-winning-decklists-nc522c8w
 title: Standard Grand Prix Trial Winning Decklists
 published: 2017-05-20
 event_code: null

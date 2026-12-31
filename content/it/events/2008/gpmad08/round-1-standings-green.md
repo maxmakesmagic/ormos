@@ -2,7 +2,6 @@
 id: xg0qzv10
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-1-standings-green
 title: Round 1 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vs1mtxcg
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-14-grand-prix-vancouver-2014-trials
 title: Grand Prix Vancouver 2014 Trials
 published: '2013-09-14'
 column_slug: feature

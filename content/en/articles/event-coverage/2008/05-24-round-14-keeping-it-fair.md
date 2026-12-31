@@ -2,7 +2,6 @@
 id: j3trxp6y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-14-keeping-it-fair
 title: 'Round 14: Keeping it Fair'
 published: '2008-05-24'
 column_slug: event-coverage

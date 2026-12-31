@@ -2,7 +2,6 @@
 id: jf6v292w
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/04-30-our-cookie-policy
 title: Our Cookie Policy
 published: '2014-04-30'
 column_slug: uncategorised

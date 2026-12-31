@@ -2,7 +2,6 @@
 id: t8ns9r1p
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-top-8-decks
 title: Top 8 Decks
 published: '2000-01-01'
 column_slug: feature

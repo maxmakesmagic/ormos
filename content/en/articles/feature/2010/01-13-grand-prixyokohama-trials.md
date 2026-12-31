@@ -2,7 +2,6 @@
 id: jefff5b1
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-13-grand-prixyokohama-trials
 title: Grand Prix–Yokohama Trials
 published: '2010-01-13'
 column_slug: feature

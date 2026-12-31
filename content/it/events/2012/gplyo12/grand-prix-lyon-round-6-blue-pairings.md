@@ -2,7 +2,6 @@
 id: tn2at80p
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-6-blue-pairings
 title: Grand Prix Lyon Round 6 Blue Pairings
 published: '2012-11-03'
 column_slug: null

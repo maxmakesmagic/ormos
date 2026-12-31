@@ -2,7 +2,6 @@
 id: 1sz3hnh3
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/08-26-your-mailbox-is-over-vorthosity
 title: Your Mailbox is Over Vorthosity
 published: '2009-08-26'
 column_slug: savortheflavor

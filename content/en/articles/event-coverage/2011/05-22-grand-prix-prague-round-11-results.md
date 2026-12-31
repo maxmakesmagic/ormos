@@ -2,7 +2,6 @@
 id: mdma447m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-22-grand-prix-prague-round-11-results
 title: Grand Prix Prague Round 11 Results
 published: '2011-05-22'
 column_slug: event-coverage

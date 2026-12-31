@@ -2,7 +2,6 @@
 id: r8m5pcdj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/07-20-standard-premier-571213213
 title: 'Standard Premier #571213213'
 published: '2013-07-20'
 column_slug: magic-online-results

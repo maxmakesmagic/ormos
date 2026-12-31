@@ -2,7 +2,6 @@
 id: 2g0hstjx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/finals-2001
 title: ～強迫するのも楽じゃない～ 第二回：Finals 2001
 published: null
 column_slug: event-coverage

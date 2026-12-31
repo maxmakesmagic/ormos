@@ -2,7 +2,6 @@
 id: b7djvkad
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/top-5-cards
 title: TOP 5 CARDS
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j669dxss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-12-pairings
 title: Grand Prix-Nashville Round 12 Pairings
 published: '2010-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pj40r85k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-03-round-13-feature-match-raphael-levy-melissa-detora-1-jeremy-dezani-vs-tobias
 title: Round 13 Feature Match – Raphaël Lévy, Melissa DeTora, (1) Jérémy Dezani vs.
   Tobias Gräfensteiner, Daniel Gräfensteiner, Christian Seibold
 published: '2014-03-03'

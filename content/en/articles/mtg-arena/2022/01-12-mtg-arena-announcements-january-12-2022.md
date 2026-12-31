@@ -2,7 +2,6 @@
 id: z8kfygya
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-12-mtg-arena-announcements-january-12-2022
 title: MTG Arena Announcements, January 12, 2022
 published: '2022-01-12'
 column_slug: mtg-arena

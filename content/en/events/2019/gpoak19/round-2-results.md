@@ -2,7 +2,6 @@
 id: zw1th858
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-2-results
 title: Round 2 Results
 published: '2019-01-03'
 column_slug: null

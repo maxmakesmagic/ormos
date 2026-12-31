@@ -2,7 +2,6 @@
 id: wpsm808y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-5-olivier-ruel-vs
 title: 'Round 5: Olivier Ruel vs. 八朔人平'
 published: '2000-01-01'
 column_slug: event-coverage

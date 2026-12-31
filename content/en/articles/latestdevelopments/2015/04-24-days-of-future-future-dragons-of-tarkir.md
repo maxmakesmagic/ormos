@@ -2,7 +2,6 @@
 id: f7ybahhb
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/04-24-days-of-future-future-dragons-of-tarkir
 title: 'Days of Future Future: Dragons of Tarkir'
 published: '2015-04-24'
 column_slug: latestdevelopments

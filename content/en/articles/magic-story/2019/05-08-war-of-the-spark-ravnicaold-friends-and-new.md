@@ -2,7 +2,6 @@
 id: 6p3j26ar
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/05-08-war-of-the-spark-ravnicaold-friends-and-new
 title: 'War of the Spark: Ravnica—Old Friends and New'
 published: '2019-05-08'
 column_slug: magic-story

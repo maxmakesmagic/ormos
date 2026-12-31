@@ -2,7 +2,6 @@
 id: hyacynh2
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-pairings-round-3
 title: Pairings Round 3
 published: '2013-11-03'
 column_slug: feature

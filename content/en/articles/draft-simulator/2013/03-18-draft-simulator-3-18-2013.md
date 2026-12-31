@@ -2,7 +2,6 @@
 id: yn0fsvty
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2013/03-18-draft-simulator-3-18-2013
 title: 'Draft Simulator: 3/18/2013'
 published: '2013-03-18'
 column_slug: draft-simulator

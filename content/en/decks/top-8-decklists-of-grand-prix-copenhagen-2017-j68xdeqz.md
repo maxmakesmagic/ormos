@@ -2,7 +2,6 @@
 id: j68xdeqz
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-copenhagen-2017-j68xdeqz
 title: Top 8 Decklists of Grand Prix Copenhagen 2017
 published: 2017-05-28
 event_code: null

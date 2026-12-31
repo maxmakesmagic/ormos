@@ -2,7 +2,6 @@
 id: tss5nzfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-02-highlights-from-day-2-grand-prix-richmond-2018
 title: Highlights From Day 2 Grand Prix Richmond 2018
 published: '2018-09-02'
 column_slug: event-coverage

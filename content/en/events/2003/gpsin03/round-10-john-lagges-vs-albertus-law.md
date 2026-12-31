@@ -2,7 +2,6 @@
 id: 98ew6a2k
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/round-10-john-lagges-vs-albertus-law
 title: 'Round 10: John Lagges vs. Albertus Law'
 published: null
 column_slug: null

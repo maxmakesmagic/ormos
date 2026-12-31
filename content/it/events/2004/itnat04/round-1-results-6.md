@@ -2,7 +2,6 @@
 id: vzpxjhg4
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-1-results-6
 title: Round 1 Results
 published: null
 column_slug: null

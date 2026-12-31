@@ -2,7 +2,6 @@
 id: r8wk12tk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-9-yellow-results
 title: Grand Prix Philadelphia Round 9 Yellow Results
 published: '2012-10-27'
 column_slug: event-coverage

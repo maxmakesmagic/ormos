@@ -2,7 +2,6 @@
 id: 711jvz2p
 kind: event
 lang: nl
-path: /nl/events/2013/gpant13/grand-prix-antwerp-2013-round-14-results
 title: Grand Prix Antwerp 2013 Round 14 Results
 published: '2013-10-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8syxkr76
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/group-2-round-8-pairings
 title: GROUP 2, ROUND 8 PAIRINGS
 published: '2014-12-13'
 column_slug: null

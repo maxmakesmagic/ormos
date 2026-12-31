@@ -2,7 +2,6 @@
 id: fb4ncw87
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/friday-night-magic-5
 title: Friday Night Magic
 published: null
 column_slug: event-coverage

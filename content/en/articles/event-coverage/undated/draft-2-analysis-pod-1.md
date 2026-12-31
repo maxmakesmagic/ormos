@@ -2,7 +2,6 @@
 id: jygt3t0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-2-analysis-pod-1
 title: Draft 2 Analysis - Pod 1
 published: null
 column_slug: event-coverage

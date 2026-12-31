@@ -2,7 +2,6 @@
 id: 7s12zd4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-2002-magic-invitational-online-extended-decks
 title: 2002 Magic Invitational Online Extended Decks
 published: '2002-10-19'
 column_slug: event-coverage

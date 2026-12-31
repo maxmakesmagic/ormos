@@ -2,7 +2,6 @@
 id: ch98y39z
 kind: event
 lang: en
-path: /en/events/2010/nashville10/grand-prixnashville-2010-trials
 title: Grand Prix–Nashville 2010 Trials
 published: null
 column_slug: null

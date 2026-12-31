@@ -2,7 +2,6 @@
 id: effxdnt7
 kind: deck
 lang: en
-path: /en/decks/mol300573-effxdnt7
 title: Magic Online Premier Event Top 8 Decklists (mol300573)
 published: null
 event_code: null

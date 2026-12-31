@@ -2,7 +2,6 @@
 id: fttfh7j4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-16-arena-open-wilds-of-eldraine-limited-october-2829
 title: 'Arena Open: Wilds of Eldraine Limited October 28–29'
 published: '2023-10-16'
 column_slug: mtg-arena

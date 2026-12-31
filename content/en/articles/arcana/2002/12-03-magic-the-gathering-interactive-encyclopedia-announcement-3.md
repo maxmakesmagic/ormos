@@ -2,7 +2,6 @@
 id: vjf5qy2r
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-03-magic-the-gathering-interactive-encyclopedia-announcement-3
 title: 'Magic: The Gathering Interactive Encyclopedia Announcement'
 published: '2002-12-03'
 column_slug: arcana

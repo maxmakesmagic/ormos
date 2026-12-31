@@ -2,7 +2,6 @@
 id: 87kvr2dh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-11-pairings
 title: Grand Prix Paris Round 11 Pairings
 published: '2011-02-13'
 column_slug: event-coverage

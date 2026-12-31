@@ -2,7 +2,6 @@
 id: 3aveaqc7
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/feature-som-block-constructed-single-card-spotlights
 title: 'Feature: SOM Block Constructed Single-Card Spotlights'
 published: '2011-06-11'
 column_slug: null

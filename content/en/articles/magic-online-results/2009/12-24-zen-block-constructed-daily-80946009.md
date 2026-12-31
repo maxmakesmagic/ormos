@@ -2,7 +2,6 @@
 id: sgv35vpg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-24-zen-block-constructed-daily-80946009
 title: 'ZEN Block Constructed Daily #80946009'
 published: '2009-12-24'
 column_slug: magic-online-results

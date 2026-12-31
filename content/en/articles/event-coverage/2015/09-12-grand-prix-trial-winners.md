@@ -2,7 +2,6 @@
 id: e13aw75f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-12-grand-prix-trial-winners
 title: Grand Prix Trial Winners
 published: '2015-09-12'
 column_slug: event-coverage

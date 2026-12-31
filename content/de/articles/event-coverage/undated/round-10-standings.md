@@ -2,7 +2,6 @@
 id: 69g0qjdv
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: event-coverage

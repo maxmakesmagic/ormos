@@ -2,7 +2,6 @@
 id: d9vqx4he
 kind: event
 lang: en
-path: /en/events/2022/legacy-challenge-2022-03-27/legacy-challenge-2
 title: Legacy Challenge
 published: '2022-03-27'
 column_slug: null

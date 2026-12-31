@@ -2,7 +2,6 @@
 id: ntfz2jy0
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/legacy-top-8-profiles
 title: LEGACY TOP 8 PROFILES
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vf6wqv9w
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-6-blue-standings
 title: Grand Prix Barcelona Round 6 Blue Standings
 published: '2011-03-26'
 column_slug: null

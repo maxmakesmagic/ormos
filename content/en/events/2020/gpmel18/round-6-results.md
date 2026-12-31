@@ -2,7 +2,6 @@
 id: 5nya0qap
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-6-results
 title: Round 6 Results
 published: '2018-11-15'
 column_slug: null

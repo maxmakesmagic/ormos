@@ -2,7 +2,6 @@
 id: 5y40h0ea
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-30-premium-deck-series-fire-lightning
 title: 'Premium Deck Series: Fire & Lightning'
 published: '2010-09-30'
 column_slug: feature

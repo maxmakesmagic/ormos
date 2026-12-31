@@ -2,7 +2,6 @@
 id: 96fn2wwa
 kind: event
 lang: en
-path: /en/events/2008/indianapolis08-trials/grand-prix-indianapolis
 title: Grand Prix – Indianapolis
 published: null
 column_slug: null

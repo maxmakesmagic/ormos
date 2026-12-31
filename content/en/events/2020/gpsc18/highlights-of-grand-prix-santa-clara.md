@@ -2,7 +2,6 @@
 id: pgmvwgwh
 kind: event
 lang: en
-path: /en/events/2020/gpsc18/highlights-of-grand-prix-santa-clara
 title: Highlights of Grand Prix Santa Clara
 published: '2018-01-08'
 column_slug: null

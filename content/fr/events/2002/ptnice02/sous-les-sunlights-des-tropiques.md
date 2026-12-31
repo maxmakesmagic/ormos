@@ -2,7 +2,6 @@
 id: r0r4x711
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/sous-les-sunlights-des-tropiques
 title: Sous les sunlights des tropiques
 published: null
 column_slug: null

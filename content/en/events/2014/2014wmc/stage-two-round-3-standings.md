@@ -2,7 +2,6 @@
 id: dj9p8677
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/stage-two-round-3-standings
 title: STAGE TWO ROUND 3 STANDINGS
 published: '2014-12-06'
 column_slug: null

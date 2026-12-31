@@ -2,7 +2,6 @@
 id: x1jsd72x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/12-22-rules-of-the-game
 title: Rules of the Game
 published: '2003-12-22'
 column_slug: makingmagic

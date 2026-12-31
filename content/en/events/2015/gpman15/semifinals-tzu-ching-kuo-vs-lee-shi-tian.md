@@ -2,7 +2,6 @@
 id: chctkq6r
 kind: event
 lang: en
-path: /en/events/2015/gpman15/semifinals-tzu-ching-kuo-vs-lee-shi-tian
 title: 'SEMIFINALS: TZU CHING KUO VS. LEE SHI TIAN'
 published: '2015-01-04'
 column_slug: null

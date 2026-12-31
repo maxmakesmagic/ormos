@@ -2,7 +2,6 @@
 id: dkcdm5kk
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4pz9et2c
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

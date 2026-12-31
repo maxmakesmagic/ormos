@@ -2,7 +2,6 @@
 id: hzdtzvkg
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-team-finals-3-standstill
 title: '2008 Worlds Team Finals 3: Standstill'
 published: null
 column_slug: null

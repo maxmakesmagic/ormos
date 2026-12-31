@@ -2,7 +2,6 @@
 id: kdyfjb79
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/02-15-round-16-grueling-odds
 title: 'Round 16: Grueling Odds'
 published: '2013-02-15'
 column_slug: uncategorised

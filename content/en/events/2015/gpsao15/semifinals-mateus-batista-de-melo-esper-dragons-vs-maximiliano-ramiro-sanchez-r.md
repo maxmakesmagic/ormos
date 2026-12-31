@@ -2,7 +2,6 @@
 id: sahvahef
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/semifinals-mateus-batista-de-melo-esper-dragons-vs-maximiliano-ramiro-sanchez-r
 title: 'Semifinals: Mateus Batista de Melo (Esper Dragons) vs. Maximiliano Ramiro
   Sanchez (R/G Dragons)'
 published: '2015-05-03'

@@ -2,7 +2,6 @@
 id: 91a3wcbz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-12-results-by-player
 title: Round 12 Results (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gcse82xc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-23-round-2-pairings
 title: Round 2 Pairings
 published: '2002-03-23'
 column_slug: event-coverage

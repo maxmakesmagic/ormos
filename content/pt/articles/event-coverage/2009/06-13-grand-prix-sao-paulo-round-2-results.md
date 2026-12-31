@@ -2,7 +2,6 @@
 id: 6pp9a346
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-2-results
 title: 'Grand-Prix Sao Paulo: Round 2 Results'
 published: '2009-06-13'
 column_slug: event-coverage

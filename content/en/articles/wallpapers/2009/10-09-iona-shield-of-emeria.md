@@ -2,7 +2,6 @@
 id: y95s7m97
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/10-09-iona-shield-of-emeria
 title: Iona, Shield of Emeria
 published: '2009-10-09'
 column_slug: wallpapers

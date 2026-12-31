@@ -2,7 +2,6 @@
 id: bt6gmpb7
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-7-standings
 title: 'Grand-Prix Kobe: Round 7 Standings'
 published: '2008-10-18'
 column_slug: null

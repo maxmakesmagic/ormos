@@ -2,7 +2,6 @@
 id: cp3wzxfc
 kind: event
 lang: it
-path: /it/events/2011/ptnag11/pro-tour-nagoya-round-11-standings
 title: Pro Tour Nagoya Round 11 Standings
 published: '2011-06-11'
 column_slug: null

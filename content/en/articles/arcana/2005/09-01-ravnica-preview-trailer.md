@@ -2,7 +2,6 @@
 id: 3kfkz5wx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-01-ravnica-preview-trailer
 title: Ravnica Preview Trailer
 published: '2005-09-01'
 column_slug: arcana

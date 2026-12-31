@@ -2,7 +2,6 @@
 id: j6tr0ypr
 kind: article
 lang: en
-path: /en/articles/inside-magic-online/2004/04-27-magic-invitational-on-the-horizon-2
 title: Magic Invitational on the Horizon
 published: '2004-04-27'
 column_slug: inside-magic-online

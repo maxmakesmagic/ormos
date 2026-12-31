@@ -2,7 +2,6 @@
 id: 51jf47sf
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-11-19/standard-league
 title: Standard League
 published: '2020-11-19'
 column_slug: null

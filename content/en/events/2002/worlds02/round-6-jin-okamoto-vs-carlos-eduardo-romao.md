@@ -2,7 +2,6 @@
 id: z6j5t1x9
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-6-jin-okamoto-vs-carlos-eduardo-romao
 title: 'Round 6: Jin Okamoto vs. Carlos Eduardo Romao'
 published: null
 column_slug: null

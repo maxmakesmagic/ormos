@@ -2,7 +2,6 @@
 id: frjghtcb
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-04-puzzle-answer
 title: Puzzle answer
 published: '2002-11-04'
 column_slug: arcana

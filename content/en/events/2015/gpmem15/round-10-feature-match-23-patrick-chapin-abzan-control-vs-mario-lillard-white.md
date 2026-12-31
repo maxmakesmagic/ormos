@@ -2,7 +2,6 @@
 id: ng5htdqe
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-10-feature-match-23-patrick-chapin-abzan-control-vs-mario-lillard-white
 title: 'Round 10 Feature Match: (23) Patrick Chapin (Abzan Control) vs. Mario Lillard
   (White-Red Aggro)'
 published: '2015-02-22'

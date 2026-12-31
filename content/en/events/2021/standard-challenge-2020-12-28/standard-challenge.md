@@ -2,7 +2,6 @@
 id: 8cpm2nq8
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2020-12-28/standard-challenge
 title: Standard Challenge
 published: '2020-12-28'
 column_slug: null

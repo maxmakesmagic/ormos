@@ -2,7 +2,6 @@
 id: z4ejgevy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/05-15-its-about-time
 title: It’s About Time
 published: '2006-05-15'
 column_slug: makingmagic

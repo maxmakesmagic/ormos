@@ -2,7 +2,6 @@
 id: jmdwxtnm
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-18-sketches-goblin-bangchuckers
 title: 'Sketches: Goblin Bangchuckers'
 published: '2011-07-18'
 column_slug: arcana

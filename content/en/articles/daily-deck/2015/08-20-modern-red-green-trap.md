@@ -2,7 +2,6 @@
 id: fm2d667y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-20-modern-red-green-trap
 title: Modern Red-Green Trap
 published: '2015-08-20'
 column_slug: daily-deck

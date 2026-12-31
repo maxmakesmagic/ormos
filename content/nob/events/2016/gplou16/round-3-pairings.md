@@ -2,7 +2,6 @@
 id: 9wm2rh7w
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-09-10'
 column_slug: null

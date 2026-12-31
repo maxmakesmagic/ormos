@@ -2,7 +2,6 @@
 id: vp4sc06j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-all-the-extended-decks
 title: All the Extended Decks
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0vdb5ejc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-vagabond-games-auckland-new-zealand
 title: 'Magic 2011 Game Day: Vagabond Games, Auckland, New Zealand'
 published: '2010-08-18'
 column_slug: event-coverage

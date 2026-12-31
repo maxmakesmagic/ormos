@@ -2,7 +2,6 @@
 id: e688xcsc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-29-coverage-of-grand-prix-miami-day-1
 title: Coverage of Grand Prix Miami Day 1
 published: '2013-06-29'
 column_slug: event-coverage

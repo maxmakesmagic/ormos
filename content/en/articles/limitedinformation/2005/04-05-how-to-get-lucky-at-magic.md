@@ -2,7 +2,6 @@
 id: 99jzw9kq
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/04-05-how-to-get-lucky-at-magic
 title: How To Get Lucky At Magic
 published: '2005-04-05'
 column_slug: limitedinformation

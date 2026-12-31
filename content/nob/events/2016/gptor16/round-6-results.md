@@ -2,7 +2,6 @@
 id: 1j03g835
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-04-30'
 column_slug: null

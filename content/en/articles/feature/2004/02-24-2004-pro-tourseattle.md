@@ -2,7 +2,6 @@
 id: vepsq77q
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-24-2004-pro-tourseattle
 title: 2004 Pro Tour–Seattle
 published: '2004-02-24'
 column_slug: feature

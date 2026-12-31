@@ -2,7 +2,6 @@
 id: 2srbvmth
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/magic-online-championship-sunday-schedule
 title: Magic Online Championship Sunday Schedule
 published: '2016-05-15'
 column_slug: null

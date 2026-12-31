@@ -2,7 +2,6 @@
 id: xb941a2c
 kind: event
 lang: de
-path: /de/events/2017/gpmin17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-08-05'
 column_slug: null

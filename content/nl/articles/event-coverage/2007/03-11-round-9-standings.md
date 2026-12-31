@@ -2,7 +2,6 @@
 id: 2g5n23hs
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-11-round-9-standings
 title: Round 9 Standings
 published: '2007-03-11'
 column_slug: event-coverage

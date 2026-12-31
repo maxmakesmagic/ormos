@@ -2,7 +2,6 @@
 id: rfa7ncdb
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/03-31-round-7-results
 title: Round 7 Results
 published: '2007-03-31'
 column_slug: event-coverage

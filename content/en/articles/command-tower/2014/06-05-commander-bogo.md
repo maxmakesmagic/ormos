@@ -2,7 +2,6 @@
 id: 8emfmkg7
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/06-05-commander-bogo
 title: Commander BOGO
 published: '2014-06-05'
 column_slug: command-tower

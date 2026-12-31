@@ -45,7 +45,7 @@ def test_product_hubs(tmp_path: Path) -> None:
     path = "/en/articles/card-set-archive/undated/theros"
     write_new(
         root / f"content{path}.md",
-        f"---\nid: archive\npath: {path}\nkind: article\ntitle: Archive\n---\n"
+        f"---\nid: archive\nkind: article\ntitle: Archive\n---\n"
         f"Original description. [Set]({_REPLAY}) [Other]({_URL}/cig) [Visit]({_REPLAY}/launch) [Story]({_REPLAY}#story) [Other section]({_REPLAY}#old) [Page two]({_REPLAY}/page2)\n",
     )
     card = "https://scryfall.com/card/ths/33/wingsteed-rider"
@@ -235,7 +235,7 @@ def test_set_search_uses_article_metadata(tmp_path: Path) -> None:
     ):
         write_new(
             root / f"content{path}.md",
-            f"---\nid: {slug}\nkind: article\npath: {path}\ntitle: {slug}\n"
+            f"---\nid: {slug}\nkind: article\ntitle: {slug}\n"
             "authors:\n- slug: staff\n  name: Staff\n"
             f"column_slug: feature\n{metadata}\n---\nOriginal text\n",
         )
@@ -432,7 +432,7 @@ def test_mirage_oasis(tmp_path: Path) -> None:
     data.mkdir(parents=True)
     write_new(
         root / "content/en/articles/feature/1996/mirage.md",
-        "---\nid: mir\npath: /en/articles/feature/1996/mirage\n"
+        "---\nid: mir\n"
         "kind: article\ntitle: Mirage\n---\n[Oasis](http://www.wizards.com/Oasis/Welcome.html)\n",
     )
     base = "/sets/mirage/minisite/oasis"
@@ -486,7 +486,7 @@ def test_visions_oracle(tmp_path: Path) -> None:
     article = "/en/articles/feature/1997/visions"
     write_new(
         root / f"content{article}.md",
-        f"---\nid: vis\npath: {article}\nkind: article\ntitle: Visions\n---\n"
+        f"---\nid: vis\nkind: article\ntitle: Visions\n---\n"
         f"[Read the story]({url}/Story.html)\n",
     )
     write_new(
@@ -551,7 +551,7 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     article = "/en/articles/feature/2011/ria"
     write_new(
         root / f"content{article}.md",
-        f"---\nid: ria\npath: {article}\nkind: article\ntitle: Ria\n---\n"
+        f"---\nid: ria\nkind: article\ntitle: Ria\n---\n"
         f"[Forest]({base}#forests,hotspots;G9;0;expanded)\n\n"
         f'[Report]({thread}#post-2)\n\n<h3 id="chapter-2">Chapter Two</h3>\n',
     )

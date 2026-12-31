@@ -2,7 +2,6 @@
 id: ej5rxyqn
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-17-round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

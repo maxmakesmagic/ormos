@@ -2,7 +2,6 @@
 id: pfzykfej
 kind: article
 lang: en
-path: /en/articles/uncategorised/2018/06-05-two-headed-tips-and-tricks-for-battlebond
 title: Two-Headed Tips and Tricks for Battlebond
 published: '2018-06-05'
 column_slug: uncategorised

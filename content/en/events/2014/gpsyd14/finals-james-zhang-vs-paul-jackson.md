@@ -2,7 +2,6 @@
 id: csfa1w06
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/finals-james-zhang-vs-paul-jackson
 title: 'FINALS: JAMES ZHANG VS. PAUL JACKSON'
 published: '2014-08-24'
 column_slug: null

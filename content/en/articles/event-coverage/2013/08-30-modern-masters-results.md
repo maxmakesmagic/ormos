@@ -2,7 +2,6 @@
 id: 658pfvq2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-30-modern-masters-results
 title: Modern Masters Results
 published: '2013-08-30'
 column_slug: event-coverage

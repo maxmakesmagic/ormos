@@ -2,7 +2,6 @@
 id: nvxd6vfy
 kind: event
 lang: en
-path: /en/events/2022/modern-premier-2020-03-09/modern-premier
 title: Modern Premier
 published: '2020-03-09'
 column_slug: null

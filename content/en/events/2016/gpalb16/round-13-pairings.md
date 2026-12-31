@@ -2,7 +2,6 @@
 id: 1y3t38db
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-04-17'
 column_slug: null

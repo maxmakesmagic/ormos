@@ -2,7 +2,6 @@
 id: 6k2dvmp4
 kind: article
 lang: en
-path: /en/articles/arcana/2004/11-01-looking-up-at-gale-force
 title: Looking up at Gale Force
 published: '2004-11-01'
 column_slug: arcana

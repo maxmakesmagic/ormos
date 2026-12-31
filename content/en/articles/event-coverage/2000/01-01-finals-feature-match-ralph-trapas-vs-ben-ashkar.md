@@ -2,7 +2,6 @@
 id: 31xy7ak1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-ralph-trapas-vs-ben-ashkar
 title: 'Finals Feature Match: Ralph Trapas vs. Ben Ashkar'
 published: '2000-01-01'
 column_slug: event-coverage

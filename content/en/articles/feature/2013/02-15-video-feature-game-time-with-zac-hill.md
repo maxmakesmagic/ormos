@@ -2,7 +2,6 @@
 id: ybdcfc4x
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-video-feature-game-time-with-zac-hill
 title: 'Video Feature: Game Time with Zac Hill'
 published: '2013-02-15'
 column_slug: feature

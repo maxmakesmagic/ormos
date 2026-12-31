@@ -2,7 +2,6 @@
 id: 28ebf6tt
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-06-03'
 column_slug: null

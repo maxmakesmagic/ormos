@@ -2,7 +2,6 @@
 id: 2h08hx3k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-10-jeskai-tempo-from-scg-open
 title: Jeskai Tempo from SCG Open
 published: '2014-10-10'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2swf3zc3
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-07-14/pauper-league
 title: Pauper League
 published: '2021-07-14'
 column_slug: null

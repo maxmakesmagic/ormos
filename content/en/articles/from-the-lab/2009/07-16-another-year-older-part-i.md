@@ -2,7 +2,6 @@
 id: 37dav8rt
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2009/07-16-another-year-older-part-i
 title: Another Year Older, Part I
 published: '2009-07-16'
 column_slug: from-the-lab

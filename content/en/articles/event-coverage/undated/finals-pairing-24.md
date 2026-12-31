@@ -2,7 +2,6 @@
 id: n2wbgtek
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-24
 title: Finals Pairing
 published: null
 column_slug: event-coverage

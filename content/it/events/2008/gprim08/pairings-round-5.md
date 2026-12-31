@@ -2,7 +2,6 @@
 id: 3smk77wa
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-5
 title: Pairings Round 5
 published: '2008-09-13'
 column_slug: null

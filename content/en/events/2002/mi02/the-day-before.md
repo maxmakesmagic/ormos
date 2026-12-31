@@ -2,7 +2,6 @@
 id: 4qefr8c0
 kind: event
 lang: en
-path: /en/events/2002/mi02/the-day-before
 title: The Day Before
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z91p5d50
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/07-22-round-2-results
 title: Round 2 Results
 published: '2005-07-22'
 column_slug: event-coverage

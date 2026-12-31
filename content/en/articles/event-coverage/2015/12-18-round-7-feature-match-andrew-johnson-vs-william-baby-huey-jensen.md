@@ -2,7 +2,6 @@
 id: hjz7005h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-feature-match-andrew-johnson-vs-william-baby-huey-jensen
 title: 'Round 7 Feature Match: Andrew Johnson vs. William "Baby Huey" Jensen'
 published: '2015-12-18'
 column_slug: event-coverage

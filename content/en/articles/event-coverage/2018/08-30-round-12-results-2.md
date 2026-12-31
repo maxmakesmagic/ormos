@@ -2,7 +2,6 @@
 id: jgj40sr2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/08-30-round-12-results-2
 title: Round 12 Results
 published: '2018-08-30'
 column_slug: event-coverage

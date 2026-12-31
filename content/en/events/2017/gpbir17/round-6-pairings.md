@@ -2,7 +2,6 @@
 id: pf86vmbt
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-08-12'
 column_slug: null

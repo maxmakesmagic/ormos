@@ -2,7 +2,6 @@
 id: tq2j3j91
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-day-2-player-list
 title: Day 2 Player List
 published: '2006-10-20'
 column_slug: event-coverage

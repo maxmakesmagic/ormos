@@ -2,7 +2,6 @@
 id: 56b3z0xh
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000round-3-results-duplicate-limited
 title: 'Magic: The Gathering Invitational 2000Round 3 Results (Duplicate Limited)'
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fvm487kv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-26-player-profile-junya-iyanaga
 title: 'Player Profile: Jun''ya Iyanaga'
 published: '2012-08-26'
 column_slug: event-coverage

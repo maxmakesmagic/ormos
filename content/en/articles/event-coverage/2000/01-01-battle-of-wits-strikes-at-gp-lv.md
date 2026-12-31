@@ -2,7 +2,6 @@
 id: 6s7axpvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-battle-of-wits-strikes-at-gp-lv
 title: Battle of Wits Strikes at GP LV
 published: '2000-01-01'
 column_slug: event-coverage

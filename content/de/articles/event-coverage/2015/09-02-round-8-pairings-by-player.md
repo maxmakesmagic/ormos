@@ -2,7 +2,6 @@
 id: 2dhcw6bc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-8-pairings-by-player
 title: Round 8 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

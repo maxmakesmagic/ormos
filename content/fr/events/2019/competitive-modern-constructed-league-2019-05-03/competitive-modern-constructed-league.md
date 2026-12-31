@@ -2,7 +2,6 @@
 id: 4fmmey4k
 kind: event
 lang: fr
-path: /fr/events/2019/competitive-modern-constructed-league-2019-05-03/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2019-05-03'
 column_slug: null

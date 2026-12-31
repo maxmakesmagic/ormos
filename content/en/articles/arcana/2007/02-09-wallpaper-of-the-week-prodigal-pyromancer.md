@@ -2,7 +2,6 @@
 id: a3a34mh1
 kind: article
 lang: en
-path: /en/articles/arcana/2007/02-09-wallpaper-of-the-week-prodigal-pyromancer
 title: 'Wallpaper of the Week: Prodigal Pyromancer'
 published: '2007-02-09'
 column_slug: arcana

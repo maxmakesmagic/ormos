@@ -2,7 +2,6 @@
 id: 8f5e3frv
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/deck-tech-taufik-indrakesumas-blue-red-twin
 title: 'Deck Tech: Taufik Indrakesuma’s Blue-Red Twin'
 published: '2015-06-28'
 column_slug: null

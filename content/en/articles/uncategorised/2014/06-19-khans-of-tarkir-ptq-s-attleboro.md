@@ -2,7 +2,6 @@
 id: qchrfrbn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-19-khans-of-tarkir-ptq-s-attleboro
 title: Khans of Tarkir PTQ S. Attleboro
 published: '2014-06-19'
 column_slug: uncategorised

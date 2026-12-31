@@ -2,7 +2,6 @@
 id: 4fh9n4aj
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-19-omniscience
 title: Omniscience
 published: '2018-06-19'
 column_slug: card-preview

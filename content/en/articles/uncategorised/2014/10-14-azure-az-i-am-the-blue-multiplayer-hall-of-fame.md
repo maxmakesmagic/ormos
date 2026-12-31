@@ -2,7 +2,6 @@
 id: qveyvmvj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-14-azure-az-i-am-the-blue-multiplayer-hall-of-fame
 title: 'Azure Az I Am: The Blue Multiplayer Hall of Fame'
 published: '2014-10-14'
 column_slug: uncategorised

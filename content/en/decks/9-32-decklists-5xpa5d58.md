@@ -2,7 +2,6 @@
 id: 5xpa5d58
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-5xpa5d58
 title: 9-32 Decklists
 published: 2015-10-26
 event_code: null

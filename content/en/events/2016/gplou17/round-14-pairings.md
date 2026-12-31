@@ -2,7 +2,6 @@
 id: kv1k4dng
 kind: event
 lang: en
-path: /en/events/2016/gplou17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-01-08'
 column_slug: null

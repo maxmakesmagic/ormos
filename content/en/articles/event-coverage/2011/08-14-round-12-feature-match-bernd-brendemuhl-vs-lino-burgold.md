@@ -2,7 +2,6 @@
 id: q60ytgzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-round-12-feature-match-bernd-brendemuhl-vs-lino-burgold
 title: 'Round 12: Feature Match - Bernd Brendemühl vs. Lino Burgold'
 published: '2011-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vc3vgyt3
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-31-magic-dossier-karin-powell
 title: 'Magic Dossier: Karin Powell'
 published: '2011-01-31'
 column_slug: arcana

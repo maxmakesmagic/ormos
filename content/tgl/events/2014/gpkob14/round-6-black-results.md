@@ -2,7 +2,6 @@
 id: zzvrjg21
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-6-black-results
 title: ROUND 6 BLACK RESULTS
 published: '2014-08-23'
 column_slug: null

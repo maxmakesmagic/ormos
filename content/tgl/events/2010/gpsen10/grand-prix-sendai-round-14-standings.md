@@ -2,7 +2,6 @@
 id: r0wj1fd0
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpsen10/grand-prix-sendai-round-14-standings
 title: Grand Prix-Sendai Round 14 Standings
 published: '2010-06-04'
 column_slug: null

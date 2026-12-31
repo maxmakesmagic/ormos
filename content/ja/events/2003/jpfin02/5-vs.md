@@ -2,7 +2,6 @@
 id: waysx92p
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/5-vs
 title: 'ラウンド 5: 中野圭貴 vs 久保田雄飛'
 published: null
 column_slug: null

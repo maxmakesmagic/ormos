@@ -2,7 +2,6 @@
 id: fayvfbhs
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/finals-tom-martell-4c-green-white-vs-2-owen-turtenwald-blue-red-devoid
 title: 'Finals: Tom Martell (4C Green-White) vs. (2) Owen Turtenwald (Blue-Red Devoid)'
 published: '2015-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k1t47wpw
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-11-26'
 column_slug: null

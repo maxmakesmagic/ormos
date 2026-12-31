@@ -2,7 +2,6 @@
 id: 3n1sd3dn
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/10-09-primed-for-success
 title: Primed for Success
 published: '2014-10-09'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: v7daqp23
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-06-grand-prix-orlando-2012-trials
 title: Grand Prix Orlando 2012 Trials
 published: '2011-10-06'
 column_slug: feature

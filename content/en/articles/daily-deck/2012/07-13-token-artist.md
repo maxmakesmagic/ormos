@@ -2,7 +2,6 @@
 id: wqrtatfw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/07-13-token-artist
 title: Token Artist
 published: '2012-07-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: gm85ye6r
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-15-levy-reaches-for-a-bluff
 title: 'Round 15: Lévy Reaches for a Bluff'
 published: null
 column_slug: null

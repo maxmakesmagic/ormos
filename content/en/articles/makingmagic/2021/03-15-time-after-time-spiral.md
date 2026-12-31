@@ -2,7 +2,6 @@
 id: p0p0cr84
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/03-15-time-after-time-spiral
 title: Time After Time Spiral
 published: '2021-03-15'
 column_slug: makingmagic

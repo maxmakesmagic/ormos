@@ -2,7 +2,6 @@
 id: 4h6xvrxd
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-12-pairings
 title: Grand Prix Toronto Round 12 Pairings
 published: '2012-12-08'
 column_slug: null

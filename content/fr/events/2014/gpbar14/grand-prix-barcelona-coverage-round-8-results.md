@@ -2,7 +2,6 @@
 id: 0a7bz8ga
 kind: event
 lang: fr
-path: /fr/events/2014/gpbar14/grand-prix-barcelona-coverage-round-8-results
 title: Grand Prix Barcelona Coverage Round 8 Results
 published: '2014-03-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dzeecrt7
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-14-daily-deck-list
 title: Daily Deck List
 published: '2008-10-14'
 column_slug: feature

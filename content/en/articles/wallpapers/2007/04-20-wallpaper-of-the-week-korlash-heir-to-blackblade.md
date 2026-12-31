@@ -2,7 +2,6 @@
 id: ga63h516
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/04-20-wallpaper-of-the-week-korlash-heir-to-blackblade
 title: 'Wallpaper of the Week: Korlash, Heir to Blackblade'
 published: '2007-04-20'
 column_slug: wallpapers

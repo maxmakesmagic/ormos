@@ -2,7 +2,6 @@
 id: sgk7d1x3
 kind: event
 lang: jav
-path: /jav/events/2011/jpnat11/japan-national-championship-round-13-pairings
 title: Japan National Championship Round 13 Pairings
 published: '2011-07-17'
 column_slug: null

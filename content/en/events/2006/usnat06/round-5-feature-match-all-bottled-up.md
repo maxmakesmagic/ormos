@@ -2,7 +2,6 @@
 id: q8h6ghre
 kind: event
 lang: en
-path: /en/events/2006/usnat06/round-5-feature-match-all-bottled-up
 title: 'Round 5 Feature Match: All Bottled Up'
 published: null
 column_slug: null

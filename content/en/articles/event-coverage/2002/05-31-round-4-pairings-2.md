@@ -2,7 +2,6 @@
 id: t81pah5n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-pairings-2
 title: Round 4 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

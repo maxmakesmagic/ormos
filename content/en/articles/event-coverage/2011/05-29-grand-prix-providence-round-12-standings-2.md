@@ -2,7 +2,6 @@
 id: r7ahjfzq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-29-grand-prix-providence-round-12-standings-2
 title: Grand Prix Providence Round 12 Standings
 published: '2011-05-29'
 column_slug: event-coverage

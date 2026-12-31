@@ -2,7 +2,6 @@
 id: 83fj91rf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/03-18-the-write-stuff
 title: The Write Stuff
 published: '2002-03-18'
 column_slug: makingmagic

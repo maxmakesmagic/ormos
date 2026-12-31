@@ -2,7 +2,6 @@
 id: 5s1hzsyc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-team-challenge-standings-after-swiss-rounds
 title: Team Challenge Standings after Swiss rounds
 published: '2015-12-16'
 column_slug: event-coverage

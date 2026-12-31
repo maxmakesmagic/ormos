@@ -2,7 +2,6 @@
 id: zcwgm8qh
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/feature-4
 title: 'Feature: 日本勢紹介とデッキ選択'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: abm6zm4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-round-9-eight-oh
 title: 'Round 9: Eight… Oh!'
 published: '2006-11-30'
 column_slug: event-coverage

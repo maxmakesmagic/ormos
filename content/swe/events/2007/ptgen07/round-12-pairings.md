@@ -2,7 +2,6 @@
 id: pqtrwts7
 kind: event
 lang: swe
-path: /swe/events/2007/ptgen07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

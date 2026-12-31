@@ -2,7 +2,6 @@
 id: 7wvewa0j
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/08-24-gen-con-winners-roundtable
 title: Gen Con Winners Roundtable
 published: '2007-08-24'
 column_slug: theweekthatwas

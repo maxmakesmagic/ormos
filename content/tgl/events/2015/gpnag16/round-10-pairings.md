@@ -2,7 +2,6 @@
 id: j8fjqkhg
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-01-31'
 column_slug: null

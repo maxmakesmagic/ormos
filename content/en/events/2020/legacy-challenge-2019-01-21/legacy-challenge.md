@@ -2,7 +2,6 @@
 id: gd32z20g
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-01-21/legacy-challenge
 title: Legacy Challenge
 published: '2019-01-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n9pnhpqx
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-27-round-5-pairings
 title: Round 5 Pairings
 published: '2007-10-27'
 column_slug: event-coverage

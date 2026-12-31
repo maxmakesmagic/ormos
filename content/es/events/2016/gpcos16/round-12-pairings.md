@@ -2,7 +2,6 @@
 id: qq2fbg5z
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-06-06'
 column_slug: null

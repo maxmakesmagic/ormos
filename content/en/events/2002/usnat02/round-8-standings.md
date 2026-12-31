@@ -2,7 +2,6 @@
 id: 7dr6qfe3
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

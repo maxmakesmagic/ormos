@@ -2,7 +2,6 @@
 id: 76a9zkac
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-25-ral-zarek
 title: RAL ZAREK
 published: '2013-10-25'
 column_slug: feature

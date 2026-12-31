@@ -2,7 +2,6 @@
 id: g9z1xfw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-08-round-10-pairings
 title: Round 10 Pairings
 published: '2002-09-08'
 column_slug: event-coverage

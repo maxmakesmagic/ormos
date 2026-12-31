@@ -2,7 +2,6 @@
 id: pxx6y9qm
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/spotlight-on-the-grand-prix-d-c-champions
 title: Spotlight on the Grand Prix D.C. Champions
 published: '2016-03-14'
 column_slug: null

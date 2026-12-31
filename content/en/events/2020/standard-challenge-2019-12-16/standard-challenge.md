@@ -2,7 +2,6 @@
 id: ra6hds3n
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2019-12-16/standard-challenge
 title: Standard Challenge
 published: '2019-12-16'
 column_slug: null

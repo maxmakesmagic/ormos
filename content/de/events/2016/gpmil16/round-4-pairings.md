@@ -2,7 +2,6 @@
 id: hgj2045p
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-12-10'
 column_slug: null

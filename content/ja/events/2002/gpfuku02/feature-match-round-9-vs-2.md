@@ -2,7 +2,6 @@
 id: ra7nwdwv
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-9-vs-2
 title: 'Feature Match Round 9: 藤田憲一 vs. 中村聡'
 published: null
 column_slug: null

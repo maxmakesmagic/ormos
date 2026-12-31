@@ -2,7 +2,6 @@
 id: 62cks81w
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-2-results-5
 title: Round 2 Results
 published: null
 column_slug: null

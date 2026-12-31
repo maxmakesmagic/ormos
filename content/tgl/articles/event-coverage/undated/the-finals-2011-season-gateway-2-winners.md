@@ -2,7 +2,6 @@
 id: 6c04hyzn
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/the-finals-2011-season-gateway-2-winners
 title: The Finals 2011 Season Gateway 2 Winners
 published: null
 column_slug: event-coverage

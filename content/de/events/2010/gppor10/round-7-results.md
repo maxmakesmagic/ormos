@@ -2,7 +2,6 @@
 id: ma23qg4t
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-7-results
 title: Round 7 Results
 published: '2010-09-11'
 column_slug: null

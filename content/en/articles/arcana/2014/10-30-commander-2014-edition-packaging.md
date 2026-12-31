@@ -2,7 +2,6 @@
 id: v6pqptey
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-30-commander-2014-edition-packaging
 title: Commander (2014 Edition) Packaging
 published: '2014-10-30'
 column_slug: arcana

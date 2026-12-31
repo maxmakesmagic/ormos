@@ -2,7 +2,6 @@
 id: 6spq0xnt
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2019-11-16/legacy-league
 title: Legacy League
 published: '2019-11-16'
 column_slug: null

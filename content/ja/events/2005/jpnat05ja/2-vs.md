@@ -2,7 +2,6 @@
 id: ngh28r3g
 kind: event
 lang: ja
-path: /ja/events/2005/jpnat05ja/2-vs
 title: 'ラウンド 2: 大礒 正嗣 vs. 森 勝洋'
 published: '2005-09-02'
 column_slug: null

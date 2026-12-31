@@ -2,7 +2,6 @@
 id: k4tpfjgg
 kind: deck
 lang: en
-path: /en/decks/5th-8th-decklists-k4tpfjgg
 title: 5th-8th Decklists
 published: 2017-04-02
 event_code: null

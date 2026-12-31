@@ -2,7 +2,6 @@
 id: gd5en02m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-day-1-recap
 title: Day 1 Recap
 published: '2002-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: cyxsgw6q
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-30-grand-prixflorence-2010-trials
 title: Grand Prix–Florence 2010 Trials
 published: '2010-09-30'
 column_slug: feature

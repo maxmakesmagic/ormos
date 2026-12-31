@@ -2,7 +2,6 @@
 id: m1kbpcs2
 kind: event
 lang: en
-path: /en/events/2016/gpden16/grixis-fevered-zombies-with-brandon-montoya
 title: Grixis Fevered Zombies with Brandon Montoya
 published: '2016-12-04'
 column_slug: null

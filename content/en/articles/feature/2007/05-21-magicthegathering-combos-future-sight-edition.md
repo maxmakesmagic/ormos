@@ -2,7 +2,6 @@
 id: vf2rr7gr
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-21-magicthegathering-combos-future-sight-edition
 title: 'Magicthegathering. Combos: Future Sight Edition'
 published: '2007-05-21'
 column_slug: feature

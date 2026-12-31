@@ -2,7 +2,6 @@
 id: 4rem3t43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-3-results
 title: Round 3 Results
 published: '2003-08-30'
 column_slug: event-coverage

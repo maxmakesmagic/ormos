@@ -2,7 +2,6 @@
 id: 641z4qp4
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

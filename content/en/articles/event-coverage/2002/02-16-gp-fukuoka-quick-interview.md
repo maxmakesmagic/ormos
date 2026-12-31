@@ -2,7 +2,6 @@
 id: 9qd8ezkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-gp-fukuoka-quick-interview
 title: GP Fukuoka Quick Interview
 published: '2002-02-16'
 column_slug: event-coverage

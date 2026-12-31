@@ -2,7 +2,6 @@
 id: 8g6db2de
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-24-mimeoplasm-commander
 title: Mimeoplasm Commander
 published: '2012-05-24'
 column_slug: daily-deck

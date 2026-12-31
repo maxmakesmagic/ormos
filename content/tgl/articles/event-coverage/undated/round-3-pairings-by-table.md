@@ -2,7 +2,6 @@
 id: mhc9vbez
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-3-pairings-by-table
 title: Round 3 Pairings (by Table)
 published: null
 column_slug: event-coverage

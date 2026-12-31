@@ -2,7 +2,6 @@
 id: avzps45m
 kind: event
 lang: it
-path: /it/events/2014/gpbos14/round-7-pairings-blue
 title: ROUND 7 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: null

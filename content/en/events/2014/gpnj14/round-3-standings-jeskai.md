@@ -2,7 +2,6 @@
 id: 08kz2bag
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-3-standings-jeskai
 title: ROUND 3 STANDINGS - JESKAI
 published: '2014-11-15'
 column_slug: null

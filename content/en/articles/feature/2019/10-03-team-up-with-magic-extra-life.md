@@ -2,7 +2,6 @@
 id: 8sd454te
 kind: article
 lang: en
-path: /en/articles/feature/2019/10-03-team-up-with-magic-extra-life
 title: Team Up with Magic Extra Life!
 published: '2019-10-03'
 column_slug: feature

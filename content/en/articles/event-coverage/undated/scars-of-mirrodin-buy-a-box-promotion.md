@@ -2,7 +2,6 @@
 id: f3avdd3g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/scars-of-mirrodin-buy-a-box-promotion
 title: Scars of Mirrodin Buy a Box Promotion
 published: null
 column_slug: event-coverage

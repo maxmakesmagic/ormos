@@ -2,7 +2,6 @@
 id: ynqyk7kf
 kind: event
 lang: de
-path: /de/events/2014/gpsac14/grand-prix-sacramento-2014-round-5-results
 title: Grand Prix Sacramento 2014 Round 5 Results
 published: '2014-01-18'
 column_slug: null

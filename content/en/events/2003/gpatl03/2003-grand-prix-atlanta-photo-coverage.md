@@ -2,7 +2,6 @@
 id: nd0wpvt3
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/2003-grand-prix-atlanta-photo-coverage
 title: 2003 Grand Prix Atlanta Photo Coverage
 published: null
 column_slug: null

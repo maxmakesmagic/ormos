@@ -2,7 +2,6 @@
 id: qmrc19j2
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-8-results
 title: JACE ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

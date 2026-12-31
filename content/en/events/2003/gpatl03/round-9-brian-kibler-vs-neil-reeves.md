@@ -2,7 +2,6 @@
 id: e2cy9zrg
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-9-brian-kibler-vs-neil-reeves
 title: 'Round 9: Brian Kibler vs. Neil Reeves'
 published: null
 column_slug: null

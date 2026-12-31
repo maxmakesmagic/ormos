@@ -2,7 +2,6 @@
 id: 4f198bwm
 kind: event
 lang: nob
-path: /nob/events/2020/pioneer-challenge-2020-10-04/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-10-04'
 column_slug: null

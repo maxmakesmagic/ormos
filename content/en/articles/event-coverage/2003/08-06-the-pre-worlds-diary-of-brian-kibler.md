@@ -2,7 +2,6 @@
 id: x3fvp91k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-the-pre-worlds-diary-of-brian-kibler
 title: The Pre-Worlds Diary of Brian Kibler
 published: '2003-08-06'
 column_slug: event-coverage

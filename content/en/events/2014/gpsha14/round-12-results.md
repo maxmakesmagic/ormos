@@ -2,7 +2,6 @@
 id: ctg0a5rv
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-10-05'
 column_slug: null

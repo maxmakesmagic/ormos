@@ -2,7 +2,6 @@
 id: 1crwbty8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-22-nakadas-orzhov-army-marches-to-victory
 title: Nakada's Orzhov Army Marches to Victory
 published: '2013-12-22'
 column_slug: daily-deck

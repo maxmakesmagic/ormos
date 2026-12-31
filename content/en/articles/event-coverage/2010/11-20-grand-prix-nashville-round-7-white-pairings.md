@@ -2,7 +2,6 @@
 id: py02ve0e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-7-white-pairings
 title: Grand Prix-Nashville Round 7 White Pairings
 published: '2010-11-20'
 column_slug: event-coverage

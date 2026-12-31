@@ -2,7 +2,6 @@
 id: qh4ds8ee
 kind: event
 lang: nob
-path: /nob/events/2005/vintage05/2005-vintage-championship-8
 title: 2005 Vintage Championship
 published: '2005-08-29'
 column_slug: null

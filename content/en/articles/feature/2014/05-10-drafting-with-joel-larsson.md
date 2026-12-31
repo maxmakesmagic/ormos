@@ -2,7 +2,6 @@
 id: nhkb082b
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-drafting-with-joel-larsson
 title: DRAFTING WITH JOEL LARSSON
 published: '2014-05-10'
 column_slug: feature

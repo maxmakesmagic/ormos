@@ -2,7 +2,6 @@
 id: ba57bc1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-29-grand-prix-london-round-3-blue-standings
 title: Grand Prix London Round 3 Blue Standings
 published: '2011-04-29'
 column_slug: event-coverage

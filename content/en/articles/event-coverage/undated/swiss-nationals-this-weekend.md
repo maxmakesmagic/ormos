@@ -2,7 +2,6 @@
 id: 3yy95zpg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/swiss-nationals-this-weekend
 title: Swiss Nationals This Weekend
 published: null
 column_slug: event-coverage

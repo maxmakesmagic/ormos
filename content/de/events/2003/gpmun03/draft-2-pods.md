@@ -2,7 +2,6 @@
 id: 4ttgzte6
 kind: event
 lang: de
-path: /de/events/2003/gpmun03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

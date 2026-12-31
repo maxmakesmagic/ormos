@@ -2,7 +2,6 @@
 id: 2czfgams
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-17-community-cup-contenders
 title: Community Cup Contenders
 published: '2015-09-17'
 column_slug: feature

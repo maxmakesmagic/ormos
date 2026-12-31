@@ -2,7 +2,6 @@
 id: 704b14ef
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/07-26-playtesting-limited
 title: Playtesting Limited
 published: '2013-07-26'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: sy7t9cwr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-07-magic-online-program-update-2012-mocs-champs-gp-trials-promo-codes-and-more
 title: 'Magic Online Program Update: 2012 MOCS Champs, GP Trials, Promo Codes, and
   More'
 published: '2013-03-07'

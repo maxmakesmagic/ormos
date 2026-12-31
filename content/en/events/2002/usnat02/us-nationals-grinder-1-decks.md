@@ -2,7 +2,6 @@
 id: ay0k99sh
 kind: event
 lang: en
-path: /en/events/2002/usnat02/us-nationals-grinder-1-decks
 title: US Nationals Grinder 1 Decks
 published: null
 column_slug: null

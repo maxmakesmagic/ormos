@@ -2,7 +2,6 @@
 id: mf5sqcw7
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/finals-marco-blume-vs-matt-linde
 title: 'Finals: Marco Blume vs. Matt Linde'
 published: null
 column_slug: null

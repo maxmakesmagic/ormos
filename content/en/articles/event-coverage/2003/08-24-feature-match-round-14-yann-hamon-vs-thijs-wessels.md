@@ -2,7 +2,6 @@
 id: rr1dkhss
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-14-yann-hamon-vs-thijs-wessels
 title: 'Feature Match Round 14: Yann Hamon vs.Thijs Wessels'
 published: '2003-08-24'
 column_slug: event-coverage

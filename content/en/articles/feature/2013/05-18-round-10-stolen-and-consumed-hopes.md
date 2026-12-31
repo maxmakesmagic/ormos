@@ -2,7 +2,6 @@
 id: xntkmdrm
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-18-round-10-stolen-and-consumed-hopes
 title: 'Round 10: Stolen and Consumed Hopes'
 published: '2013-05-18'
 column_slug: feature

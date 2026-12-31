@@ -2,7 +2,6 @@
 id: aa0qh0cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-ryoma-shiozu-vs-masaya-mori
 title: 'Round 9: Ryoma Shiozu vs. Masaya Mori'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jgxd4ct
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

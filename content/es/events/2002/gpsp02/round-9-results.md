@@ -2,7 +2,6 @@
 id: 6zm9228z
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pah5kz6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2000-grand-prix-singapore-coverage
 title: 2000 Grand Prix Singapore Coverage
 published: null
 column_slug: event-coverage

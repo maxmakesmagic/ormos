@@ -2,7 +2,6 @@
 id: tyxzqe00
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-round-14-team-standings
 title: Round 14 Team Standings
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fa0kwd4x
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-12-wallpaper-of-the-week-sarkhan-vol
 title: 'Wallpaper of the Week: Sarkhan Vol'
 published: '2008-09-12'
 column_slug: feature

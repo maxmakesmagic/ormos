@@ -2,7 +2,6 @@
 id: 3zq8k2c3
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-08-06'
 column_slug: null

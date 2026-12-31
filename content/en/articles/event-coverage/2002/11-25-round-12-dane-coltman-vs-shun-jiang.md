@@ -2,7 +2,6 @@
 id: h2d329sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-round-12-dane-coltman-vs-shun-jiang
 title: 'Round 12: Dane Coltman vs. Shun Jiang'
 published: '2002-11-25'
 column_slug: event-coverage

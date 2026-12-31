@@ -2,7 +2,6 @@
 id: 1b0j4r0j
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/05-14-day-1-player-list
 title: Day 1 Player List
 published: '2004-05-14'
 column_slug: event-coverage

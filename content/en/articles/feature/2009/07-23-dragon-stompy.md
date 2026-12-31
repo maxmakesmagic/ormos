@@ -2,7 +2,6 @@
 id: cvts4hs9
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-23-dragon-stompy
 title: Dragon Stompy
 published: '2009-07-23'
 column_slug: feature

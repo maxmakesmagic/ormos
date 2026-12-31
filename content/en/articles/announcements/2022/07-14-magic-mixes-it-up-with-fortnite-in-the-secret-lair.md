@@ -2,7 +2,6 @@
 id: hz99364z
 kind: article
 lang: en
-path: /en/articles/announcements/2022/07-14-magic-mixes-it-up-with-fortnite-in-the-secret-lair
 title: Magic Mixes It Up with Fortnite in the Secret Lair!
 published: '2022-07-14'
 column_slug: announcements

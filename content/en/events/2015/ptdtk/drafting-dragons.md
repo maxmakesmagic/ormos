@@ -2,7 +2,6 @@
 id: kkm22gep
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/drafting-dragons
 title: Drafting Dragons
 published: '2015-04-10'
 column_slug: null

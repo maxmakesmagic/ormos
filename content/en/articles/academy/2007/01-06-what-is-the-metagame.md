@@ -2,7 +2,6 @@
 id: 3qvcgt1w
 kind: article
 lang: en
-path: /en/articles/academy/2007/01-06-what-is-the-metagame
 title: What is the Metagame?
 published: '2007-01-06'
 column_slug: academy

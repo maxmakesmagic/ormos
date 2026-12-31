@@ -2,7 +2,6 @@
 id: f2de061v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-12-standings-3
 title: Round 12 Standings
 published: null
 column_slug: event-coverage

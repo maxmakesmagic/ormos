@@ -2,7 +2,6 @@
 id: d0wab0j9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-zvi-mowshowitz-vs-mike-pustilnik
 title: 'Round 3: Zvi Mowshowitz vs. Mike Pustilnik'
 published: null
 column_slug: event-coverage

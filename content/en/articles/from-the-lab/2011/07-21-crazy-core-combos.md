@@ -2,7 +2,6 @@
 id: 1dmz5mrn
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/07-21-crazy-core-combos
 title: Crazy Core Combos
 published: '2011-07-21'
 column_slug: from-the-lab

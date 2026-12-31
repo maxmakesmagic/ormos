@@ -2,7 +2,6 @@
 id: q1vpvh0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-30-final-spot-goes-to-soh
 title: Final Spot Goes to Soh
 published: '2005-03-30'
 column_slug: event-coverage

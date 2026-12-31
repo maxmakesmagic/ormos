@@ -2,7 +2,6 @@
 id: 0k03trsk
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/08-24-magic-online-announcements-august-24-2021
 title: Magic Online Announcements, August 24, 2021
 published: '2021-08-24'
 column_slug: magiconline

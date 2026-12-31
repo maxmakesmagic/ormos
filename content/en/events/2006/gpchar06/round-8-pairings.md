@@ -2,7 +2,6 @@
 id: kkyhm7s1
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

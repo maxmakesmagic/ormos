@@ -2,7 +2,6 @@
 id: gadmz2r7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-11-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2007-11-11'
 column_slug: event-coverage

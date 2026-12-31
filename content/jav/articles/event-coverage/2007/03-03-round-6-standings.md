@@ -2,7 +2,6 @@
 id: qprjrzgv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/03-03-round-6-standings
 title: Round 6 Standings
 published: '2007-03-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 89hwankb
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-25-monster-menagerie-sphinxes
 title: 'Monster Menagerie: Sphinxes'
 published: '2014-06-25'
 column_slug: arcana

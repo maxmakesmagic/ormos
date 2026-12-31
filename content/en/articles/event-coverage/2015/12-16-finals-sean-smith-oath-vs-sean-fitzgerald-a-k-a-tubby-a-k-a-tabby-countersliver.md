@@ -2,7 +2,6 @@
 id: 57gpevvw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-sean-smith-oath-vs-sean-fitzgerald-a-k-a-tubby-a-k-a-tabby-countersliver
 title: 'Finals: Sean Smith (Oath) vs. Sean Fitzgerald a/k/a Tubby a/k/a Tabby (CounterSliver)'
 published: '2015-12-16'
 column_slug: event-coverage

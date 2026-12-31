@@ -2,7 +2,6 @@
 id: j491fryf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-13-changes-to-magic-online-events
 title: Changes to Magic Online Events
 published: '2013-11-13'
 column_slug: makingmagic

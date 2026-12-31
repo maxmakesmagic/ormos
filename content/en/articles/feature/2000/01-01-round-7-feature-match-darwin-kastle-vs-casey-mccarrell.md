@@ -2,7 +2,6 @@
 id: sdv8jv4d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-7-feature-match-darwin-kastle-vs-casey-mccarrell
 title: Round 7 Feature Match - Darwin Kastle vs. Casey McCarrell
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a1bqw425
 kind: event
 lang: de
-path: /de/events/2012/gptor12/grand-prix-toronto-round-6-pairings
 title: Grand Prix Toronto Round 6 Pairings
 published: '2012-12-08'
 column_slug: null

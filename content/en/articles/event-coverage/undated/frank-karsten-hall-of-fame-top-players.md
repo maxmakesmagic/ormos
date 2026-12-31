@@ -2,7 +2,6 @@
 id: 8rr63btd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/frank-karsten-hall-of-fame-top-players
 title: FRANK KARSTEN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

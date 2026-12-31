@@ -2,7 +2,6 @@
 id: aj9306sw
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/01-16-aim-through-the-target
 title: Aim Through the Target
 published: '2021-01-16'
 column_slug: magic-story

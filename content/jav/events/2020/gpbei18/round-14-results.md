@@ -2,7 +2,6 @@
 id: g08tbw75
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-14-results
 title: Round 14 Results
 published: '2018-05-04'
 column_slug: null

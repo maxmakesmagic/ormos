@@ -2,7 +2,6 @@
 id: 22qq60pv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-round-5-gerry-thompson-vs-paul-rietzl
 title: 'Round 5: Gerry Thompson vs. Paul Rietzl'
 published: '2004-07-24'
 column_slug: event-coverage

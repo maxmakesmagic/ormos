@@ -2,7 +2,6 @@
 id: axqb8hmz
 kind: event
 lang: en
-path: /en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-3
 title: 2004 Pro Tour–San Diego Qualifiers
 published: null
 column_slug: null

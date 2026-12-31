@@ -2,7 +2,6 @@
 id: mrck6xt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-the-miniature-modern-metagame
 title: The Miniature Modern Metagame
 published: '2014-03-28'
 column_slug: event-coverage

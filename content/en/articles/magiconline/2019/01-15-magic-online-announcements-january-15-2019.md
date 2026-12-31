@@ -2,7 +2,6 @@
 id: 41fmp65n
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/01-15-magic-online-announcements-january-15-2019
 title: Magic Online Announcements, January 15, 2019
 published: '2019-01-15'
 column_slug: magiconline

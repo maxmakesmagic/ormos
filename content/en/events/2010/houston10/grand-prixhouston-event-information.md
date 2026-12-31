@@ -2,7 +2,6 @@
 id: xq9j38q4
 kind: event
 lang: en
-path: /en/events/2010/houston10/grand-prixhouston-event-information
 title: Grand Prix–Houston Event Information
 published: '2010-01-11'
 column_slug: null

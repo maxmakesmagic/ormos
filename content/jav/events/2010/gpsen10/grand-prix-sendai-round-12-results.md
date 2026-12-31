@@ -2,7 +2,6 @@
 id: psh4k94r
 kind: event
 lang: jav
-path: /jav/events/2010/gpsen10/grand-prix-sendai-round-12-results
 title: Grand Prix-Sendai Round 12 Results
 published: '2010-06-04'
 column_slug: null

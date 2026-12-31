@@ -2,7 +2,6 @@
 id: 363z2jwp
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-top-modern-decks
 title: Pro Tour Return to Ravnica Top Modern Decks
 published: '2012-10-21'
 column_slug: null

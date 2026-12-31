@@ -2,7 +2,6 @@
 id: jtc6jd65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-finals-olivier-ruel-france-vs-antoine-ruel-france
 title: 'Finals: Olivier Ruel (France) vs. Antoine Ruel (France)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2me56jps
 kind: article
 lang: en
-path: /en/articles/on-the-mirrodin-site/2011/02-25-on-the-mirrodin-site-february-19-25-2011
 title: 'On the Mirrodin Site: February 19-25, 2011'
 published: '2011-02-25'
 column_slug: on-the-mirrodin-site

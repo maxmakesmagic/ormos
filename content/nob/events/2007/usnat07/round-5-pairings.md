@@ -2,7 +2,6 @@
 id: wvs62w5y
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

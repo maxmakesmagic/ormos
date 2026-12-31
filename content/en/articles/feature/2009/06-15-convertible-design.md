@@ -2,7 +2,6 @@
 id: b4txqffe
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-15-convertible-design
 title: Convertible Design
 published: '2009-06-15'
 column_slug: feature

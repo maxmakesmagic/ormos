@@ -2,7 +2,6 @@
 id: mqj256zv
 kind: event
 lang: it
-path: /it/events/2017/ptxln/final-standings
 title: Final Standings
 published: '2017-11-05'
 column_slug: null

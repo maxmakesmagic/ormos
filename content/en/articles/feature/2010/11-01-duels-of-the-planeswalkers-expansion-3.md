@@ -2,7 +2,6 @@
 id: qjkdm2xv
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-01-duels-of-the-planeswalkers-expansion-3
 title: Duels of the Planeswalkers Expansion 3
 published: '2010-11-01'
 column_slug: feature

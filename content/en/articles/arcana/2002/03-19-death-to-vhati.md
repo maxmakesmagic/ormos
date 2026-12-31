@@ -2,7 +2,6 @@
 id: 9zxxnz0w
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-19-death-to-vhati
 title: Death to Vhati
 published: '2002-03-19'
 column_slug: arcana

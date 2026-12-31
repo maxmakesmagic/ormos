@@ -2,7 +2,6 @@
 id: 77djh5r3
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/02-26-the-sliving-daylights
 title: The Sliving Daylights
 published: '2009-02-26'
 column_slug: buildingonabudget

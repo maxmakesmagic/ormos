@@ -2,7 +2,6 @@
 id: cw09n953
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-27-round-7-standings
 title: Round 7 Standings
 published: '2007-07-27'
 column_slug: event-coverage

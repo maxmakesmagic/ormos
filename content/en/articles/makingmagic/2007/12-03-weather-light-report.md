@@ -2,7 +2,6 @@
 id: px5tnc82
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/12-03-weather-light-report
 title: Weather(light) Report
 published: '2007-12-03'
 column_slug: makingmagic

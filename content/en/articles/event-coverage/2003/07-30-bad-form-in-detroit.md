@@ -2,7 +2,6 @@
 id: 5szrykqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-30-bad-form-in-detroit
 title: Bad Form in Detroit
 published: '2003-07-30'
 column_slug: event-coverage

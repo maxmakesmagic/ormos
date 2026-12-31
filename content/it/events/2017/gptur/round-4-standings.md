@@ -2,7 +2,6 @@
 id: eqrj36ha
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-09-02'
 column_slug: null

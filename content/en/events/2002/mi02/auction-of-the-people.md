@@ -2,7 +2,6 @@
 id: e46zthjc
 kind: event
 lang: en
-path: /en/events/2002/mi02/auction-of-the-people
 title: Auction of the People
 published: null
 column_slug: null

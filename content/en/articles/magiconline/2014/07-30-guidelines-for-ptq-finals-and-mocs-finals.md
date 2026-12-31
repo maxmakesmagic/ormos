@@ -2,7 +2,6 @@
 id: jhpsf4bm
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-30-guidelines-for-ptq-finals-and-mocs-finals
 title: Guidelines for PTQ Finals and MOCS Finals
 published: '2014-07-30'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0rsyqm0q
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/02-25-start-me-up-a-tribute-primer
 title: 'Start Me Up: A Tribute Primer'
 published: '2014-02-25'
 column_slug: seriousfun

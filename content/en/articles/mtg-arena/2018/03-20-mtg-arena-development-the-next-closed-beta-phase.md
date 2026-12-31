@@ -2,7 +2,6 @@
 id: k0j5b78h
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/03-20-mtg-arena-development-the-next-closed-beta-phase
 title: 'MTG Arena Development: The Next Closed Beta Phase'
 published: '2018-03-20'
 column_slug: mtg-arena

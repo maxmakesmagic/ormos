@@ -2,7 +2,6 @@
 id: q9qk67dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-ten-brian-hegstad-vs-dave-humpherys
 title: Feature Match Round Ten - Brian Hegstad vs. Dave Humpherys
 published: null
 column_slug: event-coverage

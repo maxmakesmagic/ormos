@@ -2,7 +2,6 @@
 id: qdv9cm02
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-14-standings
 title: Round 14 Standings
 published: '2018-08-10'
 column_slug: null

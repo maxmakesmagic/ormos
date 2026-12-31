@@ -2,7 +2,6 @@
 id: 0k9hg503
 kind: article
 lang: en
-path: /en/articles/feature/2011/11-02-pauper-goblins
 title: Pauper Goblins
 published: '2011-11-02'
 column_slug: feature

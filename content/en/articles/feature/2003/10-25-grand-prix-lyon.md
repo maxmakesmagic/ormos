@@ -2,7 +2,6 @@
 id: bzbb21ae
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-25-grand-prix-lyon
 title: Grand Prix - Lyon
 published: '2003-10-25'
 column_slug: feature

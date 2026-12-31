@@ -2,7 +2,6 @@
 id: 9msx4db3
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-5-blue-standings
 title: ROUND 5 BLUE STANDINGS
 published: '2015-01-10'
 column_slug: null

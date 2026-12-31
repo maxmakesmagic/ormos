@@ -2,7 +2,6 @@
 id: 4h9jfade
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-19-ui-and-everyone-we-know
 title: UI and Everyone We Know
 published: '2013-12-19'
 column_slug: makingmagic

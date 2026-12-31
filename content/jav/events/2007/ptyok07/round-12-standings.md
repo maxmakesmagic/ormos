@@ -2,7 +2,6 @@
 id: ys4ext39
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

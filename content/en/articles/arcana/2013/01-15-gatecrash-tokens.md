@@ -2,7 +2,6 @@
 id: bgjpn92r
 kind: article
 lang: en
-path: /en/articles/arcana/2013/01-15-gatecrash-tokens
 title: Gatecrash Tokens
 published: '2013-01-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sa0f8c9c
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/02-27-sleight-knight
 title: Sleight-Knight
 published: '2004-02-27'
 column_slug: buildingonabudget

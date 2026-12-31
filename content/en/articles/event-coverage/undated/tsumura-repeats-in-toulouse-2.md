@@ -2,7 +2,6 @@
 id: 2444e8hm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tsumura-repeats-in-toulouse-2
 title: Tsumura Repeats in Toulouse!
 published: null
 column_slug: event-coverage

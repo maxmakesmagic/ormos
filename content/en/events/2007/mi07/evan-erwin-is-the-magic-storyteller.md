@@ -2,7 +2,6 @@
 id: s6fehyjx
 kind: event
 lang: en
-path: /en/events/2007/mi07/evan-erwin-is-the-magic-storyteller
 title: Evan Erwin is the Magic Storyteller!
 published: '2007-08-09'
 column_slug: null

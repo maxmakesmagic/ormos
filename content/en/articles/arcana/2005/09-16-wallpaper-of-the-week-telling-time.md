@@ -2,7 +2,6 @@
 id: m3nd1vge
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-16-wallpaper-of-the-week-telling-time
 title: 'Wallpaper of the Week: Telling Time'
 published: '2005-09-16'
 column_slug: arcana

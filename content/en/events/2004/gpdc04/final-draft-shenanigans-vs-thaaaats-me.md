@@ -2,7 +2,6 @@
 id: dg3pvq5f
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/final-draft-shenanigans-vs-thaaaats-me
 title: 'Final Draft: Shenanigans vs. Thaaaat''s Me'
 published: null
 column_slug: null

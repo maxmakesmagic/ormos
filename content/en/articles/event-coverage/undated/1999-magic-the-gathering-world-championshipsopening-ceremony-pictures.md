@@ -2,7 +2,6 @@
 id: 0t1dadc9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsopening-ceremony-pictures
 title: '1999 Magic: The Gathering World ChampionshipsOpening Ceremony Pictures'
 published: null
 column_slug: event-coverage

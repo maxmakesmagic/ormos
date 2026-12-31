@@ -2,7 +2,6 @@
 id: 52hz4kcs
 kind: event
 lang: es
-path: /es/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-6-results
 title: Grand Prix Mexico City Coverage Round 6 Results
 published: '2014-02-15'
 column_slug: null

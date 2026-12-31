@@ -2,7 +2,6 @@
 id: hth53q4c
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-one-results-sorted-by-table
 title: 'Teams: Round One Results Sorted By Table'
 published: '2000-01-01'
 column_slug: feature

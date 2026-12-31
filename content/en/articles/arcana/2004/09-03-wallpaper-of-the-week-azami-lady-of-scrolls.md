@@ -2,7 +2,6 @@
 id: 1vq2p5q3
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-03-wallpaper-of-the-week-azami-lady-of-scrolls
 title: 'Wallpaper of the Week: Azami, Lady of Scrolls'
 published: '2004-09-03'
 column_slug: arcana

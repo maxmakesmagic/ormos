@@ -2,7 +2,6 @@
 id: vyvmfx33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-feature-match-dave-williams-vs-rafael-la-saux
 title: 'Round 7 Feature Match: Dave Williams vs. Rafael La Saux'
 published: '2000-01-01'
 column_slug: event-coverage

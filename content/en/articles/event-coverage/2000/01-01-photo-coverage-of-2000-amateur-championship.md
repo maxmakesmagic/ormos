@@ -2,7 +2,6 @@
 id: 097rv3v2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-photo-coverage-of-2000-amateur-championship
 title: Photo Coverage of 2000 Amateur Championship
 published: '2000-01-01'
 column_slug: event-coverage

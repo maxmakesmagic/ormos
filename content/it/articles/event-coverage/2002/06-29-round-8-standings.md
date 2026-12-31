@@ -2,7 +2,6 @@
 id: 9921n543
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-8-standings
 title: Round 8 Standings
 published: '2002-06-29'
 column_slug: event-coverage

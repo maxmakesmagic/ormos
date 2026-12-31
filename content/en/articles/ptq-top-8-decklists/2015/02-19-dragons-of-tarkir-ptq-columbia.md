@@ -2,7 +2,6 @@
 id: tv15n3aw
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/02-19-dragons-of-tarkir-ptq-columbia
 title: Dragons of Tarkir PTQ Columbia
 published: '2015-02-19'
 column_slug: ptq-top-8-decklists

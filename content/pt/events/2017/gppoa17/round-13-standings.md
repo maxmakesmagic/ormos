@@ -2,7 +2,6 @@
 id: pjyva91x
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-03-19'
 column_slug: null

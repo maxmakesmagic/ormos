@@ -2,7 +2,6 @@
 id: mcf1psgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-25-round-12-pods
 title: Round 12 Pods
 published: '2006-06-25'
 column_slug: event-coverage

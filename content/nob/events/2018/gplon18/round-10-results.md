@@ -2,7 +2,6 @@
 id: ks3ssexp
 kind: event
 lang: nob
-path: /nob/events/2018/gplon18/round-10-results
 title: Round 10 Results
 published: '2018-01-25'
 column_slug: null

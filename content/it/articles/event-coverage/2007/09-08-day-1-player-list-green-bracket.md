@@ -2,7 +2,6 @@
 id: t5t7egzj
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-day-1-player-list-green-bracket
 title: Day 1 Player List (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

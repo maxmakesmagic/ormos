@@ -2,7 +2,6 @@
 id: pbgh5wte
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/pairings-round-12
 title: Pairings Round 12
 published: '2008-11-27'
 column_slug: null

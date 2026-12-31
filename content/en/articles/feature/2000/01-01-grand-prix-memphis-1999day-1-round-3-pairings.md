@@ -2,7 +2,6 @@
 id: hqnvca4z
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-memphis-1999day-1-round-3-pairings
 title: Grand Prix-Memphis 1999Day 1 Round 3 Pairings
 published: '2000-01-01'
 column_slug: feature

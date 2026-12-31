@@ -2,7 +2,6 @@
 id: vfexetq3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-24-grand-prix-detroit-05-day-2-player-list
 title: Grand Prix Detroit 05 - Day 2 Player List
 published: '2005-04-24'
 column_slug: event-coverage

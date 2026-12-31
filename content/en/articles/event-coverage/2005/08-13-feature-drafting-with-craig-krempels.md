@@ -2,7 +2,6 @@
 id: 4pajg32c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-drafting-with-craig-krempels
 title: 'Feature: Drafting with Craig Krempels'
 published: '2005-08-13'
 column_slug: event-coverage

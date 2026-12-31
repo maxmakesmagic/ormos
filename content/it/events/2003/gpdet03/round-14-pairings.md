@@ -2,7 +2,6 @@
 id: s447ffte
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

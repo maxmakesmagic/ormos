@@ -2,7 +2,6 @@
 id: j28wyrs2
 kind: event
 lang: de
-path: /de/events/2005/ptphi05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

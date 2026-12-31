@@ -2,7 +2,6 @@
 id: nfyrbqm0
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-3-results-green-bracket
 title: Round 3 Results (Green Bracket)
 published: null
 column_slug: null

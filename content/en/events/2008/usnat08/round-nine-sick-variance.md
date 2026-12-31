@@ -2,7 +2,6 @@
 id: mqb62d5e
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-nine-sick-variance
 title: 'Round Nine: Sick Variance'
 published: null
 column_slug: null

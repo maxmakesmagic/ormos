@@ -2,7 +2,6 @@
 id: 0ppt8p14
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-your-move-games-vs-godzilla
 title: 'Round 1: Your Move Games vs. Godzilla'
 published: null
 column_slug: event-coverage

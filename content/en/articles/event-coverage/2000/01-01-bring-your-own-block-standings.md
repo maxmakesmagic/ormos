@@ -2,7 +2,6 @@
 id: kvasn9a7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-bring-your-own-block-standings
 title: Bring Your Own Block Standings
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a28bvjbm
 kind: event
 lang: en
-path: /en/events/2012/lille12/grand-prix-lille-event-information
 title: Grand Prix Lille Event Information
 published: null
 column_slug: null

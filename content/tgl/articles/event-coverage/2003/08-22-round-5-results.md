@@ -2,7 +2,6 @@
 id: wz2xv34e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-22-round-5-results
 title: Round 5 Results
 published: '2003-08-22'
 column_slug: event-coverage

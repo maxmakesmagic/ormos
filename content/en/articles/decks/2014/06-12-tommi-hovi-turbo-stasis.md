@@ -2,7 +2,6 @@
 id: h2aswfjf
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-12-tommi-hovi-turbo-stasis
 title: Tommi Hovi - Turbo Stasis
 published: '2014-06-12'
 column_slug: decks

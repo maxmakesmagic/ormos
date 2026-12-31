@@ -2,7 +2,6 @@
 id: nhqwxnrn
 kind: event
 lang: en
-path: /en/events/2013/gpvie13/staciwa-wins-grand-prix-vienna
 title: Staciwa Wins Grand Prix Vienna
 published: '2013-12-01'
 column_slug: null

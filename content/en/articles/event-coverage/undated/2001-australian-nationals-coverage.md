@@ -2,7 +2,6 @@
 id: jhstw69g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-australian-nationals-coverage
 title: 2001 Australian Nationals Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ggv7wpqb
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/finals-alex-shvartsman-v-masahiko-morita
 title: 'Finals: Alex Shvartsman v. Masahiko Morita'
 published: null
 column_slug: null

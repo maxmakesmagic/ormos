@@ -2,7 +2,6 @@
 id: ej3r899q
 kind: event
 lang: en
-path: /en/events/2019/standard-league-2019-12-05/standard-league
 title: Standard League
 published: '2019-12-05'
 column_slug: null

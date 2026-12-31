@@ -2,7 +2,6 @@
 id: 3850x1cq
 kind: event
 lang: swe
-path: /swe/events/2013/gpatl13/grand-prix-atlantic-city-round-6-pairings
 title: Grand Prix Atlantic City Round 6 Pairings
 published: '2013-01-12'
 column_slug: null

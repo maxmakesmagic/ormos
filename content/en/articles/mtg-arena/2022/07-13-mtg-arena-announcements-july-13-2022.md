@@ -2,7 +2,6 @@
 id: n4vv4h68
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-13-mtg-arena-announcements-july-13-2022
 title: MTG Arena Announcements, July 13, 2022
 published: '2022-07-13'
 column_slug: mtg-arena

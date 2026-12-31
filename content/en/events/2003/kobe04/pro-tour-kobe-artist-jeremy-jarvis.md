@@ -2,7 +2,6 @@
 id: fvnppmhn
 kind: event
 lang: en
-path: /en/events/2003/kobe04/pro-tour-kobe-artist-jeremy-jarvis
 title: 'Pro Tour Kobe Artist: Jeremy Jarvis'
 published: null
 column_slug: null

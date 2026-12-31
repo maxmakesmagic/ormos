@@ -2,7 +2,6 @@
 id: 05xt67ma
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-18-vs-bas-postema
 title: 'Round 18: 森 勝洋(東京) vs. Bas Postema(オランダ)'
 published: null
 column_slug: null

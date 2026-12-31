@@ -2,7 +2,6 @@
 id: qxyxc2en
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-green-bracket-standings
 title: Green Bracket - Standings
 published: '2010-05-22'
 column_slug: event-coverage

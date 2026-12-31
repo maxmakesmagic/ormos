@@ -2,7 +2,6 @@
 id: w4n6am86
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-9-standings
 title: Round 9 Standings
 published: '2018-03-30'
 column_slug: null

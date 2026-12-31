@@ -2,7 +2,6 @@
 id: pj55x6vj
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch/2013/12-03-the-finish-line
 title: The Finish Line
 published: '2013-12-03'
 column_slug: greatdesignersearch

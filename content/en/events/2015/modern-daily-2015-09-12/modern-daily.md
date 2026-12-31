@@ -2,7 +2,6 @@
 id: ea67g09p
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-09-12/modern-daily
 title: Modern Daily
 published: '2015-09-12'
 column_slug: null

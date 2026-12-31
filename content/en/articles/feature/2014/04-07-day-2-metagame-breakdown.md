@@ -2,7 +2,6 @@
 id: 5dy92pmv
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-04-07'
 column_slug: feature

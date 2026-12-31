@@ -2,7 +2,6 @@
 id: 85m6f5pz
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/mardu-humans-with-craig-wescoe
 title: Mardu Humans with Craig Wescoe
 published: '2016-05-22'
 column_slug: null

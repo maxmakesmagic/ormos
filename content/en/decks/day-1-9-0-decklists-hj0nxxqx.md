@@ -2,7 +2,6 @@
 id: hj0nxxqx
 kind: deck
 lang: en
-path: /en/decks/day-1-9-0-decklists-hj0nxxqx
 title: Day 1 9-0 Decklists
 published: 2016-05-08
 event_code: null

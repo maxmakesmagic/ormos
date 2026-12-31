@@ -2,7 +2,6 @@
 id: 9maepq7h
 kind: event
 lang: en
-path: /en/events/2020/gpmel18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-11-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ha4nt9x4
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-04-16'
 column_slug: null

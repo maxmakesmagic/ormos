@@ -2,7 +2,6 @@
 id: d2056a34
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-6
 title: 'Barcelona Diary, Part 6: I hate long goodbyes, don''t you?'
 published: '1999'
 column_slug: duelist-barcelona-diary

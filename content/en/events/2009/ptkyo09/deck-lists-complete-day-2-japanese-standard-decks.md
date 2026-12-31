@@ -2,7 +2,6 @@
 id: 7c7fypzp
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/deck-lists-complete-day-2-japanese-standard-decks
 title: 'Deck Lists: Complete Day 2 Japanese Standard Decks'
 published: null
 column_slug: null

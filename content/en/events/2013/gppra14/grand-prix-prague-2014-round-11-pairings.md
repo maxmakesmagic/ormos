@@ -2,7 +2,6 @@
 id: 1bhjw8v8
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-11-pairings
 title: Grand Prix Prague 2014 Round 11 Pairings
 published: '2014-01-11'
 column_slug: null

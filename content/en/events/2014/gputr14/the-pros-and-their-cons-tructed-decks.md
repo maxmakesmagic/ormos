@@ -2,7 +2,6 @@
 id: yhwz6431
 kind: event
 lang: en
-path: /en/events/2014/gputr14/the-pros-and-their-cons-tructed-decks
 title: THE PROS AND THEIR CONS…TRUCTED DECKS
 published: '2014-08-09'
 column_slug: null

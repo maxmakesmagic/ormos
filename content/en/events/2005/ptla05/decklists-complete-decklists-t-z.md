@@ -2,7 +2,6 @@
 id: jp2gc2q5
 kind: event
 lang: en
-path: /en/events/2005/ptla05/decklists-complete-decklists-t-z
 title: 'Decklists: Complete Decklists T-Z'
 published: null
 column_slug: null

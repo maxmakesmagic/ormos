@@ -2,7 +2,6 @@
 id: 68bcd5x0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/05-20-it-cant-be-wrong-if-it-feels-so-rite
 title: It Can't Be Wrong If It Feels So Rite
 published: '2004-05-20'
 column_slug: houseofcards

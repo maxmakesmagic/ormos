@@ -2,7 +2,6 @@
 id: rkz7ce5h
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-08-wallpaper-of-the-week-fendeep-summoner
 title: 'Wallpaper of the Week: Fendeep Summoner'
 published: '2008-02-08'
 column_slug: arcana

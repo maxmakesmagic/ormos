@@ -2,7 +2,6 @@
 id: 66gddagt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-09-steam-preorder-bonuses
 title: Steam Preorder Bonuses
 published: '2011-06-09'
 column_slug: arcana

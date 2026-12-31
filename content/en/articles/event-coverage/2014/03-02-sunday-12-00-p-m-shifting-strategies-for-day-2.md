@@ -2,7 +2,6 @@
 id: y8y7v56n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-sunday-12-00-p-m-shifting-strategies-for-day-2
 title: Sunday, 12:00 p.m. - Shifting Strategies for Day 2
 published: '2014-03-02'
 column_slug: event-coverage

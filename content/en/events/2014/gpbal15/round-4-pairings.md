@@ -2,7 +2,6 @@
 id: 25x89ba5
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a5trrp80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-10-dancing-the-two-step
 title: 'Round 10: Dancing the Two-Step'
 published: '2007-02-10'
 column_slug: event-coverage

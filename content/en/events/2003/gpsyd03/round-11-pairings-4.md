@@ -2,7 +2,6 @@
 id: d1m3z9td
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-11-pairings-4
 title: Round 11 Pairings
 published: null
 column_slug: null

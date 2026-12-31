@@ -2,7 +2,6 @@
 id: rxv0ctnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-finals-benjamin-caumes-vs-alex-mack
 title: 'Finals: Benjamin Caumes vs. Alex Mack'
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jjhmsr01
 kind: deck
 lang: en
-path: /en/decks/last-chance-trial-decklists-jjhmsr01
 title: Last Chance Trial Decklists
 published: 2017-02-11
 event_code: null

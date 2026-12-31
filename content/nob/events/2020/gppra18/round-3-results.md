@@ -2,7 +2,6 @@
 id: abms0w02
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-3-results
 title: Round 3 Results
 published: '2018-08-24'
 column_slug: null

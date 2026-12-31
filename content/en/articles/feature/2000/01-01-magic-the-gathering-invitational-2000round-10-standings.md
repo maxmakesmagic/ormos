@@ -2,7 +2,6 @@
 id: afvrp2wt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000round-10-standings
 title: 'Magic: The Gathering Invitational 2000Round 10 Standings'
 published: '2000-01-01'
 column_slug: feature

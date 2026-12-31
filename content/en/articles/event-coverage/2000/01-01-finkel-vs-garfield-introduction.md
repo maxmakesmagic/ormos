@@ -2,7 +2,6 @@
 id: qrzrg1bs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finkel-vs-garfield-introduction
 title: Finkel vs. Garfield Introduction
 published: '2000-01-01'
 column_slug: event-coverage

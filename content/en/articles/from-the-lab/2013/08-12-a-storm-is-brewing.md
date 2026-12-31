@@ -2,7 +2,6 @@
 id: 17qcb0f7
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/08-12-a-storm-is-brewing
 title: A Storm is Brewing
 published: '2013-08-12'
 column_slug: from-the-lab

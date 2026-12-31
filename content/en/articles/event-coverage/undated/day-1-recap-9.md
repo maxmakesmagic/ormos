@@ -2,7 +2,6 @@
 id: j0d0pp8d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-1-recap-9
 title: Day 1 Recap
 published: null
 column_slug: event-coverage

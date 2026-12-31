@@ -2,7 +2,6 @@
 id: 7b7xz56e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-13-feature-match-chris-benafel-vs-elizabeth-lempicki
 title: Round 13 Feature Match - Chris Benafel vs. Elizabeth Lempicki
 published: '2002-05-12'
 column_slug: event-coverage

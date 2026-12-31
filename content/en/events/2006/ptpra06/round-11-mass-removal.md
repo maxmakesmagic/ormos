@@ -2,7 +2,6 @@
 id: b5sg8y9t
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-11-mass-removal
 title: 'Round 11: Mass Removal'
 published: null
 column_slug: null

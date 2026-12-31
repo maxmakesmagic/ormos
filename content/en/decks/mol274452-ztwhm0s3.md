@@ -2,7 +2,6 @@
 id: ztwhm0s3
 kind: deck
 lang: en
-path: /en/decks/mol274452-ztwhm0s3
 title: Magic Online Premier Event Top 8 Decklists (mol274452)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 6jvm4gsk
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fkskd88d
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-22-everything-old-is-new-again
 title: Everything Old Is New Again
 published: '2005-07-22'
 column_slug: feature

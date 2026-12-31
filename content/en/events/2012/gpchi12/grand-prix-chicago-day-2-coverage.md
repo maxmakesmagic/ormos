@@ -2,7 +2,6 @@
 id: abxbzy0f
 kind: event
 lang: en
-path: /en/events/2012/gpchi12/grand-prix-chicago-day-2-coverage
 title: Grand Prix Chicago Day 2 Coverage
 published: '2012-11-11'
 column_slug: null

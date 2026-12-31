@@ -2,7 +2,6 @@
 id: w1n45155
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-12-teferi-behind-the-magic
 title: 'Teferi: Behind the Magic'
 published: '2020-06-12'
 column_slug: card-preview

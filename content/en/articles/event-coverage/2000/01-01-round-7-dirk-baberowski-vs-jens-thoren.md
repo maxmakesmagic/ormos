@@ -2,7 +2,6 @@
 id: 1g29prgq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-dirk-baberowski-vs-jens-thoren
 title: 'Round 7: Dirk Baberowski vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

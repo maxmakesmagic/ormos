@@ -2,7 +2,6 @@
 id: 1d8c9x7w
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

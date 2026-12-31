@@ -2,7 +2,6 @@
 id: m02yd60g
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-13-pods
 title: Grand Prix Lisbon 05 - Round 13 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ec7qnjcw
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/2nd-rochester-analysis-pod-2
 title: 2nd Rochester Analysis:Pod 2
 published: null
 column_slug: null

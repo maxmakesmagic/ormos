@@ -2,7 +2,6 @@
 id: d94w2hpv
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-2-destiny-unraveled
 title: 'Round 2: Destiny Unraveled'
 published: '2009-02-27'
 column_slug: null

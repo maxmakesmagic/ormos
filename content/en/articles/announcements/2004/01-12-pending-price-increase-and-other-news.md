@@ -2,7 +2,6 @@
 id: yxng2saa
 kind: article
 lang: en
-path: /en/articles/announcements/2004/01-12-pending-price-increase-and-other-news
 title: Pending Price Increase And Other News
 published: '2004-01-12'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 0nkacbtm
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-01-sketches-panoptic-mirror
 title: 'Sketches: Panoptic Mirror'
 published: '2004-03-01'
 column_slug: arcana

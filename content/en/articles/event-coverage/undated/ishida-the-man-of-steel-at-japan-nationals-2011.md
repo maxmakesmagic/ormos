@@ -2,7 +2,6 @@
 id: 578e7pda
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ishida-the-man-of-steel-at-japan-nationals-2011
 title: Ishida the Man of Steel at Japan Nationals 2011
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: '64155370'
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-16-mm-rules-hub-article-1
 title: MM rules hub article 1
 published: '2013-09-16'
 column_slug: feature

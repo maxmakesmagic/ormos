@@ -2,7 +2,6 @@
 id: 9ts6akk7
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-25-you-are-a-planeswalker
 title: You are a Planeswalker
 published: '2008-07-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: t8tr5da0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-nine-bob-maher-vs-ken-ho
 title: Feature Match Round Nine - Bob Maher vs. Ken Ho
 published: null
 column_slug: event-coverage

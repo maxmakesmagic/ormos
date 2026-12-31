@@ -2,7 +2,6 @@
 id: 5f3v2zdk
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-9-ojutai-results
 title: ROUND 9 OJUTAI RESULTS
 published: '2015-06-13'
 column_slug: null

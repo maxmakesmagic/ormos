@@ -2,7 +2,6 @@
 id: t7f4gep1
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/02-15-vintage-cube-february-2022-update
 title: Vintage Cube February 2022 Update
 published: '2022-02-15'
 column_slug: magiconline

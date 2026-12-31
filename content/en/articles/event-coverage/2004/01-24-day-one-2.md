@@ -2,7 +2,6 @@
 id: 8grty717
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-24-day-one-2
 title: 'Day One:'
 published: '2004-01-24'
 column_slug: event-coverage

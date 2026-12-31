@@ -2,7 +2,6 @@
 id: bcmp59f8
 kind: event
 lang: en
-path: /en/events/2011/usnat11/2011-u-s-national-championship-round-12-pairings
 title: 2011 U.S. National Championship - Round 12 Pairings
 published: '2011-08-06'
 column_slug: null

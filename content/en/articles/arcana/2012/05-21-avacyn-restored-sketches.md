@@ -2,7 +2,6 @@
 id: s2gf3r0b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-21-avacyn-restored-sketches
 title: Avacyn Restored Sketches
 published: '2012-05-21'
 column_slug: arcana

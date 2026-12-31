@@ -2,7 +2,6 @@
 id: zqkdpf77
 kind: event
 lang: en
-path: /en/events/2017/ptxln/pro-tour-ixalan-6-0-drafters
 title: Pro Tour Ixalan 6-0 Drafters
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: phj0y6b8
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-24-duel-decks-knights-vs-dragons-decklists
 title: 'Duel Decks: Knights vs. Dragons Decklists'
 published: '2011-03-24'
 column_slug: feature

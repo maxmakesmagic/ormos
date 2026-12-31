@@ -2,7 +2,6 @@
 id: cw45j62x
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/pro-tour-hall-of-fame-2019-ballot
 title: Pro Tour Hall of Fame 2019 Ballot
 published: null
 column_slug: event-coverage

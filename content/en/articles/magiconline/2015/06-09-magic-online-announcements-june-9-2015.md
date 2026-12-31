@@ -2,7 +2,6 @@
 id: p1hwgpz5
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-09-magic-online-announcements-june-9-2015
 title: Magic Online Announcements June 9, 2015
 published: '2015-06-09'
 column_slug: magiconline

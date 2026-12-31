@@ -2,7 +2,6 @@
 id: ds8k95xs
 kind: article
 lang: en
-path: /en/articles/arcana/2014/08-04-judge-promo-basic-lands
 title: Judge Promo Basic Lands
 published: '2014-08-04'
 column_slug: arcana

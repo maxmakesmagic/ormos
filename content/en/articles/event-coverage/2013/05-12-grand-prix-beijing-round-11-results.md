@@ -2,7 +2,6 @@
 id: 13z791xq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-12-grand-prix-beijing-round-11-results
 title: Grand Prix Beijing Round 11 Results
 published: '2013-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 56y0h75z
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-11-standings-by-player
 title: Round 11 Standings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5jp4z04n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-12-results
 title: Round 12 Results
 published: '2007-09-09'
 column_slug: event-coverage

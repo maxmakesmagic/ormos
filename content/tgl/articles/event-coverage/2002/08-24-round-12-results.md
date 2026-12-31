@@ -2,7 +2,6 @@
 id: a5v23dfv
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-12-results
 title: Round 12 Results
 published: '2002-08-24'
 column_slug: event-coverage

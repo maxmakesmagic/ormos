@@ -2,7 +2,6 @@
 id: 684cz63m
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/gp-practice-sealed-build
 title: GP Practice Sealed Build
 published: '2016-12-10'
 column_slug: null

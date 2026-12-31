@@ -2,7 +2,6 @@
 id: 95svkn1x
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-legions
 title: Legions
 published: '2008-08-08'
 column_slug: feature

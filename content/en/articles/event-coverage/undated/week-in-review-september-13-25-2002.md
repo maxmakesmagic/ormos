@@ -2,7 +2,6 @@
 id: cyxq3yny
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-september-13-25-2002
 title: 'Week In Review: September 13 - 25, 2002'
 published: null
 column_slug: event-coverage

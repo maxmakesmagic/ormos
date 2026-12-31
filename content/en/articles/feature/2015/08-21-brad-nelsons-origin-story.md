@@ -2,7 +2,6 @@
 id: thsrynds
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-21-brad-nelsons-origin-story
 title: Brad Nelson's Origin Story
 published: '2015-08-21'
 column_slug: feature

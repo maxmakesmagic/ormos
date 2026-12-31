@@ -2,7 +2,6 @@
 id: g244x7kp
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-west-valley-city
 title: Magic Origins RTPQ West Valley City
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

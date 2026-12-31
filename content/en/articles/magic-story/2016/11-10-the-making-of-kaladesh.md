@@ -2,7 +2,6 @@
 id: d7az90fr
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/11-10-the-making-of-kaladesh
 title: The Making of Kaladesh
 published: '2016-11-10'
 column_slug: magic-story

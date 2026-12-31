@@ -2,7 +2,6 @@
 id: g390tcd5
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-07-how-phyresis-works
 title: How Phyresis Works
 published: '2011-03-07'
 column_slug: arcana

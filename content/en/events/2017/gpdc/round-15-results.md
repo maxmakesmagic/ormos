@@ -2,7 +2,6 @@
 id: c6dfe435
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-09-03'
 column_slug: null

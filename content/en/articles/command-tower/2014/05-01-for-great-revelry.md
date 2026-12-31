@@ -2,7 +2,6 @@
 id: p6gpfcvy
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/05-01-for-great-revelry
 title: For Great Revelry
 published: '2014-05-01'
 column_slug: command-tower

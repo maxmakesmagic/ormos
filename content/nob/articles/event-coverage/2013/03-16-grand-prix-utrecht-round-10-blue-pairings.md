@@ -2,7 +2,6 @@
 id: 8mvgqzwa
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-16-grand-prix-utrecht-round-10-blue-pairings
 title: Grand Prix Utrecht Round 10 Blue Pairings
 published: '2013-03-16'
 column_slug: event-coverage

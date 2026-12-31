@@ -2,7 +2,6 @@
 id: vxth3z7d
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-08-27'
 column_slug: null

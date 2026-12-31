@@ -2,7 +2,6 @@
 id: qbacq0m2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-round-14-cloudy-with-a-chance-of-death-2
 title: 'Round 14: Cloudy with a Chance of Death'
 published: '2011-11-18'
 column_slug: event-coverage

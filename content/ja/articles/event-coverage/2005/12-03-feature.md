@@ -2,7 +2,6 @@
 id: tbssnm6e
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-03-feature
 title: 'Feature: 四日目総括、導かれし者たち'
 published: '2005-12-03'
 column_slug: event-coverage

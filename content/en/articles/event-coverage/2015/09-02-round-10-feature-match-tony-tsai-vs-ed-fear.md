@@ -2,7 +2,6 @@
 id: 3evbzv5x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-feature-match-tony-tsai-vs-ed-fear
 title: 'Round 10 Feature Match: Tony Tsai vs. Ed Fear'
 published: '2015-09-02'
 column_slug: event-coverage

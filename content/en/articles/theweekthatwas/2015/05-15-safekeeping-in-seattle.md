@@ -2,7 +2,6 @@
 id: hjdzm6n3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/05-15-safekeeping-in-seattle
 title: Safekeeping in Seattle
 published: '2015-05-15'
 column_slug: theweekthatwas

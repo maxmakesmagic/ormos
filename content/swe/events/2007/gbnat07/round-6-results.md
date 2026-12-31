@@ -2,7 +2,6 @@
 id: 9qgeksyd
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

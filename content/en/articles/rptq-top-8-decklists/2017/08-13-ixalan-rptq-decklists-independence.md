@@ -2,7 +2,6 @@
 id: 2c2rndvx
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-independence
 title: Ixalan RPTQ Decklists Independence
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

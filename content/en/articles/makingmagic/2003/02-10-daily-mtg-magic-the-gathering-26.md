@@ -2,7 +2,6 @@
 id: ajm95ccb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-10-daily-mtg-magic-the-gathering-26
 title: 'Daily MTG : Magic: The Gathering'
 published: '2003-02-10'
 column_slug: makingmagic

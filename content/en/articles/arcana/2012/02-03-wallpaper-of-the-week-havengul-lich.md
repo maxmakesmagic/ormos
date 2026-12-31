@@ -2,7 +2,6 @@
 id: 0wvc175q
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-03-wallpaper-of-the-week-havengul-lich
 title: 'Wallpaper of the Week: Havengul Lich'
 published: '2012-02-03'
 column_slug: arcana

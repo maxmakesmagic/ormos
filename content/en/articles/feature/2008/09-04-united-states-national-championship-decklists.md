@@ -2,7 +2,6 @@
 id: vpm6644q
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-04-united-states-national-championship-decklists
 title: United States National Championship Decklists
 published: '2008-09-04'
 column_slug: feature

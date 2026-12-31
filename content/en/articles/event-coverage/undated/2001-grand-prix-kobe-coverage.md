@@ -2,7 +2,6 @@
 id: v902zhf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-kobe-coverage
 title: 2001 GRAND PRIX KOBE COVERAGE
 published: null
 column_slug: event-coverage

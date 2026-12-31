@@ -2,7 +2,6 @@
 id: htygdph8
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-82
 title: 'Drive to Work: Episode 82'
 published: null
 column_slug: podcasts

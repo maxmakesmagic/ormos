@@ -2,7 +2,6 @@
 id: j1hzvfcd
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-15-alara-reborn-product-section
 title: Alara Reborn Product Section
 published: '2009-04-15'
 column_slug: arcana

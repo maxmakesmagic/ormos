@@ -2,7 +2,6 @@
 id: 10f6vh2j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/04-23-turning-the-sorcery-knob
 title: Turning the Sorcery Knob
 published: '2004-04-23'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: yt3fvj14
 kind: article
 lang: en
-path: /en/articles/promotions/2002/06-11-the-choice-is-yours
 title: The Choice Is Yours
 published: '2002-06-11'
 column_slug: promotions

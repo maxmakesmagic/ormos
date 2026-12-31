@@ -2,7 +2,6 @@
 id: jncgqy3a
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-puerto-rico
 title: 2011 Campeonato Nacional Puerto Rico
 published: null
 column_slug: event-coverage

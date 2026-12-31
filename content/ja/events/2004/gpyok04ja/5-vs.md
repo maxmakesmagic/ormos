@@ -2,7 +2,6 @@
 id: b0jd2nee
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/5-vs
 title: 'ラウンド 5: 吉川 祐輔 vs. 荒堀 和明'
 published: null
 column_slug: null

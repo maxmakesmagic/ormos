@@ -2,7 +2,6 @@
 id: 4zwksxnt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-19-sun-and-moon-sketches
 title: Sun and Moon Sketches
 published: '2008-06-19'
 column_slug: arcana

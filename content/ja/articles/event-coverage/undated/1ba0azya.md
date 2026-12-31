@@ -2,7 +2,6 @@
 id: 1ba0azya
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/1ba0azya
 title: でかいデッキの出来るまで
 published: null
 column_slug: event-coverage

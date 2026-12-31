@@ -2,7 +2,6 @@
 id: wy2q9vxs
 kind: deck
 lang: en
-path: /en/decks/mol70976-wy2q9vxs
 title: Magic Online Premiere Event Top 8 Decklists (mol70976)
 published: null
 event_code: null

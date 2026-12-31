@@ -2,7 +2,6 @@
 id: 2xs9r26p
 kind: event
 lang: en
-path: /en/events/2007/worlds07/quarterfinals-coming-home-to-roost
 title: 'Quarterfinals: Coming Home to Roost'
 published: null
 column_slug: null

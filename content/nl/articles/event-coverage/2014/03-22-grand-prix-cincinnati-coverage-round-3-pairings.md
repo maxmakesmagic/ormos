@@ -2,7 +2,6 @@
 id: bxm48cca
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-3-pairings
 title: Grand Prix Cincinnati Coverage Round 3 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

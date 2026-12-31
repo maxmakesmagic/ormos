@@ -2,7 +2,6 @@
 id: 27bjztth
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/06-08-massicards-doran
 title: Massicard's Doran
 published: '2009-06-08'
 column_slug: daily-deck

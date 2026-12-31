@@ -2,7 +2,6 @@
 id: fxjykt6r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-who-is-the-2007-constructed-master
 title: Who is the 2007 Constructed Master?
 published: '2007-06-29'
 column_slug: event-coverage

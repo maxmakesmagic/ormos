@@ -2,7 +2,6 @@
 id: tmft0j40
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-10-22'
 column_slug: null

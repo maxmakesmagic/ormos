@@ -2,7 +2,6 @@
 id: 330zhsh6
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2015-01-17/pauper-daily
 title: Pauper Daily
 published: '2015-01-17'
 column_slug: null

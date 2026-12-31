@@ -2,7 +2,6 @@
 id: vgjss1v4
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-4-osamu-fujita-vs-tom-haddy
 title: 'Round 4: Osamu Fujita vs. Tom Haddy'
 published: null
 column_slug: null

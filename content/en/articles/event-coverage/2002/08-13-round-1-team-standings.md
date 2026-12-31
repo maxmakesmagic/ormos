@@ -2,7 +2,6 @@
 id: azna12c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-1-team-standings
 title: Round 1 Team Standings
 published: '2002-08-13'
 column_slug: event-coverage

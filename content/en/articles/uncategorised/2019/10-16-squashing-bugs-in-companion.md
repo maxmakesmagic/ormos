@@ -2,7 +2,6 @@
 id: t576n9aq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2019/10-16-squashing-bugs-in-companion
 title: Squashing Bugs in Companion
 published: '2019-10-16'
 column_slug: uncategorised

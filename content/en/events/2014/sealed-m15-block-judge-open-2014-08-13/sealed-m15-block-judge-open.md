@@ -2,7 +2,6 @@
 id: 789r4xjx
 kind: event
 lang: en
-path: /en/events/2014/sealed-m15-block-judge-open-2014-08-13/sealed-m15-block-judge-open
 title: Sealed M15 Block Judge Open
 published: '2014-08-13'
 column_slug: null

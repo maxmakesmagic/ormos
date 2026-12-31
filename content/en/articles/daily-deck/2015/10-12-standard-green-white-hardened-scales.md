@@ -2,7 +2,6 @@
 id: bjq56anv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-12-standard-green-white-hardened-scales
 title: Standard Green-White Hardened Scales
 published: '2015-10-12'
 column_slug: daily-deck

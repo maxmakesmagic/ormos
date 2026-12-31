@@ -2,7 +2,6 @@
 id: jfq88cxw
 kind: event
 lang: en
-path: /en/events/2017/ausnat11/round-6-pairings
 title: Round 6 Pairings
 published: '2011-07-22'
 column_slug: null

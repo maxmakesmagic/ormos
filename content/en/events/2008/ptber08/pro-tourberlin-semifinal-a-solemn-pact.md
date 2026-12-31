@@ -2,7 +2,6 @@
 id: xynax1ey
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-semifinal-a-solemn-pact
 title: 'Pro Tour–Berlin Semifinal: A Solemn Pact'
 published: null
 column_slug: null

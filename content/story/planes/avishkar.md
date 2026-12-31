@@ -2,7 +2,6 @@
 id: 7e0f2f7f
 kind: story
 lang: en
-path: /story/planes/avishkar
 title: Avishkar
 published: null
 authors: []

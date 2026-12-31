@@ -2,7 +2,6 @@
 id: kakrearb
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/10-02-that-old-familiar-spell
 title: That Old Familiar Spell
 published: '2002-10-02'
 column_slug: uncommonknowledge

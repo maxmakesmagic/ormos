@@ -2,7 +2,6 @@
 id: eyavnvxd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-07-lichs-losses
 title: Lich’s Losses
 published: '2009-01-07'
 column_slug: daily-deck

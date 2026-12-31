@@ -2,7 +2,6 @@
 id: fzjyder4
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-19-announcement-week-and-weekend-recap
 title: Announcement Week and Weekend Recap
 published: '2017-06-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qymchgfj
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-8-results
 title: Round 8 Results
 published: '2018-12-06'
 column_slug: null

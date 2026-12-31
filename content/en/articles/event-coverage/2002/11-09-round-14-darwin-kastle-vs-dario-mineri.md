@@ -2,7 +2,6 @@
 id: 93mtfswv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-14-darwin-kastle-vs-dario-mineri
 title: 'Round 14: Darwin Kastle vs. Dario Mineri'
 published: '2002-11-09'
 column_slug: event-coverage

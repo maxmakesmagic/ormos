@@ -2,7 +2,6 @@
 id: awcmrmj1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-14-multicolored-multiplayer-hall-of-fame
 title: MULTICOLORED - MULTIPLAYER HALL OF FAME
 published: '2014-10-14'
 column_slug: uncategorised

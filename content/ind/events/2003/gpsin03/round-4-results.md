@@ -2,7 +2,6 @@
 id: zb3bqt3m
 kind: event
 lang: ind
-path: /ind/events/2003/gpsin03/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

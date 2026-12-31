@@ -2,7 +2,6 @@
 id: pf97z3ys
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-04-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: scz4q2qv
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-13-tcg-regionalized-slider
 title: TCG Regionalized Slider
 published: '2009-01-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 27zv9sgf
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-27-walkership-down
 title: Walkership Down
 published: '2017-01-27'
 column_slug: feature

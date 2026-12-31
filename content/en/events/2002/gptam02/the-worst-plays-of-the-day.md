@@ -2,7 +2,6 @@
 id: 10a79zav
 kind: event
 lang: en
-path: /en/events/2002/gptam02/the-worst-plays-of-the-day
 title: The Worst Plays of the Day
 published: null
 column_slug: null

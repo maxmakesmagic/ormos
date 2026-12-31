@@ -2,7 +2,6 @@
 id: ftt8ay22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-quarterfinals-enter-the-tax-man
 title: 'Quarterfinals: Enter the Tax Man'
 published: '2007-04-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r1nv61fa
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-31-planeswalkerpoints-guild-winner
 title: PlaneswalkerPoints Guild Winner
 published: '2013-05-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 002mqmy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-3-51-p-m-last-chance-prep-with-team-tcgplayer
 title: Saturday, 3:51 p.m. – Last-Chance Prep with Team TCGPlayer
 published: '2014-02-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9110z935
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-1-player-list
 title: Round 1 Player List
 published: '2005-08-27'
 column_slug: event-coverage

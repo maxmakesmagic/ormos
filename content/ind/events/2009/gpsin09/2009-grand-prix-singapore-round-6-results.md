@@ -2,7 +2,6 @@
 id: wm448arh
 kind: event
 lang: ind
-path: /ind/events/2009/gpsin09/2009-grand-prix-singapore-round-6-results
 title: '2009 Grand Prix Singapore: Round 6 Results'
 published: '2009-03-21'
 column_slug: null

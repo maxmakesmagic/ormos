@@ -2,7 +2,6 @@
 id: 5cms99m6
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-07-30'
 column_slug: null

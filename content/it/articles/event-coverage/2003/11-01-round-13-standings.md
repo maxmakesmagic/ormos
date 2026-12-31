@@ -2,7 +2,6 @@
 id: 7mw5bbft
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/11-01-round-13-standings
 title: Round 13 Standings
 published: '2003-11-01'
 column_slug: event-coverage

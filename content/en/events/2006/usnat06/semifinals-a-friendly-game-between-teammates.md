@@ -2,7 +2,6 @@
 id: mk24ds15
 kind: event
 lang: en
-path: /en/events/2006/usnat06/semifinals-a-friendly-game-between-teammates
 title: 'Semifinals: A Friendly Game Between Teammates'
 published: null
 column_slug: null

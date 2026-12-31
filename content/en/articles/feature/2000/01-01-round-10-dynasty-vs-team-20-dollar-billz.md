@@ -2,7 +2,6 @@
 id: hxvwxza3
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-dynasty-vs-team-20-dollar-billz
 title: 'Round 10: Dynasty vs. Team $20 Dollar Billz'
 published: '2000-01-01'
 column_slug: feature

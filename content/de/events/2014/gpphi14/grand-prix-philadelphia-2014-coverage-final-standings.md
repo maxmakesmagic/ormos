@@ -2,7 +2,6 @@
 id: pdkm2pqk
 kind: event
 lang: de
-path: /de/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-final-standings
 title: Grand Prix Philadelphia 2014 Coverage Final Standings
 published: '2014-04-13'
 column_slug: null

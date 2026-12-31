@@ -2,7 +2,6 @@
 id: caasgv50
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-7-blue-results
 title: Grand Prix Prague Round 7 Blue Results
 published: '2011-05-21'
 column_slug: null

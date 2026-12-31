@@ -2,7 +2,6 @@
 id: 41gmp9f9
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/08-21-from-weakest-to-strongest
 title: From Weakest To Strongest
 published: '2007-08-21'
 column_slug: seriousfun

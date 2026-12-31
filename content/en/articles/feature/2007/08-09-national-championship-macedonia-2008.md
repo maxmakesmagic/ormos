@@ -2,7 +2,6 @@
 id: 80bvj7d2
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-09-national-championship-macedonia-2008
 title: National Championship Macedonia 2008
 published: '2007-08-09'
 column_slug: feature

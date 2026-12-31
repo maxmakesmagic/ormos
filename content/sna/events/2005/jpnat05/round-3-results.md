@@ -2,7 +2,6 @@
 id: r2vxtsdv
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

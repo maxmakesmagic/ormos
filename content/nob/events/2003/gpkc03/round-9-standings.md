@@ -2,7 +2,6 @@
 id: 7z51p5vd
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

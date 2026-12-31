@@ -2,7 +2,6 @@
 id: b42pp4zp
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-19-dragons-maze
 title: Dragon's Maze
 published: '2013-09-19'
 column_slug: feature

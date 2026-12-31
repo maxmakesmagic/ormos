@@ -2,7 +2,6 @@
 id: yz12jya6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/02-11-pro-tour-paris-2011-pairings-results-and-standings
 title: Pro Tour Paris 2011 - Pairings, Results, and Standings
 published: '2011-02-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9ew4pmc4
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-9-results
 title: Round 9 Results
 published: '2010-08-21'
 column_slug: null

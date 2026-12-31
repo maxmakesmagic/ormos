@@ -2,7 +2,6 @@
 id: 9c6tys09
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/01-24-round-6-pairings
 title: Round 6 Pairings
 published: '2003-01-24'
 column_slug: event-coverage

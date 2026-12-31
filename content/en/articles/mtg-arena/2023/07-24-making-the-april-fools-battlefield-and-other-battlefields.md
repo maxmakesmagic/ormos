@@ -2,7 +2,6 @@
 id: c9m6r3jk
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/07-24-making-the-april-fools-battlefield-and-other-battlefields
 title: Making the April Fool's Battlefield and Other Battlefields
 published: '2023-07-24'
 column_slug: mtg-arena

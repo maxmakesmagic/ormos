@@ -2,7 +2,6 @@
 id: 67ge8asd
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/10-10-pro-tour-weekend
 title: Pro Tour Weekend
 published: '2014-10-10'
 column_slug: viewers-guide

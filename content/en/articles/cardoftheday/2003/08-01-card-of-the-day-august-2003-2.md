@@ -2,7 +2,6 @@
 id: tgxg5xbp
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/08-01-card-of-the-day-august-2003-2
 title: Card of the Day - August, 2003
 published: '2003-08-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: nhwhrtka
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-10-results
 title: ROUND 10 RESULTS
 published: '2015-02-07'
 column_slug: event-coverage

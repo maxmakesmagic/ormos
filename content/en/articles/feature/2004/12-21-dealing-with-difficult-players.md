@@ -2,7 +2,6 @@
 id: gp781j2r
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-21-dealing-with-difficult-players
 title: Dealing with Difficult Players
 published: '2004-12-21'
 column_slug: feature

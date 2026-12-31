@@ -2,7 +2,6 @@
 id: 9ddwmh38
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/01-18-the-evolution-of-thievery
 title: The Evolution of Thievery
 published: '2013-01-18'
 column_slug: theweekthatwas

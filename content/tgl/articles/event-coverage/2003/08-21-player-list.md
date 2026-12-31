@@ -2,7 +2,6 @@
 id: 21c6ng9b
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-player-list
 title: Player List
 published: '2003-08-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wq9ccd1w
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/07-19-the-july-19-2016-update
 title: The July 19, 2016 Update
 published: '2016-07-19'
 column_slug: daily-magic-update

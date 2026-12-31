@@ -2,7 +2,6 @@
 id: 4g1t9ekn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-pairings-by-table-4
 title: Round 10 Pairings (by Table)
 published: null
 column_slug: event-coverage

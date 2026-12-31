@@ -2,7 +2,6 @@
 id: 01xj6tz3
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-15-building-a-better-faerie-realm
 title: Building a Better Faerie Realm
 published: '2007-10-15'
 column_slug: feature

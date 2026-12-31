@@ -2,7 +2,6 @@
 id: t6krt8nm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/03-02-chaos-to-the-third
 title: Chaos to the Third
 published: '2010-03-02'
 column_slug: seriousfun

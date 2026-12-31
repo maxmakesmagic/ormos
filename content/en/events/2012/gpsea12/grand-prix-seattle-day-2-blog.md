@@ -2,7 +2,6 @@
 id: xs09ej4g
 kind: event
 lang: en
-path: /en/events/2012/gpsea12/grand-prix-seattle-day-2-blog
 title: Grand Prix Seattle Day 2 Blog
 published: '2012-03-04'
 column_slug: null

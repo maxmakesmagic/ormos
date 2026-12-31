@@ -2,7 +2,6 @@
 id: 73rgjwks
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/top-8-profile-michihisa-onoda
 title: Top 8 Profile：Michihisa Onoda
 published: '2002-06-02'
 column_slug: null

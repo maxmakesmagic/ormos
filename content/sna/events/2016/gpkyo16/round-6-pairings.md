@@ -2,7 +2,6 @@
 id: yb6sqqes
 kind: event
 lang: sna
-path: /sna/events/2016/gpkyo16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-09-10'
 column_slug: null

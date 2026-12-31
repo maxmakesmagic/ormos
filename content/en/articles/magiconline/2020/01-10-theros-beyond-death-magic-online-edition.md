@@ -2,7 +2,6 @@
 id: 48jpjvhf
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/01-10-theros-beyond-death-magic-online-edition
 title: 'Theros Beyond Death: Magic Online Edition'
 published: '2020-01-10'
 column_slug: magiconline

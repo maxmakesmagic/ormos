@@ -2,7 +2,6 @@
 id: pwbq09nz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-20-2009-magic-world-championships-blog-day-2
 title: '2009 Magic World Championships Blog: Day 2'
 published: '2009-11-20'
 column_slug: event-coverage

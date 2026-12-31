@@ -2,7 +2,6 @@
 id: w4rbp6re
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-video-preview-players-to-watch
 title: 'Video Preview: Players to Watch'
 published: '2012-05-11'
 column_slug: event-coverage

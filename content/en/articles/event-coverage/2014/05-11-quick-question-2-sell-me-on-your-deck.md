@@ -2,7 +2,6 @@
 id: 3dhtvvcq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-quick-question-2-sell-me-on-your-deck
 title: 'Quick Question #2 – Sell Me on Your Deck!'
 published: '2014-05-11'
 column_slug: event-coverage

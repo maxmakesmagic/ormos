@@ -2,7 +2,6 @@
 id: 49qdk7a6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-liverpool-2018
 title: Grand Prix Liverpool 2018
 published: null
 column_slug: event-coverage

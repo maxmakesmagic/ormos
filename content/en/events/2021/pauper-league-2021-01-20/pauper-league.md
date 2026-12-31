@@ -2,7 +2,6 @@
 id: recaq41p
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-01-20/pauper-league
 title: Pauper League
 published: '2021-01-20'
 column_slug: null

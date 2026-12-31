@@ -2,7 +2,6 @@
 id: taq1951v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-standings-by-score-12
 title: Round 6 Standings (by Score)
 published: null
 column_slug: event-coverage

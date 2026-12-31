@@ -2,7 +2,6 @@
 id: mwgv5gd8
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/05-05-building-on-a-budget-red-green-burn
 title: Building On A Budget - Red-Green Burn
 published: '2003-05-05'
 column_slug: buildingonabudget

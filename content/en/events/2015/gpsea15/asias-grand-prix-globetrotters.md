@@ -2,7 +2,6 @@
 id: a5jyv53z
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/asias-grand-prix-globetrotters
 title: Asia's Grand Prix Globetrotters
 published: '2015-11-08'
 column_slug: null

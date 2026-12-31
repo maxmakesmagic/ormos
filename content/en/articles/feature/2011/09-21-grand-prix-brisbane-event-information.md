@@ -2,7 +2,6 @@
 id: kdw7aqrf
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-21-grand-prix-brisbane-event-information
 title: Grand Prix Brisbane Event Information
 published: '2011-09-21'
 column_slug: feature

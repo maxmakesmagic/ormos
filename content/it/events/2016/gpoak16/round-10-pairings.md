@@ -2,7 +2,6 @@
 id: 1rp7g87h
 kind: event
 lang: it
-path: /it/events/2016/gpoak16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-01-10'
 column_slug: null

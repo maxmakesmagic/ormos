@@ -2,7 +2,6 @@
 id: e3wck2yf
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

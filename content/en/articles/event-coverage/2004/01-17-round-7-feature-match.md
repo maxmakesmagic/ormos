@@ -2,7 +2,6 @@
 id: wj1xnbzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-7-feature-match
 title: 'Round 7 Feature Match:'
 published: '2004-01-17'
 column_slug: event-coverage

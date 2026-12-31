@@ -2,7 +2,6 @@
 id: 4y5s689x
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-08-extended-dark-bant
 title: Extended Dark Bant
 published: '2009-04-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kerctk4s
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-6-darwin-kastle-vs-eugene-harvey
 title: 'Round 6: Darwin Kastle vs. Eugene Harvey'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2432wtxz
 kind: event
 lang: ja
-path: /ja/events/2003/shizuoka03/grand-prix-shizuoka
 title: グランプリ静岡
 published: null
 column_slug: null

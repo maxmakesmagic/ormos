@@ -2,7 +2,6 @@
 id: k6z81fy7
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-12-results
 title: 2008 Grand Prix–Denver Round 12 Results
 published: null
 column_slug: null

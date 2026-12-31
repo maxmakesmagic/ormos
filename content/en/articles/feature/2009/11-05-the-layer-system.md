@@ -2,7 +2,6 @@
 id: jv4wg4tt
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-05-the-layer-system
 title: The Layer System
 published: '2009-11-05'
 column_slug: feature

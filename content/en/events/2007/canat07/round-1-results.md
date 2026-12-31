@@ -2,7 +2,6 @@
 id: 0e8j0z9k
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

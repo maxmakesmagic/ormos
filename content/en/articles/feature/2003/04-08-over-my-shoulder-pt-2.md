@@ -2,7 +2,6 @@
 id: xz8zf8r4
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-08-over-my-shoulder-pt-2
 title: Over My Shoulder, Pt. 2
 published: '2003-04-08'
 column_slug: feature

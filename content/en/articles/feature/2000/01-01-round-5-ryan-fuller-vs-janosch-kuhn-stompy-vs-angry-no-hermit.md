@@ -2,7 +2,6 @@
 id: mr5qxkfb
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-5-ryan-fuller-vs-janosch-kuhn-stompy-vs-angry-no-hermit
 title: 'Round 5: Ryan Fuller vs. Janosch Kuhn Stompy vs. Angry No Hermit'
 published: '2000-01-01'
 column_slug: feature

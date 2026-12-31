@@ -2,7 +2,6 @@
 id: bz2w0n5k
 kind: event
 lang: en
-path: /en/events/2016/ptogw/current-pairings
 title: CURRENT PAIRINGS
 published: '2016-02-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: szb90sgs
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate-page-2
 title: Chandra's Ultimate Page 2
 published: '2007-10-22'
 column_slug: feature

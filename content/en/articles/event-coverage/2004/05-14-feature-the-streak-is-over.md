@@ -2,7 +2,6 @@
 id: sffe15jk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-feature-the-streak-is-over
 title: 'Feature: The Streak is Over'
 published: '2004-05-14'
 column_slug: event-coverage

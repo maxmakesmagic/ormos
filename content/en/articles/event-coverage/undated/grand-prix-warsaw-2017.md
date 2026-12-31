@@ -2,7 +2,6 @@
 id: pwbxajw0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-warsaw-2017
 title: Grand Prix Warsaw 2017
 published: null
 column_slug: event-coverage

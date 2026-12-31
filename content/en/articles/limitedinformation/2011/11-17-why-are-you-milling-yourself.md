@@ -2,7 +2,6 @@
 id: a1n4w1ny
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/11-17-why-are-you-milling-yourself
 title: Why Are You Milling Yourself?
 published: '2011-11-17'
 column_slug: limitedinformation

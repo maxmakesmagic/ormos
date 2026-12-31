@@ -2,7 +2,6 @@
 id: j0tcxc2f
 kind: event
 lang: nob
-path: /nob/events/2015/standard-daily-2015-05-20/standard-daily
 title: Standard Daily
 published: '2015-05-20'
 column_slug: null

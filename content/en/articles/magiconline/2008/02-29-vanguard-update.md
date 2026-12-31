@@ -2,7 +2,6 @@
 id: 029zbkkz
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/02-29-vanguard-update
 title: Vanguard Update
 published: '2008-02-29'
 column_slug: magiconline

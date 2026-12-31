@@ -2,7 +2,6 @@
 id: 5wdwz3v1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-05-round-12-results
 title: 'Round 12: Results'
 published: '2006-02-05'
 column_slug: event-coverage

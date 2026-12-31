@@ -2,7 +2,6 @@
 id: crq3v6sc
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

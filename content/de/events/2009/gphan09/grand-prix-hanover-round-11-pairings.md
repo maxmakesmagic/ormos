@@ -2,7 +2,6 @@
 id: bk6ne14s
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-11-pairings
 title: 'Grand-Prix Hanover: Round 11 Pairings'
 published: '2009-02-21'
 column_slug: null

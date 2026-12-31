@@ -2,7 +2,6 @@
 id: g3dny46a
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-22-mpl-spark-split-week-3-decklists
 title: MPL Spark Split Week 3 Decklists
 published: '2019-05-22'
 column_slug: competitive-gaming

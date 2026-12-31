@@ -2,7 +2,6 @@
 id: bf65x8cd
 kind: event
 lang: en
-path: /en/events/2013/gpden13/grand-prix-denver-round-10-results
 title: Grand Prix Denver Round 10 Results
 published: '2013-01-06'
 column_slug: null

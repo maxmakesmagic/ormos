@@ -2,7 +2,6 @@
 id: fw2460x5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-8-jc-experience-vs-burning-houses
 title: 'Round 8: JC Experience vs. Burning Houses'
 published: '2003-06-07'
 column_slug: event-coverage

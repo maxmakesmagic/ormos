@@ -2,7 +2,6 @@
 id: k5ghs82q
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

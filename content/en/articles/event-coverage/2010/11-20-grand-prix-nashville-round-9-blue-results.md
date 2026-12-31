@@ -2,7 +2,6 @@
 id: q399k242
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-9-blue-results
 title: Grand Prix-Nashville Round 9 Blue Results
 published: '2010-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xkw4j4jd
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-aggression-masters-the-meatgrinders
 title: 'Feature: Aggression Masters the Meatgrinders'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e4fd24ds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-rochester-draft-jens-thoren
 title: 'Rochester Draft: Jens Thoren'
 published: '2002-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5hnmpwvw
 kind: article
 lang: en
-path: /en/articles/announcements/2023/11-03-whats-new-on-the-list-for-the-lost-caverns-of-ixalan
 title: What's New on The List for The Lost Caverns of Ixalan
 published: '2023-11-03'
 column_slug: announcements

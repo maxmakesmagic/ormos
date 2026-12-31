@@ -2,7 +2,6 @@
 id: q22yr4h3
 kind: event
 lang: de
-path: /de/events/2014/gpphi14/grand-prix-philadelphia-2014-coverage-round-1-pairings
 title: Grand Prix Philadelphia 2014 Coverage Round 1 Pairings
 published: '2014-04-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vvz2hqs3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-9-results
 title: Grand Prix Kobe Round 9 Results
 published: '2011-04-23'
 column_slug: event-coverage

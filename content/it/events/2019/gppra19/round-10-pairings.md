@@ -2,7 +2,6 @@
 id: c35e97nj
 kind: event
 lang: it
-path: /it/events/2019/gppra19/round-10-pairings
 title: Round 10 Pairings
 published: '2019-01-09'
 column_slug: null

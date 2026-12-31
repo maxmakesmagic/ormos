@@ -2,7 +2,6 @@
 id: krbzp1qx
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2000/01-01-2001-japan-nationals-player-list
 title: 2001 Japan Nationals Player List
 published: '2000-01-01'
 column_slug: event-coverage

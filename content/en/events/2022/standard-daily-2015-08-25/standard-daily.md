@@ -2,7 +2,6 @@
 id: jgeqfdmt
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-08-25/standard-daily
 title: Standard Daily
 published: '2015-08-25'
 column_slug: null

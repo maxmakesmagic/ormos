@@ -2,7 +2,6 @@
 id: 79qr8e69
 kind: story
 lang: en
-path: /story/planeswalkers/garruk-wildspeaker
 title: GARRUK WILDSPEAKER
 published: null
 authors: []

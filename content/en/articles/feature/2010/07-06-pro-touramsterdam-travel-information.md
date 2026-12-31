@@ -2,7 +2,6 @@
 id: y6ka6cjn
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-06-pro-touramsterdam-travel-information
 title: Pro Tour–Amsterdam Travel Information
 published: '2010-07-06'
 column_slug: feature

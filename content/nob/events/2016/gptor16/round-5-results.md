@@ -2,7 +2,6 @@
 id: mzjta44a
 kind: event
 lang: nob
-path: /nob/events/2016/gptor16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-04-30'
 column_slug: null

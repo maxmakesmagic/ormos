@@ -2,7 +2,6 @@
 id: sw6d5wh9
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-12-mike-turian-vs-ed-fear
 title: 'Round 12: Mike Turian vs. Ed Fear'
 published: null
 column_slug: null

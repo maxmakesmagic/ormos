@@ -2,7 +2,6 @@
 id: yyvrjtby
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-06-01'
 column_slug: null

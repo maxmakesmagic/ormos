@@ -2,7 +2,6 @@
 id: hjnfmas0
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-final-standings
 title: Pro Tour–San Juan Final Standings
 published: '2010-05-28'
 column_slug: null

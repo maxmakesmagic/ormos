@@ -2,7 +2,6 @@
 id: 11s6w748
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/02-11-the-heroes-who-cried-battle
 title: The Heroes Who Cried Battle
 published: '2011-02-11'
 column_slug: latestdevelopments

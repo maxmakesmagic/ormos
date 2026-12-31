@@ -2,7 +2,6 @@
 id: xqpmggk7
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/03-13-facing-down-the-new-standard
 title: Facing Down the New Standard
 published: '2015-03-13'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: b30jzcgx
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-b30jzcgx
 title: Day 1 Undefeated Decklists
 published: 2015-07-05
 event_code: null

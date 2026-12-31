@@ -2,7 +2,6 @@
 id: bzbxnt3h
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-16-magic-panel-at-sdcc
 title: Magic Panel at SDCC
 published: '2015-07-16'
 column_slug: feature

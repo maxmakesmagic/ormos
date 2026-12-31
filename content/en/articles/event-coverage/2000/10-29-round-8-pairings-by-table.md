@@ -2,7 +2,6 @@
 id: jhpxczyx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-8-pairings-by-table
 title: Round 8 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

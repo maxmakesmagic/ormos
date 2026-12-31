@@ -2,7 +2,6 @@
 id: r83hehn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-feature-match-alex-borteh-vs-bryan-hubble
 title: 'Round 4 Feature Match: Alex Borteh vs. Bryan Hubble'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: h5kqzkfd
 kind: event
 lang: jav
-path: /jav/events/2003/gpsin03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 50wq4972
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/02-12-morningtide-release-events
 title: Morningtide Release Events
 published: '2008-02-12'
 column_slug: magiconline

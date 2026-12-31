@@ -2,7 +2,6 @@
 id: zd6f1mhw
 kind: event
 lang: en
-path: /en/events/2002/canat02/photo-coverage
 title: Photo Coverage
 published: null
 column_slug: null

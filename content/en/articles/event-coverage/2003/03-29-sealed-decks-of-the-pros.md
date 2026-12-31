@@ -2,7 +2,6 @@
 id: 248wqsjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-sealed-decks-of-the-pros
 title: Sealed Decks of the Pros
 published: '2003-03-29'
 column_slug: event-coverage

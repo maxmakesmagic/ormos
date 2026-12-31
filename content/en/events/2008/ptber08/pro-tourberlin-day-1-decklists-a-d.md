@@ -2,7 +2,6 @@
 id: tqyc89f5
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-day-1-decklists-a-d
 title: 'Pro Tour–Berlin Day 1 Decklists: A-D'
 published: null
 column_slug: null

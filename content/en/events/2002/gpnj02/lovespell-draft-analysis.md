@@ -2,7 +2,6 @@
 id: c8r188ek
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/lovespell-draft-analysis
 title: Lovespell Draft Analysis
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v3bjynh5
 kind: event
 lang: en
-path: /en/events/2013/gpban13/kurniadi-captures-bangkok
 title: Kurniadi Captures Bangkok!
 published: '2013-06-23'
 column_slug: null

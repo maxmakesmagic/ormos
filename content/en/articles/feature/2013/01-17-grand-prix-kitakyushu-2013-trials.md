@@ -2,7 +2,6 @@
 id: kdrv38ax
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-17-grand-prix-kitakyushu-2013-trials
 title: Grand Prix Kitakyushu 2013 Trials
 published: '2013-01-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g7qhvvts
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-dion-stratford-v-richard-grace
 title: 'Round 9: Dion Stratford v Richard Grace'
 published: null
 column_slug: null

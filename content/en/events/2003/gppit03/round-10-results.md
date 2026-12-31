@@ -2,7 +2,6 @@
 id: 2f0qmnrz
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

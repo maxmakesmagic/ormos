@@ -2,7 +2,6 @@
 id: fg5gvx8r
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-round-13-feature-match-daniel-fournier-vs-terrence-dufour
 title: ROUND 13 FEATURE MATCH - DANIEL FOURNIER VS. TERRENCE DUFOUR
 published: '2014-03-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ezcpj23a
 kind: event
 lang: en
-path: /en/events/2013/ptths13/video-deck-tech-esper-control-with-christian-calcano
 title: 'Video Deck Tech: Esper Control with Christian Calcano'
 published: '2013-10-11'
 column_slug: null

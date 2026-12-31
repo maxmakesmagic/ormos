@@ -2,7 +2,6 @@
 id: 1y5gm63b
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/semifinals-mehdi-saadi-vs-viktors-kazanskis
 title: 'Semifinals: Mehdi Saadi vs. Viktors Kazanskis'
 published: '2016-04-17'
 column_slug: null

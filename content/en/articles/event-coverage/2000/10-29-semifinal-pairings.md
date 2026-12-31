@@ -2,7 +2,6 @@
 id: g2j3q2xn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-semifinal-pairings
 title: Semifinal Pairings
 published: '2000-10-29'
 column_slug: event-coverage

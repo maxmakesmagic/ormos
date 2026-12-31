@@ -2,7 +2,6 @@
 id: 424cy0z8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-live-coverage-of-2002-houston-masters
 title: Live Coverage of 2002 Houston Masters
 published: '2002-11-08'
 column_slug: event-coverage

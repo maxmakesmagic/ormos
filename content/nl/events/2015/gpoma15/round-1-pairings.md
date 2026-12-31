@@ -2,7 +2,6 @@
 id: q20k79vr
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-01-10'
 column_slug: null

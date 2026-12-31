@@ -2,7 +2,6 @@
 id: bd00pe2f
 kind: article
 lang: en
-path: /en/articles/feature/2023/06-30-where-to-find-commander-masters-previews
 title: Where to Find Commander Masters Previews
 published: '2023-06-30'
 column_slug: feature

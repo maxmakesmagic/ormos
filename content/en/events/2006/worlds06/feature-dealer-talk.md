@@ -2,7 +2,6 @@
 id: yby1256v
 kind: event
 lang: en
-path: /en/events/2006/worlds06/feature-dealer-talk
 title: 'Feature: Dealer Talk'
 published: null
 column_slug: null

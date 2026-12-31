@@ -2,7 +2,6 @@
 id: 5tf7mkrm
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/08-03-round-12-standings
 title: Round 12 Standings
 published: '2008-08-03'
 column_slug: event-coverage

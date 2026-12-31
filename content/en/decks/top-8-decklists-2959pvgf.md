@@ -2,7 +2,6 @@
 id: 2959pvgf
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-2959pvgf
 title: Top 8 Decklists
 published: 2015-05-31
 event_code: null

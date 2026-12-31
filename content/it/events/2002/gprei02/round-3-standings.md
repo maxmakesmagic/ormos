@@ -2,7 +2,6 @@
 id: mn5zttj6
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

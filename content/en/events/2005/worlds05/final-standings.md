@@ -2,7 +2,6 @@
 id: 74bm4ak6
 kind: event
 lang: en
-path: /en/events/2005/worlds05/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4fh406vs
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-state-of-design-2013
 title: State of Design 2013
 published: '2013-11-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: paj79qy1
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-27-agents-of-artifice-promo-card
 title: Agents of Artifice Promo Card
 published: '2009-01-27'
 column_slug: arcana

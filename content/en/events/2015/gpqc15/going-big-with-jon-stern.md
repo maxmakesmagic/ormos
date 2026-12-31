@@ -2,7 +2,6 @@
 id: sxns45k4
 kind: event
 lang: en
-path: /en/events/2015/gpqc15/going-big-with-jon-stern
 title: Going Big with Jon Stern
 published: '2015-10-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vfgqy96a
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-7-standings
 title: 'Grand Prix–Houston: Round 7 Standings'
 published: '2010-04-03'
 column_slug: null

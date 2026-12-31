@@ -2,7 +2,6 @@
 id: a35e7cb3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-30-round-11-the-luck-of-rosewater
 title: 'Round 11: The Luck of Rosewater'
 published: '2007-06-30'
 column_slug: event-coverage

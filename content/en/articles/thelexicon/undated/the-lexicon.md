@@ -2,7 +2,6 @@
 id: x2ft968q
 kind: article
 lang: en
-path: /en/articles/thelexicon/undated/the-lexicon
 title: The Lexicon
 published: null
 column_slug: thelexicon

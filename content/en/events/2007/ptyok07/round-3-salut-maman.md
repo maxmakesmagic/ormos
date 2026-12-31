@@ -2,7 +2,6 @@
 id: m1jc93rc
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-3-salut-maman
 title: 'Round 3: Salut Maman!'
 published: null
 column_slug: null

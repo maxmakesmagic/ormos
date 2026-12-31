@@ -2,7 +2,6 @@
 id: nvv90r9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/bracket-2
 title: Bracket
 published: null
 column_slug: event-coverage

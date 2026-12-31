@@ -2,7 +2,6 @@
 id: qdb3f8qm
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-07-29'
 column_slug: null

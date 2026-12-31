@@ -2,7 +2,6 @@
 id: evw1w871
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-24-cunning-naya
 title: Cunning Naya
 published: '2011-01-24'
 column_slug: feature

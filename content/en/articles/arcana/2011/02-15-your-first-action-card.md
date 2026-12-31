@@ -2,7 +2,6 @@
 id: p44jmbyg
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-15-your-first-action-card
 title: Your First Action Card
 published: '2011-02-15'
 column_slug: arcana

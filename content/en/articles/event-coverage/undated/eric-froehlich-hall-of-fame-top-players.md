@@ -2,7 +2,6 @@
 id: 9p3dq9ch
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/eric-froehlich-hall-of-fame-top-players
 title: ERIC FROEHLICH - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vjw3p432
 kind: event
 lang: de
-path: /de/events/2015/ptori/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-08-01'
 column_slug: null

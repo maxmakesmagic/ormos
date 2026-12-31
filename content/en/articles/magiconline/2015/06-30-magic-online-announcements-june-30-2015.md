@@ -2,7 +2,6 @@
 id: zhxqd97w
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-30-magic-online-announcements-june-30-2015
 title: Magic Online Announcements June 30, 2015
 published: '2015-06-30'
 column_slug: magiconline

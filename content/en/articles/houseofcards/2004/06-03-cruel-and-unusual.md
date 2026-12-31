@@ -2,7 +2,6 @@
 id: ejnshk72
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/06-03-cruel-and-unusual
 title: Cruel and Unusual
 published: '2004-06-03'
 column_slug: houseofcards

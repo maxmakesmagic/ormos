@@ -2,7 +2,6 @@
 id: d6wvn6cq
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-03-grand-prix-birmingham
 title: Grand Prix - Birmingham
 published: '2004-03-03'
 column_slug: feature

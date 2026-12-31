@@ -2,7 +2,6 @@
 id: r5kyb5j0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/05-22-six-points
 title: Six Points
 published: '2007-05-22'
 column_slug: limitedinformation

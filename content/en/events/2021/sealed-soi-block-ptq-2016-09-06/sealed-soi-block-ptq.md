@@ -2,7 +2,6 @@
 id: jmp6mtdz
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-ptq-2016-09-06/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-09-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 939fkgty
 kind: event
 lang: en
-path: /en/events/2005/gpsing05/grand-prix-singapore-05-round-3-pairings
 title: Grand Prix Singapore 05 - Round 3 Pairings
 published: null
 column_slug: null

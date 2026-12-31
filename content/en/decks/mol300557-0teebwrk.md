@@ -2,7 +2,6 @@
 id: 0teebwrk
 kind: deck
 lang: en
-path: /en/decks/mol300557-0teebwrk
 title: Magic Online Premier Event Top 8 Decklists (mol300557)
 published: null
 event_code: null

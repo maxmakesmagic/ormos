@@ -2,7 +2,6 @@
 id: m7a7yqd2
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/patrick-chapin-vs-gabriel-nassif
 title: '準決勝: Patrick Chapin(アメリカ) vs. Gabriel Nassif(フランス)'
 published: null
 column_slug: event-coverage

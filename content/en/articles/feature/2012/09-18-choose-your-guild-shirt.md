@@ -2,7 +2,6 @@
 id: e1b5k9n7
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-18-choose-your-guild-shirt
 title: Choose Your Guild Shirt!
 published: '2012-09-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5sbnnfxj
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-10-extra-pulled-from-the-archives
 title: Extra Pulled from the Archives
 published: '2010-05-10'
 column_slug: feature

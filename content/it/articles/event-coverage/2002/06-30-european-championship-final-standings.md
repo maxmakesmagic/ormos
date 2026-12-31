@@ -2,7 +2,6 @@
 id: 43wbnje0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-30-european-championship-final-standings
 title: European Championship Final Standings
 published: '2002-06-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 82fr5wmn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/12-28-dirty-laundry
 title: Dirty Laundry
 published: '2012-12-28'
 column_slug: theweekthatwas

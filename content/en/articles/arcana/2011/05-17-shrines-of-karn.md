@@ -2,7 +2,6 @@
 id: 0fmveh3j
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-17-shrines-of-karn
 title: Shrines of Karn
 published: '2011-05-17'
 column_slug: arcana

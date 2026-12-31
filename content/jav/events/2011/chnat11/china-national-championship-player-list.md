@@ -2,7 +2,6 @@
 id: brv4pqbm
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-player-list
 title: China National Championship Player List
 published: '2011-07-01'
 column_slug: null

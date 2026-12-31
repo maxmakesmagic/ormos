@@ -2,7 +2,6 @@
 id: jrsbdbj4
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-02-magic-game-day-sweepstakes
 title: Magic Game Day Sweepstakes
 published: '2007-07-02'
 column_slug: arcana

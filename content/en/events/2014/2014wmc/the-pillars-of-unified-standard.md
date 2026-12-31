@@ -2,7 +2,6 @@
 id: qd9rsgb3
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/the-pillars-of-unified-standard
 title: THE PILLARS OF UNIFIED STANDARD
 published: '2014-12-05'
 column_slug: null

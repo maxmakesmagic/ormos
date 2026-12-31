@@ -2,7 +2,6 @@
 id: peak9nnf
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-quarterfinals-the-tezzeret-blues
 title: 'Pro Tour–Berlin Quarterfinals: The Tezzeret Blues'
 published: null
 column_slug: null

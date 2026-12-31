@@ -2,7 +2,6 @@
 id: x8nfey64
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-spectacular-tentacular
 title: 'Feature: Spectacular Tentacular'
 published: '2011-09-02'
 column_slug: null

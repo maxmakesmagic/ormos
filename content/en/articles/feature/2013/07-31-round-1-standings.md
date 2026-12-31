@@ -2,7 +2,6 @@
 id: 012fdbge
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-1-standings
 title: ROUND 1 STANDINGS
 published: '2013-07-31'
 column_slug: feature

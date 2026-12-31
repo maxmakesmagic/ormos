@@ -2,7 +2,6 @@
 id: 9gzk0cv2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/07-04-its-a-zur-thing
 title: It’s A Zur Thing
 published: '2006-07-04'
 column_slug: seriousfun

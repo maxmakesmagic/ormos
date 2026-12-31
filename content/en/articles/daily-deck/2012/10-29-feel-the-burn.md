@@ -2,7 +2,6 @@
 id: bhdt527x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-29-feel-the-burn
 title: Feel the Burn
 published: '2012-10-29'
 column_slug: daily-deck

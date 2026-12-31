@@ -2,7 +2,6 @@
 id: qe73csdk
 kind: event
 lang: jav
-path: /jav/events/2003/natjp03/2003-japan-national-championships-photo-coverage
 title: 2003 Japan National Championships Photo Coverage
 published: null
 column_slug: null

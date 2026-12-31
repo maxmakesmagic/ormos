@@ -2,7 +2,6 @@
 id: rhgvfsdp
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-13-announcing-official-magic-merchandise-for-europe
 title: Announcing Official Magic Merchandise for Europe
 published: '2018-04-13'
 column_slug: feature

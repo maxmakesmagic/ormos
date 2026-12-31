@@ -2,7 +2,6 @@
 id: r2vsavbf
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-deck-tech-sins-of-the-past-with-simon-bertiou-modern
 title: 'Video Deck Tech: Sins of the Past with Simon Bertiou (Modern)'
 published: '2011-11-19'
 column_slug: null

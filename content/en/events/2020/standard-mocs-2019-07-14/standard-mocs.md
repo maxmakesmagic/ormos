@@ -2,7 +2,6 @@
 id: txx6wvt4
 kind: event
 lang: en
-path: /en/events/2020/standard-mocs-2019-07-14/standard-mocs
 title: Standard MOCS
 published: '2019-07-14'
 column_slug: null

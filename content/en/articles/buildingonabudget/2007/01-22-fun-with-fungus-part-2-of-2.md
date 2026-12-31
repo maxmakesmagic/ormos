@@ -2,7 +2,6 @@
 id: 2tv38heh
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/01-22-fun-with-fungus-part-2-of-2
 title: Fun With Fungus (Part 2 of 2)
 published: '2007-01-22'
 column_slug: buildingonabudget

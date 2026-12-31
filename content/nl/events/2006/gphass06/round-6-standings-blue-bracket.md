@@ -2,7 +2,6 @@
 id: 6sfm0z23
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-6-standings-blue-bracket
 title: 'Round 6: Standings (Blue Bracket)'
 published: null
 column_slug: null

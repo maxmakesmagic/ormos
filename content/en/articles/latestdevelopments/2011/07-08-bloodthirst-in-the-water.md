@@ -2,7 +2,6 @@
 id: dkk0v12v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/07-08-bloodthirst-in-the-water
 title: Bloodthirst in the Water
 published: '2011-07-08'
 column_slug: latestdevelopments

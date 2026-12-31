@@ -2,7 +2,6 @@
 id: 56q2hkj6
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-5-too-many-togs
 title: 'Round 5: Too Many Togs'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 710661s2
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

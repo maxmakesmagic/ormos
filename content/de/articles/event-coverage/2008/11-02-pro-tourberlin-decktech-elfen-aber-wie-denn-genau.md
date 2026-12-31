@@ -2,7 +2,6 @@
 id: tb6pprtw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-02-pro-tourberlin-decktech-elfen-aber-wie-denn-genau
 title: 'Pro Tour–Berlin Decktech: Elfen! Aber wie denn genau?'
 published: '2008-11-02'
 column_slug: event-coverage

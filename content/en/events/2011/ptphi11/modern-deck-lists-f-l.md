@@ -2,7 +2,6 @@
 id: h1ac2hbq
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/modern-deck-lists-f-l
 title: Modern Deck Lists, F-L
 published: '2011-09-04'
 column_slug: null

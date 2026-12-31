@@ -2,7 +2,6 @@
 id: rj3p6jvf
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-4-iwan-tan-vs-nicolai-herzog
 title: 'Round 4: Iwan Tan vs. Nicolai Herzog'
 published: null
 column_slug: null

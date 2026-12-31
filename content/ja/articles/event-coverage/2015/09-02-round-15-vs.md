@@ -2,7 +2,6 @@
 id: rzrw6h9z
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-15-vs
 title: 'Round 15: 伊藤賢士朗 vs. 中村修平'
 published: '2015-09-02'
 column_slug: event-coverage

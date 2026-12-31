@@ -2,7 +2,6 @@
 id: 820f6enp
 kind: event
 lang: it
-path: /it/events/2015/gpman15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-01-04'
 column_slug: null

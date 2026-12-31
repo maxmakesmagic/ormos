@@ -2,7 +2,6 @@
 id: v5ax0er4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/03-25-grand-prix-mexico-city-round-12-results
 title: Grand Prix Mexico City Round 12 Results
 published: '2012-03-25'
 column_slug: event-coverage

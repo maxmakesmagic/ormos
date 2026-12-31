@@ -2,7 +2,6 @@
 id: f6wh4zfw
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/masters-top-8-by-event
 title: MASTERS TOP 8 BY EVENT
 published: null
 column_slug: event-coverage

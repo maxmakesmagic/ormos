@@ -2,7 +2,6 @@
 id: n36ngq76
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/05-30-a-future-for-ffl-articles
 title: A Future for FFL Articles
 published: '2003-05-30'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: xcgfxy28
 kind: event
 lang: de
-path: /de/events/2007/gprich06/round-14-pairings
 title: 'Round 14: Pairings'
 published: null
 column_slug: null

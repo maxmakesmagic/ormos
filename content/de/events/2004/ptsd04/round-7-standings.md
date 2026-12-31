@@ -2,7 +2,6 @@
 id: 7spw71v7
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

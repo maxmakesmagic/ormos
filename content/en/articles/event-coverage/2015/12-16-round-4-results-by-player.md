@@ -2,7 +2,6 @@
 id: 4ypka2bt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-4-results-by-player
 title: Round 4 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

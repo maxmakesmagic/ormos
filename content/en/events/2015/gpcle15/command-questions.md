@@ -2,7 +2,6 @@
 id: 8jddms9f
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/command-questions
 title: COMMAND QUESTIONS
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p8hrgdga
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-30-top-5-cards
 title: TOP 5 CARDS
 published: '2014-03-30'
 column_slug: feature

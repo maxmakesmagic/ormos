@@ -2,7 +2,6 @@
 id: h1ca1pqj
 kind: event
 lang: sna
-path: /sna/events/2015/gpkyo15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-04-18'
 column_slug: null

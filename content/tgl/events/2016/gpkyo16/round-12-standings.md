@@ -2,7 +2,6 @@
 id: 1y5g8csv
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-09-11'
 column_slug: null

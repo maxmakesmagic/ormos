@@ -2,7 +2,6 @@
 id: dp2v5h1h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghairound-15-pairings
 title: Grand Prix ShanghaiRound 15 Pairings
 published: '2012-07-29'
 column_slug: event-coverage

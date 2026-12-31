@@ -2,7 +2,6 @@
 id: kaa2b42p
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-28-zendikar-theme-decks
 title: Zendikar Theme Decks
 published: '2009-09-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f9143242
 kind: event
 lang: en
-path: /en/events/2002/gptam02/draft-2-antonino-de-rosa
 title: 'Draft 2: Antonino De Rosa'
 published: null
 column_slug: null

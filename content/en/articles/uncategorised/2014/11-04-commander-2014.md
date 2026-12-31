@@ -2,7 +2,6 @@
 id: 88p4vwr4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/11-04-commander-2014
 title: COMMANDER 2014
 published: '2014-11-04'
 column_slug: uncategorised

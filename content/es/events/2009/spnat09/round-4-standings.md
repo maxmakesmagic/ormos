@@ -2,7 +2,6 @@
 id: fj03beqb
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-4-standings
 title: Round 4 Standings
 published: '2009-07-18'
 column_slug: null

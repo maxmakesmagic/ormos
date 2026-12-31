@@ -2,7 +2,6 @@
 id: jzafefbp
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-8-gary-wise-vs-antoine-ruel
 title: 'Round 8: Gary Wise vs. Antoine Ruel'
 published: null
 column_slug: null

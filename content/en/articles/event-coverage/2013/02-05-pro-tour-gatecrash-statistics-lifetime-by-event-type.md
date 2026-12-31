@@ -2,7 +2,6 @@
 id: yq228fjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-by-event-type
 title: 'Pro Tour Gatecrash Statistics: Lifetime by Event Type'
 published: '2013-02-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hbaz0t8f
 kind: event
 lang: nob
-path: /nob/events/2011/gppro11/grand-prix-providence-blue-round-9-pairings
 title: Grand Prix Providence Blue Round 9 Pairings
 published: '2011-05-28'
 column_slug: null

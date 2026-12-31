@@ -2,7 +2,6 @@
 id: kwqznef2
 kind: event
 lang: en
-path: /en/events/2019/gpseattle19/grand-prix-seattle-2019-final-standings
 title: Grand Prix Seattle 2019 Final Standings
 published: '2019-06-26'
 column_slug: null

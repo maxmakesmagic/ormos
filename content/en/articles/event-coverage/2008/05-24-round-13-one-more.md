@@ -2,7 +2,6 @@
 id: jrfrww1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-13-one-more
 title: 'Round 13: "One More!"'
 published: '2008-05-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0jvhrkd9
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-day-1-coverage
 title: Grand Prix Salt Lake City Day 1 Coverage
 published: '2012-04-01'
 column_slug: null

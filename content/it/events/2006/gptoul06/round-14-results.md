@@ -2,7 +2,6 @@
 id: 6stz1vdc
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

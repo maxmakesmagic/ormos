@@ -2,7 +2,6 @@
 id: tfvwq8xm
 kind: event
 lang: en
-path: /en/events/2004/default/ptq-travel-award-information
 title: PTQ Travel Award Information
 published: null
 column_slug: null

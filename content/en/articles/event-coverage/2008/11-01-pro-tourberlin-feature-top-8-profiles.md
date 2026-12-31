@@ -2,7 +2,6 @@
 id: rft4sm2y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-feature-top-8-profiles
 title: 'Pro Tour–Berlin Feature: Top 8 Profiles'
 published: '2008-11-01'
 column_slug: event-coverage

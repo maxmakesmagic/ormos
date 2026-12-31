@@ -2,7 +2,6 @@
 id: 43ns60w7
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-8-razor-thin-margins
 title: 'Round 8: Razor-Thin Margins'
 published: '2013-05-17'
 column_slug: null

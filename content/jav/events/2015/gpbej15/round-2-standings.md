@@ -2,7 +2,6 @@
 id: 09sg75tm
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-2-standings
 title: Round 2 Standings
 published: '2015-10-24'
 column_slug: null

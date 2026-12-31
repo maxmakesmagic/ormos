@@ -2,7 +2,6 @@
 id: b6thx2a8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-1-hood-rich-vs-evil-inc
 title: 'Round 1: Hood Rich vs. Evil Inc.'
 published: '2002-09-27'
 column_slug: event-coverage

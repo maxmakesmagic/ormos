@@ -2,7 +2,6 @@
 id: f6tv5yqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-gateway-round-1-results
 title: Gateway Round 1 Results
 published: '2003-05-08'
 column_slug: event-coverage

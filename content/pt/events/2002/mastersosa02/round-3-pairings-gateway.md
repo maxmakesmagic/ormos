@@ -2,7 +2,6 @@
 id: 46v2we0y
 kind: event
 lang: pt
-path: /pt/events/2002/mastersosa02/round-3-pairings-gateway
 title: Round 3 Pairings - Gateway
 published: null
 column_slug: null

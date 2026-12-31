@@ -2,7 +2,6 @@
 id: 3c4wq72z
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-16-magic-the-gathering-commander
 title: 'Magic: The Gathering Commander'
 published: '2011-03-16'
 column_slug: feature

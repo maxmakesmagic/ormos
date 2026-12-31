@@ -2,7 +2,6 @@
 id: kbb1xq27
 kind: article
 lang: en
-path: /en/articles/feature/2001/12-13-lexicon
 title: Lexicon
 published: '2001-12-13'
 column_slug: feature

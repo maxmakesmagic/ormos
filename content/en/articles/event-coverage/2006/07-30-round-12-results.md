@@ -2,7 +2,6 @@
 id: vmzttpdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-round-12-results
 title: Round 12 Results
 published: '2006-07-30'
 column_slug: event-coverage

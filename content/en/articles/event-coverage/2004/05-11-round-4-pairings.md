@@ -2,7 +2,6 @@
 id: q7bbtxj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-round-4-pairings
 title: Round 4 Pairings
 published: '2004-05-11'
 column_slug: event-coverage

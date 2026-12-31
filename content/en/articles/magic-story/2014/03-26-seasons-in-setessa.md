@@ -2,7 +2,6 @@
 id: dghtvk6h
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/03-26-seasons-in-setessa
 title: Seasons in Setessa
 published: '2014-03-26'
 column_slug: magic-story

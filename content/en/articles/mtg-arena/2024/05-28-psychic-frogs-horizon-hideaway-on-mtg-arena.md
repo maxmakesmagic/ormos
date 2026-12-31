@@ -2,7 +2,6 @@
 id: 39xw6nf0
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/05-28-psychic-frogs-horizon-hideaway-on-mtg-arena
 title: Psychic Frog's Horizon Hideaway on MTG Arena
 published: '2024-05-28'
 column_slug: mtg-arena

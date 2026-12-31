@@ -2,7 +2,6 @@
 id: rqw4g6jf
 kind: article
 lang: en
-path: /en/articles/feature/2019/05-09-a-dream-collaboration-magic-and-yoshitaka-amano
 title: 'A Dream Collaboration: Magic and Yoshitaka Amano'
 published: '2019-05-09'
 column_slug: feature

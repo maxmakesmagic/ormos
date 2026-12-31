@@ -2,7 +2,6 @@
 id: bywhemqr
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/03-17-know-your-enemy
 title: Know Your Enemy
 published: '2010-03-17'
 column_slug: buildingonabudget

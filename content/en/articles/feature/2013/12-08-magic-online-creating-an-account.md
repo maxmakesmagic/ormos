@@ -2,7 +2,6 @@
 id: 5zmefhad
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-08-magic-online-creating-an-account
 title: 'Magic Online: Creating an Account'
 published: '2013-12-08'
 column_slug: feature

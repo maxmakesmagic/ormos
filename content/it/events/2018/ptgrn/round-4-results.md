@@ -2,7 +2,6 @@
 id: 085mhz51
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-4-results
 title: Round 4 Results
 published: '2018-11-07'
 column_slug: null

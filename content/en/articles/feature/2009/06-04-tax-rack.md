@@ -2,7 +2,6 @@
 id: krnkax4v
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-04-tax-rack
 title: Tax Rack
 published: '2009-06-04'
 column_slug: feature

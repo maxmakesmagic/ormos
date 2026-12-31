@@ -2,7 +2,6 @@
 id: 105rd339
 kind: event
 lang: nl
-path: /nl/events/2015/gpmia15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-03-07'
 column_slug: null

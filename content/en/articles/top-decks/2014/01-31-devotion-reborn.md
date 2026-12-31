@@ -2,7 +2,6 @@
 id: 0417zyzh
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/01-31-devotion-reborn
 title: Devotion Reborn
 published: '2014-01-31'
 column_slug: top-decks

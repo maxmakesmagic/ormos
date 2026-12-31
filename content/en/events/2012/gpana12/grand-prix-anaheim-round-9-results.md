@@ -2,7 +2,6 @@
 id: eb9p1fs3
 kind: event
 lang: en
-path: /en/events/2012/gpana12/grand-prix-anaheim-round-9-results
 title: Grand Prix Anaheim Round 9 Results
 published: '2012-05-26'
 column_slug: null

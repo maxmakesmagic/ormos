@@ -2,7 +2,6 @@
 id: 1zx3tsc4
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

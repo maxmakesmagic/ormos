@@ -2,7 +2,6 @@
 id: hvkka81p
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-06-30/vintage-league
 title: Vintage League
 published: '2019-06-30'
 column_slug: null

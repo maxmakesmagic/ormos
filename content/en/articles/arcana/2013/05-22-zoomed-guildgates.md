@@ -2,7 +2,6 @@
 id: 8ma75y0x
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-22-zoomed-guildgates
 title: Zoomed Guildgates
 published: '2013-05-22'
 column_slug: arcana

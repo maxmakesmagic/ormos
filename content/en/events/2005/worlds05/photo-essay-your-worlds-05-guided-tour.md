@@ -2,7 +2,6 @@
 id: 1es345pz
 kind: event
 lang: en
-path: /en/events/2005/worlds05/photo-essay-your-worlds-05-guided-tour
 title: 'Photo Essay: Your Worlds ''05 Guided Tour'
 published: null
 column_slug: null

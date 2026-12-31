@@ -2,7 +2,6 @@
 id: 1gp0723b
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/gateway-deck-analysis-three-two-one-ignition
 title: Gateway Deck Analysis Three...two...one...Ignition
 published: null
 column_slug: null

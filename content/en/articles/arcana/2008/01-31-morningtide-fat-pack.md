@@ -2,7 +2,6 @@
 id: kz0hgpp7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-31-morningtide-fat-pack
 title: Morningtide Fat Pack
 published: '2008-01-31'
 column_slug: arcana

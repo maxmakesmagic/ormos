@@ -2,7 +2,6 @@
 id: 2tq24xnj
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-08-mtg-arena-announcements-january-8-2024
 title: MTG Arena Announcements – January 8, 2024
 published: '2024-01-08'
 column_slug: mtg-arena

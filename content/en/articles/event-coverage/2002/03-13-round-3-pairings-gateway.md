@@ -2,7 +2,6 @@
 id: r1n46ezt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-round-3-pairings-gateway
 title: Round 3 Pairings - Gateway
 published: '2002-03-13'
 column_slug: event-coverage

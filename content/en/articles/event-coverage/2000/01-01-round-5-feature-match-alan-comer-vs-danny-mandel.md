@@ -2,7 +2,6 @@
 id: 834akp95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-alan-comer-vs-danny-mandel
 title: 'Round 5 Feature Match: Alan Comer vs. Danny Mandel'
 published: '2000-01-01'
 column_slug: event-coverage

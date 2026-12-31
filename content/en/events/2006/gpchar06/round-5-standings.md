@@ -2,7 +2,6 @@
 id: aj2c66wk
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7b16xzgw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-18-grand-prix-new-jersey-2014-winning-decklist
 title: GRAND PRIX NEW JERSEY 2014 WINNING DECKLIST
 published: '2014-11-18'
 column_slug: daily-deck

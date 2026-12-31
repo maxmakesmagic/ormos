@@ -2,7 +2,6 @@
 id: v3sngpam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-08-day-1-coverage-of-super-sunday-series-championship
 title: Day 1 Coverage of Super Sunday Series Championship
 published: '2014-02-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xbj61p36
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-semifinals-kazuki-kato-vs-yuichi-yamagishi
 title: 'Semifinals: Kazuki Kato vs. Yuichi Yamagishi'
 published: '2003-08-23'
 column_slug: event-coverage

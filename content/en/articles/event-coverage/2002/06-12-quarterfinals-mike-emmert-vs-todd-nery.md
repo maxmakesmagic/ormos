@@ -2,7 +2,6 @@
 id: zskahrcd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-quarterfinals-mike-emmert-vs-todd-nery
 title: 'Quarterfinals: Mike Emmert vs. Todd Nery'
 published: '2002-06-12'
 column_slug: event-coverage

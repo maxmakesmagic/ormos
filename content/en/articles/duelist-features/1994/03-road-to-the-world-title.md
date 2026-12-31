@@ -2,7 +2,6 @@
 id: e9a49375
 kind: article
 lang: en
-path: /en/articles/duelist-features/1994/03-road-to-the-world-title
 title: Road to the World Title
 published: '1994'
 column_slug: duelist-features

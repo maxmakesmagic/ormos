@@ -2,7 +2,6 @@
 id: r7mz98zv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-13-results
 title: Round 13 Results
 published: '2007-02-10'
 column_slug: event-coverage

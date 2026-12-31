@@ -2,7 +2,6 @@
 id: mdmbq5y2
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-10-19'
 column_slug: null

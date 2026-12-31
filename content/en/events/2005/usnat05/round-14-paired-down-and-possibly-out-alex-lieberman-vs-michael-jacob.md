@@ -2,7 +2,6 @@
 id: nsf34m0k
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-14-paired-down-and-possibly-out-alex-lieberman-vs-michael-jacob
 title: 'Round 14: Paired Down, and Possibly Out: Alex Lieberman vs. Michael Jacob'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9pchq2nz
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/semifinals-shota-yasooka-blue-black-control-vs-ondrej-strasky-green-devotion
 title: 'Semifinals: Shota Yasooka (Blue-Black Control) vs. Ondrej Strasky (Green Devotion)'
 published: '2015-04-12'
 column_slug: null

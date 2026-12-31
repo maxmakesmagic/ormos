@@ -2,7 +2,6 @@
 id: 391q7rpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-04-modern-deck-lists-f-l
 title: Modern Deck Lists, F-L
 published: '2011-09-04'
 column_slug: event-coverage

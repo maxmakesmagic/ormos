@@ -2,7 +2,6 @@
 id: hzjwmqvc
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-22-modern-super-league-episode-2
 title: Modern Super League Episode 2
 published: '2015-09-22'
 column_slug: magiconline

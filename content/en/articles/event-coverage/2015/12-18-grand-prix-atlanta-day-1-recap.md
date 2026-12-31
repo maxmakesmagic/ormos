@@ -2,7 +2,6 @@
 id: jrtb0dhg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-grand-prix-atlanta-day-1-recap
 title: Grand Prix Atlanta Day 1 Recap
 published: '2015-12-18'
 column_slug: event-coverage

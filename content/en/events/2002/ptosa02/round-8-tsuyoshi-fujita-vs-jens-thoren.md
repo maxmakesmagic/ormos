@@ -2,7 +2,6 @@
 id: 9qqa0yxx
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-8-tsuyoshi-fujita-vs-jens-thoren
 title: 'Round 8: Tsuyoshi Fujita vs. Jens Thoren'
 published: null
 column_slug: null

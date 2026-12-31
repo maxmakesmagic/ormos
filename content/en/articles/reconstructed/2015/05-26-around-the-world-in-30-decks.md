@@ -2,7 +2,6 @@
 id: 5v055jpr
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/05-26-around-the-world-in-30-decks
 title: Around the World in 30 Decks
 published: '2015-05-26'
 column_slug: reconstructed

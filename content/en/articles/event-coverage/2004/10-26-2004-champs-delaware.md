@@ -2,7 +2,6 @@
 id: 6r4ry60y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-26-2004-champs-delaware
 title: '2004 Champs: Delaware'
 published: '2004-10-26'
 column_slug: event-coverage

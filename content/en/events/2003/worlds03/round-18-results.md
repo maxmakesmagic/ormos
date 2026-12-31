@@ -2,7 +2,6 @@
 id: 8r8kdy73
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-18-results
 title: Round 18 Results
 published: null
 column_slug: null

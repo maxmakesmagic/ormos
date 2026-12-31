@@ -2,7 +2,6 @@
 id: 562k1b3e
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-10-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vk0b8ect
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-07-nicol-bolas-control
 title: Nicol Bolas Control
 published: '2011-07-07'
 column_slug: feature

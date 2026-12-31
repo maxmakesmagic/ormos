@@ -2,7 +2,6 @@
 id: 4wdsfp58
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-player-breakdown
 title: Player Breakdown
 published: '2002-04-06'
 column_slug: event-coverage

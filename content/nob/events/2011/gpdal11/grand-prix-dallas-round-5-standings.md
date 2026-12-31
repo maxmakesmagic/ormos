@@ -2,7 +2,6 @@
 id: m1smxvvm
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-5-standings
 title: Grand Prix Dallas Round 5 Standings
 published: '2011-04-09'
 column_slug: null

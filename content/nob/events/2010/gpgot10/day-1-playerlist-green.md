@@ -2,7 +2,6 @@
 id: z9nxp2qa
 kind: event
 lang: nob
-path: /nob/events/2010/gpgot10/day-1-playerlist-green
 title: Day 1 Playerlist Green
 published: '2010-08-29'
 column_slug: null

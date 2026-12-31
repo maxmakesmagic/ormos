@@ -2,7 +2,6 @@
 id: gtzaybxf
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2015-12-25/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-25'
 column_slug: null

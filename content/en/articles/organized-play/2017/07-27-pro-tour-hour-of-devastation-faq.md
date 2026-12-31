@@ -2,7 +2,6 @@
 id: y1ns5jnn
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-27-pro-tour-hour-of-devastation-faq
 title: Pro Tour Hour of Devastation FAQ
 published: '2017-07-27'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: c8qpfecc
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-01-29'
 column_slug: null

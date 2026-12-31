@@ -2,7 +2,6 @@
 id: g2d3ynpb
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

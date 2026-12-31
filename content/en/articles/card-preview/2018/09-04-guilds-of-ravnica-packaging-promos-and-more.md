@@ -2,7 +2,6 @@
 id: cdcytx72
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/09-04-guilds-of-ravnica-packaging-promos-and-more
 title: Guilds of Ravnica Packaging, Promos, and More
 published: '2018-09-04'
 column_slug: card-preview

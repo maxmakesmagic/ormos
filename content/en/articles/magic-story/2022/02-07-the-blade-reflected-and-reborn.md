@@ -2,7 +2,6 @@
 id: 45hz1kmk
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/02-07-the-blade-reflected-and-reborn
 title: The Blade Reflected and Reborn
 published: '2022-02-07'
 column_slug: magic-story

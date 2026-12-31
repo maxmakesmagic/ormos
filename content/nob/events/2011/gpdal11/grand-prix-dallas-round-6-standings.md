@@ -2,7 +2,6 @@
 id: 21pm67my
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-6-standings
 title: Grand Prix Dallas Round 6 Standings
 published: '2011-04-09'
 column_slug: null

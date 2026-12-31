@@ -2,7 +2,6 @@
 id: 16gyqwq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-13-pairings
 title: Grand Prix Las Vegas Round 13 Pairings
 published: '2013-06-23'
 column_slug: event-coverage

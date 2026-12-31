@@ -2,7 +2,6 @@
 id: faa459fg
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2021-12-17/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-12-17'
 column_slug: null

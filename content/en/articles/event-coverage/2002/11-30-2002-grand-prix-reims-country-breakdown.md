@@ -2,7 +2,6 @@
 id: kt7dfppy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-30-2002-grand-prix-reims-country-breakdown
 title: 2002 Grand Prix Reims Country Breakdown
 published: '2002-11-30'
 column_slug: event-coverage

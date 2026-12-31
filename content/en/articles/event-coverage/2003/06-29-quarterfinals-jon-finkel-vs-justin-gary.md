@@ -2,7 +2,6 @@
 id: g9dk4xj0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-jon-finkel-vs-justin-gary
 title: 'Quarterfinals: Jon Finkel vs. Justin Gary'
 published: '2003-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b1nxygf6
 kind: event
 lang: de
-path: /de/events/2016/ptemn/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-08-05'
 column_slug: null

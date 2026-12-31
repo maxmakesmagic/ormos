@@ -2,7 +2,6 @@
 id: jv6w6z07
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-finals-2011-season-gateway-4-winners
 title: The Finals 2011 Season Gateway 4 Winners
 published: null
 column_slug: event-coverage

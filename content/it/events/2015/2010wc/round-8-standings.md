@@ -2,7 +2,6 @@
 id: pf2gs9bc
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-8-standings
 title: Round 8 Standings
 published: '2010-12-10'
 column_slug: null

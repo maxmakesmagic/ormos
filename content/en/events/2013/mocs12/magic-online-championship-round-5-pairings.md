@@ -2,7 +2,6 @@
 id: kj82z57s
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-5-pairings
 title: Magic Online Championship Round 5 Pairings
 published: '2013-02-22'
 column_slug: null

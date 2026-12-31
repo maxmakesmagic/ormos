@@ -2,7 +2,6 @@
 id: ncpe4916
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-9-results-by-team
 title: Round 9 Results (by Team)
 published: null
 column_slug: feature

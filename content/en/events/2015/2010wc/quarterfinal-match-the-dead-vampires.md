@@ -2,7 +2,6 @@
 id: d0et3npv
 kind: event
 lang: en
-path: /en/events/2015/2010wc/quarterfinal-match-the-dead-vampires
 title: 'Quarterfinal Match: The Dead Vampires'
 published: '2010-12-12'
 column_slug: null

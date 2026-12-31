@@ -2,7 +2,6 @@
 id: efdwtzaa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-great-britain-national-championship-2
 title: 2008 Great Britain National Championship
 published: null
 column_slug: event-coverage

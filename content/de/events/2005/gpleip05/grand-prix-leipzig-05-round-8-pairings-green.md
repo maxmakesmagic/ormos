@@ -2,7 +2,6 @@
 id: 7f363qh6
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-8-pairings-green
 title: Grand Prix Leipzig 05 - Round 8 Pairings (Green)
 published: null
 column_slug: null

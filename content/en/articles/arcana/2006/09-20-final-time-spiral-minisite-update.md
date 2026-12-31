@@ -2,7 +2,6 @@
 id: sbxv4ew8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-20-final-time-spiral-minisite-update
 title: Final Time Spiral Minisite Update
 published: '2006-09-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: rdhw3kef
 kind: event
 lang: jav
-path: /jav/events/2002/gpkl02/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

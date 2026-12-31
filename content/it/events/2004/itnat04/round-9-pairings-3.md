@@ -2,7 +2,6 @@
 id: jt2y2rex
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-9-pairings-3
 title: Round 9 Pairings
 published: null
 column_slug: null

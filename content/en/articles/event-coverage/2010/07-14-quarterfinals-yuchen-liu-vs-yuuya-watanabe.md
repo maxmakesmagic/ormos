@@ -2,7 +2,6 @@
 id: g2q5jt1q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-quarterfinals-yuchen-liu-vs-yuuya-watanabe
 title: 'Quarterfinals: Yuchen Liu vs Yuuya Watanabe'
 published: '2010-07-14'
 column_slug: event-coverage

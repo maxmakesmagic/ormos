@@ -2,7 +2,6 @@
 id: kg866bq8
 kind: event
 lang: en
-path: /en/events/2020/legacy-format-playoff-2019-12-10/legacy-format-playoff
 title: Legacy Format Playoff
 published: '2019-12-10'
 column_slug: null

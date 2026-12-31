@@ -2,7 +2,6 @@
 id: kzmv0am2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-results-by-team-2
 title: Round 10 Results (by Team)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pe1yxtdc
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-4-team-bjorksele-vs-magic-mushrooms
 title: 'Round 4: Team Bjorksele vs. Magic Mushrooms'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ap1m7xr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-1-zero-power
 title: 'Round 1: Zero Power'
 published: '2010-09-03'
 column_slug: event-coverage

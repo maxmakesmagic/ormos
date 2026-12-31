@@ -2,7 +2,6 @@
 id: q246ar9e
 kind: event
 lang: ind
-path: /ind/events/2007/worlds07/team-draft-1-player-combinations
 title: 'Team Draft 1: Player Combinations'
 published: null
 column_slug: null

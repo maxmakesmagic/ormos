@@ -2,7 +2,6 @@
 id: 4g8xkygc
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-5-standings
 title: Round 5 Standings
 published: '2018-10-11'
 column_slug: null

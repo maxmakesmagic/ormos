@@ -2,7 +2,6 @@
 id: ks93q2g9
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-1-stan-van-der-velden-vs-stefan-fung
 title: 'Round 1: Stan van der Velden vs. Stefan Fung'
 published: null
 column_slug: null

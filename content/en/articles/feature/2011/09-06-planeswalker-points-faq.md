@@ -2,7 +2,6 @@
 id: sde2fvx4
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-06-planeswalker-points-faq
 title: Planeswalker Points FAQ
 published: '2011-09-06'
 column_slug: feature

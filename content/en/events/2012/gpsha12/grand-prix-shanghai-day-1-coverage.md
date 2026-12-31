@@ -2,7 +2,6 @@
 id: 5mddbc72
 kind: event
 lang: en
-path: /en/events/2012/gpsha12/grand-prix-shanghai-day-1-coverage
 title: Grand Prix Shanghai Day 1 Coverage
 published: '2012-07-28'
 column_slug: null

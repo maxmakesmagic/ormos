@@ -2,7 +2,6 @@
 id: 5dhtg5kj
 kind: event
 lang: de
-path: /de/events/2003/worlds03/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

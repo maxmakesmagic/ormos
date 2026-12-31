@@ -2,7 +2,6 @@
 id: v8fp14d5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-kai-budde-vs-eivind-nitter
 title: 'Round 9 Feature Match: Kai Budde vs. Eivind Nitter'
 published: '2000-01-01'
 column_slug: event-coverage

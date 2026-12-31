@@ -2,7 +2,6 @@
 id: t0h5wrm3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-12-pierre-malherbaud-vs-arjan-van-leeuwen
 title: 'Round 12: Pierre Malherbaud vs. Arjan van Leeuwen'
 published: '2002-04-07'
 column_slug: event-coverage

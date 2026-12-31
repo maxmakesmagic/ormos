@@ -2,7 +2,6 @@
 id: qj20kb5c
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/03-04-signals
 title: Signals
 published: '2013-03-04'
 column_slug: limitedinformation

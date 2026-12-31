@@ -2,7 +2,6 @@
 id: 05j307m9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-world-championships-public-event-information
 title: 2009 World Championships Public Event Information
 published: null
 column_slug: event-coverage

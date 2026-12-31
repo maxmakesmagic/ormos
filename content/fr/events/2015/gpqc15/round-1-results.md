@@ -2,7 +2,6 @@
 id: xdc0gyka
 kind: event
 lang: fr
-path: /fr/events/2015/gpqc15/round-1-results
 title: Round 1 Results
 published: '2015-10-24'
 column_slug: null

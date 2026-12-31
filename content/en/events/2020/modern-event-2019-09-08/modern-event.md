@@ -2,7 +2,6 @@
 id: tnbv1s08
 kind: event
 lang: en
-path: /en/events/2020/modern-event-2019-09-08/modern-event
 title: Modern Event
 published: '2019-09-08'
 column_slug: null

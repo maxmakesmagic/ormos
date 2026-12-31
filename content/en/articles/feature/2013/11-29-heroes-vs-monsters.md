@@ -2,7 +2,6 @@
 id: xh38q2k2
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-29-heroes-vs-monsters
 title: Heroes vs. Monsters
 published: '2013-11-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j2dtctqq
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpfuku02/round-1-results-2
 title: Round 1 Results
 published: null
 column_slug: null

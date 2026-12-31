@@ -2,7 +2,6 @@
 id: fynx0jct
 kind: deck
 lang: en
-path: /en/decks/24-27-modern-match-point-decklists-fynx0jct
 title: 24-27 Modern Match Point Decklists
 published: 2019-04-28
 event_code: null

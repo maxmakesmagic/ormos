@@ -2,7 +2,6 @@
 id: 7g995m0z
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/11-25-the-right-equipment-for-the-job
 title: The Right Equipment for the Job
 published: '2014-11-25'
 column_slug: seriousfun

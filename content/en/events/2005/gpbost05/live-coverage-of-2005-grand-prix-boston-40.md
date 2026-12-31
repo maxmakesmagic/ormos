@@ -2,7 +2,6 @@
 id: xbhj53jg
 kind: event
 lang: en
-path: /en/events/2005/gpbost05/live-coverage-of-2005-grand-prix-boston-40
 title: Live Coverage of 2005 Grand Prix Boston
 published: null
 column_slug: null

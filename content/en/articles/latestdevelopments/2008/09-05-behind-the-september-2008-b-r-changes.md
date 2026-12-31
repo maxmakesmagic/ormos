@@ -2,7 +2,6 @@
 id: b37baxgq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/09-05-behind-the-september-2008-b-r-changes
 title: Behind the September 2008 B&R Changes
 published: '2008-09-05'
 column_slug: latestdevelopments

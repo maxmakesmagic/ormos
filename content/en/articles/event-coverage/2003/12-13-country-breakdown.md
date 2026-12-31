@@ -2,7 +2,6 @@
 id: rdvy4f1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-country-breakdown
 title: Country Breakdown
 published: '2003-12-13'
 column_slug: event-coverage

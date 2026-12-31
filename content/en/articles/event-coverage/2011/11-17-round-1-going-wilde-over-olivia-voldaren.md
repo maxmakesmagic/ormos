@@ -2,7 +2,6 @@
 id: 25f047ep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-round-1-going-wilde-over-olivia-voldaren
 title: 'Round 1: Going Wilde Over Olivia Voldaren'
 published: '2011-11-17'
 column_slug: event-coverage

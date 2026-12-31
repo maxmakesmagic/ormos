@@ -2,7 +2,6 @@
 id: jr8rd2cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-results-by-player
 title: Round 2 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

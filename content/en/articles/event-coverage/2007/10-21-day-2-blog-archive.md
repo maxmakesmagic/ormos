@@ -2,7 +2,6 @@
 id: 051851cm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-21-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2007-10-21'
 column_slug: event-coverage

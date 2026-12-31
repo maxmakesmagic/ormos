@@ -2,7 +2,6 @@
 id: tq46pykv
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-3-ojutai-standings
 title: ROUND 3 OJUTAI STANDINGS
 published: '2015-06-13'
 column_slug: null

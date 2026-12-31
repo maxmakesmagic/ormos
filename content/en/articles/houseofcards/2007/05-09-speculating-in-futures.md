@@ -2,7 +2,6 @@
 id: cf02723d
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/05-09-speculating-in-futures
 title: Speculating in Futures
 published: '2007-05-09'
 column_slug: houseofcards

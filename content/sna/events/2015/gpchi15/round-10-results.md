@@ -2,7 +2,6 @@
 id: 5t6q2gzb
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-05-31'
 column_slug: null

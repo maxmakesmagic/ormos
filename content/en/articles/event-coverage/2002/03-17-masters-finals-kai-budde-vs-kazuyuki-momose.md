@@ -2,7 +2,6 @@
 id: bk742dv8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-17-masters-finals-kai-budde-vs-kazuyuki-momose
 title: 'Masters Finals: Kai Budde vs. Kazuyuki Momose'
 published: '2002-03-17'
 column_slug: event-coverage

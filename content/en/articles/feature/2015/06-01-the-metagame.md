@@ -2,7 +2,6 @@
 id: z1x040t6
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-01-the-metagame
 title: The Metagame
 published: '2015-06-01'
 column_slug: feature

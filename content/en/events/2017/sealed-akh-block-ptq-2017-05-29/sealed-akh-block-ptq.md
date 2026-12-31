@@ -2,7 +2,6 @@
 id: c4xdawss
 kind: event
 lang: en
-path: /en/events/2017/sealed-akh-block-ptq-2017-05-29/sealed-akh-block-ptq
 title: Sealed AKH Block PTQ
 published: '2017-05-29'
 column_slug: null

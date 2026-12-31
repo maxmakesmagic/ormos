@@ -2,7 +2,6 @@
 id: btf455w9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/08-11-rotated-restoration
 title: Rotated Restoration
 published: '2010-08-11'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: etebf5vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-22-round-15-pairings
 title: Round 15 Pairings
 published: '2008-06-22'
 column_slug: event-coverage

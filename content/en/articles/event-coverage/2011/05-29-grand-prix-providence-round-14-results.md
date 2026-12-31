@@ -2,7 +2,6 @@
 id: fh6c1279
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-29-grand-prix-providence-round-14-results
 title: Grand Prix Providence Round 14 Results
 published: '2011-05-29'
 column_slug: event-coverage

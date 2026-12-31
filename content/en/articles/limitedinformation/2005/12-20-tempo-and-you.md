@@ -2,7 +2,6 @@
 id: ss1dhvxt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/12-20-tempo-and-you
 title: Tempo and You
 published: '2005-12-20'
 column_slug: limitedinformation

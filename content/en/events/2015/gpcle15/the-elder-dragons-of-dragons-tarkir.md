@@ -2,7 +2,6 @@
 id: rq1prx6y
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/the-elder-dragons-of-dragons-tarkir
 title: THE ELDER DRAGONS OF DRAGONS TARKIR
 published: '2015-03-15'
 column_slug: null

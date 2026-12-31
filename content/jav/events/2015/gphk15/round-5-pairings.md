@@ -2,7 +2,6 @@
 id: yk40pzy0
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-08-08'
 column_slug: null

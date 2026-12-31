@@ -2,7 +2,6 @@
 id: j1kawzk7
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-16-one-leg-at-a-time
 title: 'Round 16: One Leg at a Time'
 published: '2014-02-22'
 column_slug: null

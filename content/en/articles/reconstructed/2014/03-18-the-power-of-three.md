@@ -2,7 +2,6 @@
 id: 299t6v6e
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/03-18-the-power-of-three
 title: The Power of Three
 published: '2014-03-18'
 column_slug: reconstructed

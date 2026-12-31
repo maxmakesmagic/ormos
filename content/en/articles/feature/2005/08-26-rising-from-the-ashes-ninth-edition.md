@@ -2,7 +2,6 @@
 id: gtw24ea3
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-26-rising-from-the-ashes-ninth-edition
 title: 'Rising From the Ashes: Ninth Edition'
 published: '2005-08-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9aq3gb7d
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-coveritlive-chat-with-paulo-vitor-damo-da-rosa
 title: 'Feature: CoverItLive Chat with Paulo Vitor Damo da Rosa'
 published: '2012-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 65ev5054
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

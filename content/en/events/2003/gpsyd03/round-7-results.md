@@ -2,7 +2,6 @@
 id: 08yby8an
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

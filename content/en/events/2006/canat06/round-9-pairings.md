@@ -2,7 +2,6 @@
 id: aftmpc5a
 kind: event
 lang: en
-path: /en/events/2006/canat06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

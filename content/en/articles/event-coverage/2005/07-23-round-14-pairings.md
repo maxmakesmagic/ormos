@@ -2,7 +2,6 @@
 id: b8eac0g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-23-round-14-pairings
 title: Round 14 Pairings
 published: '2005-07-23'
 column_slug: event-coverage

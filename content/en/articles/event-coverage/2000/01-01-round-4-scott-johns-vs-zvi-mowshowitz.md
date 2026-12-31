@@ -2,7 +2,6 @@
 id: rvw98ybf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-scott-johns-vs-zvi-mowshowitz
 title: 'Round 4: Scott Johns vs. Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

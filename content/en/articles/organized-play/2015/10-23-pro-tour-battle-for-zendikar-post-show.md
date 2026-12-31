@@ -2,7 +2,6 @@
 id: m38tk501
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/10-23-pro-tour-battle-for-zendikar-post-show
 title: Pro Tour Battle for Zendikar Post-Show
 published: '2015-10-23'
 column_slug: organized-play

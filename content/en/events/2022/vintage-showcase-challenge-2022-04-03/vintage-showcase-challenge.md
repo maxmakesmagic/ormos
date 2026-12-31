@@ -2,7 +2,6 @@
 id: 40xsryy6
 kind: event
 lang: en
-path: /en/events/2022/vintage-showcase-challenge-2022-04-03/vintage-showcase-challenge
 title: Vintage Showcase Challenge
 published: '2022-04-03'
 column_slug: null

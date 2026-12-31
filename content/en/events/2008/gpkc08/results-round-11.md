@@ -2,7 +2,6 @@
 id: 7v8chwbg
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/results-round-11
 title: Results Round 11
 published: '2008-10-18'
 column_slug: null

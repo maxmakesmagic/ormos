@@ -2,7 +2,6 @@
 id: 967ddg24
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-18-collecting-magic-the-gathering-assassins-creed
 title: 'Collecting Magic: The Gathering® – Assassin''s Creed®'
 published: '2024-06-18'
 column_slug: feature

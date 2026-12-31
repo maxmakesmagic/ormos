@@ -2,7 +2,6 @@
 id: bywdzbjf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-09-an-underexplored-color-combination
 title: An Underexplored Color Combination
 published: '2014-05-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: yp0xz772
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-08-30'
 column_slug: null

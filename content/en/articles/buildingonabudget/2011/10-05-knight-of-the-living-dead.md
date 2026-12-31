@@ -2,7 +2,6 @@
 id: 0mtcvr3m
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/10-05-knight-of-the-living-dead
 title: Knight of the Living Dead
 published: '2011-10-05'
 column_slug: buildingonabudget

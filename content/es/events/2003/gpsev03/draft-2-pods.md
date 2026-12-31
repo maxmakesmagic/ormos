@@ -2,7 +2,6 @@
 id: b4xbqyyv
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

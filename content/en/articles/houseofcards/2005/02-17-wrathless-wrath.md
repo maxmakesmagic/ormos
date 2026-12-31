@@ -2,7 +2,6 @@
 id: eg62g6my
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/02-17-wrathless-wrath
 title: Wrathless Wrath
 published: '2005-02-17'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: a764xg6v
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/01-09-here-and-gone
 title: Here And Gone
 published: '2002-01-09'
 column_slug: uncommonknowledge

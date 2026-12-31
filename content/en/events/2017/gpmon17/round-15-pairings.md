@@ -2,7 +2,6 @@
 id: px7kwy35
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-05-21'
 column_slug: null

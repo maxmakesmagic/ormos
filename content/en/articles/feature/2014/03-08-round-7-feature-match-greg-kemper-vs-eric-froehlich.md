@@ -2,7 +2,6 @@
 id: rjswrtb7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-round-7-feature-match-greg-kemper-vs-eric-froehlich
 title: ROUND 7 FEATURE MATCH - GREG KEMPER VS. ERIC FROEHLICH
 published: '2014-03-08'
 column_slug: feature

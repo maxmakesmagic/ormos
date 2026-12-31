@@ -2,7 +2,6 @@
 id: cvnm1ske
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-master-standings-2017-18
 title: 'DRAFT MASTER STANDINGS: 2017-18'
 published: null
 column_slug: event-coverage

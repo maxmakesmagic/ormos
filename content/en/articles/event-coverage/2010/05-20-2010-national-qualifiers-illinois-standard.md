@@ -2,7 +2,6 @@
 id: f7me5t81
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-20-2010-national-qualifiers-illinois-standard
 title: '2010 National Qualifiers: Illinois, Standard'
 published: '2010-05-20'
 column_slug: event-coverage

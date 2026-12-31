@@ -2,7 +2,6 @@
 id: pgtye05w
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-11-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1jzrq7nr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-13-mattias-jorstedt-vs-daniel-zink
 title: 'Round 13: Mattias Jorstedt vs. Daniel Zink'
 published: '2002-03-03'
 column_slug: event-coverage

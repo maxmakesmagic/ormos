@@ -2,7 +2,6 @@
 id: 62xn66zt
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-1-standings-sultai
 title: ROUND 1 STANDINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

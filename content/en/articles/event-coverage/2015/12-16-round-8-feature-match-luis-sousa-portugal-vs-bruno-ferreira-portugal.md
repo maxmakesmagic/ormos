@@ -2,7 +2,6 @@
 id: ybryzjg4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-8-feature-match-luis-sousa-portugal-vs-bruno-ferreira-portugal
 title: 'Round 8 Feature Match: Luis Sousa (Portugal) vs. Bruno Ferreira (Portugal)'
 published: '2015-12-16'
 column_slug: event-coverage

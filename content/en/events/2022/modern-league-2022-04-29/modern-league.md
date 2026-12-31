@@ -2,7 +2,6 @@
 id: v6dn6p1q
 kind: event
 lang: en
-path: /en/events/2022/modern-league-2022-04-29/modern-league
 title: Modern League
 published: '2022-04-29'
 column_slug: null

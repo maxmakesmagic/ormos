@@ -2,7 +2,6 @@
 id: rg467dkq
 kind: event
 lang: nl
-path: /nl/events/2004/gpoak04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

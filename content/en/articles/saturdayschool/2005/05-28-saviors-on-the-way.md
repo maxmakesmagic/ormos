@@ -2,7 +2,6 @@
 id: 6fm7323w
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/05-28-saviors-on-the-way
 title: Saviors on the Way
 published: '2005-05-28'
 column_slug: saturdayschool

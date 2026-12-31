@@ -2,7 +2,6 @@
 id: xd793ree
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-9-schietkoe-vs-the-unusual-suspects
 title: 'Round 9: Schietkoe vs. The Unusual Suspects'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3rrebf2y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/04-01-subtraction-through-addition
 title: Subtraction Through Addition
 published: '2003-04-01'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 803ka9gb
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-1-results-green
 title: Grand Prix Turin Round 1 Results (Green)
 published: '2012-03-31'
 column_slug: null

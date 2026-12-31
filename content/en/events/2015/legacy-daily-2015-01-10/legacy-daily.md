@@ -2,7 +2,6 @@
 id: vbx3wpma
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-01-10/legacy-daily
 title: Legacy Daily
 published: '2015-01-10'
 column_slug: null

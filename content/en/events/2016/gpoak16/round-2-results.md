@@ -2,7 +2,6 @@
 id: 0pdyp4x3
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-01-09'
 column_slug: null

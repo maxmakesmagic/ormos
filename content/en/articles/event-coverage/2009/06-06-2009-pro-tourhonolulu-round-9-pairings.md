@@ -2,7 +2,6 @@
 id: 51dndtkx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-2009-pro-tourhonolulu-round-9-pairings
 title: '2009 Pro Tour–Honolulu: Round 9 Pairings'
 published: '2009-06-06'
 column_slug: event-coverage

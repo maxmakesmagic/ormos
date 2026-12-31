@@ -2,7 +2,6 @@
 id: efw3qnwq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/02-02-make-no-mistake
 title: Make No Mistake
 published: '2012-02-02'
 column_slug: makingmagic

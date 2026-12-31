@@ -2,7 +2,6 @@
 id: 5wher8jq
 kind: article
 lang: en
-path: /en/articles/onlinetech/2006/12-06-comparing-real-life-and-online-metagames
 title: Comparing Real Life and Online Metagames
 published: '2006-12-06'
 column_slug: onlinetech

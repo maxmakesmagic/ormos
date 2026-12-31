@@ -2,7 +2,6 @@
 id: nm8cvkfr
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/finals-justin-west-vs-dante-rosati
 title: 'Finals: Justin West vs. Dante Rosati'
 published: null
 column_slug: null

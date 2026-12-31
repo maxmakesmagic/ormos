@@ -2,7 +2,6 @@
 id: 9p8rvd3a
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-17-magicthegathering-com-site-credits
 title: MagicTheGathering.Com Site Credits
 published: '2002-01-17'
 column_slug: feature

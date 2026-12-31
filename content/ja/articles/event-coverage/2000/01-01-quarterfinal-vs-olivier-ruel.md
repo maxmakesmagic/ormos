@@ -2,7 +2,6 @@
 id: 4f4msh8x
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-quarterfinal-vs-olivier-ruel
 title: 'Quarterfinal: 準決勝 山田屋耕平 vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

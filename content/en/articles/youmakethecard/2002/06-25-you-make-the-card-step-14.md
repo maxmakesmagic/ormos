@@ -2,7 +2,6 @@
 id: 0hsd7jae
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/06-25-you-make-the-card-step-14
 title: You Make The Card - Step 14
 published: '2002-06-25'
 column_slug: youmakethecard

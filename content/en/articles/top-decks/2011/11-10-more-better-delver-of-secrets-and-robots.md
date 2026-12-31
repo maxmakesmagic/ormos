@@ -2,7 +2,6 @@
 id: 5nqc03xn
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/11-10-more-better-delver-of-secrets-and-robots
 title: More Better Delver of Secrets (and Robots)
 published: '2011-11-10'
 column_slug: top-decks

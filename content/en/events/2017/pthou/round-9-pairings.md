@@ -2,7 +2,6 @@
 id: hfd3tc7q
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-07-29'
 column_slug: null

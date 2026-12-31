@@ -2,7 +2,6 @@
 id: dcys9vrn
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-decklists-dcys9vrn
 title: Grand Prix Trial Decklists
 published: 2015-04-18
 event_code: null

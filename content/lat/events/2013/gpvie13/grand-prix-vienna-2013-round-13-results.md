@@ -2,7 +2,6 @@
 id: rkneenzw
 kind: event
 lang: lat
-path: /lat/events/2013/gpvie13/grand-prix-vienna-2013-round-13-results
 title: Grand Prix Vienna 2013 Round 13 Results
 published: '2013-12-01'
 column_slug: null

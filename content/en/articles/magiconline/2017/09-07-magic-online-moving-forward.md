@@ -2,7 +2,6 @@
 id: y9pzg3z8
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-07-magic-online-moving-forward
 title: Magic Online Moving Forward
 published: '2017-09-07'
 column_slug: magiconline

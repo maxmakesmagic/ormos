@@ -2,7 +2,6 @@
 id: jmh64d3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-05-legions-limited-review-white
 title: 'Legions Limited Review: White'
 published: '2003-05-05'
 column_slug: event-coverage

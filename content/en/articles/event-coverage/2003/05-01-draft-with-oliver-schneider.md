@@ -2,7 +2,6 @@
 id: 6w9d3eb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-draft-with-oliver-schneider
 title: Draft with Oliver Schneider
 published: '2003-05-01'
 column_slug: event-coverage

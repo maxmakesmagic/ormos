@@ -2,7 +2,6 @@
 id: 49x6r930
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-09-mpl-spark-split-week-1-decklists
 title: MPL Spark Split Week 1 Decklists
 published: '2019-05-09'
 column_slug: competitive-gaming

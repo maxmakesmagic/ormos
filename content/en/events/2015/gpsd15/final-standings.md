@@ -2,7 +2,6 @@
 id: sr8t9xv9
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/final-standings
 title: FINAL STANDINGS
 published: '2015-08-10'
 column_slug: null

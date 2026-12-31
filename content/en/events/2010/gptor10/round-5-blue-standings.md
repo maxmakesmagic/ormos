@@ -2,7 +2,6 @@
 id: xggtv0gy
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-5-blue-standings
 title: Round 5 Blue Standings
 published: '2010-10-23'
 column_slug: null

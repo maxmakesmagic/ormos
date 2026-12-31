@@ -2,7 +2,6 @@
 id: meqq6qmy
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-3-standings
 title: Grand Prix Detroit Round 3 Standings
 published: '2013-09-14'
 column_slug: null

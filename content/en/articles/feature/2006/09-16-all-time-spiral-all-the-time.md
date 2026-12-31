@@ -2,7 +2,6 @@
 id: jajc517e
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-16-all-time-spiral-all-the-time
 title: All Time Spiral, All the Time
 published: '2006-09-16'
 column_slug: feature

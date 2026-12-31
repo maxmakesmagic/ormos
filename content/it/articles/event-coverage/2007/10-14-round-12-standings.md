@@ -2,7 +2,6 @@
 id: s4r92b9g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-14-round-12-standings
 title: Round 12 Standings
 published: '2007-10-14'
 column_slug: event-coverage

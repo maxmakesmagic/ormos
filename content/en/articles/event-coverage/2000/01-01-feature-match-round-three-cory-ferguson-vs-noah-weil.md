@@ -2,7 +2,6 @@
 id: z07mnt5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-three-cory-ferguson-vs-noah-weil
 title: Feature Match Round Three - Cory Ferguson vs Noah Weil
 published: '2000-01-01'
 column_slug: event-coverage

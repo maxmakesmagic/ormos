@@ -2,7 +2,6 @@
 id: ww656teg
 kind: event
 lang: it
-path: /it/events/2008/gpvan08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

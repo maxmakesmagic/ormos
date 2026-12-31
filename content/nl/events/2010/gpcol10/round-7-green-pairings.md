@@ -2,7 +2,6 @@
 id: 43xxtqtf
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-7-green-pairings
 title: Round 7 Green Pairings
 published: '2010-07-31'
 column_slug: null

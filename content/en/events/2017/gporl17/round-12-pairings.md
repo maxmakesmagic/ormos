@@ -2,7 +2,6 @@
 id: n8va90vs
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-03-26'
 column_slug: null

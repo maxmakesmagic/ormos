@@ -2,7 +2,6 @@
 id: n9r1wpxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-venice
 title: Live Coverage of 2003 Pro Tour Venice
 published: null
 column_slug: event-coverage

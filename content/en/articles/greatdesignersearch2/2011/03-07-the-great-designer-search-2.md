@@ -2,7 +2,6 @@
 id: r2nj2sdw
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2
 title: The Great Designer Search 2
 published: '2011-03-07'
 column_slug: greatdesignersearch2

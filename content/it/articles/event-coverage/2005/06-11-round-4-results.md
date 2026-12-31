@@ -2,7 +2,6 @@
 id: x915y0dn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-4-results
 title: Round 4 Results
 published: '2005-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 60qa5t6v
 kind: event
 lang: en
-path: /en/events/2009/sandiego07-artists/pro-toursan-diego-2007-artists
 title: Pro Tour–San Diego 2007 Artists
 published: null
 column_slug: null

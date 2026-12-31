@@ -2,7 +2,6 @@
 id: v8tatr3h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-shun-jiang-vs-michael-mercer
 title: 'Quarterfinal Feature Match: Shun Jiang vs. Michael Mercer'
 published: '2000-01-01'
 column_slug: event-coverage

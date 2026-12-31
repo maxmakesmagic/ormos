@@ -2,7 +2,6 @@
 id: 3aex6c13
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/top-8-profile-christophe-haim
 title: 'Top 8 Profile: Christophe Haim'
 published: null
 column_slug: null

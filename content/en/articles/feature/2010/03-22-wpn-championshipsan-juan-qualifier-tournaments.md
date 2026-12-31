@@ -2,7 +2,6 @@
 id: e12vaaa8
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-wpn-championshipsan-juan-qualifier-tournaments
 title: WPN Championship–San Juan Qualifier Tournaments
 published: '2010-03-22'
 column_slug: feature

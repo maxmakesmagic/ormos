@@ -2,7 +2,6 @@
 id: pkwq7n2b
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-26-2014-community-cup-magic-online-community-events
 title: '2014 Community Cup: Magic Online Community Events'
 published: '2014-08-26'
 column_slug: magiconline

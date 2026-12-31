@@ -2,7 +2,6 @@
 id: s5c0n1db
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-3-pairings
 title: Grand Prix Melbourne Round 3 Pairings
 published: '2012-03-30'
 column_slug: event-coverage

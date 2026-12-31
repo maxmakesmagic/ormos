@@ -2,7 +2,6 @@
 id: 9sdna8jm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-18-yuuya-watanbes-gp-manila-winning-decklist-standard
 title: Yuuya Watanbe's GP Manila Winning Decklist (Standard)
 published: '2012-06-18'
 column_slug: daily-deck

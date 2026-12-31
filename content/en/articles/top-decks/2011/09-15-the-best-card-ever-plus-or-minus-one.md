@@ -2,7 +2,6 @@
 id: 178s0f5w
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/09-15-the-best-card-ever-plus-or-minus-one
 title: The Best Card Ever... Plus or Minus One
 published: '2011-09-15'
 column_slug: top-decks

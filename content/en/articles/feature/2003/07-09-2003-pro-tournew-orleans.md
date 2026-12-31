@@ -2,7 +2,6 @@
 id: y4n1q0nt
 kind: article
 lang: en
-path: /en/articles/feature/2003/07-09-2003-pro-tournew-orleans
 title: 2003 Pro Tour–New Orleans
 published: '2003-07-09'
 column_slug: feature

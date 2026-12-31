@@ -2,7 +2,6 @@
 id: 5mhpkyxt
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-3-results
 title: Round 3 Results
 published: '2007-03-10'
 column_slug: event-coverage

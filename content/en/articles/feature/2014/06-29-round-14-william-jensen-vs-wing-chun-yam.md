@@ -2,7 +2,6 @@
 id: 357jemzd
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-14-william-jensen-vs-wing-chun-yam
 title: 'ROUND 14: WILLIAM JENSEN VS. WING CHUN YAM'
 published: '2014-06-29'
 column_slug: feature

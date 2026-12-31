@@ -2,7 +2,6 @@
 id: m5axn6qh
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/sealed-deck-2-the-rock-and-his-dragoncon
 title: 'Sealed Deck 2: The Rock and his DragonCon'
 published: null
 column_slug: null

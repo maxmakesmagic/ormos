@@ -2,7 +2,6 @@
 id: rmp3whab
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-11-feature-match-vs-tan-allen
 title: 'Round 11 Feature Match: 小野田倫久 vs. Tan Allen'
 published: '2000-01-01'
 column_slug: event-coverage

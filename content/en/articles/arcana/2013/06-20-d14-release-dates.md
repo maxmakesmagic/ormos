@@ -2,7 +2,6 @@
 id: 4sj25chc
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-20-d14-release-dates
 title: D14 Release Dates
 published: '2013-06-20'
 column_slug: arcana

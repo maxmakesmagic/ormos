@@ -2,7 +2,6 @@
 id: qy3kq4xq
 kind: article
 lang: en
-path: /en/articles/announcements/2022/06-13-secret-lair-x-beadle-grimms-here-be-dragons-drop
 title: Secret Lair x Beadle & Grimm's Here Be Dragons Drop
 published: '2022-06-13'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: w1g0bvhq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-semifinals-patrick-mello-vs-benjamin-caumes
 title: 'Semifinals: Patrick Mello vs. Benjamin Caumes'
 published: '2002-12-01'
 column_slug: event-coverage

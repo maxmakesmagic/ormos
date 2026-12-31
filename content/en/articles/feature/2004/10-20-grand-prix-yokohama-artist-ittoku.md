@@ -2,7 +2,6 @@
 id: rxmkmfp1
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-20-grand-prix-yokohama-artist-ittoku
 title: Grand Prix Yokohama Artist - Ittoku
 published: '2004-10-20'
 column_slug: feature

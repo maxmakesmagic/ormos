@@ -2,7 +2,6 @@
 id: zjh5n9mh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-7-vs-frank-karsten
 title: 'Round 7: 鍛冶 友浩(埼玉) vs. Frank Karsten(オランダ)'
 published: '2005-11-30'
 column_slug: event-coverage

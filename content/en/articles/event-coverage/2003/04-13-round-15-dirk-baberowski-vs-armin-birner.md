@@ -2,7 +2,6 @@
 id: gfqgsps6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-15-dirk-baberowski-vs-armin-birner
 title: 'Round 15: Dirk Baberowski vs. Armin Birner'
 published: '2003-04-13'
 column_slug: event-coverage

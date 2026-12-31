@@ -2,7 +2,6 @@
 id: pw603z0h
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-10-feature-match-carlos-romao-vs-eric-taylor
 title: 'Round 10 Feature Match: Carlos Romao vs. Eric Taylor'
 published: null
 column_slug: null

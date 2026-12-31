@@ -2,7 +2,6 @@
 id: xwm2tgzz
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/final-standings
 title: FINAL STANDINGS
 published: '2015-07-06'
 column_slug: null

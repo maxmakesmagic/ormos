@@ -2,7 +2,6 @@
 id: 0cszptn9
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

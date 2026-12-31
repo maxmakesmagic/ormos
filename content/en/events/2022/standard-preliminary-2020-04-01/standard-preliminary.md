@@ -2,7 +2,6 @@
 id: pcxy16r3
 kind: event
 lang: en
-path: /en/events/2022/standard-preliminary-2020-04-01/standard-preliminary
 title: Standard Preliminary
 published: '2020-04-01'
 column_slug: null

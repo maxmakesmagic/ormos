@@ -2,7 +2,6 @@
 id: fmr52ayk
 kind: article
 lang: en
-path: /en/articles/decks/2015/03-24-michal-hebky-top-8-pro-tour-honolulu
 title: Michal Hebky, Top 8 - Pro Tour Honolulu
 published: '2015-03-24'
 column_slug: decks

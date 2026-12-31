@@ -2,7 +2,6 @@
 id: 9dbpge1r
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-01-banned-restricted-announcement
 title: Banned & Restricted Announcement
 published: '2003-12-01'
 column_slug: feature

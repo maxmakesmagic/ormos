@@ -2,7 +2,6 @@
 id: nzx36tka
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/06-23-directors-cut
 title: Director's Cut
 published: '2007-06-23'
 column_slug: podcasts

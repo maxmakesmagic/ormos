@@ -2,7 +2,6 @@
 id: 9fzhfg31
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/02-16-battle-of-wits
 title: Battle of Wits
 published: '2010-02-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: x1mseb78
 kind: event
 lang: en
-path: /en/events/2017/modern-challenge-2017-07-16/modern-challenge
 title: Modern Challenge
 published: '2017-07-16'
 column_slug: null

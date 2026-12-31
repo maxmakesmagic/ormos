@@ -2,7 +2,6 @@
 id: s7c0tgmt
 kind: event
 lang: en
-path: /en/events/2012/gpsan12/grand-prix-san-antonio-round-10-standings
 title: Grand Prix San Antonio Round 10 Standings
 published: '2012-11-25'
 column_slug: null

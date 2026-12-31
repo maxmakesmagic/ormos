@@ -2,7 +2,6 @@
 id: hbsznrwh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-18-standard-premier-96563210
 title: 'Standard Premier #96563210'
 published: '2010-02-18'
 column_slug: magic-online-results

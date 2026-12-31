@@ -2,7 +2,6 @@
 id: 93hqv8hd
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-12-wallpaper-of-the-week-conflux-fat-pack-mural
 title: 'Wallpaper of the Week: Conflux Fat Pack Mural'
 published: '2008-12-12'
 column_slug: feature

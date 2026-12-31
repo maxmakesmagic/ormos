@@ -2,7 +2,6 @@
 id: 4npb5wm0
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-9-antoine-ruel-vs-sigurd-eskeland
 title: 'Feature Match Round 9: Antoine Ruel vs. Sigurd Eskeland'
 published: null
 column_slug: null

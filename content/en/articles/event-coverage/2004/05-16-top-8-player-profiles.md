@@ -2,7 +2,6 @@
 id: v2t380vv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-16-top-8-player-profiles
 title: 'Top 8: Player Profiles'
 published: '2004-05-16'
 column_slug: event-coverage

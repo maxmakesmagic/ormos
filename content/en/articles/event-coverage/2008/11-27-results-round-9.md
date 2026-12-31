@@ -2,7 +2,6 @@
 id: t9wvfxc4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-results-round-9
 title: Results Round 9
 published: '2008-11-27'
 column_slug: event-coverage

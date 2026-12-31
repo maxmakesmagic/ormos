@@ -2,7 +2,6 @@
 id: v3g2j3rd
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-10-help-localize-magic-2
 title: Help Localize Magic
 published: '2013-10-10'
 column_slug: arcana

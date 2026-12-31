@@ -2,7 +2,6 @@
 id: 8m6cj0sk
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-14-hes-got-it
 title: 'Round 14: He’s Got It'
 published: '2009-02-28'
 column_slug: null

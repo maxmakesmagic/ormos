@@ -2,7 +2,6 @@
 id: qne46xqf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-01-zak-dolan-first-world-champ
 title: Zak Dolan, First World Champ
 published: '2012-01-01'
 column_slug: daily-deck

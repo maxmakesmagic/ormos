@@ -2,7 +2,6 @@
 id: mn4pt8tz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-26-an-emerging-hero
 title: An Emerging Hero?
 published: '2014-05-26'
 column_slug: daily-deck

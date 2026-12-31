@@ -2,7 +2,6 @@
 id: 9ntar1gn
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-11-results
 title: Grand Prix Providence Round 11 Results
 published: '2011-05-29'
 column_slug: null

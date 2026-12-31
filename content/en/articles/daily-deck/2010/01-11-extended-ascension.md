@@ -2,7 +2,6 @@
 id: rgdxzznb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-11-extended-ascension
 title: Extended Ascension
 published: '2010-01-11'
 column_slug: daily-deck

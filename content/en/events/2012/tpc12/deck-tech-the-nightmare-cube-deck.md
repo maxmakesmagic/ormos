@@ -2,7 +2,6 @@
 id: w8ptmdyk
 kind: event
 lang: en
-path: /en/events/2012/tpc12/deck-tech-the-nightmare-cube-deck
 title: 'Deck Tech: The Nightmare Cube Deck'
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x1r859mg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/01-08-why-so-many-restrictions
 title: Why So Many Restrictions?
 published: '2024-01-08'
 column_slug: makingmagic

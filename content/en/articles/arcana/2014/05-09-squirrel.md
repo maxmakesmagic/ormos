@@ -2,7 +2,6 @@
 id: 67ymkzhx
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-09-squirrel
 title: Squirrel!
 published: '2014-05-09'
 column_slug: arcana

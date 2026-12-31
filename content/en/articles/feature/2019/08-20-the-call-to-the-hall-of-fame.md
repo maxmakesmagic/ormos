@@ -2,7 +2,6 @@
 id: 2ggxq67j
 kind: article
 lang: en
-path: /en/articles/feature/2019/08-20-the-call-to-the-hall-of-fame
 title: The Call to the Hall of Fame
 published: '2019-08-20'
 column_slug: feature

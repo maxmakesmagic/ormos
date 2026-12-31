@@ -2,7 +2,6 @@
 id: cpxbrnw3
 kind: event
 lang: en
-path: /en/events/2013/kansascity13/grand-prix-kansas-city-2013-trials
 title: Grand Prix Kansas City 2013 Trials
 published: null
 column_slug: null

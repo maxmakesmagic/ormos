@@ -2,7 +2,6 @@
 id: bcrb6hqv
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-23-re-illustrated-re-imagined-2
 title: Re-illustrated, Re-imagined
 published: '2005-08-23'
 column_slug: arcana

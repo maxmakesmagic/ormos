@@ -2,7 +2,6 @@
 id: m5tt64xd
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/06-25-welcome-to-regionals-weekend
 title: Welcome to Regionals Weekend
 published: '2005-06-25'
 column_slug: saturdayschool

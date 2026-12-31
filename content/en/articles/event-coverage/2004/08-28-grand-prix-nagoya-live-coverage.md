@@ -2,7 +2,6 @@
 id: tx9f0qsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-28-grand-prix-nagoya-live-coverage
 title: Grand Prix Nagoya Live Coverage
 published: '2004-08-28'
 column_slug: event-coverage

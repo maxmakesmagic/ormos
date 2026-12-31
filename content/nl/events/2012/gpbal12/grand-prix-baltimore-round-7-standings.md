@@ -2,7 +2,6 @@
 id: pkvvx3rr
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-7-standings
 title: Grand Prix Baltimore Round 7 Standings
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zdgrc8xa
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-23-magic-2010-wallpaper-1
 title: Magic 2010 Wallpaper 1
 published: '2009-06-23'
 column_slug: feature

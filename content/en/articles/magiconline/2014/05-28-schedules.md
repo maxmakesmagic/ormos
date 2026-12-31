@@ -2,7 +2,6 @@
 id: qq31jttn
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-28-schedules
 title: Schedules
 published: '2014-05-28'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: jajc4efg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-duplicate-limited-intro
 title: Duplicate Limited Intro
 published: '2015-09-02'
 column_slug: event-coverage

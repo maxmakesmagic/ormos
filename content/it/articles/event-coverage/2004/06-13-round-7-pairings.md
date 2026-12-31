@@ -2,7 +2,6 @@
 id: yp7vhvxb
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-7-pairings
 title: Round 7 Pairings
 published: '2004-06-13'
 column_slug: event-coverage

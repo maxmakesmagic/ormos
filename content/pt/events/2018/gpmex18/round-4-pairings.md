@@ -2,7 +2,6 @@
 id: 9zqt74j8
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-10-04'
 column_slug: null

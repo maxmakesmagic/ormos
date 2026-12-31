@@ -2,7 +2,6 @@
 id: 1qdt84s7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-8-results-blue-bracket
 title: 'Round 8: Results (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

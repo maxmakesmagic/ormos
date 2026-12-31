@@ -2,7 +2,6 @@
 id: cadjyjb6
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-08-28-0/pauper-event
 title: Pauper Event
 published: '2014-08-28'
 column_slug: null

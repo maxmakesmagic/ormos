@@ -2,7 +2,6 @@
 id: 7968w7jy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-21-judged-worthy
 title: Judged Worthy
 published: '2007-05-21'
 column_slug: arcana

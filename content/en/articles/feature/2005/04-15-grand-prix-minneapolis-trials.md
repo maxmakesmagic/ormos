@@ -2,7 +2,6 @@
 id: 8zs1qgy5
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-15-grand-prix-minneapolis-trials
 title: Grand Prix - Minneapolis Trials
 published: '2005-04-15'
 column_slug: feature

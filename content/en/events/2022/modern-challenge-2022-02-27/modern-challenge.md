@@ -2,7 +2,6 @@
 id: 647jvsdg
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-02-27/modern-challenge
 title: Modern Challenge
 published: '2022-02-27'
 column_slug: null

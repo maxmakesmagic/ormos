@@ -2,7 +2,6 @@
 id: 36p3b5zj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-round-11-two-poys-enter-one-poy-leaves-jon-finkel-vs-yuuya-watanabe-draft
 title: 'Round 11: Two POYs Enter, One POY Leaves Jon Finkel vs. Yuuya Watanabe (Draft)'
 published: '2011-09-03'
 column_slug: event-coverage

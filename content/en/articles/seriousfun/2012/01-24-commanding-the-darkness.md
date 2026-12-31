@@ -2,7 +2,6 @@
 id: pf8ksn8f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/01-24-commanding-the-darkness
 title: Commanding the Darkness
 published: '2012-01-24'
 column_slug: seriousfun

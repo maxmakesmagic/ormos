@@ -2,7 +2,6 @@
 id: 76tff52x
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/finals-zvi-mowshowitz-vs-kyle-rose
 title: 'Finals: Zvi Mowshowitz vs. Kyle Rose'
 published: null
 column_slug: null

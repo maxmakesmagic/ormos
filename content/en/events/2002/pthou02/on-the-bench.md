@@ -2,7 +2,6 @@
 id: 8rq37cpn
 kind: event
 lang: en
-path: /en/events/2002/pthou02/on-the-bench
 title: On the Bench
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tpnqmqhk
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-03-19'
 column_slug: null

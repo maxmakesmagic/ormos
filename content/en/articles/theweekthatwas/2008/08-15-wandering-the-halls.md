@@ -2,7 +2,6 @@
 id: 4wh1srrw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/08-15-wandering-the-halls
 title: Wandering the Halls
 published: '2008-08-15'
 column_slug: theweekthatwas

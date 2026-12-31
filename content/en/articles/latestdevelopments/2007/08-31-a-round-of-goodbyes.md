@@ -2,7 +2,6 @@
 id: tjzqefbv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/08-31-a-round-of-goodbyes
 title: A Round of Goodbyes
 published: '2007-08-31'
 column_slug: latestdevelopments

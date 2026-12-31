@@ -2,7 +2,6 @@
 id: vzjb1xht
 kind: event
 lang: en
-path: /en/events/2010/gameday/magic-the-gathering-game-day
 title: 'Magic: The Gathering Game Day'
 published: null
 column_slug: null

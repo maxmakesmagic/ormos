@@ -2,7 +2,6 @@
 id: r1qagznb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/02-11-player-of-the-year-q-a
 title: "Player of the Year: Q\x1AA"
 published: '2011-02-11'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: x4afp9fw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-8-gabriel-nassif-vs-ben-ronaldson
 title: 'Round 8: Gabriel Nassif vs. Ben Ronaldson'
 published: '2002-03-02'
 column_slug: event-coverage

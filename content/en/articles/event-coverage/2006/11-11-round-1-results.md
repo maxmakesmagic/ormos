@@ -2,7 +2,6 @@
 id: 7772d3fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-11-round-1-results
 title: Round 1 Results
 published: '2006-11-11'
 column_slug: event-coverage

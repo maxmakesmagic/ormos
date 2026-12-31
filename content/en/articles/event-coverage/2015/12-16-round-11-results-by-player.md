@@ -2,7 +2,6 @@
 id: 4s9eqa2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-results-by-player
 title: Round 11 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vckpxhta
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-portland-2017
 title: Grand Prix Portland 2017
 published: null
 column_slug: event-coverage

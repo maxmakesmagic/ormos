@@ -2,7 +2,6 @@
 id: jqdf9jj9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-30-wallpaper-of-the-week-stocking-tiger
 title: 'Wallpaper of the Week: Stocking Tiger'
 published: '2013-12-30'
 column_slug: daily-deck

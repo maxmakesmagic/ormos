@@ -2,7 +2,6 @@
 id: 9cwcg6mp
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-19-dissension-minisite-update-rakdos
 title: 'Dissension Minisite Update: Rakdos'
 published: '2006-04-19'
 column_slug: arcana

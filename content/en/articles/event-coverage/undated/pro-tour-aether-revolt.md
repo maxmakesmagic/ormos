@@ -2,7 +2,6 @@
 id: 7316cbgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-aether-revolt
 title: PRO TOUR AETHER REVOLT
 published: null
 column_slug: event-coverage

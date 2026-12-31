@@ -2,7 +2,6 @@
 id: 1a6wxcjw
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/friday-at-the-grand-prix
 title: Friday at the Grand Prix
 published: '2015-06-20'
 column_slug: null

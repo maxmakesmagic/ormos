@@ -2,7 +2,6 @@
 id: 861r598b
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

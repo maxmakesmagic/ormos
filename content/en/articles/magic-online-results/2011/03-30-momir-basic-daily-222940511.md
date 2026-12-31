@@ -2,7 +2,6 @@
 id: c3qcazak
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-30-momir-basic-daily-222940511
 title: 'Momir Basic Daily #222940511'
 published: '2011-03-30'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: 479mq4s4
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-11-15/legacy-challenge
 title: Legacy Challenge
 published: '2020-11-15'
 column_slug: null

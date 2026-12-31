@@ -2,7 +2,6 @@
 id: zemgj16p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-30-ironroot-chef-avarice-amulet
 title: Ironroot Chef Avarice Amulet
 published: '2015-09-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j8fqjv4a
 kind: event
 lang: nl
-path: /nl/events/2008/nethnat08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

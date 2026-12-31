@@ -2,7 +2,6 @@
 id: 0mvypjxc
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-0mvypjxc
 title: Day One Undefeated Decklists
 published: 2015-05-31
 event_code: null

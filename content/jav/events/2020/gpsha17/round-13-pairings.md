@@ -2,7 +2,6 @@
 id: 0msy3kev
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-11-12'
 column_slug: null

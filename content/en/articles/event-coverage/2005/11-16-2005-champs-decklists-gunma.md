@@ -2,7 +2,6 @@
 id: zca9wpk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-16-2005-champs-decklists-gunma
 title: '2005 Champs Decklists: Gunma'
 published: '2005-11-16'
 column_slug: event-coverage

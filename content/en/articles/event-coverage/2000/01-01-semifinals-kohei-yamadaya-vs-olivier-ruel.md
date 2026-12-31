@@ -2,7 +2,6 @@
 id: nghssgw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-kohei-yamadaya-vs-olivier-ruel
 title: 'Semifinals: Kohei Yamadaya vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

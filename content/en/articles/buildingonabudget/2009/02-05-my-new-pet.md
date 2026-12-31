@@ -2,7 +2,6 @@
 id: da2fab0e
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/02-05-my-new-pet
 title: My New Pet
 published: '2009-02-05'
 column_slug: buildingonabudget

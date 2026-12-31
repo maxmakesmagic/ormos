@@ -2,7 +2,6 @@
 id: bpsdbgbh
 kind: event
 lang: tgl
-path: /tgl/events/2011/gpkob11/grand-prix-kobe-round-7-standings
 title: Grand Prix Kobe Round 7 Standings
 published: '2011-04-23'
 column_slug: null

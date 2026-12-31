@@ -2,7 +2,6 @@
 id: d3tbwae4
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-2-pairings
 title: Round 2 Pairings
 published: '2015-10-31'
 column_slug: null

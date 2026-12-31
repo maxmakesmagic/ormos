@@ -2,7 +2,6 @@
 id: 9qv3w7mh
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-02-ask-wizards-september-2002
 title: Ask Wizards - September, 2002
 published: '2002-09-02'
 column_slug: feature

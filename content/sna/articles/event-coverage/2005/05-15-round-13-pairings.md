@@ -2,7 +2,6 @@
 id: p6fg4wby
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-15-round-13-pairings
 title: Round 13 Pairings
 published: '2005-05-15'
 column_slug: event-coverage

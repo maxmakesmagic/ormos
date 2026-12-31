@@ -2,7 +2,6 @@
 id: mynn0ev4
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/semifinal
 title: Semifinal
 published: null
 column_slug: null

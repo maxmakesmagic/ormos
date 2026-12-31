@@ -2,7 +2,6 @@
 id: es2g9gzm
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-8-pairings-by-player
 title: Round 8 Pairings By Player
 published: '2015-12-16'
 column_slug: event-coverage

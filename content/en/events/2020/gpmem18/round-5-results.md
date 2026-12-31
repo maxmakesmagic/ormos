@@ -2,7 +2,6 @@
 id: pe7w6d11
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-5-results
 title: Round 5 Results
 published: '2018-02-21'
 column_slug: null

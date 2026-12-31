@@ -2,7 +2,6 @@
 id: zzv5zjgd
 kind: event
 lang: de
-path: /de/events/2017/gpams17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-06-04'
 column_slug: null

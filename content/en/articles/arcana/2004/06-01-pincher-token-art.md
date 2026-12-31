@@ -2,7 +2,6 @@
 id: 28sejfkn
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-01-pincher-token-art
 title: Pincher token art
 published: '2004-06-01'
 column_slug: arcana

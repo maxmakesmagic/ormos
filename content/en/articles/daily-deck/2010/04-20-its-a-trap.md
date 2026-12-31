@@ -2,7 +2,6 @@
 id: ap8a09wm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-20-its-a-trap
 title: It's a Trap!
 published: '2010-04-20'
 column_slug: daily-deck

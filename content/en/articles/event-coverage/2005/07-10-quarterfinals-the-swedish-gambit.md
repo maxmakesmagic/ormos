@@ -2,7 +2,6 @@
 id: xmsgx7ft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-quarterfinals-the-swedish-gambit
 title: 'Quarterfinals: The Swedish Gambit'
 published: '2005-07-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0d62dak1
 kind: article
 lang: en
-path: /en/articles/faq/2005/04-28-magic-online-vanguard
 title: Magic Online Vanguard
 published: '2005-04-28'
 column_slug: faq

@@ -2,7 +2,6 @@
 id: yc1f1fkb
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-03-26'
 column_slug: null

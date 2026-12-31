@@ -2,7 +2,6 @@
 id: 8fpja3f4
 kind: event
 lang: en
-path: /en/events/2007/ptval07/fortier-reigns-in-spain
 title: Fortier Reigns in Spain
 published: null
 column_slug: null

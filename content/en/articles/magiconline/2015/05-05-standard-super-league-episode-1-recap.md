@@ -2,7 +2,6 @@
 id: jc238g5b
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-05-standard-super-league-episode-1-recap
 title: Standard Super League Episode 1 Recap
 published: '2015-05-05'
 column_slug: magiconline

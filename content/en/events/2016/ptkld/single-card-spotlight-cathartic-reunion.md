@@ -2,7 +2,6 @@
 id: 2vgrb81w
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-cathartic-reunion
 title: 'Single Card Spotlight: Cathartic Reunion'
 published: '2016-10-15'
 column_slug: null

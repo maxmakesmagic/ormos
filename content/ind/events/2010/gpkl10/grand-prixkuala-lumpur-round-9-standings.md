@@ -2,7 +2,6 @@
 id: dqcc7q5d
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-9-standings
 title: 'Grand Prix–Kuala Lumpur: Round 9 Standings'
 published: '2010-03-14'
 column_slug: null

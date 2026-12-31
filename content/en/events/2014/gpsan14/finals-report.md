@@ -2,7 +2,6 @@
 id: x546qvb0
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/finals-report
 title: FINALS REPORT
 published: '2014-11-02'
 column_slug: null

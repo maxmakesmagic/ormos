@@ -2,7 +2,6 @@
 id: 6543esd8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-28-round-9-results-blue-bracket
 title: 'Round 9: Results (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

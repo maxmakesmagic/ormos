@@ -2,7 +2,6 @@
 id: aecvdx5n
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/06-10-diabolic-edicts
 title: Diabolic Edicts
 published: '2003-06-10'
 column_slug: seriousfun

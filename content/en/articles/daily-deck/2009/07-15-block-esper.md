@@ -2,7 +2,6 @@
 id: xwppsvjk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/07-15-block-esper
 title: Block Esper
 published: '2009-07-15'
 column_slug: daily-deck

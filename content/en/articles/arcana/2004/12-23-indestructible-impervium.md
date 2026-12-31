@@ -2,7 +2,6 @@
 id: 1445x434
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-23-indestructible-impervium
 title: Indestructible "Impervium"
 published: '2004-12-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sbtkz6wq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/11-01-developing-commander
 title: Developing Commander
 published: '2013-11-01'
 column_slug: latestdevelopments

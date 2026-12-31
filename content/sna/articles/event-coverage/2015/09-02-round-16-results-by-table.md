@@ -2,7 +2,6 @@
 id: xwf3s57a
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/09-02-round-16-results-by-table
 title: Round 16 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

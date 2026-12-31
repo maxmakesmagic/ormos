@@ -2,7 +2,6 @@
 id: egtx5f8d
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-28-jan-ksandrs-bant-heroic
 title: Jan Ksandr's Bant Heroic
 published: '2015-04-28'
 column_slug: daily-deck

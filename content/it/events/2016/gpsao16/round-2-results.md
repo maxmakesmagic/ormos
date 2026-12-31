@@ -2,7 +2,6 @@
 id: 50m4c88k
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-07-01'
 column_slug: null

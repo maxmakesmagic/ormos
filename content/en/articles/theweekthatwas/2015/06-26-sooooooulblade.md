@@ -2,7 +2,6 @@
 id: kmw1fca8
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/06-26-sooooooulblade
 title: Sooooooulblade
 published: '2015-06-26'
 column_slug: theweekthatwas

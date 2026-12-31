@@ -2,7 +2,6 @@
 id: pmh6dpsm
 kind: deck
 lang: en
-path: /en/decks/mol154394-pmh6dpsm
 title: Magic Online Premier Event Top 8 Decklists (mol154394)
 published: null
 event_code: null

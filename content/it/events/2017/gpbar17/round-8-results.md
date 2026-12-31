@@ -2,7 +2,6 @@
 id: c0cp8w8m
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-03-11'
 column_slug: null

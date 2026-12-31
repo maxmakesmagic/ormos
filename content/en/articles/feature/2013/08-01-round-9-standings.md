@@ -2,7 +2,6 @@
 id: pwp5yjc5
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-01-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2013-08-01'
 column_slug: feature

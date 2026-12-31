@@ -2,7 +2,6 @@
 id: b68n3hph
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/03-10-three-formats-three-decks
 title: Three Formats, Three Decks
 published: '2011-03-10'
 column_slug: top-decks

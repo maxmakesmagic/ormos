@@ -2,7 +2,6 @@
 id: dhzpxrfb
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/09-23-flipping-in
 title: Flipping In
 published: '2004-09-23'
 column_slug: houseofcards

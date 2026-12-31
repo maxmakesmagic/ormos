@@ -2,7 +2,6 @@
 id: sdwt9qwx
 kind: event
 lang: en
-path: /en/events/2012/gpnag12/grand-prix-nagoya-day-2-coverage-2
 title: Grand Prix Nagoya Day 2 Coverage
 published: '2012-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tk8d54p8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-feature-magic-online-championship-day-two-innistrad-draft
 title: 'Feature: Magic Online Championship Day Two – Innistrad Draft'
 published: '2011-11-19'
 column_slug: event-coverage

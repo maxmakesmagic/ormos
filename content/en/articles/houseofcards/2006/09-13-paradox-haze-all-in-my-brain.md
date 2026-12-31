@@ -2,7 +2,6 @@
 id: dywfh16r
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/09-13-paradox-haze-all-in-my-brain
 title: Paradox Haze, All In My Brain
 published: '2006-09-13'
 column_slug: houseofcards

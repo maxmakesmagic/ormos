@@ -2,7 +2,6 @@
 id: aze2fzyw
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-02-2007-world-championships-prize-payout
 title: 2007 World Championships Prize Payout
 published: '2007-10-02'
 column_slug: feature

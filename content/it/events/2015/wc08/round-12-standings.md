@@ -2,7 +2,6 @@
 id: t8n595f0
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2008-12-12'
 column_slug: null

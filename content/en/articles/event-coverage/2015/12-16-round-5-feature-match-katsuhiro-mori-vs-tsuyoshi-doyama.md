@@ -2,7 +2,6 @@
 id: xk5w04j7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-feature-match-katsuhiro-mori-vs-tsuyoshi-doyama
 title: Round 5 Feature Match - Katsuhiro Mori vs. Tsuyoshi Doyama
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qf3c1x87
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-12-09'
 column_slug: null

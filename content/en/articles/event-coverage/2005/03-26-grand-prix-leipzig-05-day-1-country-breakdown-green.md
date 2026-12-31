@@ -2,7 +2,6 @@
 id: 6b8xqand
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-day-1-country-breakdown-green
 title: Grand Prix Leipzig 05 - Day 1 Country Breakdown (Green)
 published: '2005-03-26'
 column_slug: event-coverage

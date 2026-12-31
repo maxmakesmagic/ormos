@@ -2,7 +2,6 @@
 id: r3ea79rr
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-14-standings
 title: Round 14 Standings
 published: '2010-09-03'
 column_slug: null

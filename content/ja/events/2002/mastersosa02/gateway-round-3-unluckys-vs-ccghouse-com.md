@@ -2,7 +2,6 @@
 id: 052x8wwb
 kind: event
 lang: ja
-path: /ja/events/2002/mastersosa02/gateway-round-3-unluckys-vs-ccghouse-com
 title: 'Gateway ラウンド 3: Unlucky’s vs. CCGHouse.com'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3fvy7afg
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/12-17-balancing-act
 title: Balancing Act
 published: '2013-12-17'
 column_slug: magiconline

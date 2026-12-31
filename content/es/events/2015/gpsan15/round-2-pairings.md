@@ -2,7 +2,6 @@
 id: z37wwk20
 kind: event
 lang: es
-path: /es/events/2015/gpsan15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-29'
 column_slug: null

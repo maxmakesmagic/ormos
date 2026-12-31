@@ -2,7 +2,6 @@
 id: 4yrayv7j
 kind: article
 lang: en
-path: /en/articles/arcana/2009/10-15-sketches-murasa-pyromancer
 title: 'Sketches: Murasa Pyromancer'
 published: '2009-10-15'
 column_slug: arcana

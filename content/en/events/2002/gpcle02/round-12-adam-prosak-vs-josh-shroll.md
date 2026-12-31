@@ -2,7 +2,6 @@
 id: dm4es6ms
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-12-adam-prosak-vs-josh-shroll
 title: 'Round 12: Adam Prosak vs. Josh Shroll'
 published: null
 column_slug: null

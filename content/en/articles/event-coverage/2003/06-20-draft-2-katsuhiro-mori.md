@@ -2,7 +2,6 @@
 id: m1280eph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-draft-2-katsuhiro-mori
 title: 'Draft 2: Katsuhiro Mori'
 published: '2003-06-20'
 column_slug: event-coverage

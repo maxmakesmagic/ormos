@@ -2,7 +2,6 @@
 id: kvacjsds
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/09-09-round-9-results
 title: Round 9 Results
 published: '2006-09-09'
 column_slug: event-coverage

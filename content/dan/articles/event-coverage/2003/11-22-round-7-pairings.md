@@ -2,7 +2,6 @@
 id: a8kmagej
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2003/11-22-round-7-pairings
 title: Round 7 Pairings
 published: '2003-11-22'
 column_slug: event-coverage

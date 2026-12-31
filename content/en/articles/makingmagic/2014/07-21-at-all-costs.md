@@ -2,7 +2,6 @@
 id: yj3avct1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/07-21-at-all-costs
 title: At All Costs
 published: '2014-07-21'
 column_slug: makingmagic

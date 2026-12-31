@@ -2,7 +2,6 @@
 id: xrwwzg2r
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-3-value-town
 title: 'Round 3: Value Town'
 published: '2013-07-31'
 column_slug: null

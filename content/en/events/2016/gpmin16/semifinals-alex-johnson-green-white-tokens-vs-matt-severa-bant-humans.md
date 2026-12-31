@@ -2,7 +2,6 @@
 id: 3m1ab94z
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/semifinals-alex-johnson-green-white-tokens-vs-matt-severa-bant-humans
 title: 'Semifinals: Alex Johnson (Green-White Tokens) vs. Matt Severa (Bant Humans)'
 published: '2016-05-30'
 column_slug: null

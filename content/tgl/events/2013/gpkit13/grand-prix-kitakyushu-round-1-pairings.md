@@ -2,7 +2,6 @@
 id: jskjq5je
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpkit13/grand-prix-kitakyushu-round-1-pairings
 title: Grand Prix Kitakyushu Round 1 Pairings
 published: '2013-08-24'
 column_slug: null

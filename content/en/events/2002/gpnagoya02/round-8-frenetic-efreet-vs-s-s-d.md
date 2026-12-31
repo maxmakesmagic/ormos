@@ -2,7 +2,6 @@
 id: qnvgd426
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/round-8-frenetic-efreet-vs-s-s-d
 title: 'Round 8: Frenetic Efreet vs. S.S.D.'
 published: null
 column_slug: null

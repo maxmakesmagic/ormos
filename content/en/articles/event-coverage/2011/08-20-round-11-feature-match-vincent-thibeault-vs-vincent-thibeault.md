@@ -2,7 +2,6 @@
 id: 9syx851x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-20-round-11-feature-match-vincent-thibeault-vs-vincent-thibeault
 title: 'Round 11: Feature Match - Vincent Thibeault vs. Vincent Thibeault'
 published: '2011-08-20'
 column_slug: event-coverage

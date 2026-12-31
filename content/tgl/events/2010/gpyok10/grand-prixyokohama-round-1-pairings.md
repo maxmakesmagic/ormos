@@ -2,7 +2,6 @@
 id: sk9p09ce
 kind: event
 lang: tgl
-path: /tgl/events/2010/gpyok10/grand-prixyokohama-round-1-pairings
 title: 'Grand Prix–Yokohama: Round 1 Pairings'
 published: '2010-03-20'
 column_slug: null

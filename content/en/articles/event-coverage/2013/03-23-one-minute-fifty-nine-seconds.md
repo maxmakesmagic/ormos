@@ -2,7 +2,6 @@
 id: y0avjdkg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-23-one-minute-fifty-nine-seconds
 title: One Minute Fifty Nine Seconds
 published: '2013-03-23'
 column_slug: event-coverage

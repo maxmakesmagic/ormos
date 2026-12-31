@@ -2,7 +2,6 @@
 id: 07706t6c
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/quarterfinals-insane-comebacks
 title: 'Quarterfinals: Insane Comebacks'
 published: '2013-05-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tm3718kq
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-03-mistform-ultimus-watch-time-spiral
 title: Mistform Ultimus Watch – Time Spiral
 published: '2006-10-03'
 column_slug: arcana

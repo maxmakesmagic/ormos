@@ -2,7 +2,6 @@
 id: 9j695efz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-15-wallpaper-of-the-week-maelstrom-pulse
 title: 'Wallpaper of the Week: Maelstrom Pulse'
 published: '2009-05-15'
 column_slug: arcana

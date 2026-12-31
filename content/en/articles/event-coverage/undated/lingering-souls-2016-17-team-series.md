@@ -2,7 +2,6 @@
 id: rw2mytbq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lingering-souls-2016-17-team-series
 title: Lingering Souls | 2016-17 Team Series
 published: null
 column_slug: event-coverage

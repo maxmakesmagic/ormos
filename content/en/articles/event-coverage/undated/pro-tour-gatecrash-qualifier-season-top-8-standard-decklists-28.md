@@ -2,7 +2,6 @@
 id: dzvzff4q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-28
 title: 'Pro Tour Gatecrash Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: event-coverage

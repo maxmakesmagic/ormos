@@ -2,7 +2,6 @@
 id: dmny1n7e
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/07-05-extra-pulp
 title: Extra Pulp
 published: '2005-07-05'
 column_slug: houseofcards

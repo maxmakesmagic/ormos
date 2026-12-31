@@ -2,7 +2,6 @@
 id: 5t93wce5
 kind: event
 lang: en
-path: /en/events/2016/vintage-daily-2016-03-13/vintage-daily
 title: Vintage Daily
 published: '2016-03-13'
 column_slug: null

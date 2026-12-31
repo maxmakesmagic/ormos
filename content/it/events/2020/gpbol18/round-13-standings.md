@@ -2,7 +2,6 @@
 id: kkwwxakj
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-13-standings
 title: Round 13 Standings
 published: '2018-04-24'
 column_slug: null

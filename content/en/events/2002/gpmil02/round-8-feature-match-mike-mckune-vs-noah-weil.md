@@ -2,7 +2,6 @@
 id: zzevz7gr
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-8-feature-match-mike-mckune-vs-noah-weil
 title: Round 8 Feature Match - Mike McKune vs. Noah Weil
 published: null
 column_slug: null

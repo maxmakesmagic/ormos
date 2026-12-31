@@ -2,7 +2,6 @@
 id: 6g6tfrwb
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-3-results
 title: Grand Prix Prague Round 3 Results
 published: '2013-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p3m32je3
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-15-great-designer-search-3-judging-the-design-tests
 title: Great Designer Search 3 – Judging the Design Tests
 published: '2018-05-15'
 column_slug: greatdesignersearch3

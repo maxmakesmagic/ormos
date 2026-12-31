@@ -2,7 +2,6 @@
 id: 9c89y85x
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/deck-tech-blue-red-control-with-peter-vieren
 title: 'Deck Tech: Blue-Red Control with Peter Vieren'
 published: '2016-12-04'
 column_slug: null

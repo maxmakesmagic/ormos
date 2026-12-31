@@ -2,7 +2,6 @@
 id: wpm79ydr
 kind: event
 lang: en
-path: /en/events/2015/ptbng/a-column-you-say
 title: A Column You Say…
 published: '2014-02-21'
 column_slug: null

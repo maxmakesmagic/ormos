@@ -2,7 +2,6 @@
 id: 6tzcts8k
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/06-24-is-that-your-final-answer
 title: Is That Your Final Answer?
 published: '2006-06-24'
 column_slug: saturdayschool

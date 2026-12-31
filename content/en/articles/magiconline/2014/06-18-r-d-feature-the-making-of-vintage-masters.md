@@ -2,7 +2,6 @@
 id: 7188xsxb
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-18-r-d-feature-the-making-of-vintage-masters
 title: 'R&D Feature: The Making of Vintage Masters'
 published: '2014-06-18'
 column_slug: magiconline

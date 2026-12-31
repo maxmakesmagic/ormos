@@ -2,7 +2,6 @@
 id: 0356mm12
 kind: event
 lang: dan
-path: /dan/events/2008/gpden08/2008-grand-prixdenver-round-8-pairings
 title: 2008 Grand Prix–Denver Round 8 Pairings
 published: null
 column_slug: null

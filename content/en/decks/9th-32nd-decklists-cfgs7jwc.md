@@ -2,7 +2,6 @@
 id: cfgs7jwc
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-cfgs7jwc
 title: 9th-32nd Decklists
 published: 2017-12-10
 event_code: null

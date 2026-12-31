@@ -2,7 +2,6 @@
 id: eknneva6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-09-tenth-edition-theme-decks-revealed
 title: Tenth Edition Theme Decks Revealed
 published: '2007-07-09'
 column_slug: arcana

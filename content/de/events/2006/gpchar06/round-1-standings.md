@@ -2,7 +2,6 @@
 id: 1ntxqy4h
 kind: event
 lang: de
-path: /de/events/2006/gpchar06/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

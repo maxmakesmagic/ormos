@@ -2,7 +2,6 @@
 id: rkxenpnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-day-one-undefeated-decklists
 title: Day One Undefeated Decklists
 published: '2013-12-01'
 column_slug: event-coverage

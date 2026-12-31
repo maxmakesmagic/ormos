@@ -2,7 +2,6 @@
 id: mfzvagt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-justin-ellis-vs-rod-ho
 title: 'Round 2: Justin Ellis vs. Rod Ho'
 published: null
 column_slug: event-coverage

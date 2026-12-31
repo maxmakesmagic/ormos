@@ -2,7 +2,6 @@
 id: h1hfrjd5
 kind: deck
 lang: en
-path: /en/decks/magic-online-world-championships-deck-lists-h1hfrjd5
 title: Magic Online World Championships Deck Lists
 published: 2010-12-13
 event_code: null

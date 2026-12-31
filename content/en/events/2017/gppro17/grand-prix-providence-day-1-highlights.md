@@ -2,7 +2,6 @@
 id: az9c61bd
 kind: event
 lang: en
-path: /en/events/2017/gppro17/grand-prix-providence-day-1-highlights
 title: Grand Prix Providence Day 1 Highlights
 published: '2017-09-30'
 column_slug: null

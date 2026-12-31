@@ -2,7 +2,6 @@
 id: 131aje4e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-photo-coverage-of-masters-series-new-york
 title: 'Photo Coverage of Masters Series: New York'
 published: '2000-01-01'
 column_slug: feature

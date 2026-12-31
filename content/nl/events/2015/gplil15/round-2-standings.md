@@ -2,7 +2,6 @@
 id: v87egnmw
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-07-04'
 column_slug: null

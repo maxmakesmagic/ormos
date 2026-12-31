@@ -2,7 +2,6 @@
 id: eqs2k834
 kind: event
 lang: en
-path: /en/events/2020/vintage-premier-2020-10-26/vintage-premier
 title: Vintage Premier
 published: '2020-10-26'
 column_slug: null

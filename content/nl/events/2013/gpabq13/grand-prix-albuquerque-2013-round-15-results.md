@@ -2,7 +2,6 @@
 id: tz1ksydv
 kind: event
 lang: nl
-path: /nl/events/2013/gpabq13/grand-prix-albuquerque-2013-round-15-results
 title: Grand Prix Albuquerque 2013 Round 15 Results
 published: '2013-11-24'
 column_slug: null

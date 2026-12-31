@@ -2,7 +2,6 @@
 id: b1pamxm2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-03-forger-welder-spy
 title: Forger, Welder, Spy
 published: '2012-10-03'
 column_slug: daily-deck

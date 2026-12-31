@@ -2,7 +2,6 @@
 id: jm9248qs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-23-live-coverage-of-2004-pro-tour-kobe-2
 title: Live Coverage of 2004 Pro Tour Kobe
 published: '2004-02-23'
 column_slug: event-coverage

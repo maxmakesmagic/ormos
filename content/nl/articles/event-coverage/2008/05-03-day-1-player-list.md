@@ -2,7 +2,6 @@
 id: v5p7d1z7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-day-1-player-list
 title: Day 1 Player List
 published: '2008-05-03'
 column_slug: event-coverage

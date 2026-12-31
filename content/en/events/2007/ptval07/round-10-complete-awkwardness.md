@@ -2,7 +2,6 @@
 id: gtdfjmsd
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-10-complete-awkwardness
 title: 'Round 10: Complete Awkwardness'
 published: null
 column_slug: null

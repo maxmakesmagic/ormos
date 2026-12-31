@@ -2,7 +2,6 @@
 id: 4jqsvkq1
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/06-20-interlude-standardizing-samurai-fish
 title: 'Interlude: Standardizing Samurai Fish'
 published: '2005-06-20'
 column_slug: buildingonabudget

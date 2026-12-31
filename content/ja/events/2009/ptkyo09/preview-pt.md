@@ -2,7 +2,6 @@
 id: ym9txk2c
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/preview-pt
 title: 'Preview: 八十岡×川崎のスタンダードウォッチング PT京都直前編'
 published: '2009-02-27'
 column_slug: null

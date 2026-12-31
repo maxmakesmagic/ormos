@@ -2,7 +2,6 @@
 id: th4ez7vs
 kind: event
 lang: en
-path: /en/events/2007/mi07/2007-magic-invitational-schedule
 title: 2007 Magic Invitational Schedule
 published: null
 column_slug: null

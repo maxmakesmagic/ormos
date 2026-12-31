@@ -2,7 +2,6 @@
 id: v9zmazpp
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-31-mechanics-of-khans-of-tarkir
 title: Mechanics of Khans of Tarkir
 published: '2014-08-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tcn5a4zb
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/current-results
 title: CURRENT RESULTS
 published: '2016-11-18'
 column_slug: null

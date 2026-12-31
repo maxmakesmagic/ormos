@@ -2,7 +2,6 @@
 id: hz7jj49v
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/14-raffaele-lo-moro-vs-victor-van-den-broek
 title: 'ラウンド 14: Raffaele Lo Moro vs. Victor van den Broek'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: a9q6rh0n
 kind: event
 lang: en
-path: /en/events/2021/pioneer-showcase-challenge-2021-04-12/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2021-04-12'
 column_slug: null

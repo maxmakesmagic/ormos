@@ -2,7 +2,6 @@
 id: 78ft8f5a
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-8-results
 title: Grand Prix Yokohama Black Round 8 Results
 published: '2013-03-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a4jba01y
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/09-10-round-7-pairings
 title: Round 7 Pairings
 published: '2005-09-10'
 column_slug: event-coverage

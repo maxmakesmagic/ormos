@@ -2,7 +2,6 @@
 id: x3ebmnng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-david-williams-interview
 title: David Williams Interview
 published: '2000-01-01'
 column_slug: event-coverage

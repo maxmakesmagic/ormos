@@ -2,7 +2,6 @@
 id: sakdchf3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-29-quarterfinals-you-mean-he-can-attack-too
 title: 'Quarterfinals: You Mean He Can Attack, Too?'
 published: '2007-07-29'
 column_slug: event-coverage

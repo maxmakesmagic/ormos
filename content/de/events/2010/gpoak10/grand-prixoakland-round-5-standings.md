@@ -2,7 +2,6 @@
 id: q5j757ej
 kind: event
 lang: de
-path: /de/events/2010/gpoak10/grand-prixoakland-round-5-standings
 title: 'Grand Prix–Oakland: Round 5 Standings'
 published: '2010-02-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3p0e67f2
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-01-29'
 column_slug: null

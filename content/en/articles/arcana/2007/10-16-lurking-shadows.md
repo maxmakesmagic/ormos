@@ -2,7 +2,6 @@
 id: hdycr5vm
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-16-lurking-shadows
 title: Lurking Shadows
 published: '2007-10-16'
 column_slug: arcana

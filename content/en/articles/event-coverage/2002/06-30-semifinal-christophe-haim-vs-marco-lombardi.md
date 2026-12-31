@@ -2,7 +2,6 @@
 id: g49frmds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-semifinal-christophe-haim-vs-marco-lombardi
 title: 'Semifinal: Christophe Haim vs. Marco Lombardi'
 published: '2002-06-30'
 column_slug: event-coverage

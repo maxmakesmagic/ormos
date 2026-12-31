@@ -2,7 +2,6 @@
 id: wf3czxys
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/07-26-round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-07-26'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1z7hv1nj
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-07-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k9a72az7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-12-tom-kelleher-vs-gab-tsang
 title: 'Round 12: Tom Kelleher vs. Gab Tsang'
 published: '2002-10-27'
 column_slug: event-coverage

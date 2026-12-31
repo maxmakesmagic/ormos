@@ -2,7 +2,6 @@
 id: 58rhjcrv
 kind: article
 lang: en
-path: /en/articles/feature/2003/11-20-2003-champs-decklists
 title: 2003 Champs Decklists
 published: '2003-11-20'
 column_slug: feature

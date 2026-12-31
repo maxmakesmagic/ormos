@@ -2,7 +2,6 @@
 id: jnnyjadn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-11-results
 title: Grand Prix Orlando Round 11 Results
 published: '2012-01-14'
 column_slug: event-coverage

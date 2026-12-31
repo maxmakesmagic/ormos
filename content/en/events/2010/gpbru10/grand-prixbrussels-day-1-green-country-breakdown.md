@@ -2,7 +2,6 @@
 id: c3pbjqhd
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-day-1-green-country-breakdown
 title: 'Grand Prix–Brussels: Day 1 Green Country Breakdown'
 published: '2010-03-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 20829tad
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-16-standings
 title: Round 16 Standings
 published: '2019-02-19'
 column_slug: null

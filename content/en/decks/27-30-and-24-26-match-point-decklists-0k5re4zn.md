@@ -2,7 +2,6 @@
 id: 0k5re4zn
 kind: deck
 lang: en
-path: /en/decks/27-30-and-24-26-match-point-decklists-0k5re4zn
 title: 27-30 and 24-26 Match Point Decklists
 published: 2019-02-24
 event_code: null

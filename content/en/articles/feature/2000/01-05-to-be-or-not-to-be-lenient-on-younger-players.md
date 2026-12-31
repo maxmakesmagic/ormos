@@ -2,7 +2,6 @@
 id: ws488y9f
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-05-to-be-or-not-to-be-lenient-on-younger-players
 title: To Be or Not To Be Lenient on Younger Players?
 published: '2000-01-05'
 column_slug: feature

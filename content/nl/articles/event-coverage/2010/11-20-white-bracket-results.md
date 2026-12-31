@@ -2,7 +2,6 @@
 id: pptajr2c
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/11-20-white-bracket-results
 title: White Bracket - Results
 published: '2010-11-20'
 column_slug: event-coverage

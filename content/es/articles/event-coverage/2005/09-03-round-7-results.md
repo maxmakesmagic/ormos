@@ -2,7 +2,6 @@
 id: 03wxmgs3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-7-results
 title: Round 7 Results
 published: '2005-09-03'
 column_slug: event-coverage

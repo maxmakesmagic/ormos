@@ -2,7 +2,6 @@
 id: 3z1d9jvm
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2021-08-21/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-08-21'
 column_slug: null

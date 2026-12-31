@@ -2,7 +2,6 @@
 id: 7r9svj4h
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2020-09-24/pioneer-league
 title: Pioneer League
 published: '2020-09-24'
 column_slug: null

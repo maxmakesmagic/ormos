@@ -2,7 +2,6 @@
 id: gvd4ff4n
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-video-deck-tech-spirit-delver-with-jon-finkel
 title: 'Video Deck Tech: Spirit Delver with Jon Finkel'
 published: '2012-02-10'
 column_slug: organized-play

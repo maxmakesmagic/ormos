@@ -2,7 +2,6 @@
 id: bagfb32d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-saturday-11-00-a-m-famous-teams-in-competition
 title: Saturday, 11:00 a.m. – Famous Teams in Competition
 published: '2014-03-02'
 column_slug: event-coverage

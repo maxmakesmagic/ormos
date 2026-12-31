@@ -2,7 +2,6 @@
 id: 6j646h16
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gary-wises-sealed-deck
 title: Gary Wise's Sealed Deck
 published: '2000-01-01'
 column_slug: event-coverage

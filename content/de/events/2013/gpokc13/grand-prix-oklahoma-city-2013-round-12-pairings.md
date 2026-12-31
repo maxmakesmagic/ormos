@@ -2,7 +2,6 @@
 id: qechebxk
 kind: event
 lang: de
-path: /de/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-12-pairings
 title: Grand Prix Oklahoma City 2013 Round 12 Pairings
 published: '2013-10-06'
 column_slug: null

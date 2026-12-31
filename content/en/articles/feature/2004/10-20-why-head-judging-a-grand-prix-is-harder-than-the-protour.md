@@ -2,7 +2,6 @@
 id: dy6sr1ge
 kind: article
 lang: en
-path: /en/articles/feature/2004/10-20-why-head-judging-a-grand-prix-is-harder-than-the-protour
 title: Why head judging a Grand Prix is harder than the ProTour
 published: '2004-10-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1wezvw8w
 kind: event
 lang: nob
-path: /nob/events/2012/gpmin12/grand-prix-minneapolis-round-9-pairings
 title: Grand Prix Minneapolis Round 9 Pairings
 published: '2012-05-19'
 column_slug: null

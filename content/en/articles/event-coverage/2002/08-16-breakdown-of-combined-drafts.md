@@ -2,7 +2,6 @@
 id: 51htm8nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-breakdown-of-combined-drafts
 title: Breakdown of Combined Drafts
 published: '2002-08-16'
 column_slug: event-coverage

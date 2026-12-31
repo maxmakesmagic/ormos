@@ -2,7 +2,6 @@
 id: 5vt4ta1p
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/2002-grand-prix-philadelphia-recap
 title: 2002 Grand Prix Philadelphia Recap
 published: null
 column_slug: null

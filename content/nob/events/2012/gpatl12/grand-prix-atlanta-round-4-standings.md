@@ -2,7 +2,6 @@
 id: jkv9z7w2
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-4-standings
 title: Grand Prix Atlanta Round 4 Standings
 published: '2012-06-30'
 column_slug: null

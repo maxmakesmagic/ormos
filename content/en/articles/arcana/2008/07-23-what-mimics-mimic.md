@@ -2,7 +2,6 @@
 id: cfa43z5t
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-23-what-mimics-mimic
 title: What Mimics Mimic
 published: '2008-07-23'
 column_slug: arcana

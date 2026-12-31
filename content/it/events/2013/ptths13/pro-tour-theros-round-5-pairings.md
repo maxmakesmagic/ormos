@@ -2,7 +2,6 @@
 id: 3btnzgj0
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-round-5-pairings
 title: Pro Tour Theros Round 5 Pairings
 published: '2013-10-11'
 column_slug: null

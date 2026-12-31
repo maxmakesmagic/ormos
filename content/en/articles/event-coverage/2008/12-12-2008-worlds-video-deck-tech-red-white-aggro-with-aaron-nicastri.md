@@ -2,7 +2,6 @@
 id: 8k1s21tb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-video-deck-tech-red-white-aggro-with-aaron-nicastri
 title: '2008 Worlds Video Deck Tech: Red-white Aggro with Aaron Nicastri'
 published: '2008-12-12'
 column_slug: event-coverage

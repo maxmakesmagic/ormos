@@ -2,7 +2,6 @@
 id: t4vrq0rb
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-05-wallpaper-of-the-week-goblin-assault
 title: 'Wallpaper of the Week: Goblin Assault'
 published: '2008-12-05'
 column_slug: arcana

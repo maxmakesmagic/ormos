@@ -2,7 +2,6 @@
 id: 04406gza
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-deck-tech-boss-naya-with-tom-ross
 title: 'Video Deck Tech: Boss Naya with Tom Ross'
 published: '2010-02-19'
 column_slug: null

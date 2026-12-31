@@ -2,7 +2,6 @@
 id: p6ddm5hv
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-06-03/standard-league
 title: Standard League
 published: '2021-06-03'
 column_slug: null

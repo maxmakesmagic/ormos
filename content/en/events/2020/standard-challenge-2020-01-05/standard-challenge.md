@@ -2,7 +2,6 @@
 id: z7xpf7wg
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-01-05/standard-challenge
 title: Standard Challenge
 published: '2020-01-05'
 column_slug: null

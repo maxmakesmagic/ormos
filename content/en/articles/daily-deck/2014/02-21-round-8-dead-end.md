@@ -2,7 +2,6 @@
 id: zea3sjv2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-round-8-dead-end
 title: 'Round 8: Dead End'
 published: '2014-02-21'
 column_slug: daily-deck

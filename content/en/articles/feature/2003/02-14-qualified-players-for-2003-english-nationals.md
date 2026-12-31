@@ -2,7 +2,6 @@
 id: b5cq13hv
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-14-qualified-players-for-2003-english-nationals
 title: Qualified Players for 2003 English Nationals
 published: '2003-02-14'
 column_slug: feature

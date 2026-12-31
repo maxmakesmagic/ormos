@@ -2,7 +2,6 @@
 id: emwhbkfw
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/05-29-impure-reflection
 title: Impure Reflection
 published: '2008-05-29'
 column_slug: houseofcards

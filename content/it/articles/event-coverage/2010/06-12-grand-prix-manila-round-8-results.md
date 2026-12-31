@@ -2,7 +2,6 @@
 id: s635r5fh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/06-12-grand-prix-manila-round-8-results
 title: Grand Prix-Manila Round 8 Results
 published: '2010-06-12'
 column_slug: event-coverage

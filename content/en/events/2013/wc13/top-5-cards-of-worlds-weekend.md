@@ -2,7 +2,6 @@
 id: 2m2gvr8t
 kind: event
 lang: en
-path: /en/events/2013/wc13/top-5-cards-of-worlds-weekend
 title: Top 5 Cards of Worlds Weekend
 published: '2013-08-04'
 column_slug: null

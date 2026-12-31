@@ -2,7 +2,6 @@
 id: rzypkg8a
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/kaladesh-rolls-into-modern
 title: Kaladesh rolls into Modern
 published: '2016-11-05'
 column_slug: null

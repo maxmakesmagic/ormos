@@ -2,7 +2,6 @@
 id: cx51bj06
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-4-standings
 title: Round 4 Standings
 published: '2002-10-12'
 column_slug: event-coverage

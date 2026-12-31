@@ -2,7 +2,6 @@
 id: s9yd3mrm
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-02-23'
 column_slug: null

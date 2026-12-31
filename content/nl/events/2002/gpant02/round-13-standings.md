@@ -2,7 +2,6 @@
 id: z6g9dhyq
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gzj1n93p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/12-31-round-16-results
 title: Round 16 Results
 published: '2007-12-31'
 column_slug: event-coverage

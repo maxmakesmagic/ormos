@@ -2,7 +2,6 @@
 id: feswh8xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-country-breakdown-round-9
 title: Country Breakdown Round 9
 published: '2008-08-29'
 column_slug: event-coverage

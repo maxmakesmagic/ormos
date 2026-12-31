@@ -2,7 +2,6 @@
 id: 6k2zxwb6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-saturday-11-00-a-m-world-travelers-part-i
 title: Saturday, 11:00 a.m. - World Travelers, Part I
 published: '2014-02-15'
 column_slug: event-coverage

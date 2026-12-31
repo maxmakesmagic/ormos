@@ -2,7 +2,6 @@
 id: 1m0fdtp1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-22-monss-fauna
 title: Mons’s Fauna
 published: '2010-07-22'
 column_slug: daily-deck

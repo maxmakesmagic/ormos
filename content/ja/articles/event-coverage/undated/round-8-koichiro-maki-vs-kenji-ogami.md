@@ -2,7 +2,6 @@
 id: 03vby0zg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-8-koichiro-maki-vs-kenji-ogami
 title: 'Round 8: Koichiro Maki Vs. Kenji Ogami'
 published: null
 column_slug: event-coverage

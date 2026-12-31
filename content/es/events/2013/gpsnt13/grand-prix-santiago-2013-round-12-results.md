@@ -2,7 +2,6 @@
 id: znaw78dm
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-12-results
 title: Grand Prix Santiago 2013 Round 12 Results
 published: '2013-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g6gsqxya
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-22-wallpaper-of-the-week-hobgoblin-dragoon
 title: 'Wallpaper of the Week: Hobgoblin Dragoon'
 published: '2008-08-22'
 column_slug: feature

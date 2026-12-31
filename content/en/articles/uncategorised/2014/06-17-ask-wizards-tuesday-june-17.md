@@ -2,7 +2,6 @@
 id: 0cg2x1bm
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-17-ask-wizards-tuesday-june-17
 title: Ask Wizards - Tuesday, June 17
 published: '2014-06-17'
 column_slug: uncategorised

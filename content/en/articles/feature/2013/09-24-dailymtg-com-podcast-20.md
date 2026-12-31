@@ -2,7 +2,6 @@
 id: bde5016s
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-24-dailymtg-com-podcast-20
 title: 'DailyMTG.com Podcast #20'
 published: '2013-09-24'
 column_slug: feature

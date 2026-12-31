@@ -2,7 +2,6 @@
 id: en2fcf94
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-06-25'
 column_slug: null

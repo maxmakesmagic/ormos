@@ -2,7 +2,6 @@
 id: er0mmhet
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-round-1-results
 title: Round 1 Results
 published: '2013-08-01'
 column_slug: event-coverage

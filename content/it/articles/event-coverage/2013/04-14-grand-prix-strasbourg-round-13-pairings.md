@@ -2,7 +2,6 @@
 id: s4e5dy98
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-14-grand-prix-strasbourg-round-13-pairings
 title: Grand Prix Strasbourg Round 13 Pairings
 published: '2013-04-14'
 column_slug: event-coverage

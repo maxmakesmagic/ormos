@@ -2,7 +2,6 @@
 id: 8nrtretv
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/05-04-emperor-fun-with-mago
 title: Emperor Fun with MaGo
 published: '2006-05-04'
 column_slug: intotheaether

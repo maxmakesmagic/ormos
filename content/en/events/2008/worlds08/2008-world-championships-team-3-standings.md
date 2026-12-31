@@ -2,7 +2,6 @@
 id: w90ft8pa
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-world-championships-team-3-standings
 title: '2008 World Championships: Team 3 Standings'
 published: null
 column_slug: null

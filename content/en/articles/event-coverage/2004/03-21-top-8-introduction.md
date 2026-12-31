@@ -2,7 +2,6 @@
 id: hgc4ckjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-21-top-8-introduction
 title: Top 8 Introduction
 published: '2004-03-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2kyrcfrw
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-8-pairings
 title: Round 8 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

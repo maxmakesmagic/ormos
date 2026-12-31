@@ -2,7 +2,6 @@
 id: xqgmkj8f
 kind: event
 lang: jav
-path: /jav/events/2003/worlds03/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

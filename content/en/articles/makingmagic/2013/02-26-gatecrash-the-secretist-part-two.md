@@ -2,7 +2,6 @@
 id: n421ms4f
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-26-gatecrash-the-secretist-part-two
 title: 'Gatecrash: The Secretist, Part Two'
 published: '2013-02-26'
 column_slug: makingmagic

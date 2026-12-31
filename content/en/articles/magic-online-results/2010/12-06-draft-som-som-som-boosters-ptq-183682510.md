@@ -2,7 +2,6 @@
 id: smyefskg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-06-draft-som-som-som-boosters-ptq-183682510
 title: 'Draft SOM SOM SOM Boosters PTQ #183682510'
 published: '2010-12-06'
 column_slug: magic-online-results

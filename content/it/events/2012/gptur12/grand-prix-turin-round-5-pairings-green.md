@@ -2,7 +2,6 @@
 id: s7f9twyc
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-5-pairings-green
 title: Grand Prix Turin Round 5 Pairings (Green)
 published: '2012-03-31'
 column_slug: null

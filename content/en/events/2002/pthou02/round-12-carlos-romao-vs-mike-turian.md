@@ -2,7 +2,6 @@
 id: zsk5at9f
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-12-carlos-romao-vs-mike-turian
 title: 'Round 12: Carlos Romao vs. Mike Turian'
 published: null
 column_slug: null

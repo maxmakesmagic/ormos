@@ -2,7 +2,6 @@
 id: rcpwdg3f
 kind: article
 lang: en
-path: /en/articles/faq/2003/05-30-invasion-frequently-asked-questions
 title: Invasion Frequently Asked Questions
 published: '2003-05-30'
 column_slug: faq

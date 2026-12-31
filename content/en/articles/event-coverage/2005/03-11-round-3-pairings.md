@@ -2,7 +2,6 @@
 id: yqtekjmw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-3-pairings
 title: Round 3 Pairings
 published: '2005-03-11'
 column_slug: event-coverage

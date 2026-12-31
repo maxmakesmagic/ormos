@@ -2,7 +2,6 @@
 id: m2w6wjek
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-16-morningtide-minisite-update
 title: Morningtide Minisite Update
 published: '2008-01-16'
 column_slug: arcana

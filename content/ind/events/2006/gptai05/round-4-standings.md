@@ -2,7 +2,6 @@
 id: 72grghgh
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

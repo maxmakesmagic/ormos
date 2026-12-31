@@ -2,7 +2,6 @@
 id: 00fyzwp4
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-21-wallpaper-of-the-week-khalni-hydra
 title: 'Wallpaper of the Week: Khalni Hydra'
 published: '2010-05-21'
 column_slug: arcana

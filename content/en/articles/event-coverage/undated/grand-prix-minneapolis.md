@@ -2,7 +2,6 @@
 id: 5fcqs22f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-minneapolis
 title: Grand Prix Minneapolis
 published: null
 column_slug: event-coverage

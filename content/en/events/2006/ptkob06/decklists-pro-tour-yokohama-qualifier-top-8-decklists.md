@@ -2,7 +2,6 @@
 id: 7g17axdj
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/decklists-pro-tour-yokohama-qualifier-top-8-decklists
 title: 'Decklists: Pro Tour Yokohama Qualifier Top 8 Decklists'
 published: null
 column_slug: null

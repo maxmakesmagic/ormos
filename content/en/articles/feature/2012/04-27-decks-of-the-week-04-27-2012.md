@@ -2,7 +2,6 @@
 id: kymfpfpq
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-27-decks-of-the-week-04-27-2012
 title: 'Decks of the Week: 04/27/2012'
 published: '2012-04-27'
 column_slug: feature

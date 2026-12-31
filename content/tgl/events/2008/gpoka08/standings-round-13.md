@@ -2,7 +2,6 @@
 id: v3g54j4a
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/standings-round-13
 title: Standings Round 13
 published: '2008-11-21'
 column_slug: null

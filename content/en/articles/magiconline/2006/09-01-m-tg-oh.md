@@ -2,7 +2,6 @@
 id: qsn7jxfz
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/09-01-m-tg-oh
 title: M:TG Oh!
 published: '2006-09-01'
 column_slug: magiconline

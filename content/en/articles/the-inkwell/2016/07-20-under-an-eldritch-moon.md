@@ -2,7 +2,6 @@
 id: xhkra6qg
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/07-20-under-an-eldritch-moon
 title: Under an Eldritch Moon
 published: '2016-07-20'
 column_slug: the-inkwell

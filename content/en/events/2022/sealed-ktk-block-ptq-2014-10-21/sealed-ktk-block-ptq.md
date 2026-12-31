@@ -2,7 +2,6 @@
 id: dreqpygt
 kind: event
 lang: en
-path: /en/events/2022/sealed-ktk-block-ptq-2014-10-21/sealed-ktk-block-ptq
 title: Sealed KTK Block PTQ
 published: '2014-10-21'
 column_slug: null

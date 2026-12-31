@@ -2,7 +2,6 @@
 id: z6498zxw
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/01-09-back-into-the-future
 title: Back Into the Future
 published: '2015-01-09'
 column_slug: theweekthatwas

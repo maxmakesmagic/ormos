@@ -2,7 +2,6 @@
 id: dayqkcck
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/round-7-feature-match-nam-sung-wook-vs-miroslav-slavov
 title: 'ROUND 7 FEATURE MATCH: NAM SUNG-WOOK VS MIROSLAV SLAVOV'
 published: '2014-12-13'
 column_slug: null

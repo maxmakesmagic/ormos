@@ -2,7 +2,6 @@
 id: 3htz8fg4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/05-18-a-rip-roarin-slide-show
 title: A Rip-Roarin' Slide Show
 published: '2004-05-18'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 3fcqr98t
 kind: event
 lang: en
-path: /en/events/2008/gpkc08/top-8-decklists
 title: Top 8 Decklists
 published: '2008-10-18'
 column_slug: null

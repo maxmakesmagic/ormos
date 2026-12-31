@@ -2,7 +2,6 @@
 id: w417yvwh
 kind: deck
 lang: en
-path: /en/decks/18-20-modern-match-point-decklists-w417yvwh
 title: 18-20 Modern Match Point Decklists
 published: 2019-04-28
 event_code: null

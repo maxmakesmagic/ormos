@@ -2,7 +2,6 @@
 id: 24qt0hca
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-1-results
 title: Pro Tour–San Diego Round 1 Results
 published: '2010-02-19'
 column_slug: null

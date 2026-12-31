@@ -2,7 +2,6 @@
 id: y39dsmjm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/10-13-taking-charge-of-your-zendikar-draft-decisions
 title: Taking Charge of Your Zendikar Draft Decisions
 published: '2009-10-13'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 88y8q0z1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-mq-deck-lists
 title: MQ Deck Lists
 published: '2003-06-07'
 column_slug: event-coverage

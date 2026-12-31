@@ -2,7 +2,6 @@
 id: k0v9ymjh
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/10-27-two-wild-weeks-on-tour
 title: Two Wild Weeks on Tour
 published: '2007-10-27'
 column_slug: podcasts

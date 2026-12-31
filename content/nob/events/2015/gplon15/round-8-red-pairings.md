@@ -2,7 +2,6 @@
 id: vx4hjn9h
 kind: event
 lang: nob
-path: /nob/events/2015/gplon15/round-8-red-pairings
 title: ROUND 8 RED PAIRINGS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6akcq08h
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/1st-draft-report
 title: '1st Draft Report: 中野 圭貴(大阪)'
 published: '2009-02-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f0mn0tf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-draft-william-baby-huey-jensen
 title: 'Gateway Draft: William "Baby Huey" Jensen'
 published: null
 column_slug: event-coverage

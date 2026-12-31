@@ -2,7 +2,6 @@
 id: vkd74e30
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/day-two-metagame-breakdown
 title: DAY TWO METAGAME BREAKDOWN
 published: '2014-12-14'
 column_slug: null

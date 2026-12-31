@@ -2,7 +2,6 @@
 id: 5h1qfm66
 kind: article
 lang: en
-path: /en/articles/feature/2023/01-31-planeswalkers-guide-to-phyrexia-all-will-be-one
 title: 'Planeswalker''s Guide to Phyrexia: All Will Be One'
 published: '2023-01-31'
 column_slug: feature

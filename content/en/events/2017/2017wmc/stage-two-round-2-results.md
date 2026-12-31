@@ -2,7 +2,6 @@
 id: 1pmq8x13
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-2-results
 title: STAGE TWO ROUND 2 RESULTS
 published: '2017-12-02'
 column_slug: null

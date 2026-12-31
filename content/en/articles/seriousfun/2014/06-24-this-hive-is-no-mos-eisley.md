@@ -2,7 +2,6 @@
 id: rk2aj50b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/06-24-this-hive-is-no-mos-eisley
 title: This Hive is No Mos Eisley
 published: '2014-06-24'
 column_slug: seriousfun

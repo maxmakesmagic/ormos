@@ -2,7 +2,6 @@
 id: 7t6qzcnr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-06-planeswalkers
 title: Planeswalkers!
 published: '2009-03-06'
 column_slug: daily-deck

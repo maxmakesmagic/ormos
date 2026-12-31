@@ -2,7 +2,6 @@
 id: cakbvvhj
 kind: event
 lang: en
-path: /en/articles/event-coverage/1998/09-06-grand-prix-boston-1998
 title: Grand Prix Boston 1998
 published: '1998-09-06'
 column_slug: event-coverage

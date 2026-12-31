@@ -2,7 +2,6 @@
 id: p25szb73
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-video-features-inside-r-d
 title: 'Video Features: Inside R&D'
 published: '2012-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jm5w42ah
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-05-mtg-arena-state-of-the-game-alchemy-dominaria
 title: 'MTG Arena: State of the Game – Alchemy: Dominaria'
 published: '2022-10-05'
 column_slug: mtg-arena

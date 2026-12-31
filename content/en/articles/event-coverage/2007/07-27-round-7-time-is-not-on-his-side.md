@@ -2,7 +2,6 @@
 id: 4zqvc2k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-7-time-is-not-on-his-side
 title: 'Round 7: Time is Not on His Side'
 published: '2007-07-27'
 column_slug: event-coverage

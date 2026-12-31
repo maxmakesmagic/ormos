@@ -2,7 +2,6 @@
 id: 36g9gthb
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/01-11-theros-beyond-death
 title: Theros Beyond Death
 published: '2020-01-11'
 column_slug: card-image-gallery

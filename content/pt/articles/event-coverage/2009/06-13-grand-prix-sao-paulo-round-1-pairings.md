@@ -2,7 +2,6 @@
 id: hrdk4kge
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2009/06-13-grand-prix-sao-paulo-round-1-pairings
 title: 'Grand-Prix Sao Paulo: Round 1 Pairings'
 published: '2009-06-13'
 column_slug: event-coverage

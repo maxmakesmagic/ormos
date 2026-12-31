@@ -2,7 +2,6 @@
 id: b9scfh84
 kind: event
 lang: it
-path: /it/events/2009/pthon09/2009-pro-tourhonolulu-round-4-standings
 title: '2009 Pro Tour–Honolulu: Round 4 Standings'
 published: '2009-06-05'
 column_slug: null

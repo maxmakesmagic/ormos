@@ -2,7 +2,6 @@
 id: qbr6rz5c
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-13-magic-online-championship-series-2011-season-1
 title: Magic Online Championship Series - 2011 Season 1
 published: '2011-01-13'
 column_slug: magic-online-results

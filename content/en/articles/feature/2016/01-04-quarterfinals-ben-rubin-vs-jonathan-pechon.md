@@ -2,7 +2,6 @@
 id: hwj806wt
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-quarterfinals-ben-rubin-vs-jonathan-pechon
 title: 'Quarterfinals: Ben Rubin vs. Jonathan Pechon'
 published: '2016-01-04'
 column_slug: feature

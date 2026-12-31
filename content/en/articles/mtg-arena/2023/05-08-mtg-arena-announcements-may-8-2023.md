@@ -2,7 +2,6 @@
 id: bd6m7m17
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/05-08-mtg-arena-announcements-may-8-2023
 title: MTG Arena Announcements – May 8, 2023
 published: '2023-05-08'
 column_slug: mtg-arena

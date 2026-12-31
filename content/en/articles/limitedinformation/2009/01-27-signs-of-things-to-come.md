@@ -2,7 +2,6 @@
 id: hq3c74da
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/01-27-signs-of-things-to-come
 title: Signs of Things to Come
 published: '2009-01-27'
 column_slug: limitedinformation

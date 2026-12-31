@@ -2,7 +2,6 @@
 id: 9wgm5t7w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2005-grand-prix-mexico-city-2
 title: Live Coverage of 2005 Grand Prix Mexico City
 published: null
 column_slug: event-coverage

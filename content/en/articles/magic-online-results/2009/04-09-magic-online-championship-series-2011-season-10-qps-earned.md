@@ -2,7 +2,6 @@
 id: ctv6nbmg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/04-09-magic-online-championship-series-2011-season-10-qps-earned
 title: Magic Online Championship Series - 2011 Season 10 QPs Earned
 published: '2009-04-09'
 column_slug: magic-online-results

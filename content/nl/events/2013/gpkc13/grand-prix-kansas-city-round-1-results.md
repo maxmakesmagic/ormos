@@ -2,7 +2,6 @@
 id: xcwe78qm
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-1-results
 title: Grand Prix Kansas City Round 1 Results
 published: '2013-07-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 317faew7
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/08-29-unbowed-part-1
 title: Unbowed, Part 1
 published: '2018-08-29'
 column_slug: magic-story

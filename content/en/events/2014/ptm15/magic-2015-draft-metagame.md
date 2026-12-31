@@ -2,7 +2,6 @@
 id: sf7zgetg
 kind: event
 lang: en
-path: /en/events/2014/ptm15/magic-2015-draft-metagame
 title: MAGIC 2015 DRAFT METAGAME
 published: '2014-08-02'
 column_slug: null

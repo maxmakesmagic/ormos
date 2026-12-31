@@ -2,7 +2,6 @@
 id: a0vzsac8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/sligh-at-reims-an-overview
 title: 'Sligh at Reims: An Overview'
 published: null
 column_slug: event-coverage

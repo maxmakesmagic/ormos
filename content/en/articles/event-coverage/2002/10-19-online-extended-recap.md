@@ -2,7 +2,6 @@
 id: zhvmcmw3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-online-extended-recap
 title: Online Extended Recap
 published: '2002-10-19'
 column_slug: event-coverage

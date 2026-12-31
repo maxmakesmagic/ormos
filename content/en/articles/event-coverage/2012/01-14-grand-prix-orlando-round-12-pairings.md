@@ -2,7 +2,6 @@
 id: jx50apwj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-round-12-pairings
 title: Grand Prix Orlando Round 12 Pairings
 published: '2012-01-14'
 column_slug: event-coverage

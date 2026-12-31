@@ -2,7 +2,6 @@
 id: fnpba17s
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

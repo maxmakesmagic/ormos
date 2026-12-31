@@ -2,7 +2,6 @@
 id: wf4vcgg6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-2-pairings
 title: Round 2 Pairings
 published: '2003-10-18'
 column_slug: event-coverage

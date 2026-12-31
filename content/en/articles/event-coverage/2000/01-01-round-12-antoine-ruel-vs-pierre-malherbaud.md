@@ -2,7 +2,6 @@
 id: fwj9p0de
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-antoine-ruel-vs-pierre-malherbaud
 title: 'Round 12: Antoine Ruel vs. Pierre Malherbaud'
 published: '2000-01-01'
 column_slug: event-coverage

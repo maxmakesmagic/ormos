@@ -2,7 +2,6 @@
 id: 0se7zsmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-6-standings-by-player
 title: Round 6 Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

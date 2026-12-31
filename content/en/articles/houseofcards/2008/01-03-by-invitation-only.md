@@ -2,7 +2,6 @@
 id: qpdq63ye
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/01-03-by-invitation-only
 title: By Invitation Only
 published: '2008-01-03'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: kytt4yyf
 kind: event
 lang: it
-path: /it/events/2011/gplon11/grand-prix-london-final-standings
 title: Grand Prix London Final Standings
 published: '2011-05-01'
 column_slug: null

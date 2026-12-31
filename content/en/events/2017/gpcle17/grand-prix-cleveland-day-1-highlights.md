@@ -2,7 +2,6 @@
 id: 4vta6tsg
 kind: event
 lang: en
-path: /en/events/2017/gpcle17/grand-prix-cleveland-day-1-highlights
 title: Grand Prix Cleveland Day 1 Highlights
 published: '2017-06-25'
 column_slug: null

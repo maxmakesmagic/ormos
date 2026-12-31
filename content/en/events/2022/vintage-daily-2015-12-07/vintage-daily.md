@@ -2,7 +2,6 @@
 id: 87683zsb
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-12-07/vintage-daily
 title: Vintage Daily
 published: '2015-12-07'
 column_slug: null

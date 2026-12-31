@@ -2,7 +2,6 @@
 id: yvx3yt79
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-20-day-one-wrap-up
 title: Day One Wrap-Up
 published: '2004-03-20'
 column_slug: event-coverage

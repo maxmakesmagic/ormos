@@ -2,7 +2,6 @@
 id: wj12wn64
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-19-grand-prix-charleston-winner
 title: Grand Prix Charleston Winner
 published: '2012-11-19'
 column_slug: daily-deck

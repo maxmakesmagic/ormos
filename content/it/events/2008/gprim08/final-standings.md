@@ -2,7 +2,6 @@
 id: b5gwq1fp
 kind: event
 lang: it
-path: /it/events/2008/gprim08/final-standings
 title: Final Standings
 published: '2008-09-13'
 column_slug: null

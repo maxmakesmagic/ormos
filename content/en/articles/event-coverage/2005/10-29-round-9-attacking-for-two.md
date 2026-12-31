@@ -2,7 +2,6 @@
 id: 41h1xhh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-9-attacking-for-two
 title: 'Round 9: Attacking for Two'
 published: '2005-10-29'
 column_slug: event-coverage

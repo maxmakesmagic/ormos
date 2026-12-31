@@ -2,7 +2,6 @@
 id: tr6s0yt6
 kind: event
 lang: en
-path: /en/events/2020/pauper-preliminary-2019-12-16/pauper-preliminary
 title: Pauper Preliminary
 published: '2019-12-16'
 column_slug: null

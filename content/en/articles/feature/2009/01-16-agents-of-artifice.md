@@ -2,7 +2,6 @@
 id: rctwdgxd
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-16-agents-of-artifice
 title: Agents of Artifice
 published: '2009-01-16'
 column_slug: feature

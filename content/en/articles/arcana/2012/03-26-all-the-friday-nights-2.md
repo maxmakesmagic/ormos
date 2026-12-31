@@ -2,7 +2,6 @@
 id: s9x77851
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-26-all-the-friday-nights-2
 title: All the Friday Nights
 published: '2012-03-26'
 column_slug: arcana

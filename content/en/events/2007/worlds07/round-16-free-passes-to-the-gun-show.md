@@ -2,7 +2,6 @@
 id: n117pbc5
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-16-free-passes-to-the-gun-show
 title: 'Round 16: Free Passes to the Gun Show'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7sr2wmcc
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/regional-championship-2
 title: Regional Championship:四国
 published: '2002-05-18'
 column_slug: null

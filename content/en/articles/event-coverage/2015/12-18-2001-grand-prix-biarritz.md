@@ -2,7 +2,6 @@
 id: 33s7me0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-2001-grand-prix-biarritz
 title: 2001 Grand Prix Biarritz
 published: '2015-12-18'
 column_slug: event-coverage

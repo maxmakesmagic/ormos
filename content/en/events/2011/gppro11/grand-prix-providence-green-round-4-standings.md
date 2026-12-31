@@ -2,7 +2,6 @@
 id: aa4j1gn0
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-4-standings
 title: Grand Prix Providence Green Round 4 Standings
 published: '2011-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 10nm5nck
 kind: article
 lang: de
-path: /de/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Änderungen bei den Prerelease-Veranstaltungen
 published: '2008-06-18'
 column_slug: feature

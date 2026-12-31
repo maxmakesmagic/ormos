@@ -2,7 +2,6 @@
 id: 7dk0s2zg
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-03-22/standard-challenge
 title: Standard Challenge
 published: '2020-03-22'
 column_slug: null

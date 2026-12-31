@@ -2,7 +2,6 @@
 id: 0bwyhqq4
 kind: event
 lang: en
-path: /en/events/2002/gptam02/the-mono-black-deck
 title: The Mono-Black Deck
 published: null
 column_slug: null

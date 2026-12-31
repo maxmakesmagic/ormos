@@ -2,7 +2,6 @@
 id: hjwhk51d
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-10-super-league-championship
 title: Super League Championship
 published: '2015-11-10'
 column_slug: magiconline

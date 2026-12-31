@@ -2,7 +2,6 @@
 id: s0hah00x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/10-25-tibalt
 title: TIBALT
 published: '2013-10-25'
 column_slug: uncategorised

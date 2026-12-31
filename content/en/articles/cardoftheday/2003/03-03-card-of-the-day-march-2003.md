@@ -2,7 +2,6 @@
 id: z2p5dm5f
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/03-03-card-of-the-day-march-2003
 title: Card of the Day - March, 2003
 published: '2003-03-03'
 column_slug: cardoftheday

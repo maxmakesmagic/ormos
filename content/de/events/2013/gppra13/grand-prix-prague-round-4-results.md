@@ -2,7 +2,6 @@
 id: 9j4x8mbf
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-4-results
 title: Grand Prix Prague Round 4 Results
 published: '2013-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vk963kqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-grand-prix-trial-standard-winners
 title: Grand Prix Trial Standard Winners
 published: '2014-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d3k83392
 kind: event
 lang: ja
-path: /ja/events/2006/worlds06ja/feature-craig-in-paris
 title: 'Feature: Craig 天才写真館 in Paris'
 published: null
 column_slug: null

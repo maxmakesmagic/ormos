@@ -2,7 +2,6 @@
 id: bmspf6mt
 kind: article
 lang: en
-path: /en/articles/feature/2020/05-05-where-to-find-historic-anthology-iii-previews
 title: Where to Find Historic Anthology III Previews
 published: '2020-05-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k1v0nmdm
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-8-results
 title: Round 8 Results
 published: '2018-02-14'
 column_slug: null

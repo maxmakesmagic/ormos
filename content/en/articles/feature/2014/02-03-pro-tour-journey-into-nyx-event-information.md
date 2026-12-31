@@ -2,7 +2,6 @@
 id: jyvccrjh
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-03-pro-tour-journey-into-nyx-event-information
 title: Pro Tour Journey into Nyx Event Information
 published: '2014-02-03'
 column_slug: feature

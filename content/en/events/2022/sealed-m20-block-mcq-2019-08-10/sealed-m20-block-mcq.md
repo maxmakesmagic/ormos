@@ -2,7 +2,6 @@
 id: atkg8kwe
 kind: event
 lang: en
-path: /en/events/2022/sealed-m20-block-mcq-2019-08-10/sealed-m20-block-mcq
 title: Sealed M20 Block MCQ
 published: '2019-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dx1ygrtj
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-five-years-plus-ten
 title: Five Years (Plus Ten)
 published: '2009-06-01'
 column_slug: feature

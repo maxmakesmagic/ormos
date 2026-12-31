@@ -2,7 +2,6 @@
 id: 7h2e1w6j
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/06-06-wallpaper-of-the-week-mossbridge-troll
 title: 'Wallpaper of the Week: Mossbridge Troll'
 published: '2008-06-06'
 column_slug: wallpapers

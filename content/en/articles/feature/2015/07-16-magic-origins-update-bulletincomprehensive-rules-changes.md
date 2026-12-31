@@ -2,7 +2,6 @@
 id: 5fyx1c19
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-16-magic-origins-update-bulletincomprehensive-rules-changes
 title: Magic Origins Update Bulletin—Comprehensive Rules Changes
 published: '2015-07-16'
 column_slug: feature

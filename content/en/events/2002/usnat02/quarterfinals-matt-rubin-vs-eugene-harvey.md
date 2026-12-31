@@ -2,7 +2,6 @@
 id: hxqzr1sm
 kind: event
 lang: en
-path: /en/events/2002/usnat02/quarterfinals-matt-rubin-vs-eugene-harvey
 title: 'Quarterfinals: Matt Rubin vs. Eugene Harvey'
 published: null
 column_slug: null

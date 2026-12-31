@@ -2,7 +2,6 @@
 id: 0c7qw98x
 kind: event
 lang: ja
-path: /ja/events/2004/gpnag04ja/5-vs
 title: 'ラウンド 5: 黒田 正城 vs. 廣澤 勇太'
 published: null
 column_slug: null

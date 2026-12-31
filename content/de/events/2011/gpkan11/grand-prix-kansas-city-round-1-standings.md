@@ -2,7 +2,6 @@
 id: kvx9t1xt
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-1-standings
 title: Grand Prix Kansas City Round 1 Standings
 published: '2011-06-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 72frhtxp
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-18-wallpaper-of-the-week-deep-slumber-titan
 title: 'Wallpaper of the Week: Deep-Slumber Titan'
 published: '2008-04-18'
 column_slug: arcana

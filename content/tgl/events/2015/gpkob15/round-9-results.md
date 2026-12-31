@@ -2,7 +2,6 @@
 id: 0rvvck72
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkob15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-11-22'
 column_slug: null

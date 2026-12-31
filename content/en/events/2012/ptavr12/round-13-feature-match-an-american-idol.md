@@ -2,7 +2,6 @@
 id: n9gfahmk
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-13-feature-match-an-american-idol
 title: 'Round 13 Feature Match: An American Idol'
 published: '2012-05-12'
 column_slug: null

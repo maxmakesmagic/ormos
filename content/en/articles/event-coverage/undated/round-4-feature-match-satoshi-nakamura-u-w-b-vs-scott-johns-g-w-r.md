@@ -2,7 +2,6 @@
 id: vr9vns3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-feature-match-satoshi-nakamura-u-w-b-vs-scott-johns-g-w-r
 title: 'Round 4 Feature Match: Satoshi Nakamura (U/W/b) vs. Scott Johns (G/W/r)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0qpy184k
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-11-15'
 column_slug: null

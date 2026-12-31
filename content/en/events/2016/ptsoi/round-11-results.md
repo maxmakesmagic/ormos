@@ -2,7 +2,6 @@
 id: rb70k15p
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-04-23'
 column_slug: null

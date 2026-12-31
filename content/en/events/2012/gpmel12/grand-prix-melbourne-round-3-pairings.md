@@ -2,7 +2,6 @@
 id: ezznt1nq
 kind: event
 lang: en
-path: /en/events/2012/gpmel12/grand-prix-melbourne-round-3-pairings
 title: Grand Prix Melbourne Round 3 Pairings
 published: '2012-03-30'
 column_slug: null

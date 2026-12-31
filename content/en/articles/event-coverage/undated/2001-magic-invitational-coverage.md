@@ -2,7 +2,6 @@
 id: k1vhkr92
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-magic-invitational-coverage
 title: 2001 MAGIC INVITATIONAL COVERAGE
 published: null
 column_slug: event-coverage

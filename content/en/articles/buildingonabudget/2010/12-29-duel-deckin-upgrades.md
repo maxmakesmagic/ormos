@@ -2,7 +2,6 @@
 id: 07x8hbxv
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/12-29-duel-deckin-upgrades
 title: Duel Deckin' Upgrades
 published: '2010-12-29'
 column_slug: buildingonabudget

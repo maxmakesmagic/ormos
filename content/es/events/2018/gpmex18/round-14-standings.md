@@ -2,7 +2,6 @@
 id: 9cndted9
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-14-standings
 title: Round 14 Standings
 published: '2018-10-04'
 column_slug: null

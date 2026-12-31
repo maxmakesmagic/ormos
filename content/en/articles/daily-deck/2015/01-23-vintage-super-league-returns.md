@@ -2,7 +2,6 @@
 id: 2k6qftq5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-23-vintage-super-league-returns
 title: Vintage Super League Returns!
 published: '2015-01-23'
 column_slug: daily-deck

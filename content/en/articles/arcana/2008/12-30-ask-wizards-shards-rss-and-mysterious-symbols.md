@@ -2,7 +2,6 @@
 id: 78vbtc5g
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-30-ask-wizards-shards-rss-and-mysterious-symbols
 title: 'Ask Wizards: Shards, RSS, and Mysterious Symbols'
 published: '2008-12-30'
 column_slug: arcana

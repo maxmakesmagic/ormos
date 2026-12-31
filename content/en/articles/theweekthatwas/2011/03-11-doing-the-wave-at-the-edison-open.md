@@ -2,7 +2,6 @@
 id: cgc67pry
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/03-11-doing-the-wave-at-the-edison-open
 title: Doing the Wave at the Edison Open
 published: '2011-03-11'
 column_slug: theweekthatwas

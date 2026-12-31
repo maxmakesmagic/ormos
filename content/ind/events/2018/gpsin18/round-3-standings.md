@@ -2,7 +2,6 @@
 id: fwr7mt9d
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-3-standings
 title: Round 3 Standings
 published: '2018-06-21'
 column_slug: null

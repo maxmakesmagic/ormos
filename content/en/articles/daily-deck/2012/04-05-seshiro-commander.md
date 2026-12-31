@@ -2,7 +2,6 @@
 id: wgtvsfts
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-05-seshiro-commander
 title: Seshiro Commander
 published: '2012-04-05'
 column_slug: daily-deck

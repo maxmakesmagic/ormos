@@ -2,7 +2,6 @@
 id: f8ppcjae
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3p6n4cbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-17-semifinals-playing-champions-for-a-shot-at-the-championship
 title: 'Semifinals: Playing Champions for a shot at the Championship'
 published: '2008-02-17'
 column_slug: event-coverage

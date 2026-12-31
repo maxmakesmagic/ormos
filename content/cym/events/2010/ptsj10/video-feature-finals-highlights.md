@@ -2,7 +2,6 @@
 id: ermaj7zv
 kind: event
 lang: cym
-path: /cym/events/2010/ptsj10/video-feature-finals-highlights
 title: 'Video Feature: Finals Highlights'
 published: '2010-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qsadzstx
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-3-absolute-samuals-nurnberg-vs-the-unusual-suspects
 title: 'Round 3: Absolute Samuals Nürnberg vs. The Unusual Suspects'
 published: null
 column_slug: null

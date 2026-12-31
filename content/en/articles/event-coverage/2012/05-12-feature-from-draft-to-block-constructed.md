@@ -2,7 +2,6 @@
 id: pq3ap9pp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-feature-from-draft-to-block-constructed
 title: 'Feature: From Draft to Block Constructed'
 published: '2012-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fjndc5wx
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-28-terror-and-mortify
 title: Terror and Mortify
 published: '2006-03-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2xwmm745
 kind: event
 lang: nl
-path: /nl/events/2013/gppit13/grand-prix-pittsburgh-round-8-standings
 title: Grand Prix Pittsburgh Round 8 Standings
 published: '2013-03-23'
 column_slug: null

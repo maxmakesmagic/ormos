@@ -2,7 +2,6 @@
 id: 3cb1sx9e
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-06-cards-as-movies
 title: Cards as Movies
 published: '2008-10-06'
 column_slug: feature

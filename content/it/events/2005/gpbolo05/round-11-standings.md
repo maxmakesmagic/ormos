@@ -2,7 +2,6 @@
 id: hpq6a01n
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

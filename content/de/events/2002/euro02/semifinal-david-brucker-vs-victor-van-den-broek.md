@@ -2,7 +2,6 @@
 id: twh3005v
 kind: event
 lang: de
-path: /de/events/2002/euro02/semifinal-david-brucker-vs-victor-van-den-broek
 title: 'Halbfinale: David Brucker gegen Victor van den Broek'
 published: null
 column_slug: null

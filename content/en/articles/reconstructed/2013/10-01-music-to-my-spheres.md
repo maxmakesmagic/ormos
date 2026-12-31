@@ -2,7 +2,6 @@
 id: 87xhwcn9
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/10-01-music-to-my-spheres
 title: Music to My Spheres
 published: '2013-10-01'
 column_slug: reconstructed

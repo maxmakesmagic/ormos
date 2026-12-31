@@ -2,7 +2,6 @@
 id: 09d3kyty
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/11-03-sunday-3-00-p-m-view-from-the-top-the-3-0-metagame-at-the-vintage-championship
 title: Sunday, 3:00 p.m. – View from the Top – the 3-0 Metagame at the Vintage Championship
 published: '2013-11-03'
 column_slug: uncategorised

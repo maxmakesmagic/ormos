@@ -2,7 +2,6 @@
 id: 88eck1cc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-28-grand-prix-pittsburgh-2011-day-2-coverage
 title: Grand Prix Pittsburgh 2011 - Day 2 Coverage
 published: '2011-08-28'
 column_slug: event-coverage

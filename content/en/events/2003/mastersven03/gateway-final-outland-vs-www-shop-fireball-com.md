@@ -2,7 +2,6 @@
 id: qczkjz6y
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-final-outland-vs-www-shop-fireball-com
 title: 'Gateway Final: Outland vs. www.shop-fireball.com'
 published: null
 column_slug: null

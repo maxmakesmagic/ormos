@@ -2,7 +2,6 @@
 id: bz5qe0jk
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-10-08'
 column_slug: null

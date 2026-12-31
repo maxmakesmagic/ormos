@@ -2,7 +2,6 @@
 id: edw4e8w7
 kind: event
 lang: de
-path: /de/events/2013/gpsd13/grand-prix-san-diego-round-14-results
 title: Grand Prix San Diego Round 14 Results
 published: '2013-03-17'
 column_slug: null

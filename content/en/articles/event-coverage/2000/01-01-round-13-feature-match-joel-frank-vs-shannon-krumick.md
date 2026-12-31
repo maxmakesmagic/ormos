@@ -2,7 +2,6 @@
 id: x48d93h0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-joel-frank-vs-shannon-krumick
 title: Round 13 Feature Match - Joel Frank vs. Shannon Krumick
 published: '2000-01-01'
 column_slug: event-coverage

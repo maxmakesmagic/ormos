@@ -2,7 +2,6 @@
 id: y5vg95q4
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-4-pairings
 title: GROUP 2, ROUND 4 PAIRINGS
 published: '2014-12-13'
 column_slug: null

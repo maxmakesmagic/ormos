@@ -2,7 +2,6 @@
 id: a8rf6g5x
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-10-team-standings
 title: Round 10 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7732yya0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/08-22-round-13-pairings
 title: Round 13 Pairings
 published: '2003-08-22'
 column_slug: event-coverage

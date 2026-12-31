@@ -2,7 +2,6 @@
 id: a4mve1q4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-27-grand-prix-anaheim-round-10-pairings
 title: Grand Prix Anaheim Round 10 Pairings
 published: '2012-05-27'
 column_slug: event-coverage

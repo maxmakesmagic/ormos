@@ -2,7 +2,6 @@
 id: jzfegdb5
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-finals-draft-united-states-vs-germany
 title: 'Team Finals Draft: United States vs. Germany'
 published: null
 column_slug: null

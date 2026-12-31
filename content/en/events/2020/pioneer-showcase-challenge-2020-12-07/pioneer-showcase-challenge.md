@@ -2,7 +2,6 @@
 id: 7q8bx54m
 kind: event
 lang: en
-path: /en/events/2020/pioneer-showcase-challenge-2020-12-07/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2020-12-07'
 column_slug: null

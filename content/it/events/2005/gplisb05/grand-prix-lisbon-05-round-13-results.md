@@ -2,7 +2,6 @@
 id: 64xkerp7
 kind: event
 lang: it
-path: /it/events/2005/gplisb05/grand-prix-lisbon-05-round-13-results
 title: Grand Prix Lisbon 05 - Round 13 Results
 published: null
 column_slug: null

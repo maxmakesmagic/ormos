@@ -2,7 +2,6 @@
 id: nrwdst4m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/05-25-the-grand-experiment
 title: The Grand Experiment
 published: '2020-05-25'
 column_slug: makingmagic

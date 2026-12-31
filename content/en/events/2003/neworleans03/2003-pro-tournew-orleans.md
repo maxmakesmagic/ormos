@@ -2,7 +2,6 @@
 id: kcd3fsbr
 kind: event
 lang: en
-path: /en/events/2003/neworleans03/2003-pro-tournew-orleans
 title: 2003 Pro Tour–New Orleans
 published: null
 column_slug: null

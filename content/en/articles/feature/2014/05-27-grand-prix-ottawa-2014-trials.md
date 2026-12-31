@@ -2,7 +2,6 @@
 id: f0tzb4g5
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-27-grand-prix-ottawa-2014-trials
 title: Grand Prix Ottawa 2014 Trials
 published: '2014-05-27'
 column_slug: feature

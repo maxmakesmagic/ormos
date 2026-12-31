@@ -2,7 +2,6 @@
 id: bsw88cqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-10-2008-grand-prixdenver-day-1-blog
 title: 2008 Grand Prix–Denver Day 1 Blog
 published: '2008-08-10'
 column_slug: event-coverage

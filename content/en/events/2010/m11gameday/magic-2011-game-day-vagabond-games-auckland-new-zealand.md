@@ -2,7 +2,6 @@
 id: 7yf372hw
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-vagabond-games-auckland-new-zealand
 title: 'Magic 2011 Game Day: Vagabond Games, Auckland, New Zealand'
 published: null
 column_slug: null

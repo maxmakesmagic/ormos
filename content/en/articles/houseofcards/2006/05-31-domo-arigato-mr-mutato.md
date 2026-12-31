@@ -2,7 +2,6 @@
 id: sb8xrqg8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/05-31-domo-arigato-mr-mutato
 title: Domo Arigato, Mr. Mutato
 published: '2006-05-31'
 column_slug: houseofcards

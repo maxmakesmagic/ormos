@@ -2,7 +2,6 @@
 id: d82gpw4p
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-top-8-draft-packs
 title: 'Pro Tour–Honolulu: Top 8 Draft Packs'
 published: '2009-06-07'
 column_slug: null

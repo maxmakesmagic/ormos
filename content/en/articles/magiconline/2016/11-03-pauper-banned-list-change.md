@@ -2,7 +2,6 @@
 id: 13wkxwmr
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/11-03-pauper-banned-list-change
 title: Pauper Banned List Change
 published: '2016-11-03'
 column_slug: magiconline

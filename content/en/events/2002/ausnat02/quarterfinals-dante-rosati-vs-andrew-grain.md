@@ -2,7 +2,6 @@
 id: kvj3hagw
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/quarterfinals-dante-rosati-vs-andrew-grain
 title: 'Quarterfinals: Dante Rosati vs. Andrew Grain'
 published: null
 column_slug: null

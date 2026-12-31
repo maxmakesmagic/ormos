@@ -2,7 +2,6 @@
 id: bz7pqw1a
 kind: event
 lang: en
-path: /en/events/2022/modern-players-tour-qualifier-2020-03-30/modern-players-tour-qualifier
 title: Modern Players Tour Qualifier
 published: '2020-03-30'
 column_slug: null

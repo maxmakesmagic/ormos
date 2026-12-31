@@ -2,7 +2,6 @@
 id: 1tyj3amm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-3-pairings
 title: Round 3 Pairings
 published: '2006-08-11'
 column_slug: event-coverage

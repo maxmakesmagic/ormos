@@ -2,7 +2,6 @@
 id: 0eyrfbdy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-01-four-thought-control
 title: Four-Thought Control
 published: '2012-10-01'
 column_slug: daily-deck

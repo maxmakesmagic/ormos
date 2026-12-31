@@ -2,7 +2,6 @@
 id: 8gky5szk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-1-standings-blue-bracket
 title: Round 1 Standings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

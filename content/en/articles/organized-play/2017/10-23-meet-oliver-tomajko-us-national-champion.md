@@ -2,7 +2,6 @@
 id: 7nrp5vzc
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-23-meet-oliver-tomajko-us-national-champion
 title: Meet Oliver Tomajko, US National Champion
 published: '2017-10-23'
 column_slug: organized-play

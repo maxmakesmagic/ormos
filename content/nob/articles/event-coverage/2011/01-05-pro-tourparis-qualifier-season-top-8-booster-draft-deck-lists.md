@@ -2,7 +2,6 @@
 id: fp8gt6kj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/01-05-pro-tourparis-qualifier-season-top-8-booster-draft-deck-lists
 title: 'Pro Tour–Paris Qualifier Season: Top 8 Booster Draft Deck Lists'
 published: '2011-01-05'
 column_slug: event-coverage

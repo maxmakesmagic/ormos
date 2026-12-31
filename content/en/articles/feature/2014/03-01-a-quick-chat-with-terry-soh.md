@@ -2,7 +2,6 @@
 id: rtp01bwh
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-a-quick-chat-with-terry-soh
 title: A QUICK CHAT WITH TERRY SOH
 published: '2014-03-01'
 column_slug: feature

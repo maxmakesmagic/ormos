@@ -2,7 +2,6 @@
 id: g7n5gfzg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-mike-pustilnik-usa-vs-jamie-parke-usa
 title: 'Round 10 Feature Match: Mike Pustilnik (USA) vs. Jamie Parke (USA)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gzbscmz1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k8fpb46b
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-14-ravnica-style-guide-anthony-s-waters-land-concepts
 title: 'Ravnica Style Guide: Anthony S. Waters Land Concepts'
 published: '2005-09-14'
 column_slug: arcana

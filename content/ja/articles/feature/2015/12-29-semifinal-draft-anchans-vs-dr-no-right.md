@@ -2,7 +2,6 @@
 id: 1fpqb1qa
 kind: article
 lang: ja
-path: /ja/articles/feature/2015/12-29-semifinal-draft-anchans-vs-dr-no-right
 title: 'Semifinal Draft: Anchans VS Dr.No-Right'
 published: '2015-12-29'
 column_slug: feature

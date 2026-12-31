@@ -2,7 +2,6 @@
 id: 9nsbxndq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/08-19-in-the-balance
 title: In the Balance
 published: '2009-08-19'
 column_slug: buildingonabudget

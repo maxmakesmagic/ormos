@@ -2,7 +2,6 @@
 id: jsc8qm98
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-21-white-blue-heroic-at-starcitygames-open
 title: White-Blue Heroic at StarCityGames Open
 published: '2014-11-21'
 column_slug: daily-deck

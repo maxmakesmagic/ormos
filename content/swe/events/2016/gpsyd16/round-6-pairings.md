@@ -2,7 +2,6 @@
 id: kqhe70s2
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-07-31'
 column_slug: null

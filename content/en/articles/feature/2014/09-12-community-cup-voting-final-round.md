@@ -2,7 +2,6 @@
 id: qd43mvgr
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-12-community-cup-voting-final-round
 title: Community Cup Voting, Final Round
 published: '2014-09-12'
 column_slug: feature

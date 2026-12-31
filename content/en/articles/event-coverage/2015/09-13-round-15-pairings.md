@@ -2,7 +2,6 @@
 id: 184a24dz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fwa85x57
 kind: event
 lang: es
-path: /es/events/2008/gpatl08/results-round-9
 title: Results Round 9
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 667yk94v
 kind: deck
 lang: en
-path: /en/decks/final-round-decklists-667yk94v
 title: Final Round Decklists
 published: 2015-10-25
 event_code: null

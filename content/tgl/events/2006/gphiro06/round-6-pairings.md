@@ -2,7 +2,6 @@
 id: mw1xh2vv
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

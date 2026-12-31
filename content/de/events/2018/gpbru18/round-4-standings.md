@@ -2,7 +2,6 @@
 id: 014anwmv
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-4-standings
 title: Round 4 Standings
 published: '2018-08-10'
 column_slug: null

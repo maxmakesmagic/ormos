@@ -2,7 +2,6 @@
 id: ygqn3n06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-25-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2005-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 585tmpea
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/round-fourteen-feature-match
 title: 'Round Fourteen Feature Match:'
 published: null
 column_slug: null

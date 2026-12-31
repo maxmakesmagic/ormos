@@ -2,7 +2,6 @@
 id: br6trk8e
 kind: event
 lang: it
-path: /it/events/2004/itnat04/primo-turno-feature-match-fiore-negrini
 title: 'Primo Turno: Feature Match Fiore - Negrini'
 published: null
 column_slug: null

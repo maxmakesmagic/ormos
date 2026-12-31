@@ -2,7 +2,6 @@
 id: ysee21s9
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-11-24/ktk-block-daily
 title: KTK Block Daily
 published: '2014-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3tyzf0qn
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-21-friday-nights-heros-path-the-mastery
 title: 'Friday Nights: Hero''s Path — "The Mastery"'
 published: '2014-05-21'
 column_slug: feature

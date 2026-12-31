@@ -2,7 +2,6 @@
 id: z5x22318
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-standings-2
 title: Final Standings
 published: null
 column_slug: event-coverage

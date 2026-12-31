@@ -2,7 +2,6 @@
 id: 2v3dc9aq
 kind: event
 lang: en
-path: /en/events/2005/matsuyama05/grand-prix-matsuyama-artist-todd-lockwood
 title: 'Grand Prix - Matsuyama Artist: Todd Lockwood'
 published: null
 column_slug: null

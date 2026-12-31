@@ -2,7 +2,6 @@
 id: a5zgejes
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-day-round-two-standings
 title: 'Team Day: Round Two Standings'
 published: '2000-01-01'
 column_slug: feature

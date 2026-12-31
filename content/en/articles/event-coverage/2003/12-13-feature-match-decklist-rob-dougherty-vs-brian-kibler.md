@@ -2,7 +2,6 @@
 id: xxp0zpaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-feature-match-decklist-rob-dougherty-vs-brian-kibler
 title: 'Feature Match Decklist: Rob Dougherty vs. Brian Kibler'
 published: '2003-12-13'
 column_slug: event-coverage

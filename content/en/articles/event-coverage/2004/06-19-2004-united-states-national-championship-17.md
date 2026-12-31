@@ -2,7 +2,6 @@
 id: w3q22wvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-19-2004-united-states-national-championship-17
 title: 2004 United States National Championship
 published: '2004-06-19'
 column_slug: event-coverage

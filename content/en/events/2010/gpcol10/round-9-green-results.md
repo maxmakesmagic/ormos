@@ -2,7 +2,6 @@
 id: 3emmkrzm
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-9-green-results
 title: Round 9 Green Results
 published: '2010-07-31'
 column_slug: null

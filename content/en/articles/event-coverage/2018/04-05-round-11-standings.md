@@ -2,7 +2,6 @@
 id: cc2bx20v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-11-standings
 title: Round 11 Standings
 published: '2018-04-05'
 column_slug: event-coverage

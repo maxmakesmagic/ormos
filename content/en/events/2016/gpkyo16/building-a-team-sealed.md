@@ -2,7 +2,6 @@
 id: v4tp1bym
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/building-a-team-sealed
 title: Building a Team (Sealed)
 published: '2016-09-10'
 column_slug: null

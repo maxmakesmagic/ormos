@@ -2,7 +2,6 @@
 id: hjjxr622
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/deck-analysis-five-interesting-day-2-decks
 title: 'Deck Analysis: Five Interesting Day 2 Decks'
 published: null
 column_slug: null

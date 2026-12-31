@@ -2,7 +2,6 @@
 id: pgnk833q
 kind: event
 lang: en
-path: /en/events/2015/gppro15/chasing-worlds-with-pascal-maynard
 title: Chasing Worlds With Pascal Maynard
 published: '2015-06-20'
 column_slug: null

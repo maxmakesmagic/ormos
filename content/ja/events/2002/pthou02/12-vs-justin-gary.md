@@ -2,7 +2,6 @@
 id: tj12p0v9
 kind: event
 lang: ja
-path: /ja/events/2002/pthou02/12-vs-justin-gary
 title: 'ラウンド 12: 石原準 vs. Justin Gary'
 published: null
 column_slug: null

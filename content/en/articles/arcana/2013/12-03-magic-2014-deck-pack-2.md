@@ -2,7 +2,6 @@
 id: 7393c36b
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-03-magic-2014-deck-pack-2
 title: Magic 2014 - Deck Pack 2
 published: '2013-12-03'
 column_slug: arcana

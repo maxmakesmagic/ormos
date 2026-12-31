@@ -2,7 +2,6 @@
 id: rp7csebn
 kind: event
 lang: nl
-path: /nl/events/2004/ptams04/pods-round-ten
 title: 'Pods: Round Ten'
 published: null
 column_slug: null

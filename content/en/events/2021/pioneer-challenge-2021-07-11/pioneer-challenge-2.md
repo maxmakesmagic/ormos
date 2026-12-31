@@ -2,7 +2,6 @@
 id: vfx5b3fa
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-07-11/pioneer-challenge-2
 title: Pioneer Challenge
 published: '2021-07-11'
 column_slug: null

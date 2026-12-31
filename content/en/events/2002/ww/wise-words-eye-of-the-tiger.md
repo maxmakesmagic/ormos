@@ -2,7 +2,6 @@
 id: bbk6wp01
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-eye-of-the-tiger
 title: 'Wise Words: Eye of the Tiger'
 published: null
 column_slug: null

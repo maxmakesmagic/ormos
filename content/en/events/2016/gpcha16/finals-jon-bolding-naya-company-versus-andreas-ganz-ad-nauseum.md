@@ -2,7 +2,6 @@
 id: f61cy2se
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/finals-jon-bolding-naya-company-versus-andreas-ganz-ad-nauseum
 title: 'Finals: Jon Bolding (Naya Company) versus Andreas Ganz (Ad Nauseum)'
 published: '2016-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2h56bfh3
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/4-vs
 title: 'ラウンド 4: 藤田 修 vs. 長岡 崇之'
 published: null
 column_slug: null

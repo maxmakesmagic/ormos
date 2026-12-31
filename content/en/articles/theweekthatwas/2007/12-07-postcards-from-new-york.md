@@ -2,7 +2,6 @@
 id: ga1apv53
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/12-07-postcards-from-new-york
 title: Postcards from New York
 published: '2007-12-07'
 column_slug: theweekthatwas

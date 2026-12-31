@@ -2,7 +2,6 @@
 id: hx0csz2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-3-jaime-fernandez-vs-diego-ostrovich
 title: 'Round 3: Jaime Fernandez vs. Diego Ostrovich'
 published: '2003-02-22'
 column_slug: event-coverage

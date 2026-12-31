@@ -2,7 +2,6 @@
 id: j02v4vbe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2005-inductee-results-by-event
 title: MAGIC PRO TOUR HALL OF FAME 2005 INDUCTEE RESULTS BY EVENT
 published: null
 column_slug: event-coverage

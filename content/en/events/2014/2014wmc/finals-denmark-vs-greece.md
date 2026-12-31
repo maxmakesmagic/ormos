@@ -2,7 +2,6 @@
 id: zv0757yv
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/finals-denmark-vs-greece
 title: 'FINALS: DENMARK VS. GREECE'
 published: '2014-12-07'
 column_slug: null

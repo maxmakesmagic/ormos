@@ -2,7 +2,6 @@
 id: pgbwv76x
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/11-20-white-bracket-standings
 title: White Bracket - Standings
 published: '2010-11-20'
 column_slug: event-coverage

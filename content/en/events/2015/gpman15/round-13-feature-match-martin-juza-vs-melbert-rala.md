@@ -2,7 +2,6 @@
 id: v7vbf1hz
 kind: event
 lang: en
-path: /en/events/2015/gpman15/round-13-feature-match-martin-juza-vs-melbert-rala
 title: 'ROUND 13 FEATURE MATCH: MARTIN JŮZA VS. MELBERT RALA'
 published: '2015-01-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: evd1p1qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-10-feature-match-illuminati-vs-your-move-games
 title: 'Round 10 Feature Match: Illuminati vs. Your Move Games'
 published: '2002-06-30'
 column_slug: event-coverage

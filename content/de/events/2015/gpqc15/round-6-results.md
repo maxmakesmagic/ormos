@@ -2,7 +2,6 @@
 id: ra9dqrja
 kind: event
 lang: de
-path: /de/events/2015/gpqc15/round-6-results
 title: Round 6 Results
 published: '2015-10-24'
 column_slug: null

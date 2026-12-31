@@ -2,7 +2,6 @@
 id: 7xd0p0fd
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-22-scion-of-the-forge
 title: Scion of the Forge
 published: '2014-04-22'
 column_slug: feature

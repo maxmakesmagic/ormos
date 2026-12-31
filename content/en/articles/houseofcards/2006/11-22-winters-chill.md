@@ -2,7 +2,6 @@
 id: 2d29t10y
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/11-22-winters-chill
 title: Winter’s Chill
 published: '2006-11-22'
 column_slug: houseofcards

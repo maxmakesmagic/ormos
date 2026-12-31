@@ -2,7 +2,6 @@
 id: 64cx8bm8
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-round-1-feature-match-roundup
 title: ROUND 1 FEATURE MATCH ROUNDUP
 published: '2014-05-31'
 column_slug: feature

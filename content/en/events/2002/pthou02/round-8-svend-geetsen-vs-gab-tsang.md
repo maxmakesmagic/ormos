@@ -2,7 +2,6 @@
 id: cm6hr2zx
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-8-svend-geetsen-vs-gab-tsang
 title: 'Round 8: Svend Geetsen vs. Gab Tsang'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: c94ymhwb
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/09-01-elemental-awareness
 title: Elemental Awareness
 published: '2010-09-01'
 column_slug: buildingonabudget

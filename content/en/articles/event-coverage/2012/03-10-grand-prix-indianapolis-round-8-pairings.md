@@ -2,7 +2,6 @@
 id: vtag8jas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-10-grand-prix-indianapolis-round-8-pairings
 title: Grand Prix Indianapolis Round 8 Pairings
 published: '2012-03-10'
 column_slug: event-coverage

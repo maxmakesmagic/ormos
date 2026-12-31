@@ -2,7 +2,6 @@
 id: 72g59par
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-5-team-standings
 title: '2009 World Championships: Round 5 Team Standings'
 published: null
 column_slug: null

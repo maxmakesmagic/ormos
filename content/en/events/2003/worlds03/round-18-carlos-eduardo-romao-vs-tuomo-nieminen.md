@@ -2,7 +2,6 @@
 id: 65k04etd
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-18-carlos-eduardo-romao-vs-tuomo-nieminen
 title: 'Round 18: Carlos Eduardo Romao vs. Tuomo Nieminen'
 published: null
 column_slug: null

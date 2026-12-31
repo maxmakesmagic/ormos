@@ -2,7 +2,6 @@
 id: 6wqpf0p0
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-9-terry-tsang-vs-kai-budde
 title: 'Round 9: Terry Tsang vs. Kai Budde'
 published: null
 column_slug: null

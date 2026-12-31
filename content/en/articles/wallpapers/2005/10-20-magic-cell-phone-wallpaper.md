@@ -2,7 +2,6 @@
 id: z9yjr72b
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/10-20-magic-cell-phone-wallpaper
 title: Magic Cell Phone Wallpaper!
 published: '2005-10-20'
 column_slug: wallpapers

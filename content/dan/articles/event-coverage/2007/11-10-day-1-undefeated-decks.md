@@ -2,7 +2,6 @@
 id: rkp10csn
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/11-10-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2007-11-10'
 column_slug: event-coverage

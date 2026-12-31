@@ -2,7 +2,6 @@
 id: n3wsfss6
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dc8j5pd6
 kind: event
 lang: it
-path: /it/events/2021/gpbarcelona19/grand-prix-barcelona-2019-final-standings
 title: Grand Prix Barcelona 2019 Final Standings
 published: '2019-07-30'
 column_slug: null

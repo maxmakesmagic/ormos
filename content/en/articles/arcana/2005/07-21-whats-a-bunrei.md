@@ -2,7 +2,6 @@
 id: 1mj8ty1a
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-21-whats-a-bunrei
 title: What's a Bunrei?
 published: '2005-07-21'
 column_slug: arcana

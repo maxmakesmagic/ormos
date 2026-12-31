@@ -2,7 +2,6 @@
 id: jya4p2e5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-21-standard-mono-blue-ensoul-artifact
 title: Standard Mono-Blue Ensoul Artifact
 published: '2015-08-21'
 column_slug: daily-deck

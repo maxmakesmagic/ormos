@@ -2,7 +2,6 @@
 id: 6jm848z9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-feature-match-mike-long-vs-frank-hernandez
 title: Quarterfinals Feature Match - Mike Long vs. Frank Hernandez
 published: '2000-01-01'
 column_slug: feature

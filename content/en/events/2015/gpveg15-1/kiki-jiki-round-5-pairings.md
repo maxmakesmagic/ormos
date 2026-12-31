@@ -2,7 +2,6 @@
 id: dwnnjj5z
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/kiki-jiki-round-5-pairings
 title: KIKI-JIKI ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

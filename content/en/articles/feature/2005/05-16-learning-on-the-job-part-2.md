@@ -2,7 +2,6 @@
 id: x8qvt136
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-16-learning-on-the-job-part-2
 title: Learning on the Job – Part 2
 published: '2005-05-16'
 column_slug: feature

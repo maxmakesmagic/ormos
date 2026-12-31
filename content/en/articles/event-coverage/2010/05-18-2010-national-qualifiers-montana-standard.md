@@ -2,7 +2,6 @@
 id: za08gma4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-montana-standard
 title: '2010 National Qualifiers: Montana, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

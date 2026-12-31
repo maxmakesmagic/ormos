@@ -2,7 +2,6 @@
 id: sk1bd5tg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-one-dave-williams-vs-carl-lobato
 title: 'Round one: Dave Williams vs. Carl Lobato'
 published: '2003-06-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e1pc8qad
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-06-26'
 column_slug: null

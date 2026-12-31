@@ -2,7 +2,6 @@
 id: mqgvx2je
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-11-challenge-decks
 title: Challenge Decks
 published: '2013-09-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: eh3a8vy1
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/the-pro-metagame
 title: The Pro Metagame
 published: '2015-02-14'
 column_slug: null

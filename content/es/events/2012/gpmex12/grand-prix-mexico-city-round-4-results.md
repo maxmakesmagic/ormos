@@ -2,7 +2,6 @@
 id: jzd1jqvd
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-4-results
 title: Grand Prix Mexico City Round 4 Results
 published: '2012-03-24'
 column_slug: null

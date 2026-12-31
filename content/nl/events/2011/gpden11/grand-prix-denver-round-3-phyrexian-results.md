@@ -2,7 +2,6 @@
 id: c8v8ekhh
 kind: event
 lang: nl
-path: /nl/events/2011/gpden11/grand-prix-denver-round-3-phyrexian-results
 title: Grand Prix Denver Round 3 Phyrexian Results
 published: '2011-02-19'
 column_slug: null

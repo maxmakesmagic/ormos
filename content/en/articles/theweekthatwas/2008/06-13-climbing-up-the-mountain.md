@@ -2,7 +2,6 @@
 id: 902qak05
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/06-13-climbing-up-the-mountain
 title: Climbing Up the Mountain
 published: '2008-06-13'
 column_slug: theweekthatwas

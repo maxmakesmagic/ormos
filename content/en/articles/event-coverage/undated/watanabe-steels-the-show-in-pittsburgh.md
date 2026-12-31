@@ -2,7 +2,6 @@
 id: gxgf2yfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/watanabe-steels-the-show-in-pittsburgh
 title: Watanabe Steels the Show in Pittsburgh
 published: null
 column_slug: event-coverage

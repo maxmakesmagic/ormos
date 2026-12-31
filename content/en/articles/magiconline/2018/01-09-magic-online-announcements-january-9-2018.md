@@ -2,7 +2,6 @@
 id: fw1xqvvn
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/01-09-magic-online-announcements-january-9-2018
 title: Magic Online Announcements, January 9, 2018
 published: '2018-01-09'
 column_slug: magiconline

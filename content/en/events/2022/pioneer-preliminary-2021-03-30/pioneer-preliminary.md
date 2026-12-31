@@ -2,7 +2,6 @@
 id: w5ztmgt9
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2021-03-30/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2021-03-30'
 column_slug: null

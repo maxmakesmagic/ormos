@@ -2,7 +2,6 @@
 id: qheqpw2c
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/feature-match-9
 title: FEATURE MATCH 9
 published: '2014-10-04'
 column_slug: null

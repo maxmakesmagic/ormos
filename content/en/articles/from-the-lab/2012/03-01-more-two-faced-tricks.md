@@ -2,7 +2,6 @@
 id: bedrn9rd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/03-01-more-two-faced-tricks
 title: More Two-Faced Tricks
 published: '2012-03-01'
 column_slug: from-the-lab

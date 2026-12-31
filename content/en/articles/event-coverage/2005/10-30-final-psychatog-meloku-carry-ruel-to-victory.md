@@ -2,7 +2,6 @@
 id: q6v8bnft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-30-final-psychatog-meloku-carry-ruel-to-victory
 title: 'Final: Psychatog, Meloku Carry Ruel to Victory'
 published: '2005-10-30'
 column_slug: event-coverage

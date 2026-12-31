@@ -2,7 +2,6 @@
 id: jq0rydkr
 kind: event
 lang: en
-path: /en/events/2013/wc13/finals-comeback-of-the-ages
 title: 'Finals: Comeback of the Ages'
 published: '2013-08-04'
 column_slug: null

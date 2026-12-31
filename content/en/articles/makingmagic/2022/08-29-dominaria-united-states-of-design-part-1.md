@@ -2,7 +2,6 @@
 id: 5g7q0pmg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/08-29-dominaria-united-states-of-design-part-1
 title: Dominaria United States of Design, Part 1
 published: '2022-08-29'
 column_slug: makingmagic

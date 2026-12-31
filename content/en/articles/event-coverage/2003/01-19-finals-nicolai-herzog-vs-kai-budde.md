@@ -2,7 +2,6 @@
 id: mw1ara3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-19-finals-nicolai-herzog-vs-kai-budde
 title: 'Finals: Nicolai Herzog vs. Kai Budde'
 published: '2003-01-19'
 column_slug: event-coverage

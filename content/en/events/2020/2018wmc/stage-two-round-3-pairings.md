@@ -2,7 +2,6 @@
 id: zkbbxxpk
 kind: event
 lang: en
-path: /en/events/2020/2018wmc/stage-two-round-3-pairings
 title: Stage Two Round 3 Pairings
 published: '2018-12-12'
 column_slug: null

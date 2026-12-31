@@ -2,7 +2,6 @@
 id: w77m1086
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-24-wheres-zvi
 title: Where's Zvi?
 published: '2002-02-24'
 column_slug: event-coverage

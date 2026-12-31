@@ -2,7 +2,6 @@
 id: w5p0hqj9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-13-2008-world-championships-round-17-results
 title: '2008 World Championships: Round 17 Results'
 published: '2008-12-13'
 column_slug: event-coverage

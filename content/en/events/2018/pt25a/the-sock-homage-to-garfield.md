@@ -2,7 +2,6 @@
 id: neaq6nwc
 kind: event
 lang: en
-path: /en/events/2018/pt25a/the-sock-homage-to-garfield
 title: The Sock Homage to Garfield
 published: '2018-08-03'
 column_slug: null

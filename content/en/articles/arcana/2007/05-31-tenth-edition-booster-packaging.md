@@ -2,7 +2,6 @@
 id: 29sg15zy
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-31-tenth-edition-booster-packaging
 title: Tenth Edition Booster Packaging
 published: '2007-05-31'
 column_slug: arcana

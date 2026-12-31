@@ -2,7 +2,6 @@
 id: 78vb606c
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-4-feature-match-ben-stark-vs-max-sjoblom
 title: 'Round 4 Feature Match: Ben Stark vs. Max Sjöblom'
 published: '2015-04-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vqdhcxqg
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-19-ugins-fate-booster-contents
 title: Ugin's Fate Booster Contents
 published: '2015-01-19'
 column_slug: arcana

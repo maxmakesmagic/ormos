@@ -2,7 +2,6 @@
 id: gpjwf3tw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-sweden
 title: 'Interview: Sweden'
 published: '2000-01-01'
 column_slug: event-coverage

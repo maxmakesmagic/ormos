@@ -2,7 +2,6 @@
 id: em0tbbx5
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/10-18-magic-onlines-read-on-rtr-modern
 title: Magic Online’s Read on RTR Modern
 published: '2012-10-18'
 column_slug: perilous-research

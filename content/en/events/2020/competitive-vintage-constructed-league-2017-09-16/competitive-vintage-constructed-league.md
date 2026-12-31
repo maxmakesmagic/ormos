@@ -2,7 +2,6 @@
 id: vtbd695m
 kind: event
 lang: en
-path: /en/events/2020/competitive-vintage-constructed-league-2017-09-16/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-09-16'
 column_slug: null

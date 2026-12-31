@@ -2,7 +2,6 @@
 id: haxm0g4f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-5-results
 title: Round 5 Results
 published: '2002-06-01'
 column_slug: event-coverage

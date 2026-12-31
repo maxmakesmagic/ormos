@@ -2,7 +2,6 @@
 id: nr3dh095
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

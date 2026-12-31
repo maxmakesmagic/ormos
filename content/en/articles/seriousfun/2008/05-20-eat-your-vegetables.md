@@ -2,7 +2,6 @@
 id: sg3dtm91
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/05-20-eat-your-vegetables
 title: Eat Your Vegetables
 published: '2008-05-20'
 column_slug: seriousfun

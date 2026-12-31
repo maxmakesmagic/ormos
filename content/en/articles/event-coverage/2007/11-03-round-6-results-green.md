@@ -2,7 +2,6 @@
 id: 3qgpz58k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-6-results-green
 title: Round 6 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

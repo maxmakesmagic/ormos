@@ -2,7 +2,6 @@
 id: cdyd54av
 kind: event
 lang: it
-path: /it/events/2017/gpsao17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-08-12'
 column_slug: null

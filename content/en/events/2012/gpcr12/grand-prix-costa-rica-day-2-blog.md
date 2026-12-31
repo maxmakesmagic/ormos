@@ -2,7 +2,6 @@
 id: jgp7fwks
 kind: event
 lang: en
-path: /en/events/2012/gpcr12/grand-prix-costa-rica-day-2-blog
 title: Grand Prix Costa Rica Day 2 Blog
 published: '2012-09-16'
 column_slug: null

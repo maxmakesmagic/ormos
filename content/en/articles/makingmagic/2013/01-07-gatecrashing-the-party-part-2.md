@@ -2,7 +2,6 @@
 id: egv5hqvj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/01-07-gatecrashing-the-party-part-2
 title: Gatecrashing the Party, Part 2
 published: '2013-01-07'
 column_slug: makingmagic

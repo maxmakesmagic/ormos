@@ -2,7 +2,6 @@
 id: a69w889p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-27-elves
 title: Elves
 published: '2011-01-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: ks1xeq9g
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-27-grand-prix-houston-2013-trials
 title: Grand Prix Houston 2013 Trials
 published: '2012-11-27'
 column_slug: feature

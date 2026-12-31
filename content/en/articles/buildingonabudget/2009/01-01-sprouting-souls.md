@@ -2,7 +2,6 @@
 id: jhcvfx9g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/01-01-sprouting-souls
 title: Sprouting Souls
 published: '2009-01-01'
 column_slug: buildingonabudget

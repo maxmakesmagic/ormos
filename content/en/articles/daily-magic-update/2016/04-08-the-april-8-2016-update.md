@@ -2,7 +2,6 @@
 id: tdrnz9vx
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/04-08-the-april-8-2016-update
 title: The April 8, 2016 Update
 published: '2016-04-08'
 column_slug: daily-magic-update

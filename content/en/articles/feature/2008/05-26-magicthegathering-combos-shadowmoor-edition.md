@@ -2,7 +2,6 @@
 id: g9j9hhsv
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-26-magicthegathering-combos-shadowmoor-edition
 title: Magicthegathering.Combos — Shadowmoor Edition
 published: '2008-05-26'
 column_slug: feature

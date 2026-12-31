@@ -2,7 +2,6 @@
 id: 8649tk7a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-03-return-of-the-blood-witch
 title: Return of the Blood Witch
 published: '2014-02-03'
 column_slug: daily-deck

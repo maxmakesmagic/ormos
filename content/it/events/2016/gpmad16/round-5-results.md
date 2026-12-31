@@ -2,7 +2,6 @@
 id: 7frp4q25
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-12-03'
 column_slug: null

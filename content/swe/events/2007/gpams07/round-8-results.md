@@ -2,7 +2,6 @@
 id: rsgezmn9
 kind: event
 lang: swe
-path: /swe/events/2007/gpams07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

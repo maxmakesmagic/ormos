@@ -2,7 +2,6 @@
 id: vvb4ngya
 kind: event
 lang: en
-path: /en/events/2020/gphou18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-01-25'
 column_slug: null

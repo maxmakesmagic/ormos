@@ -2,7 +2,6 @@
 id: 0wnfajx1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-8-standings
 title: Grand Prix Detroit 05 - Round 8 Standings
 published: '2005-04-23'
 column_slug: event-coverage

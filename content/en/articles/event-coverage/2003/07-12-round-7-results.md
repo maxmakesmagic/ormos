@@ -2,7 +2,6 @@
 id: 2qj4804k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-7-results
 title: Round 7 Results
 published: '2003-07-12'
 column_slug: event-coverage

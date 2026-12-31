@@ -2,7 +2,6 @@
 id: qgx1maws
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2015/05-08-modern-masters-2015-card-image-gallery
 title: Modern Masters 2015 Card Image Gallery
 published: '2015-05-08'
 column_slug: card-image-gallery

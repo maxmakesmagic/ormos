@@ -2,7 +2,6 @@
 id: dx3ngtm5
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-dx3ngtm5
 title: Top 4 Decklists
 published: 2017-10-07
 event_code: null

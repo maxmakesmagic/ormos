@@ -2,7 +2,6 @@
 id: 2s7fyztr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-finals-decks
 title: Pro Tour - Washington D.C.Finals Decks
 published: '2000-01-01'
 column_slug: feature

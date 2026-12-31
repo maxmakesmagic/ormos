@@ -2,7 +2,6 @@
 id: nje742m8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grey-ogre-games-2017-18-team-series
 title: Grey Ogre Games | 2017-18 Team Series
 published: null
 column_slug: event-coverage

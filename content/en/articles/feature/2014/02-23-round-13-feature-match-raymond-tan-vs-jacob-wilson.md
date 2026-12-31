@@ -2,7 +2,6 @@
 id: adzhf1v0
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-13-feature-match-raymond-tan-vs-jacob-wilson
 title: 'ROUND 13 FEATURE MATCH: RAYMOND TAN VS. JACOB WILSON'
 published: '2014-02-23'
 column_slug: feature

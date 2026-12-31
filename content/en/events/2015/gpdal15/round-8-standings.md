@@ -2,7 +2,6 @@
 id: 8pchhatm
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-07-25'
 column_slug: null

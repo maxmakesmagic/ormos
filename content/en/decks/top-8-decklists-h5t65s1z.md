@@ -2,7 +2,6 @@
 id: h5t65s1z
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-h5t65s1z
 title: Top 8 Decklists
 published: 2016-08-28
 event_code: null

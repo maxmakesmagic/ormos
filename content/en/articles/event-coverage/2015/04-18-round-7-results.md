@@ -2,7 +2,6 @@
 id: pv6h2cpd
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/04-18-round-7-results
 title: ROUND 7 RESULTS
 published: '2015-04-18'
 column_slug: event-coverage

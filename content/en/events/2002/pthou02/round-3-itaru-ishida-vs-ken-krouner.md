@@ -2,7 +2,6 @@
 id: breg0stb
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-3-itaru-ishida-vs-ken-krouner
 title: 'Round 3: Itaru Ishida vs. Ken Krouner'
 published: null
 column_slug: null

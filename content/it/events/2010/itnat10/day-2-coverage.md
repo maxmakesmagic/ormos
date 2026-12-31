@@ -2,7 +2,6 @@
 id: 9qbf4pxr
 kind: event
 lang: it
-path: /it/events/2010/itnat10/day-2-coverage
 title: Day 2 Coverage
 published: '2010-08-01'
 column_slug: null

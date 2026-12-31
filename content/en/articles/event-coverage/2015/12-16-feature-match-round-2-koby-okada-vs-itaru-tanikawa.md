@@ -2,7 +2,6 @@
 id: vhmtew3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-2-koby-okada-vs-itaru-tanikawa
 title: 'Feature Match Round 2: Koby Okada vs. Itaru Tanikawa'
 published: '2015-12-16'
 column_slug: event-coverage

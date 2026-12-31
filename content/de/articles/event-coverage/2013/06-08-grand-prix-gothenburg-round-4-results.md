@@ -2,7 +2,6 @@
 id: 9f4tk2t1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-4-results
 title: Grand Prix Gothenburg Round 4 Results
 published: '2013-06-08'
 column_slug: event-coverage

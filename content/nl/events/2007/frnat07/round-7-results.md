@@ -2,7 +2,6 @@
 id: bwx103p2
 kind: event
 lang: nl
-path: /nl/events/2007/frnat07/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

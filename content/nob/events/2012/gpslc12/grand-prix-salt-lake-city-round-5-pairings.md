@@ -2,7 +2,6 @@
 id: caw54mcp
 kind: event
 lang: nob
-path: /nob/events/2012/gpslc12/grand-prix-salt-lake-city-round-5-pairings
 title: Grand Prix Salt Lake City Round 5 Pairings
 published: '2012-03-31'
 column_slug: null

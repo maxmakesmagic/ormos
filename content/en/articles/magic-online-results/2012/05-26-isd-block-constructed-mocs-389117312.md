@@ -2,7 +2,6 @@
 id: 6hypwxh6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/05-26-isd-block-constructed-mocs-389117312
 title: 'ISD Block Constructed MOCS #389117312'
 published: '2012-05-26'
 column_slug: magic-online-results

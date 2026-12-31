@@ -2,7 +2,6 @@
 id: rk6zv06e
 kind: event
 lang: nl
-path: /nl/events/2008/gpatl08/results-round-10
 title: Results Round 10
 published: '2008-10-18'
 column_slug: null

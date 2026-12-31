@@ -2,7 +2,6 @@
 id: 2arwsd10
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/final-standings-by-score
 title: Final Standings (By Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5gvp2988
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-7-results-green
 title: Round 7 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xzwdk9by
 kind: article
 lang: en
-path: /en/articles/announcements/2019/04-22-japanese-alternate-art-planeswalkers
 title: Japanese Alternate-Art Planeswalkers
 published: '2019-04-22'
 column_slug: announcements

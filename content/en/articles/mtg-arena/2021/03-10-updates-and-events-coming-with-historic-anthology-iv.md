@@ -2,7 +2,6 @@
 id: 5hhgp39a
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/03-10-updates-and-events-coming-with-historic-anthology-iv
 title: Updates and Events Coming with Historic Anthology IV
 published: '2021-03-10'
 column_slug: mtg-arena

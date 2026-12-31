@@ -2,7 +2,6 @@
 id: 9xwzg5pd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-october-november-2003-season-2
 title: Grand Prix October-November 2003 Season
 published: null
 column_slug: event-coverage

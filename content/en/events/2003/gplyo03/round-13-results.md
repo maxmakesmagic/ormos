@@ -2,7 +2,6 @@
 id: 49m1tp11
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

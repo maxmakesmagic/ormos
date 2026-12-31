@@ -2,7 +2,6 @@
 id: c4hdnkbd
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-27-sketches-greater-basilisk
 title: 'Sketches: Greater Basilisk'
 published: '2010-07-27'
 column_slug: arcana

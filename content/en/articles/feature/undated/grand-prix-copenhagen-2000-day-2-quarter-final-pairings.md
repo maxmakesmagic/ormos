@@ -2,7 +2,6 @@
 id: dhxdz1pe
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-day-2-quarter-final-pairings
 title: Grand Prix Copenhagen 2000 - Day 2 Quarter Final pairings
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 7ejdmty6
 kind: event
 lang: en
-path: /en/events/2014/gpbar14/day-1-coverage-of-grand-prix-barcelona
 title: Day 1 Coverage of Grand Prix Barcelona
 published: '2014-03-01'
 column_slug: null

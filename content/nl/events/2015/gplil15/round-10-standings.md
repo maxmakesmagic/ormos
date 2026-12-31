@@ -2,7 +2,6 @@
 id: g60tkxf6
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-07-05'
 column_slug: null

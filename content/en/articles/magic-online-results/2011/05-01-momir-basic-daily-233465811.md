@@ -2,7 +2,6 @@
 id: dxfwjgsn
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/05-01-momir-basic-daily-233465811
 title: 'Momir Basic Daily #233465811'
 published: '2011-05-01'
 column_slug: magic-online-results

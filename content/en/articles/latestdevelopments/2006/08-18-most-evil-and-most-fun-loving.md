@@ -2,7 +2,6 @@
 id: rfhktz83
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/08-18-most-evil-and-most-fun-loving
 title: Most Evil and Most Fun-Loving
 published: '2006-08-18'
 column_slug: latestdevelopments

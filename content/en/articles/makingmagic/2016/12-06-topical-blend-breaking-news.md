@@ -2,7 +2,6 @@
 id: djrpzy6t
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/12-06-topical-blend-breaking-news
 title: 'Topical Blend: Breaking News'
 published: '2016-12-06'
 column_slug: makingmagic

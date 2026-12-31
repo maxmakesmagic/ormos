@@ -2,7 +2,6 @@
 id: r0bdsqmt
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-18-commander-legends-battle-for-baldurs-gate-mechanics
 title: 'Commander Legends: Battle for Baldur''s Gate Mechanics'
 published: '2022-05-18'
 column_slug: feature

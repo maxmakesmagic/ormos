@@ -2,7 +2,6 @@
 id: p7k15axb
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/10-30-dark-jeskai-rising
 title: Dark Jeskai Rising
 published: '2015-10-30'
 column_slug: top-decks

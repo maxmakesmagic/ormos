@@ -2,7 +2,6 @@
 id: w3d0tb3g
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-14-wallpaper-of-the-week-maro
 title: 'Wallpaper of the Week: Maro'
 published: '2005-10-14'
 column_slug: arcana

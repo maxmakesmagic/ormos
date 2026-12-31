@@ -2,7 +2,6 @@
 id: acrbn476
 kind: event
 lang: de
-path: /de/events/2018/gpden18/round-7-pairings
 title: Round 7 Pairings
 published: '2018-10-11'
 column_slug: null

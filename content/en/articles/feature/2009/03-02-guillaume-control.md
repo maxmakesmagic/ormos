@@ -2,7 +2,6 @@
 id: fqbrxgbn
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-02-guillaume-control
 title: Guillaume Control
 published: '2009-03-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 22brz5qb
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-29-innistrad-at-pax
 title: Innistrad at PAX
 published: '2011-08-29'
 column_slug: feature

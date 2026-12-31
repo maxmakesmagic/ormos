@@ -2,7 +2,6 @@
 id: 3rp4zy3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-27-player-profile-martin-juza
 title: 'Player Profile: Martin Jůza'
 published: '2013-07-27'
 column_slug: event-coverage

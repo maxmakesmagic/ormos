@@ -2,7 +2,6 @@
 id: 6epacmta
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-10-looking-at-mogis
 title: Looking at Mogis
 published: '2014-01-10'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4yre8554
 kind: event
 lang: en
-path: /en/events/2018/gppho18/round-8-standings
 title: Round 8 Standings
 published: '2018-03-15'
 column_slug: null

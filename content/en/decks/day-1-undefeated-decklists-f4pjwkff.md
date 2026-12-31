@@ -2,7 +2,6 @@
 id: f4pjwkff
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-f4pjwkff
 title: Day 1 Undefeated Decklists
 published: 2016-10-23
 event_code: null

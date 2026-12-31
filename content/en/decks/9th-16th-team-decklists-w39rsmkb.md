@@ -2,7 +2,6 @@
 id: w39rsmkb
 kind: deck
 lang: en
-path: /en/decks/9th-16th-team-decklists-w39rsmkb
 title: 9th-16th Team Decklists
 published: 2016-11-20
 event_code: null

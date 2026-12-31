@@ -2,7 +2,6 @@
 id: t41pfrwv
 kind: event
 lang: en
-path: /en/events/2021/modern-showcase-challenge-2021-01-17/modern-showcase-challenge-2
 title: Modern Showcase Challenge
 published: '2021-01-17'
 column_slug: null

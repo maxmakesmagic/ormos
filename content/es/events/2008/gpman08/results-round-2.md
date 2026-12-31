@@ -2,7 +2,6 @@
 id: v4dc8e2j
 kind: event
 lang: es
-path: /es/events/2008/gpman08/results-round-2
 title: Results Round 2
 published: '2008-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g6gp4r84
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-land-of-magic-zagreb-croatia-hrvatska
 title: 'Scars of Mirrodin Game Day: Land of Magic, Zagreb, Croatia Hrvatska'
 published: '2010-11-03'
 column_slug: event-coverage

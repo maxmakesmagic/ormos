@@ -2,7 +2,6 @@
 id: bka8k8a5
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-02-14'
 column_slug: null

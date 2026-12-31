@@ -2,7 +2,6 @@
 id: mzyad9g5
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-6-results
 title: 'Grand Prix–Kuala Lumpur: Round 6 Results'
 published: '2010-03-13'
 column_slug: null

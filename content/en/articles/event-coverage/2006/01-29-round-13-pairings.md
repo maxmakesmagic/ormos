@@ -2,7 +2,6 @@
 id: de83vn7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-13-pairings
 title: 'Round 13: Pairings'
 published: '2006-01-29'
 column_slug: event-coverage

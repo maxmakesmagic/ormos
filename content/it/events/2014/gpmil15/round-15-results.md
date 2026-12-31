@@ -2,7 +2,6 @@
 id: zmp9atbr
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-12-14'
 column_slug: null

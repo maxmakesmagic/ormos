@@ -2,7 +2,6 @@
 id: t1ejfcj1
 kind: event
 lang: de
-path: /de/events/2016/ptogw/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2016-02-07'
 column_slug: null

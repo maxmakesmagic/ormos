@@ -2,7 +2,6 @@
 id: 3620y9mw
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-6-blue-results
 title: ROUND 6 BLUE RESULTS
 published: '2015-04-18'
 column_slug: null

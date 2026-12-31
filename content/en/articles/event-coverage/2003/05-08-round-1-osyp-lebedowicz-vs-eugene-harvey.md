@@ -2,7 +2,6 @@
 id: tgna8pzf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-1-osyp-lebedowicz-vs-eugene-harvey
 title: 'Round 1: Osyp Lebedowicz vs. Eugene Harvey'
 published: '2003-05-08'
 column_slug: event-coverage

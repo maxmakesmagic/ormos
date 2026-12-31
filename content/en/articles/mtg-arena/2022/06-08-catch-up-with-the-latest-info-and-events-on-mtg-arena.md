@@ -2,7 +2,6 @@
 id: rjz8chb5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-08-catch-up-with-the-latest-info-and-events-on-mtg-arena
 title: Catch up with the latest info and events on MTG Arena.
 published: '2022-06-08'
 column_slug: mtg-arena

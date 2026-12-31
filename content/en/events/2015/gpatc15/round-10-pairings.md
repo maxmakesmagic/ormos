@@ -2,7 +2,6 @@
 id: yh2se2r8
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-10'
 column_slug: null

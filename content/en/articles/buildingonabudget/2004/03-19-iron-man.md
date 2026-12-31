@@ -2,7 +2,6 @@
 id: n2dhtnkf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/03-19-iron-man
 title: Iron Man
 published: '2004-03-19'
 column_slug: buildingonabudget

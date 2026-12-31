@@ -2,7 +2,6 @@
 id: tfz61ww9
 kind: event
 lang: en
-path: /en/events/2003/euro03/2003-european-championship-all-standard-decks
 title: '2003 European Championship: All Standard Decks'
 published: '2003-07-08'
 column_slug: null

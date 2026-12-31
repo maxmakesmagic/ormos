@@ -2,7 +2,6 @@
 id: tm2h72ps
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-19-final-standings
 title: Final Standings
 published: '2006-11-19'
 column_slug: event-coverage

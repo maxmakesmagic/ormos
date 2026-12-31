@@ -2,7 +2,6 @@
 id: x1p0q3q0
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/round-8-albertus-law-vs-jake-hart
 title: 'Round 8: Albertus Law vs. Jake Hart'
 published: null
 column_slug: null

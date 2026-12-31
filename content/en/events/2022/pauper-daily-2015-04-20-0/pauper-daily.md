@@ -2,7 +2,6 @@
 id: f0v2sedf
 kind: event
 lang: en
-path: /en/events/2022/pauper-daily-2015-04-20-0/pauper-daily
 title: Pauper Daily
 published: '2015-04-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8m7rm3mz
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-2-gab-tsang-vs-david-rood
 title: 'Round 2: Gab Tsang vs. David Rood'
 published: null
 column_slug: null

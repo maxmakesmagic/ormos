@@ -2,7 +2,6 @@
 id: 9fc6gpe2
 kind: event
 lang: es
-path: /es/events/2007/gpmalm06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

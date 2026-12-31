@@ -2,7 +2,6 @@
 id: ndf6cvvf
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-28-taking-action-on-harassment-and-bullying
 title: Taking Action on Harassment and Bullying
 published: '2017-11-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pav1ph2b
 kind: deck
 lang: en
-path: /en/decks/top-4-decklists-pav1ph2b
 title: Top 4 Decklists
 published: 2015-08-30
 event_code: null

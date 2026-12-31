@@ -2,7 +2,6 @@
 id: w810dgvm
 kind: event
 lang: it
-path: /it/events/2008/gprim08/standings-round-2
 title: Standings Round 2
 published: '2008-09-13'
 column_slug: null

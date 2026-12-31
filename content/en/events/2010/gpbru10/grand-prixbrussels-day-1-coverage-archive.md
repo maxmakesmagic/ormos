@@ -2,7 +2,6 @@
 id: d7kwa4gr
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-day-1-coverage-archive
 title: 'Grand Prix–Brussels: Day 1 Coverage Archive'
 published: '2010-03-27'
 column_slug: null

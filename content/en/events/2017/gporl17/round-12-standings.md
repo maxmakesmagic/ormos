@@ -2,7 +2,6 @@
 id: tjwvpk0b
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-03-26'
 column_slug: null

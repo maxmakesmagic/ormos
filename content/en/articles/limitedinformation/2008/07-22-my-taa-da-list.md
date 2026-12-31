@@ -2,7 +2,6 @@
 id: x1jywzg9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/07-22-my-taa-da-list
 title: My Taa-Da! List
 published: '2008-07-22'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: n10c0df6
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/11-17-everything-to-everyone
 title: Everything to Everyone
 published: '2011-11-17'
 column_slug: top-decks

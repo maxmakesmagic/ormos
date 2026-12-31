@@ -2,7 +2,6 @@
 id: bya3rntz
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-22-magic-digital-games-news-archive
 title: Magic Digital Games News Archive
 published: '2009-07-22'
 column_slug: feature

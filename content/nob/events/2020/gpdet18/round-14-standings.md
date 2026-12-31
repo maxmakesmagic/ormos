@@ -2,7 +2,6 @@
 id: hqtep2se
 kind: event
 lang: nob
-path: /nob/events/2020/gpdet18/round-14-standings
 title: Round 14 Standings
 published: '2018-09-07'
 column_slug: null

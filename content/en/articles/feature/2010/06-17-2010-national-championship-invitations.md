@@ -2,7 +2,6 @@
 id: 4gev5y0x
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-17-2010-national-championship-invitations
 title: 2010 National Championship Invitations
 published: '2010-06-17'
 column_slug: feature

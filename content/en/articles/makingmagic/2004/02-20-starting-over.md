@@ -2,7 +2,6 @@
 id: j568yvc5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-20-starting-over
 title: Starting Over
 published: '2004-02-20'
 column_slug: makingmagic

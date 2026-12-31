@@ -2,7 +2,6 @@
 id: wft95tva
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/05-13-pro-tour-avacyn-restored-standings-by-format
 title: Pro Tour Avacyn Restored Standings by Format
 published: '2012-05-13'
 column_slug: event-coverage

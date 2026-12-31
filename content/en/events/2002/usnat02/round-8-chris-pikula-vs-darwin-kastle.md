@@ -2,7 +2,6 @@
 id: 9mq9jkyj
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-8-chris-pikula-vs-darwin-kastle
 title: 'Round 8: Chris Pikula vs. Darwin Kastle'
 published: null
 column_slug: null

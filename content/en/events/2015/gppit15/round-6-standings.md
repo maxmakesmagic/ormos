@@ -2,7 +2,6 @@
 id: fyy8x2h7
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-11-22'
 column_slug: null

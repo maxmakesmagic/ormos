@@ -2,7 +2,6 @@
 id: 7406vpnj
 kind: article
 lang: en
-path: /en/articles/feature/2006/03-07-introducing-oliviers-corner
 title: Introducing Olivier's Corner
 published: '2006-03-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 91yeg6zj
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-01-wallpaper-of-the-week-igneous-pouncer
 title: 'Wallpaper of the Week: Igneous Pouncer'
 published: '2009-05-01'
 column_slug: arcana

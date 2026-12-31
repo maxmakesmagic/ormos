@@ -2,7 +2,6 @@
 id: 5rnqnxc1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-15-bazaar-of-moxen-legacy-winner
 title: Bazaar of Moxen Legacy Winner
 published: '2014-05-15'
 column_slug: daily-deck

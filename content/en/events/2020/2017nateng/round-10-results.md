@@ -2,7 +2,6 @@
 id: 37p1v88g
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-09-08'
 column_slug: null

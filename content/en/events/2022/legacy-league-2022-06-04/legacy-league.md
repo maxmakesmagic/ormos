@@ -2,7 +2,6 @@
 id: 1cvq3kwc
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-06-04/legacy-league
 title: Legacy League
 published: '2022-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b5enszb7
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-03-03'
 column_slug: null

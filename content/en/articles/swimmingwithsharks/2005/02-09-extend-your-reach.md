@@ -2,7 +2,6 @@
 id: 3cgm324q
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/02-09-extend-your-reach
 title: Extend Your Reach
 published: '2005-02-09'
 column_slug: swimmingwithsharks

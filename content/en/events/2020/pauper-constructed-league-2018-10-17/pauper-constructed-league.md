@@ -2,7 +2,6 @@
 id: trf3e20y
 kind: event
 lang: en
-path: /en/events/2020/pauper-constructed-league-2018-10-17/pauper-constructed-league
 title: Pauper Constructed League
 published: '2018-10-17'
 column_slug: null

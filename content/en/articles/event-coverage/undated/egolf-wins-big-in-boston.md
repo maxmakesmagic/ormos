@@ -2,7 +2,6 @@
 id: pyj7r5q3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/egolf-wins-big-in-boston
 title: Egolf Wins Big in Boston!
 published: null
 column_slug: event-coverage

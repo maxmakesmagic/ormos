@@ -2,7 +2,6 @@
 id: 7sgvwgj5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-day-1-country-breakdown-blue
 title: Day 1 Country Breakdown (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

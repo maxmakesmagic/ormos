@@ -2,7 +2,6 @@
 id: 7k9y3pp2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/06-29-the-first-two-turns
 title: The First Two Turns
 published: '2005-06-29'
 column_slug: seriousfun

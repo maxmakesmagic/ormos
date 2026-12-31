@@ -2,7 +2,6 @@
 id: 1z15vs5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lee-shi-tian-hall-of-fame-top-players
 title: LEE SHI TIAN - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

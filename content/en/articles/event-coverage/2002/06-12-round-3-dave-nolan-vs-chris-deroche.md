@@ -2,7 +2,6 @@
 id: jrsn5es1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-12-round-3-dave-nolan-vs-chris-deroche
 title: 'Round 3: Dave Nolan vs. Chris Deroche'
 published: '2002-06-12'
 column_slug: event-coverage

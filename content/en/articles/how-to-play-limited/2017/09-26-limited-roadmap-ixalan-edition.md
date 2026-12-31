@@ -2,7 +2,6 @@
 id: d3916mk4
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2017/09-26-limited-roadmap-ixalan-edition
 title: 'Limited Roadmap: Ixalan Edition'
 published: '2017-09-26'
 column_slug: how-to-play-limited

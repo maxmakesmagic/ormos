@@ -2,7 +2,6 @@
 id: nxdwkg1f
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-02-06'
 column_slug: null

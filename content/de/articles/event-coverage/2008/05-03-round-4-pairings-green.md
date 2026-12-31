@@ -2,7 +2,6 @@
 id: yn7f9tbg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-4-pairings-green
 title: Round 4 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

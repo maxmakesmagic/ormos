@@ -2,7 +2,6 @@
 id: nykypyb0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-29-pairings-results-standings-rounds-10-15
 title: Pairings, Results & Standings (Rounds 10-15)
 published: '2010-08-29'
 column_slug: event-coverage

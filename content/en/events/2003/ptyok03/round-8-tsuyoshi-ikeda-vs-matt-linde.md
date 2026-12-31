@@ -2,7 +2,6 @@
 id: 7d2kn22p
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-8-tsuyoshi-ikeda-vs-matt-linde
 title: 'Round 8: Tsuyoshi Ikeda vs. Matt Linde'
 published: null
 column_slug: null

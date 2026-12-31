@@ -2,7 +2,6 @@
 id: dvnrjqsp
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-10-01'
 column_slug: null

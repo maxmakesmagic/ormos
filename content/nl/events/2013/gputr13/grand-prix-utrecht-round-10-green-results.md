@@ -2,7 +2,6 @@
 id: q315xdzh
 kind: event
 lang: nl
-path: /nl/events/2013/gputr13/grand-prix-utrecht-round-10-green-results
 title: Grand Prix Utrecht Round 10 Green Results
 published: '2013-03-16'
 column_slug: null

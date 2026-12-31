@@ -2,7 +2,6 @@
 id: bqs31cgq
 kind: article
 lang: en
-path: /en/articles/arcana/2004/05-26-dancing-ensouled-scimitar
 title: Dancing Ensouled Scimitar
 published: '2004-05-26'
 column_slug: arcana

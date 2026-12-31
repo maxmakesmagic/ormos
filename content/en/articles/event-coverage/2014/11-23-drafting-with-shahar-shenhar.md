@@ -2,7 +2,6 @@
 id: 3jv1faz6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-drafting-with-shahar-shenhar
 title: DRAFTING WITH SHAHAR SHENHAR
 published: '2014-11-23'
 column_slug: event-coverage

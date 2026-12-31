@@ -2,7 +2,6 @@
 id: r83x3wyq
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-22-grand-prix-ghentfinal-standings
 title: Grand Prix GhentFinal Standings
 published: '2012-07-22'
 column_slug: event-coverage

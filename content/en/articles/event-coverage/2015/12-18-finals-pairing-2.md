@@ -2,7 +2,6 @@
 id: xwfqgxv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-finals-pairing-2
 title: Finals Pairing
 published: '2015-12-18'
 column_slug: event-coverage

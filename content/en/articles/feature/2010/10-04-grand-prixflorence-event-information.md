@@ -2,7 +2,6 @@
 id: s9ddxvw4
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-04-grand-prixflorence-event-information
 title: Grand Prix–Florence Event Information
 published: '2010-10-04'
 column_slug: feature

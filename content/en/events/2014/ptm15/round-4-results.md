@@ -2,7 +2,6 @@
 id: 2mjs33nw
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-08-01'
 column_slug: null

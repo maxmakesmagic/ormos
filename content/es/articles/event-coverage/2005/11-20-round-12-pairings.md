@@ -2,7 +2,6 @@
 id: etg6yt31
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-20-round-12-pairings
 title: Round 12 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

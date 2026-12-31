@@ -2,7 +2,6 @@
 id: 873cvhxn
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-1-consulting-the-oracle
 title: 'Round 1: Consulting the Oracle'
 published: '2010-12-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 32gvy9e2
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-9-pairings
 title: Grand Prix San Antonio Round 9 Pairings
 published: '2012-11-24'
 column_slug: event-coverage

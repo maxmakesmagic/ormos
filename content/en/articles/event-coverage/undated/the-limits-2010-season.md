@@ -2,7 +2,6 @@
 id: 8f2f14sc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-limits-2010-season
 title: The Limits 2010 Season
 published: null
 column_slug: event-coverage

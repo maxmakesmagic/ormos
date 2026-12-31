@@ -2,7 +2,6 @@
 id: vrqzx98s
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-23-a-closer-look-at-asceticism
 title: A Closer Look at Asceticism
 published: '2011-02-23'
 column_slug: arcana

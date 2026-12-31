@@ -2,7 +2,6 @@
 id: s3msf0jv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/07-27-construct-deconstruct
 title: Construct-Deconstruct
 published: '2010-07-27'
 column_slug: seriousfun

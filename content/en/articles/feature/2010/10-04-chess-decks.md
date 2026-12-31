@@ -2,7 +2,6 @@
 id: 9qk1j6q7
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-04-chess-decks
 title: Chess Decks
 published: '2010-10-04'
 column_slug: feature

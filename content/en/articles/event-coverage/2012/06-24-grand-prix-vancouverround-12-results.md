@@ -2,7 +2,6 @@
 id: 4tqv1bpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-24-grand-prix-vancouverround-12-results
 title: Grand Prix VancouverRound 12 Results
 published: '2012-06-24'
 column_slug: event-coverage

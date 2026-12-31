@@ -2,7 +2,6 @@
 id: r977j66d
 kind: deck
 lang: en
-path: /en/decks/top-8-legacy-decklists-of-grand-prix-richmond-2018-r977j66d
 title: Top 8 Legacy Decklists of Grand Prix Richmond 2018
 published: 2018-09-01
 event_code: null

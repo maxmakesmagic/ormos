@@ -2,7 +2,6 @@
 id: qcymyssq
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/09-17-ravnica-preview-review
 title: Ravnica Preview Review
 published: '2005-09-17'
 column_slug: saturdayschool

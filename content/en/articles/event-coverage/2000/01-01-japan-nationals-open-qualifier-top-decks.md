@@ -2,7 +2,6 @@
 id: 5dm6t211
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-japan-nationals-open-qualifier-top-decks
 title: Japan Nationals Open Qualifier Top Decks
 published: '2000-01-01'
 column_slug: event-coverage

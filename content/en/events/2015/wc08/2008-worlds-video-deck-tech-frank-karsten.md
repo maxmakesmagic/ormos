@@ -2,7 +2,6 @@
 id: ph4qxvn3
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-video-deck-tech-frank-karsten
 title: '2008 Worlds Video Deck Tech: Frank Karsten'
 published: '2008-12-13'
 column_slug: null

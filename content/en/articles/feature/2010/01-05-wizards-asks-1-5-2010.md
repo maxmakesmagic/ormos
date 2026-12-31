@@ -2,7 +2,6 @@
 id: 5sbe1dc2
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-05-wizards-asks-1-5-2010
 title: 'Wizards Asks: 1/5/2010'
 published: '2010-01-05'
 column_slug: feature

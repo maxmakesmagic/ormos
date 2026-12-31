@@ -2,7 +2,6 @@
 id: hawj9tym
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-25-strike-force
 title: Strike Force
 published: '2009-08-25'
 column_slug: arcana

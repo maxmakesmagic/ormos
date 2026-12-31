@@ -2,7 +2,6 @@
 id: 3atj3t4j
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-1-standings
 title: Grand Prix Atlanta Round 1 Standings
 published: '2012-06-30'
 column_slug: null

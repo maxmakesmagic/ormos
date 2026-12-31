@@ -2,7 +2,6 @@
 id: n4zv1j76
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-15-fate-reforged-update-bulletincomprehensive-rule-changes
 title: Fate Reforged Update Bulletin—Comprehensive Rule Changes
 published: '2015-01-15'
 column_slug: feature

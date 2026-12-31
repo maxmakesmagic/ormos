@@ -2,7 +2,6 @@
 id: cehv6j3h
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-06-wurms-wurms-everywhere-osawa-flogs-prague-2
 title: 'Wurms, Wurms Everywhere: Osawa Flogs Prague'
 published: '2006-05-06'
 column_slug: feature

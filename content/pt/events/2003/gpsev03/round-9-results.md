@@ -2,7 +2,6 @@
 id: fkp6ykm6
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

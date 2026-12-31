@@ -2,7 +2,6 @@
 id: 32n9hm4b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-jinpei-hassaku-vs-itaru-ishida
 title: 'Round 10: Jinpei Hassaku vs. Itaru Ishida'
 published: '2015-09-02'
 column_slug: event-coverage

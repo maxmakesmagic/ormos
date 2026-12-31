@@ -2,7 +2,6 @@
 id: e0esfnhp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-last-chance-grand-prix-trial-for-las-vegas
 title: Last Chance Grand Prix Trial for Las Vegas
 published: '2000-01-01'
 column_slug: event-coverage

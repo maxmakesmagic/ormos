@@ -2,7 +2,6 @@
 id: dnv90p4x
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

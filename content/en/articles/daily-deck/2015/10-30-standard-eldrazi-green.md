@@ -2,7 +2,6 @@
 id: cz176rp8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/10-30-standard-eldrazi-green
 title: Standard Eldrazi Green
 published: '2015-10-30'
 column_slug: daily-deck

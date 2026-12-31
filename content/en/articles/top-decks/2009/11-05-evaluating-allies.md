@@ -2,7 +2,6 @@
 id: x44h9rs1
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/11-05-evaluating-allies
 title: Evaluating Allies
 published: '2009-11-05'
 column_slug: top-decks

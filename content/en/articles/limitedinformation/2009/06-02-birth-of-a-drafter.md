@@ -2,7 +2,6 @@
 id: 5pfd69k1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/06-02-birth-of-a-drafter
 title: Birth of a Drafter
 published: '2009-06-02'
 column_slug: limitedinformation

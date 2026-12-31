@@ -2,7 +2,6 @@
 id: tpwb7fmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-player-profile-marc-hernandez
 title: 'Player Profile: Marc Hernandez'
 published: '2015-12-18'
 column_slug: event-coverage

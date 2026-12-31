@@ -2,7 +2,6 @@
 id: 9en9taf1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-13-bloodbraids-last-hurrah
 title: Bloodbraid's Last Hurrah
 published: '2013-02-13'
 column_slug: daily-deck

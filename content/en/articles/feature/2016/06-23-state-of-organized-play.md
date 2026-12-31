@@ -2,7 +2,6 @@
 id: 6ff0vn14
 kind: article
 lang: en
-path: /en/articles/feature/2016/06-23-state-of-organized-play
 title: State of Organized Play
 published: '2016-06-23'
 column_slug: feature

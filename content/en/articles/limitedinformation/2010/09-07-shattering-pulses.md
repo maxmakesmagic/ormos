@@ -2,7 +2,6 @@
 id: 8pnxtvm8
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/09-07-shattering-pulses
 title: Shattering Pulses
 published: '2010-09-07'
 column_slug: limitedinformation

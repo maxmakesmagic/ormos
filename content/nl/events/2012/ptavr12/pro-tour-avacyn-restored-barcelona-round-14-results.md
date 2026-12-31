@@ -2,7 +2,6 @@
 id: xraw2m69
 kind: event
 lang: nl
-path: /nl/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-14-results
 title: Pro Tour Avacyn Restored Barcelona Round 14 Results
 published: '2012-05-12'
 column_slug: null

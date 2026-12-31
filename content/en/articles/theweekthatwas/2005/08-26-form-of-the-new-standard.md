@@ -2,7 +2,6 @@
 id: ccymwbr9
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/08-26-form-of-the-new-standard
 title: Form of the New Standard
 published: '2005-08-26'
 column_slug: theweekthatwas

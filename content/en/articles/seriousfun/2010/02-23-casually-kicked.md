@@ -2,7 +2,6 @@
 id: faka77fy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/02-23-casually-kicked
 title: Casually Kicked
 published: '2010-02-23'
 column_slug: seriousfun

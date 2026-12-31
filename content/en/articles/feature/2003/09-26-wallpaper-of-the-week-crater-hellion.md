@@ -2,7 +2,6 @@
 id: ww6p8090
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-26-wallpaper-of-the-week-crater-hellion
 title: 'Wallpaper of the Week: Crater Hellion'
 published: '2003-09-26'
 column_slug: feature

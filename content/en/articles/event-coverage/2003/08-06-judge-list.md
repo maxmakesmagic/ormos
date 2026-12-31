@@ -2,7 +2,6 @@
 id: mgc2arcp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-judge-list
 title: Judge List
 published: '2003-08-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: syzr4vmx
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-11-round-11-feature-match-bark-at-the-moonmist
 title: 'Round 11 Feature Match: Bark At The Moonmist'
 published: '2012-02-11'
 column_slug: organized-play

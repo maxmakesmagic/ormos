@@ -2,7 +2,6 @@
 id: symbeq2s
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-27-extended-faeries
 title: Extended Faeries
 published: '2009-10-27'
 column_slug: feature

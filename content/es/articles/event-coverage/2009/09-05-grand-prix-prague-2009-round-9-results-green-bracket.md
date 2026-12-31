@@ -2,7 +2,6 @@
 id: zk7f43nw
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/09-05-grand-prix-prague-2009-round-9-results-green-bracket
 title: 'Grand Prix Prague 2009: Round 9 Results, Green Bracket'
 published: '2009-09-05'
 column_slug: event-coverage

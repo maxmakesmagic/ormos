@@ -2,7 +2,6 @@
 id: wyjw7ehm
 kind: event
 lang: nob
-path: /nob/events/2012/gpatl12/grand-prix-atlanta-round-5-pairings
 title: Grand Prix Atlanta Round 5 Pairings
 published: '2012-06-30'
 column_slug: null

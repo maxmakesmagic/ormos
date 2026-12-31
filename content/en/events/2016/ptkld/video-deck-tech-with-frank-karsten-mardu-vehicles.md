@@ -2,7 +2,6 @@
 id: ndvjv7vq
 kind: event
 lang: en
-path: /en/events/2016/ptkld/video-deck-tech-with-frank-karsten-mardu-vehicles
 title: 'Video Deck Tech with Frank Karsten: Mardu Vehicles'
 published: '2016-10-15'
 column_slug: null

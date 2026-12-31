@@ -2,7 +2,6 @@
 id: 1j1r5ksy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/12-10-the-darksteel-returns
 title: The Darksteel Returns
 published: '2010-12-10'
 column_slug: makingmagic

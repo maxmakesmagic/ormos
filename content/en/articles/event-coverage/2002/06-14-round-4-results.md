@@ -2,7 +2,6 @@
 id: vt5ktckk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-4-results
 title: Round 4 Results
 published: '2002-06-14'
 column_slug: event-coverage

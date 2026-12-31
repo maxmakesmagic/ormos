@@ -2,7 +2,6 @@
 id: 7e1gq53m
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-1-results
 title: Round 1 Results
 published: '2005-09-02'
 column_slug: event-coverage

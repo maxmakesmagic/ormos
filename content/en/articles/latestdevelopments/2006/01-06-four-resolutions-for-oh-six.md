@@ -2,7 +2,6 @@
 id: yfgnr0dt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/01-06-four-resolutions-for-oh-six
 title: Four Resolutions for Oh-Six
 published: '2006-01-06'
 column_slug: latestdevelopments

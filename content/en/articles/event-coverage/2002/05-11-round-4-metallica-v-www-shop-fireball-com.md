@@ -2,7 +2,6 @@
 id: m0nweyeh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-round-4-metallica-v-www-shop-fireball-com
 title: 'Round 4: METALLICA v. www.shop-fireball.com'
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0q8smpr0
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/10-28-car-pooling-on-the-road-to-worlds
 title: Car Pooling on the Road to Worlds
 published: '2011-10-28'
 column_slug: theweekthatwas

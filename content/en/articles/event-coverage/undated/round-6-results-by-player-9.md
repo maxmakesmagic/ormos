@@ -2,7 +2,6 @@
 id: tw1vpnje
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-results-by-player-9
 title: Round 6 Results (by Player)
 published: null
 column_slug: event-coverage

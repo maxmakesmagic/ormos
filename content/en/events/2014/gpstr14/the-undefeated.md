@@ -2,7 +2,6 @@
 id: r4fcfqsx
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/the-undefeated
 title: THE UNDEFEATED
 published: '2014-11-29'
 column_slug: null

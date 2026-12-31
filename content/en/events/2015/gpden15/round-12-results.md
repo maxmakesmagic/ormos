@@ -2,7 +2,6 @@
 id: 0aa2bvw8
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-01-04'
 column_slug: null

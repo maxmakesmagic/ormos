@@ -2,7 +2,6 @@
 id: xwhq71nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-11-results
 title: Round 11 Results
 published: '2003-06-28'
 column_slug: event-coverage

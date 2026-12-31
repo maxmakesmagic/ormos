@@ -2,7 +2,6 @@
 id: hb6k40bw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-11-vs-christoph-lippert
 title: 'ラウンド 11: 岡本尋 vs. Christoph Lippert'
 published: '2000-01-01'
 column_slug: event-coverage

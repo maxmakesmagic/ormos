@@ -2,7 +2,6 @@
 id: an0gdwa1
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-11-14'
 column_slug: null

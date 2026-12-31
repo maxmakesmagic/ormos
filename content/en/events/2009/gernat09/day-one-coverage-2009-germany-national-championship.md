@@ -2,7 +2,6 @@
 id: hqe5rhyq
 kind: event
 lang: en
-path: /en/events/2009/gernat09/day-one-coverage-2009-germany-national-championship
 title: Day One Coverage -- 2009 Germany National Championship
 published: '2009-08-14'
 column_slug: null

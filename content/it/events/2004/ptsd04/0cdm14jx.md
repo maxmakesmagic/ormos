@@ -2,7 +2,6 @@
 id: 0cdm14jx
 kind: event
 lang: it
-path: /it/events/2004/ptsd04/0cdm14jx
 title: Untitled document
 published: null
 column_slug: null

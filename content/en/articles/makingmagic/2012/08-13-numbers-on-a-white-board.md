@@ -2,7 +2,6 @@
 id: gxt1b1wd
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/08-13-numbers-on-a-white-board
 title: Numbers on a White Board
 published: '2012-08-13'
 column_slug: makingmagic

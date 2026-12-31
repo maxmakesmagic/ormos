@@ -2,7 +2,6 @@
 id: zzn4ztsb
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-12-results
 title: 'Grand-Prix Bochum: Round 12 Results'
 published: '2010-10-31'
 column_slug: null

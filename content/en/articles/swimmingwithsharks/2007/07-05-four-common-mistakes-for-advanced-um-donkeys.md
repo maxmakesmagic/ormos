@@ -2,7 +2,6 @@
 id: j861a26m
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/07-05-four-common-mistakes-for-advanced-um-donkeys
 title: Four Common Mistakes for Advanced, um, Donkeys
 published: '2007-07-05'
 column_slug: swimmingwithsharks

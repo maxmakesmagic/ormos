@@ -2,7 +2,6 @@
 id: d3dsf51f
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/ninjas-invade-germany
 title: Ninjas Invade Germany!
 published: null
 column_slug: event-coverage

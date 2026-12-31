@@ -2,7 +2,6 @@
 id: kczt02g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-interview-gerardo-godinez
 title: 'Interview: Gerardo Godinez'
 published: '2000-01-01'
 column_slug: event-coverage

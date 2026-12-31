@@ -2,7 +2,6 @@
 id: zqnjz2xb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-03-round-14-frank-karsten-vs-christoph-lippert
 title: 'Round 14: Frank Karsten vs. Christoph Lippert'
 published: '2002-03-03'
 column_slug: event-coverage

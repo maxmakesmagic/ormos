@@ -2,7 +2,6 @@
 id: ayyj6k23
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-08-standard-super-league-playoffs
 title: Standard Super League Playoffs
 published: '2015-09-08'
 column_slug: magiconline

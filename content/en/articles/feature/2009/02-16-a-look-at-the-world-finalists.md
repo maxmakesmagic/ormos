@@ -2,7 +2,6 @@
 id: asr83368
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-a-look-at-the-world-finalists
 title: A Look at the World Finalists
 published: '2009-02-16'
 column_slug: feature

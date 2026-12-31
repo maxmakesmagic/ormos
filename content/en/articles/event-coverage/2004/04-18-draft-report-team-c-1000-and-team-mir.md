@@ -2,7 +2,6 @@
 id: 1ywkrqr8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-team-c-1000-and-team-mir
 title: 'Draft Report: Team C 1000 and Team $MIR'
 published: '2004-04-18'
 column_slug: event-coverage

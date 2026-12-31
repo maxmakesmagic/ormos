@@ -2,7 +2,6 @@
 id: cgv9wxxm
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/08-21-splitsville
 title: Splitsville
 published: '2008-08-21'
 column_slug: swimmingwithsharks

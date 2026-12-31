@@ -2,7 +2,6 @@
 id: cg8rhefb
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-11-everybody-loves-dimir
 title: 'Round 11: Everybody Loves Dimir'
 published: null
 column_slug: null

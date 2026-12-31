@@ -2,7 +2,6 @@
 id: nd9sje6q
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/06-04-how-to-get-your-dream-job
 title: How To Get Your Dream Job
 published: '2012-06-04'
 column_slug: makingmagic

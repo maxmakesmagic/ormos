@@ -2,7 +2,6 @@
 id: bbxng67a
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-1-standings
 title: Round 1 Standings
 published: '2018-02-14'
 column_slug: null

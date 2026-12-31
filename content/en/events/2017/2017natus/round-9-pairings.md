@@ -2,7 +2,6 @@
 id: z979z52m
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-10-15'
 column_slug: null

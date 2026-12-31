@@ -2,7 +2,6 @@
 id: z01md66p
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-21-what-i-love-about-magic-the-personal-growth
 title: 'What I Love About Magic: The Personal Growth'
 published: '2017-02-21'
 column_slug: uncategorised

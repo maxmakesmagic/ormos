@@ -2,7 +2,6 @@
 id: s8zryff2
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-05-project-melira
 title: Project Melira
 published: '2011-10-05'
 column_slug: feature

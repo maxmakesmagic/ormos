@@ -2,7 +2,6 @@
 id: t52q15m7
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-9-results
 title: Grand Prix New Jersey Round 9 Results
 published: null
 column_slug: null

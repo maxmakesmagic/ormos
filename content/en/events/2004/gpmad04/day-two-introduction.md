@@ -2,7 +2,6 @@
 id: 817szcw6
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/day-two-introduction
 title: 'Day Two: Introduction'
 published: null
 column_slug: null

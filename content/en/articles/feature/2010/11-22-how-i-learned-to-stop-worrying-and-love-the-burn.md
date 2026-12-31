@@ -2,7 +2,6 @@
 id: a48tehkp
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-22-how-i-learned-to-stop-worrying-and-love-the-burn
 title: How I Learned to Stop Worrying and Love the Burn
 published: '2010-11-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c98zt9bs
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-5-pairings
 title: PINK ROUND 5 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

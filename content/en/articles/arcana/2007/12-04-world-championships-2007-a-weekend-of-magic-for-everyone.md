@@ -2,7 +2,6 @@
 id: bq6yvyg6
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-04-world-championships-2007-a-weekend-of-magic-for-everyone
 title: 'World Championships 2007: A Weekend of Magic for Everyone'
 published: '2007-12-04'
 column_slug: arcana

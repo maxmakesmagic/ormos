@@ -2,7 +2,6 @@
 id: 3fy8gwnb
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2014-10-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fy76xx2r
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2019-10-14/standard-league
 title: Standard League
 published: '2019-10-14'
 column_slug: null

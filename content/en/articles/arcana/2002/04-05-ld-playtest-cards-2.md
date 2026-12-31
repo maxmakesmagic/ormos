@@ -2,7 +2,6 @@
 id: jw159vg5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-05-ld-playtest-cards-2
 title: '"LD" playtest cards'
 published: '2002-04-05'
 column_slug: arcana

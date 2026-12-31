@@ -2,7 +2,6 @@
 id: nhn0vxqd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-03-round-4-blink-and-youll-miss-it
 title: 'Round 4: Blink and You''ll Miss It'
 published: '2006-03-03'
 column_slug: event-coverage

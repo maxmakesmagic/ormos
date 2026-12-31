@@ -2,7 +2,6 @@
 id: sgjsdb6e
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-3-pairings
 title: Round 3 Pairings
 published: '2002-08-23'
 column_slug: event-coverage

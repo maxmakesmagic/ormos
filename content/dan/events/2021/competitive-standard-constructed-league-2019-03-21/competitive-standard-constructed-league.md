@@ -2,7 +2,6 @@
 id: ax9armax
 kind: event
 lang: dan
-path: /dan/events/2021/competitive-standard-constructed-league-2019-03-21/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-03-21'
 column_slug: null

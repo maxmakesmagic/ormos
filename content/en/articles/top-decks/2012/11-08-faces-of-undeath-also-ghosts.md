@@ -2,7 +2,6 @@
 id: 6kxy3k93
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/11-08-faces-of-undeath-also-ghosts
 title: Faces of Undeath (also Ghosts)
 published: '2012-11-08'
 column_slug: top-decks

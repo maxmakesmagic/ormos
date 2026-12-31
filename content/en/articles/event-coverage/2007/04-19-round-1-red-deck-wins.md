@@ -2,7 +2,6 @@
 id: 6ychrz0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-19-round-1-red-deck-wins
 title: 'Round 1: Red Deck Wins'
 published: '2007-04-19'
 column_slug: event-coverage

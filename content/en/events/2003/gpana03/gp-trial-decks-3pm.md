@@ -2,7 +2,6 @@
 id: 811fp203
 kind: event
 lang: en
-path: /en/events/2003/gpana03/gp-trial-decks-3pm
 title: GP Trial Decks - 3PM
 published: null
 column_slug: null

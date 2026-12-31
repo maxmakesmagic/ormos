@@ -2,7 +2,6 @@
 id: pvx72rxa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-semifinals-olivier-ruel-vs-jelger-wiegersma
 title: 'Semifinals: Olivier Ruel vs. Jelger Wiegersma'
 published: '2002-04-07'
 column_slug: event-coverage

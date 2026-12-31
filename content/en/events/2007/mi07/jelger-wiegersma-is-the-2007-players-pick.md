@@ -2,7 +2,6 @@
 id: p4dwdsxm
 kind: event
 lang: en
-path: /en/events/2007/mi07/jelger-wiegersma-is-the-2007-players-pick
 title: Jelger Wiegersma is the 2007 Players' Pick!
 published: '2007-06-21'
 column_slug: null

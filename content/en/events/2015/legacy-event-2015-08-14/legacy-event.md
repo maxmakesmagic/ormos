@@ -2,7 +2,6 @@
 id: 0x1eqjt8
 kind: event
 lang: en
-path: /en/events/2015/legacy-event-2015-08-14/legacy-event
 title: Legacy Event
 published: '2015-08-14'
 column_slug: null

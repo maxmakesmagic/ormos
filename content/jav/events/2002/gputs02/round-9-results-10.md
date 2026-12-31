@@ -2,7 +2,6 @@
 id: wxjtg9c4
 kind: event
 lang: jav
-path: /jav/events/2002/gputs02/round-9-results-10
 title: Round 9 Results
 published: null
 column_slug: null

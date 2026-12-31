@@ -2,7 +2,6 @@
 id: dp94m5qq
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-30-devoted-to-rakdos
 title: Devoted to Rakdos
 published: '2013-09-30'
 column_slug: feature

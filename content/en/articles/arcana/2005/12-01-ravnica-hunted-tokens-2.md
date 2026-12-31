@@ -2,7 +2,6 @@
 id: 5c88adsp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/12-01-ravnica-hunted-tokens-2
 title: Ravnica Hunted Tokens 2
 published: '2005-12-01'
 column_slug: arcana

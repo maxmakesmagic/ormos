@@ -2,7 +2,6 @@
 id: 5emmapap
 kind: article
 lang: en
-path: /en/articles/arcana/2013/06-11-magic-2014-steam-presale
 title: Magic 2014 Steam Presale
 published: '2013-06-11'
 column_slug: arcana

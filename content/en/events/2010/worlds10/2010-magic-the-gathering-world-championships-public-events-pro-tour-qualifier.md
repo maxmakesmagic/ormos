@@ -2,7 +2,6 @@
 id: ht4dykmn
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-public-events-pro-tour-qualifier
 title: '2010 Magic: The Gathering World Championships Public Events: Pro Tour Qualifier
   (Standard)'
 published: '2010-12-12'

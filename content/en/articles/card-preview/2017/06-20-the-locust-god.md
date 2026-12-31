@@ -2,7 +2,6 @@
 id: mhqhhp5q
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-20-the-locust-god
 title: The Locust God
 published: '2017-06-20'
 column_slug: card-preview

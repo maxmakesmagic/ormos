@@ -2,7 +2,6 @@
 id: dvmp813y
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-9-kai-budde-vs-mark-herberholz-500-saturday-stress-showing
 title: 'Round 9: Kai Budde vs. Mark Herberholz ($500): Saturday Stress Showing'
 published: null
 column_slug: null

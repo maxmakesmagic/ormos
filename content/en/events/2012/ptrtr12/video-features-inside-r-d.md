@@ -2,7 +2,6 @@
 id: epsc28ea
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-features-inside-r-d
 title: 'Video Features: Inside R&D'
 published: '2012-10-19'
 column_slug: null

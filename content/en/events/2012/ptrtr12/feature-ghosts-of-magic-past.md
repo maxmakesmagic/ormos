@@ -2,7 +2,6 @@
 id: 88y2g6bv
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-ghosts-of-magic-past
 title: 'Feature: Ghosts of Magic Past'
 published: '2012-10-19'
 column_slug: null

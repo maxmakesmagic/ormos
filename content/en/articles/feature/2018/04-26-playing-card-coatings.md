@@ -2,7 +2,6 @@
 id: 22kh8brj
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-26-playing-card-coatings
 title: Playing Card Coatings
 published: '2018-04-26'
 column_slug: feature

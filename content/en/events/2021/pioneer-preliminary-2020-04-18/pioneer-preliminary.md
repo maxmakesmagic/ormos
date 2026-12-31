@@ -2,7 +2,6 @@
 id: a5kvcm32
 kind: event
 lang: en
-path: /en/events/2021/pioneer-preliminary-2020-04-18/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-04-18'
 column_slug: null

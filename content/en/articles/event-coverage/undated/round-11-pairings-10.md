@@ -2,7 +2,6 @@
 id: vga0afr4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-pairings-10
 title: Round 11 Pairings
 published: null
 column_slug: event-coverage

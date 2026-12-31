@@ -2,7 +2,6 @@
 id: f0h5c5r2
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/08-26-friday-night-magic-tournament-report
 title: Friday Night Magic Tournament Report
 published: '2016-08-26'
 column_slug: uncategorised

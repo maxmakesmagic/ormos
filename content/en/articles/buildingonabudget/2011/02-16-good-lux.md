@@ -2,7 +2,6 @@
 id: pcetgs3b
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/02-16-good-lux
 title: Good Lux
 published: '2011-02-16'
 column_slug: buildingonabudget

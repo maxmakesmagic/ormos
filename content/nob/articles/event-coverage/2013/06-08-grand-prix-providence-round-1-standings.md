@@ -2,7 +2,6 @@
 id: 6m3as79v
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-1-standings
 title: Grand Prix Providence Round 1 Standings
 published: '2013-06-08'
 column_slug: event-coverage

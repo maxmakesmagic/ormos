@@ -2,7 +2,6 @@
 id: 0z2a4ez6
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-13-amiel-tenenbaum-vs-victor-van-den-broek
 title: 'Round 13: Amiel Tenenbaum vs. Victor van den Broek'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4ef20a0f
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/03-11-giant-plays
 title: Giant Plays
 published: '2008-03-11'
 column_slug: seriousfun

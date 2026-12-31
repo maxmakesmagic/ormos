@@ -2,7 +2,6 @@
 id: rw3fdjgg
 kind: event
 lang: en
-path: /en/events/2007/gpmalm06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

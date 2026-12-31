@@ -2,7 +2,6 @@
 id: y77jjxec
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-8-pairings
 title: Grand Prix Beijing Round 8 Pairings
 published: '2013-05-11'
 column_slug: null

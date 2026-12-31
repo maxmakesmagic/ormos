@@ -2,7 +2,6 @@
 id: tx10h3qt
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-03-24/modern-daily
 title: Modern Daily
 published: '2015-03-24'
 column_slug: null

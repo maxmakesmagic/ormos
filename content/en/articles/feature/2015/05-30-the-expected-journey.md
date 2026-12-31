@@ -2,7 +2,6 @@
 id: kmtyw24m
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-30-the-expected-journey
 title: The Expected Journey
 published: '2015-05-30'
 column_slug: feature

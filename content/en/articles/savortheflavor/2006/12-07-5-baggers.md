@@ -2,7 +2,6 @@
 id: avvhfjv8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/12-07-5-baggers
 title: 5-Baggers
 published: '2006-12-07'
 column_slug: savortheflavor

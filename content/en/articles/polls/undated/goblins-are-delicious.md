@@ -2,7 +2,6 @@
 id: cpzrd8qk
 kind: article
 lang: en
-path: /en/articles/polls/undated/goblins-are-delicious
 title: Goblins are Delicious
 published: null
 column_slug: polls

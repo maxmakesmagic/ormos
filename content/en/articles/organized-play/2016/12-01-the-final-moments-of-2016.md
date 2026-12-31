@@ -2,7 +2,6 @@
 id: f4qv9xxw
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/12-01-the-final-moments-of-2016
 title: The Final Moments of 2016
 published: '2016-12-01'
 column_slug: organized-play

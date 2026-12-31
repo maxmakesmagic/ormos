@@ -2,7 +2,6 @@
 id: t74jv9mf
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-24-the-wanderer
 title: The Wanderer
 published: '2016-05-24'
 column_slug: card-preview

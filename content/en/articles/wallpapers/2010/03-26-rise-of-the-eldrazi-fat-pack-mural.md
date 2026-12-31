@@ -2,7 +2,6 @@
 id: x8nbv9cc
 kind: article
 lang: en
-path: /en/articles/wallpapers/2010/03-26-rise-of-the-eldrazi-fat-pack-mural
 title: Rise of the Eldrazi Fat Pack Mural
 published: '2010-03-26'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: sczxm4eq
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/top-five-moments-of-grand-prix-sacramento
 title: Top Five Moments of Grand Prix Sacramento
 published: '2018-07-23'
 column_slug: null

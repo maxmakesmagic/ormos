@@ -2,7 +2,6 @@
 id: evc1933k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-12-standings
 title: Grand Prix Philadelphia Round 12 Standings
 published: '2012-10-28'
 column_slug: event-coverage

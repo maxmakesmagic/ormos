@@ -2,7 +2,6 @@
 id: w888j32k
 kind: event
 lang: en
-path: /en/events/2007/worlds07/finals-peleg-weathers-the-storm
 title: 'Finals: Peleg Weathers the Storm'
 published: null
 column_slug: null

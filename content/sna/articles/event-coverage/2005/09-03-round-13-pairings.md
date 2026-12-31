@@ -2,7 +2,6 @@
 id: f3k3aqa5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-13-pairings
 title: Round 13 Pairings
 published: '2005-09-03'
 column_slug: event-coverage

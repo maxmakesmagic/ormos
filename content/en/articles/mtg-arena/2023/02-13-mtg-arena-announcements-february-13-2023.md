@@ -2,7 +2,6 @@
 id: gde4fgq5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/02-13-mtg-arena-announcements-february-13-2023
 title: MTG Arena Announcements, February 13, 2023
 published: '2023-02-13'
 column_slug: mtg-arena

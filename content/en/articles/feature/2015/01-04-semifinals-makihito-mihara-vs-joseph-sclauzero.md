@@ -2,7 +2,6 @@
 id: w6kwha9n
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-04-semifinals-makihito-mihara-vs-joseph-sclauzero
 title: 'SEMIFINALS: MAKIHITO MIHARA VS. JOSEPH SCLAUZERO'
 published: '2015-01-04'
 column_slug: feature

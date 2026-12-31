@@ -2,7 +2,6 @@
 id: 7q9179jk
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-round-6-at-the-top-tables
 title: ROUND 6 AT THE TOP TABLES
 published: '2014-03-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: psfp1s5e
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-05-drafting-red-and-green-in-onslaught
 title: Drafting Red And Green In Onslaught
 published: '2003-02-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9hn7dtny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-21-round-2-tadayoshi-komiya-vs-fumihito-arakuni
 title: 'Round 2: Tadayoshi Komiya vs. Fumihito Arakuni'
 published: '2003-08-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 62reragy
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions
 title: Cifka Savors Pro Tour Breakfast of Champions
 published: '2012-10-21'
 column_slug: null

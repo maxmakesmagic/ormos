@@ -2,7 +2,6 @@
 id: h72e4gar
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5zrkm75c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/11-30-spare-changelings
 title: Spare Changelings
 published: '2007-11-30'
 column_slug: latestdevelopments

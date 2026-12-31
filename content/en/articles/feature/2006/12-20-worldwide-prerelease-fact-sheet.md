@@ -2,7 +2,6 @@
 id: fybzwep8
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-20-worldwide-prerelease-fact-sheet
 title: Worldwide Prerelease Fact Sheet
 published: '2006-12-20'
 column_slug: feature

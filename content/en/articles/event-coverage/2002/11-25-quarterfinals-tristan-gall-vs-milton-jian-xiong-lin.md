@@ -2,7 +2,6 @@
 id: 90qz5yr7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-quarterfinals-tristan-gall-vs-milton-jian-xiong-lin
 title: 'Quarterfinals: Tristan Gall vs. Milton Jian Xiong Lin'
 published: '2002-11-25'
 column_slug: event-coverage

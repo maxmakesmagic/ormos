@@ -2,7 +2,6 @@
 id: m833e26a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-05-day-1-at-grand-prixprague
 title: Day 1 at Grand Prix–Prague
 published: '2009-09-05'
 column_slug: event-coverage

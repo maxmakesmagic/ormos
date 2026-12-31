@@ -2,7 +2,6 @@
 id: t773e0n5
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-4-pairings
 title: Round 4 Pairings
 published: '2019-01-03'
 column_slug: null

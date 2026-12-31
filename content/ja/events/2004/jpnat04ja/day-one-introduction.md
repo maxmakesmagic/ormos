@@ -2,7 +2,6 @@
 id: 26bykfnr
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/day-one-introduction
 title: 'Day One: Introduction'
 published: null
 column_slug: null

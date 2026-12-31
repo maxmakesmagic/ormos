@@ -2,7 +2,6 @@
 id: 27hkyf88
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-13-pairings
 title: Grand Prix Montreal Coverage Round 13 Pairings
 published: '2014-03-16'
 column_slug: event-coverage

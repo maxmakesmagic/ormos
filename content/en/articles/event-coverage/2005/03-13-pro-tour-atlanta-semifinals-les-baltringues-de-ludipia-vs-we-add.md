@@ -2,7 +2,6 @@
 id: rbsn3wev
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-pro-tour-atlanta-semifinals-les-baltringues-de-ludipia-vs-we-add
 title: 'Pro Tour Atlanta Semifinals: Les Baltringues de Ludipia vs. We Add'
 published: '2005-03-13'
 column_slug: event-coverage

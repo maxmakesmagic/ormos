@@ -2,7 +2,6 @@
 id: '0xdaa90b'
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/7-ayumi-gundan-vs-i-blame-bung-2
 title: 'ラウンド 7 チームロチェスター: Ayumi Gundan vs. I Blame Bung'
 published: null
 column_slug: null

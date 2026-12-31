@@ -2,7 +2,6 @@
 id: 0bnty5ns
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2015-12-13/vintage-daily
 title: Vintage Daily
 published: '2015-12-13'
 column_slug: null

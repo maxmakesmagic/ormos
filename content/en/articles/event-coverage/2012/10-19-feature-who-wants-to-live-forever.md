@@ -2,7 +2,6 @@
 id: rxk0jze7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-19-feature-who-wants-to-live-forever
 title: 'Feature: Who Wants to Live Forever?'
 published: '2012-10-19'
 column_slug: event-coverage

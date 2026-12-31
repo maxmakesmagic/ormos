@@ -2,7 +2,6 @@
 id: 02wa08q6
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-7-feature-match-paul-cheon-vs-timothy-muller
 title: 'Round 7 Feature Match: Paul Cheon vs Timothy Muller'
 published: '2015-02-21'
 column_slug: null

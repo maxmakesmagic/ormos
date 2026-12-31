@@ -2,7 +2,6 @@
 id: vp1bfawy
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-26-perilous-research
 title: Perilous Research
 published: '2012-06-26'
 column_slug: feature

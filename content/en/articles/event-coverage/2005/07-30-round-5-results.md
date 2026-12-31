@@ -2,7 +2,6 @@
 id: p1hztd33
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-30-round-5-results
 title: Round 5 Results
 published: '2005-07-30'
 column_slug: event-coverage

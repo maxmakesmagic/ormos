@@ -2,7 +2,6 @@
 id: 1ndqjk62
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/01-12-kaldheim-variants
 title: Kaldheim Variants
 published: '2021-01-12'
 column_slug: card-image-gallery

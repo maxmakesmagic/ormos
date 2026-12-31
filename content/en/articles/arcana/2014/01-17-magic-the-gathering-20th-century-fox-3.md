@@ -2,7 +2,6 @@
 id: fsmdsfn2
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-17-magic-the-gathering-20th-century-fox-3
 title: 'Magic: The Gathering & 20th Century Fox'
 published: '2014-01-17'
 column_slug: arcana

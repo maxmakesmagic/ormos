@@ -2,7 +2,6 @@
 id: k3ff1c2h
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-17-extended-fish
 title: Extended Fish
 published: '2009-02-17'
 column_slug: feature

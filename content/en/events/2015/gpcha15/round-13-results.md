@@ -2,7 +2,6 @@
 id: nz98vyt0
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-06-15'
 column_slug: null

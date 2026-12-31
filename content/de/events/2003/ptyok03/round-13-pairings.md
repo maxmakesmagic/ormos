@@ -2,7 +2,6 @@
 id: w13wr0wc
 kind: event
 lang: de
-path: /de/events/2003/ptyok03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

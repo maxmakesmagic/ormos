@@ -2,7 +2,6 @@
 id: 7b6r4dqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-29-deck-lists-pro-tour-amsterdam-qualifier-standard
 title: 'Deck Lists: Pro Tour-Amsterdam Qualifier (Standard)'
 published: '2010-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rqbzxvka
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/building-a-mirrodin-sealed-deck-with-masashi-oiso
 title: Building a Mirrodin Sealed Deck with Masashi Oiso
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 700nzfyz
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-10-lets-talk-set-design-for-commander-legends-battle-for-baldurs-gate
 title: 'Let''s Talk Set Design for Commander Legends: Battle for Baldur''s Gate'
 published: '2022-06-10'
 column_slug: feature

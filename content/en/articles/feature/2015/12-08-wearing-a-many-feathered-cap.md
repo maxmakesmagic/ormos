@@ -2,7 +2,6 @@
 id: 63a5kdxr
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-wearing-a-many-feathered-cap
 title: Wearing a Many-Feathered Cap
 published: '2015-12-08'
 column_slug: feature

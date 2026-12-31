@@ -2,7 +2,6 @@
 id: 64bqkvvr
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-29-hitting-for-the-cycle
 title: Hitting for the Cycle
 published: '2019-05-29'
 column_slug: card-preview

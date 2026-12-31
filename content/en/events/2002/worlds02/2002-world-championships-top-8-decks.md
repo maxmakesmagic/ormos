@@ -2,7 +2,6 @@
 id: e119p9er
 kind: event
 lang: en
-path: /en/events/2002/worlds02/2002-world-championships-top-8-decks
 title: 2002 World Championships Top 8 Decks
 published: null
 column_slug: null

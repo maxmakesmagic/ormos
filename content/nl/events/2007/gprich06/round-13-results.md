@@ -2,7 +2,6 @@
 id: 3ajzsg8a
 kind: event
 lang: nl
-path: /nl/events/2007/gprich06/round-13-results
 title: 'Round 13: Results'
 published: null
 column_slug: null

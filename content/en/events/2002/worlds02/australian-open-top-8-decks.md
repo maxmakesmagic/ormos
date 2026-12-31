@@ -2,7 +2,6 @@
 id: dmwmsrm2
 kind: event
 lang: en
-path: /en/events/2002/worlds02/australian-open-top-8-decks
 title: Australian Open Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1f21mf1q
 kind: event
 lang: en
-path: /en/events/2019/modern-mcq-2019-03-18/modern-mcq
 title: Modern MCQ
 published: '2019-03-18'
 column_slug: null

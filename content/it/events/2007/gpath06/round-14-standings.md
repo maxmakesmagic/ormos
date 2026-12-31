@@ -2,7 +2,6 @@
 id: 1ceh8qqs
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

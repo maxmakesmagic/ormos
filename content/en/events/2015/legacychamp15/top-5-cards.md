@@ -2,7 +2,6 @@
 id: 4kh028as
 kind: event
 lang: en
-path: /en/events/2015/legacychamp15/top-5-cards
 title: Top 5 Cards
 published: '2015-08-23'
 column_slug: null

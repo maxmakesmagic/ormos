@@ -2,7 +2,6 @@
 id: 75nwrp5q
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-22-magic-at-gen-con
 title: Magic at Gen Con
 published: '2010-07-22'
 column_slug: arcana

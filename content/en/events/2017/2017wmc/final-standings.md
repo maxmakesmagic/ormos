@@ -2,7 +2,6 @@
 id: 1s77h21f
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/final-standings
 title: Final Standings
 published: '2017-12-03'
 column_slug: null

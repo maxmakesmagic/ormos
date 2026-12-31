@@ -2,7 +2,6 @@
 id: dgekfp6w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-draft-1-franck-canu
 title: 'Draft 1: Franck Canu'
 published: '2003-05-03'
 column_slug: event-coverage

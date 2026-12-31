@@ -2,7 +2,6 @@
 id: sgn6dnjt
 kind: event
 lang: nl
-path: /nl/events/2015/gpvan15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-02-22'
 column_slug: null

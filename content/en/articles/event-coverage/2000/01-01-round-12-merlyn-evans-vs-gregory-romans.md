@@ -2,7 +2,6 @@
 id: vrq28hgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-merlyn-evans-vs-gregory-romans
 title: 'Round 12: Merlyn Evans vs. Gregory Romans'
 published: '2000-01-01'
 column_slug: event-coverage

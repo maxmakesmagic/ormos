@@ -2,7 +2,6 @@
 id: yn5xseyb
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-12-12'
 column_slug: null

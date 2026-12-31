@@ -2,7 +2,6 @@
 id: pv60g3g0
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-thirteen-feature-match-robert-dougherty-vs-david-rood
 title: 'Round Thirteen Feature Match: Robert Dougherty vs. David Rood'
 published: null
 column_slug: null

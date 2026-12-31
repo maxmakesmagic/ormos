@@ -2,7 +2,6 @@
 id: jzvykpdj
 kind: article
 lang: en
-path: /en/articles/wizards-asks/2011/02-01-wizards-asks-2-1-2011
 title: 'Wizards Asks: 2/1/2011'
 published: '2011-02-01'
 column_slug: wizards-asks

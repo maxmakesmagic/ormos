@@ -2,7 +2,6 @@
 id: z9th1k1e
 kind: event
 lang: en
-path: /en/events/2017/modern-premier-2014-07-06-0/modern-premier
 title: Modern Premier
 published: '2014-07-06'
 column_slug: null

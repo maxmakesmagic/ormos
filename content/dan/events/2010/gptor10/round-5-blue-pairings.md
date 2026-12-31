@@ -2,7 +2,6 @@
 id: f1ej08ne
 kind: event
 lang: dan
-path: /dan/events/2010/gptor10/round-5-blue-pairings
 title: Round 5 Blue Pairings
 published: '2010-10-23'
 column_slug: null

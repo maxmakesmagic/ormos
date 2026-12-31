@@ -2,7 +2,6 @@
 id: kd17tzj3
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/quarterfinals-cinderella-story-continues
 title: 'Quarterfinals: Cinderella Story Continues'
 published: null
 column_slug: null

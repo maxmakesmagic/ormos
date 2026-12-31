@@ -2,7 +2,6 @@
 id: c6myk7t7
 kind: event
 lang: en
-path: /en/events/2006/gpchar06/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

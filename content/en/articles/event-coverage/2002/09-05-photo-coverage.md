@@ -2,7 +2,6 @@
 id: b79aw2qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-05-photo-coverage
 title: Photo Coverage
 published: '2002-09-05'
 column_slug: event-coverage

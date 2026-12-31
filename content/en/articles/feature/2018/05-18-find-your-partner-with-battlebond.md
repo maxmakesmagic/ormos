@@ -2,7 +2,6 @@
 id: fk726j88
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-18-find-your-partner-with-battlebond
 title: Find Your Partner with Battlebond
 published: '2018-05-18'
 column_slug: feature

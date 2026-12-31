@@ -2,7 +2,6 @@
 id: jkabrap5
 kind: deck
 lang: en
-path: /en/decks/mol546115-jkabrap5
 title: Magic Online Premier Event Top 8 Decklists (mol546115)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: k9tzjjm1
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/live-coverage-of-2003-grand-prix-kyoto-2
 title: Live Coverage of 2003 Grand Prix Kyoto
 published: null
 column_slug: null

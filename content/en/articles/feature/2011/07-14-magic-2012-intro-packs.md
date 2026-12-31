@@ -2,7 +2,6 @@
 id: sg5m05sw
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-14-magic-2012-intro-packs
 title: Magic 2012 Intro Packs
 published: '2011-07-14'
 column_slug: feature

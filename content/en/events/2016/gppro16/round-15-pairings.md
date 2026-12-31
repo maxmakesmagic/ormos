@@ -2,7 +2,6 @@
 id: 2p32pjn0
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-10-23'
 column_slug: null

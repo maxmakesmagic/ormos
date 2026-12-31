@@ -2,7 +2,6 @@
 id: zdz2xr0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-6-feature-match-david-price-vs-casey-mccarrel
 title: 'Round 6 Feature Match: David Price vs. Casey McCarrel'
 published: '2000-01-01'
 column_slug: event-coverage

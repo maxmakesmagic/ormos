@@ -2,7 +2,6 @@
 id: 86jx016j
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-13-walking-the-planes-episode-6-world-magic-cup
 title: 'Walking the Planes, Episode 6: "World Magic Cup"'
 published: '2012-09-13'
 column_slug: arcana

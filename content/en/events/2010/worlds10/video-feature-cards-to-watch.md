@@ -2,7 +2,6 @@
 id: 3k86mmv4
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2010-12-08'
 column_slug: null

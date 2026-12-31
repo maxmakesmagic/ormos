@@ -2,7 +2,6 @@
 id: cgkaex6x
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/final-standings
 title: Final Standings
 published: null
 column_slug: null

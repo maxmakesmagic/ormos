@@ -2,7 +2,6 @@
 id: ex3svvpq
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/10-24-magic-online-kaladesh-championship-event-details
 title: Magic Online Kaladesh Championship Event Details
 published: '2016-10-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 8dyxphfq
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-28-sketches-havoc-demon
 title: 'Sketches: Havoc Demon'
 published: '2003-01-28'
 column_slug: arcana

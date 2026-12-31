@@ -2,7 +2,6 @@
 id: 94y0ns58
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-4-results-green
 title: Round 4 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3tzqbxrm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/dci-match-history-appeals-policy
 title: DCI Match History Appeals Policy
 published: null
 column_slug: event-coverage

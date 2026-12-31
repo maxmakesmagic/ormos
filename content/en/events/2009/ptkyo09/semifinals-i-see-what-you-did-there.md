@@ -2,7 +2,6 @@
 id: 2nmyqxbv
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/semifinals-i-see-what-you-did-there
 title: 'Semifinals: I See What You Did There'
 published: '2009-02-28'
 column_slug: null

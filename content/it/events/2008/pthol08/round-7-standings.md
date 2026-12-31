@@ -2,7 +2,6 @@
 id: vwhjypwn
 kind: event
 lang: it
-path: /it/events/2008/pthol08/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

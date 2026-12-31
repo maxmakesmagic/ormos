@@ -2,7 +2,6 @@
 id: 7qfbrtzr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-02-the-new-extended-metagame
 title: The New Extended Metagame
 published: '2002-12-02'
 column_slug: event-coverage

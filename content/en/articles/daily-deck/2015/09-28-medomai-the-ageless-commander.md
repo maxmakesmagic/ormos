@@ -2,7 +2,6 @@
 id: pex9anv3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-28-medomai-the-ageless-commander
 title: Medomai the Ageless Commander
 published: '2015-09-28'
 column_slug: daily-deck

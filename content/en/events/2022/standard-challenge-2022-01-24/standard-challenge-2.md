@@ -2,7 +2,6 @@
 id: zxhdz2ah
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-01-24/standard-challenge-2
 title: Standard Challenge
 published: '2022-01-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3z0ss66s
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/09-21-uncage-the-rage
 title: Uncage the Rage
 published: '2010-09-21'
 column_slug: limitedinformation

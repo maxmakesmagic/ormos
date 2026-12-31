@@ -2,7 +2,6 @@
 id: fvnqcxwg
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-01-meet-the-saviors-ayumi-the-last-visitor
 title: 'Meet the Saviors: Ayumi, The Last Visitor'
 published: '2005-06-01'
 column_slug: arcana

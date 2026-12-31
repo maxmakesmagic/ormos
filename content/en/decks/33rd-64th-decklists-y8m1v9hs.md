@@ -2,7 +2,6 @@
 id: y8m1v9hs
 kind: deck
 lang: en
-path: /en/decks/33rd-64th-decklists-y8m1v9hs
 title: 33rd - 64th Decklists
 published: 2016-10-23
 event_code: null

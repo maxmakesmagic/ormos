@@ -2,7 +2,6 @@
 id: 3kbfgrmj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-21-a-new-addition-to-team-buehler
 title: A New Addition to Team Buehler
 published: '2004-09-21'
 column_slug: arcana

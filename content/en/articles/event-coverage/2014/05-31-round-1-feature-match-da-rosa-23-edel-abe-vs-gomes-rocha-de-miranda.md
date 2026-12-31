@@ -2,7 +2,6 @@
 id: vyfs4czf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-31-round-1-feature-match-da-rosa-23-edel-abe-vs-gomes-rocha-de-miranda
 title: Round 1 Feature Match – da Rosa/(23) Edel/Abe vs. Gomes/Rocha/de Miranda
 published: '2014-05-31'
 column_slug: event-coverage

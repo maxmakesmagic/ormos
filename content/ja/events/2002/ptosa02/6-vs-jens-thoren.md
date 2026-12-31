@@ -2,7 +2,6 @@
 id: cnt1a9t8
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/6-vs-jens-thoren
 title: 'ラウンド 6: 長岡崇之 vs. Jens Thoren'
 published: null
 column_slug: null

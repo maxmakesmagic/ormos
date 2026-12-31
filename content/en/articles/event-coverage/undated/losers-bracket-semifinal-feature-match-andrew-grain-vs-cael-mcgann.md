@@ -2,7 +2,6 @@
 id: srb8146e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/losers-bracket-semifinal-feature-match-andrew-grain-vs-cael-mcgann
 title: 'Loser''s Bracket Semifinal Feature Match: Andrew Grain vs. Cael McGann'
 published: null
 column_slug: event-coverage

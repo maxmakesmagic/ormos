@@ -2,7 +2,6 @@
 id: gndegp1k
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-30-admin-demo-article-2
 title: Admin Demo Article 2
 published: '2013-08-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kwfbwkwp
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-06-18/modern-league
 title: Modern League
 published: '2021-06-18'
 column_slug: null

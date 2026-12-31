@@ -2,7 +2,6 @@
 id: bh6fq30a
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/02-08-who-tells-the-stories
 title: Who Tells the Stories
 published: '2018-02-08'
 column_slug: magic-story

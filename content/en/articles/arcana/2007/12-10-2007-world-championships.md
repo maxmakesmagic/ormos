@@ -2,7 +2,6 @@
 id: abxrwsdm
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-10-2007-world-championships
 title: 2007 World Championships
 published: '2007-12-10'
 column_slug: arcana

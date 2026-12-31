@@ -2,7 +2,6 @@
 id: nyamhdqt
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-12-jon-finkel-vs-derek-bruneau
 title: 'Round 12: Jon Finkel vs. Derek Bruneau'
 published: null
 column_slug: null

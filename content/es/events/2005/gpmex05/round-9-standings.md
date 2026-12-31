@@ -2,7 +2,6 @@
 id: 28knsdve
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

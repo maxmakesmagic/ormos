@@ -2,7 +2,6 @@
 id: 33yrrhrv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-shimane-ken
 title: '2004 Champs: Shimane-ken'
 published: '2004-11-04'
 column_slug: event-coverage

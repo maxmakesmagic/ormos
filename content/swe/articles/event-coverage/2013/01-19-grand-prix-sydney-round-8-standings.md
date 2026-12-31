@@ -2,7 +2,6 @@
 id: vgzjvrtd
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/01-19-grand-prix-sydney-round-8-standings
 title: Grand Prix Sydney Round 8 Standings
 published: '2013-01-19'
 column_slug: event-coverage

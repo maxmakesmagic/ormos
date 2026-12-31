@@ -2,7 +2,6 @@
 id: yrv241s3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-4-pairings-blue-bracket
 title: Round 4 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

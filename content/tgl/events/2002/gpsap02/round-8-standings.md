@@ -2,7 +2,6 @@
 id: 73eamm4t
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

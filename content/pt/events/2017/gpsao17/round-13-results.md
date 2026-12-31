@@ -2,7 +2,6 @@
 id: q9k6b3v0
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-08-13'
 column_slug: null

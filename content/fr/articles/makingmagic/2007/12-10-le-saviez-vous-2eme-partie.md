@@ -2,7 +2,6 @@
 id: 59mysfvc
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2007/12-10-le-saviez-vous-2eme-partie
 title: Le saviez-vous, 2ème partie
 published: '2007-12-10'
 column_slug: makingmagic

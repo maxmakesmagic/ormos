@@ -2,7 +2,6 @@
 id: 5dmrqjtr
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/07-19-2018s-pro-tours-and-2017s-worlds
 title: 2018's Pro Tours and 2017's Worlds
 published: '2017-07-19'
 column_slug: organized-play

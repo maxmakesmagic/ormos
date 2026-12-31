@@ -2,7 +2,6 @@
 id: n3g887zh
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/11-06-so-youve-first-picked-an-oblivion-ring-now-what
 title: So You've First-Picked an Oblivion Ring... Now What?
 published: '2007-11-06'
 column_slug: limitedinformation

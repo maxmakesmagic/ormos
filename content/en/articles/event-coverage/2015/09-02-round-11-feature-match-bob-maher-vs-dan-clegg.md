@@ -2,7 +2,6 @@
 id: 2rs9xmvg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-feature-match-bob-maher-vs-dan-clegg
 title: 'Round 11 Feature Match: Bob Maher vs. Dan Clegg'
 published: '2015-09-02'
 column_slug: event-coverage

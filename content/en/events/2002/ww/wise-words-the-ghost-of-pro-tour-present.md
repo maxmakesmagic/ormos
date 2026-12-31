@@ -2,7 +2,6 @@
 id: qrt7tz46
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-the-ghost-of-pro-tour-present
 title: Wise Words - The Ghost of Pro Tour Present
 published: '2002-04-11'
 column_slug: null

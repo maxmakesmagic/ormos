@@ -2,7 +2,6 @@
 id: 78dj9g3d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-13-results
 title: Grand Prix Las Vegas Round 13 Results
 published: '2013-06-23'
 column_slug: event-coverage

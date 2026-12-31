@@ -2,7 +2,6 @@
 id: ctnefzzt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/07-21-riding-the-bee
 title: Riding the Bee
 published: '2008-07-21'
 column_slug: arcana

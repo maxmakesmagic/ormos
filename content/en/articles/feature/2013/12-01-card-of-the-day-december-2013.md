@@ -2,7 +2,6 @@
 id: p3p945d7
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-01-card-of-the-day-december-2013
 title: Card of the Day - December, 2013
 published: '2013-12-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2kfdj190
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-21-feature-archetype-breakdown-for-por-tour-return-to-ravnica
 title: 'Feature: Archetype Breakdown for Por Tour Return to Ravnica'
 published: '2012-10-21'
 column_slug: feature

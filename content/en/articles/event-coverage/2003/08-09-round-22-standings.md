@@ -2,7 +2,6 @@
 id: ww3rn5t2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-09-round-22-standings
 title: Round 22 Standings
 published: '2003-08-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nrwbrbfz
 kind: event
 lang: sna
-path: /sna/events/2015/gpchi15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-05-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b6n7585r
 kind: event
 lang: fr
-path: /fr/events/2009/gppar09/grand-prix-paris-2009-round-8-pairings-blue
 title: 'Grand Prix Paris 2009: Round 8 Pairings Blue'
 published: '2009-11-07'
 column_slug: null

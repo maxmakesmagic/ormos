@@ -2,7 +2,6 @@
 id: ezm83x8a
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-03-25'
 column_slug: null

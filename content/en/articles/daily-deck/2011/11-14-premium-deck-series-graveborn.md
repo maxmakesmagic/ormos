@@ -2,7 +2,6 @@
 id: hnpwg3cm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-14-premium-deck-series-graveborn
 title: 'Premium Deck Series: Graveborn'
 published: '2011-11-14'
 column_slug: daily-deck

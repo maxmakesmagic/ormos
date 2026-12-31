@@ -2,7 +2,6 @@
 id: 2rvkbb7g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-22-vampires
 title: Vampires
 published: '2010-01-22'
 column_slug: daily-deck

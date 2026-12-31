@@ -2,7 +2,6 @@
 id: app3rnf3
 kind: event
 lang: it
-path: /it/events/2010/ptams10/final-standings
 title: Final Standings
 published: '2010-09-05'
 column_slug: null

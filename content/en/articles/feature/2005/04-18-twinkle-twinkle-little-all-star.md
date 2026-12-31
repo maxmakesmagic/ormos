@@ -2,7 +2,6 @@
 id: hgymyrj6
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-18-twinkle-twinkle-little-all-star
 title: Twinkle, Twinkle, Little All-Star
 published: '2005-04-18'
 column_slug: feature

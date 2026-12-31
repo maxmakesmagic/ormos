@@ -2,7 +2,6 @@
 id: nk6ffwy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-round-13-feature-match-uli-hoenle-vs-lars-birch
 title: Round 13 Feature Match:Uli Hoenle vs Lars Birch
 published: '2002-09-29'
 column_slug: event-coverage

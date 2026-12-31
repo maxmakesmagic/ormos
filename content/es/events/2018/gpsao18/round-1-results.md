@@ -2,7 +2,6 @@
 id: h8trsx6s
 kind: event
 lang: es
-path: /es/events/2018/gpsao18/round-1-results
 title: Round 1 Results
 published: '2018-07-05'
 column_slug: null

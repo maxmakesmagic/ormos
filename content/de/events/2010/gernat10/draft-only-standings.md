@@ -2,7 +2,6 @@
 id: 0rf8h0aq
 kind: event
 lang: de
-path: /de/events/2010/gernat10/draft-only-standings
 title: Draft-Only Standings
 published: '2010-08-21'
 column_slug: null

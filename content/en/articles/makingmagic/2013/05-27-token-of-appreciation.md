@@ -2,7 +2,6 @@
 id: 6aqhtwnn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/05-27-token-of-appreciation
 title: Token of Appreciation
 published: '2013-05-27'
 column_slug: makingmagic

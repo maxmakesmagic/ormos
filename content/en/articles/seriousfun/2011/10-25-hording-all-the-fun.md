@@ -2,7 +2,6 @@
 id: b7gzq4ty
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/10-25-hording-all-the-fun
 title: Hording all the Fun
 published: '2011-10-25'
 column_slug: seriousfun

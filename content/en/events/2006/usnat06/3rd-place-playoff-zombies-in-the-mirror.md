@@ -2,7 +2,6 @@
 id: am7jety0
 kind: event
 lang: en
-path: /en/events/2006/usnat06/3rd-place-playoff-zombies-in-the-mirror
 title: '3rd Place Playoff: Zombies in the Mirror'
 published: null
 column_slug: null

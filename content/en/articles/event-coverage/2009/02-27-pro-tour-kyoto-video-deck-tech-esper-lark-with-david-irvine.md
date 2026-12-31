@@ -2,7 +2,6 @@
 id: 10vb131z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-pro-tour-kyoto-video-deck-tech-esper-lark-with-david-irvine
 title: 'Pro Tour-Kyoto Video Deck Tech: Esper Lark with David Irvine'
 published: '2009-02-27'
 column_slug: event-coverage

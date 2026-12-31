@@ -2,7 +2,6 @@
 id: 00q5c3q0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jon-finkel-magic-pro-tour-hall-of-fame
 title: 'Jon Finkel : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

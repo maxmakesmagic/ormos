@@ -2,7 +2,6 @@
 id: 3rqjxmgt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/06-04-elf-assault
 title: Elf Assault
 published: '2004-06-04'
 column_slug: buildingonabudget

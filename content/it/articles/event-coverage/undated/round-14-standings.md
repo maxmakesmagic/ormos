@@ -2,7 +2,6 @@
 id: 3w2t8x2m
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: event-coverage

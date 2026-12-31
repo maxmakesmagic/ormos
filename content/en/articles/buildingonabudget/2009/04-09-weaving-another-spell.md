@@ -2,7 +2,6 @@
 id: g5czy1ye
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/04-09-weaving-another-spell
 title: Weaving Another Spell
 published: '2009-04-09'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 6hzhh816
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-return-to-ravnica-intro-packs
 title: Return to Ravnica Intro Packs
 published: '2012-10-02'
 column_slug: feature

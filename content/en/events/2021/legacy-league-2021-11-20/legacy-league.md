@@ -2,7 +2,6 @@
 id: eweb0ngq
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-11-20/legacy-league
 title: Legacy League
 published: '2021-11-20'
 column_slug: null

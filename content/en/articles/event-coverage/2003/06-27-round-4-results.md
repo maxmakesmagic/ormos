@@ -2,7 +2,6 @@
 id: gb5njn76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-4-results
 title: Round 4 Results
 published: '2003-06-27'
 column_slug: event-coverage

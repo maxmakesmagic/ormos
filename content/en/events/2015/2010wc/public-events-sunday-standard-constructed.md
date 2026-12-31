@@ -2,7 +2,6 @@
 id: b3vkkm09
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-sunday-standard-constructed
 title: 'Public Events: Sunday Standard Constructed'
 published: '2010-12-13'
 column_slug: null

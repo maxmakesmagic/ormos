@@ -2,7 +2,6 @@
 id: 3as3b81h
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2012/07-28-grand-prix-shanghairound-7-results
 title: Grand Prix ShanghaiRound 7 Results
 published: '2012-07-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zjxyd7r0
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/quick-questions-2-what-decks-are-great-in-legacy-now-that-treasure-cruise-is
 title: 'Quick Questions #2: What decks are great in Legacy now that Treasure Cruise
   is banned?'
 published: '2015-04-18'

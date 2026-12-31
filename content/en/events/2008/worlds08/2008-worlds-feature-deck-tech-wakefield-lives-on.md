@@ -2,7 +2,6 @@
 id: crw7kw6s
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-deck-tech-wakefield-lives-on
 title: '2008 Worlds Feature: Deck Tech: Wakefield Lives On!'
 published: null
 column_slug: null

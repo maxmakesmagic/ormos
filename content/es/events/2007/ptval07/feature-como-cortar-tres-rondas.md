@@ -2,7 +2,6 @@
 id: 1kd5y46f
 kind: event
 lang: es
-path: /es/events/2007/ptval07/feature-como-cortar-tres-rondas
 title: 'Feature: Cómo Cortar Tres Rondas'
 published: null
 column_slug: null

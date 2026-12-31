@@ -2,7 +2,6 @@
 id: g95akcd6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2002/07-14-round-12-standings
 title: Round 12 Standings
 published: '2002-07-14'
 column_slug: event-coverage

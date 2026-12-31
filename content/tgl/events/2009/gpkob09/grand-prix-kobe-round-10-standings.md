@@ -2,7 +2,6 @@
 id: cv2ja07a
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-10-standings
 title: 'Grand-Prix Kobe: Round 10 Standings'
 published: null
 column_slug: null

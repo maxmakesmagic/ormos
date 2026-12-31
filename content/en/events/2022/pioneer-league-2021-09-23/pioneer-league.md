@@ -2,7 +2,6 @@
 id: 2jas3shk
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2021-09-23/pioneer-league
 title: Pioneer League
 published: '2021-09-23'
 column_slug: null

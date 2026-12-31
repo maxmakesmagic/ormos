@@ -2,7 +2,6 @@
 id: n6fnfcsy
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-6-standings
 title: Round 6 Standings
 published: '2015-11-01'
 column_slug: null

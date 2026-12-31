@@ -2,7 +2,6 @@
 id: p9rjc7jy
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-25-formats-for-the-2004-magic-invitational
 title: Formats for the 2004 Magic Invitational
 published: '2004-03-25'
 column_slug: feature

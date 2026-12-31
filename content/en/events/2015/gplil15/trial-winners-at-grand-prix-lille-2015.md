@@ -2,7 +2,6 @@
 id: ztkwfy4g
 kind: event
 lang: en
-path: /en/events/2015/gplil15/trial-winners-at-grand-prix-lille-2015
 title: Trial Winners at Grand Prix Lille 2015
 published: '2015-07-04'
 column_slug: null

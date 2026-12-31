@@ -2,7 +2,6 @@
 id: 7zfcn7qk
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-7zfcn7qk
 title: Grand Prix Trial Winning Decklists
 published: 2017-02-25
 event_code: null

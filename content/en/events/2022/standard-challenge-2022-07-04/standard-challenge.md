@@ -2,7 +2,6 @@
 id: 9vz3hn5r
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-07-04/standard-challenge
 title: Standard Challenge
 published: '2022-07-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ed0n37dt
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-03-19'
 column_slug: null

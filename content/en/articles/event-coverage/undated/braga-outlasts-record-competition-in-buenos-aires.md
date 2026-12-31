@@ -2,7 +2,6 @@
 id: hmh8xxnw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/braga-outlasts-record-competition-in-buenos-aires
 title: Braga Outlasts Record Competition in Buenos Aires!
 published: null
 column_slug: event-coverage

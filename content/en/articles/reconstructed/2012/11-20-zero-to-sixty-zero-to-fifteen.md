@@ -2,7 +2,6 @@
 id: 3wceb7x0
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/11-20-zero-to-sixty-zero-to-fifteen
 title: Zero to Sixty:Zero to Fifteen
 published: '2012-11-20'
 column_slug: reconstructed

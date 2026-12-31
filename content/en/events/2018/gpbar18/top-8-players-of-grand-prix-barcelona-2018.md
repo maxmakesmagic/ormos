@@ -2,7 +2,6 @@
 id: htjd7khs
 kind: event
 lang: en
-path: /en/events/2018/gpbar18/top-8-players-of-grand-prix-barcelona-2018
 title: Top 8 Players of Grand Prix Barcelona 2018
 published: '2018-07-01'
 column_slug: null

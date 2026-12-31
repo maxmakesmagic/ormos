@@ -2,7 +2,6 @@
 id: ge16470b
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/draft-2-report-ben-seck
 title: 'Draft 2 Report: Ben Seck'
 published: null
 column_slug: null

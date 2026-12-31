@@ -2,7 +2,6 @@
 id: 03q1e75n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-round-18-pairings
 title: Round 18 Pairings
 published: '2005-12-02'
 column_slug: event-coverage

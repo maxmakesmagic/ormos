@@ -2,7 +2,6 @@
 id: 2771227a
 kind: event
 lang: en
-path: /en/events/2019/pauper-challenge-2019-07-08/pauper-challenge
 title: Pauper Challenge
 published: '2019-07-08'
 column_slug: null

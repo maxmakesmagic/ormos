@@ -2,7 +2,6 @@
 id: yyftb240
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/07-02-in-the-cards-part-2
 title: In the Cards, Part 2
 published: '2018-07-02'
 column_slug: makingmagic

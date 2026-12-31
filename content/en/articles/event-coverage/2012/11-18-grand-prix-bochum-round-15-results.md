@@ -2,7 +2,6 @@
 id: skxknr4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-18-grand-prix-bochum-round-15-results
 title: Grand Prix Bochum Round 15 Results
 published: '2012-11-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xmfj8d0w
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/11-07-the-decks-of-return-to-ravnica-part-3
 title: The Decks of Return to Ravnica, Part 3
 published: '2012-11-07'
 column_slug: limitedinformation

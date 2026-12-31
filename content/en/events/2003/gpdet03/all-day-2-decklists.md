@@ -2,7 +2,6 @@
 id: 371pse5n
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/all-day-2-decklists
 title: All Day 2 Decklists
 published: null
 column_slug: null

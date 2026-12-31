@@ -2,7 +2,6 @@
 id: dek0sfrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-07-quarterfinal-1-luis-nava-black-red-aggro-vs-carlos-davi-montenegro-mono-red
 title: QUARTERFINAL 1 - LUIS NAVA (BLACK-RED AGGRO) VS. CARLOS DAVI MONTENEGRO (MONO-RED)
 published: '2013-11-07'
 column_slug: event-coverage

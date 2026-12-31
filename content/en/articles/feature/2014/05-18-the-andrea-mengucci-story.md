@@ -2,7 +2,6 @@
 id: cds5et5z
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-the-andrea-mengucci-story
 title: THE ANDREA MENGUCCI STORY
 published: '2014-05-18'
 column_slug: feature

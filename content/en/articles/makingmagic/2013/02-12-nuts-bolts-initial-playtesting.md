@@ -2,7 +2,6 @@
 id: 1kg7bfaq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/02-12-nuts-bolts-initial-playtesting
 title: 'Nuts & Bolts: Initial Playtesting'
 published: '2013-02-12'
 column_slug: makingmagic

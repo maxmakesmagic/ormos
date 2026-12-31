@@ -2,7 +2,6 @@
 id: mnvsjk9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-3-table-8
 title: 'Draft 3: Table 8'
 published: '2000-01-01'
 column_slug: event-coverage

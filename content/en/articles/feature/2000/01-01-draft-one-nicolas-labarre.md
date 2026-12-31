@@ -2,7 +2,6 @@
 id: zn5z2b5n
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-one-nicolas-labarre
 title: 'Draft One: Nicolas Labarre'
 published: '2000-01-01'
 column_slug: feature

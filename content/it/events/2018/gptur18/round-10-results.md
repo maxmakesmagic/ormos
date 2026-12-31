@@ -2,7 +2,6 @@
 id: 304v39xn
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-10-results
 title: Round 10 Results
 published: '2018-07-26'
 column_slug: null

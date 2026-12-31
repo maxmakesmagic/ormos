@@ -2,7 +2,6 @@
 id: 0mhy77np
 kind: event
 lang: ja
-path: /ja/events/2004/worlds04ja/2004-world-championships
 title: 2004 World Championships
 published: null
 column_slug: null

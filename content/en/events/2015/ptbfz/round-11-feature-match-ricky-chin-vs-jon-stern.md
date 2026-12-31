@@ -2,7 +2,6 @@
 id: qkh08nck
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-11-feature-match-ricky-chin-vs-jon-stern
 title: 'Round 11 Feature Match: Ricky Chin vs. Jon Stern'
 published: '2015-10-17'
 column_slug: null

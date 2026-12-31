@@ -2,7 +2,6 @@
 id: 3acrbdsj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-11-invasion-style-guide-phyrexian-portal-ships
 title: 'Invasion Style Guide: Phyrexian Portal Ships'
 published: '2005-08-11'
 column_slug: arcana

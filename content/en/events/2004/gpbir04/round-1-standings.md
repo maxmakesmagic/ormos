@@ -2,7 +2,6 @@
 id: xgnw6qx0
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

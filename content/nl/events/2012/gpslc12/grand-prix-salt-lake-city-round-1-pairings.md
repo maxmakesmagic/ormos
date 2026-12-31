@@ -2,7 +2,6 @@
 id: xznjwdxt
 kind: event
 lang: nl
-path: /nl/events/2012/gpslc12/grand-prix-salt-lake-city-round-1-pairings
 title: Grand Prix Salt Lake City Round 1 Pairings
 published: '2012-03-31'
 column_slug: null

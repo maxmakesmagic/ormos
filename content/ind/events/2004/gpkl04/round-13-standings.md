@@ -2,7 +2,6 @@
 id: 2njmevy0
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

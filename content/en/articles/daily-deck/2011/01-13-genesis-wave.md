@@ -2,7 +2,6 @@
 id: s4fnccmk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-13-genesis-wave
 title: Genesis Wave
 published: '2011-01-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2c65x6ev
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/pro-tour-top-8-by-event
 title: PRO TOUR TOP 8 BY EVENT
 published: null
 column_slug: event-coverage

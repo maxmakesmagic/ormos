@@ -2,7 +2,6 @@
 id: 5djdydsj
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/06-12-honolulu-scrapbook
 title: Honolulu Scrapbook
 published: '2009-06-12'
 column_slug: theweekthatwas

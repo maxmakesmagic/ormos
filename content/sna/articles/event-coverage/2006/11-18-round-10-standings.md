@@ -2,7 +2,6 @@
 id: wfptt6x3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-10-standings
 title: Round 10 Standings
 published: '2006-11-18'
 column_slug: event-coverage

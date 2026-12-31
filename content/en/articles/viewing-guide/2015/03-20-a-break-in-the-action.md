@@ -2,7 +2,6 @@
 id: 05a7hpmj
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2015/03-20-a-break-in-the-action
 title: A Break in the Action
 published: '2015-03-20'
 column_slug: viewing-guide

@@ -2,7 +2,6 @@
 id: dydne9dk
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/draft-1-ed-fear
 title: 'Draft 1: Ed Fear'
 published: null
 column_slug: null

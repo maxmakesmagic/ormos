@@ -2,7 +2,6 @@
 id: vaq76ycf
 kind: event
 lang: en
-path: /en/events/2021/gptor19/round-3-results
 title: Round 3 Results
 published: '2019-02-07'
 column_slug: null

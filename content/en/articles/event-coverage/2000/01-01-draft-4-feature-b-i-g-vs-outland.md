@@ -2,7 +2,6 @@
 id: pac5c0ay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-4-feature-b-i-g-vs-outland
 title: 'Draft 4 Feature: B.I.G. vs. Outland'
 published: '2000-01-01'
 column_slug: event-coverage

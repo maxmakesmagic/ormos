@@ -2,7 +2,6 @@
 id: w8v7wmx5
 kind: event
 lang: es
-path: /es/events/2020/gpmad18/round-5-results
 title: Round 5 Results
 published: '2018-03-08'
 column_slug: null

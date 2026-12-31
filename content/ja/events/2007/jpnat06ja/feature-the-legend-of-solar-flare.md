@@ -2,7 +2,6 @@
 id: xkc5ygqv
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/feature-the-legend-of-solar-flare
 title: 'Feature: The Legend of Solar Flare'
 published: null
 column_slug: null

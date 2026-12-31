@@ -2,7 +2,6 @@
 id: z4aq71ef
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-20-wallpaper-of-the-week-mistmeadow-witch
 title: 'Wallpaper of the Week: Mistmeadow Witch'
 published: '2008-06-20'
 column_slug: arcana

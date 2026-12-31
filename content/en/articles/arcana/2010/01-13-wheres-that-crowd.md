@@ -2,7 +2,6 @@
 id: cd6pnnt2
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-13-wheres-that-crowd
 title: Where's That Crowd?
 published: '2010-01-13'
 column_slug: arcana

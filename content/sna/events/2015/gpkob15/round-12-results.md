@@ -2,7 +2,6 @@
 id: v26zf355
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-11-23'
 column_slug: null

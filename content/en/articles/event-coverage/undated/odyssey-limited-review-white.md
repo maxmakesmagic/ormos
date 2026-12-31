@@ -2,7 +2,6 @@
 id: 0kasb2g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-limited-review-white
 title: 'Odyssey Limited Review: White'
 published: null
 column_slug: event-coverage

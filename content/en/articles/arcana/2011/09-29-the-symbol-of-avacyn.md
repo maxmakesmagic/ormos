@@ -2,7 +2,6 @@
 id: b06t0ym3
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-29-the-symbol-of-avacyn
 title: The Symbol of Avacyn
 published: '2011-09-29'
 column_slug: arcana

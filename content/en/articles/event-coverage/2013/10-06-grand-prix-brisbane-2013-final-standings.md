@@ -2,7 +2,6 @@
 id: gt4axwft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-06-grand-prix-brisbane-2013-final-standings
 title: Grand Prix Brisbane 2013 Final Standings
 published: '2013-10-06'
 column_slug: event-coverage

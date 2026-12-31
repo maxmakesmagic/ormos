@@ -2,7 +2,6 @@
 id: pd9mecas
 kind: event
 lang: it
-path: /it/events/2013/ptgtc13/pro-tour-gatecrash-round-10-pairings
 title: Pro Tour Gatecrash Round 10 Pairings
 published: '2013-02-16'
 column_slug: null

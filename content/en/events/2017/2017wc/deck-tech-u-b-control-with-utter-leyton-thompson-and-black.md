@@ -2,7 +2,6 @@
 id: yqjf9gpx
 kind: event
 lang: en
-path: /en/events/2017/2017wc/deck-tech-u-b-control-with-utter-leyton-thompson-and-black
 title: 'Deck Tech: U/B Control with Utter-Leyton, Thompson, and Black'
 published: '2017-10-07'
 column_slug: null

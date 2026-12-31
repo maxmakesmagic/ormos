@@ -2,7 +2,6 @@
 id: trygjeqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-27-finals
 title: 'Finals:'
 published: '2004-06-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0nzgg84w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-twelve-feature-match-antonino-de-rosa-vs-nate-heiss
 title: 'Round Twelve Feature Match: Antonino De Rosa vs. Nate Heiss'
 published: '2003-10-19'
 column_slug: event-coverage

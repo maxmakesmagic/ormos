@@ -2,7 +2,6 @@
 id: gmh6a5na
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-09-round-10-standings
 title: Round 10 Standings
 published: '2002-11-09'
 column_slug: event-coverage

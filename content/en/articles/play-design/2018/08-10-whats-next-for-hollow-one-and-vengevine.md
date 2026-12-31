@@ -2,7 +2,6 @@
 id: gn7t8k5z
 kind: article
 lang: en
-path: /en/articles/play-design/2018/08-10-whats-next-for-hollow-one-and-vengevine
 title: What's Next for Hollow One and Vengevine?
 published: '2018-08-10'
 column_slug: play-design

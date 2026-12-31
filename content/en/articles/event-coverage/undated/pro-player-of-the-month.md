@@ -2,7 +2,6 @@
 id: sv6b5cgt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-player-of-the-month
 title: Pro Player of the Month
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4vxb3hb8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-30-scepter-control
 title: Scepter Control
 published: '2012-01-30'
 column_slug: daily-deck

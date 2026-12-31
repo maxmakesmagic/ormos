@@ -2,7 +2,6 @@
 id: 3v51g96p
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-10-results-3
 title: Round 10 Results
 published: null
 column_slug: null

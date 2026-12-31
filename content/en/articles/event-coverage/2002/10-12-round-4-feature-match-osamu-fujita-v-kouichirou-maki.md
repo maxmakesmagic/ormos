@@ -2,7 +2,6 @@
 id: vnnt3p9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-4-feature-match-osamu-fujita-v-kouichirou-maki
 title: 'Round 4 Feature Match: Osamu Fujita v. Kouichirou Maki'
 published: '2002-10-12'
 column_slug: event-coverage

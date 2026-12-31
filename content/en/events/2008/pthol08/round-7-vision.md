@@ -2,7 +2,6 @@
 id: xttats7z
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-7-vision
 title: 'Round 7: Vision'
 published: null
 column_slug: null

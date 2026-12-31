@@ -2,7 +2,6 @@
 id: h0629y53
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-20-magic-at-pax-east
 title: Magic at PAX East
 published: '2012-03-20'
 column_slug: arcana

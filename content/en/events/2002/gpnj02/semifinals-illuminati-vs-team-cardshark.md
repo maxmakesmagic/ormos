@@ -2,7 +2,6 @@
 id: e04nekxj
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/semifinals-illuminati-vs-team-cardshark
 title: 'Semifinals: Illuminati vs. Team Cardshark'
 published: null
 column_slug: null

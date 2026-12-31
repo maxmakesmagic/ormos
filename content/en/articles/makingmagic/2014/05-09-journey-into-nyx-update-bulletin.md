@@ -2,7 +2,6 @@
 id: 7tbw9wrq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/05-09-journey-into-nyx-update-bulletin
 title: Journey into Nyx Update Bulletin
 published: '2014-05-09'
 column_slug: makingmagic

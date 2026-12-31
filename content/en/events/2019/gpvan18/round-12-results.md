@@ -2,7 +2,6 @@
 id: zcmhmbgm
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/round-12-results
 title: Round 12 Results
 published: '2018-12-28'
 column_slug: null

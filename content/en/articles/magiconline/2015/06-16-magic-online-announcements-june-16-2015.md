@@ -2,7 +2,6 @@
 id: 433htmwp
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-16-magic-online-announcements-june-16-2015
 title: Magic Online Announcements June 16, 2015
 published: '2015-06-16'
 column_slug: magiconline

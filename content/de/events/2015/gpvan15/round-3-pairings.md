@@ -2,7 +2,6 @@
 id: k5dzdfnz
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-02-22'
 column_slug: null

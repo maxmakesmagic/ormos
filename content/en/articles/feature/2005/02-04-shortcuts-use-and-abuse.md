@@ -2,7 +2,6 @@
 id: 80n60ng2
 kind: article
 lang: en
-path: /en/articles/feature/2005/02-04-shortcuts-use-and-abuse
 title: Shortcuts – Use and Abuse
 published: '2005-02-04'
 column_slug: feature

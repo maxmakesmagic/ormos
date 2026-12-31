@@ -2,7 +2,6 @@
 id: bsepd7kx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-06-grand-prix-phoenix-2014-coverage-round-14-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 14 Pairings
 published: '2014-04-06'
 column_slug: event-coverage

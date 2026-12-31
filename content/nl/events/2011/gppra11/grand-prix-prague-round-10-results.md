@@ -2,7 +2,6 @@
 id: 1j3qrkdz
 kind: event
 lang: nl
-path: /nl/events/2011/gppra11/grand-prix-prague-round-10-results
 title: Grand Prix Prague Round 10 Results
 published: '2011-05-22'
 column_slug: null

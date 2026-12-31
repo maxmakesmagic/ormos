@@ -2,7 +2,6 @@
 id: dvzyksn7
 kind: event
 lang: it
-path: /it/events/2020/gpbol18/round-5-standings
 title: Round 5 Standings
 published: '2018-04-24'
 column_slug: null

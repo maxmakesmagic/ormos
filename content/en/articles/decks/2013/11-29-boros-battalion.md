@@ -2,7 +2,6 @@
 id: znaq5d7t
 kind: article
 lang: en
-path: /en/articles/decks/2013/11-29-boros-battalion
 title: Boros Battalion
 published: '2013-11-29'
 column_slug: decks

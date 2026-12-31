@@ -2,7 +2,6 @@
 id: ycfj2cse
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/09-15-grand-prix-detroit-round-15-results
 title: Grand Prix Detroit Round 15 Results
 published: '2013-09-15'
 column_slug: event-coverage

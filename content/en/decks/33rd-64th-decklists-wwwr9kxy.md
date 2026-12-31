@@ -2,7 +2,6 @@
 id: wwwr9kxy
 kind: deck
 lang: en
-path: /en/decks/33rd-64th-decklists-wwwr9kxy
 title: 33rd-64th Decklists
 published: 2016-08-28
 event_code: null

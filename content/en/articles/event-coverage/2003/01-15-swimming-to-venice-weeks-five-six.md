@@ -2,7 +2,6 @@
 id: kptzdkbq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-15-swimming-to-venice-weeks-five-six
 title: 'Swimming to Venice: Weeks Five-Six'
 published: '2003-01-15'
 column_slug: event-coverage

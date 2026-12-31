@@ -2,7 +2,6 @@
 id: 41fp2vqh
 kind: event
 lang: en
-path: /en/events/2020/gpmon18/round-1-standings
 title: Round 1 Standings
 published: '2018-10-04'
 column_slug: null

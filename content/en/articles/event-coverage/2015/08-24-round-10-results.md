@@ -2,7 +2,6 @@
 id: yn3yyb85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/08-24-round-10-results
 title: ROUND 10 RESULTS
 published: '2015-08-24'
 column_slug: event-coverage

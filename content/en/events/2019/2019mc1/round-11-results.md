@@ -2,7 +2,6 @@
 id: 6p0zca33
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-11-results
 title: Round 11 Results
 published: '2019-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3y9yyphy
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/12-29-you-asked-because-i-asked
 title: You Asked... Because I Asked
 published: '2011-12-29'
 column_slug: top-decks

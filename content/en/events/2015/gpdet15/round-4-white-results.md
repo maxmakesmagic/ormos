@@ -2,7 +2,6 @@
 id: k8ttze29
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-4-white-results
 title: ROUND 4 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null

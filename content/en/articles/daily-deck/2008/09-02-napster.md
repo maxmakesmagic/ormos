@@ -2,7 +2,6 @@
 id: ccgbrvkh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-02-napster
 title: Napster
 published: '2008-09-02'
 column_slug: daily-deck

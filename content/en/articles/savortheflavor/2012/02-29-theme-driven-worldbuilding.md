@@ -2,7 +2,6 @@
 id: 62tgj23q
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2012/02-29-theme-driven-worldbuilding
 title: Theme-Driven Worldbuilding
 published: '2012-02-29'
 column_slug: savortheflavor

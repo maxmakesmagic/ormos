@@ -2,7 +2,6 @@
 id: ap8gg5ah
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5zcxpggc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-27-grand-prix-leipzig-05-final-standings
 title: Grand Prix Leipzig 05 - Final Standings
 published: '2005-03-27'
 column_slug: event-coverage

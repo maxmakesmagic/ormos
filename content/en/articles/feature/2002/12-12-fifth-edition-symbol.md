@@ -2,7 +2,6 @@
 id: c1qby6td
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-12-fifth-edition-symbol
 title: Fifth Edition Symbol
 published: '2002-12-12'
 column_slug: feature

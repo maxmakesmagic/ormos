@@ -2,7 +2,6 @@
 id: hgegwam0
 kind: article
 lang: en
-path: /en/articles/sealed-deck-builder/2014/04-17-sealed-deck-builder-4-17-2014
 title: 'Sealed Deck Builder: 4/17/2014'
 published: '2014-04-17'
 column_slug: sealed-deck-builder

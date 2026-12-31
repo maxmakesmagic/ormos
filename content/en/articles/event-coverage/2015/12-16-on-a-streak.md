@@ -2,7 +2,6 @@
 id: 76v4m4wa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-on-a-streak
 title: On a Streak
 published: '2015-12-16'
 column_slug: event-coverage

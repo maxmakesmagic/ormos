@@ -2,7 +2,6 @@
 id: kh35cpsj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/kh35cpsj
 title: レギオン・リミテッドレヴュー：黒
 published: null
 column_slug: event-coverage

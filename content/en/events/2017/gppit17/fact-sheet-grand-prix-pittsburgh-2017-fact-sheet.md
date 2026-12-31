@@ -2,7 +2,6 @@
 id: y2r06spz
 kind: event
 lang: en
-path: /en/events/2017/gppit17/fact-sheet-grand-prix-pittsburgh-2017-fact-sheet
 title: FACT SHEET GRAND PRIX PITTSBURGH 2017 FACT SHEET
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g5vy2hbn
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-16-grand-prix-houston-round-10-pairings
 title: Grand Prix Houston Round 10 Pairings
 published: '2013-06-16'
 column_slug: event-coverage

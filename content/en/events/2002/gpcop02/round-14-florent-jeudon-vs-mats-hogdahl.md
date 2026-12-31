@@ -2,7 +2,6 @@
 id: n123xzyx
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-14-florent-jeudon-vs-mats-hogdahl
 title: 'Round 14: Florent Jeudon vs. Mats Högdahl'
 published: null
 column_slug: null

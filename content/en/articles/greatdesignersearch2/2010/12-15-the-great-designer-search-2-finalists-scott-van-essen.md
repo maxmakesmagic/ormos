@@ -2,7 +2,6 @@
 id: g1jnp3wy
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/12-15-the-great-designer-search-2-finalists-scott-van-essen
 title: 'The Great Designer Search 2 Finalists: Scott Van Essen'
 published: '2010-12-15'
 column_slug: greatdesignersearch2

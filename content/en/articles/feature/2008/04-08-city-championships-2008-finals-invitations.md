@@ -2,7 +2,6 @@
 id: z4t43bps
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-08-city-championships-2008-finals-invitations
 title: 'City Championships: 2008 Finals Invitations'
 published: '2008-04-08'
 column_slug: feature

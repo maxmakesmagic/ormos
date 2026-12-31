@@ -2,7 +2,6 @@
 id: xs1r6d38
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/08-05-the-right-mechanic
 title: The Right Mechanic
 published: '2011-08-05'
 column_slug: latestdevelopments

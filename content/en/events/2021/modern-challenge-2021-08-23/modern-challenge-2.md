@@ -2,7 +2,6 @@
 id: s08b6m4a
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-08-23/modern-challenge-2
 title: Modern Challenge
 published: '2021-08-23'
 column_slug: null

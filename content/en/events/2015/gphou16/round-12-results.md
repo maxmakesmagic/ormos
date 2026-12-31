@@ -2,7 +2,6 @@
 id: 9w85dpry
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-02-28'
 column_slug: null

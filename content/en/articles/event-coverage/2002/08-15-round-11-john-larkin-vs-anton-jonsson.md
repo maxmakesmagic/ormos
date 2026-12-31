@@ -2,7 +2,6 @@
 id: 3mwq1ryk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-11-john-larkin-vs-anton-jonsson
 title: 'Round 11: John Larkin vs. Anton Jonsson'
 published: '2002-08-15'
 column_slug: event-coverage

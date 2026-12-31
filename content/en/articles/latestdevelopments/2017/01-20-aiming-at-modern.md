@@ -2,7 +2,6 @@
 id: 9aqw23v8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/01-20-aiming-at-modern
 title: Aiming at Modern
 published: '2017-01-20'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: z8xajqn4
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-8-standings-blue-bracket
 title: Round 8 Standings (Blue Bracket)
 published: null
 column_slug: null

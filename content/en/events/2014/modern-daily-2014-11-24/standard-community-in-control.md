@@ -2,7 +2,6 @@
 id: qy690gem
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-11-24/standard-community-in-control
 title: 'Standard: Community in Control'
 published: '2011-06-17'
 column_slug: null

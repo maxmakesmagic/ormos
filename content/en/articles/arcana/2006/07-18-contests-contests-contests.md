@@ -2,7 +2,6 @@
 id: vp5e615j
 kind: article
 lang: en
-path: /en/articles/arcana/2006/07-18-contests-contests-contests
 title: Contests, Contests, Contests!
 published: '2006-07-18'
 column_slug: arcana

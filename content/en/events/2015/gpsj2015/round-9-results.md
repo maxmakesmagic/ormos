@@ -2,7 +2,6 @@
 id: zgwb18an
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-01-31'
 column_slug: null

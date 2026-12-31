@@ -2,7 +2,6 @@
 id: tfaf58v7
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-4-the-goyfs-clash
 title: 'Round 4: The Goyfs Clash'
 published: '2012-08-29'
 column_slug: null

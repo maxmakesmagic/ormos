@@ -2,7 +2,6 @@
 id: eh3gezzm
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/11-12-building-on-a-budget-comes-unhinged
 title: Building on a Budget Comes Unhinged
 published: '2004-11-12'
 column_slug: buildingonabudget

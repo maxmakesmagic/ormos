@@ -2,7 +2,6 @@
 id: gjqnfjq0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-20-born-of-the-gods-booster-box-promotion-locations
 title: Born of the Gods Booster Box Promotion Locations
 published: '2014-01-20'
 column_slug: daily-deck

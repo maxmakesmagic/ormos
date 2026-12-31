@@ -2,7 +2,6 @@
 id: csapkpyw
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-13-magic-online-cube
 title: Magic Online Cube
 published: '2012-03-13'
 column_slug: arcana

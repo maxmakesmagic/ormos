@@ -2,7 +2,6 @@
 id: 2n8bwjkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-gabor-papp-vs-nicolai-herzog
 title: 'Round 9: Gabor Papp vs. Nicolaï Herzog'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4b28r027
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-grand-prix-orlando-byes
 title: Grand Prix Orlando Byes
 published: '2004-05-25'
 column_slug: feature

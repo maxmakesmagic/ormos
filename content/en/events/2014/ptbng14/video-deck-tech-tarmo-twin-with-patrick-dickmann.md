@@ -2,7 +2,6 @@
 id: 2pkt14z8
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/video-deck-tech-tarmo-twin-with-patrick-dickmann
 title: 'Video Deck Tech: Tarmo-Twin with Patrick Dickmann'
 published: '2014-02-22'
 column_slug: null

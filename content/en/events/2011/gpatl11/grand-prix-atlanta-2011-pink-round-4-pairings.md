@@ -2,7 +2,6 @@
 id: rh2zwdxr
 kind: event
 lang: en
-path: /en/events/2011/gpatl11/grand-prix-atlanta-2011-pink-round-4-pairings
 title: Grand Prix Atlanta 2011 Pink Round 4 Pairings
 published: '2011-01-22'
 column_slug: null

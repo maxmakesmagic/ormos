@@ -2,7 +2,6 @@
 id: fz6a732n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/08-17-backstage-pass
 title: Backstage Pass
 published: '2012-08-17'
 column_slug: theweekthatwas

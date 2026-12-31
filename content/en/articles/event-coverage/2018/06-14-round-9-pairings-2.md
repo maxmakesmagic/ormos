@@ -2,7 +2,6 @@
 id: fz6kptew
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-9-pairings-2
 title: Round 9 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

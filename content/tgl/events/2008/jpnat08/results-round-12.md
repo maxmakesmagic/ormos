@@ -2,7 +2,6 @@
 id: 771pf6zr
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/results-round-12
 title: Results Round 12
 published: '2008-09-13'
 column_slug: null

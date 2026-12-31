@@ -2,7 +2,6 @@
 id: twgrqhwv
 kind: event
 lang: pt
-path: /pt/events/2012/gpsp12/grand-prix-sao-paulo-round-11-pairings
 title: Grand Prix São Paulo Round 11 Pairings
 published: '2012-07-22'
 column_slug: null

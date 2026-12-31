@@ -2,7 +2,6 @@
 id: aj20s5s3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-29-the-final-round
 title: The Final Round
 published: '2014-03-29'
 column_slug: event-coverage

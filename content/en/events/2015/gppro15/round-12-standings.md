@@ -2,7 +2,6 @@
 id: s1m02jqd
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-21'
 column_slug: null

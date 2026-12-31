@@ -2,7 +2,6 @@
 id: p81brqmb
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2019/07-09-exploring-core-set-2020-for-the-first-time
 title: Exploring Core Set 2020 for the First Time
 published: '2019-07-09'
 column_slug: how-to-play-limited

@@ -2,7 +2,6 @@
 id: 6mz66510
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-3-pairings
 title: Grand Prix Prague Round 3 Pairings
 published: '2013-08-31'
 column_slug: null

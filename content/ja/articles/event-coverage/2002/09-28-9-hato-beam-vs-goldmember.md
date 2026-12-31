@@ -2,7 +2,6 @@
 id: bpkz9fvm
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-9-hato-beam-vs-goldmember
 title: 'ラウンド 9: Hato Beam vs. Goldmember'
 published: '2002-09-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 75trw2f0
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-18-pairings
 title: Round 18 Pairings
 published: '2006-12-01'
 column_slug: event-coverage

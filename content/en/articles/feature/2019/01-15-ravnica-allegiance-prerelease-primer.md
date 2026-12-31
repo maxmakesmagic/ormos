@@ -2,7 +2,6 @@
 id: 3551b6pm
 kind: article
 lang: en
-path: /en/articles/feature/2019/01-15-ravnica-allegiance-prerelease-primer
 title: Ravnica Allegiance Prerelease Primer
 published: '2019-01-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: xw93gjew
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-15-hidden-strings
 title: Hidden Strings
 published: '2013-05-15'
 column_slug: daily-deck

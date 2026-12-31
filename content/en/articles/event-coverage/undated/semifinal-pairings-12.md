@@ -2,7 +2,6 @@
 id: c3d55t41
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-pairings-12
 title: Semifinal Pairings
 published: null
 column_slug: event-coverage

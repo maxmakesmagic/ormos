@@ -2,7 +2,6 @@
 id: 7f5feh12
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7h15vmpa
 kind: event
 lang: de
-path: /de/articles/event-coverage/undated/round-3-results
 title: Round 3 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q0b7zhyn
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-5-standings
 title: Grand Prix Moscow Round 5 Standings
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mvwemx58
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

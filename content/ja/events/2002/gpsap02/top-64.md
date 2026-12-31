@@ -2,7 +2,6 @@
 id: 82e69f99
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/top-64
 title: Top 64 デッキ分布
 published: null
 column_slug: null

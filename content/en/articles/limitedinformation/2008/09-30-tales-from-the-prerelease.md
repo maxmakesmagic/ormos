@@ -2,7 +2,6 @@
 id: d21c3wf4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/09-30-tales-from-the-prerelease
 title: Tales from the Prerelease
 published: '2008-09-30'
 column_slug: limitedinformation

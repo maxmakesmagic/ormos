@@ -2,7 +2,6 @@
 id: qz3sp8sa
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/06-09-magic-online-7th-anniversary-celebration
 title: Magic Online 7th Anniversary Celebration
 published: '2009-06-09'
 column_slug: magiconline

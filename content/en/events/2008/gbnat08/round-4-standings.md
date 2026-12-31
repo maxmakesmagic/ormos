@@ -2,7 +2,6 @@
 id: e6yjvhze
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

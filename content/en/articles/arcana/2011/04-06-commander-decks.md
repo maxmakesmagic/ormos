@@ -2,7 +2,6 @@
 id: hfpx190x
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-06-commander-decks
 title: Commander Decks
 published: '2011-04-06'
 column_slug: arcana

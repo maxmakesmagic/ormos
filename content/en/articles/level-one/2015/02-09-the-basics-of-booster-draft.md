@@ -2,7 +2,6 @@
 id: cyea4e4w
 kind: article
 lang: en
-path: /en/articles/level-one/2015/02-09-the-basics-of-booster-draft
 title: The Basics of Booster Draft
 published: '2015-02-09'
 column_slug: level-one

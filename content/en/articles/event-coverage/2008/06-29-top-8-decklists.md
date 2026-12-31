@@ -2,7 +2,6 @@
 id: tj53phe4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-29-top-8-decklists
 title: Top 8 Decklists
 published: '2008-06-29'
 column_slug: event-coverage

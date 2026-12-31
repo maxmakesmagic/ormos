@@ -2,7 +2,6 @@
 id: ce1n6hcj
 kind: article
 lang: en
-path: /en/articles/feature/2019/12-16-december-16-2019-banned-and-restricted-announcement
 title: December 16, 2019 Banned and Restricted Announcement
 published: '2019-12-16'
 column_slug: feature

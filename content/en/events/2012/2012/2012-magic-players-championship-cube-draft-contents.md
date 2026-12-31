@@ -2,7 +2,6 @@
 id: w063qamb
 kind: event
 lang: en
-path: /en/events/2012/2012/2012-magic-players-championship-cube-draft-contents
 title: 2012 Magic Players Championship Cube Draft Contents
 published: null
 column_slug: null

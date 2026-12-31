@@ -2,7 +2,6 @@
 id: 25779n4t
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2005/08-27-round-5-results
 title: Round 5 Results
 published: '2005-08-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kgbtkp21
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam
 title: Live Coverage of 2004 Pro Tour Amsterdam
 published: null
 column_slug: event-coverage

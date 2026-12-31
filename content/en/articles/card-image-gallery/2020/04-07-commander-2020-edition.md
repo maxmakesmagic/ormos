@@ -2,7 +2,6 @@
 id: hxrr1sj7
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/04-07-commander-2020-edition
 title: Commander (2020 Edition)
 published: '2020-04-07'
 column_slug: card-image-gallery

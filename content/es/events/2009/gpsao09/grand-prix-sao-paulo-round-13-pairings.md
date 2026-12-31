@@ -2,7 +2,6 @@
 id: 42w41zqq
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-13-pairings
 title: 'Grand-Prix Sao Paulo: Round 13 Pairings'
 published: '2009-06-13'
 column_slug: null

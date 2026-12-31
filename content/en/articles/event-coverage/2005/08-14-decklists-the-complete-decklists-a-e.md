@@ -2,7 +2,6 @@
 id: ybvhpva9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-14-decklists-the-complete-decklists-a-e
 title: 'Decklists: The Complete Decklists A-E'
 published: '2005-08-14'
 column_slug: event-coverage

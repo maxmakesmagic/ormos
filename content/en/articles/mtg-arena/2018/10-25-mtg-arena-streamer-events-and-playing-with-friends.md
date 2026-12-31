@@ -2,7 +2,6 @@
 id: 1xq8w167
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/10-25-mtg-arena-streamer-events-and-playing-with-friends
 title: 'MTG Arena: Streamer Events and Playing with Friends'
 published: '2018-10-25'
 column_slug: mtg-arena

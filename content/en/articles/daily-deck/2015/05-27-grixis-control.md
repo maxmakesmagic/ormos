@@ -2,7 +2,6 @@
 id: x9tv7m7n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-27-grixis-control
 title: Grixis Control
 published: '2015-05-27'
 column_slug: daily-deck

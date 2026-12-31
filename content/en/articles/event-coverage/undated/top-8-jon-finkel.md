@@ -2,7 +2,6 @@
 id: pw8ysqda
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-8-jon-finkel
 title: 'Top 8: Jon Finkel'
 published: null
 column_slug: event-coverage

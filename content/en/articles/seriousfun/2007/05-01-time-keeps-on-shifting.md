@@ -2,7 +2,6 @@
 id: 5nsm0eay
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/05-01-time-keeps-on-shifting
 title: Time Keeps on Shifting...
 published: '2007-05-01'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: csff8rkr
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-card-image-gallery-2
 title: 'The Lord of the Rings: Tales of Middle-earth™ Card Image Gallery'
 published: '2023-05-30'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: w2ejzyfc
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/semifinals-andrea-mengucci-bant-company-vs-shota-yasooka-esper-dragons
 title: 'Semifinals: Andrea Mengucci (Bant Company) vs. Shota Yasooka (Esper Dragons)'
 published: '2016-04-24'
 column_slug: null

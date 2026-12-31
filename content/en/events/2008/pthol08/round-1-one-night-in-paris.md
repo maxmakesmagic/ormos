@@ -2,7 +2,6 @@
 id: 6a36fxyt
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-1-one-night-in-paris
 title: 'Round 1: One Night in Paris'
 published: null
 column_slug: null

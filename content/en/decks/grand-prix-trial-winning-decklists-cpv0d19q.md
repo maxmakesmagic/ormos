@@ -2,7 +2,6 @@
 id: cpv0d19q
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-cpv0d19q
 title: Grand Prix Trial Winning Decklists
 published: 2016-05-07
 event_code: null

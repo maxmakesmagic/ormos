@@ -2,7 +2,6 @@
 id: 9tydss7f
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2013/09-06-friday-nights-rotation
 title: Friday Nights – "Rotation"
 published: '2013-09-06'
 column_slug: friday-night-magic

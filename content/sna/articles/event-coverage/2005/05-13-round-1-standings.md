@@ -2,7 +2,6 @@
 id: xskwb1m6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-1-standings
 title: Round 1 Standings
 published: '2005-05-13'
 column_slug: event-coverage

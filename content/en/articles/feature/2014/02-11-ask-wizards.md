@@ -2,7 +2,6 @@
 id: 9pkgnvmz
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-11-ask-wizards
 title: Ask Wizards
 published: '2014-02-11'
 column_slug: feature

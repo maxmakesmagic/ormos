@@ -2,7 +2,6 @@
 id: exsr1dnf
 kind: event
 lang: en
-path: /en/events/2016/pauper-constructed-league-2016-05-27/pauper-constructed-league
 title: Pauper Constructed League
 published: '2016-05-27'
 column_slug: null

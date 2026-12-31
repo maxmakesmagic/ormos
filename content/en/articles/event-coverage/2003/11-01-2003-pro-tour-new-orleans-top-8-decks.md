@@ -2,7 +2,6 @@
 id: rbybp4md
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-2003-pro-tour-new-orleans-top-8-decks
 title: 2003 Pro Tour New Orleans Top 8 Decks
 published: '2003-11-01'
 column_slug: event-coverage

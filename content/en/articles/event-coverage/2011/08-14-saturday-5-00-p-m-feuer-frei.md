@@ -2,7 +2,6 @@
 id: hmyc2h1m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-saturday-5-00-p-m-feuer-frei
 title: Saturday, 5:00 p.m. – Feuer Frei!
 published: '2011-08-14'
 column_slug: event-coverage

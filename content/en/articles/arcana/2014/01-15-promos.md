@@ -2,7 +2,6 @@
 id: da3m9aq5
 kind: article
 lang: en
-path: /en/articles/arcana/2014/01-15-promos
 title: Promos
 published: '2014-01-15'
 column_slug: arcana

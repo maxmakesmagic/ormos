@@ -2,7 +2,6 @@
 id: 6rjgtjre
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-17-wallpaper-of-the-week-time-sieve
 title: 'Wallpaper of the Week: Time Sieve'
 published: '2009-04-17'
 column_slug: feature

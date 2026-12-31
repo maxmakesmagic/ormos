@@ -2,7 +2,6 @@
 id: mhfgcrwg
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/08-09-quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2015-08-09'
 column_slug: uncategorised

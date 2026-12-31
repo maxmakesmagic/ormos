@@ -2,7 +2,6 @@
 id: x2zgbc4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-liverpool-2015
 title: GRAND PRIX LIVERPOOL 2015
 published: null
 column_slug: event-coverage

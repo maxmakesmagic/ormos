@@ -2,7 +2,6 @@
 id: yjzdrsqf
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-day-1-player-list
 title: 'Blue Bracket: Day 1 Player List'
 published: '2008-10-18'
 column_slug: null

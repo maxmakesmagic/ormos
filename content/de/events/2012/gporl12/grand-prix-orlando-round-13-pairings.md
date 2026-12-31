@@ -2,7 +2,6 @@
 id: 5mkvskh1
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-13-pairings
 title: Grand Prix Orlando Round 13 Pairings
 published: '2012-01-14'
 column_slug: null

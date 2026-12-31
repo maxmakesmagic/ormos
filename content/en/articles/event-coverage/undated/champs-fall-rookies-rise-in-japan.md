@@ -2,7 +2,6 @@
 id: bz34ej88
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/champs-fall-rookies-rise-in-japan
 title: Champs Fall, Rookies Rise in Japan!
 published: null
 column_slug: event-coverage

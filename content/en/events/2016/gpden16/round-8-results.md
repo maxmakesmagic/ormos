@@ -2,7 +2,6 @@
 id: w0qv9n7p
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-12-03'
 column_slug: null

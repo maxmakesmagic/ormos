@@ -2,7 +2,6 @@
 id: hphknfmz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-quarterfinals-coming-back-from-the-brink
 title: 'Quarterfinals: Coming Back from the Brink'
 published: '2005-07-10'
 column_slug: event-coverage

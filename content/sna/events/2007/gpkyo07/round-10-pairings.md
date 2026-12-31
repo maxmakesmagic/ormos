@@ -2,7 +2,6 @@
 id: 4pvaedjj
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

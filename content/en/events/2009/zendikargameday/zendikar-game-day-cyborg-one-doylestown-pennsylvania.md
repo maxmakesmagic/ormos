@@ -2,7 +2,6 @@
 id: tvt1x1sz
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-cyborg-one-doylestown-pennsylvania
 title: 'Zendikar Game Day: Cyborg One, Doylestown, Pennsylvania'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w50dfkvh
 kind: article
 lang: en
-path: /en/articles/arcana/2004/06-07-the-canopy-diving-elf-2
 title: The Canopy-Diving Elf
 published: '2004-06-07'
 column_slug: arcana

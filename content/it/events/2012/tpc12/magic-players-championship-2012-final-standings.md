@@ -2,7 +2,6 @@
 id: 30b7bp88
 kind: event
 lang: it
-path: /it/events/2012/tpc12/magic-players-championship-2012-final-standings
 title: Magic Players Championship 2012 Final Standings
 published: '2012-08-29'
 column_slug: null

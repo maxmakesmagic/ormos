@@ -2,7 +2,6 @@
 id: 82dx6w4v
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-7-standings
 title: Round 7 Standings
 published: '2018-08-10'
 column_slug: null

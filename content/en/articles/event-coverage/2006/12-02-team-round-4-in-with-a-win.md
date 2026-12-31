@@ -2,7 +2,6 @@
 id: 1kn9acs4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-02-team-round-4-in-with-a-win
 title: 'Team Round 4: "In With A Win!"'
 published: '2006-12-02'
 column_slug: event-coverage

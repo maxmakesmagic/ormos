@@ -2,7 +2,6 @@
 id: gaf75jwy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-25-gp-yokohama-winning-decklist-modern
 title: GP Yokohama Winning Decklist (Modern)
 published: '2012-06-25'
 column_slug: daily-deck

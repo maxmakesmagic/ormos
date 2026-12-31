@@ -2,7 +2,6 @@
 id: qf3has5x
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-09-11'
 column_slug: null

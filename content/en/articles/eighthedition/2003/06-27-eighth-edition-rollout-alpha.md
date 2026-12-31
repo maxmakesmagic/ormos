@@ -2,7 +2,6 @@
 id: s4rr17zw
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-27-eighth-edition-rollout-alpha
 title: Eighth Edition Rollout - Alpha
 published: '2003-06-27'
 column_slug: eighthedition

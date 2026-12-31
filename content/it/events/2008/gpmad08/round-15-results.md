@@ -2,7 +2,6 @@
 id: 9de60x9q
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

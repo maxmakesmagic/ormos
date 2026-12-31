@@ -2,7 +2,6 @@
 id: a4m7pk94
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/10-13-seizan-perverter-of-truth
 title: Seizan, Perverter of Truth
 published: '2004-10-13'
 column_slug: singlecardstrategies

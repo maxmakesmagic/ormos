@@ -2,7 +2,6 @@
 id: vr4815by
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/12-24-classic-premier-319314911
 title: 'Classic Premier #319314911'
 published: '2011-12-24'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: a4jgvnbh
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-mirrodin-draft-results
 title: 'Magic Online Community Cup: Mirrodin Draft Results'
 published: '2010-06-09'
 column_slug: null

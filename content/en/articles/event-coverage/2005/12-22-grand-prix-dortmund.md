@@ -2,7 +2,6 @@
 id: mxh6nv6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-22-grand-prix-dortmund
 title: Grand Prix - Dortmund
 published: '2005-12-22'
 column_slug: event-coverage

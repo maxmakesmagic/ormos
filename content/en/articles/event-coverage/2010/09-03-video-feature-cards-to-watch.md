@@ -2,7 +2,6 @@
 id: agt1gfyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2010-09-03'
 column_slug: event-coverage

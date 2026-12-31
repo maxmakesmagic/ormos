@@ -2,7 +2,6 @@
 id: cg41x64f
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-27-sullivan-white-weenie
 title: Sullivan "White" Weenie
 published: '2009-03-27'
 column_slug: feature

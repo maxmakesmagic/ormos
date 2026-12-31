@@ -2,7 +2,6 @@
 id: mr0cw8dc
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/05-15-the-survivors-of-sky-rock
 title: The Survivors of Sky Rock
 published: '2024-05-15'
 column_slug: magic-story

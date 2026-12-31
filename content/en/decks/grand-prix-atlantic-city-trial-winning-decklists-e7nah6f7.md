@@ -2,7 +2,6 @@
 id: e7nah6f7
 kind: deck
 lang: en
-path: /en/decks/grand-prix-atlantic-city-trial-winning-decklists-e7nah6f7
 title: Grand Prix Atlantic City Trial Winning Decklists
 published: 2015-05-09
 event_code: null

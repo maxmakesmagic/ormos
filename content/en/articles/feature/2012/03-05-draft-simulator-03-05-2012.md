@@ -2,7 +2,6 @@
 id: j24mgspe
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-05-draft-simulator-03-05-2012
 title: 'Draft Simulator: 03/05/2012'
 published: '2012-03-05'
 column_slug: feature

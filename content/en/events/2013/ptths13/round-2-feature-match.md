@@ -2,7 +2,6 @@
 id: 0v8fb9ta
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-2-feature-match
 title: Round 2 Feature Match
 published: '2013-10-11'
 column_slug: null

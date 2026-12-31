@@ -2,7 +2,6 @@
 id: azk7shv6
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-4-standings
 title: Grand Prix Baltimore Round 4 Standings
 published: '2012-02-25'
 column_slug: null

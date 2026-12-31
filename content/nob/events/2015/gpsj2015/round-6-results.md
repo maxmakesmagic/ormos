@@ -2,7 +2,6 @@
 id: tbwamxwk
 kind: event
 lang: nob
-path: /nob/events/2015/gpsj2015/round-6-results
 title: ROUND 6 RESULTS
 published: '2015-01-31'
 column_slug: null

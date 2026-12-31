@@ -2,7 +2,6 @@
 id: 046gmfgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-7-results
 title: Round 7 Results
 published: '2005-10-28'
 column_slug: event-coverage

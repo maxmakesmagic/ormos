@@ -2,7 +2,6 @@
 id: qsbqtt8k
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-06-28'
 column_slug: feature

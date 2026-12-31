@@ -2,7 +2,6 @@
 id: 7w09mms5
 kind: event
 lang: es
-path: /es/events/2006/gpbarc06/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

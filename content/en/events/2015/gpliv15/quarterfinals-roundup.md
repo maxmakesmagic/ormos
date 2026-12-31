@@ -2,7 +2,6 @@
 id: sgzsxm70
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/quarterfinals-roundup
 title: Quarterfinals Roundup
 published: '2015-03-08'
 column_slug: null

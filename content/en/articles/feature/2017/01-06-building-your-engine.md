@@ -2,7 +2,6 @@
 id: hq2qbh65
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-06-building-your-engine
 title: Building Your Engine
 published: '2017-01-06'
 column_slug: feature

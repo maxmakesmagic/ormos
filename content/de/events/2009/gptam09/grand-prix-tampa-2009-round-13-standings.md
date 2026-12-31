@@ -2,7 +2,6 @@
 id: ha2gysr8
 kind: event
 lang: de
-path: /de/events/2009/gptam09/grand-prix-tampa-2009-round-13-standings
 title: 'Grand Prix Tampa 2009: Round 13 Standings'
 published: '2009-10-25'
 column_slug: null

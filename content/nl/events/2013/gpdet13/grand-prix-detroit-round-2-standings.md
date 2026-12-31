@@ -2,7 +2,6 @@
 id: n8aqc7nd
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-2-standings
 title: Grand Prix Detroit Round 2 Standings
 published: '2013-09-14'
 column_slug: null

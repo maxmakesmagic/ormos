@@ -2,7 +2,6 @@
 id: nzvhwkx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-top-8-interview-joost-winter
 title: Top 8 Interview - Joost Winter
 published: '2015-12-18'
 column_slug: event-coverage

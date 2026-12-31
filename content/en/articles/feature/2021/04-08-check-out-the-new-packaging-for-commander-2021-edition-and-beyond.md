@@ -2,7 +2,6 @@
 id: t5pmw87k
 kind: article
 lang: en
-path: /en/articles/feature/2021/04-08-check-out-the-new-packaging-for-commander-2021-edition-and-beyond
 title: Check Out the New Packaging for Commander (2021 Edition) and Beyond
 published: '2021-04-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: epv1t0p0
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/quarterfinals-jon-finkel-vs-benjamin-caumes
 title: 'Quarterfinals: Jon Finkel vs. Benjamin Caumes'
 published: null
 column_slug: null

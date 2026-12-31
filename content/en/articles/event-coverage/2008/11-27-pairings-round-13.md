@@ -2,7 +2,6 @@
 id: frmtmdtx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-pairings-round-13
 title: Pairings Round 13
 published: '2008-11-27'
 column_slug: event-coverage

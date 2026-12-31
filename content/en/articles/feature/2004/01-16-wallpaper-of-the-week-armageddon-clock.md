@@ -2,7 +2,6 @@
 id: 6gxfpdwt
 kind: article
 lang: en
-path: /en/articles/feature/2004/01-16-wallpaper-of-the-week-armageddon-clock
 title: 'Wallpaper of the Week: Armageddon Clock'
 published: '2004-01-16'
 column_slug: feature

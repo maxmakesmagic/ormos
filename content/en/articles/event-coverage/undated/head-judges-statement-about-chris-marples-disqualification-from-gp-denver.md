@@ -2,7 +2,6 @@
 id: zj7regwz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/head-judges-statement-about-chris-marples-disqualification-from-gp-denver
 title: Head Judge's Statement About Chris Marple's Disqualification from GP Denver
 published: null
 column_slug: event-coverage

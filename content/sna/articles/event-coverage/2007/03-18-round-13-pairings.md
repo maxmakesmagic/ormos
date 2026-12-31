@@ -2,7 +2,6 @@
 id: j6v05f2w
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-13-pairings
 title: Round 13 Pairings
 published: '2007-03-18'
 column_slug: event-coverage

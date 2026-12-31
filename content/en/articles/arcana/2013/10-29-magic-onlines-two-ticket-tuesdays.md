@@ -2,7 +2,6 @@
 id: fc7anerf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-29-magic-onlines-two-ticket-tuesdays
 title: Magic Online's Two Ticket Tuesdays
 published: '2013-10-29'
 column_slug: arcana

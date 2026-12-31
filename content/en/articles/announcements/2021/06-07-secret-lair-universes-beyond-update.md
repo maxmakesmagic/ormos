@@ -2,7 +2,6 @@
 id: qy1r4gk7
 kind: article
 lang: en
-path: /en/articles/announcements/2021/06-07-secret-lair-universes-beyond-update
 title: Secret Lair Universes Beyond Update
 published: '2021-06-07'
 column_slug: announcements

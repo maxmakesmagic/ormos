@@ -2,7 +2,6 @@
 id: yvn0j7rd
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/12-17-black-lotus
 title: Black Lotus
 published: '2012-12-17'
 column_slug: wallpapers

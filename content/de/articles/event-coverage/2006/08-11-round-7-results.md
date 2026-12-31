@@ -2,7 +2,6 @@
 id: vbb4a11d
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-7-results
 title: Round 7 Results
 published: '2006-08-11'
 column_slug: event-coverage

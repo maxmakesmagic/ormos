@@ -2,7 +2,6 @@
 id: 1r74g81h
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-01-sketches-kilnmouth-dragon
 title: 'Sketches: Kilnmouth Dragon'
 published: '2003-05-01'
 column_slug: arcana

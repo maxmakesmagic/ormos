@@ -2,7 +2,6 @@
 id: cb690xh2
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-12-10'
 column_slug: null

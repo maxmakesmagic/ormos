@@ -2,7 +2,6 @@
 id: 07arp9sy
 kind: event
 lang: en
-path: /en/events/2003/ptno03/labarre-forfeits
 title: Labarre Forfeits
 published: null
 column_slug: null

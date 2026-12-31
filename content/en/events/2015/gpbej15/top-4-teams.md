@@ -2,7 +2,6 @@
 id: 9hjp3gfa
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/top-4-teams
 title: Top 4 Teams
 published: '2015-10-25'
 column_slug: null

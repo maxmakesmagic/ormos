@@ -2,7 +2,6 @@
 id: eene27zt
 kind: event
 lang: en
-path: /en/events/2002/masters/2002-houston-masters-tournament-format-document
 title: 2002 Houston Masters Tournament Format Document
 published: null
 column_slug: null

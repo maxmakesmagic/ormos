@@ -2,7 +2,6 @@
 id: zsr1n8y5
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-1-team-standings
 title: '2009 World Championships: Round 1 Team Standings'
 published: null
 column_slug: null

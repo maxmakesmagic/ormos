@@ -2,7 +2,6 @@
 id: 1pdhkr75
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-semifinals-illuminati-vs-phoque-foundation
 title: 'Semifinals: Illuminati vs. Phoque Foundation'
 published: '2003-06-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: njzt5hxs
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/final-standings
 title: Final Standings
 published: null
 column_slug: null

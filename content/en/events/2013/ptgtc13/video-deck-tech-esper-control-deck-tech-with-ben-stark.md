@@ -2,7 +2,6 @@
 id: nxw0gd35
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-deck-tech-esper-control-deck-tech-with-ben-stark
 title: 'Video Deck Tech: ''Esper Control'' Deck Tech with Ben Stark'
 published: '2013-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rgq4qsrr
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-6-standings-by-team
 title: Round 6 Standings (by Team)
 published: null
 column_slug: feature

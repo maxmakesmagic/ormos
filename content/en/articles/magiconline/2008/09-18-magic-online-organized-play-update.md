@@ -2,7 +2,6 @@
 id: 1g6czq12
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/09-18-magic-online-organized-play-update
 title: Magic Online Organized Play Update
 published: '2008-09-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: k02jeawb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-close-up-andrew-bonham
 title: 'Close-up: Andrew Bonham'
 published: '2015-12-16'
 column_slug: event-coverage

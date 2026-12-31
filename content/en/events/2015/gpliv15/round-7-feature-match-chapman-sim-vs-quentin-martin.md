@@ -2,7 +2,6 @@
 id: v6qmeszg
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/round-7-feature-match-chapman-sim-vs-quentin-martin
 title: 'Round 7 Feature Match: Chapman Sim vs. Quentin Martin'
 published: '2015-03-07'
 column_slug: null

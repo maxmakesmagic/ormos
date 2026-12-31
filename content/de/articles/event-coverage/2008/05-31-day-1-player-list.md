@@ -2,7 +2,6 @@
 id: s1fe8nhg
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-31-day-1-player-list
 title: Day 1 Player List
 published: '2008-05-31'
 column_slug: event-coverage

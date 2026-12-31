@@ -2,7 +2,6 @@
 id: 7hjjnd1t
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-30-continuing-coverage-of-version-2-0
 title: Continuing Coverage Of Version 2.0
 published: '2003-07-30'
 column_slug: magiconline

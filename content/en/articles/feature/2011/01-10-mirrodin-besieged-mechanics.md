@@ -2,7 +2,6 @@
 id: avqpqekq
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-10-mirrodin-besieged-mechanics
 title: Mirrodin Besieged Mechanics
 published: '2011-01-10'
 column_slug: feature

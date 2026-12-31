@@ -2,7 +2,6 @@
 id: erwn8tfb
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-rookie-of-the-year
 title: '2010 Magic: The Gathering World Championships - Rookie of the Year'
 published: '2010-12-12'
 column_slug: null

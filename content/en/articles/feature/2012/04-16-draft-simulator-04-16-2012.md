@@ -2,7 +2,6 @@
 id: 3ebmhdrz
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-16-draft-simulator-04-16-2012
 title: 'Draft Simulator: 04/16/2012'
 published: '2012-04-16'
 column_slug: feature

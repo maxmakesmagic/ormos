@@ -2,7 +2,6 @@
 id: kbcscs5x
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/06-08-totem-damn-near-killed-him
 title: Totem? Damn Near Killed Him!
 published: '2010-06-08'
 column_slug: limitedinformation

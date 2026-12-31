@@ -2,7 +2,6 @@
 id: wyebck0r
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-12-02'
 column_slug: null

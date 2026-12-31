@@ -2,7 +2,6 @@
 id: gf2mkhkx
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-drafting-ravnica
 title: 'Feature: Drafting Ravnica'
 published: null
 column_slug: null

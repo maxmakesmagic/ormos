@@ -2,7 +2,6 @@
 id: fjp3qq1t
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/03-25-circumnavigation
 title: Circumnavigation
 published: '2009-03-25'
 column_slug: savortheflavor

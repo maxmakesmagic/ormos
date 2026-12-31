@@ -2,7 +2,6 @@
 id: cbaqp6hb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-06-round-3-results
 title: Round 3 Results
 published: '2006-10-06'
 column_slug: event-coverage

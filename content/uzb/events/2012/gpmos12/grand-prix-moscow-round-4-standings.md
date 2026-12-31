@@ -2,7 +2,6 @@
 id: 7c31927q
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-4-standings
 title: Grand Prix Moscow Round 4 Standings
 published: '2012-09-15'
 column_slug: null

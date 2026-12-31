@@ -2,7 +2,6 @@
 id: 4s534jap
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/feature-photo-essay-the-colossal-game
 title: 'Feature: Photo Essay – The Colossal Game'
 published: null
 column_slug: null

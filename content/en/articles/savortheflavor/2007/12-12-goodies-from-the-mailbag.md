@@ -2,7 +2,6 @@
 id: n97wgmhf
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/12-12-goodies-from-the-mailbag
 title: Goodies from the Mailbag
 published: '2007-12-12'
 column_slug: savortheflavor

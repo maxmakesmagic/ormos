@@ -2,7 +2,6 @@
 id: x84tb0dg
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/round-5-battle-of-the-bad-decks
 title: 'Round 5: Battle of the Bad Decks'
 published: null
 column_slug: null

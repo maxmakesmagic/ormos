@@ -2,7 +2,6 @@
 id: 1nywqsrf
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/11-08-team-draft
 title: Team Draft
 published: '2016-11-08'
 column_slug: how-to-play-limited

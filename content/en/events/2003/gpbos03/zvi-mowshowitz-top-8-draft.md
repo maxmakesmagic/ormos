@@ -2,7 +2,6 @@
 id: fyc5smt6
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/zvi-mowshowitz-top-8-draft
 title: Zvi Mowshowitz – Top 8 Draft
 published: null
 column_slug: null

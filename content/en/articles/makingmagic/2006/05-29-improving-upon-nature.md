@@ -2,7 +2,6 @@
 id: hh7f0c34
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/05-29-improving-upon-nature
 title: Improving Upon Nature
 published: '2006-05-29'
 column_slug: makingmagic

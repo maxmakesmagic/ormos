@@ -2,7 +2,6 @@
 id: j1zj6k8f
 kind: article
 lang: en
-path: /en/articles/podcasts/2009/10-16-podcasting-from-pro-touraustin
 title: Podcasting from Pro Tour–Austin
 published: '2009-10-16'
 column_slug: podcasts

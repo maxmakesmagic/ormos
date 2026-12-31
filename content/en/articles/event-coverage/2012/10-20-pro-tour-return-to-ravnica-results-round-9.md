@@ -2,7 +2,6 @@
 id: rymnh5ww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-pro-tour-return-to-ravnica-results-round-9
 title: Pro Tour Return to Ravnica - Results Round 9
 published: '2012-10-20'
 column_slug: event-coverage

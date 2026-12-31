@@ -2,7 +2,6 @@
 id: 8arztp56
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-12-round-9-results
 title: Round 9 Results
 published: '2006-08-12'
 column_slug: event-coverage

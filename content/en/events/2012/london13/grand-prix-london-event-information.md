@@ -2,7 +2,6 @@
 id: jrxyazma
 kind: event
 lang: en
-path: /en/events/2012/london13/grand-prix-london-event-information
 title: Grand Prix London Event Information
 published: null
 column_slug: null

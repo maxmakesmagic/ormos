@@ -2,7 +2,6 @@
 id: tdkan0ds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-19-mono-black-aggro-at-gp-miami
 title: Mono-Black Aggro at GP Miami
 published: '2015-03-19'
 column_slug: daily-deck

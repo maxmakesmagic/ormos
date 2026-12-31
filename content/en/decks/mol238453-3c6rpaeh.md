@@ -2,7 +2,6 @@
 id: 3c6rpaeh
 kind: deck
 lang: en
-path: /en/decks/mol238453-3c6rpaeh
 title: Magic Online Premier Event Top 8 Decklists (mol238453)
 published: null
 event_code: null

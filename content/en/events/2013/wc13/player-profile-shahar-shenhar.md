@@ -2,7 +2,6 @@
 id: rvtxvj1n
 kind: event
 lang: en
-path: /en/events/2013/wc13/player-profile-shahar-shenhar
 title: 'Player Profile: Shahar Shenhar'
 published: null
 column_slug: null

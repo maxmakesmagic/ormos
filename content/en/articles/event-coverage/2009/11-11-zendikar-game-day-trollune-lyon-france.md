@@ -2,7 +2,6 @@
 id: cdvsx18p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-11-zendikar-game-day-trollune-lyon-france
 title: 'Zendikar Game Day: Trollune, Lyon, France'
 published: '2009-11-11'
 column_slug: event-coverage

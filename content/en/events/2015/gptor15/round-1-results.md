@@ -2,7 +2,6 @@
 id: d5tgmh5c
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-1-results
 title: ROUND 1 RESULTS
 published: '2015-05-02'
 column_slug: null

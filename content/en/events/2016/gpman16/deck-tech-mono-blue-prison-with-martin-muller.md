@@ -2,7 +2,6 @@
 id: 7k7nmhez
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-mono-blue-prison-with-martin-muller
 title: 'Deck Tech: Mono Blue Prison with Martin Müller'
 published: '2016-05-28'
 column_slug: null

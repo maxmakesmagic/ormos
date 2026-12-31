@@ -2,7 +2,6 @@
 id: k42p2zf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-decklists-the-top-8-decks
 title: 'Decklists: The Top 8 Decks'
 published: '2005-08-13'
 column_slug: event-coverage

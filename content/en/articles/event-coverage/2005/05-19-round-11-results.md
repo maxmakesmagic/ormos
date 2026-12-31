@@ -2,7 +2,6 @@
 id: 6pdg8gnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-11-results
 title: Round 11 Results
 published: '2005-05-19'
 column_slug: event-coverage

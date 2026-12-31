@@ -2,7 +2,6 @@
 id: sa2xbgfw
 kind: event
 lang: en
-path: /en/events/2014/ptktk/undefeated-and-bubble-round-up
 title: UNDEFEATED AND BUBBLE ROUND-UP
 published: '2014-10-11'
 column_slug: null

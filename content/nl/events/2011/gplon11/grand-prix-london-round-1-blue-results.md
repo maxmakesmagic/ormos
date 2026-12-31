@@ -2,7 +2,6 @@
 id: z770z8cb
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-1-blue-results
 title: Grand Prix London Round 1 Blue Results
 published: '2011-04-29'
 column_slug: null

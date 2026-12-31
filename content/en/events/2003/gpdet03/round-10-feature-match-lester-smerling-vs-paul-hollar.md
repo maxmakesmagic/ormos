@@ -2,7 +2,6 @@
 id: hge18cht
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-10-feature-match-lester-smerling-vs-paul-hollar
 title: 'Round 10 Feature Match: Lester Smerling vs. Paul Hollar'
 published: null
 column_slug: null

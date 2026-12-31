@@ -2,7 +2,6 @@
 id: 1a2p7mrz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-12-round-16-feature-match-dancing-with-werewolves
 title: 'Round 16 Feature Match: Dancing with Werewolves'
 published: '2012-05-12'
 column_slug: event-coverage

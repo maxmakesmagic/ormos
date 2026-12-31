@@ -2,7 +2,6 @@
 id: h27q4b3y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-05-round-1-results
 title: Round 1 Results
 published: '2005-11-05'
 column_slug: event-coverage

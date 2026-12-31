@@ -2,7 +2,6 @@
 id: 0zxma50g
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-29-round-12-standings
 title: Round 12 Standings
 published: '2003-03-29'
 column_slug: event-coverage

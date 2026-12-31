@@ -2,7 +2,6 @@
 id: xqbjdm62
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-7-david-sonnenberg-vs-jeff-fung
 title: 'Round 7: David Sonnenberg vs. Jeff Fung'
 published: null
 column_slug: null

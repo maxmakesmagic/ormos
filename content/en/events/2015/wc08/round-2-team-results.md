@@ -2,7 +2,6 @@
 id: gr6761fg
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-2-team-results
 title: ROUND 2 TEAM RESULTS
 published: '2008-12-12'
 column_slug: null

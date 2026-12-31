@@ -2,7 +2,6 @@
 id: xrhyjqex
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

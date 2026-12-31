@@ -2,7 +2,6 @@
 id: 81r6zd17
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-3
 title: '決勝: 原田 聡 vs. 加藤 一貴'
 published: null
 column_slug: null

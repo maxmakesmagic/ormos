@@ -2,7 +2,6 @@
 id: mrxftg84
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-9-results
 title: Round 9 Results
 published: '2018-07-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4wehet2q
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-15-february-15-2021-banned-and-restricted-announcement
 title: February 15, 2021 Banned and Restricted Announcement
 published: '2021-02-15'
 column_slug: feature

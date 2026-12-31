@@ -2,7 +2,6 @@
 id: bh8xb59f
 kind: event
 lang: dan
-path: /dan/events/2020/gppra18/round-8-results
 title: Round 8 Results
 published: '2018-08-24'
 column_slug: null

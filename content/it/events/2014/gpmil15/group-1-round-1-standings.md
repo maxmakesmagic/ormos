@@ -2,7 +2,6 @@
 id: wtn7b44y
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-1-round-1-standings
 title: GROUP 1, ROUND 1 STANDINGS
 published: '2014-12-13'
 column_slug: null

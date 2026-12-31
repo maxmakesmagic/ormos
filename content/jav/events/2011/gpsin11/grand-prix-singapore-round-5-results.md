@@ -2,7 +2,6 @@
 id: v14v3v31
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-5-results
 title: Grand Prix Singapore Round 5 Results
 published: '2011-06-04'
 column_slug: null

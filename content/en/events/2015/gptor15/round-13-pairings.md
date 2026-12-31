@@ -2,7 +2,6 @@
 id: 31j2y88k
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-03'
 column_slug: null

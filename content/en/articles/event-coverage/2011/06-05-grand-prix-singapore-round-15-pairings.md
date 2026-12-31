@@ -2,7 +2,6 @@
 id: 8tb4b6td
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-05-grand-prix-singapore-round-15-pairings
 title: Grand Prix Singapore Round 15 Pairings
 published: '2011-06-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6gn5jhw1
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-16
 title: 'Round 16:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: x30bgm32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/duplicate-limited-deck-construction-jon-finkel-and-noah-boeken
 title: 'Duplicate Limited Deck Construction: Jon Finkel and Noah Boeken'
 published: null
 column_slug: event-coverage

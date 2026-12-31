@@ -2,7 +2,6 @@
 id: kmv1gvyv
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-4-pairings-by-table-3
 title: Round 4 Pairings (by Table)
 published: null
 column_slug: event-coverage

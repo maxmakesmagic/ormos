@@ -2,7 +2,6 @@
 id: 4mk7ar4n
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

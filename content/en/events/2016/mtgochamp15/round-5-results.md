@@ -2,7 +2,6 @@
 id: gpj5ej7k
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-05-13'
 column_slug: null

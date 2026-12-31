@@ -2,7 +2,6 @@
 id: v40ppzsx
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/ptq-2-report
 title: PTQ 大阪東京 2 次予選 Report
 published: null
 column_slug: event-coverage

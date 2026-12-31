@@ -2,7 +2,6 @@
 id: kz6gghyt
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-2-results-3
 title: Round 2 Results
 published: null
 column_slug: null

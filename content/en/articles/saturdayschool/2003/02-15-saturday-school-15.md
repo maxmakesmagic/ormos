@@ -2,7 +2,6 @@
 id: kkfh49md
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/02-15-saturday-school-15
 title: 'Saturday School #15'
 published: '2003-02-15'
 column_slug: saturdayschool

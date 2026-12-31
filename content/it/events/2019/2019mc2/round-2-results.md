@@ -2,7 +2,6 @@
 id: 990whnfs
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/round-2-results
 title: Round 2 Results
 published: '2019-04-24'
 column_slug: null

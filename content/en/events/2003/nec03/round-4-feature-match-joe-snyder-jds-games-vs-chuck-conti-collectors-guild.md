@@ -2,7 +2,6 @@
 id: 9vc8ffvd
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-4-feature-match-joe-snyder-jds-games-vs-chuck-conti-collectors-guild
 title: 'Round 4 Feature Match: Joe Snyder (JD’s Games) vs. Chuck Conti (Collector’s
   Guild)'
 published: null

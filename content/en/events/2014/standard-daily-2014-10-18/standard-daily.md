@@ -2,7 +2,6 @@
 id: wmz4xn8q
 kind: event
 lang: en
-path: /en/events/2014/standard-daily-2014-10-18/standard-daily
 title: Standard Daily
 published: '2014-10-18'
 column_slug: null

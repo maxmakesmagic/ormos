@@ -2,7 +2,6 @@
 id: g85v59vy
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-complete-masters-breakdown
 title: 'Wise Words: Complete Masters Breakdown'
 published: '2003-05-30'
 column_slug: null

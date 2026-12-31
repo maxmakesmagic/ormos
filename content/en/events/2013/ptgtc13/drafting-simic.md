@@ -2,7 +2,6 @@
 id: krjr7bjy
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/drafting-simic
 title: Drafting Simic
 published: '2013-02-16'
 column_slug: null

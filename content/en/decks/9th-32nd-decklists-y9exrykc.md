@@ -2,7 +2,6 @@
 id: y9exrykc
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-y9exrykc
 title: 9th - 32nd Decklists
 published: 2016-11-27
 event_code: null

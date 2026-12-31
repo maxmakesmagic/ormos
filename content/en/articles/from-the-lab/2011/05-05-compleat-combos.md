@@ -2,7 +2,6 @@
 id: 79bzrh26
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/05-05-compleat-combos
 title: Compleat Combos
 published: '2011-05-05'
 column_slug: from-the-lab

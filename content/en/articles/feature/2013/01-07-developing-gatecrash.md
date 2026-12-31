@@ -2,7 +2,6 @@
 id: mq6xdnav
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-07-developing-gatecrash
 title: Developing Gatecrash
 published: '2013-01-07'
 column_slug: feature

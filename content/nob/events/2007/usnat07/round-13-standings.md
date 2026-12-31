@@ -2,7 +2,6 @@
 id: t1sr44m4
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

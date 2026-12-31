@@ -2,7 +2,6 @@
 id: w8p9ypxh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/03-20-gw-devotion-at-gp-miami
 title: GW Devotion at GP Miami
 published: '2015-03-20'
 column_slug: daily-deck

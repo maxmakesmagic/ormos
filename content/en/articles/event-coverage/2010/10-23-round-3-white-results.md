@@ -2,7 +2,6 @@
 id: ypynh4x7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-3-white-results
 title: Round 3 White Results
 published: '2010-10-23'
 column_slug: event-coverage

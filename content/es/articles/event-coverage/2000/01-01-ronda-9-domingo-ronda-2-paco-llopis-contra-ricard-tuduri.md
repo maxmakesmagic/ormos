@@ -2,7 +2,6 @@
 id: r22xt2a4
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-ronda-9-domingo-ronda-2-paco-llopis-contra-ricard-tuduri
 title: 'Ronda 9 (Domingo, ronda 2): Paco Llopis contra Ricard Tuduri'
 published: '2000-01-01'
 column_slug: event-coverage

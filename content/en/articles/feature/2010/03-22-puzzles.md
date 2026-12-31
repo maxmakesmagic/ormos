@@ -2,7 +2,6 @@
 id: eqr4jnhq
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-puzzles
 title: Puzzles
 published: '2010-03-22'
 column_slug: feature

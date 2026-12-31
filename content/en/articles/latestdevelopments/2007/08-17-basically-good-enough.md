@@ -2,7 +2,6 @@
 id: cg6ysmhn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/08-17-basically-good-enough
 title: Basically Good Enough
 published: '2007-08-17'
 column_slug: latestdevelopments

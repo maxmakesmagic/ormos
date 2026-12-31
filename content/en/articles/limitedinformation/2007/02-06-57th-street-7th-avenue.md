@@ -2,7 +2,6 @@
 id: 1qmn8fms
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/02-06-57th-street-7th-avenue
 title: 57th Street, 7th Avenue
 published: '2007-02-06'
 column_slug: limitedinformation

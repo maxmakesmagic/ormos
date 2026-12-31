@@ -2,7 +2,6 @@
 id: 3ermxpcd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-26-round-10-standings
 title: Round 10 Standings
 published: '2003-10-26'
 column_slug: event-coverage

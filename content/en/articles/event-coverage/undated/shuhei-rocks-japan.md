@@ -2,7 +2,6 @@
 id: we8a5vch
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shuhei-rocks-japan
 title: Shuhei Rocks Japan!
 published: null
 column_slug: event-coverage

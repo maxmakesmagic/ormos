@@ -2,7 +2,6 @@
 id: y3m0g10e
 kind: event
 lang: en
-path: /en/events/2009/copenhagen05/grand-prix-copenhagen
 title: Grand Prix - Copenhagen
 published: null
 column_slug: null

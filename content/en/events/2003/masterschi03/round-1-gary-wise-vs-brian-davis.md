@@ -2,7 +2,6 @@
 id: 03t6gdkn
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/round-1-gary-wise-vs-brian-davis
 title: 'Round 1: Gary Wise vs. Brian Davis'
 published: null
 column_slug: null

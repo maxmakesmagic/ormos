@@ -2,7 +2,6 @@
 id: y1d6qyjv
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-3rd-draft-analysis
 title: 3rd Draft Analysis：大礒正嗣
 published: '2003-05-09'
 column_slug: event-coverage

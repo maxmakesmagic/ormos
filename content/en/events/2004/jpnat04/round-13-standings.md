@@ -2,7 +2,6 @@
 id: 0t3cx7tw
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

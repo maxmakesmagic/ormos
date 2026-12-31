@@ -2,7 +2,6 @@
 id: dmbhhhey
 kind: event
 lang: en
-path: /en/events/2006/prague06/2006-pro-tourprague-side-events
 title: 2006 Pro Tour–Prague Side Events
 published: null
 column_slug: null

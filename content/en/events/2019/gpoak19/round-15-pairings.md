@@ -2,7 +2,6 @@
 id: a0n6zqd9
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-15-pairings
 title: Round 15 Pairings
 published: '2019-01-03'
 column_slug: null

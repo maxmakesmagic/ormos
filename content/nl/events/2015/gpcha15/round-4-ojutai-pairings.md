@@ -2,7 +2,6 @@
 id: g4s28bpt
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-4-ojutai-pairings
 title: ROUND 4 OJUTAI PAIRINGS
 published: '2015-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t8xxpw91
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-01-03/vintage-league
 title: Vintage League
 published: '2021-01-03'
 column_slug: null

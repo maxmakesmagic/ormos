@@ -2,7 +2,6 @@
 id: 564nc60s
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-02-19'
 column_slug: null

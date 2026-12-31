@@ -2,7 +2,6 @@
 id: rm87r2xf
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2006/10-11-pro-tourgeneva-qualifying-season-top-8-decklists
 title: 'Pro Tour–Geneva Qualifying Season: Top 8 Decklists'
 published: '2006-10-11'
 column_slug: event-coverage

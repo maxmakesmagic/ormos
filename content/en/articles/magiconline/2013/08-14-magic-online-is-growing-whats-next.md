@@ -2,7 +2,6 @@
 id: mfzfegf8
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-14-magic-online-is-growing-whats-next
 title: Magic Online Is Growing! What's Next?
 published: '2013-08-14'
 column_slug: magiconline

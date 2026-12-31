@@ -2,7 +2,6 @@
 id: pvbaqvkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-doughertys-gambit
 title: Dougherty's Gambit
 published: '2002-11-09'
 column_slug: event-coverage

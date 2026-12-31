@@ -2,7 +2,6 @@
 id: h0bz19f4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-16-round-7-results
 title: ROUND 7 RESULTS
 published: '2017-06-16'
 column_slug: event-coverage

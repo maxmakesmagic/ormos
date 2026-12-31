@@ -2,7 +2,6 @@
 id: f8ja6n46
 kind: event
 lang: tgl
-path: /tgl/events/2011/gphir11/grand-prix-hiroshima-2011-final-standings
 title: Grand Prix Hiroshima 2011 Final Standings
 published: '2011-10-30'
 column_slug: null

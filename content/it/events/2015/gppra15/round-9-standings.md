@@ -2,7 +2,6 @@
 id: kmfdy7ce
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-08-29'
 column_slug: null

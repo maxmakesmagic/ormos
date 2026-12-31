@@ -2,7 +2,6 @@
 id: dw2es6rr
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-14-standings
 title: Grand Prix Toronto Round 14 Standings
 published: '2012-12-09'
 column_slug: null

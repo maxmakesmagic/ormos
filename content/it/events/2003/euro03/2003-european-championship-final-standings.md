@@ -2,7 +2,6 @@
 id: afqnf43w
 kind: event
 lang: it
-path: /it/events/2003/euro03/2003-european-championship-final-standings
 title: 2003 European Championship Final Standings
 published: null
 column_slug: null

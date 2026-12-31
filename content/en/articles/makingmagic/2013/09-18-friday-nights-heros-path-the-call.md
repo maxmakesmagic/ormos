@@ -2,7 +2,6 @@
 id: z289z0bj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-18-friday-nights-heros-path-the-call
 title: 'Friday Nights: Hero''s Path—"The Call"'
 published: '2013-09-18'
 column_slug: makingmagic

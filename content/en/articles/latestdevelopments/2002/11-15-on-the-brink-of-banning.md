@@ -2,7 +2,6 @@
 id: 4zc7jf5z
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/11-15-on-the-brink-of-banning
 title: On the Brink of Banning
 published: '2002-11-15'
 column_slug: latestdevelopments

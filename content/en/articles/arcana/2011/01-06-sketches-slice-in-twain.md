@@ -2,7 +2,6 @@
 id: dr0h4vxf
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-06-sketches-slice-in-twain
 title: 'Sketches: Slice in Twain'
 published: '2011-01-06'
 column_slug: arcana

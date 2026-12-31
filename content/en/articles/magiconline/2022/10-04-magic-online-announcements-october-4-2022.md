@@ -2,7 +2,6 @@
 id: g350xx9f
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/10-04-magic-online-announcements-october-4-2022
 title: Magic Online Announcements, October 4, 2022
 published: '2022-10-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0xg9r5qm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourhonolulu-qualifying-season-extended-top-8-decklists
 title: 'Pro Tour–Honolulu Qualifying Season: Extended Top 8 Decklists'
 published: null
 column_slug: event-coverage

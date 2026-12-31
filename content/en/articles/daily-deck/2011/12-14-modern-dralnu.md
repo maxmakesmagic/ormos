@@ -2,7 +2,6 @@
 id: 63rcrgef
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/12-14-modern-dralnu
 title: Modern Dralnu
 published: '2011-12-14'
 column_slug: daily-deck

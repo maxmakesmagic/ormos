@@ -2,7 +2,6 @@
 id: 36jc4xvt
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-81
 title: 'Drive to Work: Episode 81'
 published: null
 column_slug: podcasts

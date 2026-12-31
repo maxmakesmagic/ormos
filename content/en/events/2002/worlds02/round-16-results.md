@@ -2,7 +2,6 @@
 id: b2gmbw34
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

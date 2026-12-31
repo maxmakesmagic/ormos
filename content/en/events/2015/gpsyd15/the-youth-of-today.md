@@ -2,7 +2,6 @@
 id: g1q3gme6
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/the-youth-of-today
 title: The Youth of Today
 published: '2015-10-10'
 column_slug: null

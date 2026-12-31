@@ -2,7 +2,6 @@
 id: c4s5vqns
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/06-25-angels-in-the-outfield
 title: Angels in the Outfield
 published: '2004-06-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 3x3026h0
 kind: event
 lang: ind
-path: /ind/events/2015/gpbej15/round-9-standings
 title: Round 9 Standings
 published: '2015-10-24'
 column_slug: null

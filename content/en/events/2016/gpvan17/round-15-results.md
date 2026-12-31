@@ -2,7 +2,6 @@
 id: zjmg546j
 kind: event
 lang: en
-path: /en/events/2016/gpvan17/round-15-results
 title: ROUND 15 RESULTS
 published: '2017-02-19'
 column_slug: null

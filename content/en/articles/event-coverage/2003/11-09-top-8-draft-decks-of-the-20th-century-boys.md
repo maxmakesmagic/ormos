@@ -2,7 +2,6 @@
 id: 93keaqnt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-top-8-draft-decks-of-the-20th-century-boys
 title: 'Top 8: Draft decks of the 20th Century Boys'
 published: '2003-11-09'
 column_slug: event-coverage

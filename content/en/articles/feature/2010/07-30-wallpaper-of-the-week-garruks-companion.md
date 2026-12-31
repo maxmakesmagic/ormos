@@ -2,7 +2,6 @@
 id: dwb51rvx
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-30-wallpaper-of-the-week-garruks-companion
 title: 'Wallpaper of the Week: Garruk''s Companion'
 published: '2010-07-30'
 column_slug: feature

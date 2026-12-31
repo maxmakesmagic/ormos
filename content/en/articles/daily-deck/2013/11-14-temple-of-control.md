@@ -2,7 +2,6 @@
 id: pn5thx3e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-14-temple-of-control
 title: Temple of Control
 published: '2013-11-14'
 column_slug: daily-deck

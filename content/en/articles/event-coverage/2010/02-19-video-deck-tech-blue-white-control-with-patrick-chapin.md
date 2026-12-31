@@ -2,7 +2,6 @@
 id: ffw536yn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-19-video-deck-tech-blue-white-control-with-patrick-chapin
 title: 'Video Deck Tech: Blue-white Control with Patrick Chapin'
 published: '2010-02-19'
 column_slug: event-coverage

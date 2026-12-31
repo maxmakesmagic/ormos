@@ -2,7 +2,6 @@
 id: n25bmqj7
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-1-phyrexian-standings
 title: Grand Prix Denver Round 1 Phyrexian Standings
 published: '2011-02-19'
 column_slug: null

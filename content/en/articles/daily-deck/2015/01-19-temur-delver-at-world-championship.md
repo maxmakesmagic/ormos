@@ -2,7 +2,6 @@
 id: nntv97yz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-19-temur-delver-at-world-championship
 title: Temur Delver at World Championship
 published: '2015-01-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 863fybvd
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-costa-rica-2016
 title: FACT SHEET GRAND PRIX COSTA RICA 2016
 published: null
 column_slug: uncategorised

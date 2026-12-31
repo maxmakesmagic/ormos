@@ -2,7 +2,6 @@
 id: fbr89jem
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-13-deadguy-red
 title: Deadguy Red
 published: '2009-02-13'
 column_slug: daily-deck

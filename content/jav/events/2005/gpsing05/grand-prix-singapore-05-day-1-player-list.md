@@ -2,7 +2,6 @@
 id: 6ff2djx4
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-day-1-player-list
 title: Grand Prix Singapore 05 - Day 1 Player List
 published: null
 column_slug: null

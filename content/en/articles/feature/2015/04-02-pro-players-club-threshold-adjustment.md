@@ -2,7 +2,6 @@
 id: cbbp8d54
 kind: article
 lang: en
-path: /en/articles/feature/2015/04-02-pro-players-club-threshold-adjustment
 title: Pro Players Club Threshold Adjustment
 published: '2015-04-02'
 column_slug: feature

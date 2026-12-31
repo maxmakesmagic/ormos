@@ -2,7 +2,6 @@
 id: 2v8emhbn
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-3-antoine-menard-vs-bram-snepvangers
 title: 'Feature Match Round 3: Antoine Menard vs. Bram Snepvangers'
 published: null
 column_slug: null

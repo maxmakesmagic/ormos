@@ -2,7 +2,6 @@
 id: 3f04nasg
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-24-grand-prixmelbourne-event-information
 title: Grand Prix–Melbourne Event Information
 published: '2009-07-24'
 column_slug: feature

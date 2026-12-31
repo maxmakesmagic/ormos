@@ -2,7 +2,6 @@
 id: b4gh70j3
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/03-09-great-designer-search-3-meet-the-top-8
 title: Great Designer Search 3 – Meet the Top 8
 published: '2018-03-09'
 column_slug: greatdesignersearch3

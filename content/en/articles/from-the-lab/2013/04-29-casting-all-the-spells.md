@@ -2,7 +2,6 @@
 id: bzkm92bq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/04-29-casting-all-the-spells
 title: Casting All the Spells
 published: '2013-04-29'
 column_slug: from-the-lab

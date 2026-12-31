@@ -2,7 +2,6 @@
 id: a0regspf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/big-cup-deck-analysis-pros-choice
 title: Big Cup Deck Analysis-Pro's Choice
 published: null
 column_slug: event-coverage

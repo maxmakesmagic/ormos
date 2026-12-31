@@ -2,7 +2,6 @@
 id: wkha27xt
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-wkha27xt
 title: Top 8 Decklists
 published: 2018-08-19
 event_code: null

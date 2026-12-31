@@ -2,7 +2,6 @@
 id: 5ejqqxvn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-17-magic-2011-game-day-adelaide-australia-sports-card-world
 title: 'Magic 2011 Game Day: Adelaide, Australia, Sports Card World'
 published: '2010-08-17'
 column_slug: event-coverage

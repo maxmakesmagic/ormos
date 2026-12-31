@@ -2,7 +2,6 @@
 id: yxc3p4ta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-13-pairings
 title: Grand Prix Singapore 05 - Round 13 Pairings
 published: '2005-03-19'
 column_slug: event-coverage

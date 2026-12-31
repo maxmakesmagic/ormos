@@ -2,7 +2,6 @@
 id: me1d3kas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-the-first-victory
 title: The First Victory
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2gn5j7d7
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

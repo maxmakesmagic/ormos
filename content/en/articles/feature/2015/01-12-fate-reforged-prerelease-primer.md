@@ -2,7 +2,6 @@
 id: xvjjkks9
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-12-fate-reforged-prerelease-primer
 title: Fate Reforged Prerelease Primer
 published: '2015-01-12'
 column_slug: feature

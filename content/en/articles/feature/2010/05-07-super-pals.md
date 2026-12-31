@@ -2,7 +2,6 @@
 id: symt6frx
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-07-super-pals
 title: Super Pals
 published: '2010-05-07'
 column_slug: feature

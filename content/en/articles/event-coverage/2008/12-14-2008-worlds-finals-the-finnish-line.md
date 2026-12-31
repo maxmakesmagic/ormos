@@ -2,7 +2,6 @@
 id: h9ns8gw1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-finals-the-finnish-line
 title: '2008 Worlds Finals: The Finnish Line'
 published: '2008-12-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vf9d1nzq
 kind: deck
 lang: en
-path: /en/decks/mol238456-vf9d1nzq
 title: Magic Online Premier Event Top 8 Decklists (mol238456)
 published: null
 event_code: null

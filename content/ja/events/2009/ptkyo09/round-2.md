@@ -2,7 +2,6 @@
 id: 9zcea6qg
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-2
 title: Round 2
 published: '2009-02-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ttrf1fg5
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2017-12-28/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-12-28'
 column_slug: null

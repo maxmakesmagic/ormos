@@ -2,7 +2,6 @@
 id: n4hdcsw4
 kind: event
 lang: en
-path: /en/events/2020/competitive-legacy-constructed-league-2018-11-17/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-11-17'
 column_slug: null

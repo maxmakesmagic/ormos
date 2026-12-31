@@ -2,7 +2,6 @@
 id: 9h6kwzvr
 kind: deck
 lang: en
-path: /en/decks/mol126879-9h6kwzvr
 title: Magic Online Premier Event Top 8 Decklists (mol126879)
 published: null
 event_code: null

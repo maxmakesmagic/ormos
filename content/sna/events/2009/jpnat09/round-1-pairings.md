@@ -2,7 +2,6 @@
 id: e7nfx2xa
 kind: event
 lang: sna
-path: /sna/events/2009/jpnat09/round-1-pairings
 title: Round 1 Pairings
 published: '2009-07-17'
 column_slug: null

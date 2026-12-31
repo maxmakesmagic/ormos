@@ -2,7 +2,6 @@
 id: g0e068pf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-more-features-fewer-matches
 title: More Features, Fewer Matches
 published: '2013-02-15'
 column_slug: event-coverage

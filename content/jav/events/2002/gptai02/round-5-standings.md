@@ -2,7 +2,6 @@
 id: 8fezs7sa
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

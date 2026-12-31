@@ -2,7 +2,6 @@
 id: zggc901d
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/07-01-out-for-summer-out-forever
 title: Out For Summer, Out Forever
 published: '2006-07-01'
 column_slug: saturdayschool

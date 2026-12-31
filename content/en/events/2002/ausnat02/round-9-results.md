@@ -2,7 +2,6 @@
 id: db6hajs5
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

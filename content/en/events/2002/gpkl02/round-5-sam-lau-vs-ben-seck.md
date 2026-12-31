@@ -2,7 +2,6 @@
 id: w8hc3pt6
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/round-5-sam-lau-vs-ben-seck
 title: 'Round 5: Sam Lau vs. Ben Seck'
 published: null
 column_slug: null

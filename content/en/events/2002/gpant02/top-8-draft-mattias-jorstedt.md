@@ -2,7 +2,6 @@
 id: h5d7gh2w
 kind: event
 lang: en
-path: /en/events/2002/gpant02/top-8-draft-mattias-jorstedt
 title: 'Top 8 Draft: Mattias Jorstedt'
 published: null
 column_slug: null

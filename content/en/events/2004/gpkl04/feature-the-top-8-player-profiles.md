@@ -2,7 +2,6 @@
 id: 9ptc7p54
 kind: event
 lang: en
-path: /en/events/2004/gpkl04/feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: null
 column_slug: null

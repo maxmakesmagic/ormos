@@ -2,7 +2,6 @@
 id: fbdsxk55
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

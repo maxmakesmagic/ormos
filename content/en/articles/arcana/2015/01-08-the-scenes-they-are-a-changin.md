@@ -2,7 +2,6 @@
 id: w2afv9zq
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-08-the-scenes-they-are-a-changin
 title: The Scenes, They Are a-Changin'
 published: '2015-01-08'
 column_slug: arcana

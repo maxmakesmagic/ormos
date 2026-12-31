@@ -2,7 +2,6 @@
 id: 2b5bgjfn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-28-round-1-pairings
 title: Round 1 Pairings
 published: '2003-02-28'
 column_slug: event-coverage

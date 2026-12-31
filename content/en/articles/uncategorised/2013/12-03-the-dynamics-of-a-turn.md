@@ -2,7 +2,6 @@
 id: qydqcx1c
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/12-03-the-dynamics-of-a-turn
 title: The Dynamics of a Turn
 published: '2013-12-03'
 column_slug: uncategorised

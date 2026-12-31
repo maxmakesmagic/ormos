@@ -2,7 +2,6 @@
 id: zkbm0qef
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-6-results-by-table-5
 title: Round 6 Results (by Table)
 published: null
 column_slug: event-coverage

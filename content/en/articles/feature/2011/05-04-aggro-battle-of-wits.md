@@ -2,7 +2,6 @@
 id: 8p93amay
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-04-aggro-battle-of-wits
 title: Aggro Battle of Wits
 published: '2011-05-04'
 column_slug: feature

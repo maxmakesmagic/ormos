@@ -2,7 +2,6 @@
 id: kzvc3j9q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/opportunity-2016-17-team-series
 title: Opportunity | 2016-17 Team Series
 published: null
 column_slug: event-coverage

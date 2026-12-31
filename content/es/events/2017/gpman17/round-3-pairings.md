@@ -2,7 +2,6 @@
 id: 9hef9wwe
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-06-03'
 column_slug: null

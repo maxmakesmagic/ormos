@@ -2,7 +2,6 @@
 id: vhx0p4vh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-13-grand-prix-paris-round-15-standings
 title: Grand Prix Paris Round 15 Standings
 published: '2011-02-13'
 column_slug: event-coverage

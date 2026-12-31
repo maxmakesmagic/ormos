@@ -2,7 +2,6 @@
 id: 0ysbt4tn
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-27-modern-elves
 title: Modern Elves
 published: '2011-06-27'
 column_slug: feature

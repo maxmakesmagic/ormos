@@ -2,7 +2,6 @@
 id: je3vs2dj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-results-3
 title: Round 2 Results
 published: null
 column_slug: event-coverage

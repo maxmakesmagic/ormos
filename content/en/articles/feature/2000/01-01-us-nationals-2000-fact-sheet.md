@@ -2,7 +2,6 @@
 id: 4n2schex
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-nationals-2000-fact-sheet
 title: US Nationals 2000 Fact Sheet
 published: '2000-01-01'
 column_slug: feature

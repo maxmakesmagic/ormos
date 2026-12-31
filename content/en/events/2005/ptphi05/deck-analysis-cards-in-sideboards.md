@@ -2,7 +2,6 @@
 id: fqgdqynt
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/deck-analysis-cards-in-sideboards
 title: 'Deck Analysis: Cards in Sideboards'
 published: null
 column_slug: null

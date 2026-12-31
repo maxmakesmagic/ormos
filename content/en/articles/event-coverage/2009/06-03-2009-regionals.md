@@ -2,7 +2,6 @@
 id: ekzacegy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-03-2009-regionals
 title: 2009 Regionals
 published: '2009-06-03'
 column_slug: event-coverage

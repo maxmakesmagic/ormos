@@ -2,7 +2,6 @@
 id: c9vjn66q
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2012-05-11'
 column_slug: null

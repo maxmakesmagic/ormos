@@ -2,7 +2,6 @@
 id: rx5xamqh
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-05-08'
 column_slug: null

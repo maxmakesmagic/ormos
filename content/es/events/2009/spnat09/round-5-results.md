@@ -2,7 +2,6 @@
 id: 2t29z5zk
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-5-results
 title: Round 5 Results
 published: '2009-07-18'
 column_slug: null

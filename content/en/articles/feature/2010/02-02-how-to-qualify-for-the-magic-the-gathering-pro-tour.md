@@ -2,7 +2,6 @@
 id: w10g9rch
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-02-how-to-qualify-for-the-magic-the-gathering-pro-tour
 title: 'How to Qualify for the Magic: The Gathering Pro Tour'
 published: '2010-02-02'
 column_slug: feature

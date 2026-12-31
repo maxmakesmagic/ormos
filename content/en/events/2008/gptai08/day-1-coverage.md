@@ -2,7 +2,6 @@
 id: ev9gqz8j
 kind: event
 lang: en
-path: /en/events/2008/gptai08/day-1-coverage
 title: Day 1 Coverage
 published: '2008-11-27'
 column_slug: null

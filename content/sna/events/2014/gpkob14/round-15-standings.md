@@ -2,7 +2,6 @@
 id: rcze0bwv
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-08-24'
 column_slug: null

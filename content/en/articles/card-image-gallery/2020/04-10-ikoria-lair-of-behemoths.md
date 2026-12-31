@@ -2,7 +2,6 @@
 id: 65s3w4wa
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2020/04-10-ikoria-lair-of-behemoths
 title: 'Ikoria: Lair of Behemoths'
 published: '2020-04-10'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: na5y6tth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

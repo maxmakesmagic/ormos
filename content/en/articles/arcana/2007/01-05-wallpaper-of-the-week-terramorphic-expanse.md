@@ -2,7 +2,6 @@
 id: 0w3yt102
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-05-wallpaper-of-the-week-terramorphic-expanse
 title: 'Wallpaper of the Week: Terramorphic Expanse'
 published: '2007-01-05'
 column_slug: arcana

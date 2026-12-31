@@ -2,7 +2,6 @@
 id: 4rtkqdc6
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

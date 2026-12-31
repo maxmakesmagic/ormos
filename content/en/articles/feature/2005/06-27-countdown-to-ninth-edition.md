@@ -2,7 +2,6 @@
 id: 9c411wg6
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-27-countdown-to-ninth-edition
 title: Countdown to Ninth Edition
 published: '2005-06-27'
 column_slug: feature

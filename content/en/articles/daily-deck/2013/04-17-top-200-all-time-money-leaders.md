@@ -2,7 +2,6 @@
 id: 90ar2p3g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-17-top-200-all-time-money-leaders
 title: Top 200 All-Time Money Leaders
 published: '2013-04-17'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: shcd6q5c
 kind: event
 lang: en
-path: /en/events/2004/regionals2004/2004-regionals-decklists-4
 title: 2004 Regionals Decklists
 published: '2004-05-03'
 column_slug: null

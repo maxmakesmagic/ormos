@@ -2,7 +2,6 @@
 id: vvtbdv9c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-round-4-jens-thoren-vs-anton-jonsson
 title: 'Round 4: Jens Thoren vs. Anton Jonsson'
 published: '2002-03-02'
 column_slug: event-coverage

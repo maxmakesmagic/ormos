@@ -2,7 +2,6 @@
 id: sgfvrnys
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-sgfvrnys
 title: Grand Prix Trial Winning Decklists
 published: 2016-10-29
 event_code: null

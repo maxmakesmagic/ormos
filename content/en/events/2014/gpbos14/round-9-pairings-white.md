@@ -2,7 +2,6 @@
 id: c7hchngr
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-9-pairings-white
 title: ROUND 9 PAIRINGS - WHITE
 published: '2014-07-27'
 column_slug: null

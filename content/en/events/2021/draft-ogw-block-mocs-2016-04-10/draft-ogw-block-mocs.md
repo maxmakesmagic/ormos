@@ -2,7 +2,6 @@
 id: t3n2cw0j
 kind: event
 lang: en
-path: /en/events/2021/draft-ogw-block-mocs-2016-04-10/draft-ogw-block-mocs
 title: Draft OGW Block MOCS
 published: '2016-04-10'
 column_slug: null

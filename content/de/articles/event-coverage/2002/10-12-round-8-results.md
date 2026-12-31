@@ -2,7 +2,6 @@
 id: 6gy8hec8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-8-results
 title: Round 8 Results
 published: '2002-10-12'
 column_slug: event-coverage

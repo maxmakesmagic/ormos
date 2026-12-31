@@ -2,7 +2,6 @@
 id: jvcjx0tt
 kind: event
 lang: jav
-path: /jav/events/2002/gputs02/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

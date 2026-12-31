@@ -2,7 +2,6 @@
 id: v3efh337
 kind: event
 lang: en
-path: /en/events/2012/seattle12-invitations/invitation-list-for-pro-tour-return-to-ravnica-2012
 title: Invitation List for Pro Tour Return to Ravnica 2012
 published: null
 column_slug: null

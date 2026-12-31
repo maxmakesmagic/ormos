@@ -2,7 +2,6 @@
 id: 70j33ppd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-round-1-feature-match-trevor-blackwell-vs-jon-finkel
 title: 'Masters Round 1 Feature Match: Trevor Blackwell vs. Jon Finkel'
 published: '2000-01-01'
 column_slug: feature

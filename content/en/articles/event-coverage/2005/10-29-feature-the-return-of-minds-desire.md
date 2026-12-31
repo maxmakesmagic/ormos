@@ -2,7 +2,6 @@
 id: 7wmgm7aa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-the-return-of-minds-desire
 title: 'Feature: The Return of Mind''s Desire'
 published: '2005-10-29'
 column_slug: event-coverage

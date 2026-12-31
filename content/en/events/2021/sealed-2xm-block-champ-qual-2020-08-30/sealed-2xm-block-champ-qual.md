@@ -2,7 +2,6 @@
 id: narpgzwa
 kind: event
 lang: en
-path: /en/events/2021/sealed-2xm-block-champ-qual-2020-08-30/sealed-2xm-block-champ-qual
 title: Sealed 2XM Block Champ Qual
 published: '2020-08-30'
 column_slug: null

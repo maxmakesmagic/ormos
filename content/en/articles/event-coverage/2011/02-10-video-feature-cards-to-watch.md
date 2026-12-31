@@ -2,7 +2,6 @@
 id: 1qx4bk1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-02-10'
 column_slug: event-coverage

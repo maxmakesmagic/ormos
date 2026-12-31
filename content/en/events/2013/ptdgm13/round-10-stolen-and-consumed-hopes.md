@@ -2,7 +2,6 @@
 id: q1n5svwk
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-10-stolen-and-consumed-hopes
 title: 'Round 10: Stolen and Consumed Hopes'
 published: '2013-05-18'
 column_slug: null

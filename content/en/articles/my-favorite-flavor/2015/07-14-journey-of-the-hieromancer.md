@@ -2,7 +2,6 @@
 id: v1x3dgh0
 kind: article
 lang: en
-path: /en/articles/my-favorite-flavor/2015/07-14-journey-of-the-hieromancer
 title: Journey of the Hieromancer
 published: '2015-07-14'
 column_slug: my-favorite-flavor

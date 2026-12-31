@@ -2,7 +2,6 @@
 id: qtryssjv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-quarterfinals-eric-franz-vs-peter-jesuale
 title: 'Quarterfinals: Eric Franz vs. Peter Jesuale'
 published: '2002-06-02'
 column_slug: event-coverage

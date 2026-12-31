@@ -2,7 +2,6 @@
 id: 5gb9tb5e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/05-10-stairway-to-compleation
 title: Stairway to Compleation
 published: '2011-05-10'
 column_slug: seriousfun

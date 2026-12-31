@@ -2,7 +2,6 @@
 id: q6nkhqsw
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-7-green-standings
 title: Grand Prix Prague Round 7 Green Standings
 published: '2011-05-21'
 column_slug: null

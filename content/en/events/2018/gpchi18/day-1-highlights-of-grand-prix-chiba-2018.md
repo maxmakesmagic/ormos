@@ -2,7 +2,6 @@
 id: m5a8c0ps
 kind: event
 lang: en
-path: /en/events/2018/gpchi18/day-1-highlights-of-grand-prix-chiba-2018
 title: Day 1 Highlights of Grand Prix Chiba 2018
 published: '2018-07-21'
 column_slug: null

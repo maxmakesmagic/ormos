@@ -2,7 +2,6 @@
 id: rwdhzp9x
 kind: event
 lang: en
-path: /en/events/2008/gpman08/round-2-country-breakdown
 title: Round 2 Country Breakdown
 published: null
 column_slug: null

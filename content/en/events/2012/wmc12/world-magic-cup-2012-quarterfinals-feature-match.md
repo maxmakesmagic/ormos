@@ -2,7 +2,6 @@
 id: kkraga5h
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-feature-match
 title: 'World Magic Cup 2012 Quarterfinals Feature Match:'
 published: '2012-08-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2fhhmd3e
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/04-02-connecting-with-dragons
 title: Connecting with Dragons
 published: '2015-04-02'
 column_slug: perilous-research

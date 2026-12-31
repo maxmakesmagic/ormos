@@ -2,7 +2,6 @@
 id: 7hd0fc55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-day-1-top-16-decks
 title: Day 1 Top 16 Decks
 published: '2003-01-25'
 column_slug: event-coverage

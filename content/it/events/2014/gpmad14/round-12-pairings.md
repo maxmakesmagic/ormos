@@ -2,7 +2,6 @@
 id: pbxwntgt
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-11-16'
 column_slug: null

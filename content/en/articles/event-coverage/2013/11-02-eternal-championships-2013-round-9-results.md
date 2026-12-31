@@ -2,7 +2,6 @@
 id: q4zqbf7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-02-eternal-championships-2013-round-9-results
 title: Eternal Championships 2013 Round 9 Results
 published: '2013-11-02'
 column_slug: event-coverage

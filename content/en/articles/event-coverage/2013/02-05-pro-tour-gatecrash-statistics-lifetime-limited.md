@@ -2,7 +2,6 @@
 id: 0g56wf30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-limited
 title: 'Pro Tour Gatecrash Statistics: Lifetime Limited'
 published: '2013-02-05'
 column_slug: event-coverage

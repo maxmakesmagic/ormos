@@ -2,7 +2,6 @@
 id: n2j9g8mz
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-12-pairings
 title: Grand Prix Philadelphia Round 12 Pairings
 published: '2012-10-28'
 column_slug: null

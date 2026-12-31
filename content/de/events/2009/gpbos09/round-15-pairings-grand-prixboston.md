@@ -2,7 +2,6 @@
 id: vddbghet
 kind: event
 lang: de
-path: /de/events/2009/gpbos09/round-15-pairings-grand-prixboston
 title: Round 15 Pairings - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

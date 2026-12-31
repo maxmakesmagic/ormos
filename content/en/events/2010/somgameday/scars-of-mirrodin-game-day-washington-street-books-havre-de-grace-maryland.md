@@ -2,7 +2,6 @@
 id: hpm8qz46
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-washington-street-books-havre-de-grace-maryland
 title: 'Scars of Mirrodin Game Day: Washington Street Books, Havre de Grace, Maryland'
 published: null
 column_slug: null

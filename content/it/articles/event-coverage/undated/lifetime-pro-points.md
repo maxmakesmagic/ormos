@@ -2,7 +2,6 @@
 id: 2jt5sam2
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/lifetime-pro-points
 title: Lifetime Pro Points
 published: null
 column_slug: event-coverage

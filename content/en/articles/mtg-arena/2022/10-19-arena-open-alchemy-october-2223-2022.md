@@ -2,7 +2,6 @@
 id: v9fw5q7y
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-19-arena-open-alchemy-october-2223-2022
 title: 'Arena Open: Alchemy October 22–23, 2022'
 published: '2022-10-19'
 column_slug: mtg-arena

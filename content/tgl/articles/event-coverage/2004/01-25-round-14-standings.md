@@ -2,7 +2,6 @@
 id: 34qwr0z0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-25-round-14-standings
 title: Round 14 Standings
 published: '2004-01-25'
 column_slug: event-coverage

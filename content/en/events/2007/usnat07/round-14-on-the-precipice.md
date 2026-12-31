@@ -2,7 +2,6 @@
 id: bz7c2m65
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-14-on-the-precipice
 title: 'Round 14: On the Precipice'
 published: null
 column_slug: null

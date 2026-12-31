@@ -2,7 +2,6 @@
 id: 9dknkj0r
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-30-magicthegathering-com-archives
 title: Magicthegathering.com Archives
 published: '2005-08-30'
 column_slug: feature

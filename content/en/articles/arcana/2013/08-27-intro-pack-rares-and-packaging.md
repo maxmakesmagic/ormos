@@ -2,7 +2,6 @@
 id: nansec7q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-27-intro-pack-rares-and-packaging
 title: Intro Pack Rares and Packaging
 published: '2013-08-27'
 column_slug: arcana

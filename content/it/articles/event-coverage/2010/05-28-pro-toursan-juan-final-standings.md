@@ -2,7 +2,6 @@
 id: 5t4sk78q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-28-pro-toursan-juan-final-standings
 title: Pro Tour–San Juan Final Standings
 published: '2010-05-28'
 column_slug: event-coverage

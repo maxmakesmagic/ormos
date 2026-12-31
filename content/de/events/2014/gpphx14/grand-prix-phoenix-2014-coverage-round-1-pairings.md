@@ -2,7 +2,6 @@
 id: zy7s9bh5
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-1-pairings
 title: Grand Prix Phoenix 2014 Coverage Round 1 Pairings
 published: '2014-04-05'
 column_slug: null

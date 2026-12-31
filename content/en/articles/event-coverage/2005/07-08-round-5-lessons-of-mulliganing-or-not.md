@@ -2,7 +2,6 @@
 id: fp4wrjnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-08-round-5-lessons-of-mulliganing-or-not
 title: 'Round 5: Lessons of Mulliganing (or Not)'
 published: '2005-07-08'
 column_slug: event-coverage

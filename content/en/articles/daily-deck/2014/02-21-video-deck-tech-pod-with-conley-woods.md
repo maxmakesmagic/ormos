@@ -2,7 +2,6 @@
 id: tjmxjxt3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-21-video-deck-tech-pod-with-conley-woods
 title: 'Video Deck Tech: Pod with Conley Woods'
 published: '2014-02-21'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: h6sxk6t1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-my-team-part-17-vs-lyskavermaden
 title: 'Round 8: My Team Part 17 vs. Lyskavermaden'
 published: '2000-01-01'
 column_slug: event-coverage

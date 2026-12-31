@@ -2,7 +2,6 @@
 id: 21xv2g9t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-31-mythic
 title: Mythic
 published: '2010-03-31'
 column_slug: daily-deck

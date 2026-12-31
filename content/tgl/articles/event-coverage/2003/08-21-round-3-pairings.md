@@ -2,7 +2,6 @@
 id: 7vek6bcv
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-21-round-3-pairings
 title: Round 3 Pairings
 published: '2003-08-21'
 column_slug: event-coverage

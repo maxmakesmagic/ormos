@@ -2,7 +2,6 @@
 id: ax26j2n5
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-19-vorel-of-the-hull-clade
 title: Vorel of the Hull Clade
 published: '2013-04-19'
 column_slug: arcana

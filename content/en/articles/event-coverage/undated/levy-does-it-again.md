@@ -2,7 +2,6 @@
 id: y6ms7xy5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/levy-does-it-again
 title: Levy Does it Again!
 published: null
 column_slug: event-coverage

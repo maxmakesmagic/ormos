@@ -2,7 +2,6 @@
 id: h7q6jtes
 kind: article
 lang: en
-path: /en/articles/level-one/2014/06-16-synergy
 title: Synergy
 published: '2014-06-16'
 column_slug: level-one

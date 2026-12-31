@@ -2,7 +2,6 @@
 id: pgnzwpts
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-30-the-sol-of-commander
 title: The Sol of Commander
 published: '2019-07-30'
 column_slug: feature

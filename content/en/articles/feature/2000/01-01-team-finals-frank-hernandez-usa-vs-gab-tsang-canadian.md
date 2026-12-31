@@ -2,7 +2,6 @@
 id: f1cakmds
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-finals-frank-hernandez-usa-vs-gab-tsang-canadian
 title: Team Finals Frank Hernandez (USA) vs. Gab Tsang (Canadian)
 published: '2000-01-01'
 column_slug: feature

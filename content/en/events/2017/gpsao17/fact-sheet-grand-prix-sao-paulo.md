@@ -2,7 +2,6 @@
 id: t7ajm416
 kind: event
 lang: en
-path: /en/events/2017/gpsao17/fact-sheet-grand-prix-sao-paulo
 title: FACT SHEET GRAND PRIX SAO PAULO
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0vf573y8
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-19-meckes-investigation-results
 title: Meckes Investigation Results
 published: '2012-12-19'
 column_slug: feature

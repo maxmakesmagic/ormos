@@ -2,7 +2,6 @@
 id: whqe9xp5
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-06-the-boros-beam
 title: The Boros Beam
 published: '2005-12-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ha1e0vx4
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-quarterfinals-reid-duke-vs-yuuki-ichikawa
 title: 'QUARTERFINALS: REID DUKE VS. YUUKI ICHIKAWA'
 published: '2014-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: saw1m4fg
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

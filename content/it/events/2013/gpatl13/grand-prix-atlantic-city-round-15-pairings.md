@@ -2,7 +2,6 @@
 id: k0gzkxj7
 kind: event
 lang: it
-path: /it/events/2013/gpatl13/grand-prix-atlantic-city-round-15-pairings
 title: Grand Prix Atlantic City Round 15 Pairings
 published: '2013-01-13'
 column_slug: null

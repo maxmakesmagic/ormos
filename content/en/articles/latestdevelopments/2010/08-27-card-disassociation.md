@@ -2,7 +2,6 @@
 id: n0ekd9y9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/08-27-card-disassociation
 title: Card Disassociation
 published: '2010-08-27'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: fsq8ewzn
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-19-player-profile-sean-day-9-plott
 title: 'Player Profile: Sean "Day[9]" Plott'
 published: '2012-12-19'
 column_slug: feature

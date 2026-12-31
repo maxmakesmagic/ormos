@@ -2,7 +2,6 @@
 id: mx9q7t67
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-11-antonio-de-rosa-vs-brian-kibler
 title: 'Round 11: Antonio De Rosa vs. Brian Kibler'
 published: '2002-10-27'
 column_slug: event-coverage

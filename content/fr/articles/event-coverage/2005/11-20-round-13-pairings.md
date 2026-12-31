@@ -2,7 +2,6 @@
 id: fyt1n4gt
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/11-20-round-13-pairings
 title: Round 13 Pairings
 published: '2005-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zqyfrdnj
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-12-feature-match-olivier-ruel-vs-kai-budde
 title: 'Round 12 Feature Match: Olivier Ruel vs. Kai Budde'
 published: null
 column_slug: null

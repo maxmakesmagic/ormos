@@ -2,7 +2,6 @@
 id: anr5wh2z
 kind: event
 lang: en
-path: /en/events/2002/euro02/semifinal-christophe-haim-vs-marco-lombardi
 title: 'Semifinal: Christophe Haim vs. Marco Lombardi'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qe7m0zjq
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-13-five-color-green
 title: Five-Color Green
 published: '2009-05-13'
 column_slug: feature

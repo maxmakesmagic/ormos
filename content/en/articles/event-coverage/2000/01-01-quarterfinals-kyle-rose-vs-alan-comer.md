@@ -2,7 +2,6 @@
 id: 4s54v9dn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-kyle-rose-vs-alan-comer
 title: 'Quarterfinals: Kyle Rose vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

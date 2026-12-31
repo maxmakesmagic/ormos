@@ -2,7 +2,6 @@
 id: r3e82gve
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/last-chance-grand-prix-trial-winners
 title: Last-Chance Grand Prix Trial Winners
 published: '2015-03-07'
 column_slug: null

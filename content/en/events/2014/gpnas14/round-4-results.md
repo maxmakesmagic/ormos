@@ -2,7 +2,6 @@
 id: 2jrkm4an
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-4-results
 title: ROUND 4 RESULTS
 published: '2014-11-01'
 column_slug: null

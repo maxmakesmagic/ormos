@@ -2,7 +2,6 @@
 id: dycaw026
 kind: event
 lang: en
-path: /en/events/2010/bochum10/grand-prixbochum-2010-trials
 title: Grand Prix–Bochum 2010 Trials
 published: null
 column_slug: null

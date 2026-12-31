@@ -2,7 +2,6 @@
 id: 30vvzaa1
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-15-results
 title: Grand Prix Santiago 2011 Round 15 Results
 published: '2011-10-23'
 column_slug: null

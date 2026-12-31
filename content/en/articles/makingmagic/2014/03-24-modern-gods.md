@@ -2,7 +2,6 @@
 id: xkctgdbe
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/03-24-modern-gods
 title: Modern Gods
 published: '2014-03-24'
 column_slug: makingmagic

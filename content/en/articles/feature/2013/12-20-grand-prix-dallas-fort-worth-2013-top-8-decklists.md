@@ -2,7 +2,6 @@
 id: asny4j1w
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-20-grand-prix-dallas-fort-worth-2013-top-8-decklists
 title: GRAND PRIX DALLAS-FORT WORTH 2013 - TOP 8 DECKLISTS
 published: '2013-12-20'
 column_slug: feature

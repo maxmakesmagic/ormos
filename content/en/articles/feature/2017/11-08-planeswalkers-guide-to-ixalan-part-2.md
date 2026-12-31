@@ -2,7 +2,6 @@
 id: rrdx43ct
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-08-planeswalkers-guide-to-ixalan-part-2
 title: Planeswalker's Guide to Ixalan, Part 2
 published: '2017-11-08'
 column_slug: feature

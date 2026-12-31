@@ -2,7 +2,6 @@
 id: h1myeh92
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-23-top-5-cards-of-grand-prix-chicago
 title: Top 5 Cards of Grand Prix Chicago
 published: '2014-06-23'
 column_slug: feature

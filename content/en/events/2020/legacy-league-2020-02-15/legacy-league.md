@@ -2,7 +2,6 @@
 id: rapvr54w
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-02-15/legacy-league
 title: Legacy League
 published: '2020-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f0h78rtx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-metagame-breakdown-elephant-hunting
 title: 'Metagame Breakdown: Elephant Hunting'
 published: '2011-06-10'
 column_slug: event-coverage

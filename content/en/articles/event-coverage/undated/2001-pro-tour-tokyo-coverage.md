@@ -2,7 +2,6 @@
 id: bc5p9b8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-pro-tour-tokyo-coverage
 title: 2001 Pro Tour Tokyo Coverage
 published: null
 column_slug: event-coverage

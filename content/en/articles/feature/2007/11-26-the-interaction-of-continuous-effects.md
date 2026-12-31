@@ -2,7 +2,6 @@
 id: bqgfw70n
 kind: article
 lang: en
-path: /en/articles/feature/2007/11-26-the-interaction-of-continuous-effects
 title: The Interaction of Continuous Effects
 published: '2007-11-26'
 column_slug: feature

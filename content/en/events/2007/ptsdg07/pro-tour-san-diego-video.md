@@ -2,7 +2,6 @@
 id: tk99v91h
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/pro-tour-san-diego-video
 title: Pro Tour San Diego Video
 published: '2007-06-29'
 column_slug: null

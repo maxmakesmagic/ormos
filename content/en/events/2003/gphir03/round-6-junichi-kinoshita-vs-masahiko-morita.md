@@ -2,7 +2,6 @@
 id: 4n1s55zb
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-6-junichi-kinoshita-vs-masahiko-morita
 title: 'Round 6: Junichi Kinoshita vs. Masahiko Morita'
 published: null
 column_slug: null

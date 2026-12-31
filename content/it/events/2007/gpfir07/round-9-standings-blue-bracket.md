@@ -2,7 +2,6 @@
 id: y433d95v
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-9-standings-blue-bracket
 title: Round 9 Standings (Blue Bracket)
 published: null
 column_slug: null

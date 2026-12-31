@@ -2,7 +2,6 @@
 id: vby826gh
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-10-10'
 column_slug: null

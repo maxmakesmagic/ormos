@@ -2,7 +2,6 @@
 id: 3f2j2pgh
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2018-11-18/vintage-challenge
 title: Vintage Challenge
 published: '2018-11-18'
 column_slug: null

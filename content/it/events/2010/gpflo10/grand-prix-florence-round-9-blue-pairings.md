@@ -2,7 +2,6 @@
 id: bt7kzdzq
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-9-blue-pairings
 title: Grand Prix-Florence Round 9 Blue Pairings
 published: '2010-11-27'
 column_slug: null

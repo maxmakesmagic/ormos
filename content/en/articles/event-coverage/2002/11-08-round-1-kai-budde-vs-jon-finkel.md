@@ -2,7 +2,6 @@
 id: qj5b65ph
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-1-kai-budde-vs-jon-finkel
 title: 'Round 1: Kai Budde vs. Jon Finkel'
 published: '2002-11-08'
 column_slug: event-coverage

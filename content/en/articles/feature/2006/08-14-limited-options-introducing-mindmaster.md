@@ -2,7 +2,6 @@
 id: j2mgc71v
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-14-limited-options-introducing-mindmaster
 title: 'Limited Options: Introducing MindMaster'
 published: '2006-08-14'
 column_slug: feature

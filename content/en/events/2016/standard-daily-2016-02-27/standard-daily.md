@@ -2,7 +2,6 @@
 id: vfvp9049
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-27/standard-daily
 title: Standard Daily
 published: '2016-02-27'
 column_slug: null

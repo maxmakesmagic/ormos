@@ -2,7 +2,6 @@
 id: 337hf4my
 kind: event
 lang: en
-path: /en/events/2013/bornofthegods14ptq/pro-tour-theros-qualifier-season-top-8-limited-decklists-4
 title: 'Pro Tour Theros Qualifier Season: Top 8 Limited Decklists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0k6gcpes
 kind: event
 lang: en
-path: /en/events/2021/modern-daily-2016-01-15/modern-daily
 title: Modern Daily
 published: '2016-01-15'
 column_slug: null

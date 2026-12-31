@@ -2,7 +2,6 @@
 id: 18nvfgk0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/06-29-day-1-player-list-team-roster
 title: Day 1 Player List / Team Roster
 published: '2007-06-29'
 column_slug: event-coverage

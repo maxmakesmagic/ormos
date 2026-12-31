@@ -2,7 +2,6 @@
 id: y03sg7hy
 kind: event
 lang: en
-path: /en/events/2016/gpmad16/17th-64th-place-finishers
 title: 17th-64th place finishers
 published: '2016-12-04'
 column_slug: null

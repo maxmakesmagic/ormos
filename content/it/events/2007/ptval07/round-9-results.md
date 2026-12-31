@@ -2,7 +2,6 @@
 id: 4fzb8pb5
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

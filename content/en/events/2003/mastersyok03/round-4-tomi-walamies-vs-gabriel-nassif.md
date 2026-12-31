@@ -2,7 +2,6 @@
 id: dc49hh7z
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-4-tomi-walamies-vs-gabriel-nassif
 title: 'Round 4: Tomi Walamies vs. Gabriel Nassif'
 published: null
 column_slug: null

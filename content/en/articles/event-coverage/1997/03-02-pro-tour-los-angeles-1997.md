@@ -2,7 +2,6 @@
 id: shm8j7je
 kind: event
 lang: en
-path: /en/articles/event-coverage/1997/03-02-pro-tour-los-angeles-1997
 title: Pro Tour Los Angeles 1997
 published: '1997-03-02'
 column_slug: event-coverage

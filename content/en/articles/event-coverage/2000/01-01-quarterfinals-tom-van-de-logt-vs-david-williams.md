@@ -2,7 +2,6 @@
 id: 84z6vhnn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-tom-van-de-logt-vs-david-williams
 title: 'Quarterfinals: Tom Van de Logt vs. David Williams'
 published: '2000-01-01'
 column_slug: event-coverage

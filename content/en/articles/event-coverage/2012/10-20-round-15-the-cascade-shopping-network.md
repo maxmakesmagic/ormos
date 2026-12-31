@@ -2,7 +2,6 @@
 id: nr892yeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-round-15-the-cascade-shopping-network
 title: 'Round 15: The Cascade Shopping Network'
 published: '2012-10-20'
 column_slug: event-coverage

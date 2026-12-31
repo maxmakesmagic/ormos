@@ -2,7 +2,6 @@
 id: dfpn5y2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-top-8-profiles
 title: Top 8 Profiles
 published: '2014-06-01'
 column_slug: event-coverage

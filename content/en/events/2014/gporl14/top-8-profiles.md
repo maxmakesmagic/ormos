@@ -2,7 +2,6 @@
 id: c4j7rynd
 kind: event
 lang: en
-path: /en/events/2014/gporl14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-10-06'
 column_slug: null

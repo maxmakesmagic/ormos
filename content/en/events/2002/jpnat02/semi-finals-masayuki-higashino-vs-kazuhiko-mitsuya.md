@@ -2,7 +2,6 @@
 id: 7028tsf8
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/semi-finals-masayuki-higashino-vs-kazuhiko-mitsuya
 title: 'Semi-Finals: Masayuki Higashino vs. Kazuhiko Mitsuya'
 published: '2002-06-01'
 column_slug: null

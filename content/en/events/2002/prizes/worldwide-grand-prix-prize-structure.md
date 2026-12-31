@@ -2,7 +2,6 @@
 id: 4pv1b9qp
 kind: event
 lang: en
-path: /en/events/2002/prizes/worldwide-grand-prix-prize-structure
 title: Worldwide Grand Prix Prize Structure
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bm1qwmp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

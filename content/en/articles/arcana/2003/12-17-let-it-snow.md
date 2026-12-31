@@ -2,7 +2,6 @@
 id: 4d7e1jj8
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-17-let-it-snow
 title: Let it "Snow"
 published: '2003-12-17'
 column_slug: arcana

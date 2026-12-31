@@ -2,7 +2,6 @@
 id: z7d7f6gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-5-feature-match-your-move-games-vs-bergerons
 title: 'Round 5 Feature Match: Your Move Games vs. Bergerons'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bjzmxxgr
 kind: event
 lang: jav
-path: /jav/events/2016/gpbei16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-04-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xrmry7kg
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-5-standings
 title: Pro Tour Philadelphia Round 5 Standings
 published: '2011-09-02'
 column_slug: null

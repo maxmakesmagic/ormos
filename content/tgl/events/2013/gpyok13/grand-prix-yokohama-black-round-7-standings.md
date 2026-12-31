@@ -2,7 +2,6 @@
 id: 4v0j94qx
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-black-round-7-standings
 title: Grand Prix Yokohama Black Round 7 Standings
 published: '2013-03-02'
 column_slug: null

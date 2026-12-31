@@ -2,7 +2,6 @@
 id: mkvn2k63
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-pulling-the-plug
 title: PULLING THE PLUG
 published: '2014-06-15'
 column_slug: uncategorised

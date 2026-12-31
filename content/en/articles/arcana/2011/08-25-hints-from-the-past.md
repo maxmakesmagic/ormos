@@ -2,7 +2,6 @@
 id: frqg0g92
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-25-hints-from-the-past
 title: Hints from the Past
 published: '2011-08-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7v5kv86m
 kind: event
 lang: en
-path: /en/events/2009/gppra09/grand-prix-prague-2009-round-5-standings-green-bracket
 title: 'Grand Prix Prague 2009: Round 5 Standings, Green Bracket'
 published: '2009-09-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v5rqc33j
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-yellow-bracket-round-4-standings
 title: 2011 Grand Prix San Diego Yellow Bracket Round 4 Standings
 published: '2011-11-12'
 column_slug: null

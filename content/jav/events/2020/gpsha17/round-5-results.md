@@ -2,7 +2,6 @@
 id: y49ea76t
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-5-results
 title: ROUND 5 RESULTS
 published: '2017-11-11'
 column_slug: null

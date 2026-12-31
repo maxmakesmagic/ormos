@@ -2,7 +2,6 @@
 id: bfax9w39
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-3-results-blue
 title: Round 3 Results (Blue)
 published: null
 column_slug: null

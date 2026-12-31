@@ -2,7 +2,6 @@
 id: 5axy9x4j
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/pro-tour-fate-reforged-modern-introduction
 title: Pro Tour Fate Reforged Modern Introduction
 published: '2015-02-06'
 column_slug: null

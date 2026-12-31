@@ -2,7 +2,6 @@
 id: sv89ge7m
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-battlezone-games-hiawatha-iowa
 title: 'Scars of Mirrodin Game Day: Battlezone Games, Hiawatha, Iowa'
 published: null
 column_slug: null

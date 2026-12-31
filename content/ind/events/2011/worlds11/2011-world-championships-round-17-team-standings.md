@@ -2,7 +2,6 @@
 id: pvht1c5g
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-17-team-standings
 title: 2011 World Championships Round 17 Team Standings
 published: '2011-11-19'
 column_slug: null

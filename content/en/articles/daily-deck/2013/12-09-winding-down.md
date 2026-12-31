@@ -2,7 +2,6 @@
 id: q07e1dcd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-09-winding-down
 title: Winding Down
 published: '2013-12-09'
 column_slug: daily-deck

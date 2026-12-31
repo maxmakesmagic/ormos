@@ -2,7 +2,6 @@
 id: r75cvw7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-grand-prix-albuquerque-2013-day-2-coverage
 title: Grand Prix Albuquerque 2013 Day 2 Coverage
 published: '2013-11-24'
 column_slug: event-coverage

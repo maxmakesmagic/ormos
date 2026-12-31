@@ -2,7 +2,6 @@
 id: 2yykt3n2
 kind: event
 lang: en
-path: /en/events/2006/usnat06/quarterfinals-a-good-problem-to-have
 title: Quarterfinals:A Good Problem to Have
 published: null
 column_slug: null

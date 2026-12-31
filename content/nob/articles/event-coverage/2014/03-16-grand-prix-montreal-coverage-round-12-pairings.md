@@ -2,7 +2,6 @@
 id: 0x3a8wpt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-12-pairings
 title: Grand Prix Montreal Coverage Round 12 Pairings
 published: '2014-03-16'
 column_slug: event-coverage

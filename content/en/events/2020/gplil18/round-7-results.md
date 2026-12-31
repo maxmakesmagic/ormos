@@ -2,7 +2,6 @@
 id: 1ek0aak0
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-7-results
 title: Round 7 Results
 published: '2018-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wvyw8dw3
 kind: event
 lang: en
-path: /en/events/2022/pioneer-preliminary-2022-08-25/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2022-08-25'
 column_slug: null

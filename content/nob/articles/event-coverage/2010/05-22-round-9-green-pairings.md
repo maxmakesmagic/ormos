@@ -2,7 +2,6 @@
 id: 7tneagn9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/05-22-round-9-green-pairings
 title: Round 9 Green Pairings
 published: '2010-05-22'
 column_slug: event-coverage

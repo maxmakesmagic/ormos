@@ -2,7 +2,6 @@
 id: cwrj52e7
 kind: article
 lang: en
-path: /en/articles/feature/2016/04-20-a-message-to-the-magic-community
 title: A Message to the Magic Community
 published: '2016-04-20'
 column_slug: feature

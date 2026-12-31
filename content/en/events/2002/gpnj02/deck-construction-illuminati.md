@@ -2,7 +2,6 @@
 id: kw7r00tx
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/deck-construction-illuminati
 title: 'Deck Construction: Illuminati'
 published: null
 column_slug: null

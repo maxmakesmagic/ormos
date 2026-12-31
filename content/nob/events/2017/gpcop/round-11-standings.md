@@ -2,7 +2,6 @@
 id: a6132fft
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d00jbvrw
 kind: article
 lang: en
-path: /en/articles/feature/2003/05-02-product-information
 title: Product information
 published: '2003-05-02'
 column_slug: feature

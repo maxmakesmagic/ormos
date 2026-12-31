@@ -2,7 +2,6 @@
 id: 4srekd9q
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2006/08-01-card-of-the-day-august-2006-2
 title: Card of the Day - August, 2006
 published: '2006-08-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: 8n9aenbn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-15-grand-prix-buenos-aires-coverage-round-9-standings
 title: Grand Prix Buenos Aires Coverage Round 9 Standings
 published: '2014-03-15'
 column_slug: event-coverage

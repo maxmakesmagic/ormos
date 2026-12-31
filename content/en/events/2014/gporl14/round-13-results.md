@@ -2,7 +2,6 @@
 id: 8p7pjddp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-10-05'
 column_slug: null

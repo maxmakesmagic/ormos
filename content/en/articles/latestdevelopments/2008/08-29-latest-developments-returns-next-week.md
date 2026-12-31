@@ -2,7 +2,6 @@
 id: 7b9nwd5j
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/08-29-latest-developments-returns-next-week
 title: Latest Developments Returns Next Week
 published: '2008-08-29'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: gfrfdx8z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-6-eugene-harvey-vs-josh-wagener
 title: 'Round 6: Eugene Harvey vs. Josh Wagener'
 published: '2003-08-30'
 column_slug: event-coverage

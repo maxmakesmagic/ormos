@@ -2,7 +2,6 @@
 id: 4vc6wcve
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/10-08-more-witty-banter
 title: More Witty Banter
 published: '2008-10-08'
 column_slug: from-the-lab

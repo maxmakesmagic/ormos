@@ -2,7 +2,6 @@
 id: 5ff217e4
 kind: article
 lang: en
-path: /en/articles/duelist-dominian-chronicles/1998/23-the-heart-of-rath
 title: 'The Heart of Rath: The Art of Darkness'
 published: '1998'
 column_slug: duelist-dominian-chronicles

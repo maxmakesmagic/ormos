@@ -2,7 +2,6 @@
 id: 624172ty
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-04-secret-lair-wants-to-know-whats-your-sign
 title: 'Secret Lair Wants to Know: What''s Your Sign?'
 published: '2022-01-04'
 column_slug: feature

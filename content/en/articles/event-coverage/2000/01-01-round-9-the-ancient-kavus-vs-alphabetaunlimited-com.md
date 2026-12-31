@@ -2,7 +2,6 @@
 id: ecw5kb3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-the-ancient-kavus-vs-alphabetaunlimited-com
 title: 'Round 9: The Ancient Kavus vs. AlphaBetaUnlimited.com'
 published: '2000-01-01'
 column_slug: event-coverage

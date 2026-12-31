@@ -2,7 +2,6 @@
 id: rz3k771p
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-2-standings
 title: Grand Prix Moscow Round 2 Standings
 published: '2012-09-15'
 column_slug: null

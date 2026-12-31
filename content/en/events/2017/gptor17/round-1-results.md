@@ -2,7 +2,6 @@
 id: e33xt00h
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-07-22'
 column_slug: null

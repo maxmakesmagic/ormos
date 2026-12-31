@@ -2,7 +2,6 @@
 id: pv95gtps
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-7-pairings
 title: Grand Prix Guadalajara Round 7 Pairings
 published: '2013-05-25'
 column_slug: null

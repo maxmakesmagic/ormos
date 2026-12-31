@@ -2,7 +2,6 @@
 id: nz2z2kyx
 kind: event
 lang: de
-path: /de/events/2014/gpla14/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2014-10-18'
 column_slug: null

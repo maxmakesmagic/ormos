@@ -2,7 +2,6 @@
 id: 31xtjxv4
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-feature-extended-archetype-breakdown
 title: '2008 Worlds Feature: Extended Archetype Breakdown'
 published: null
 column_slug: null

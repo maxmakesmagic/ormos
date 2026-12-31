@@ -2,7 +2,6 @@
 id: 7s7crada
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/top-stories-of-the-2017-england-national-championship
 title: Top Stories of the 2017 England National Championship
 published: '2017-09-17'
 column_slug: null

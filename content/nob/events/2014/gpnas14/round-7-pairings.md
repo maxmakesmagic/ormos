@@ -2,7 +2,6 @@
 id: amx819dn
 kind: event
 lang: nob
-path: /nob/events/2014/gpnas14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9s7a8qgh
 kind: deck
 lang: en
-path: /en/decks/the-8-0-decklists-of-grand-prix-lille-2018-9s7a8qgh
 title: The 8-0 Decklists of Grand Prix Lille 2018
 published: 2018-10-28
 event_code: null

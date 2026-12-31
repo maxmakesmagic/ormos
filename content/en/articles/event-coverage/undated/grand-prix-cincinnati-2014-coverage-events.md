@@ -2,7 +2,6 @@
 id: qjq375xc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-cincinnati-2014-coverage-events
 title: GRAND PRIX CINCINNATI 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f7dt77xq
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-10-28'
 column_slug: null

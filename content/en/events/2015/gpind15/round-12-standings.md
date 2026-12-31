@@ -2,7 +2,6 @@
 id: 353m8rmf
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-12-standings
 title: Round 12 Standings
 published: '2015-11-01'
 column_slug: null

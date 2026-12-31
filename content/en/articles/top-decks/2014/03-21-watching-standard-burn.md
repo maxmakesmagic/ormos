@@ -2,7 +2,6 @@
 id: tbgctwwr
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-21-watching-standard-burn
 title: Watching Standard Burn
 published: '2014-03-21'
 column_slug: top-decks

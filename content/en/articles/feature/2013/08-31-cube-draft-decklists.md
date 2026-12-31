@@ -2,7 +2,6 @@
 id: y3w0jq2c
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-31-cube-draft-decklists
 title: Cube Draft Decklists
 published: '2013-08-31'
 column_slug: feature

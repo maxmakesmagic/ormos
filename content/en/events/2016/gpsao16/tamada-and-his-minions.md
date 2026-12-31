@@ -2,7 +2,6 @@
 id: jrjyby52
 kind: event
 lang: en
-path: /en/events/2016/gpsao16/tamada-and-his-minions
 title: Tamada and His Minions
 published: '2016-07-03'
 column_slug: null

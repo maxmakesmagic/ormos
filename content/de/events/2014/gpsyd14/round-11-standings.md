@@ -2,7 +2,6 @@
 id: 9bdcxftb
 kind: event
 lang: de
-path: /de/events/2014/gpsyd14/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2014-08-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: annnja71
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/01-27-cage-match
 title: Cage Match
 published: '2012-01-27'
 column_slug: latestdevelopments

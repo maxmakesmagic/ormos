@@ -2,7 +2,6 @@
 id: e5qhgjfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-pairings-by-team
 title: Round 11 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

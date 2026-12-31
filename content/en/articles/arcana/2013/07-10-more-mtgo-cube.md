@@ -2,7 +2,6 @@
 id: cyh2e5va
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-10-more-mtgo-cube
 title: More MTGO Cube
 published: '2013-07-10'
 column_slug: arcana

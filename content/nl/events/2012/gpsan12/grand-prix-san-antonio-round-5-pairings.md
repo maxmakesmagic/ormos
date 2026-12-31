@@ -2,7 +2,6 @@
 id: pbeskac4
 kind: event
 lang: nl
-path: /nl/events/2012/gpsan12/grand-prix-san-antonio-round-5-pairings
 title: Grand Prix San Antonio Round 5 Pairings
 published: '2012-11-24'
 column_slug: null

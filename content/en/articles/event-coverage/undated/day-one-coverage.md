@@ -2,7 +2,6 @@
 id: phgx4e17
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-one-coverage
 title: Day One Coverage
 published: null
 column_slug: event-coverage

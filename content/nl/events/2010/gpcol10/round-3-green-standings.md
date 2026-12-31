@@ -2,7 +2,6 @@
 id: ettdqt5z
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-3-green-standings
 title: Round 3 Green Standings
 published: '2010-07-31'
 column_slug: null

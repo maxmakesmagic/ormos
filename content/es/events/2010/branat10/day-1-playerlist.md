@@ -2,7 +2,6 @@
 id: fj9d98f1
 kind: event
 lang: es
-path: /es/events/2010/branat10/day-1-playerlist
 title: Day 1 Playerlist
 published: '2010-09-18'
 column_slug: null

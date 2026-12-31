@@ -2,7 +2,6 @@
 id: 1phd26ev
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/4-vs-lucas-hager
 title: 'ラウンド 4: 石田格 vs Lucas Hager'
 published: null
 column_slug: null

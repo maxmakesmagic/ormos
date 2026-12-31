@@ -2,7 +2,6 @@
 id: hc7879q6
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-10-object-of-affection-vs-rankko-bongo-wheshiwheshi
 title: 'Round 10: Object of Affection vs. Rankko Bongo Wheshiwheshi'
 published: null
 column_slug: null

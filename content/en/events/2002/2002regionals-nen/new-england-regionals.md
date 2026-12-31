@@ -2,7 +2,6 @@
 id: tgxv44xa
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-nen/new-england-regionals
 title: New England Regionals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 71tzaj0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-16-2
 title: 'Feature Match - Round 16:'
 published: '2003-11-01'
 column_slug: event-coverage

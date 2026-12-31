@@ -2,7 +2,6 @@
 id: 1pb5mm5g
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-4-pairings
 title: Grand Prix Santiago 2011 Round 4 Pairings
 published: '2011-10-22'
 column_slug: null

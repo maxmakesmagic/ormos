@@ -2,7 +2,6 @@
 id: mcq0x067
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/from-worlds-to-boston-magics-grand-tour
 title: 'From Worlds to Boston: Magic''s Grand Tour'
 published: null
 column_slug: null

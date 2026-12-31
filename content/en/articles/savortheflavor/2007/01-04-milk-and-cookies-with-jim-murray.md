@@ -2,7 +2,6 @@
 id: dtd0b634
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/01-04-milk-and-cookies-with-jim-murray
 title: Milk and Cookies with Jim Murray
 published: '2007-01-04'
 column_slug: savortheflavor

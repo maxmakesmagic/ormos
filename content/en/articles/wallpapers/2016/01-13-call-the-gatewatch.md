@@ -2,7 +2,6 @@
 id: jh1p4xn7
 kind: article
 lang: en
-path: /en/articles/wallpapers/2016/01-13-call-the-gatewatch
 title: Call the Gatewatch
 published: '2016-01-13'
 column_slug: wallpapers

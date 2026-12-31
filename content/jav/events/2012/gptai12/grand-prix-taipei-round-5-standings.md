@@ -2,7 +2,6 @@
 id: s2a9pt3j
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-5-standings
 title: Grand Prix Taipei Round 5 Standings
 published: '2012-11-24'
 column_slug: null

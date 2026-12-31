@@ -2,7 +2,6 @@
 id: 01329gcy
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-lee-shi-tian-hail-hydra
 title: DECK TECH WITH LEE SHI TIAN - "HAIL HYDRA"
 published: '2014-08-03'
 column_slug: null

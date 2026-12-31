@@ -2,7 +2,6 @@
 id: 2nyppmtp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-23-nakamura-gifts
 title: Nakamura Gifts
 published: '2011-11-23'
 column_slug: daily-deck

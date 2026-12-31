@@ -2,7 +2,6 @@
 id: 6eecwv49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-14-feature-match-derek-starleaf-vs-tony-goodson
 title: 'Round 14 Feature Match: Derek Starleaf vs. Tony Goodson'
 published: '2003-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mxg0wrzd
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-round-7-camille-fenet-vs-vincent-gilleux
 title: Round 7 - Camille Fenet vs. Vincent Gilleux
 published: '2000-01-01'
 column_slug: event-coverage

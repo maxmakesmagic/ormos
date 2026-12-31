@@ -2,7 +2,6 @@
 id: j2tg4b19
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/100-yen-draft
 title: 100 Yen Draft!!!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7q6qdcrf
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-18-alara-unbroken
 title: Alara Unbroken
 published: '2010-04-18'
 column_slug: feature

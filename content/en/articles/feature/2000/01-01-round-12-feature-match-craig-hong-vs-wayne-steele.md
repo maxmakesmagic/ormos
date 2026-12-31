@@ -2,7 +2,6 @@
 id: vzwnth4v
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-12-feature-match-craig-hong-vs-wayne-steele
 title: Round 12 Feature Match - Craig Hong vs Wayne Steele
 published: '2000-01-01'
 column_slug: feature

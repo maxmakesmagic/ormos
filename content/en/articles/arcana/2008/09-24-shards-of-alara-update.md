@@ -2,7 +2,6 @@
 id: nr1tn4gq
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-24-shards-of-alara-update
 title: Shards of Alara Update
 published: '2008-09-24'
 column_slug: arcana

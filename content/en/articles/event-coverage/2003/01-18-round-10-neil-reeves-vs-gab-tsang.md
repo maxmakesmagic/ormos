@@ -2,7 +2,6 @@
 id: qddvt1e6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-10-neil-reeves-vs-gab-tsang
 title: 'Round 10: Neil Reeves vs. Gab Tsang'
 published: '2003-01-18'
 column_slug: event-coverage

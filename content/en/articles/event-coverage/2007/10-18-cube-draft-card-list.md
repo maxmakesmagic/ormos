@@ -2,7 +2,6 @@
 id: jjq5smj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-cube-draft-card-list
 title: Cube Draft Card List
 published: '2007-10-18'
 column_slug: event-coverage

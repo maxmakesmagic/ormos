@@ -2,7 +2,6 @@
 id: zgg0d6a6
 kind: event
 lang: jav
-path: /jav/events/2003/worlds03/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

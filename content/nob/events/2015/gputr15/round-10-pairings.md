@@ -2,7 +2,6 @@
 id: a627tbjb
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-06-01'
 column_slug: null

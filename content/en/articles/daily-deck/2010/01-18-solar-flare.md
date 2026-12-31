@@ -2,7 +2,6 @@
 id: nkm256ey
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/01-18-solar-flare
 title: Solar Flare
 published: '2010-01-18'
 column_slug: daily-deck

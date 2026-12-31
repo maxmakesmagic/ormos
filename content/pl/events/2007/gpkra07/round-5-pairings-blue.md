@@ -2,7 +2,6 @@
 id: m0e6maam
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-5-pairings-blue
 title: Round 5 Pairings (Blue)
 published: null
 column_slug: null

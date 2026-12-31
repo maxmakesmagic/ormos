@@ -2,7 +2,6 @@
 id: g1zr0acz
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/introducing-the-day-two-pools
 title: Introducing the Day Two Pools
 published: '2016-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: exq2a8nx
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-round-14-standings
 title: Grand Prix Santiago 2011 Round 14 Standings
 published: '2011-10-23'
 column_slug: null

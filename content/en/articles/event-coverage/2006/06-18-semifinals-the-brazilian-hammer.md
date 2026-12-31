@@ -2,7 +2,6 @@
 id: 8wqekh8k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-semifinals-the-brazilian-hammer
 title: 'Semifinals: The Brazilian Hammer'
 published: '2006-06-18'
 column_slug: event-coverage

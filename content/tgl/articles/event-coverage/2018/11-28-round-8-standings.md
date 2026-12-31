@@ -2,7 +2,6 @@
 id: cesm69qa
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-8-standings
 title: Round 8 Standings
 published: '2018-11-28'
 column_slug: event-coverage

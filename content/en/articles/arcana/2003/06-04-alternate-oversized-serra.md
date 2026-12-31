@@ -2,7 +2,6 @@
 id: g615geg3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-04-alternate-oversized-serra
 title: Alternate oversized Serra
 published: '2003-06-04'
 column_slug: arcana

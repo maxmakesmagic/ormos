@@ -2,7 +2,6 @@
 id: qhdcrpjk
 kind: event
 lang: en
-path: /en/events/2006/pthon06/photo-essay-hawaiian-sling
 title: 'Photo Essay: Hawaiian Sling'
 published: null
 column_slug: null

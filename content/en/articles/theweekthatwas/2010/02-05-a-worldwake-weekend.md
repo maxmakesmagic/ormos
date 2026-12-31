@@ -2,7 +2,6 @@
 id: 3eanrn3w
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/02-05-a-worldwake-weekend
 title: A Worldwake Weekend
 published: '2010-02-05'
 column_slug: theweekthatwas

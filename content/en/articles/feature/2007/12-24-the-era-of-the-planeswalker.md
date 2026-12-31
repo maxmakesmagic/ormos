@@ -2,7 +2,6 @@
 id: dtzr9svc
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-24-the-era-of-the-planeswalker
 title: The Era of the Planeswalker
 published: '2007-12-24'
 column_slug: feature

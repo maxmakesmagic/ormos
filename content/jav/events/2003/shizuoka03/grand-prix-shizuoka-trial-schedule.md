@@ -2,7 +2,6 @@
 id: wafaqw59
 kind: event
 lang: jav
-path: /jav/events/2003/shizuoka03/grand-prix-shizuoka-trial-schedule
 title: Grand Prix - Shizuoka Trial Schedule
 published: null
 column_slug: null

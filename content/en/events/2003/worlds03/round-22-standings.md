@@ -2,7 +2,6 @@
 id: hj0t4xf1
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-22-standings
 title: Round 22 Standings
 published: null
 column_slug: null

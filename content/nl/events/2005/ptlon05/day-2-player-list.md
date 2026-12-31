@@ -2,7 +2,6 @@
 id: fyrhgf0x
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

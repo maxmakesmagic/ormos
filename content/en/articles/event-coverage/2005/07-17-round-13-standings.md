@@ -2,7 +2,6 @@
 id: hms65729
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-13-standings
 title: Round 13 Standings
 published: '2005-07-17'
 column_slug: event-coverage

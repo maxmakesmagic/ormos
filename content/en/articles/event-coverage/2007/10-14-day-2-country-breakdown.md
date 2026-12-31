@@ -2,7 +2,6 @@
 id: ewck9afh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: '2007-10-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vq0cebys
 kind: event
 lang: en
-path: /en/events/2017/standard-ptq-2017-05-14/standard-ptq
 title: Standard PTQ
 published: '2017-05-14'
 column_slug: null

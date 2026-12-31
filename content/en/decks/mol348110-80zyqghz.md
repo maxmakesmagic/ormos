@@ -2,7 +2,6 @@
 id: 80zyqghz
 kind: deck
 lang: en
-path: /en/decks/mol348110-80zyqghz
 title: Magic Online Premier Event Top 8 Decklists (mol348110)
 published: null
 event_code: null

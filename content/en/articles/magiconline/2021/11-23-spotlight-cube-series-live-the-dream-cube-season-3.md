@@ -2,7 +2,6 @@
 id: w3r1a9zq
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-23-spotlight-cube-series-live-the-dream-cube-season-3
 title: Spotlight Cube Series – Live the Dream Cube Season 3
 published: '2021-11-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ahezhwj3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-8-standings
 title: Round 8 Standings
 published: '2005-09-02'
 column_slug: event-coverage

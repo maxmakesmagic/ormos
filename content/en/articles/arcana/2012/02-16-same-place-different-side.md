@@ -2,7 +2,6 @@
 id: 6spz8hcw
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-16-same-place-different-side
 title: Same Place, Different Side
 published: '2012-02-16'
 column_slug: arcana

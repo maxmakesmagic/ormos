@@ -2,7 +2,6 @@
 id: fr2wgkh6
 kind: event
 lang: en
-path: /en/events/2014/ptktk/round-16-feature-match
 title: ROUND 16 FEATURE MATCH
 published: '2014-10-12'
 column_slug: null

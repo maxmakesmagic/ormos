@@ -2,7 +2,6 @@
 id: dqsf1zpw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-12-raphael-levy-vs-olivier-ruel
 title: 'Round 12: Raphaël Lévy vs. Olivier Ruel'
 published: '2002-04-07'
 column_slug: event-coverage

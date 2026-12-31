@@ -2,7 +2,6 @@
 id: 1c39m78z
 kind: event
 lang: en
-path: /en/events/2018/2018wc/world-championship-standard-metagame-breakdown
 title: World Championship Standard Metagame Breakdown
 published: '2018-09-21'
 column_slug: null

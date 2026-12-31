@@ -2,7 +2,6 @@
 id: 5099f3b6
 kind: event
 lang: nl
-path: /nl/events/2013/gpoak13/grand-prix-oakland-round-9-pairings
 title: Grand Prix Oakland Round 9 Pairings
 published: '2013-08-24'
 column_slug: null

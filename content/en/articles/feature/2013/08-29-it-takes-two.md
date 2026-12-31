@@ -2,7 +2,6 @@
 id: 0yk1grdq
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-29-it-takes-two
 title: It Takes Two
 published: '2013-08-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a95d2ded
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-japanese-deck-updates
 title: 'Feature: Japanese Deck Updates'
 published: '2005-10-29'
 column_slug: event-coverage

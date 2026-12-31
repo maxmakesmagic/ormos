@@ -2,7 +2,6 @@
 id: 6gc0eq5t
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/round-10-results
 title: Round 10 Results
 published: '2015-10-25'
 column_slug: null

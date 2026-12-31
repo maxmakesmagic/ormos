@@ -2,7 +2,6 @@
 id: p4zp1vww
 kind: event
 lang: en
-path: /en/events/2009/worlds09/deck-lists-top-4-national-teams
 title: 'Deck Lists: Top 4 National Teams'
 published: '2009-11-21'
 column_slug: null

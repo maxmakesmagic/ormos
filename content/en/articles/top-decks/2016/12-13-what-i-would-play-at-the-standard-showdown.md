@@ -2,7 +2,6 @@
 id: j3ga7e3r
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-13-what-i-would-play-at-the-standard-showdown
 title: What I Would Play at the Standard Showdown
 published: '2016-12-13'
 column_slug: top-decks

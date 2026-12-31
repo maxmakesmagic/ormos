@@ -2,7 +2,6 @@
 id: 5ky9x43q
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/03-17-grand-prix-utrecht-round-16-pairings
 title: Grand Prix Utrecht Round 16 Pairings
 published: '2013-03-17'
 column_slug: event-coverage

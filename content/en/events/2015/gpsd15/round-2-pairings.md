@@ -2,7 +2,6 @@
 id: b623w0m5
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-08'
 column_slug: null

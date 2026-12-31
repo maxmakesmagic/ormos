@@ -2,7 +2,6 @@
 id: 5z6yq72e
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-feature-thailand-of-hope-and-glory
 title: 'World Magic Cup 2012 Feature: Thailand of Hope and Glory'
 published: '2012-08-17'
 column_slug: null

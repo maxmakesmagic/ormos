@@ -2,7 +2,6 @@
 id: 2y9pgb59
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-18-announcing-duel-decks-venser-vs-koth
 title: 'Announcing Duel Decks: Venser vs. Koth'
 published: '2011-08-18'
 column_slug: arcana

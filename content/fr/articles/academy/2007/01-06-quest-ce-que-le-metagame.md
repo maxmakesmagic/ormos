@@ -2,7 +2,6 @@
 id: b5edmead
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/01-06-quest-ce-que-le-metagame
 title: Qu'est-ce que le metagame ?
 published: '2007-01-06'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: cntmd2hq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-standings-by-team-3
 title: Round 1 Standings (by Team)
 published: null
 column_slug: event-coverage

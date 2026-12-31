@@ -2,7 +2,6 @@
 id: czqf7mkw
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

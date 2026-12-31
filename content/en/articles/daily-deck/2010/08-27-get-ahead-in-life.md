@@ -2,7 +2,6 @@
 id: kjy4xt92
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-27-get-ahead-in-life
 title: Get Ahead in life
 published: '2010-08-27'
 column_slug: daily-deck

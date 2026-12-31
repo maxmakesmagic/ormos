@@ -2,7 +2,6 @@
 id: wjnz8jea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-spotlight-draft-draft-3-pod-1
 title: 'Spotlight Draft: Draft 3, Pod 1'
 published: '2000-01-01'
 column_slug: event-coverage

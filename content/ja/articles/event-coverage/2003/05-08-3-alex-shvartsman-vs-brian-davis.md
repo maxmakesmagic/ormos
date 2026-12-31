@@ -2,7 +2,6 @@
 id: v3800ap3
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2003/05-08-3-alex-shvartsman-vs-brian-davis
 title: 'ラウンド 3: Alex Shvartsman vs. Brian Davis'
 published: '2003-05-08'
 column_slug: event-coverage

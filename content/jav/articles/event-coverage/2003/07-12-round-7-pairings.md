@@ -2,7 +2,6 @@
 id: w7ac0smh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-7-pairings
 title: Round 7 Pairings
 published: '2003-07-12'
 column_slug: event-coverage

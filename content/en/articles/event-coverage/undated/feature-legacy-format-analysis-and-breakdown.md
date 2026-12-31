@@ -2,7 +2,6 @@
 id: qstjhk2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-legacy-format-analysis-and-breakdown
 title: 'Feature: Legacy Format Analysis and Breakdown'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gd46ag3f
 kind: event
 lang: en
-path: /en/events/2015/gppra15/semifinals-peter-vieren-vs-davor-detecnik
 title: 'Semifinals: Peter Vieren vs. Davor Detecnik'
 published: '2015-08-30'
 column_slug: null

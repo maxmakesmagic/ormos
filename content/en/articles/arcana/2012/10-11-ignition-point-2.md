@@ -2,7 +2,6 @@
 id: qhs1h9zq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-11-ignition-point-2
 title: Ignition Point
 published: '2012-10-11'
 column_slug: arcana

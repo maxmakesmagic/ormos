@@ -2,7 +2,6 @@
 id: w4cm6gxh
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-lucien-buis-draft
 title: Lucien Bui's Draft
 published: '2000-01-01'
 column_slug: event-coverage

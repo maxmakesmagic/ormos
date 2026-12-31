@@ -2,7 +2,6 @@
 id: thx2pv98
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-saturday-11-25-a-m-deck-tech-drafting-with-haibing-hu
 title: 'Saturday, 11:25 a.m.: Deck Tech – Drafting with Haibing Hu'
 published: '2011-08-06'
 column_slug: event-coverage

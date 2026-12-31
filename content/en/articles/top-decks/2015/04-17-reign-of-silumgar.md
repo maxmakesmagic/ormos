@@ -2,7 +2,6 @@
 id: s17zr9x9
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/04-17-reign-of-silumgar
 title: Reign of Silumgar
 published: '2015-04-17'
 column_slug: top-decks

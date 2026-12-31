@@ -2,7 +2,6 @@
 id: 910ty6am
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/feature-match-round-9-vs
 title: Feature Match Round 9 小野田倫久 vs. 浅原晃
 published: '2002-06-01'
 column_slug: null

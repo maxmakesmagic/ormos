@@ -2,7 +2,6 @@
 id: efqtdh8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-tsuyoshi-ikeda-vs-masaya-mori
 title: 'Round 3 Feature Match: Tsuyoshi Ikeda vs. Masaya Mori'
 published: '2000-01-01'
 column_slug: event-coverage

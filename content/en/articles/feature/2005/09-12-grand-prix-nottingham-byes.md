@@ -2,7 +2,6 @@
 id: n6d21xwa
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-12-grand-prix-nottingham-byes
 title: Grand Prix Nottingham Byes
 published: '2005-09-12'
 column_slug: feature

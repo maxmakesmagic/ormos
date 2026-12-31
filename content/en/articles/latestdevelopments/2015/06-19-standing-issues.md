@@ -2,7 +2,6 @@
 id: ngxm5e2v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/06-19-standing-issues
 title: Standing Issues
 published: '2015-06-19'
 column_slug: latestdevelopments

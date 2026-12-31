@@ -2,7 +2,6 @@
 id: 0y10d98a
 kind: event
 lang: en
-path: /en/events/2007/spnat06/2006-spain-nationals-top-8-decklists
 title: '2006 Spain Nationals: Top 8 Decklists'
 published: null
 column_slug: null

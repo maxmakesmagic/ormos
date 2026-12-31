@@ -2,7 +2,6 @@
 id: dr82kcxa
 kind: event
 lang: en
-path: /en/events/2003/ky03/door-prizes-from-the-ky-open
 title: Door prizes from the KY Open
 published: null
 column_slug: null

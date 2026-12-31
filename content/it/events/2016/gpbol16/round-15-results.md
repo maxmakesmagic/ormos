@@ -2,7 +2,6 @@
 id: 652yzvns
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-03-06'
 column_slug: null

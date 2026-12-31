@@ -2,7 +2,6 @@
 id: 04avzp9j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-28-jund-goblins
 title: Jund Goblins
 published: '2008-10-28'
 column_slug: daily-deck

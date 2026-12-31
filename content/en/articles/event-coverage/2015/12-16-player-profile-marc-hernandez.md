@@ -2,7 +2,6 @@
 id: 96mrxjvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-player-profile-marc-hernandez
 title: 'Player Profile: Marc Hernandez'
 published: '2015-12-16'
 column_slug: event-coverage

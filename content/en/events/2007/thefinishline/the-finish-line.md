@@ -2,7 +2,6 @@
 id: m406mrck
 kind: event
 lang: en
-path: /en/events/2007/thefinishline/the-finish-line
 title: The Finish Line
 published: '2006-12-22'
 column_slug: null

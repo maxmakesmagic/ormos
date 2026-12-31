@@ -2,7 +2,6 @@
 id: 0qf0954r
 kind: event
 lang: de
-path: /de/events/2013/gpant13/grand-prix-antwerp-2013-round-4-results
 title: Grand Prix Antwerp 2013 Round 4 Results
 published: '2013-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zsejpge7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-29-cruel-and-unusual
 title: Cruel and Unusual
 published: '2008-10-29'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: vmg6s4t4
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-avalon-game-arena-san-pedro-san-jose-costa-rica
 title: 'Rise of the Eldrazi Game Day: Avalon Game Arena, San Pedro San Jose, Costa
   Rica'
 published: null

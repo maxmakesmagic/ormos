@@ -2,7 +2,6 @@
 id: 4mhsj5th
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-6-standings
 title: Grand Prix ManilaRound 6 Standings
 published: '2012-06-16'
 column_slug: event-coverage

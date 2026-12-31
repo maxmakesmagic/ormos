@@ -2,7 +2,6 @@
 id: 8her90r0
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-08-grand-prixkitakyushu-2009-trials
 title: Grand Prix—Kitakyushu 2009 Trials
 published: '2009-09-08'
 column_slug: feature

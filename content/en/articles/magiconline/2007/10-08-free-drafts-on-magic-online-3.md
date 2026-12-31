@@ -2,7 +2,6 @@
 id: y35py5hs
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/10-08-free-drafts-on-magic-online-3
 title: Free Drafts on Magic Online 3
 published: '2007-10-08'
 column_slug: magiconline

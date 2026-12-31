@@ -2,7 +2,6 @@
 id: cew7zxq0
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-11-results
 title: 'France Nationals: Round 11 Results'
 published: '2011-07-23'
 column_slug: null

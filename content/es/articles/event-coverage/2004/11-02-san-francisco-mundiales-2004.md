@@ -2,7 +2,6 @@
 id: k26hddfh
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/11-02-san-francisco-mundiales-2004
 title: San Francisco – Mundiales 2004
 published: '2004-11-02'
 column_slug: event-coverage

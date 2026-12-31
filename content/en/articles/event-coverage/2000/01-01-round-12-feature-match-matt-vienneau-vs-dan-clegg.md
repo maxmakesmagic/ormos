@@ -2,7 +2,6 @@
 id: 91w5rh40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-matt-vienneau-vs-dan-clegg
 title: 'Round 12 Feature Match: Matt Vienneau vs. Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

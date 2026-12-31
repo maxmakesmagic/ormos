@@ -2,7 +2,6 @@
 id: 2f342djz
 kind: event
 lang: tgl
-path: /tgl/events/2005/jpnat05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

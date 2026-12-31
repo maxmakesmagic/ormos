@@ -2,7 +2,6 @@
 id: xf1vj4t2
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-finals-takashi-boku-vs-ryousuke-kasuga
 title: FINALS - TAKASHI BOKU VS. RYOUSUKE KASUGA
 published: '2014-04-13'
 column_slug: feature

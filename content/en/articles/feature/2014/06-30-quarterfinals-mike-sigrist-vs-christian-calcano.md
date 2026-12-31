@@ -2,7 +2,6 @@
 id: qhjknvtk
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-quarterfinals-mike-sigrist-vs-christian-calcano
 title: 'QUARTERFINALS: MIKE SIGRIST VS. CHRISTIAN CALCANO'
 published: '2014-06-30'
 column_slug: feature

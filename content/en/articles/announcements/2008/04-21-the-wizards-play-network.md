@@ -2,7 +2,6 @@
 id: nsb3nv9a
 kind: article
 lang: en
-path: /en/articles/announcements/2008/04-21-the-wizards-play-network
 title: The Wizards Play Network
 published: '2008-04-21'
 column_slug: announcements

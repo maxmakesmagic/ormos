@@ -2,7 +2,6 @@
 id: 7bw10jdk
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2022-03-27/vintage-challenge
 title: Vintage Challenge
 published: '2022-03-27'
 column_slug: null

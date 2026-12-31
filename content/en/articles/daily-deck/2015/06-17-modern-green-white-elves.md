@@ -2,7 +2,6 @@
 id: cs47r52w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-17-modern-green-white-elves
 title: Modern Green-White Elves
 published: '2015-06-17'
 column_slug: daily-deck

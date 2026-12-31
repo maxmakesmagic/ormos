@@ -2,7 +2,6 @@
 id: 07efj708
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/02-17-tiny-leaders-big-fun
 title: Tiny Leaders, Big Fun
 published: '2015-02-17'
 column_slug: reconstructed

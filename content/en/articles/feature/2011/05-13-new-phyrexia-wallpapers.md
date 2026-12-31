@@ -2,7 +2,6 @@
 id: g5a0g6pw
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-13-new-phyrexia-wallpapers
 title: New Phyrexia Wallpapers
 published: '2011-05-13'
 column_slug: feature

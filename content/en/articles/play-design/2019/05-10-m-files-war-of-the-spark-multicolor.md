@@ -2,7 +2,6 @@
 id: hj37er6g
 kind: article
 lang: en
-path: /en/articles/play-design/2019/05-10-m-files-war-of-the-spark-multicolor
 title: 'M-Files: War of the Spark – Multicolor'
 published: '2019-05-10'
 column_slug: play-design

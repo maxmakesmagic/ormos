@@ -2,7 +2,6 @@
 id: 2s0b5h5c
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-06-2011-australia-national-championship
 title: 2011 Australia National Championship
 published: '2009-04-06'
 column_slug: feature

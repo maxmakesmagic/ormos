@@ -2,7 +2,6 @@
 id: dbdex95g
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-16-draft-simulator-05-16-2011
 title: 'Draft Simulator: 05/16/2011'
 published: '2011-05-16'
 column_slug: feature

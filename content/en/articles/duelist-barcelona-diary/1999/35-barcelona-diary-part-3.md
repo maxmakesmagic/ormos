@@ -2,7 +2,6 @@
 id: 8081ba05
 kind: article
 lang: en
-path: /en/articles/duelist-barcelona-diary/1999/35-barcelona-diary-part-3
 title: 'Barcelona Diary, Part 3: The brains in Spain play mainly Duplicate games'
 published: '1999'
 column_slug: duelist-barcelona-diary

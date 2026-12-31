@@ -2,7 +2,6 @@
 id: p521dsgg
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/iona-round-8-results
 title: IONA ROUND 8 RESULTS
 published: '2015-05-30'
 column_slug: null

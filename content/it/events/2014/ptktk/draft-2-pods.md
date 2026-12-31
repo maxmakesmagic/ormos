@@ -2,7 +2,6 @@
 id: 7jgkdbt1
 kind: event
 lang: it
-path: /it/events/2014/ptktk/draft-2-pods
 title: DRAFT 2 PODS
 published: '2014-10-11'
 column_slug: null

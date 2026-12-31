@@ -2,7 +2,6 @@
 id: s2ena61e
 kind: event
 lang: en
-path: /en/events/2011/gplon11/grand-prix-london-round-1-green-pairings
 title: Grand Prix London Round 1 Green Pairings
 published: '2011-04-29'
 column_slug: null

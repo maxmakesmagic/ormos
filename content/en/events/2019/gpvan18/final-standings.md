@@ -2,7 +2,6 @@
 id: s6yy2j6w
 kind: event
 lang: en
-path: /en/events/2019/gpvan18/final-standings
 title: Final Standings
 published: '2019-01-02'
 column_slug: null

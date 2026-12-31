@@ -2,7 +2,6 @@
 id: k1ac4t7c
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gtvvr6w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-03-final-standings
 title: Final Standings
 published: '2018-09-03'
 column_slug: event-coverage

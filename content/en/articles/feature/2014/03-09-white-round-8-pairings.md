@@ -2,7 +2,6 @@
 id: a5k66w26
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-8-pairings
 title: WHITE ROUND 8 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

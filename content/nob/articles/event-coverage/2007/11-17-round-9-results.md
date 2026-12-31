@@ -2,7 +2,6 @@
 id: 49mbzbvp
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-17-round-9-results
 title: Round 9 Results
 published: '2007-11-17'
 column_slug: event-coverage

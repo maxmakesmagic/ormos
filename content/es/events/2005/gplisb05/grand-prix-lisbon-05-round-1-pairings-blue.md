@@ -2,7 +2,6 @@
 id: qp8f17zc
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-1-pairings-blue
 title: Grand Prix Lisbon 05 - Round 1 Pairings (Blue)
 published: null
 column_slug: null

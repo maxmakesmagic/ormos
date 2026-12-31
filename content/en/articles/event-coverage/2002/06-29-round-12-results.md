@@ -2,7 +2,6 @@
 id: 4x97vn5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-12-results
 title: Round 12 Results
 published: '2002-06-29'
 column_slug: event-coverage

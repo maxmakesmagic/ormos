@@ -2,7 +2,6 @@
 id: e4crysyh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-sunday-1-11-p-m-day-two-metagame-breakdown
 title: Sunday, 1:11 p.m. – Day Two Metagame Breakdown
 published: '2014-01-19'
 column_slug: event-coverage

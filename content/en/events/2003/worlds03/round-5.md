@@ -2,7 +2,6 @@
 id: 95vnkjs3
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-5
 title: 'Round 5:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: takf4rzw
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/sealed-deck-olivier-ruel
 title: 'Sealed Deck: Olivier Ruel'
 published: null
 column_slug: null

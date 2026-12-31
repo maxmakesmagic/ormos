@@ -2,7 +2,6 @@
 id: n490b2tk
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-3-results
 title: ROUND 3 RESULTS
 published: '2014-11-01'
 column_slug: null

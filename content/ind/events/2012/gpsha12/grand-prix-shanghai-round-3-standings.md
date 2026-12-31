@@ -2,7 +2,6 @@
 id: 08hwj8eq
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-round-3-standings
 title: Grand Prix Shanghai Round 3 Standings
 published: '2012-07-28'
 column_slug: null

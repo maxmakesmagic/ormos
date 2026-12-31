@@ -2,7 +2,6 @@
 id: jcjypc4x
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/semifinals-alexander-hayne-vs-bartomie-lewandowski
 title: 'Semifinals: Alexander Hayne vs. Bartłomie Lewandowski'
 published: '2015-04-19'
 column_slug: null

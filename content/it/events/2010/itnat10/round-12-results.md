@@ -2,7 +2,6 @@
 id: hk7bp9gx
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-12-results
 title: Round 12 Results
 published: '2010-08-01'
 column_slug: null

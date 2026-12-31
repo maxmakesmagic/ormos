@@ -2,7 +2,6 @@
 id: bfee2hz7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/05-14-witnessing-creation
 title: Witnessing Creation
 published: '2004-05-14'
 column_slug: latestdevelopments

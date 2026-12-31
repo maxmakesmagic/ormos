@@ -2,7 +2,6 @@
 id: gspb7zxy
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-05-27'
 column_slug: null

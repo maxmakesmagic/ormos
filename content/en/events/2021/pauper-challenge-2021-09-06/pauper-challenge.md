@@ -2,7 +2,6 @@
 id: vkvezb82
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-09-06/pauper-challenge
 title: Pauper Challenge
 published: '2021-09-06'
 column_slug: null

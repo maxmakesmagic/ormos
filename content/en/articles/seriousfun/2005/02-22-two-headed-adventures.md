@@ -2,7 +2,6 @@
 id: tds2n4qk
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/02-22-two-headed-adventures
 title: Two-Headed Adventures!
 published: '2005-02-22'
 column_slug: seriousfun

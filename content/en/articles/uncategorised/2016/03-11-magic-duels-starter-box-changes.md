@@ -2,7 +2,6 @@
 id: hzpfsv9q
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/03-11-magic-duels-starter-box-changes
 title: Magic Duels Starter Box Changes
 published: '2016-03-11'
 column_slug: uncategorised

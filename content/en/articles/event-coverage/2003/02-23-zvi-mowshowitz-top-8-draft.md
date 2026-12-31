@@ -2,7 +2,6 @@
 id: ff8yk9cy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-zvi-mowshowitz-top-8-draft
 title: Zvi Mowshowitz – Top 8 Draft
 published: '2003-02-23'
 column_slug: event-coverage

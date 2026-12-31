@@ -2,7 +2,6 @@
 id: 2219pddd
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-06-29'
 column_slug: null

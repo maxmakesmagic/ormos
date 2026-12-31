@@ -2,7 +2,6 @@
 id: pjyy9xsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-5-carlos-barrado-vs-raul-mestre
 title: 'Round 5: Carlos Barrado vs. Raul Mestre'
 published: '2002-03-23'
 column_slug: event-coverage

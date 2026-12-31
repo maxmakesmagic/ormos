@@ -2,7 +2,6 @@
 id: e9abja2e
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/07-21-gifts-forgiven
 title: Gifts Forgiven
 published: '2005-07-21'
 column_slug: swimmingwithsharks

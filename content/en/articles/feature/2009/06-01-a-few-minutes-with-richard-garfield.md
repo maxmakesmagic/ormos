@@ -2,7 +2,6 @@
 id: 9bg4rcbm
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-01-a-few-minutes-with-richard-garfield
 title: A Few Minutes With Richard Garfield
 published: '2009-06-01'
 column_slug: feature

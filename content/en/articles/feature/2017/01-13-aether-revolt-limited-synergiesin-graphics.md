@@ -2,7 +2,6 @@
 id: w9se7zbh
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-13-aether-revolt-limited-synergiesin-graphics
 title: Aether Revolt Limited Synergies—In Graphics
 published: '2017-01-13'
 column_slug: feature

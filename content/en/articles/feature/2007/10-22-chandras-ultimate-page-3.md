@@ -2,7 +2,6 @@
 id: jbk7665s
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate-page-3
 title: Chandra's Ultimate Page 3
 published: '2007-10-22'
 column_slug: feature

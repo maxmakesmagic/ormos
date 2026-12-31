@@ -2,7 +2,6 @@
 id: w5hdg32b
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-09-08/legacy-daily
 title: Legacy Daily
 published: '2015-09-08'
 column_slug: null

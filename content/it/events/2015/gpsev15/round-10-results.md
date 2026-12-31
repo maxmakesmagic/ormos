@@ -2,7 +2,6 @@
 id: evgacpnc
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-02-15'
 column_slug: null

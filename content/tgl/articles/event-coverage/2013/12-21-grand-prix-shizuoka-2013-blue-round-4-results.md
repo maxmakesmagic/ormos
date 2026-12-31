@@ -2,7 +2,6 @@
 id: 7hpb7zc7
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/12-21-grand-prix-shizuoka-2013-blue-round-4-results
 title: Grand Prix Shizuoka 2013 Blue Round 4 Results
 published: '2013-12-21'
 column_slug: event-coverage

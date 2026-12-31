@@ -2,7 +2,6 @@
 id: thayc1k5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-where-is-mike-long
 title: Where is Mike Long?
 published: '2000-01-01'
 column_slug: event-coverage

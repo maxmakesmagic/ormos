@@ -2,7 +2,6 @@
 id: m7hs2wjc
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-17-will-you-be-the-most-wanted-player
 title: Will You Be the Most Wanted Player?
 published: '2024-04-17'
 column_slug: announcements

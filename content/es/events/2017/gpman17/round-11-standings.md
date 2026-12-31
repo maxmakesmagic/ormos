@@ -2,7 +2,6 @@
 id: pvxz9799
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-06-04'
 column_slug: null

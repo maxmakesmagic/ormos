@@ -2,7 +2,6 @@
 id: hnyfqe97
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-zendikar
 title: ZENDIKAR
 published: '2013-09-18'
 column_slug: feature

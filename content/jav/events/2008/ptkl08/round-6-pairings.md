@@ -2,7 +2,6 @@
 id: saq3k7xp
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tnmxb5cv
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-3-pairings
 title: Grand Prix Toronto Round 3 Pairings
 published: '2012-12-08'
 column_slug: null

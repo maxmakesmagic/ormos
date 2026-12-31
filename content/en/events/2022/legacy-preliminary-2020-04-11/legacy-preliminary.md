@@ -2,7 +2,6 @@
 id: pyk2cgq8
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-04-11/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-04-11'
 column_slug: null

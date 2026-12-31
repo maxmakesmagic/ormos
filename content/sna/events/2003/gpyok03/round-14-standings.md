@@ -2,7 +2,6 @@
 id: ptx5kx25
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

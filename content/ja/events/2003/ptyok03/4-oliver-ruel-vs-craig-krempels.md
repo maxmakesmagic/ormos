@@ -2,7 +2,6 @@
 id: p91td4bc
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/4-oliver-ruel-vs-craig-krempels
 title: 'ラウンド 4: Oliver Ruel vs. Craig Krempels'
 published: null
 column_slug: null

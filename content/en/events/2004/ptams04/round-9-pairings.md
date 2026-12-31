@@ -2,7 +2,6 @@
 id: bashvfsq
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

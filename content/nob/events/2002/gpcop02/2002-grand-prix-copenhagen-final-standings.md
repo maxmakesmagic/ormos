@@ -2,7 +2,6 @@
 id: s95n4xxx
 kind: event
 lang: nob
-path: /nob/events/2002/gpcop02/2002-grand-prix-copenhagen-final-standings
 title: 2002 Grand Prix Copenhagen Final Standings
 published: null
 column_slug: null

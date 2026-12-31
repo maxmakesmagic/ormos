@@ -2,7 +2,6 @@
 id: s57djjde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-juan-reutter-vs-matias-gabrenja
 title: 'Quarterfinals: Juan Reutter vs. Matias Gabrenja'
 published: '2000-01-01'
 column_slug: event-coverage

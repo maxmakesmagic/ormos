@@ -2,7 +2,6 @@
 id: w6711esb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-7-standings
 title: Round 7 Standings
 published: '2002-09-28'
 column_slug: event-coverage

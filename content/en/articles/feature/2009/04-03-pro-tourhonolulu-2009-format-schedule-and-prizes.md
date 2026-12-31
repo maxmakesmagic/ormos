@@ -2,7 +2,6 @@
 id: cwq9v1dj
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-03-pro-tourhonolulu-2009-format-schedule-and-prizes
 title: Pro Tour–Honolulu 2009 Format, Schedule, and Prizes
 published: '2009-04-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rtt0h3ag
 kind: event
 lang: en
-path: /en/events/2015/gppra15/quick-questions-3-how-does-your-deck-handle-hangarback-walker
 title: 'Quick Questions #3: How does your deck handle Hangarback Walker?'
 published: '2015-08-30'
 column_slug: null

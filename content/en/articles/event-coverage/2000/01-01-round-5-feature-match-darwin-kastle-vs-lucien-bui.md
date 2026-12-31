@@ -2,7 +2,6 @@
 id: 6wwmv6rs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-darwin-kastle-vs-lucien-bui
 title: 'Round 5 Feature Match: Darwin Kastle vs. Lucien Bui'
 published: '2000-01-01'
 column_slug: event-coverage

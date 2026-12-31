@@ -2,7 +2,6 @@
 id: 317n2j36
 kind: event
 lang: en
-path: /en/events/2013/gpcal13/grand-prix-calgary-2013-day-2-coverage
 title: Grand Prix Calgary 2013 Day 2 Coverage
 published: '2013-07-28'
 column_slug: null

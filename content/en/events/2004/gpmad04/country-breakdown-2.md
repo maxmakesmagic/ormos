@@ -2,7 +2,6 @@
 id: mxvgm4wj
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/country-breakdown-2
 title: Country Breakdown
 published: null
 column_slug: null

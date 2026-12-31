@@ -2,7 +2,6 @@
 id: r5c947ax
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/from-the-vault-annihilation-card-set-archive-products-game-info
 title: 'FROM THE VAULT: ANNIHILATION - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

@@ -2,7 +2,6 @@
 id: 67ayc94y
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-16-morningtide-update-bulletin
 title: Morningtide Update Bulletin
 published: '2008-01-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w003a391
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-stephan-schwarz
 title: Stephan Schwarz
 published: '2014-12-11'
 column_slug: decks

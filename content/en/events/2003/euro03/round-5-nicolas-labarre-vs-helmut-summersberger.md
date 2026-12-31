@@ -2,7 +2,6 @@
 id: dtj951ge
 kind: event
 lang: en
-path: /en/events/2003/euro03/round-5-nicolas-labarre-vs-helmut-summersberger
 title: 'Round 5: Nicolas Labarre vs. Helmut Summersberger'
 published: null
 column_slug: null

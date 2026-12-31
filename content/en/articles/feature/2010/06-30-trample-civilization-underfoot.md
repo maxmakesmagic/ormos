@@ -2,7 +2,6 @@
 id: 4zjw67z7
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-30-trample-civilization-underfoot
 title: Trample Civilization Underfoot
 published: '2010-06-30'
 column_slug: feature

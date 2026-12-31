@@ -2,7 +2,6 @@
 id: 8z5wa95e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/09-04-wilds-of-eldraine-vision-design-handoff-document-part-2
 title: Wilds of Eldraine Vision Design Handoff Document, Part 2
 published: '2023-09-04'
 column_slug: makingmagic

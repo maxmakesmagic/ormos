@@ -2,7 +2,6 @@
 id: hepdgf6e
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-04-updating-the-list-for-modern-horizons-2
 title: Updating The List for Modern Horizons 2
 published: '2021-06-04'
 column_slug: feature

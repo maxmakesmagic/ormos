@@ -2,7 +2,6 @@
 id: j57bnfhy
 kind: deck
 lang: en
-path: /en/decks/mol360235-j57bnfhy
 title: Magic Online Premier Event Top 8 Decklists (mol360235)
 published: null
 event_code: null

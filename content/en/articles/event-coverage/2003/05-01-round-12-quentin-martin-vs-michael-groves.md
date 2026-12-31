@@ -2,7 +2,6 @@
 id: 679hvx9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-round-12-quentin-martin-vs-michael-groves
 title: 'Round 12: Quentin Martin vs Michael Groves'
 published: '2003-05-01'
 column_slug: event-coverage

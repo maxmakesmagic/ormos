@@ -2,7 +2,6 @@
 id: wh94mwbq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/04-07-amonkhet-in-standard
 title: Amonkhet in Standard
 published: '2017-04-07'
 column_slug: latestdevelopments

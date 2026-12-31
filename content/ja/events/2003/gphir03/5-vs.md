@@ -2,7 +2,6 @@
 id: n0pzesn6
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/5-vs
 title: 'ラウンド 5: 中村聡 vs. 信下淳'
 published: null
 column_slug: null

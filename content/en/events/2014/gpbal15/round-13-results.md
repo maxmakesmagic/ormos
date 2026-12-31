@@ -2,7 +2,6 @@
 id: 91124gpd
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-12-14'
 column_slug: null

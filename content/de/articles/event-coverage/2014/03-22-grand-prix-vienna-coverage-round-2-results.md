@@ -2,7 +2,6 @@
 id: wwd8wm0c
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-22-grand-prix-vienna-coverage-round-2-results
 title: Grand Prix Vienna Coverage Round 2 Results
 published: '2014-03-22'
 column_slug: event-coverage

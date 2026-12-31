@@ -2,7 +2,6 @@
 id: 0c54712q
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-5-results
 title: GROUP 2, ROUND 5 RESULTS
 published: '2014-12-13'
 column_slug: null

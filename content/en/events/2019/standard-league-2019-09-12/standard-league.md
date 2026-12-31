@@ -2,7 +2,6 @@
 id: 9qkbe2fx
 kind: event
 lang: en
-path: /en/events/2019/standard-league-2019-09-12/standard-league
 title: Standard League
 published: '2019-09-12'
 column_slug: null

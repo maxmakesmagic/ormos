@@ -2,7 +2,6 @@
 id: 9e8fcvqa
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-4-standings
 title: Round 4 Standings
 published: '2018-10-31'
 column_slug: null

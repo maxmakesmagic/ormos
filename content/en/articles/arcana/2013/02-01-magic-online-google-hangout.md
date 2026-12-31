@@ -2,7 +2,6 @@
 id: h0zn4nb9
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-01-magic-online-google-hangout
 title: Magic Online Google+ Hangout
 published: '2013-02-01'
 column_slug: arcana

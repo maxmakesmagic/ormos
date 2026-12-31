@@ -2,7 +2,6 @@
 id: af3tacvg
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ghec8vtm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-gp-london-top-8-profiles
 title: 'GP London: Top 8 Profiles'
 published: '2003-08-24'
 column_slug: event-coverage

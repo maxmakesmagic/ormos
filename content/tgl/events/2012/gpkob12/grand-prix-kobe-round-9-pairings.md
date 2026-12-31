@@ -2,7 +2,6 @@
 id: 4p3dmdpc
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-9-pairings
 title: Grand Prix Kobe Round 9 Pairings
 published: '2012-02-18'
 column_slug: null

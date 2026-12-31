@@ -2,7 +2,6 @@
 id: d1pv2jcf
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-7-results
 title: Grand Prix Baltimore Round 7 Results
 published: '2012-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dq42twjc
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-12-paulo-vitor-damo-da-rosa-blue-black-control-vs-makihito-mihara-black
 title: 'Round 12: Paulo Vitor Damo da Rosa (Blue-Black Control) vs. Makihito Mihara
   (Black-Green Constellation)'
 published: '2015-04-11'

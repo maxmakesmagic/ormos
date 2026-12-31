@@ -2,7 +2,6 @@
 id: vmnpyaqz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-27-standard-premier-80969009
 title: 'Standard Premier #80969009'
 published: '2009-12-27'
 column_slug: magic-online-results

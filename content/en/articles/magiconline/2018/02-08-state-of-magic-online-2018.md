@@ -2,7 +2,6 @@
 id: ye4ysb5c
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/02-08-state-of-magic-online-2018
 title: State of Magic Online 2018
 published: '2018-02-08'
 column_slug: magiconline

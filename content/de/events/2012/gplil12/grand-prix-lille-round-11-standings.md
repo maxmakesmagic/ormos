@@ -2,7 +2,6 @@
 id: 03gh7ggt
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-11-standings
 title: Grand Prix Lille Round 11 Standings
 published: '2012-03-04'
 column_slug: null

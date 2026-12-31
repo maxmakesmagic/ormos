@@ -2,7 +2,6 @@
 id: 4w25zrf6
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-13-zendikar
 title: Zendikar
 published: '2010-04-13'
 column_slug: feature

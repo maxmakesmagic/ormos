@@ -2,7 +2,6 @@
 id: m8bhe7r7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-01-myr-reversal
 title: Myr Reversal
 published: '2010-10-01'
 column_slug: daily-deck

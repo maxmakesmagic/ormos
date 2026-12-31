@@ -2,7 +2,6 @@
 id: vh09s46c
 kind: event
 lang: en
-path: /en/events/2014/gpsha14/one-puzzle-two-cities
 title: ONE PUZZLE, TWO CITIES
 published: '2014-10-05'
 column_slug: null

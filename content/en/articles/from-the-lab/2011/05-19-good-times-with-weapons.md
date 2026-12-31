@@ -2,7 +2,6 @@
 id: 99wzk8pd
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/05-19-good-times-with-weapons
 title: Good Times With Weapons
 published: '2011-05-19'
 column_slug: from-the-lab

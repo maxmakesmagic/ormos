@@ -2,7 +2,6 @@
 id: pd18rytn
 kind: article
 lang: en
-path: /en/articles/feature/undated/team-finals-jon-finkel-usa-vs-ryan-fuller-canada-2
 title: Team Finals Jon Finkel (USA) vs. Ryan Fuller (Canada)
 published: null
 column_slug: feature

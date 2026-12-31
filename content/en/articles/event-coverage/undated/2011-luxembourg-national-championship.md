@@ -2,7 +2,6 @@
 id: vyv0k01y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-luxembourg-national-championship
 title: 2011 Luxembourg National Championship
 published: null
 column_slug: event-coverage

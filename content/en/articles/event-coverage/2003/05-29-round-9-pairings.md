@@ -2,7 +2,6 @@
 id: 41sqh7ts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-round-9-pairings
 title: Round 9 Pairings
 published: '2003-05-29'
 column_slug: event-coverage

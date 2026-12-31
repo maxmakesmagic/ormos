@@ -2,7 +2,6 @@
 id: 2dhc1fyg
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-round-9-standings
 title: Round 9 Standings
 published: '2007-10-28'
 column_slug: event-coverage

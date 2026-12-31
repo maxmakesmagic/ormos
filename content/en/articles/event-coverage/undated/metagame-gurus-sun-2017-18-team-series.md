@@ -2,7 +2,6 @@
 id: vaj7gkv9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/metagame-gurus-sun-2017-18-team-series
 title: Metagame Gurus Sun | 2017-18 Team Series
 published: null
 column_slug: event-coverage

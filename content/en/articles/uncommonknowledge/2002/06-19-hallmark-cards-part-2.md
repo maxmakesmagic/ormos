@@ -2,7 +2,6 @@
 id: ayc0avxp
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/06-19-hallmark-cards-part-2
 title: Hallmark Cards, Part 2
 published: '2002-06-19'
 column_slug: uncommonknowledge

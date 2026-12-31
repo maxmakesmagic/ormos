@@ -2,7 +2,6 @@
 id: cv592w2c
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-18-tips-for-young-judges
 title: Tips for Young Judges
 published: '2000-07-18'
 column_slug: feature

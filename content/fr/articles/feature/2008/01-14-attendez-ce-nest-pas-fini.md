@@ -2,7 +2,6 @@
 id: wt7skbwp
 kind: article
 lang: fr
-path: /fr/articles/feature/2008/01-14-attendez-ce-nest-pas-fini
 title: Attendez, ce n'est pas fini !
 published: '2008-01-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: p603ezqw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-5-dirk-baberowski-vs-gary-wise
 title: 'Round 5: Dirk Baberowski vs. Gary Wise'
 published: '2003-05-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hzb7rynj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-27-lets-start-a-riot
 title: Let's Start a Riot
 published: '2012-09-27'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6mp8fv11
 kind: event
 lang: en
-path: /en/events/2007/07gameday-sweepstakes/magic-game-day-sweepstakes-official-rules
 title: Magic Game Day Sweepstakes Official Rules
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2z3g9403
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/09-02-closing-the-books-on-standard
 title: Closing the Books on Standard
 published: '2004-09-02'
 column_slug: theweekthatwas

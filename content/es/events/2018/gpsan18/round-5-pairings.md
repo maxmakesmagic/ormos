@@ -2,7 +2,6 @@
 id: ta8rjf52
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-03-08'
 column_slug: null

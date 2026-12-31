@@ -2,7 +2,6 @@
 id: cebaq76t
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-18-extended-daily-96552810
 title: 'Extended Daily #96552810'
 published: '2010-02-18'
 column_slug: magic-online-results

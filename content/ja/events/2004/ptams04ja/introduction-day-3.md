@@ -2,7 +2,6 @@
 id: 69w52mzd
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/introduction-day-3
 title: Introduction - Day 3
 published: null
 column_slug: null

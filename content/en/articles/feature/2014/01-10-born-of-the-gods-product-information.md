@@ -2,7 +2,6 @@
 id: xse0qgdh
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-born-of-the-gods-product-information
 title: Born of the Gods Product Information
 published: '2014-01-10'
 column_slug: feature

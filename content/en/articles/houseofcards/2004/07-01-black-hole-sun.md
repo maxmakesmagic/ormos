@@ -2,7 +2,6 @@
 id: 5rj4jxwy
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/07-01-black-hole-sun
 title: Black Hole Sun
 published: '2004-07-01'
 column_slug: houseofcards

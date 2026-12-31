@@ -2,7 +2,6 @@
 id: 018vgz53
 kind: event
 lang: en
-path: /en/events/2004/worlds04/nuijten-nassif-dominate-worlds
 title: Nuijten, Nassif dominate Worlds
 published: null
 column_slug: null

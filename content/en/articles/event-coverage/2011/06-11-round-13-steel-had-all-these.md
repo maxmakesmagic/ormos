@@ -2,7 +2,6 @@
 id: 3wn4hfgc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-round-13-steel-had-all-these
 title: 'Round 13: Steel Had All These'
 published: '2011-06-11'
 column_slug: event-coverage

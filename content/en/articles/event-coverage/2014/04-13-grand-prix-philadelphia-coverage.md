@@ -2,7 +2,6 @@
 id: mb2z3h4v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-13-grand-prix-philadelphia-coverage
 title: Grand Prix Philadelphia Coverage
 published: '2014-04-13'
 column_slug: event-coverage

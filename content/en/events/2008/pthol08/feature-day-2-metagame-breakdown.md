@@ -2,7 +2,6 @@
 id: ydwxkzx1
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-day-2-metagame-breakdown
 title: 'Feature: Day 2 Metagame Breakdown'
 published: null
 column_slug: null

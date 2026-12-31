@@ -2,7 +2,6 @@
 id: 9myn3she
 kind: event
 lang: en
-path: /en/events/2018/gpden18/top-4-profiles-of-grand-prix-denver-2018
 title: Top 4 Profiles of Grand Prix Denver 2018
 published: '2018-10-15'
 column_slug: null

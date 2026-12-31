@@ -2,7 +2,6 @@
 id: kwtt2495
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-16-sketches-thunderheads
 title: 'Sketches: Thunderheads'
 published: '2006-03-16'
 column_slug: arcana

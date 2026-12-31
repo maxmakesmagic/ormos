@@ -2,7 +2,6 @@
 id: axmnr25h
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-09-eighth-edition-rollout-scourge
 title: Eighth Edition Rollout - Scourge
 published: '2003-06-09'
 column_slug: eighthedition

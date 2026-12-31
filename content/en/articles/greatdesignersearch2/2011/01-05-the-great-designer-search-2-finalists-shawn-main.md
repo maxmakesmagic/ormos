@@ -2,7 +2,6 @@
 id: 1pb5aaym
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2011/01-05-the-great-designer-search-2-finalists-shawn-main
 title: 'The Great Designer Search 2 Finalists: Shawn Main'
 published: '2011-01-05'
 column_slug: greatdesignersearch2

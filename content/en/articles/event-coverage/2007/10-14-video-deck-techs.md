@@ -2,7 +2,6 @@
 id: sw1ybqkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-14-video-deck-techs
 title: Video Deck Techs
 published: '2007-10-14'
 column_slug: event-coverage

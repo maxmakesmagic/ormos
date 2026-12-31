@@ -2,7 +2,6 @@
 id: dgpwmag6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/11-11-mistakes-ive-made-a-few
 title: Mistakes? I’ve Made a Few
 published: '2002-11-11'
 column_slug: makingmagic

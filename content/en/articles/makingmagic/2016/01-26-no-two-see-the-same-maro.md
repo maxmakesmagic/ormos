@@ -2,7 +2,6 @@
 id: szgscc1g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/01-26-no-two-see-the-same-maro
 title: No Two See the Same Maro
 published: '2016-01-26'
 column_slug: makingmagic

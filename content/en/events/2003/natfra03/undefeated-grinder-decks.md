@@ -2,7 +2,6 @@
 id: cmmp9nfb
 kind: event
 lang: en
-path: /en/events/2003/natfra03/undefeated-grinder-decks
 title: Undefeated Grinder Decks
 published: null
 column_slug: null

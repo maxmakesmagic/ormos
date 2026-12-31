@@ -2,7 +2,6 @@
 id: 4xfj36k3
 kind: event
 lang: jav
-path: /jav/events/2004/gpyok04/live-coverage-of-2004-grand-prix-yokohama
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: null
 column_slug: null

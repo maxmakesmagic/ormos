@@ -2,7 +2,6 @@
 id: cjmmqnkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-feature-sphere-of-resistance-math
 title: 'Feature: Sphere of Resistance Math'
 published: '2014-05-17'
 column_slug: event-coverage

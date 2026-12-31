@@ -2,7 +2,6 @@
 id: fzk68pp1
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-5-standings
 title: Round 5 Standings
 published: '2018-08-10'
 column_slug: null

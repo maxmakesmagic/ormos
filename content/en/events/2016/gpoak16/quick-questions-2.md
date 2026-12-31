@@ -2,7 +2,6 @@
 id: 1a4nd1nz
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/quick-questions-2
 title: 'Quick Questions #2'
 published: '2016-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fe56cxnd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-10-feature-match-eugene-harvey-vs-eric-froehlich
 title: 'Round 10 Feature Match: Eugene Harvey vs. Eric Froehlich'
 published: '2015-12-18'
 column_slug: event-coverage

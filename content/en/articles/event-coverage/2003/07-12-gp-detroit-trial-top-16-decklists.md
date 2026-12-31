@@ -2,7 +2,6 @@
 id: 4svn8sam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-gp-detroit-trial-top-16-decklists
 title: GP Detroit Trial - Top 16 Decklists
 published: '2003-07-12'
 column_slug: event-coverage

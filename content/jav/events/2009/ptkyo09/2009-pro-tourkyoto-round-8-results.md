@@ -2,7 +2,6 @@
 id: f7dbmf4z
 kind: event
 lang: jav
-path: /jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-8-results
 title: '2009 Pro Tour–Kyoto: Round 8 Results'
 published: '2009-02-27'
 column_slug: null

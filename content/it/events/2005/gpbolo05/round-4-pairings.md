@@ -2,7 +2,6 @@
 id: echc9jy6
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

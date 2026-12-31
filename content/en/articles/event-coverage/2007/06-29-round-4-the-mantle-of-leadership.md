@@ -2,7 +2,6 @@
 id: 12xxvdrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-4-the-mantle-of-leadership
 title: 'Round 4: The Mantle of Leadership'
 published: '2007-06-29'
 column_slug: event-coverage

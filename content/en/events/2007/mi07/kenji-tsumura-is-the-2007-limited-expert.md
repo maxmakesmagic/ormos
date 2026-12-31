@@ -2,7 +2,6 @@
 id: e15kxcjf
 kind: event
 lang: en
-path: /en/events/2007/mi07/kenji-tsumura-is-the-2007-limited-expert
 title: Kenji Tsumura is the 2007 Limited Expert!
 published: '2007-07-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zk47refn
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rg0sxnh6
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/draft-four-table-two-signals-in-action
 title: 'Draft Four: Table Two – Signals in Action'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dv6ca2zb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-6-zvi-mowshowitz-vs-eric-franz
 title: 'Round 6: Zvi Mowshowitz vs. Eric Franz'
 published: '2002-10-26'
 column_slug: event-coverage

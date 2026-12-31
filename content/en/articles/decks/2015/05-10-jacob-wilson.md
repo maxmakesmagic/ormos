@@ -2,7 +2,6 @@
 id: 5greh970
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-10-jacob-wilson
 title: Jacob Wilson
 published: '2015-05-10'
 column_slug: decks

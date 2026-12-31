@@ -2,7 +2,6 @@
 id: 4t4r3twb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/06-15-magic-duels-decks-with-soi-and-ogw
 title: Magic Duels Decks with SOI and OGW
 published: '2016-06-15'
 column_slug: uncategorised

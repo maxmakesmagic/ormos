@@ -2,7 +2,6 @@
 id: skrs9z14
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/04-25-responses-to-vapor-ops
 title: Responses to Vapor Ops
 published: '2003-04-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 65c2zqte
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-6-the-mirror-and-the-throne
 title: 'Round 6: The Mirror and the Throne'
 published: null
 column_slug: null

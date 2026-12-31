@@ -2,7 +2,6 @@
 id: brsd14et
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/03-16-dictionary-formats
 title: Dictionary Formats
 published: '2004-03-16'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: zmmty0g4
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-14-2011-united-states-national-championship
 title: 2011 United States National Championship
 published: '2010-06-14'
 column_slug: feature

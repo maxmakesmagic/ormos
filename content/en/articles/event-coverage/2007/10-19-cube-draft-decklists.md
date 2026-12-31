@@ -2,7 +2,6 @@
 id: vmpgb549
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-cube-draft-decklists
 title: Cube Draft Decklists
 published: '2007-10-19'
 column_slug: event-coverage

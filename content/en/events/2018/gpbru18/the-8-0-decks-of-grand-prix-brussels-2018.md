@@ -2,7 +2,6 @@
 id: zbfszh22
 kind: event
 lang: en
-path: /en/events/2018/gpbru18/the-8-0-decks-of-grand-prix-brussels-2018
 title: The 8-0 Decks of Grand Prix Brussels 2018
 published: '2018-08-12'
 column_slug: null

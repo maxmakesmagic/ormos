@@ -2,7 +2,6 @@
 id: 9w582hcd
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-08-29'
 column_slug: null

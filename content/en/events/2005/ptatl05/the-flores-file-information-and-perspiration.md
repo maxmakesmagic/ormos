@@ -2,7 +2,6 @@
 id: 3cj52d77
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/the-flores-file-information-and-perspiration
 title: 'The Flores File: Information and Perspiration'
 published: null
 column_slug: null

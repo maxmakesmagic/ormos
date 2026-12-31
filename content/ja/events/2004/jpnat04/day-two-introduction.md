@@ -2,7 +2,6 @@
 id: mssz3gsd
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04/day-two-introduction
 title: 'Day Two: Introduction'
 published: null
 column_slug: null

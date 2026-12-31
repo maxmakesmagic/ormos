@@ -2,7 +2,6 @@
 id: j3v1p72p
 kind: event
 lang: en
-path: /en/events/2004/gporl04/quarterfinals-harry-durnan-vs-osyp-lebedowicz
 title: 'Quarterfinals: Harry Durnan vs. Osyp Lebedowicz'
 published: null
 column_slug: null

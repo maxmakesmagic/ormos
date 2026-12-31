@@ -2,7 +2,6 @@
 id: k49mrsed
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/05-08-the-wrath-of-the-punisher
 title: The Wrath of the Punisher
 published: '2002-05-08'
 column_slug: uncommonknowledge

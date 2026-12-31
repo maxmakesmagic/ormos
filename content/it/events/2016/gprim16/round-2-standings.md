@@ -2,7 +2,6 @@
 id: ec10ztq0
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ntbavr9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-07-day-two-introduction
 title: Day Two Introduction
 published: '2004-03-07'
 column_slug: event-coverage

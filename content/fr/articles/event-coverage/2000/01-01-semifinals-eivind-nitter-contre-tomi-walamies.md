@@ -2,7 +2,6 @@
 id: b6hsj87r
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-semifinals-eivind-nitter-contre-tomi-walamies
 title: 'Semifinals: Eivind Nitter contre Tomi Walamies'
 published: '2000-01-01'
 column_slug: event-coverage

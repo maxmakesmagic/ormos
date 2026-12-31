@@ -2,7 +2,6 @@
 id: x0te7rqg
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/12-14-tastes-like-an-egg
 title: Tastes Like An Egg
 published: '2006-12-14'
 column_slug: savortheflavor

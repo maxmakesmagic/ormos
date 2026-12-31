@@ -2,7 +2,6 @@
 id: j2ey3se0
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/05-31-behind-the-cardboard
 title: Behind The Cardboard
 published: '2007-05-31'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: 9dtvzzes
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/06-20-the-size-of-sets
 title: The Size of Sets
 published: '2003-06-20'
 column_slug: latestdevelopments

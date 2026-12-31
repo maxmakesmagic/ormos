@@ -2,7 +2,6 @@
 id: 3anx35hd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-build-a-better-mousetrap-recap
 title: Build a Better Mousetrap Recap
 published: '2003-06-07'
 column_slug: event-coverage

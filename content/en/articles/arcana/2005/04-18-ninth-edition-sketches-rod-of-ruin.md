@@ -2,7 +2,6 @@
 id: v7hxjje7
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-18-ninth-edition-sketches-rod-of-ruin
 title: 'Ninth Edition Sketches: Rod of Ruin'
 published: '2005-04-18'
 column_slug: arcana

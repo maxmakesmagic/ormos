@@ -2,7 +2,6 @@
 id: dknw43e2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/06-25-nissa-worldwaker
 title: Nissa, Worldwaker
 published: '2014-06-25'
 column_slug: wallpapers

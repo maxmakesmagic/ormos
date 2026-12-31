@@ -2,7 +2,6 @@
 id: 81hvwzgn
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery
 title: 'Magic: The Gathering Commander Card Image Gallery'
 published: '2011-05-25'
 column_slug: feature

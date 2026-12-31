@@ -2,7 +2,6 @@
 id: g7zfqwvk
 kind: event
 lang: pt
-path: /pt/events/2002/gpsp02/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

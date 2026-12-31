@@ -2,7 +2,6 @@
 id: 24rbj8bj
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/10-10-the-goblinablers
 title: The Goblinablers
 published: '2002-10-10'
 column_slug: houseofcards

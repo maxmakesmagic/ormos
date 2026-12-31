@@ -2,7 +2,6 @@
 id: pnr2egjy
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-05-blacks-biggests-and-bests-2
 title: Black's biggests and bests
 published: '2004-02-05'
 column_slug: arcana

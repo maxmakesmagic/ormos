@@ -2,7 +2,6 @@
 id: xsbe4ndy
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-8-standings-2
 title: ROUND 8 STANDINGS
 published: '2015-11-22'
 column_slug: null

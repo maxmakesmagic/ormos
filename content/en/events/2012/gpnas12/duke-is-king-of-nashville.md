@@ -2,7 +2,6 @@
 id: qa41dk0v
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/duke-is-king-of-nashville
 title: Duke is King of Nashville
 published: '2012-03-18'
 column_slug: null

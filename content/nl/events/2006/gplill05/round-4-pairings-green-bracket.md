@@ -2,7 +2,6 @@
 id: zwmbf9ez
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-4-pairings-green-bracket
 title: Round 4 Pairings (Green Bracket)
 published: null
 column_slug: null

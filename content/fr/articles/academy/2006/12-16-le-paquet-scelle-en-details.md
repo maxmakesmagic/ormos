@@ -2,7 +2,6 @@
 id: ktctg2n9
 kind: article
 lang: fr
-path: /fr/articles/academy/2006/12-16-le-paquet-scelle-en-details
 title: Le Paquet scellé en détails
 published: '2006-12-16'
 column_slug: academy

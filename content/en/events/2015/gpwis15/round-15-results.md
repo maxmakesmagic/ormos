@@ -2,7 +2,6 @@
 id: r272d7ms
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-10-12'
 column_slug: null

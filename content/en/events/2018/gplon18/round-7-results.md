@@ -2,7 +2,6 @@
 id: w4j641vx
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-7-results
 title: Round 7 Results
 published: '2018-01-25'
 column_slug: null

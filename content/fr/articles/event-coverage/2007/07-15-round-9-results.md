@@ -2,7 +2,6 @@
 id: jmhmbntk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/07-15-round-9-results
 title: Round 9 Results
 published: '2007-07-15'
 column_slug: event-coverage

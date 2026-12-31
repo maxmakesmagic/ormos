@@ -2,7 +2,6 @@
 id: pgvhwbj5
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/the-boss-of-infect
 title: The Boss of Infect
 published: '2016-06-12'
 column_slug: null

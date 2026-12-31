@@ -2,7 +2,6 @@
 id: gp737wpr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-stockholm-2014-coverage-events
 title: GRAND PRIX STOCKHOLM 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

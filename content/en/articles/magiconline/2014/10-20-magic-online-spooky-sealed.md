@@ -2,7 +2,6 @@
 id: n0426vyk
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-20-magic-online-spooky-sealed
 title: Magic Online Spooky Sealed
 published: '2014-10-20'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: qb0ycg40
 kind: event
 lang: en
-path: /en/events/2008/releases-asia/morningtide-release-tournament-locations
 title: Morningtide Release Tournament Locations
 published: null
 column_slug: null

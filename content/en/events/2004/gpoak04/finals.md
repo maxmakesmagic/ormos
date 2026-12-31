@@ -2,7 +2,6 @@
 id: 44eb1g6a
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/finals
 title: 'Finals:'
 published: null
 column_slug: null

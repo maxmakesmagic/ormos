@@ -2,7 +2,6 @@
 id: p2byb85d
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-15-standings
 title: Grand Prix Kansas City Round 15 Standings
 published: '2011-06-19'
 column_slug: event-coverage

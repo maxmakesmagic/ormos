@@ -2,7 +2,6 @@
 id: 19d1n0cx
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-04-06-2/standard-daily
 title: Standard Daily
 published: '2015-04-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 11agmy7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-draft-1-pods
 title: Draft 1 Pods
 published: '2002-11-24'
 column_slug: event-coverage

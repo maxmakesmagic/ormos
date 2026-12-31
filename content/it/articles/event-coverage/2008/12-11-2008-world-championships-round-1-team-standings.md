@@ -2,7 +2,6 @@
 id: qhr12y2p
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-11-2008-world-championships-round-1-team-standings
 title: '2008 World Championships: Round 1 Team Standings'
 published: '2008-12-11'
 column_slug: event-coverage

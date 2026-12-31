@@ -2,7 +2,6 @@
 id: pvdage9x
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-2-results
 title: ROUND 2 RESULTS
 published: '2014-12-05'
 column_slug: null

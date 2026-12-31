@@ -2,7 +2,6 @@
 id: yb0ysx5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-round-7-a-delver-mirror
 title: Round 7:A Delver Mirror
 published: '2012-08-17'
 column_slug: event-coverage

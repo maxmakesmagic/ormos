@@ -2,7 +2,6 @@
 id: q8sg40pp
 kind: event
 lang: it
-path: /it/events/2011/usnat11/2011-u-s-national-championship-round-6-pairings
 title: 2011 U.S. National Championship - Round 6 Pairings
 published: '2011-08-05'
 column_slug: null

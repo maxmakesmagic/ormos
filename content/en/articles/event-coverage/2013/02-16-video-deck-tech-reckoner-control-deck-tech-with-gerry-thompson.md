@@ -2,7 +2,6 @@
 id: nkcjsj24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-video-deck-tech-reckoner-control-deck-tech-with-gerry-thompson
 title: 'Video Deck Tech: ''Reckoner Control'' Deck Tech with Gerry Thompson'
 published: '2013-02-16'
 column_slug: event-coverage

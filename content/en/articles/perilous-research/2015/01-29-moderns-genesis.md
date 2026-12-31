@@ -2,7 +2,6 @@
 id: 2bwmez6b
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/01-29-moderns-genesis
 title: Modern's Genesis
 published: '2015-01-29'
 column_slug: perilous-research

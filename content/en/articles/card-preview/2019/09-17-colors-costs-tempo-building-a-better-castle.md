@@ -2,7 +2,6 @@
 id: nd77h5cp
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-17-colors-costs-tempo-building-a-better-castle
 title: 'Colors, Costs, Tempo: Building a Better Castle'
 published: '2019-09-17'
 column_slug: card-preview

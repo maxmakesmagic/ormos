@@ -2,7 +2,6 @@
 id: p1h58wfc
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-07-18'
 column_slug: null

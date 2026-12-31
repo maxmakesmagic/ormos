@@ -2,7 +2,6 @@
 id: 292ccg33
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-292ccg33
 title: TOP 8 DECKLISTS
 published: 2015-02-23
 event_code: null

@@ -2,7 +2,6 @@
 id: z76c71v5
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-11-11/modern-daily
 title: Modern Daily
 published: '2015-11-11'
 column_slug: null

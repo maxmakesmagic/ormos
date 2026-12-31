@@ -2,7 +2,6 @@
 id: 070ebjv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-24-top-8-decklists
 title: Top 8 - Decklists
 published: '2011-07-24'
 column_slug: event-coverage

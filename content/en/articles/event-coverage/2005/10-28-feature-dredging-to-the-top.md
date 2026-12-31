@@ -2,7 +2,6 @@
 id: nx39hxb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-feature-dredging-to-the-top
 title: 'Feature: Dredging to the Top'
 published: '2005-10-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gap6nezx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-16-quick-interview
 title: Quick Interview
 published: '2002-02-16'
 column_slug: event-coverage

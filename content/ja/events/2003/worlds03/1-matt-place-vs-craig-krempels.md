@@ -2,7 +2,6 @@
 id: jccm0rph
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/1-matt-place-vs-craig-krempels
 title: 'ラウンド 1: Matt Place vs. Craig Krempels'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 699hk88a
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-03-13'
 column_slug: null

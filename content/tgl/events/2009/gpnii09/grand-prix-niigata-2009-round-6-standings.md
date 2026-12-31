@@ -2,7 +2,6 @@
 id: v7450ym4
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpnii09/grand-prix-niigata-2009-round-6-standings
 title: 'Grand Prix Niigata 2009: Round 6 Standings'
 published: '2009-05-23'
 column_slug: null

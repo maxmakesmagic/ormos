@@ -2,7 +2,6 @@
 id: xra7vk85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-04-grand-prix-singapore-day-1-coverage
 title: Grand Prix Singapore Day 1 Coverage
 published: '2011-06-04'
 column_slug: event-coverage

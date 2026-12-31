@@ -2,7 +2,6 @@
 id: hb471he6
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-07-08/modern-preliminary
 title: Modern Preliminary
 published: '2022-07-08'
 column_slug: null

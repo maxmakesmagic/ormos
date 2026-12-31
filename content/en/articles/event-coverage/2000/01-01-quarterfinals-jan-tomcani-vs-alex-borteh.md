@@ -2,7 +2,6 @@
 id: 9t7y3f82
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-jan-tomcani-vs-alex-borteh
 title: 'Quarterfinals: Jan Tomcani vs. Alex Borteh'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5k5qgx3f
 kind: article
 lang: ja
-path: /ja/articles/seriousfun/2004/08-31-a-righteous-surprise
 title: 高潔なる驚き
 published: '2004-08-31'
 column_slug: seriousfun

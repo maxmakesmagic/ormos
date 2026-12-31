@@ -2,7 +2,6 @@
 id: d86z5hym
 kind: event
 lang: en
-path: /en/events/2011/aunat11/nicoll-nails-it
 title: Nicoll Nails It!
 published: '2011-07-24'
 column_slug: null

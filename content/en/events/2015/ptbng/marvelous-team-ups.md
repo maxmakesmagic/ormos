@@ -2,7 +2,6 @@
 id: 4xz7tvt1
 kind: event
 lang: en
-path: /en/events/2015/ptbng/marvelous-team-ups
 title: Marvelous Team-Ups
 published: '2014-02-07'
 column_slug: null

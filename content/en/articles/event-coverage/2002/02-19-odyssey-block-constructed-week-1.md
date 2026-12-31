@@ -2,7 +2,6 @@
 id: 1c6xhjfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-19-odyssey-block-constructed-week-1
 title: Odyssey Block Constructed - Week 1
 published: '2002-02-19'
 column_slug: event-coverage

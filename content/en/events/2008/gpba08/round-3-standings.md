@@ -2,7 +2,6 @@
 id: kc0bcjff
 kind: event
 lang: en
-path: /en/events/2008/gpba08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

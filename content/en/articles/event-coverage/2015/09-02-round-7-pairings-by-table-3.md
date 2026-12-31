@@ -2,7 +2,6 @@
 id: v427ta6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-pairings-by-table-3
 title: Round 7 Pairings by Table
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9zdepksg
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2003/03-21-player-list
 title: Player List
 published: '2003-03-21'
 column_slug: event-coverage

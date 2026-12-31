@@ -2,7 +2,6 @@
 id: xyaasyww
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-27-sketchogoyf-2
 title: Sketchogoyf
 published: '2013-05-27'
 column_slug: arcana

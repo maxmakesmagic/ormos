@@ -2,7 +2,6 @@
 id: 9x7d93y2
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/nissa-round-5-pairings
 title: NISSA ROUND 5 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1q5xz6kv
 kind: event
 lang: ja
-path: /ja/events/2002/hiroshima02/grand-prix-hiroshima
 title: グランプリ広島
 published: null
 column_slug: null

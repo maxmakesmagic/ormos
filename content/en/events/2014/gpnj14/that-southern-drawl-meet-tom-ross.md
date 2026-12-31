@@ -2,7 +2,6 @@
 id: n1j1gakg
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/that-southern-drawl-meet-tom-ross
 title: 'THAT SOUTHERN DRAWL: MEET TOM ROSS'
 published: '2014-11-16'
 column_slug: null

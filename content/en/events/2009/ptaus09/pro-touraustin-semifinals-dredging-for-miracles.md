@@ -2,7 +2,6 @@
 id: drnes3rg
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-semifinals-dredging-for-miracles
 title: 'Pro Tour–Austin Semifinals: Dredging for Miracles'
 published: '2009-10-18'
 column_slug: null

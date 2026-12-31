@@ -2,7 +2,6 @@
 id: 5bgnz43b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/10-25-blinking-with-a-deadeye
 title: Blinking With a Deadeye
 published: '2012-10-25'
 column_slug: daily-deck

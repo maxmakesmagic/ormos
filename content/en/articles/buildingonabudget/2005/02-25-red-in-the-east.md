@@ -2,7 +2,6 @@
 id: hynvm6rj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/02-25-red-in-the-east
 title: Red in the East
 published: '2005-02-25'
 column_slug: buildingonabudget

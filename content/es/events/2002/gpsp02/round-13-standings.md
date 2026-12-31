@@ -2,7 +2,6 @@
 id: zgqr0x3r
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

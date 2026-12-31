@@ -2,7 +2,6 @@
 id: 5qgh2jx3
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-archetype-breakdown-for-pro-tour-return-to-ravnica
 title: 'Feature: Archetype Breakdown for Pro Tour Return to Ravnica'
 published: '2012-10-21'
 column_slug: null

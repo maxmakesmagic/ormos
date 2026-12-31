@@ -2,7 +2,6 @@
 id: rnznkn98
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-12-homecoming
 title: Homecoming
 published: '2022-08-12'
 column_slug: magic-story

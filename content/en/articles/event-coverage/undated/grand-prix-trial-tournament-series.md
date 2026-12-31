@@ -2,7 +2,6 @@
 id: e20fkb3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-trial-tournament-series
 title: Grand Prix Trial Tournament Series
 published: null
 column_slug: event-coverage

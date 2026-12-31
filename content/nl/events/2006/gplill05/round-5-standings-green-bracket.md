@@ -2,7 +2,6 @@
 id: z2x9mzzw
 kind: event
 lang: nl
-path: /nl/events/2006/gplill05/round-5-standings-green-bracket
 title: Round 5 Standings (Green Bracket)
 published: null
 column_slug: null

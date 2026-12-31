@@ -2,7 +2,6 @@
 id: cgp793w9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/12-28-blacks-tall-angels
 title: Black's Tall Angels
 published: '2004-12-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 22vhf0b9
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

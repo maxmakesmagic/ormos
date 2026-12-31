@@ -2,7 +2,6 @@
 id: cgtbhcxg
 kind: event
 lang: it
-path: /it/events/2008/gpmad08/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jh71g083
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/02-05-booby-trapped
 title: Booby Trapped!
 published: '2007-02-05'
 column_slug: buildingonabudget

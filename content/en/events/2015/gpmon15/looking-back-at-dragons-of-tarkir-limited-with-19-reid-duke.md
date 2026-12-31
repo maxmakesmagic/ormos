@@ -2,7 +2,6 @@
 id: 27zaawwe
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/looking-back-at-dragons-of-tarkir-limited-with-19-reid-duke
 title: Looking Back at Dragons of Tarkir Limited with (19) Reid Duke
 published: '2015-07-05'
 column_slug: null

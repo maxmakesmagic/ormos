@@ -2,7 +2,6 @@
 id: 177chmky
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-8-wild-at-heart
 title: 'Round 8: Wild at Heart'
 published: '2010-05-28'
 column_slug: null

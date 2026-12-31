@@ -2,7 +2,6 @@
 id: rvf0xz6g
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-07-oops-all-spells
 title: Oops, All Spells!
 published: '2013-11-07'
 column_slug: feature

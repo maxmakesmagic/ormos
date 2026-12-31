@@ -2,7 +2,6 @@
 id: dkpftn8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-mike-pustilnik-vs-kamiel-cornelissen
 title: 'Round 7: Mike Pustilnik vs. Kamiel Cornelissen'
 published: '2015-09-02'
 column_slug: event-coverage

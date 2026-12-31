@@ -2,7 +2,6 @@
 id: en0wsns5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-denmark-national-championship
 title: 2011 Denmark National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pw1psyhn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/11-14-extended-elves-in-berlin
 title: Extended Elves in Berlin
 published: '2008-11-14'
 column_slug: latestdevelopments

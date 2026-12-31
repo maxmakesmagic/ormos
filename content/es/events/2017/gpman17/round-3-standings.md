@@ -2,7 +2,6 @@
 id: tx586bnx
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-06-03'
 column_slug: null

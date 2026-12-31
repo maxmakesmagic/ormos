@@ -2,7 +2,6 @@
 id: f9w4mjjh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-2008-worlds-feature-setting-up-the-scoreboard
 title: '2008 Worlds Feature: Setting Up the Scoreboard'
 published: '2008-12-13'
 column_slug: event-coverage

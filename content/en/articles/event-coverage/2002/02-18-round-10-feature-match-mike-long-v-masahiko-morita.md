@@ -2,7 +2,6 @@
 id: gr4gksmp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-18-round-10-feature-match-mike-long-v-masahiko-morita
 title: 'Round 10 Feature Match: Mike Long v. Masahiko Morita'
 published: '2002-02-18'
 column_slug: event-coverage

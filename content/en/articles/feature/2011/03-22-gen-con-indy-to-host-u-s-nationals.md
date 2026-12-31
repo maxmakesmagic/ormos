@@ -2,7 +2,6 @@
 id: 1js4y96w
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-22-gen-con-indy-to-host-u-s-nationals
 title: Gen Con Indy to Host U.S. Nationals
 published: '2011-03-22'
 column_slug: feature

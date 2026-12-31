@@ -2,7 +2,6 @@
 id: e8epka61
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/11-16-magic-online-announcements-november-16-2021
 title: Magic Online Announcements, November 16, 2021
 published: '2021-11-16'
 column_slug: magiconline

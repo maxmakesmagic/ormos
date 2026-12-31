@@ -2,7 +2,6 @@
 id: chef7qcj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-30-extended-daily-90948710
 title: 'Extended Daily #90948710'
 published: '2010-01-30'
 column_slug: magic-online-results

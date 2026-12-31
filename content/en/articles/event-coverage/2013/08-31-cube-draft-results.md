@@ -2,7 +2,6 @@
 id: ngz87fc0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-31-cube-draft-results
 title: Cube Draft Results
 published: '2013-08-31'
 column_slug: event-coverage

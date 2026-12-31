@@ -2,7 +2,6 @@
 id: 0sdjxcrz
 kind: event
 lang: en
-path: /en/events/2021/sealed-xln-block-ptq-2018-03-12/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2018-03-12'
 column_slug: null

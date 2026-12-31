@@ -2,7 +2,6 @@
 id: c3htyy0h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-new-brunswick-standard
 title: '2010 National Qualifiers: New Brunswick, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

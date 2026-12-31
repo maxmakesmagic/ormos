@@ -2,7 +2,6 @@
 id: 74k33ame
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/06-27-the-world-according-to-diabolic-edict
 title: The World According to Diabolic Edict
 published: '2013-06-27'
 column_slug: top-decks

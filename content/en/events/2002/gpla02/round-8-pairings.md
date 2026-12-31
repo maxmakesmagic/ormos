@@ -2,7 +2,6 @@
 id: w1gzyswj
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

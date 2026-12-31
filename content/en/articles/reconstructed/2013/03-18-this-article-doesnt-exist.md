@@ -2,7 +2,6 @@
 id: dzx3km8x
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/03-18-this-article-doesnt-exist
 title: This Article Doesn't Exist
 published: '2013-03-18'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: cw9mzexe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-11-zabutan-nemonaut-vs-i-thought-you-quit
 title: 'Round 11: Zabutan Nemonaut vs. I Thought You Quit'
 published: '2003-09-13'
 column_slug: event-coverage

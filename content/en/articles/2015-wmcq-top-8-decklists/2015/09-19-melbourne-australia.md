@@ -2,7 +2,6 @@
 id: q42asp1x
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-melbourne-australia
 title: Melbourne, Australia
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

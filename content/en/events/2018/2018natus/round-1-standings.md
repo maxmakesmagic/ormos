@@ -2,7 +2,6 @@
 id: z6q0h0zb
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-1-standings
 title: Round 1 Standings
 published: '2018-06-29'
 column_slug: null

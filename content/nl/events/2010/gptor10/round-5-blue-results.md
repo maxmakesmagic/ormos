@@ -2,7 +2,6 @@
 id: agcg0z6a
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-5-blue-results
 title: Round 5 Blue Results
 published: '2010-10-23'
 column_slug: null

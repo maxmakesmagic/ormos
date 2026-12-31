@@ -2,7 +2,6 @@
 id: 5sv8mz4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-round-9-feature-match-team-odb-vs-team-lovespell
 title: 'Round 9 Feature Match: Team ODB vs Team Lovespell'
 published: '2002-06-30'
 column_slug: event-coverage

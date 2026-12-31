@@ -2,7 +2,6 @@
 id: xsys6ze1
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/the-pro-metagame
 title: THE PRO METAGAME
 published: '2014-11-15'
 column_slug: null

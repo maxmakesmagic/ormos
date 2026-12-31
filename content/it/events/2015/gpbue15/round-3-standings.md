@@ -2,7 +2,6 @@
 id: gt96z6tj
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-06-27'
 column_slug: null

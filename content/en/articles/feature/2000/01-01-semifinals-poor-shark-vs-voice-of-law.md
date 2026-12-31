@@ -2,7 +2,6 @@
 id: 81pcw9ew
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-poor-shark-vs-voice-of-law
 title: 'Semifinals: Poor Shark vs. Voice of Law'
 published: '2000-01-01'
 column_slug: feature

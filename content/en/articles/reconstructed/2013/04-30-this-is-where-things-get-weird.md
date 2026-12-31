@@ -2,7 +2,6 @@
 id: 2tqzv8mf
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/04-30-this-is-where-things-get-weird
 title: This is Where Things Get Weird
 published: '2013-04-30'
 column_slug: reconstructed

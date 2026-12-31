@@ -2,7 +2,6 @@
 id: b3byjnkx
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-6-standings
 title: Grand Prix Kobe Round 6 Standings
 published: '2012-02-18'
 column_slug: null

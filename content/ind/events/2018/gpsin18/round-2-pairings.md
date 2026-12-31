@@ -2,7 +2,6 @@
 id: bvbvdmjd
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-06-21'
 column_slug: null

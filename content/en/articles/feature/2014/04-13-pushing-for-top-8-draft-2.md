@@ -2,7 +2,6 @@
 id: 021v2m20
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-pushing-for-top-8-draft-2
 title: PUSHING FOR TOP 8 - DRAFT 2
 published: '2014-04-13'
 column_slug: feature

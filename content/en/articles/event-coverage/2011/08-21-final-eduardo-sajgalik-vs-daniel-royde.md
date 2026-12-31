@@ -2,7 +2,6 @@
 id: m8j9st5q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-final-eduardo-sajgalik-vs-daniel-royde
 title: Final - Eduardo Sajgalik vs. Daniel Royde
 published: '2011-08-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 439hy4hh
 kind: event
 lang: en
-path: /en/events/2003/gpkyo03/top-8-draft
 title: Top 8 Draft
 published: null
 column_slug: null

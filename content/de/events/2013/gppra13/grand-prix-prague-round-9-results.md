@@ -2,7 +2,6 @@
 id: ck4ebyqd
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-9-results
 title: Grand Prix Prague Round 9 Results
 published: '2013-08-31'
 column_slug: null

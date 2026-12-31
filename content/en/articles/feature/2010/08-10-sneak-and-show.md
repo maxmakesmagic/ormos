@@ -2,7 +2,6 @@
 id: epf7jd2x
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-10-sneak-and-show
 title: Sneak and Show
 published: '2010-08-10'
 column_slug: feature

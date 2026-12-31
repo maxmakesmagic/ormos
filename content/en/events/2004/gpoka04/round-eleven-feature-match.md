@@ -2,7 +2,6 @@
 id: 148tc7zf
 kind: event
 lang: en
-path: /en/events/2004/gpoka04/round-eleven-feature-match
 title: 'Round Eleven Feature Match:'
 published: null
 column_slug: null

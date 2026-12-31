@@ -2,7 +2,6 @@
 id: peh38xfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-deck-tech-gary-krakower
 title: 'Deck Tech: Gary Krakower'
 published: '2002-05-11'
 column_slug: event-coverage

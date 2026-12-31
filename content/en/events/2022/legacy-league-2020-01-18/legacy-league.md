@@ -2,7 +2,6 @@
 id: hwx187v3
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2020-01-18/legacy-league
 title: Legacy League
 published: '2020-01-18'
 column_slug: null

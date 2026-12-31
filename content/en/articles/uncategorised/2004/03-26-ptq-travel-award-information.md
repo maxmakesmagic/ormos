@@ -2,7 +2,6 @@
 id: t2dvb110
 kind: article
 lang: en
-path: /en/articles/uncategorised/2004/03-26-ptq-travel-award-information
 title: PTQ Travel Award Information
 published: '2004-03-26'
 column_slug: uncategorised

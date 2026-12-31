@@ -2,7 +2,6 @@
 id: w7m3z516
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-standings-by-player
 title: Round 12 Standings (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

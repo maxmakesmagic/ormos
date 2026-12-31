@@ -2,7 +2,6 @@
 id: wv8f03z1
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-11-15/pauper-event
 title: Pauper Event
 published: '2014-11-15'
 column_slug: null

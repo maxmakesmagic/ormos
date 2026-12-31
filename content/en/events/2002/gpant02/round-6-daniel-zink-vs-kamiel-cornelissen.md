@@ -2,7 +2,6 @@
 id: y43andxe
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-6-daniel-zink-vs-kamiel-cornelissen
 title: 'Round 6: Daniel Zink vs. Kamiel Cornelissen'
 published: null
 column_slug: null

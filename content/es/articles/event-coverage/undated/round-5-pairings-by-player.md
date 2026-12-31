@@ -2,7 +2,6 @@
 id: 3gvtm92e
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-5-pairings-by-player
 title: Round 5 Pairings (by Player)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v72w8gr6
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-12-results
 title: Grand Prix Atlanta Round 12 Results
 published: '2012-07-01'
 column_slug: null

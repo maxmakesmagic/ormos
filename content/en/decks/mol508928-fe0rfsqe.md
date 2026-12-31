@@ -2,7 +2,6 @@
 id: fe0rfsqe
 kind: deck
 lang: en
-path: /en/decks/mol508928-fe0rfsqe
 title: Magic Online Premier Event Top 8 Decklists (mol508928)
 published: null
 event_code: null

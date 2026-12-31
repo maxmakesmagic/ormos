@@ -2,7 +2,6 @@
 id: 73k3ywjy
 kind: event
 lang: en
-path: /en/events/2008/usnat08/active-players-round-2
 title: 'Active Players: Round 2'
 published: null
 column_slug: null

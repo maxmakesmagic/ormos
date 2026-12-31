@@ -2,7 +2,6 @@
 id: wxj0d980
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-07-legions-product-shot
 title: Legions product shot
 published: '2003-01-07'
 column_slug: arcana

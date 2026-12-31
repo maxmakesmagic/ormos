@@ -2,7 +2,6 @@
 id: fmtrd8vp
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-05-07'
 column_slug: null

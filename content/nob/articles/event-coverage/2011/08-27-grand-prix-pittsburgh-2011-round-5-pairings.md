@@ -2,7 +2,6 @@
 id: cjbzbap8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2011/08-27-grand-prix-pittsburgh-2011-round-5-pairings
 title: Grand Prix Pittsburgh 2011 - Round 5 Pairings
 published: '2011-08-27'
 column_slug: event-coverage

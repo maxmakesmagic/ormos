@@ -2,7 +2,6 @@
 id: aw5mpcer
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/01-27-days-of-past-futures
 title: Days of Past Futures
 published: '2015-01-27'
 column_slug: reconstructed

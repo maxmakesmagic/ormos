@@ -2,7 +2,6 @@
 id: 8th7r759
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-11-svend-geertsen-vs-pierre-malherbaud
 title: 'Round 11: Svend Geertsen vs. Pierre Malherbaud'
 published: '2002-06-29'
 column_slug: event-coverage

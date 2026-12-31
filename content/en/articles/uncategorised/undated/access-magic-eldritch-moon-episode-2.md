@@ -2,7 +2,6 @@
 id: tcagbjwf
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/access-magic-eldritch-moon-episode-2
 title: 'Access Magic: Eldritch Moon Episode 2'
 published: null
 column_slug: uncategorised

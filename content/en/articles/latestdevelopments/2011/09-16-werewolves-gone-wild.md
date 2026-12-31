@@ -2,7 +2,6 @@
 id: chgg4nke
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/09-16-werewolves-gone-wild
 title: Werewolves Gone Wild
 published: '2011-09-16'
 column_slug: latestdevelopments

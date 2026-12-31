@@ -2,7 +2,6 @@
 id: n23d99dt
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-feature-experiencing-honolulu
 title: 'Pro Tour–Honolulu Feature: Experiencing Honolulu'
 published: '2009-06-06'
 column_slug: null

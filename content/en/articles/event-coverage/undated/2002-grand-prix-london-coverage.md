@@ -2,7 +2,6 @@
 id: c52vzn3s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-london-coverage
 title: 2002 Grand Prix London Coverage
 published: null
 column_slug: event-coverage

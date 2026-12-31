@@ -2,7 +2,6 @@
 id: 8aq35sws
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-last-chance-2020-08-12/legacy-showcase-last-chance
 title: Legacy Showcase Last Chance
 published: '2020-08-12'
 column_slug: null

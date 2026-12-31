@@ -2,7 +2,6 @@
 id: dxnypwc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-06-final-standings
 title: Final Standings
 published: '2005-11-06'
 column_slug: event-coverage

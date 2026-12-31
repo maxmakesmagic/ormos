@@ -2,7 +2,6 @@
 id: 0ayebrqy
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-17-desperate-stand
 title: Desperate Stand
 published: '2014-04-17'
 column_slug: feature

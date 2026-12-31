@@ -2,7 +2,6 @@
 id: ms1nbph6
 kind: event
 lang: ind
-path: /ind/events/2016/gpkua16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-10-22'
 column_slug: null

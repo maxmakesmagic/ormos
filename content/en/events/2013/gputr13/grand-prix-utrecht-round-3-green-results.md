@@ -2,7 +2,6 @@
 id: zjcswg1f
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-round-3-green-results
 title: Grand Prix Utrecht Round 3 Green Results
 published: '2013-03-16'
 column_slug: null

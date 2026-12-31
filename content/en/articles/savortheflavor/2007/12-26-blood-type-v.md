@@ -2,7 +2,6 @@
 id: 3nvsazzy
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/12-26-blood-type-v
 title: Blood Type V
 published: '2007-12-26'
 column_slug: savortheflavor

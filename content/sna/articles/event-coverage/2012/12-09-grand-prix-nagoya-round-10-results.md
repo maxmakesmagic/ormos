@@ -2,7 +2,6 @@
 id: wapk3jp2
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/12-09-grand-prix-nagoya-round-10-results
 title: Grand Prix Nagoya Round 10 Results
 published: '2012-12-09'
 column_slug: event-coverage

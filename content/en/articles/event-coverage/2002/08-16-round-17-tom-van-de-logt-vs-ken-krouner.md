@@ -2,7 +2,6 @@
 id: dh2r240z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-17-tom-van-de-logt-vs-ken-krouner
 title: 'Round 17: Tom van de Logt vs. Ken Krouner'
 published: '2002-08-16'
 column_slug: event-coverage

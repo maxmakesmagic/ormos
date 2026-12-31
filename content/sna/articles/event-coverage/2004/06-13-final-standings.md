@@ -2,7 +2,6 @@
 id: pa88wzsc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-13-final-standings
 title: Final Standings
 published: '2004-06-13'
 column_slug: event-coverage

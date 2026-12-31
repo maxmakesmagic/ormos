@@ -2,7 +2,6 @@
 id: 79drswry
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/10-14-odds-ends-throne-of-eldraine
 title: 'Odds & Ends: Throne of Eldraine'
 published: '2019-10-14'
 column_slug: makingmagic

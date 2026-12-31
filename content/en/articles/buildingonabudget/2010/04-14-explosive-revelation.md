@@ -2,7 +2,6 @@
 id: 8rz6ye0s
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/04-14-explosive-revelation
 title: Explosive Revelation
 published: '2010-04-14'
 column_slug: buildingonabudget

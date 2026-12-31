@@ -2,7 +2,6 @@
 id: zzh1f8ph
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

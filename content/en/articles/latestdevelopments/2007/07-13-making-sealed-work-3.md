@@ -2,7 +2,6 @@
 id: sx37arhd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/07-13-making-sealed-work-3
 title: Making Sealed Work
 published: '2007-07-13'
 column_slug: latestdevelopments

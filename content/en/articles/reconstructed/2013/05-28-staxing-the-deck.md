@@ -2,7 +2,6 @@
 id: 0szcmrkp
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/05-28-staxing-the-deck
 title: Staxing the Deck
 published: '2013-05-28'
 column_slug: reconstructed

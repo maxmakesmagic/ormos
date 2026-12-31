@@ -2,7 +2,6 @@
 id: trmwg8jm
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/deck-tech-restore-balance-with-peter-vieren
 title: 'Deck Tech: Restore Balance with Peter Vieren'
 published: '2011-09-03'
 column_slug: null

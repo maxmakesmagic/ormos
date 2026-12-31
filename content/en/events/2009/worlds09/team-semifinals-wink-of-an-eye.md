@@ -2,7 +2,6 @@
 id: jy812bm2
 kind: event
 lang: en
-path: /en/events/2009/worlds09/team-semifinals-wink-of-an-eye
 title: 'Team Semifinals: Wink of an Eye'
 published: '2009-11-22'
 column_slug: null

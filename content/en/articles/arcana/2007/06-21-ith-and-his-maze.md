@@ -2,7 +2,6 @@
 id: dgzjqsvw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-21-ith-and-his-maze
 title: Ith and his Maze
 published: '2007-06-21'
 column_slug: arcana

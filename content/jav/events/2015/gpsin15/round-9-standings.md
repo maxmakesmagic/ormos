@@ -2,7 +2,6 @@
 id: t2d637nk
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-06-27'
 column_slug: null

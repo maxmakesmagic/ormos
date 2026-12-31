@@ -2,7 +2,6 @@
 id: gcpp3mf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-12-2010-magic-the-gathering-world-championships-rookie-of-the-year
 title: '2010 Magic: The Gathering World Championships - Rookie of the Year'
 published: '2010-12-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fk70a3m7
 kind: event
 lang: en
-path: /en/events/2022/competitive-vintage-constructed-league-2018-02-08/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2018-02-08'
 column_slug: null

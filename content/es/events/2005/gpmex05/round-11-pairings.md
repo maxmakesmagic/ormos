@@ -2,7 +2,6 @@
 id: rzhqwda5
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

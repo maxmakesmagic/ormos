@@ -2,7 +2,6 @@
 id: 2wa96geg
 kind: event
 lang: de
-path: /de/events/2011/gplon11/grand-prix-london-round-12-pairings
 title: Grand Prix London Round 12 Pairings
 published: '2011-05-01'
 column_slug: null

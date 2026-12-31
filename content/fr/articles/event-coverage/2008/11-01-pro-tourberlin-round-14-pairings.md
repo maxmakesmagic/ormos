@@ -2,7 +2,6 @@
 id: mrjwnrhf
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2008/11-01-pro-tourberlin-round-14-pairings
 title: Pro Tour–Berlin Round 14 Pairings
 published: '2008-11-01'
 column_slug: event-coverage

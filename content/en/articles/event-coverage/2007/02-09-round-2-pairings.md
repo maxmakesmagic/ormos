@@ -2,7 +2,6 @@
 id: 7gzda5v5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-09-round-2-pairings
 title: Round 2 Pairings
 published: '2007-02-09'
 column_slug: event-coverage

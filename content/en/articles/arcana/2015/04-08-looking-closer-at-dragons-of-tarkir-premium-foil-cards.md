@@ -2,7 +2,6 @@
 id: r68jja5f
 kind: article
 lang: en
-path: /en/articles/arcana/2015/04-08-looking-closer-at-dragons-of-tarkir-premium-foil-cards
 title: Looking Closer at Dragons of Tarkir Premium Foil Cards
 published: '2015-04-08'
 column_slug: arcana

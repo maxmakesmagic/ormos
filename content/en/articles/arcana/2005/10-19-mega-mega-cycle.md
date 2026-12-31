@@ -2,7 +2,6 @@
 id: 2pspcg54
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-19-mega-mega-cycle
 title: Mega-Mega-Cycle
 published: '2005-10-19'
 column_slug: arcana

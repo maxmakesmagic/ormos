@@ -2,7 +2,6 @@
 id: be4mcy1j
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/02-13-challenge-the-frag-dolls-on-steam-june-26
 title: 'Challenge the Frag Dolls on Steam: June 26'
 published: '2014-02-13'
 column_slug: uncategorised

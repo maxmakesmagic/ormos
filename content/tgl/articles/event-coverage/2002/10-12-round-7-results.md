@@ -2,7 +2,6 @@
 id: 0c399qfp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-7-results
 title: Round 7 Results
 published: '2002-10-12'
 column_slug: event-coverage

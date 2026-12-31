@@ -2,7 +2,6 @@
 id: 8jqk7kpm
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/finals-10-fabrizio-anteri-vs-mehdi-saadi
 title: 'Finals: (10) Fabrizio Anteri vs. Mehdi Saadi'
 published: '2016-04-17'
 column_slug: null

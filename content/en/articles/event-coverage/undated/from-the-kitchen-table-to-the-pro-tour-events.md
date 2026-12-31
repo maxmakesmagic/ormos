@@ -2,7 +2,6 @@
 id: tkn75x4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/from-the-kitchen-table-to-the-pro-tour-events
 title: FROM THE KITCHEN TABLE TO THE PRO TOUR - EVENTS
 published: null
 column_slug: event-coverage

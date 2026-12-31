@@ -2,7 +2,6 @@
 id: v8849etr
 kind: event
 lang: it
-path: /it/events/2008/gpvie08/round-5-pairings-green
 title: Round 5 Pairings (Green)
 published: null
 column_slug: null

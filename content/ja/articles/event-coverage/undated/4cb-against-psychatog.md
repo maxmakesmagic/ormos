@@ -2,7 +2,6 @@
 id: v25xestz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/4cb-against-psychatog
 title: 4cB –against Psychatog-
 published: null
 column_slug: event-coverage

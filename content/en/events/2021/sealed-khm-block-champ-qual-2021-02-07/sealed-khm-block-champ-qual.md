@@ -2,7 +2,6 @@
 id: fpcf00m8
 kind: event
 lang: en
-path: /en/events/2021/sealed-khm-block-champ-qual-2021-02-07/sealed-khm-block-champ-qual
 title: Sealed KHM Block Champ Qual
 published: '2021-02-07'
 column_slug: null

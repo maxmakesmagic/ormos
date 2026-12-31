@@ -2,7 +2,6 @@
 id: cn2nk4ez
 kind: event
 lang: en
-path: /en/events/2015/gpbej15/semifinals-wescoe-hoaen-hron-vs-ishimura-ikawa-takimura
 title: 'Semifinals: Wescoe/Hoaen/Hron vs. Ishimura/Ikawa/Takimura'
 published: '2015-10-25'
 column_slug: null

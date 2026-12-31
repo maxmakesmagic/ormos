@@ -2,7 +2,6 @@
 id: f1rp3pkc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-video-feature-pro-tour-hall-of-fame-class-of-2010
 title: 'Video Feature: Pro Tour Hall of Fame Class of 2010'
 published: '2010-09-05'
 column_slug: event-coverage

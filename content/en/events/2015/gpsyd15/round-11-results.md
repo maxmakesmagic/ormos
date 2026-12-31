@@ -2,7 +2,6 @@
 id: 32zknnae
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-10-11'
 column_slug: null

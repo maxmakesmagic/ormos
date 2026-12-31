@@ -2,7 +2,6 @@
 id: nffemsa8
 kind: event
 lang: nob
-path: /nob/events/2011/gppro11/grand-prix-providence-blue-round-9-results
 title: Grand Prix Providence Blue Round 9 Results
 published: '2011-05-28'
 column_slug: null

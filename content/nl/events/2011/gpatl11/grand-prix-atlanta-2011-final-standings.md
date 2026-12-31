@@ -2,7 +2,6 @@
 id: ap4ydhme
 kind: event
 lang: nl
-path: /nl/events/2011/gpatl11/grand-prix-atlanta-2011-final-standings
 title: Grand Prix Atlanta 2011 Final Standings
 published: '2011-01-23'
 column_slug: null

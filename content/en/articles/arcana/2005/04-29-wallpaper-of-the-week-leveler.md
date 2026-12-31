@@ -2,7 +2,6 @@
 id: 4cv3py9q
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-29-wallpaper-of-the-week-leveler
 title: 'Wallpaper of the Week: Leveler'
 published: '2005-04-29'
 column_slug: arcana

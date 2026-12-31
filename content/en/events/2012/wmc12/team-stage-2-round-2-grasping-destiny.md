@@ -2,7 +2,6 @@
 id: 31n1d0nn
 kind: event
 lang: en
-path: /en/events/2012/wmc12/team-stage-2-round-2-grasping-destiny
 title: Team Stage 2 Round 2:Grasping Destiny
 published: '2012-08-18'
 column_slug: null

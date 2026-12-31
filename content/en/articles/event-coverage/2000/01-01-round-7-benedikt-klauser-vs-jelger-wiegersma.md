@@ -2,7 +2,6 @@
 id: fqyhw32a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-benedikt-klauser-vs-jelger-wiegersma
 title: 'Round 7: Benedikt Klauser vs. Jelger Wiegersma'
 published: '2000-01-01'
 column_slug: event-coverage

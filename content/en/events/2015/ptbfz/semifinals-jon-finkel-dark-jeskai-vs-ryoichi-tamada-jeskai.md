@@ -2,7 +2,6 @@
 id: j8s5gjj6
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/semifinals-jon-finkel-dark-jeskai-vs-ryoichi-tamada-jeskai
 title: 'Semifinals: Jon Finkel (Dark Jeskai) vs Ryoichi Tamada (Jeskai)'
 published: '2015-10-18'
 column_slug: null

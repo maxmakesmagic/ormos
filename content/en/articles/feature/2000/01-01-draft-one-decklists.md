@@ -2,7 +2,6 @@
 id: d9ysg281
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-one-decklists
 title: Draft One Decklists
 published: '2000-01-01'
 column_slug: feature

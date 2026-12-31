@@ -2,7 +2,6 @@
 id: awd5qsye
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-31-spain-control
 title: Spain Control
 published: '2009-07-31'
 column_slug: feature

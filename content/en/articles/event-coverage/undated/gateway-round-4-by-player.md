@@ -2,7 +2,6 @@
 id: s4jjyg1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-by-player
 title: Gateway Round 4 (By Player)
 published: null
 column_slug: event-coverage

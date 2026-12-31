@@ -2,7 +2,6 @@
 id: hjy32mzt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-super-series-championship-round-5-pairings
 title: Super Series Championship Round 5 Pairings
 published: '2000-01-01'
 column_slug: feature

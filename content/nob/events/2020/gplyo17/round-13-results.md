@@ -2,7 +2,6 @@
 id: f4jasq1z
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-11-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vhgs25s4
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-05-08/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-05-08'
 column_slug: null

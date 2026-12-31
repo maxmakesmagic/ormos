@@ -2,7 +2,6 @@
 id: ztp1p9y2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/07-30-odds-ends-core-set-2019
 title: 'Odds & Ends: Core Set 2019'
 published: '2018-07-30'
 column_slug: makingmagic

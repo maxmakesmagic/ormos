@@ -2,7 +2,6 @@
 id: fd5kk30h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-7-pang-ming-wee-vs-stephen-wood
 title: 'Round 7: Pang Ming Wee vs. Stephen Wood'
 published: null
 column_slug: event-coverage

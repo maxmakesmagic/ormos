@@ -2,7 +2,6 @@
 id: m4a20k8k
 kind: event
 lang: swe
-path: /swe/events/2011/ptphi11/pro-tour-philadelphia-round-16-pairings
 title: Pro Tour Philadelphia Round 16 Pairings
 published: '2011-09-03'
 column_slug: null

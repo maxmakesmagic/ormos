@@ -2,7 +2,6 @@
 id: 0mccv7m9
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpoka04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ebtk7ev9
 kind: event
 lang: en
-path: /en/events/2002/gpla02/quarterfinals-gerardo-godinez-estrada-vs-brian-hegstad
 title: 'Quarterfinals: Gerardo Godinez Estrada vs. Brian Hegstad'
 published: null
 column_slug: null

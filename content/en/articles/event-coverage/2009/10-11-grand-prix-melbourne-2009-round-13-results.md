@@ -2,7 +2,6 @@
 id: bcssqe8m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-11-grand-prix-melbourne-2009-round-13-results
 title: 'Grand Prix Melbourne 2009: Round 13 Results'
 published: '2009-10-11'
 column_slug: event-coverage

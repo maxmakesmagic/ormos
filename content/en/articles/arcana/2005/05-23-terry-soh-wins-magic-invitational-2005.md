@@ -2,7 +2,6 @@
 id: a979yxdz
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-23-terry-soh-wins-magic-invitational-2005
 title: Terry Soh Wins Magic Invitational 2005!
 published: '2005-05-23'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: hezg5fc0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/12-17-morningtide-minisite
 title: Morningtide Minisite!
 published: '2007-12-17'
 column_slug: arcana

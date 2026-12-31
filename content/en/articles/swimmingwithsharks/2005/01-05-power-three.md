@@ -2,7 +2,6 @@
 id: vyr5x60z
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/01-05-power-three
 title: Power Three
 published: '2005-01-05'
 column_slug: swimmingwithsharks

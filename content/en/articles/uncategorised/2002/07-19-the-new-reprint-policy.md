@@ -2,7 +2,6 @@
 id: 8h6fm1xj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2002/07-19-the-new-reprint-policy
 title: The New Reprint Policy
 published: '2002-07-19'
 column_slug: uncategorised

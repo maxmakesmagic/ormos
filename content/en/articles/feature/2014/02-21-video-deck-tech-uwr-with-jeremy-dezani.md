@@ -2,7 +2,6 @@
 id: 4h1n2arm
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-video-deck-tech-uwr-with-jeremy-dezani
 title: 'VIDEO DECK TECH: UWR WITH JEREMY DEZANI'
 published: '2014-02-21'
 column_slug: feature

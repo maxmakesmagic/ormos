@@ -2,7 +2,6 @@
 id: 0sh407hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-two-results-duplicate-limited
 title: Round Two Results (Duplicate Limited)
 published: '2000-01-01'
 column_slug: event-coverage

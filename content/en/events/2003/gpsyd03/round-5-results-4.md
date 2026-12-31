@@ -2,7 +2,6 @@
 id: t48n52t5
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-results-4
 title: Round 5 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: hn7s4qjq
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-02-fate-reforged-promos
 title: Fate Reforged Promos
 published: '2015-01-02'
 column_slug: arcana

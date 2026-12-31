@@ -2,7 +2,6 @@
 id: czq1rv5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-coveritlive-day-two-session
 title: 'CoverItLive: Day Two Session'
 published: '2012-10-20'
 column_slug: event-coverage

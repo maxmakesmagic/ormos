@@ -2,7 +2,6 @@
 id: w084tpvp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-feature-shouta-yasooka-player-of-the-year
 title: 'Feature: Shouta Yasooka, Player of the Year'
 published: '2006-12-03'
 column_slug: event-coverage

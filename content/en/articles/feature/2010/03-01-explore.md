@@ -2,7 +2,6 @@
 id: ndmtfh83
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-01-explore
 title: Explore
 published: '2010-03-01'
 column_slug: feature

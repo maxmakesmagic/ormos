@@ -2,7 +2,6 @@
 id: je42m43c
 kind: article
 lang: en
-path: /en/articles/feature/2022/05-06-statement-on-sustainability-and-secret-lair-drop-packaging
 title: Statement on Sustainability and Secret Lair Drop Packaging
 published: '2022-05-06'
 column_slug: feature

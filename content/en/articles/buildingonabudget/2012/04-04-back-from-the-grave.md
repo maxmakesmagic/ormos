@@ -2,7 +2,6 @@
 id: 38vtecrj
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/04-04-back-from-the-grave
 title: Back From the Grave
 published: '2012-04-04'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 2x6bktm9
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-30-quarterfinals-alex-john-vs-david-fulk
 title: 'QUARTERFINALS: ALEX JOHN VS. DAVID FULK'
 published: '2014-06-30'
 column_slug: feature

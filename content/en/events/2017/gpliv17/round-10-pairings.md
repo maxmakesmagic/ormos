@@ -2,7 +2,6 @@
 id: cmk2eqfd
 kind: event
 lang: en
-path: /en/events/2017/gpliv17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-10-29'
 column_slug: null

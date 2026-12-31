@@ -2,7 +2,6 @@
 id: 9tbv3tx7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/10-23-pro-tour-battle-for-zendikar-sweet-sixteen
 title: 'Pro Tour Battle for Zendikar: Sweet Sixteen'
 published: '2015-10-23'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 7shsecwk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-5-feature-match-satoshi-nakamura-vs-ben-rubin
 title: 'Round 5 Feature Match: Satoshi Nakamura vs. Ben Rubin'
 published: '2000-01-01'
 column_slug: event-coverage

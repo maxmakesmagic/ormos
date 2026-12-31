@@ -2,7 +2,6 @@
 id: 0xqcq871
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-10-19'
 column_slug: null

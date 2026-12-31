@@ -2,7 +2,6 @@
 id: xz1jy2xz
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

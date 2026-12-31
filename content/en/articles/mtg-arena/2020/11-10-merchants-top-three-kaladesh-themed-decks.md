@@ -2,7 +2,6 @@
 id: nyrsd80d
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/11-10-merchants-top-three-kaladesh-themed-decks
 title: Merchant's Top Three Kaladesh-Themed Decks
 published: '2020-11-10'
 column_slug: mtg-arena

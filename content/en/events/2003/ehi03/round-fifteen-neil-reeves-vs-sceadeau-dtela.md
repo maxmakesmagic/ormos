@@ -2,7 +2,6 @@
 id: ak4m4bp8
 kind: event
 lang: en
-path: /en/events/2003/ehi03/round-fifteen-neil-reeves-vs-sceadeau-dtela
 title: 'Round fifteen: Neil Reeves vs. Sceadeau D’Tela'
 published: null
 column_slug: null

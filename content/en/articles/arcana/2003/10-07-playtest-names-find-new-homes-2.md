@@ -2,7 +2,6 @@
 id: amjvbxwb
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-07-playtest-names-find-new-homes-2
 title: Playtest names find new homes
 published: '2003-10-07'
 column_slug: arcana

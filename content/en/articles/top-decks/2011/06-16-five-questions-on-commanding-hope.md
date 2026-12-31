@@ -2,7 +2,6 @@
 id: 7xb7qp6a
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/06-16-five-questions-on-commanding-hope
 title: Five Questions on Commanding Hope
 published: '2011-06-16'
 column_slug: top-decks

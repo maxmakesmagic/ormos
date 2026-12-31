@@ -2,7 +2,6 @@
 id: 5xzcwcex
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/3-vs
 title: 'ラウンド 3: 平林和哉 vs. 林智加良'
 published: null
 column_slug: null

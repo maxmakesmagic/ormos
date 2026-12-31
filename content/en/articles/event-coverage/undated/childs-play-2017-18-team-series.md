@@ -2,7 +2,6 @@
 id: b57tmktz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/childs-play-2017-18-team-series
 title: Child's Play | 2017-18 Team Series
 published: null
 column_slug: event-coverage

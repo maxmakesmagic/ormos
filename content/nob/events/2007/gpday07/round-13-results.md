@@ -2,7 +2,6 @@
 id: cxrrp8m8
 kind: event
 lang: nob
-path: /nob/events/2007/gpday07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

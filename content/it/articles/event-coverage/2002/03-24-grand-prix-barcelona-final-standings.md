@@ -2,7 +2,6 @@
 id: srjdfeqt
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/03-24-grand-prix-barcelona-final-standings
 title: Grand Prix Barcelona Final Standings
 published: '2002-03-24'
 column_slug: event-coverage

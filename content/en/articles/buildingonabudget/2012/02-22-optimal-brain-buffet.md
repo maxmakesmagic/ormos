@@ -2,7 +2,6 @@
 id: 7dd64h4a
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/02-22-optimal-brain-buffet
 title: Optimal Brain Buffet
 published: '2012-02-22'
 column_slug: buildingonabudget

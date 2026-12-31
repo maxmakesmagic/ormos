@@ -2,7 +2,6 @@
 id: dv375h55
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

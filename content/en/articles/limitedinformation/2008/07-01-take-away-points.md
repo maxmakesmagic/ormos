@@ -2,7 +2,6 @@
 id: ja7ae0wx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/07-01-take-away-points
 title: Take-Away Points
 published: '2008-07-01'
 column_slug: limitedinformation

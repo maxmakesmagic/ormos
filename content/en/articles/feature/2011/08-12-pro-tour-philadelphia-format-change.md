@@ -2,7 +2,6 @@
 id: mf93mxra
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-12-pro-tour-philadelphia-format-change
 title: Pro Tour Philadelphia Format Change
 published: '2011-08-12'
 column_slug: feature

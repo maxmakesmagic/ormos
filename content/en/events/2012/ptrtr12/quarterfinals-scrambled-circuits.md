@@ -2,7 +2,6 @@
 id: rzbhg14f
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/quarterfinals-scrambled-circuits
 title: 'Quarterfinals: Scrambled Circuits'
 published: '2012-10-21'
 column_slug: null

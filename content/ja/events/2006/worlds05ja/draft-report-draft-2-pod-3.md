@@ -2,7 +2,6 @@
 id: r761btk7
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/draft-report-draft-2-pod-3
 title: 'Draft Report: Draft 2- Pod 3 藤田 修'
 published: null
 column_slug: null

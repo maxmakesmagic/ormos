@@ -2,7 +2,6 @@
 id: h59vzakm
 kind: article
 lang: en
-path: /en/articles/feature/2011/04-04-tezzeret-forgemaster
 title: Tezzeret Forgemaster
 published: '2011-04-04'
 column_slug: feature

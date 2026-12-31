@@ -2,7 +2,6 @@
 id: tqzp6rk5
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-11-feature-match-reid-duke-jund-vs-yam-wing-chun-boros-burn
 title: 'Round 11 Feature Match: Reid Duke (Jund) vs. Yam Wing Chun (Boros Burn)'
 published: '2015-06-27'
 column_slug: null

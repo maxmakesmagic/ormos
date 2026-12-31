@@ -2,7 +2,6 @@
 id: 3as92je8
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/extended-get-the-gob-vantage
 title: 'Extended: Get the Gob-Vantage!'
 published: null
 column_slug: null

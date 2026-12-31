@@ -2,7 +2,6 @@
 id: 2hmwn4v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/12-01-round-5-results
 title: ROUND 5 RESULTS
 published: '2017-12-01'
 column_slug: event-coverage

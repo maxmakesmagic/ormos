@@ -2,7 +2,6 @@
 id: xanng7ts
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-06-20/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-06-20'
 column_slug: null

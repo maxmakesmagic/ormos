@@ -2,7 +2,6 @@
 id: gfhj0xhg
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-deck-tech-valakut-with-simon-goertzen
 title: 'Video Deck Tech: Valakut with Simon Goertzen'
 published: '2010-12-09'
 column_slug: null

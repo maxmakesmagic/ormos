@@ -2,7 +2,6 @@
 id: s959m5zh
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

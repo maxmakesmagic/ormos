@@ -2,7 +2,6 @@
 id: j48sd8n5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-baltimore-2015-welcome
 title: GRAND PRIX BALTIMORE 2015 - WELCOME
 published: null
 column_slug: event-coverage

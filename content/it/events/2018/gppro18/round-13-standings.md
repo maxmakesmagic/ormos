@@ -2,7 +2,6 @@
 id: 1fdy55wh
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-13-standings
 title: Round 13 Standings
 published: '2018-08-17'
 column_slug: null

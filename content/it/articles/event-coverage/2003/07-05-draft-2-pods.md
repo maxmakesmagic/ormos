@@ -2,7 +2,6 @@
 id: txfvcgjg
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/07-05-draft-2-pods
 title: Draft 2 Pods
 published: '2003-07-05'
 column_slug: event-coverage

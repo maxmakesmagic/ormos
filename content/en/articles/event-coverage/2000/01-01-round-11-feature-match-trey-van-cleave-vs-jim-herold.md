@@ -2,7 +2,6 @@
 id: pp71525r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-trey-van-cleave-vs-jim-herold
 title: 'Round 11 Feature Match: Trey Van Cleave vs. Jim Herold'
 published: '2000-01-01'
 column_slug: event-coverage

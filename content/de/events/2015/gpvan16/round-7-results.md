@@ -2,7 +2,6 @@
 id: 1nnnqa62
 kind: event
 lang: de
-path: /de/events/2015/gpvan16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-01-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fhaxvg5q
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-15-jelly-got-back
 title: 'Round 15: Jelly Got Back'
 published: null
 column_slug: null

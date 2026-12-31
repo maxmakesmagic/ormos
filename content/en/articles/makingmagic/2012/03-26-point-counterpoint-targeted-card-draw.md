@@ -2,7 +2,6 @@
 id: eq1gs39v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-26-point-counterpoint-targeted-card-draw
 title: 'Point/Counterpoint: Targeted Card Draw?'
 published: '2012-03-26'
 column_slug: makingmagic

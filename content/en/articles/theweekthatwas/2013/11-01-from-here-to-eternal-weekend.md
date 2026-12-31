@@ -2,7 +2,6 @@
 id: a9ystxv5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/11-01-from-here-to-eternal-weekend
 title: From Here to Eternal Weekend
 published: '2013-11-01'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: mnqrzgjc
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-15-feature-match-peter-quach-vs-alexander-schwartz
 title: 'Round 15 Feature Match: Peter Quach vs Alexander Schwartz'
 published: '2018-07-23'
 column_slug: null

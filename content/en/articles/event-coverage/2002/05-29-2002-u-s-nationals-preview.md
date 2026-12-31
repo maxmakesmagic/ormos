@@ -2,7 +2,6 @@
 id: jb7qgkz9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-29-2002-u-s-nationals-preview
 title: 2002 U.S. Nationals Preview
 published: '2002-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4rfn4x4a
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/11-11-sigh-kling
 title: Sigh... Kling!
 published: '2008-11-11'
 column_slug: limitedinformation

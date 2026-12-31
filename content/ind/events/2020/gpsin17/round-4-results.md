@@ -2,7 +2,6 @@
 id: j64e2nmr
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-12-16'
 column_slug: null

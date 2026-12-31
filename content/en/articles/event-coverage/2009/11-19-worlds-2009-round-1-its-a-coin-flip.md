@@ -2,7 +2,6 @@
 id: 5qkfpqhk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-worlds-2009-round-1-its-a-coin-flip
 title: 'Worlds 2009 Round 1: It''s a Coin Flip'
 published: '2009-11-19'
 column_slug: event-coverage

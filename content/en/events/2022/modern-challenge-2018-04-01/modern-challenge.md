@@ -2,7 +2,6 @@
 id: ps7g3b7n
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2018-04-01/modern-challenge
 title: Modern Challenge
 published: '2018-04-01'
 column_slug: null

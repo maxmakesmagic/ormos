@@ -2,7 +2,6 @@
 id: j8pqfnpg
 kind: deck
 lang: en
-path: /en/decks/mol392199-j8pqfnpg
 title: Magic Online Premier Event Top 8 Decklists (mol392199)
 published: null
 event_code: null

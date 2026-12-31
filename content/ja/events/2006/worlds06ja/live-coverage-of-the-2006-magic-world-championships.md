@@ -2,7 +2,6 @@
 id: h8m32c85
 kind: event
 lang: ja
-path: /ja/events/2006/worlds06ja/live-coverage-of-the-2006-magic-world-championships
 title: Live Coverage of the 2006 Magic World Championships
 published: null
 column_slug: null

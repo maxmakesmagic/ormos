@@ -2,7 +2,6 @@
 id: 9467jc7k
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-7-pairings
 title: Grand Prix Beijing Round 7 Pairings
 published: '2013-05-11'
 column_slug: null

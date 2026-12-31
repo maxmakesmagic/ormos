@@ -2,7 +2,6 @@
 id: dme6nyr0
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-10-12'
 column_slug: null

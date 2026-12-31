@@ -2,7 +2,6 @@
 id: 62s8ea0d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-31-draft-som-som-som-boosters-mocs-lcq-171180910
 title: 'Draft SOM SOM SOM Boosters MOCS LCQ #171180910'
 published: '2010-10-31'
 column_slug: magic-online-results

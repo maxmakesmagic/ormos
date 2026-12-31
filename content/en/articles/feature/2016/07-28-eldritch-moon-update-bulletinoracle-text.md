@@ -2,7 +2,6 @@
 id: f0kxkmq4
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-28-eldritch-moon-update-bulletinoracle-text
 title: Eldritch Moon Update Bulletin—Oracle Text
 published: '2016-07-28'
 column_slug: feature

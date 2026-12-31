@@ -2,7 +2,6 @@
 id: p2pgkjcc
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-03-06/legacy-league
 title: Legacy League
 published: '2021-03-06'
 column_slug: null

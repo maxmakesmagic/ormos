@@ -2,7 +2,6 @@
 id: qgrsqkhm
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/top-5-cards-of-pro-tour-dragons-maze
 title: Top 5 cards of Pro Tour Dragon's Maze
 published: '2013-05-19'
 column_slug: null

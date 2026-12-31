@@ -2,7 +2,6 @@
 id: 8bkat6fs
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/11-02-final-standings
 title: Final Standings
 published: '2003-11-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0nrq8krq
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-decadent-sealed-decklists
 title: 2006 Magic Invitational Decadent Sealed Decklists
 published: null
 column_slug: null

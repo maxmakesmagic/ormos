@@ -2,7 +2,6 @@
 id: p5ekxn4a
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-18-dragons-maze-mtgo-hangouts
 title: Dragon's Maze & MTGO Hangouts
 published: '2013-04-18'
 column_slug: feature

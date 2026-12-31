@@ -2,7 +2,6 @@
 id: jvcg9t8t
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-19-whispers-from-the-world
 title: Whispers from the World
 published: '2014-06-19'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: qrf5s6s1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-03-quick-questions
 title: Quick Questions
 published: '2013-08-03'
 column_slug: event-coverage

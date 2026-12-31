@@ -2,7 +2,6 @@
 id: xz8ce659
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 52c0t0ng
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-10-life-rough-at-the-top
 title: 'Round 10: Life Rough at the Top'
 published: null
 column_slug: null

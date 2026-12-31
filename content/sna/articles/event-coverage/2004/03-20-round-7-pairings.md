@@ -2,7 +2,6 @@
 id: xjr2rd7s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-7-pairings
 title: Round 7 Pairings
 published: '2004-03-20'
 column_slug: event-coverage

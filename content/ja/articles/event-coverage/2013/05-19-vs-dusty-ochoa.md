@@ -2,7 +2,6 @@
 id: jfmzfmm5
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2013/05-19-vs-dusty-ochoa
 title: 準決勝：打ち消された復帰 三原 槙仁(日本) vs. Dusty Ochoa(アメリカ)
 published: '2013-05-19'
 column_slug: event-coverage

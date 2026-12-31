@@ -2,7 +2,6 @@
 id: 02403x4y
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-4-standings-by-score
 title: Round 4 Standings (by Score)
 published: null
 column_slug: feature

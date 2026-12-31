@@ -2,7 +2,6 @@
 id: jtsdxjhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/costa-outlasts-baltimores-best
 title: Costa Outlasts Baltimore's Best
 published: null
 column_slug: event-coverage

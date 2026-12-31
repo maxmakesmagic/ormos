@@ -2,7 +2,6 @@
 id: b0brm2y7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-grand-prix-prague-2014-round-7-results
 title: Grand Prix Prague 2014 Round 7 Results
 published: '2014-01-11'
 column_slug: event-coverage

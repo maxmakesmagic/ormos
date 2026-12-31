@@ -2,7 +2,6 @@
 id: 11ax24rw
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/09-18-clever-girl-is-just-a-catch-phrase
 title: Clever Girl is Just a Catch Phrase
 published: '2014-09-18'
 column_slug: command-tower

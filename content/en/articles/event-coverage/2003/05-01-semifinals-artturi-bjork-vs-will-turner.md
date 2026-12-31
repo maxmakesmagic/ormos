@@ -2,7 +2,6 @@
 id: 31kske02
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-semifinals-artturi-bjork-vs-will-turner
 title: 'Semifinals: Artturi Bjork vs Will Turner'
 published: '2003-05-01'
 column_slug: event-coverage

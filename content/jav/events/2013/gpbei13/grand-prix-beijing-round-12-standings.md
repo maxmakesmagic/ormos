@@ -2,7 +2,6 @@
 id: 4wz3paas
 kind: event
 lang: jav
-path: /jav/events/2013/gpbei13/grand-prix-beijing-round-12-standings
 title: Grand Prix Beijing Round 12 Standings
 published: '2013-05-12'
 column_slug: null

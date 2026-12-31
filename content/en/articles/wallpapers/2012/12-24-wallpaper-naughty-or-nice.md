@@ -2,7 +2,6 @@
 id: sh999cmr
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/12-24-wallpaper-naughty-or-nice
 title: 'Wallpaper: Naughty or Nice'
 published: '2012-12-24'
 column_slug: wallpapers

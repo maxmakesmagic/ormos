@@ -2,7 +2,6 @@
 id: 3vthjd8k
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-24-checking-out-nykthos
 title: Checking Out Nykthos
 published: '2013-09-24'
 column_slug: arcana

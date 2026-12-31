@@ -2,7 +2,6 @@
 id: g74s70hm
 kind: event
 lang: es
-path: /es/events/2015/gpman15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-01-03'
 column_slug: null

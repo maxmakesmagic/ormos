@@ -2,7 +2,6 @@
 id: 8gjazqzv
 kind: event
 lang: en
-path: /en/events/2022/legacy-super-qualifier-2022-04-01/legacy-super-qualifier
 title: Legacy Super Qualifier
 published: '2022-04-01'
 column_slug: null

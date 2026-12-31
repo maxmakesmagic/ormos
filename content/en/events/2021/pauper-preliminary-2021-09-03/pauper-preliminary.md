@@ -2,7 +2,6 @@
 id: g6s3bxz7
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-09-03/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-09-03'
 column_slug: null

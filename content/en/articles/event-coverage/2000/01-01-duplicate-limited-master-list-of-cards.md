@@ -2,7 +2,6 @@
 id: 9hrmwfmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-duplicate-limited-master-list-of-cards
 title: Duplicate Limited Master List of Cards
 published: '2000-01-01'
 column_slug: event-coverage

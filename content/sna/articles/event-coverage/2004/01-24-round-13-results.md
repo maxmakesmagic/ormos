@@ -2,7 +2,6 @@
 id: yfn26sck
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-13-results
 title: Round 13 Results
 published: '2004-01-24'
 column_slug: event-coverage

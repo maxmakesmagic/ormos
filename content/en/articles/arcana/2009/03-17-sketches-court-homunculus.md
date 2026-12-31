@@ -2,7 +2,6 @@
 id: g0k0d0z0
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-17-sketches-court-homunculus
 title: 'Sketches: Court Homunculus'
 published: '2009-03-17'
 column_slug: arcana

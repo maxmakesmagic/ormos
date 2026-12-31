@@ -2,7 +2,6 @@
 id: 8r0j0zck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-12-pairings
 title: Round 12 Pairings
 published: '2005-12-18'
 column_slug: event-coverage

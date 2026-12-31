@@ -2,7 +2,6 @@
 id: 80v5wd84
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-11-round-1-results
 title: Round 1 Results
 published: '2002-10-11'
 column_slug: event-coverage

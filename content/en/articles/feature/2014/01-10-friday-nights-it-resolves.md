@@ -2,7 +2,6 @@
 id: 2db9eegw
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-10-friday-nights-it-resolves
 title: 'Friday Nights: "It Resolves"'
 published: '2014-01-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qse6jq37
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-quarti-di-finale-mattia-montanari-caw-blade-vs-marco-santopadre-valakut
 title: Quarti di Finale – Mattia Montanari (Caw Blade) vs. Marco Santopadre (Valakut)
 published: '2011-07-31'
 column_slug: event-coverage

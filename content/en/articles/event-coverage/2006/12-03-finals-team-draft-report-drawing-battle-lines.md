@@ -2,7 +2,6 @@
 id: 1fw7s29n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-03-finals-team-draft-report-drawing-battle-lines
 title: 'Finals Team Draft Report: Drawing Battle Lines'
 published: '2006-12-03'
 column_slug: event-coverage

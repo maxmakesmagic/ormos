@@ -2,7 +2,6 @@
 id: vehrhsbb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-11-standard-daily-84776410
 title: 'Standard Daily #84776410'
 published: '2010-01-11'
 column_slug: magic-online-results

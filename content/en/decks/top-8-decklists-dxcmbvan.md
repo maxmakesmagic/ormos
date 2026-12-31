@@ -2,7 +2,6 @@
 id: dxcmbvan
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-dxcmbvan
 title: Top 8 Decklists
 published: 2018-06-24
 event_code: null

@@ -2,7 +2,6 @@
 id: wm5w8bar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-round-8-standings
 title: Grand Prix New Jersey Round 8 Standings
 published: '2002-06-29'
 column_slug: event-coverage

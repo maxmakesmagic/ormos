@@ -2,7 +2,6 @@
 id: 8nhgcf01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-feature-the-top-8-player-profiles
 title: 'Feature: The Top 8 Player Profiles'
 published: '2005-10-29'
 column_slug: event-coverage

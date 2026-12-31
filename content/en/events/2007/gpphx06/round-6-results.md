@@ -2,7 +2,6 @@
 id: bm8vw9jz
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

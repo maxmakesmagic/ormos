@@ -2,7 +2,6 @@
 id: 6xejjv96
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-5-results
 title: Round 5 Results
 published: '2002-09-07'
 column_slug: event-coverage

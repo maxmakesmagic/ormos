@@ -2,7 +2,6 @@
 id: wz6r2kde
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2003/06-06-scs-unspeakable-symbol
 title: 'SCS: Unspeakable Symbol'
 published: '2003-06-06'
 column_slug: singlecardstrategies

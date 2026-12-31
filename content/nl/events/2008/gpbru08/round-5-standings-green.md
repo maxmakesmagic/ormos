@@ -2,7 +2,6 @@
 id: 4be5tfjd
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-5-standings-green
 title: Round 5 Standings (Green)
 published: null
 column_slug: null

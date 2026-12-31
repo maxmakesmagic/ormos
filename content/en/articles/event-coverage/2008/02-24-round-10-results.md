@@ -2,7 +2,6 @@
 id: 0mfk2g48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-round-10-results
 title: Round 10 Results
 published: '2008-02-24'
 column_slug: event-coverage

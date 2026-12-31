@@ -2,7 +2,6 @@
 id: 1g34jdcx
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/07-04-interlude-boab-smackdown
 title: 'Interlude: BOAB Smackdown!'
 published: '2005-07-04'
 column_slug: buildingonabudget

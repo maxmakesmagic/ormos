@@ -2,7 +2,6 @@
 id: m4tea1hf
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

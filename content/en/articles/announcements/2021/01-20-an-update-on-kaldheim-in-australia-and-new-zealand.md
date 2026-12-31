@@ -2,7 +2,6 @@
 id: tkpfregz
 kind: article
 lang: en
-path: /en/articles/announcements/2021/01-20-an-update-on-kaldheim-in-australia-and-new-zealand
 title: An Update on Kaldheim in Australia and New Zealand
 published: '2021-01-20'
 column_slug: announcements

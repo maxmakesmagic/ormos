@@ -2,7 +2,6 @@
 id: 2t8b0jvm
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-11-william-jensen-vs-alan-comer
 title: 'Round 11: William Jensen vs. Alan Comer'
 published: '2016-01-04'
 column_slug: feature

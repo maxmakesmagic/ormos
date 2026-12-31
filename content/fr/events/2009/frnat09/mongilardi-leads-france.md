@@ -2,7 +2,6 @@
 id: zna9wamv
 kind: event
 lang: fr
-path: /fr/events/2009/frnat09/mongilardi-leads-france
 title: Mongilardi Leads France
 published: '2009-07-25'
 column_slug: null

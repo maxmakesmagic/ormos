@@ -2,7 +2,6 @@
 id: 0yd4ta2e
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-04-sketches-aurification
 title: 'Sketches: Aurification'
 published: '2003-03-04'
 column_slug: arcana

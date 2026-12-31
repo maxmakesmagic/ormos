@@ -2,7 +2,6 @@
 id: 50ydb7qb
 kind: event
 lang: en
-path: /en/events/2003/gpsev03/round-9-joost-vollebregt-vs-xavier-petit
 title: 'Round 9: Joost Vollebregt vs. Xavier Petit'
 published: null
 column_slug: null

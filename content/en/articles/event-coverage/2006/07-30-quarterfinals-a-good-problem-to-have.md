@@ -2,7 +2,6 @@
 id: jx1q81h6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-30-quarterfinals-a-good-problem-to-have
 title: Quarterfinals:A Good Problem to Have
 published: '2006-07-30'
 column_slug: event-coverage

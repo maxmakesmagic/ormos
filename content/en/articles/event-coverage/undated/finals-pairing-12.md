@@ -2,7 +2,6 @@
 id: dj3dgscb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-12
 title: Finals Pairing
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3abvkp7r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/03-19-mtg-arena-premier-play-in-2024
 title: MTG Arena Premier Play in 2024
 published: '2024-03-19'
 column_slug: mtg-arena

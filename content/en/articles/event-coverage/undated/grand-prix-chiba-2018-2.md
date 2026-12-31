@@ -2,7 +2,6 @@
 id: yx6n6f1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-chiba-2018-2
 title: Grand Prix Chiba 2018
 published: null
 column_slug: event-coverage

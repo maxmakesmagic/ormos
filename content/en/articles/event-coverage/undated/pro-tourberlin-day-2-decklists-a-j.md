@@ -2,7 +2,6 @@
 id: 4aaj9bnx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tourberlin-day-2-decklists-a-j
 title: 'Pro Tour–Berlin Day 2 Decklists: A-J'
 published: null
 column_slug: event-coverage

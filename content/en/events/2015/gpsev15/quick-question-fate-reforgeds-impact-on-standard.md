@@ -2,7 +2,6 @@
 id: ecc97kr9
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/quick-question-fate-reforgeds-impact-on-standard
 title: 'Quick Question: Fate Reforged''s Impact on Standard'
 published: '2015-02-14'
 column_slug: null

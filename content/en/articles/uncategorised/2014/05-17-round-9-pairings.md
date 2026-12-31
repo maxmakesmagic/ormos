@@ -2,7 +2,6 @@
 id: gjc6pnrz
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-17-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-05-17'
 column_slug: uncategorised

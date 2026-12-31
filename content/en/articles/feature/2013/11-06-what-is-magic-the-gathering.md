@@ -2,7 +2,6 @@
 id: 20493bz0
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-06-what-is-magic-the-gathering
 title: 'WHAT IS MAGIC: THE GATHERING?'
 published: '2013-11-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g8kgs7hf
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/01-23-intruder-alert-part-2-of-2
 title: Intruder Alert (Part 2 of 2)
 published: '2008-01-23'
 column_slug: buildingonabudget

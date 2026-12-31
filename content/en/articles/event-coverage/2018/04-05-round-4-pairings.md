@@ -2,7 +2,6 @@
 id: v830bnj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-05-round-4-pairings
 title: Round 4 Pairings
 published: '2018-04-05'
 column_slug: event-coverage

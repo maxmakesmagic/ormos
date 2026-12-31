@@ -2,7 +2,6 @@
 id: 5d1643g0
 kind: event
 lang: ind
-path: /ind/events/2007/ptyok07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

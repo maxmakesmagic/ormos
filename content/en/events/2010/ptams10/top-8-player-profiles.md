@@ -2,7 +2,6 @@
 id: xe2xcqx5
 kind: event
 lang: en
-path: /en/events/2010/ptams10/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y5p25231
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-13-ensnaring-agent
 title: Ensnaring Agent
 published: '2014-03-13'
 column_slug: feature

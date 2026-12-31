@@ -2,7 +2,6 @@
 id: 19t9emt7
 kind: event
 lang: en
-path: /en/events/2015/legacy-daily-2015-11-22/legacy-daily
 title: Legacy Daily
 published: '2015-11-22'
 column_slug: null

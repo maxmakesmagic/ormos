@@ -2,7 +2,6 @@
 id: 1d8ws8e8
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-01-a-mighty-return
 title: A Mighty Return
 published: '2010-09-01'
 column_slug: arcana

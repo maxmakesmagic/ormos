@@ -2,7 +2,6 @@
 id: 8cpp5kf5
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-29-sealed-deck-2-anchans
 title: 'Sealed Deck 2: Anchans'
 published: '2015-12-29'
 column_slug: feature

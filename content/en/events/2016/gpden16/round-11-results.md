@@ -2,7 +2,6 @@
 id: 3c353d80
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-12-04'
 column_slug: null

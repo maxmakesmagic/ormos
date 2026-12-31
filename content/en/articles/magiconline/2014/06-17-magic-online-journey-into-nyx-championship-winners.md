@@ -2,7 +2,6 @@
 id: rzm98pt1
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-17-magic-online-journey-into-nyx-championship-winners
 title: Magic Online Journey into Nyx Championship Winners
 published: '2014-06-17'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: ah6079jc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/07-17-round-13-pairings-2009-italy-national-championship
 title: Round 13 Pairings 2009 Italy National Championship
 published: '2009-07-17'
 column_slug: event-coverage

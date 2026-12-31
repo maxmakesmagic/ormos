@@ -2,7 +2,6 @@
 id: ezstq6xq
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-31-how-to-build-control
 title: How to Build Control
 published: '2017-01-31'
 column_slug: feature

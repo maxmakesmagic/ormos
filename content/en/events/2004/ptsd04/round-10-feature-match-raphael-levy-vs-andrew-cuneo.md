@@ -2,7 +2,6 @@
 id: parmh4kn
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-10-feature-match-raphael-levy-vs-andrew-cuneo
 title: 'Round 10 Feature Match: Raphael Levy vs. Andrew Cuneo'
 published: null
 column_slug: null

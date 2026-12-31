@@ -2,7 +2,6 @@
 id: nf4e6da5
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/09-08-teferi-who-slows-the-sunset
 title: Teferi, Who Slows the Sunset
 published: '2021-09-08'
 column_slug: card-preview

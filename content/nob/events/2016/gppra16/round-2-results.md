@@ -2,7 +2,6 @@
 id: fzteqvgp
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-06-11'
 column_slug: null

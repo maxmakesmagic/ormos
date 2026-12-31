@@ -2,7 +2,6 @@
 id: zqw6je35
 kind: event
 lang: en
-path: /en/events/2004/jpnat04/round-14-junichirou-bando-vs-shunsuke-kamei
 title: 'Round 14: Jun''ichirou Bando vs. Shunsuke Kamei'
 published: null
 column_slug: null

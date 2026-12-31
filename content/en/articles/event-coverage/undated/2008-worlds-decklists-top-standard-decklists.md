@@ -2,7 +2,6 @@
 id: k4ran8ja
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-worlds-decklists-top-standard-decklists
 title: '2008 Worlds Decklists: Top Standard Decklists'
 published: null
 column_slug: event-coverage

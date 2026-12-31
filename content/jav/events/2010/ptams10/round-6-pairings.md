@@ -2,7 +2,6 @@
 id: bvyhf6yh
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-09-03'
 column_slug: null

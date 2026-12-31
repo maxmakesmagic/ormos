@@ -2,7 +2,6 @@
 id: ac033xb0
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/fact-sheet-grand-prix-omaha-2017
 title: FACT SHEET GRAND PRIX OMAHA 2017
 published: null
 column_slug: null

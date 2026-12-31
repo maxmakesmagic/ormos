@@ -2,7 +2,6 @@
 id: 7d48xbr9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-semifinali-gionata-dal-farra-vs-mattia-montanari
 title: Semifinali – Gionata Dal Farra vs. Mattia Montanari
 published: '2011-07-31'
 column_slug: event-coverage

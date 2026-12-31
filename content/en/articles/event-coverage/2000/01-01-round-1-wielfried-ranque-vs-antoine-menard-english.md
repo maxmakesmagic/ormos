@@ -2,7 +2,6 @@
 id: pddshs48
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-wielfried-ranque-vs-antoine-menard-english
 title: Round 1 - Wielfried Ranque vs. Antoine Menard (English)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m7xm6hmk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-04-modern-temur-twin
 title: Modern Temur Twin
 published: '2015-02-04'
 column_slug: daily-deck

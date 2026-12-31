@@ -2,7 +2,6 @@
 id: zvdfrq8k
 kind: event
 lang: nl
-path: /nl/events/2016/gprot16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fzj0zy4h
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-16-grand-prix-seville-winning-decklist
 title: Grand Prix Seville Winning Decklist
 published: '2015-02-16'
 column_slug: daily-deck

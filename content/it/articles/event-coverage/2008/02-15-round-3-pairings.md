@@ -2,7 +2,6 @@
 id: 7mtfehww
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/02-15-round-3-pairings
 title: Round 3 Pairings
 published: '2008-02-15'
 column_slug: event-coverage

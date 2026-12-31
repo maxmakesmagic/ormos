@@ -2,7 +2,6 @@
 id: xv5gxhkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-tottori-ken
 title: '2004 Champs: Tottori-ken'
 published: '2004-11-04'
 column_slug: event-coverage

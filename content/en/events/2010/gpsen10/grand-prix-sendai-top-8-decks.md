@@ -2,7 +2,6 @@
 id: 6e9e43xv
 kind: event
 lang: en
-path: /en/events/2010/gpsen10/grand-prix-sendai-top-8-decks
 title: Grand Prix-Sendai Top 8 Decks
 published: '2010-06-04'
 column_slug: null

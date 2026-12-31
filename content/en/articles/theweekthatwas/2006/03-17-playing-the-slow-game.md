@@ -2,7 +2,6 @@
 id: 5nvk9mhs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/03-17-playing-the-slow-game
 title: Playing the Slow Game
 published: '2006-03-17'
 column_slug: theweekthatwas

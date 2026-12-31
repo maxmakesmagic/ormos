@@ -2,7 +2,6 @@
 id: ak48av55
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-quarterfinals-pablo-huerta-vs-matias-bollati
 title: 'Quarterfinals: Pablo Huerta vs. Matias Bollati'
 published: '2015-12-16'
 column_slug: event-coverage

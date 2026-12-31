@@ -2,7 +2,6 @@
 id: cehszj6d
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-11-magic-online-championship-series-2010-season-2
 title: Magic Online Championship Series - 2010 Season 2
 published: '2010-03-11'
 column_slug: magic-online-results

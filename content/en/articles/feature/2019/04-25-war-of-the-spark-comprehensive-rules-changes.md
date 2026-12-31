@@ -2,7 +2,6 @@
 id: epb1ecbb
 kind: article
 lang: en
-path: /en/articles/feature/2019/04-25-war-of-the-spark-comprehensive-rules-changes
 title: War of the Spark Comprehensive Rules Changes
 published: '2019-04-25'
 column_slug: feature

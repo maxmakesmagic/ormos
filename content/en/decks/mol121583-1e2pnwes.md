@@ -2,7 +2,6 @@
 id: 1e2pnwes
 kind: deck
 lang: en
-path: /en/decks/mol121583-1e2pnwes
 title: Magic Online Premier Event Top 8 Decklists (mol121583)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: qbmap3my
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-semifinals-jon-finkel-vs-benedikt-klauser
 title: Semifinals Jon Finkel vs. Benedikt Klauser
 published: '2000-01-01'
 column_slug: feature

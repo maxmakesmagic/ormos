@@ -2,7 +2,6 @@
 id: qwh0e3qn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-14-jon-stern-vs-masashi-ooiso
 title: 'Round 14: Jon Stern vs. Masashi Ooiso'
 published: '2003-05-10'
 column_slug: event-coverage

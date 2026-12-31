@@ -2,7 +2,6 @@
 id: h6k3vpq1
 kind: event
 lang: en
-path: /en/events/2012/2012/2012-magic-players-championship
 title: 2012 Magic Players Championship
 published: null
 column_slug: null

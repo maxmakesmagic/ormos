@@ -2,7 +2,6 @@
 id: k6fj96n6
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-5-gary-wise-vs-cole-swannack
 title: 'Round 5: Gary Wise vs. Cole Swannack'
 published: null
 column_slug: null

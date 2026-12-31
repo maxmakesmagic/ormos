@@ -2,7 +2,6 @@
 id: wv7gsvmr
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/06-21-round-4-results
 title: Round 4 Results
 published: '2008-06-21'
 column_slug: event-coverage

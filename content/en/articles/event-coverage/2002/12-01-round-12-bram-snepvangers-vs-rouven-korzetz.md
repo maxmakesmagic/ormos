@@ -2,7 +2,6 @@
 id: 4tbdwvdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-01-round-12-bram-snepvangers-vs-rouven-korzetz
 title: 'Round 12: Bram Snepvangers vs. Rouven Korzetz'
 published: '2002-12-01'
 column_slug: event-coverage

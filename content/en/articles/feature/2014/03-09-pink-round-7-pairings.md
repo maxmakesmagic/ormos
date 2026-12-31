@@ -2,7 +2,6 @@
 id: atpdn4rn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-7-pairings
 title: PINK ROUND 7 PAIRINGS
 published: '2014-03-09'
 column_slug: feature

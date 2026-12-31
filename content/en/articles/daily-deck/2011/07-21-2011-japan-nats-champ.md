@@ -2,7 +2,6 @@
 id: xvr8trds
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-21-2011-japan-nats-champ
 title: 2011 Japan Nats Champ
 published: '2011-07-21'
 column_slug: daily-deck

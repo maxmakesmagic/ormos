@@ -2,7 +2,6 @@
 id: 1f0mjebb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/07-23-crowds-favor
 title: Crowd's Favor
 published: '2014-07-23'
 column_slug: limitedinformation

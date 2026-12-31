@@ -2,7 +2,6 @@
 id: hy00zxaa
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-09-pro-tour-fate-reforged-winning-decklist
 title: Pro Tour Fate Reforged Winning Decklist
 published: '2015-02-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 2fsm9pck
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-14-standings
 title: Grand Prix Dallas Round 14 Standings
 published: '2011-04-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g0gjhcpq
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-07-onslaught-the-making-of-a-story
 title: 'Onslaught: The Making of a Story'
 published: '2003-04-07'
 column_slug: feature

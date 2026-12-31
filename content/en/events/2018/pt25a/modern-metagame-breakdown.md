@@ -2,7 +2,6 @@
 id: b5p6s8qw
 kind: event
 lang: en
-path: /en/events/2018/pt25a/modern-metagame-breakdown
 title: Modern Metagame Breakdown
 published: '2018-08-03'
 column_slug: null

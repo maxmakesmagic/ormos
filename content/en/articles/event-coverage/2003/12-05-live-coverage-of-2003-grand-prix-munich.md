@@ -2,7 +2,6 @@
 id: tw599tra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-05-live-coverage-of-2003-grand-prix-munich
 title: Live Coverage of 2003 Grand Prix Munich
 published: '2003-12-05'
 column_slug: event-coverage

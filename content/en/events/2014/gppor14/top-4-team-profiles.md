@@ -2,7 +2,6 @@
 id: 1g4cqn0b
 kind: event
 lang: en
-path: /en/events/2014/gppor14/top-4-team-profiles
 title: TOP 4 TEAM PROFILES
 published: '2014-08-10'
 column_slug: null

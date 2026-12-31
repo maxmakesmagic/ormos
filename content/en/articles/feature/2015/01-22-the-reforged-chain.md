@@ -2,7 +2,6 @@
 id: rejeadp7
 kind: article
 lang: en
-path: /en/articles/feature/2015/01-22-the-reforged-chain
 title: The Reforged Chain
 published: '2015-01-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: efaqcjdz
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-01-11'
 column_slug: null

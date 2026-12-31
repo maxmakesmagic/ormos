@@ -2,7 +2,6 @@
 id: 3195yq71
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grinning-while-youre-flinging
 title: Grinning While You're Flinging
 published: null
 column_slug: event-coverage

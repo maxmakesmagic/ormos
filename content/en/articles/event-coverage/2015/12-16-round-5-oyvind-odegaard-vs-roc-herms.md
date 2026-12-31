@@ -2,7 +2,6 @@
 id: jevy6faw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-5-oyvind-odegaard-vs-roc-herms
 title: 'Round 5: Oyvind Odegaard vs. Roc Herms'
 published: '2015-12-16'
 column_slug: event-coverage

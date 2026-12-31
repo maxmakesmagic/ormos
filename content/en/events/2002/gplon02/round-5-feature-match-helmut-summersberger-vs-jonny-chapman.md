@@ -2,7 +2,6 @@
 id: pabgx866
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-5-feature-match-helmut-summersberger-vs-jonny-chapman
 title: 'Round 5 Feature Match: Helmut Summersberger vs Jonny Chapman'
 published: null
 column_slug: null

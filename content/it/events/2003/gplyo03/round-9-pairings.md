@@ -2,7 +2,6 @@
 id: be0dgs37
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

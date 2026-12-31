@@ -2,7 +2,6 @@
 id: xv6haqfx
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-11-more-statuary-than-a-sculpture-garden
 title: 'Round 11: More Statuary than a Sculpture Garden'
 published: null
 column_slug: null

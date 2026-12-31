@@ -2,7 +2,6 @@
 id: 471mfxrw
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-round-9-standings
 title: Grand Prix Columbus Round 9 Standings
 published: '2012-07-21'
 column_slug: null

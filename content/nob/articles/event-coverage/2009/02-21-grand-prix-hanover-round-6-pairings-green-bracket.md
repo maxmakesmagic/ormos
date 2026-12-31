@@ -2,7 +2,6 @@
 id: xx6gz0vj
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/02-21-grand-prix-hanover-round-6-pairings-green-bracket
 title: 'Grand-Prix Hanover: Round 6 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: event-coverage

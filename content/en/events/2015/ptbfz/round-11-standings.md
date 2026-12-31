@@ -2,7 +2,6 @@
 id: rbq7pq5h
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-10-17'
 column_slug: null

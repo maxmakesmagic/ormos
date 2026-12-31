@@ -2,7 +2,6 @@
 id: yzh5vhpw
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-08-05'
 column_slug: null

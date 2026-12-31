@@ -2,7 +2,6 @@
 id: 4wm39s2n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-26-live-coverage-of-2004-english-national-championship-6
 title: Live Coverage of 2004 English National Championship
 published: '2004-06-26'
 column_slug: event-coverage

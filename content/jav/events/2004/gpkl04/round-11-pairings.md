@@ -2,7 +2,6 @@
 id: pwfk4tx5
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

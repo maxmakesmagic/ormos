@@ -2,7 +2,6 @@
 id: jmff4yyd
 kind: event
 lang: en
-path: /en/events/2016/legacy-constructed-league-2016-03-02/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-03-02'
 column_slug: null

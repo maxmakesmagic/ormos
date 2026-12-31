@@ -2,7 +2,6 @@
 id: 62t63q3t
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/01-23-fine-tuning-flamebreak
 title: Fine-Tuning Flamebreak
 published: '2004-01-23'
 column_slug: latestdevelopments

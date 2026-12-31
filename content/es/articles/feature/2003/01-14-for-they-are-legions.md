@@ -2,7 +2,6 @@
 id: jx8edh3y
 kind: article
 lang: es
-path: /es/articles/feature/2003/01-14-for-they-are-legions
 title: Puesto que son Legiones
 published: '2003-01-20'
 column_slug: feature

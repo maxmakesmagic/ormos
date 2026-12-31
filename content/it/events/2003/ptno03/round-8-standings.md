@@ -2,7 +2,6 @@
 id: pyxhtkdw
 kind: event
 lang: it
-path: /it/events/2003/ptno03/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

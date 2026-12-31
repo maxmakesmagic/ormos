@@ -2,7 +2,6 @@
 id: 5v9fp34m
 kind: event
 lang: en
-path: /en/events/2015/gpden15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-01-04'
 column_slug: null

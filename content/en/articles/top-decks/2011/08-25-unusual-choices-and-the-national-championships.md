@@ -2,7 +2,6 @@
 id: 4emgwfny
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/08-25-unusual-choices-and-the-national-championships
 title: Unusual Choices and the National Championships
 published: '2011-08-25'
 column_slug: top-decks

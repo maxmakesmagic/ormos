@@ -2,7 +2,6 @@
 id: wrc0exab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-23-walking-to-chicago
 title: Walking to Chicago
 published: '2002-10-23'
 column_slug: event-coverage

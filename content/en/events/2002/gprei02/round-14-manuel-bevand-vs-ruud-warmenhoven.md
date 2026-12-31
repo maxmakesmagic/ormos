@@ -2,7 +2,6 @@
 id: qfmgf4xq
 kind: event
 lang: en
-path: /en/events/2002/gprei02/round-14-manuel-bevand-vs-ruud-warmenhoven
 title: 'Round 14: Manuel Bevand vs. Ruud Warmenhoven'
 published: null
 column_slug: null

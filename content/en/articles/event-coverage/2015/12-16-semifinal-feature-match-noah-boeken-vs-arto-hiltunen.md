@@ -2,7 +2,6 @@
 id: hsgeg4pj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-noah-boeken-vs-arto-hiltunen
 title: 'Semifinal Feature Match: Noah Boeken vs. Arto Hiltunen'
 published: '2015-12-16'
 column_slug: event-coverage

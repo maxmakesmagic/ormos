@@ -2,7 +2,6 @@
 id: 0w8kqc2m
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-04-you-decided
 title: You Decided!
 published: '2006-04-04'
 column_slug: feature

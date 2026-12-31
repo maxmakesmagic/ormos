@@ -2,7 +2,6 @@
 id: 27mw7v1z
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-8-feature-match-andres-labat-vs-francisco-fidel-vazquez
 title: 'Round 8: Feature Match - Andrés Labat vs. Francisco Fidel Vázquez'
 published: '2011-08-13'
 column_slug: event-coverage

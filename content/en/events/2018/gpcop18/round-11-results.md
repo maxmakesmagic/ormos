@@ -2,7 +2,6 @@
 id: wcfhmqmc
 kind: event
 lang: en
-path: /en/events/2018/gpcop18/round-11-results
 title: Round 11 Results
 published: '2018-06-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mws5h81t
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-12-pairings
 title: Grand Prix Gothenburg Round 12 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

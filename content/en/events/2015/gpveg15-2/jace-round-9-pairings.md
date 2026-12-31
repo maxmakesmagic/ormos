@@ -2,7 +2,6 @@
 id: wdvn03gt
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/jace-round-9-pairings
 title: JACE ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

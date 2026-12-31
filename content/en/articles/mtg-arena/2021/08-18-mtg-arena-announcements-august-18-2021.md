@@ -2,7 +2,6 @@
 id: sqp11kam
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/08-18-mtg-arena-announcements-august-18-2021
 title: MTG Arena Announcements, August 18, 2021
 published: '2021-08-18'
 column_slug: mtg-arena

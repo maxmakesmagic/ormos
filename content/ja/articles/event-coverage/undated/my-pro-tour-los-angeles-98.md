@@ -2,7 +2,6 @@
 id: zj862g7b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-los-angeles-98
 title: MY PRO TOUR -Los Angeles 98-
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rfdv4mgg
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-7-pairings-green-bracket
 title: 'Grand-Prix Barcelona: Round 7 Pairings (Green Bracket)'
 published: '2009-05-23'
 column_slug: null

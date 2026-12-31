@@ -2,7 +2,6 @@
 id: shsn4f2r
 kind: article
 lang: en
-path: /en/articles/card-preview/2023/12-12-the-tokens-of-ravnica-remastered
 title: The Tokens of Ravnica Remastered
 published: '2023-12-12'
 column_slug: card-preview

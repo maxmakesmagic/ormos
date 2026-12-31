@@ -2,7 +2,6 @@
 id: 10r2v4gt
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-7-belarus-vs-united-states
 title: 'Round 7: Belarus vs. United States'
 published: '2016-11-18'
 column_slug: null

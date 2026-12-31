@@ -2,7 +2,6 @@
 id: ksjhtzb5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/08-29-developing-wedges
 title: Developing Wedges
 published: '2014-08-29'
 column_slug: latestdevelopments

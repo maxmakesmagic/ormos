@@ -2,7 +2,6 @@
 id: 8qccx5eh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-4-results
 title: Round 4 Results
 published: '2007-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j8zebs7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-8-30-02-9-5-02
 title: 'Week in Review: 8/30/02-9/5/02'
 published: null
 column_slug: event-coverage

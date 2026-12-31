@@ -2,7 +2,6 @@
 id: 3kbnnybe
 kind: deck
 lang: en
-path: /en/decks/mol546145-3kbnnybe
 title: Magic Online Premier Event Top 8 Decklists (mol546145)
 published: null
 event_code: null

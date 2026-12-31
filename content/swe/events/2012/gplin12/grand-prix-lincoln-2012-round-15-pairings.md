@@ -2,7 +2,6 @@
 id: 1qj6p0p9
 kind: event
 lang: swe
-path: /swe/events/2012/gplin12/grand-prix-lincoln-2012-round-15-pairings
 title: Grand Prix Lincoln 2012 - Round 15 Pairings
 published: '2012-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cgbpbd53
 kind: event
 lang: en
-path: /en/events/2022/sealed-ktk-block-champ-qual-2014-12-11-7/sealed-ktk-block-champ-qual
 title: Sealed KTK Block Champ Qual
 published: '2014-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p2stv2rr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-25-grand-prix-boston-day-1-coverage
 title: Grand Prix Boston Day 1 Coverage
 published: '2012-08-25'
 column_slug: event-coverage

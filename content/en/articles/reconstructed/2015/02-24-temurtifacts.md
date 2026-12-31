@@ -2,7 +2,6 @@
 id: zcyhb9dx
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/02-24-temurtifacts
 title: Temurtifacts
 published: '2015-02-24'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 3cwyzk5x
 kind: deck
 lang: en
-path: /en/decks/mol300580-3cwyzk5x
 title: Magic Online Premier Event Top 8 Decklists (mol300580)
 published: null
 event_code: null

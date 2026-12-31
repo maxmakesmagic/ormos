@@ -2,7 +2,6 @@
 id: j2fy7bts
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-27-standard-premier-703566914
 title: 'Standard Premier #703566914'
 published: '2014-04-27'
 column_slug: magic-online-results

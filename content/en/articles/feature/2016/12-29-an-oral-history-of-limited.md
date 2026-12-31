@@ -2,7 +2,6 @@
 id: 1gg3sdzx
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-29-an-oral-history-of-limited
 title: An Oral History of Limited
 published: '2016-12-29'
 column_slug: feature

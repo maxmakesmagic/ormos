@@ -2,7 +2,6 @@
 id: axpyghaz
 kind: event
 lang: en
-path: /en/events/2019/gporl18/round-5-results
 title: Round 5 Results
 published: '2018-08-10'
 column_slug: null

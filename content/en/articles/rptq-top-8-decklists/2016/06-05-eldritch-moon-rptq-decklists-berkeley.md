@@ -2,7 +2,6 @@
 id: 9ggsg3x3
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/06-05-eldritch-moon-rptq-decklists-berkeley
 title: Eldritch Moon RPTQ Decklists Berkeley
 published: '2016-06-05'
 column_slug: rptq-top-8-decklists

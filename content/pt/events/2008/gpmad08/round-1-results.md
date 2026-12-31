@@ -2,7 +2,6 @@
 id: 99t64e3p
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m24nzwx3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-latin-american-championship-fact-sheet
 title: 2000 Latin American Championship Fact Sheet
 published: '2000-01-01'
 column_slug: event-coverage

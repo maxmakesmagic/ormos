@@ -2,7 +2,6 @@
 id: 03nqyzja
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-02-mechanics-of-dragons-of-tarkir
 title: Mechanics of Dragons of Tarkir
 published: '2015-03-02'
 column_slug: feature

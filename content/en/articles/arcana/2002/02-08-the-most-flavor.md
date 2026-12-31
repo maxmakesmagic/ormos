@@ -2,7 +2,6 @@
 id: d8tab4v0
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-08-the-most-flavor
 title: The most flavor
 published: '2002-02-08'
 column_slug: arcana

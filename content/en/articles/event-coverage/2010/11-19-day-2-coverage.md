@@ -2,7 +2,6 @@
 id: fnn2sqma
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-19-day-2-coverage
 title: Day 2 Coverage
 published: '2010-11-19'
 column_slug: event-coverage

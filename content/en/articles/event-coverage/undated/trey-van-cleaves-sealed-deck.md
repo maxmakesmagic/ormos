@@ -2,7 +2,6 @@
 id: w3tfqmrx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/trey-van-cleaves-sealed-deck
 title: Trey Van Cleave's Sealed Deck
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d59z8hy9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-jon-finkel-vs-tom-van-de-logt-u-r-vs-u-w
 title: 'Round 10: Jon Finkel vs. Tom Van de Logt U/R vs. U/W'
 published: '2000-01-01'
 column_slug: feature

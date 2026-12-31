@@ -2,7 +2,6 @@
 id: jqz73r8d
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-12-results
 title: ROUND 12 RESULTS
 published: '2015-06-15'
 column_slug: null

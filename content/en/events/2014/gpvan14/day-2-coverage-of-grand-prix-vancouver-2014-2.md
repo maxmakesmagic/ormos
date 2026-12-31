@@ -2,7 +2,6 @@
 id: zcqc56n8
 kind: event
 lang: en
-path: /en/events/2014/gpvan14/day-2-coverage-of-grand-prix-vancouver-2014-2
 title: Day 2 Coverage of Grand Prix Vancouver 2014
 published: '2014-01-25'
 column_slug: null

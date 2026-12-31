@@ -2,7 +2,6 @@
 id: ca935219
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/06-the-anatomy-of-a-sealed-deck
 title: The Anatomy of a Sealed Deck
 published: '1995'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: p636dzxv
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-3-results
 title: Grand Prix Ghent Green Bracket Round 3 Results
 published: '2012-07-21'
 column_slug: null

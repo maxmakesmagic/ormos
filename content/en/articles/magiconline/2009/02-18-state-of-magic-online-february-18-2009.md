@@ -2,7 +2,6 @@
 id: 879ewzca
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/02-18-state-of-magic-online-february-18-2009
 title: State of Magic Online – February 18, 2009
 published: '2009-02-18'
 column_slug: magiconline

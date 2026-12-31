@@ -2,7 +2,6 @@
 id: b3n7t47h
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-b3n7t47h
 title: Top 8 Decklists
 published: 2015-10-25
 event_code: null

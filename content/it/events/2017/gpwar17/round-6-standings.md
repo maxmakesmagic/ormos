@@ -2,7 +2,6 @@
 id: fzw3vsg6
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xen16ysm
 kind: event
 lang: fin
-path: /fin/events/2006/gpcop05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

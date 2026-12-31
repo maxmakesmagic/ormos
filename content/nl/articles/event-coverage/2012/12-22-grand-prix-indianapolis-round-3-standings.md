@@ -2,7 +2,6 @@
 id: gjb46mst
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/12-22-grand-prix-indianapolis-round-3-standings
 title: Grand Prix Indianapolis Round 3 Standings
 published: '2012-12-22'
 column_slug: event-coverage

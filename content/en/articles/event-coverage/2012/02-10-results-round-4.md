@@ -2,7 +2,6 @@
 id: eysa7qj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-results-round-4
 title: Results Round 4
 published: '2012-02-10'
 column_slug: event-coverage

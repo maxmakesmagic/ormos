@@ -2,7 +2,6 @@
 id: r2w5hsfk
 kind: article
 lang: en
-path: /en/articles/card-checklists/2003/09-22-mirrodin
 title: Mirrodin
 published: '2003-09-22'
 column_slug: card-checklists

@@ -2,7 +2,6 @@
 id: 22jjzyrn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-pro-tour-world-98
 title: MY PRO TOUR -World 98-
 published: null
 column_slug: event-coverage

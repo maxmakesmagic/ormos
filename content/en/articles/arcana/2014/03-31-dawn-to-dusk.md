@@ -2,7 +2,6 @@
 id: e4vtknm6
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-31-dawn-to-dusk
 title: Dawn to Dusk
 published: '2014-03-31'
 column_slug: arcana

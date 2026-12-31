@@ -2,7 +2,6 @@
 id: yr2vpvew
 kind: event
 lang: en
-path: /en/events/2003/nec03/round-3-feature-match-anthony-tj-imperizzielli-kings-games-vs-paul-lil-darwin
 title: 'Round 3 Feature Match: Anthony “TJ” Imperizzielli (Kings Games) vs. Paul ‘Lil
   Darwin” Rietzl (Academy Games)'
 published: null

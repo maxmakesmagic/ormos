@@ -2,7 +2,6 @@
 id: 63v1zstp
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/06-21-the-art-of-going-big
 title: The Art of Going Big
 published: '2016-06-21'
 column_slug: how-to-build

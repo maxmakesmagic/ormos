@@ -2,7 +2,6 @@
 id: bfdy00ky
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/07-01-d-d-adventures-in-the-forgotten-realms-variants
 title: 'D&D: Adventures in the Forgotten Realms Variants'
 published: '2021-07-01'
 column_slug: card-image-gallery

@@ -2,7 +2,6 @@
 id: 1jf2edx7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-junior-super-series-finals
 title: Junior Super Series Finals
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ren3ckg0
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-05-spotlight-cube-series-mardu-cube
 title: Spotlight Cube Series – Mardu Cube
 published: '2022-04-05'
 column_slug: magiconline

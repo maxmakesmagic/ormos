@@ -2,7 +2,6 @@
 id: cxyjpnps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-stage-1-round-1-team-results
 title: Stage 1 Round 1 Team Results
 published: '2013-08-02'
 column_slug: event-coverage

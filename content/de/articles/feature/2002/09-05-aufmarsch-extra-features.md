@@ -2,7 +2,6 @@
 id: xrf1y8d0
 kind: article
 lang: de
-path: /de/articles/feature/2002/09-05-aufmarsch-extra-features
 title: Aufmarsch Extra Features
 published: '2002-09-05'
 column_slug: feature

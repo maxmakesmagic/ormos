@@ -2,7 +2,6 @@
 id: pr9mp24t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-alan-comer-vs-brad-swan
 title: 'Quarterfinal Feature Match: Alan Comer vs. Brad Swan'
 published: '2000-01-01'
 column_slug: event-coverage

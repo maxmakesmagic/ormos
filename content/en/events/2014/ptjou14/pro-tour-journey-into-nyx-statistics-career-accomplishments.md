@@ -2,7 +2,6 @@
 id: ebexrkdz
 kind: event
 lang: en
-path: /en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-career-accomplishments
 title: 'Pro Tour Journey into Nyx Statistics: Career Accomplishments'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: v01fs9qk
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-12-pods
 title: Grand Prix Detroit 05 - Round 12 Pods
 published: null
 column_slug: null

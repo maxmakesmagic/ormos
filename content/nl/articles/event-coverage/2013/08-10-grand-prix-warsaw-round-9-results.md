@@ -2,7 +2,6 @@
 id: hz7s78ch
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-10-grand-prix-warsaw-round-9-results
 title: Grand Prix Warsaw Round 9 Results
 published: '2013-08-10'
 column_slug: event-coverage

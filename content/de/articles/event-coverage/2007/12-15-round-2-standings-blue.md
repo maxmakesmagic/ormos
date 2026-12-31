@@ -2,7 +2,6 @@
 id: sbayk0cw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/12-15-round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: '2007-12-15'
 column_slug: event-coverage

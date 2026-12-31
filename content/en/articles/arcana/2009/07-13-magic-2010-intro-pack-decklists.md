@@ -2,7 +2,6 @@
 id: h366r2rw
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-13-magic-2010-intro-pack-decklists
 title: Magic 2010 Intro Pack Decklists
 published: '2009-07-13'
 column_slug: arcana

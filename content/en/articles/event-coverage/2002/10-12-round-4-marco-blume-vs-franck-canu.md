@@ -2,7 +2,6 @@
 id: pt3dce2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-4-marco-blume-vs-franck-canu
 title: 'Round 4: Marco Blume vs. Franck Canu'
 published: '2002-10-12'
 column_slug: event-coverage

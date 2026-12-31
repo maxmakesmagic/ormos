@@ -2,7 +2,6 @@
 id: cjx7hcy0
 kind: article
 lang: en
-path: /en/articles/feature/undated/finals-pairing
 title: Finals Pairing
 published: null
 column_slug: feature

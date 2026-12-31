@@ -2,7 +2,6 @@
 id: eb062nhs
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/02-28-magic-online-reimbursement-request-change
 title: Magic Online Reimbursement Request Change
 published: '2012-02-28'
 column_slug: magiconline

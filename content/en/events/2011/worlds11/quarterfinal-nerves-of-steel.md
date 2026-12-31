@@ -2,7 +2,6 @@
 id: kjm2jma4
 kind: event
 lang: en
-path: /en/events/2011/worlds11/quarterfinal-nerves-of-steel
 title: 'Quarterfinal: Nerves of Steel'
 published: '2011-11-19'
 column_slug: null

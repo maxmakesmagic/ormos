@@ -2,7 +2,6 @@
 id: pqk4zhev
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/2002-grand-prix-copenhagen-player-list
 title: 2002 Grand Prix Copenhagen Player List
 published: null
 column_slug: null

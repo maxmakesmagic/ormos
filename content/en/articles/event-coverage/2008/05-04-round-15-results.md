@@ -2,7 +2,6 @@
 id: nnxt1c43
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-04-round-15-results
 title: Round 15 Results
 published: '2008-05-04'
 column_slug: event-coverage

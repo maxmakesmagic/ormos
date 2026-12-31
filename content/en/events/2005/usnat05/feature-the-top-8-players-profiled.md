@@ -2,7 +2,6 @@
 id: xtjmhdkw
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-the-top-8-players-profiled
 title: 'Feature: The Top 8 Players Profiled'
 published: null
 column_slug: null

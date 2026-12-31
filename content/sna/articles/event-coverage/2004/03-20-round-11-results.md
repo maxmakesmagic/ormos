@@ -2,7 +2,6 @@
 id: m7xa7g2e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-11-results
 title: Round 11 Results
 published: '2004-03-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 02zq9cwy
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-14-pairings
 title: Grand Prix Detroit 05 - Round 14 Pairings
 published: null
 column_slug: null

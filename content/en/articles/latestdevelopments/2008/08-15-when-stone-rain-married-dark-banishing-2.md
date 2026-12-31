@@ -2,7 +2,6 @@
 id: zb9tx0vy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/08-15-when-stone-rain-married-dark-banishing-2
 title: When Stone Rain Married Dark Banishing
 published: '2008-08-15'
 column_slug: latestdevelopments

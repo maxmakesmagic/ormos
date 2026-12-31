@@ -2,7 +2,6 @@
 id: bwpr6wjm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-7
 title: Pairings Round 7
 published: '2008-11-21'
 column_slug: event-coverage

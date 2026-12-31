@@ -2,7 +2,6 @@
 id: z2fyvrr0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-27-round-2-results-2
 title: Round 2 Results
 published: '2004-03-27'
 column_slug: event-coverage

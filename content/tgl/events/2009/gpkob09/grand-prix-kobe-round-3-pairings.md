@@ -2,7 +2,6 @@
 id: 03yprn0d
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-3-pairings
 title: 'Grand-Prix Kobe: Round 3 Pairings'
 published: '2008-10-18'
 column_slug: null

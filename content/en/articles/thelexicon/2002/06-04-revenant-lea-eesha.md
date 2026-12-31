@@ -2,7 +2,6 @@
 id: 148yxthv
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/06-04-revenant-lea-eesha
 title: rev·e·nant, lea, Ee·sha
 published: '2002-06-04'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: ykexf9ym
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-3-results-by-player
 title: Round 3 Results by Player
 published: null
 column_slug: feature

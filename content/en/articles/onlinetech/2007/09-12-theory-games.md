@@ -2,7 +2,6 @@
 id: 3hd69dhr
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/09-12-theory-games
 title: Theory Games
 published: '2007-09-12'
 column_slug: onlinetech

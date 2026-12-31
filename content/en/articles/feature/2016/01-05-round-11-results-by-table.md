@@ -2,7 +2,6 @@
 id: fq8vc69v
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-11-results-by-table
 title: Round 11 Results (by Table)
 published: '2016-01-05'
 column_slug: feature

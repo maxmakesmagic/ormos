@@ -2,7 +2,6 @@
 id: wwvqqy29
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/quarterfinal-tom-ross-vs-lam-phan
 title: 'Quarterfinal: Tom Ross vs. Lam Phan'
 published: '2014-11-16'
 column_slug: null

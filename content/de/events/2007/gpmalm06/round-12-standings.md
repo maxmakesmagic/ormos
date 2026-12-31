@@ -2,7 +2,6 @@
 id: n89t6xw8
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

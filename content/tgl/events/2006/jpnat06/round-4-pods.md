@@ -2,7 +2,6 @@
 id: msjb22fw
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g8ncvd9n
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-day-1-player-list
 title: Grand Prix Detroit 05 - Day 1 Player List
 published: null
 column_slug: null

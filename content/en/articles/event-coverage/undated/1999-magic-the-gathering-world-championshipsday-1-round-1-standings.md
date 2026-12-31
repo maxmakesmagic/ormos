@@ -2,7 +2,6 @@
 id: a210b90f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsday-1-round-1-standings
 title: '1999 Magic: The Gathering World ChampionshipsDay 1 Round 1 Standings'
 published: null
 column_slug: event-coverage

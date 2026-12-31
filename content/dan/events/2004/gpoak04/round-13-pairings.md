@@ -2,7 +2,6 @@
 id: prk6w0p9
 kind: event
 lang: dan
-path: /dan/events/2004/gpoak04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

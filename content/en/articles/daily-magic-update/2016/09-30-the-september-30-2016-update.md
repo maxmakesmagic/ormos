@@ -2,7 +2,6 @@
 id: mdkk6aes
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/09-30-the-september-30-2016-update
 title: The September 30, 2016 update
 published: '2016-09-30'
 column_slug: daily-magic-update

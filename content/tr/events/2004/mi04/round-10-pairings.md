@@ -2,7 +2,6 @@
 id: td7acswj
 kind: event
 lang: tr
-path: /tr/events/2004/mi04/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

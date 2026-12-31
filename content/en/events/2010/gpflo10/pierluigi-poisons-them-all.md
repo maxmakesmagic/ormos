@@ -2,7 +2,6 @@
 id: 6ntn9p6t
 kind: event
 lang: en
-path: /en/events/2010/gpflo10/pierluigi-poisons-them-all
 title: Pierluigi Poisons Them All!
 published: '2010-11-28'
 column_slug: null

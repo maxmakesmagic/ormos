@@ -2,7 +2,6 @@
 id: pr0cmas7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/august-14-2014-top-25-rankings-top-players
 title: AUGUST 14, 2014 - TOP 25 RANKINGS - TOP PLAYERS
 published: null
 column_slug: event-coverage

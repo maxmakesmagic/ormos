@@ -2,7 +2,6 @@
 id: n4mtan5b
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-29-pro-touramsterdam-2010-qualifiers
 title: Pro Tour–Amsterdam 2010 Qualifiers
 published: '2010-03-29'
 column_slug: feature

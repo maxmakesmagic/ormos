@@ -2,7 +2,6 @@
 id: 02yngccz
 kind: event
 lang: en
-path: /en/events/2009/austin09/pro-touraustin-event-information
 title: Pro Tour–Austin Event Information
 published: '2009-08-31'
 column_slug: null

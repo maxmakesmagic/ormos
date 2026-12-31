@@ -2,7 +2,6 @@
 id: c4a8cdtm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-04-round-2-pairings
 title: Round 2 Pairings
 published: '2005-11-04'
 column_slug: event-coverage

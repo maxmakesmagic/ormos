@@ -2,7 +2,6 @@
 id: 4ckvkzht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-hong-kong-open-decklists
 title: Hong Kong Open Decklists
 published: '2000-01-01'
 column_slug: event-coverage

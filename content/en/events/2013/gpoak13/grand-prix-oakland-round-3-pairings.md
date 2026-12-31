@@ -2,7 +2,6 @@
 id: 4xat65sr
 kind: event
 lang: en
-path: /en/events/2013/gpoak13/grand-prix-oakland-round-3-pairings
 title: Grand Prix Oakland Round 3 Pairings
 published: '2013-08-24'
 column_slug: null

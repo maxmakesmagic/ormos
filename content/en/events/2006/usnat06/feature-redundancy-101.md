@@ -2,7 +2,6 @@
 id: 80je5esp
 kind: event
 lang: en
-path: /en/events/2006/usnat06/feature-redundancy-101
 title: 'Feature: Redundancy 101'
 published: null
 column_slug: null

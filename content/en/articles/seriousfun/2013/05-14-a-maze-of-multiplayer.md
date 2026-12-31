@@ -2,7 +2,6 @@
 id: 9yhxaw5w
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/05-14-a-maze-of-multiplayer
 title: A Maze of Multiplayer
 published: '2013-05-14'
 column_slug: seriousfun

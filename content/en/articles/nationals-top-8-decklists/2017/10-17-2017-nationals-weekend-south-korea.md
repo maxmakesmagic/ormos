@@ -2,7 +2,6 @@
 id: 4k6ja5kc
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-17-2017-nationals-weekend-south-korea
 title: 2017 Nationals Weekend South Korea
 published: '2017-10-17'
 column_slug: nationals-top-8-decklists

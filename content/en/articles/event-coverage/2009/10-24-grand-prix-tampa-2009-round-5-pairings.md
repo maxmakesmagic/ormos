@@ -2,7 +2,6 @@
 id: ckh64j2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-24-grand-prix-tampa-2009-round-5-pairings
 title: 'Grand Prix Tampa 2009: Round 5 Pairings'
 published: '2009-10-24'
 column_slug: event-coverage

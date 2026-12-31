@@ -2,7 +2,6 @@
 id: fa16dyvg
 kind: deck
 lang: en
-path: /en/decks/constructed-grand-prix-trial-decklists-fa16dyvg
 title: Constructed Grand Prix Trial Decklists
 published: 2015-10-10
 event_code: null

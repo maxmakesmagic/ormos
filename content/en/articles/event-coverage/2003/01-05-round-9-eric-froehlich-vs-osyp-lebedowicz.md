@@ -2,7 +2,6 @@
 id: f35c0814
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-round-9-eric-froehlich-vs-osyp-lebedowicz
 title: 'Round 9: Eric Froehlich vs. Osyp Lebedowicz'
 published: '2003-01-05'
 column_slug: event-coverage

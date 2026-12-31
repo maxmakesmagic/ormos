@@ -2,7 +2,6 @@
 id: gvxjw3p5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mtg-bent-card-2016-17-team-series
 title: MTG Bent Card | 2016-17 Team Series
 published: null
 column_slug: event-coverage

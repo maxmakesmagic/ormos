@@ -2,7 +2,6 @@
 id: 1jfmfje9
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-1jfmfje9
 title: TOP 8 DECKLISTS
 published: 2014-11-02
 event_code: null

@@ -2,7 +2,6 @@
 id: g1x4qwy4
 kind: event
 lang: nl
-path: /nl/events/2008/gpind08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

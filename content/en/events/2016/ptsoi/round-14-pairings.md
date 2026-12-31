@@ -2,7 +2,6 @@
 id: gh3kqeef
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-04-23'
 column_slug: null

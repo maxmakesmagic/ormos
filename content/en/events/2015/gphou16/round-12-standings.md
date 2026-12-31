@@ -2,7 +2,6 @@
 id: b86pcsmv
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-02-28'
 column_slug: null

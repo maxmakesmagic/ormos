@@ -2,7 +2,6 @@
 id: eqagbjgt
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/final-standings
 title: Final Standings
 published: '2017-11-12'
 column_slug: null

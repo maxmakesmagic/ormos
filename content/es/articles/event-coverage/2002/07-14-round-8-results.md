@@ -2,7 +2,6 @@
 id: nfxapyfc
 kind: event
 lang: es
-path: /es/articles/event-coverage/2002/07-14-round-8-results
 title: Round 8 Results
 published: '2002-07-14'
 column_slug: event-coverage

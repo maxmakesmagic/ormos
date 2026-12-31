@@ -2,7 +2,6 @@
 id: gcgtetz0
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-3-standings-green
 title: Round 3 Standings (Green)
 published: null
 column_slug: null

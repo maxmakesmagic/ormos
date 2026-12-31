@@ -2,7 +2,6 @@
 id: 45c2f79s
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/08-09-a-cheap-second-date
 title: A Cheap Second Date
 published: '2011-08-09'
 column_slug: seriousfun

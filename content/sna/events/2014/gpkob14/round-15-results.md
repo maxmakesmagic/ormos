@@ -2,7 +2,6 @@
 id: 01rfr96s
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-08-24'
 column_slug: null

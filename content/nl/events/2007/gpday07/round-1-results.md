@@ -2,7 +2,6 @@
 id: 3f6t5nk2
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 308wdwzz
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-13-feature-match-2
 title: Round 13 Feature Match
 published: '2013-10-11'
 column_slug: null

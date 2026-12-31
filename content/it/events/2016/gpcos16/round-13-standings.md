@@ -2,7 +2,6 @@
 id: d8nqxvq9
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-06-05'
 column_slug: null

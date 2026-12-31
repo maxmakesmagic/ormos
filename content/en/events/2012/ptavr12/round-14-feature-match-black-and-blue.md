@@ -2,7 +2,6 @@
 id: axnkmqrm
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/round-14-feature-match-black-and-blue
 title: 'Round 14 Feature Match: Black and Blue'
 published: '2012-05-12'
 column_slug: null

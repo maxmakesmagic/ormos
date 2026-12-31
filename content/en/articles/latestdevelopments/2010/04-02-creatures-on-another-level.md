@@ -2,7 +2,6 @@
 id: gevpd1d7
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/04-02-creatures-on-another-level
 title: Creatures On Another Level
 published: '2010-04-02'
 column_slug: latestdevelopments

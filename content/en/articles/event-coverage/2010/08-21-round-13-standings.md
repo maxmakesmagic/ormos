@@ -2,7 +2,6 @@
 id: dxzwa0jd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-21-round-13-standings
 title: Round 13 Standings
 published: '2010-08-21'
 column_slug: event-coverage

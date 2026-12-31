@@ -2,7 +2,6 @@
 id: ey39csw8
 kind: event
 lang: fr
-path: /fr/events/2007/gpbri07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

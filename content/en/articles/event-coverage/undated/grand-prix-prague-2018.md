@@ -2,7 +2,6 @@
 id: 4hfmkg2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-prague-2018
 title: Grand Prix Prague 2018
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vtcvk5q9
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-05-06'
 column_slug: null

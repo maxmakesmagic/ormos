@@ -2,7 +2,6 @@
 id: 7y0bbj6v
 kind: event
 lang: en
-path: /en/events/2009/aunat09/round-8-standings
 title: Round 8 Standings
 published: '2009-07-18'
 column_slug: null

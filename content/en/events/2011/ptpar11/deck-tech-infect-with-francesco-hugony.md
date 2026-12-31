@@ -2,7 +2,6 @@
 id: 0sdp23nf
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/deck-tech-infect-with-francesco-hugony
 title: 'Deck Tech: Infect with Francesco Hugony'
 published: '2011-02-11'
 column_slug: null

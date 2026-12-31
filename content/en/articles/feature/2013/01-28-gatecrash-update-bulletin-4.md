@@ -2,7 +2,6 @@
 id: brnpm987
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-28-gatecrash-update-bulletin-4
 title: Gatecrash Update Bulletin
 published: '2013-01-28'
 column_slug: feature

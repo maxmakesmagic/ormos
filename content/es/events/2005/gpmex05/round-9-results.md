@@ -2,7 +2,6 @@
 id: 76rs4jen
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

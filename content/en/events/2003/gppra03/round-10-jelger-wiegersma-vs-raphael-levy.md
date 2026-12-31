@@ -2,7 +2,6 @@
 id: tcs1gc4h
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-10-jelger-wiegersma-vs-raphael-levy
 title: 'Round 10: Jelger Wiegersma vs. Raphael Levy'
 published: null
 column_slug: null

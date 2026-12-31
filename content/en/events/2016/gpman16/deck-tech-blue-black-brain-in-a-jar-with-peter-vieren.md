@@ -2,7 +2,6 @@
 id: kkbrbdys
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-blue-black-brain-in-a-jar-with-peter-vieren
 title: 'Deck Tech: Blue-Black Brain in a Jar with Peter Vieren'
 published: '2016-05-29'
 column_slug: null

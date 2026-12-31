@@ -2,7 +2,6 @@
 id: 30600b9d
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/22-christening-a-new-saga
 title: 'Christening a New Saga: Magic Comic Book Mini-Series Set to Launch'
 published: '1998'
 column_slug: duelist-features

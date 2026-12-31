@@ -2,7 +2,6 @@
 id: wqwk2kzf
 kind: event
 lang: es
-path: /es/events/2002/gpbar02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

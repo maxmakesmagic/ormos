@@ -2,7 +2,6 @@
 id: 8rem51qe
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-1-results-4
 title: Round 1 Results
 published: null
 column_slug: null

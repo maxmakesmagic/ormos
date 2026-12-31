@@ -2,7 +2,6 @@
 id: qs0dfy2x
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-05-21'
 column_slug: null

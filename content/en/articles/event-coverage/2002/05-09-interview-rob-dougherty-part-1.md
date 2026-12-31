@@ -2,7 +2,6 @@
 id: 04cnw5t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-09-interview-rob-dougherty-part-1
 title: 'Interview: Rob Dougherty Part 1'
 published: '2002-05-09'
 column_slug: event-coverage

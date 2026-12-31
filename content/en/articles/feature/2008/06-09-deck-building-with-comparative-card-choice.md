@@ -2,7 +2,6 @@
 id: 3ks12sn6
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-09-deck-building-with-comparative-card-choice
 title: Deck Building with Comparative Card Choice
 published: '2008-06-09'
 column_slug: feature

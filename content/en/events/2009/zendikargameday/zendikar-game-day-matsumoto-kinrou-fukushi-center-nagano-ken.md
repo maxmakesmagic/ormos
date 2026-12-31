@@ -2,7 +2,6 @@
 id: zw8q2n4v
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-matsumoto-kinrou-fukushi-center-nagano-ken
 title: 'Zendikar Game Day: Matsumoto Kinrou Fukushi Center, Nagano-ken'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ettng1ay
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-dave-montreuil-vs-jens-thoren
 title: 'Quarterfinals: Dave Montreuil vs. Jens Thoren'
 published: '2000-01-01'
 column_slug: event-coverage

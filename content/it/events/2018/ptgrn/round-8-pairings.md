@@ -2,7 +2,6 @@
 id: g97vn6ck
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-8-pairings
 title: Round 8 Pairings
 published: '2018-11-07'
 column_slug: null

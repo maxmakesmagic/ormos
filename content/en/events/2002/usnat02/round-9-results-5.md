@@ -2,7 +2,6 @@
 id: rz3dg1ph
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-9-results-5
 title: Round 9 Results
 published: null
 column_slug: null

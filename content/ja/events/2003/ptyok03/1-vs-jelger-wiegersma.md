@@ -2,7 +2,6 @@
 id: gc7p938y
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/1-vs-jelger-wiegersma
 title: 'ラウンド 1: 浅原 晃 vs. Jelger Wiegersma'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1n0sgx06
 kind: event
 lang: nob
-path: /nob/events/2011/gppro11/grand-prix-providence-round-10-standings
 title: Grand Prix Providence Round 10 Standings
 published: '2011-05-29'
 column_slug: null

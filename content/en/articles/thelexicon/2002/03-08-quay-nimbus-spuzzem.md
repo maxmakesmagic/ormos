@@ -2,7 +2,6 @@
 id: w4h3z1mq
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/03-08-quay-nimbus-spuzzem
 title: quay, nim·bus, spuz·zem
 published: '2002-03-08'
 column_slug: thelexicon

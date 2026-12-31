@@ -2,7 +2,6 @@
 id: tjktxkez
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-19-wizards-of-the-coast-2012-conventions
 title: Wizards of the Coast 2012 Conventions
 published: '2012-01-19'
 column_slug: feature

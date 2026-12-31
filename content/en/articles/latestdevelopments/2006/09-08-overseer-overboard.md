@@ -2,7 +2,6 @@
 id: xsq6npt2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/09-08-overseer-overboard
 title: Overseer, Overboard
 published: '2006-09-08'
 column_slug: latestdevelopments

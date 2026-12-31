@@ -2,7 +2,6 @@
 id: h89q11z8
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/08-06-flashback-to-business
 title: Flashback to Business
 published: '2019-08-06'
 column_slug: card-preview

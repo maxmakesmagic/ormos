@@ -2,7 +2,6 @@
 id: wcb7yxz0
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-one-mike-sochon-and-alexis-dumay
 title: 'Draft One: Mike Sochon and Alexis Dumay'
 published: '2000-01-01'
 column_slug: feature

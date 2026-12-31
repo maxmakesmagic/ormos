@@ -2,7 +2,6 @@
 id: xfddyv9b
 kind: event
 lang: en
-path: /en/events/2009/worlds09/magic-online-finals-yaya-nono
 title: 'Magic Online Finals: Yaya? Nono!'
 published: '2009-11-22'
 column_slug: null

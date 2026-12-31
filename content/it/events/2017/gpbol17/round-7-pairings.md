@@ -2,7 +2,6 @@
 id: 1tx8wnn4
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-05-06'
 column_slug: null

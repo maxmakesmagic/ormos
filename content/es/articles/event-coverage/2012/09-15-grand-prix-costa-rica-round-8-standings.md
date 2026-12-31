@@ -2,7 +2,6 @@
 id: std7cfnm
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/09-15-grand-prix-costa-rica-round-8-standings
 title: Grand Prix Costa Rica Round 8 Standings
 published: '2012-09-15'
 column_slug: event-coverage

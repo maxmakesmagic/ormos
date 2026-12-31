@@ -2,7 +2,6 @@
 id: 1bmd7ke7
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-07-25'
 column_slug: null

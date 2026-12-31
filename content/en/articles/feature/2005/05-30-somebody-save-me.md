@@ -2,7 +2,6 @@
 id: ktqqywsm
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-30-somebody-save-me
 title: Somebody Save Me
 published: '2005-05-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j0bad3gt
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2011/04-21-decks-of-the-week-4-21-2011
 title: 'Decks of the Week: 4/21/2011'
 published: '2011-04-21'
 column_slug: decks-of-the-week

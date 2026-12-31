@@ -2,7 +2,6 @@
 id: 83m25kr1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/12-30-left-and-right
 title: Left and Right
 published: '2008-12-30'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: emtfhc9a
 kind: article
 lang: en
-path: /en/articles/feature/2000/07-07-the-delphi-test-2
 title: 'The Delphi Test #2'
 published: '2000-07-07'
 column_slug: feature

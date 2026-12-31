@@ -2,7 +2,6 @@
 id: vh8929tm
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-03-10/pauper-league
 title: Pauper League
 published: '2021-03-10'
 column_slug: null

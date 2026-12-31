@@ -2,7 +2,6 @@
 id: fjxp7ba7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-top-8-profile-raphael-levy
 title: 'Top 8 Profile: Raphael Levy'
 published: '2002-03-24'
 column_slug: event-coverage

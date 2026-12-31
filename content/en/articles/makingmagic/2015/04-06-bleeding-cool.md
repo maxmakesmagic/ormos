@@ -2,7 +2,6 @@
 id: wn7a2msj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/04-06-bleeding-cool
 title: Bleeding Cool
 published: '2015-04-06'
 column_slug: makingmagic

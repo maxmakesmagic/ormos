@@ -2,7 +2,6 @@
 id: 9ezsww8s
 kind: event
 lang: en
-path: /en/events/2012/tpc12/finals-crushing-cascades
 title: 'Finals: Crushing Cascades'
 published: '2012-08-31'
 column_slug: null

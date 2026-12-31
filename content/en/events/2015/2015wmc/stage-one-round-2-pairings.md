@@ -2,7 +2,6 @@
 id: nkfdph2e
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-2-pairings
 title: STAGE ONE ROUND 2 PAIRINGS
 published: '2015-12-13'
 column_slug: null

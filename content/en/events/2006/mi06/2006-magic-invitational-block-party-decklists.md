@@ -2,7 +2,6 @@
 id: anvanawj
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-magic-invitational-block-party-decklists
 title: 2006 Magic Invitational Block Party Decklists
 published: null
 column_slug: null

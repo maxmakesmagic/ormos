@@ -2,7 +2,6 @@
 id: rv1m2872
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-3-recap
 title: Day 3 Recap
 published: '2000-01-01'
 column_slug: event-coverage

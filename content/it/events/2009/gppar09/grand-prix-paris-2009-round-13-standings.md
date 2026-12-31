@@ -2,7 +2,6 @@
 id: 92d81ah5
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-13-standings
 title: 'Grand Prix Paris 2009: Round 13 Standings'
 published: '2009-11-07'
 column_slug: null

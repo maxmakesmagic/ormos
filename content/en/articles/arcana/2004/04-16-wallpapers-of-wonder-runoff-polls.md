@@ -2,7 +2,6 @@
 id: wczbc4y5
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls
 title: Wallpapers of Wonder Runoff Polls
 published: '2004-04-16'
 column_slug: arcana

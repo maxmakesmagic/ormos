@@ -2,7 +2,6 @@
 id: s37q0hxg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-24-round-11-results
 title: Round 11 Results
 published: '2010-07-24'
 column_slug: event-coverage

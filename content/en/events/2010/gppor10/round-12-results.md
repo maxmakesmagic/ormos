@@ -2,7 +2,6 @@
 id: r1vw0g97
 kind: event
 lang: en
-path: /en/events/2010/gppor10/round-12-results
 title: Round 12 Results
 published: '2010-09-12'
 column_slug: null

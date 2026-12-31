@@ -2,7 +2,6 @@
 id: fjm7qk4y
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/11-10-vampires-for-halloween
 title: Vampires for Halloween
 published: '2010-11-10'
 column_slug: buildingonabudget

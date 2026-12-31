@@ -2,7 +2,6 @@
 id: 8186fftc
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/08-05-the-kings-of-combo
 title: The Kings of Combo
 published: '2013-08-05'
 column_slug: from-the-lab

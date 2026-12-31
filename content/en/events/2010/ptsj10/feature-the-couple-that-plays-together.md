@@ -2,7 +2,6 @@
 id: 8t9mw36w
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-the-couple-that-plays-together
 title: 'Feature: The Couple That Plays Together ....'
 published: '2010-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mrvtta0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-ottawa-2014
 title: GRAND PRIX OTTAWA 2014
 published: null
 column_slug: event-coverage

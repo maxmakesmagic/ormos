@@ -2,7 +2,6 @@
 id: g9bkdxz8
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-4-results
 title: 'Australia Nationals: Round 4 Results'
 published: '2011-07-22'
 column_slug: null

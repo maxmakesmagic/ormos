@@ -2,7 +2,6 @@
 id: 16r1522d
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000-round-11-results-classic
 title: 'Magic: The Gathering Invitational 2000 Round 11 Results (Classic)'
 published: '2000-01-01'
 column_slug: feature

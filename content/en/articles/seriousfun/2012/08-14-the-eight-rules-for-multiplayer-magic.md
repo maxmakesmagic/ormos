@@ -2,7 +2,6 @@
 id: g62kta2b
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/08-14-the-eight-rules-for-multiplayer-magic
 title: The Eight Rules for Multiplayer Magic
 published: '2012-08-14'
 column_slug: seriousfun

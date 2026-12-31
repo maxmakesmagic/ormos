@@ -2,7 +2,6 @@
 id: hsf3fyzk
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-11-22'
 column_slug: null

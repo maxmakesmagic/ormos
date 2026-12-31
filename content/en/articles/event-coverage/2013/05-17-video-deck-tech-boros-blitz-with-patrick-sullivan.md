@@ -2,7 +2,6 @@
 id: t4y5h9jc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-17-video-deck-tech-boros-blitz-with-patrick-sullivan
 title: 'Video Deck Tech: Boros Blitz with Patrick Sullivan'
 published: '2013-05-17'
 column_slug: event-coverage

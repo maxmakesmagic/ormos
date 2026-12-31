@@ -2,7 +2,6 @@
 id: 8nzb1cht
 kind: deck
 lang: en
-path: /en/decks/mol546111-8nzb1cht
 title: Magic Online Premier Event Top 8 Decklists (mol546111)
 published: null
 event_code: null

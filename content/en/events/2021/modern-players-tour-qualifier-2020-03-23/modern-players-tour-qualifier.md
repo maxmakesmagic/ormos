@@ -2,7 +2,6 @@
 id: w3mrfrfh
 kind: event
 lang: en
-path: /en/events/2021/modern-players-tour-qualifier-2020-03-23/modern-players-tour-qualifier
 title: Modern Players Tour Qualifier
 published: '2020-03-23'
 column_slug: null

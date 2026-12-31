@@ -2,7 +2,6 @@
 id: 9j2f3ym2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-15-mike-gilmore-vs-jon-becker
 title: 'Round 15: Mike Gilmore vs. Jon Becker'
 published: '2003-02-23'
 column_slug: event-coverage

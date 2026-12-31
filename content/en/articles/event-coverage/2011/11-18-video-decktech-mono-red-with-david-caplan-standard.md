@@ -2,7 +2,6 @@
 id: ken4ke71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-18-video-decktech-mono-red-with-david-caplan-standard
 title: 'Video DeckTech: Mono-Red with David Caplan (Standard)'
 published: '2011-11-18'
 column_slug: event-coverage

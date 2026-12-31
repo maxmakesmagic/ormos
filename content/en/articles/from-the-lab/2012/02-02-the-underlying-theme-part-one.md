@@ -2,7 +2,6 @@
 id: 3m52kn94
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/02-02-the-underlying-theme-part-one
 title: The Underlying Theme, Part One
 published: '2012-02-02'
 column_slug: from-the-lab

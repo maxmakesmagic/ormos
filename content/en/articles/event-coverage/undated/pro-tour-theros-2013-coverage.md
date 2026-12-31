@@ -2,7 +2,6 @@
 id: bhe5pnkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-theros-2013-coverage
 title: PRO TOUR THEROS 2013 - COVERAGE
 published: null
 column_slug: event-coverage

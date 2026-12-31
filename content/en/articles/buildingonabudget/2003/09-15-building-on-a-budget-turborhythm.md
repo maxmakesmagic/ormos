@@ -2,7 +2,6 @@
 id: 8magsx33
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/09-15-building-on-a-budget-turborhythm
 title: Building On A Budget - TurboRhythm
 published: '2003-09-15'
 column_slug: buildingonabudget

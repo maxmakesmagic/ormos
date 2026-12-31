@@ -2,7 +2,6 @@
 id: fcdk6msh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-7-feature-match-marten-jensen-vs-rene-kraft
 title: 'Round 7 Feature Match: Marten Jensen vs Rene Kraft'
 published: '2002-09-28'
 column_slug: event-coverage

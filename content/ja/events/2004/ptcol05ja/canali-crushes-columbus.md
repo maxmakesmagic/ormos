@@ -2,7 +2,6 @@
 id: ta6s5ht3
 kind: event
 lang: ja
-path: /ja/events/2004/ptcol05ja/canali-crushes-columbus
 title: Canali Crushes Columbus
 published: null
 column_slug: null

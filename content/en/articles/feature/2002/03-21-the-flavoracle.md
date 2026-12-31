@@ -2,7 +2,6 @@
 id: 436eq0hc
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-21-the-flavoracle
 title: The FlavOracle
 published: '2002-03-21'
 column_slug: feature

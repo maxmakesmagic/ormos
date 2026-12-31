@@ -2,7 +2,6 @@
 id: cgjt9r9f
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/02-21-rivals-of-ixalan-magic-story-alternate-endings
 title: Rivals of Ixalan Magic Story Alternate Endings
 published: '2018-02-21'
 column_slug: magic-story

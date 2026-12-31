@@ -2,7 +2,6 @@
 id: atk9sc21
 kind: event
 lang: en
-path: /en/events/2020/gpkansascity19/grand-prix-kansas-city-2019-final-standings
 title: Grand Prix Kansas City 2019 - Final Standings
 published: '2019-06-03'
 column_slug: null

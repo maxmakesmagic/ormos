@@ -2,7 +2,6 @@
 id: qh15gcnm
 kind: article
 lang: en
-path: /en/articles/arcana/2012/08-14-sketching-the-sky-summoner-2
 title: Sketching the Sky Summoner
 published: '2012-08-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ak31dwyb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-deck-tech-green-white-aggro
 title: 'Video Deck Tech: Green-white Aggro'
 published: '2009-11-19'
 column_slug: event-coverage

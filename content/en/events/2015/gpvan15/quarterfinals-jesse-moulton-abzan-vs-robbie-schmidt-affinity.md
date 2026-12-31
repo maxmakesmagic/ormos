@@ -2,7 +2,6 @@
 id: dj6e2jfz
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/quarterfinals-jesse-moulton-abzan-vs-robbie-schmidt-affinity
 title: Quarterfinals Jesse Moulton (Abzan) vs. Robbie Schmidt (Affinity)
 published: '2015-02-22'
 column_slug: null

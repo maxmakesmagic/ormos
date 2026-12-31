@@ -2,7 +2,6 @@
 id: 4vap6sfe
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

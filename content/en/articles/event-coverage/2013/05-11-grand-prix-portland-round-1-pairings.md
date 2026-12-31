@@ -2,7 +2,6 @@
 id: dn1a648p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-11-grand-prix-portland-round-1-pairings
 title: Grand Prix Portland Round 1 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

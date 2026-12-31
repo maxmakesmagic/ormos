@@ -2,7 +2,6 @@
 id: ys1v20me
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-11-you-make-the-card-4
 title: You Make the Card 4
 published: '2013-03-11'
 column_slug: makingmagic

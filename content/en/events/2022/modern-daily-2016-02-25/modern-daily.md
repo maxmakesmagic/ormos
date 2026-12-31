@@ -2,7 +2,6 @@
 id: cgvpwvg7
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2016-02-25/modern-daily
 title: Modern Daily
 published: '2016-02-25'
 column_slug: null

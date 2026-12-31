@@ -2,7 +2,6 @@
 id: 9s0nmnxh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-round-4-nicolai-herzog-vs-helmut-summersberger
 title: 'Round 4: Nicolaï Herzog vs. Helmut Summersberger'
 published: '2002-03-23'
 column_slug: event-coverage

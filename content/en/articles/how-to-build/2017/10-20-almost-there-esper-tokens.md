@@ -2,7 +2,6 @@
 id: 7bym80fg
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/10-20-almost-there-esper-tokens
 title: 'Almost There: Esper Tokens'
 published: '2017-10-20'
 column_slug: how-to-build

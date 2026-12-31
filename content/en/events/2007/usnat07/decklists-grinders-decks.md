@@ -2,7 +2,6 @@
 id: w4twrgr9
 kind: event
 lang: en
-path: /en/events/2007/usnat07/decklists-grinders-decks
 title: 'Decklists: Grinders Decks'
 published: null
 column_slug: null

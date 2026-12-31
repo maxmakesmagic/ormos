@@ -2,7 +2,6 @@
 id: nkn4gmg2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/07-10-power-nostalgia-innovation-bravery
 title: Power, Nostalgia, Innovation, Bravery
 published: '2014-07-10'
 column_slug: perilous-research

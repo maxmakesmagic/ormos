@@ -2,7 +2,6 @@
 id: 5acmc82d
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/04-15-attack-of-the-bombos
 title: Attack of the Bombos
 published: '2004-04-15'
 column_slug: houseofcards

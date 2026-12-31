@@ -2,7 +2,6 @@
 id: qqe530ya
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-detroit-2016
 title: GRAND PRIX DETROIT 2016
 published: null
 column_slug: event-coverage

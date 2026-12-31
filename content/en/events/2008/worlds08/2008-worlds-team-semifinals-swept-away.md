@@ -2,7 +2,6 @@
 id: 7ecz6zzt
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-team-semifinals-swept-away
 title: '2008 Worlds Team Semifinals: Swept Away'
 published: null
 column_slug: null

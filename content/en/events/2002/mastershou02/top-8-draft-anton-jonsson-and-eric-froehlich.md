@@ -2,7 +2,6 @@
 id: qfpee458
 kind: event
 lang: en
-path: /en/events/2002/mastershou02/top-8-draft-anton-jonsson-and-eric-froehlich
 title: 'Top 8 Draft: Anton Jonsson and Eric Froehlich'
 published: null
 column_slug: null

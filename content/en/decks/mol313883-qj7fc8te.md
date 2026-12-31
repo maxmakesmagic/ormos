@@ -2,7 +2,6 @@
 id: qj7fc8te
 kind: deck
 lang: en
-path: /en/decks/mol313883-qj7fc8te
 title: Magic Online Premier Event Top 8 Decklists (mol313883)
 published: null
 event_code: null

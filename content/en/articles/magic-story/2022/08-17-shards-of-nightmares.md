@@ -2,7 +2,6 @@
 id: 96cf6tpb
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/08-17-shards-of-nightmares
 title: Shards of Nightmares
 published: '2022-08-17'
 column_slug: magic-story

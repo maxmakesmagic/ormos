@@ -2,7 +2,6 @@
 id: 2fk5gfzx
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-13-grand-prixoakland-round-8-standings
 title: 'Grand Prix–Oakland: Round 8 Standings'
 published: '2010-02-13'
 column_slug: event-coverage

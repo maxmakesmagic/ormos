@@ -2,7 +2,6 @@
 id: 3zppt905
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-06-27'
 column_slug: null

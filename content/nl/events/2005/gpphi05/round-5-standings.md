@@ -2,7 +2,6 @@
 id: trjwgwe8
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

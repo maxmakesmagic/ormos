@@ -2,7 +2,6 @@
 id: ryyxd4rs
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-who-is-arnost-zidek
 title: 'Feature: Who is Arnost Zidek?'
 published: null
 column_slug: null

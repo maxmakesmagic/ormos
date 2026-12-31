@@ -2,7 +2,6 @@
 id: qpdc54e9
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-07-18'
 column_slug: null

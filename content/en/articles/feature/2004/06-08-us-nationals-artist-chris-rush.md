@@ -2,7 +2,6 @@
 id: v6b4fk4g
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-08-us-nationals-artist-chris-rush
 title: 'US Nationals Artist: Chris Rush'
 published: '2004-06-08'
 column_slug: feature

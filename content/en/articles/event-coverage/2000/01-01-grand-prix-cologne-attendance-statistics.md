@@ -2,7 +2,6 @@
 id: g2f3bwdy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-cologne-attendance-statistics
 title: Grand Prix Cologne Attendance Statistics
 published: '2000-01-01'
 column_slug: event-coverage

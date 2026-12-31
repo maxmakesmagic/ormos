@@ -2,7 +2,6 @@
 id: wjwwg588
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: null

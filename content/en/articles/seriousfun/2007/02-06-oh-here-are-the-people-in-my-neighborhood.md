@@ -2,7 +2,6 @@
 id: c6zg8gsc
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/02-06-oh-here-are-the-people-in-my-neighborhood
 title: Oh, Here Are the People in My Neighborhood
 published: '2007-02-06'
 column_slug: seriousfun

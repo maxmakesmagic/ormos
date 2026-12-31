@@ -2,7 +2,6 @@
 id: 8j57mjdf
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-13-grand-prixoakland-round-5-standings
 title: 'Grand Prix–Oakland: Round 5 Standings'
 published: '2010-02-13'
 column_slug: event-coverage

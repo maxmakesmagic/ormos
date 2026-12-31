@@ -2,7 +2,6 @@
 id: nnj86w07
 kind: article
 lang: en
-path: /en/articles/mtg-arena/undated/mtg-arena-premier-play-in-2022
 title: MTG Arena Premier Play in 2022
 published: null
 column_slug: mtg-arena

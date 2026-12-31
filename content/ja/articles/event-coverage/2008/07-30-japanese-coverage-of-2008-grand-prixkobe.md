@@ -2,7 +2,6 @@
 id: 6ysv64se
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/07-30-japanese-coverage-of-2008-grand-prixkobe
 title: Japanese Coverage of 2008 Grand Prix–Kobe
 published: '2008-07-30'
 column_slug: event-coverage

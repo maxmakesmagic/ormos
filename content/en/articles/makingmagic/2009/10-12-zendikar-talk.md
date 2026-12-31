@@ -2,7 +2,6 @@
 id: d0v54w24
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/10-12-zendikar-talk
 title: Zendikar Talk
 published: '2009-10-12'
 column_slug: makingmagic

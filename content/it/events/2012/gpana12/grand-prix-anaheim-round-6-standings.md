@@ -2,7 +2,6 @@
 id: 14jxvrp6
 kind: event
 lang: it
-path: /it/events/2012/gpana12/grand-prix-anaheim-round-6-standings
 title: Grand Prix Anaheim Round 6 Standings
 published: '2012-05-26'
 column_slug: null

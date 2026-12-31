@@ -2,7 +2,6 @@
 id: 55v23v6q
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/03-08-remembering-innistrad-limited
 title: Remembering Innistrad Limited
 published: '2016-03-08'
 column_slug: how-to-play-limited

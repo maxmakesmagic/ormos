@@ -2,7 +2,6 @@
 id: 80vka93s
 kind: article
 lang: en
-path: /en/articles/feature/2024/04-05-outlaws-of-thunder-junction-release-notes
 title: Outlaws of Thunder Junction Release Notes
 published: '2024-04-05'
 column_slug: feature

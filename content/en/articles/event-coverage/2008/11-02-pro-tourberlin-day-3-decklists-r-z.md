@@ -2,7 +2,6 @@
 id: 530qbc5y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-day-3-decklists-r-z
 title: 'Pro Tour–Berlin Day 3 Decklists: R-Z'
 published: '2008-11-02'
 column_slug: event-coverage

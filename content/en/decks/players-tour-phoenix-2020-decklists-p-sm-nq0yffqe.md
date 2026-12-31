@@ -2,7 +2,6 @@
 id: nq0yffqe
 kind: deck
 lang: en
-path: /en/decks/players-tour-phoenix-2020-decklists-p-sm-nq0yffqe
 title: Players Tour Phoenix 2020 Decklists P-Sm
 published: null
 event_code: null

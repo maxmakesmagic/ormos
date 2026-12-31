@@ -2,7 +2,6 @@
 id: grbayxvc
 kind: deck
 lang: en
-path: /en/decks/mol408915-grbayxvc
 title: Magic Online Premier Event Top 8 Decklists (mol408915)
 published: null
 event_code: null

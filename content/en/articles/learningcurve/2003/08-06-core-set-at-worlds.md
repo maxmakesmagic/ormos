@@ -2,7 +2,6 @@
 id: edg8mm24
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/08-06-core-set-at-worlds
 title: Core Set at Worlds
 published: '2003-08-06'
 column_slug: learningcurve

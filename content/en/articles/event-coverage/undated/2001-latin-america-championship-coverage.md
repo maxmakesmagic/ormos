@@ -2,7 +2,6 @@
 id: k8em1w6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-latin-america-championship-coverage
 title: 2001 Latin America Championship Coverage
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a4cch9sn
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/01-31-grand-prix-mexico-city-day-1-undefeated-decklists
 title: Grand Prix Mexico City Day 1 Undefeated Decklists
 published: '2015-01-31'
 column_slug: event-coverage

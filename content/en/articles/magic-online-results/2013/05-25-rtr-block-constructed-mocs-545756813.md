@@ -2,7 +2,6 @@
 id: df3j5d0w
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/05-25-rtr-block-constructed-mocs-545756813
 title: 'RTR Block Constructed MOCS #545756813'
 published: '2013-05-25'
 column_slug: magic-online-results

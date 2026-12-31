@@ -2,7 +2,6 @@
 id: etqnyry8
 kind: event
 lang: en
-path: /en/events/2003/worlds03/player-of-the-year-results
 title: Player of the Year Results
 published: null
 column_slug: null

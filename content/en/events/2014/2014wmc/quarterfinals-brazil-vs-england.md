@@ -2,7 +2,6 @@
 id: jp4nnw24
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/quarterfinals-brazil-vs-england
 title: 'QUARTERFINALS: BRAZIL VS. ENGLAND'
 published: '2014-12-07'
 column_slug: null

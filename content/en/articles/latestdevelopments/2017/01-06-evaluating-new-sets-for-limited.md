@@ -2,7 +2,6 @@
 id: cs9j3z8d
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2017/01-06-evaluating-new-sets-for-limited
 title: Evaluating New Sets for Limited
 published: '2017-01-06'
 column_slug: latestdevelopments

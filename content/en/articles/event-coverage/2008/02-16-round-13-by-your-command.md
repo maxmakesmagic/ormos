@@ -2,7 +2,6 @@
 id: xddjk817
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-16-round-13-by-your-command
 title: 'Round 13: By Your Command'
 published: '2008-02-16'
 column_slug: event-coverage

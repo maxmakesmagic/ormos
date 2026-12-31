@@ -2,7 +2,6 @@
 id: e8wdddp3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-3-phil-freneau-vs-ben-rubin
 title: 'Round 3: Phil Freneau vs. Ben Rubin'
 published: '2003-06-27'
 column_slug: event-coverage

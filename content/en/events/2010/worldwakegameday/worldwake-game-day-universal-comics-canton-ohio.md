@@ -2,7 +2,6 @@
 id: gsj5q6pp
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-universal-comics-canton-ohio
 title: 'Worldwake Game Day: Universal Comics, Canton, Ohio'
 published: null
 column_slug: null

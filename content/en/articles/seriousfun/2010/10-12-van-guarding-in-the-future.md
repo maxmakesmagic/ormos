@@ -2,7 +2,6 @@
 id: jt7a4kq5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/10-12-van-guarding-in-the-future
 title: (Van)Guarding (in) the Future
 published: '2010-10-12'
 column_slug: seriousfun

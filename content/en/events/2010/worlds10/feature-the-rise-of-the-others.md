@@ -2,7 +2,6 @@
 id: 8mm9a1gn
 kind: event
 lang: en
-path: /en/events/2010/worlds10/feature-the-rise-of-the-others
 title: 'Feature: The Rise of the “Others”'
 published: '2010-12-09'
 column_slug: null

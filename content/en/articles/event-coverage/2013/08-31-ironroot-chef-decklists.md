@@ -2,7 +2,6 @@
 id: 4smm283v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-31-ironroot-chef-decklists
 title: Ironroot Chef Decklists
 published: '2013-08-31'
 column_slug: event-coverage

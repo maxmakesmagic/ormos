@@ -2,7 +2,6 @@
 id: 34zc82f8
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/10-24-ravnica
 title: RAVNICA
 published: '2013-10-24'
 column_slug: uncategorised

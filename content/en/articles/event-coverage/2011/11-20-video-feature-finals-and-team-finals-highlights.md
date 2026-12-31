@@ -2,7 +2,6 @@
 id: ex41zh7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-20-video-feature-finals-and-team-finals-highlights
 title: 'Video Feature: Finals and Team Finals Highlights'
 published: '2011-11-20'
 column_slug: event-coverage

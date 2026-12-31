@@ -2,7 +2,6 @@
 id: 8dwmp4me
 kind: event
 lang: en
-path: /en/events/2021/commander-1-v-1-challenge-2017-08-27/commander-1-v-1-challenge
 title: Commander (1 v 1) Challenge
 published: '2017-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d0q1q5gt
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-19-round-2-standings
 title: Round 2 Standings
 published: '2007-04-19'
 column_slug: event-coverage

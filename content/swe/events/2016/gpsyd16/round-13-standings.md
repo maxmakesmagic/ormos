@@ -2,7 +2,6 @@
 id: ntwngcsx
 kind: event
 lang: swe
-path: /swe/events/2016/gpsyd16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-07-31'
 column_slug: null

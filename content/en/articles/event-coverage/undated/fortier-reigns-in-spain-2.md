@@ -2,7 +2,6 @@
 id: 8wxk8602
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fortier-reigns-in-spain-2
 title: Fortier Reigns in Spain
 published: null
 column_slug: event-coverage

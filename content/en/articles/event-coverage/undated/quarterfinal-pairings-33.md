@@ -2,7 +2,6 @@
 id: vkew75m6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-pairings-33
 title: Quarterfinal Pairings
 published: null
 column_slug: event-coverage

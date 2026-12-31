@@ -2,7 +2,6 @@
 id: 9cnv9r0g
 kind: event
 lang: nob
-path: /nob/events/2003/gpno03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

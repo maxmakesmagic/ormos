@@ -2,7 +2,6 @@
 id: 3rgv20gn
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/round-9-feature-match-anton-jonsson-vs-ben-seck
 title: 'Round 9 Feature Match: Anton Jonsson vs. Ben Seck'
 published: null
 column_slug: null

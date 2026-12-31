@@ -2,7 +2,6 @@
 id: wnmmgfk3
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

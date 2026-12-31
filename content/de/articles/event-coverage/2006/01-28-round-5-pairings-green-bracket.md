@@ -2,7 +2,6 @@
 id: ed5kcw6c
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/01-28-round-5-pairings-green-bracket
 title: 'Round 5: Pairings (Green Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

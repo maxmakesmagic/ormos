@@ -2,7 +2,6 @@
 id: mcj1xkyk
 kind: event
 lang: en
-path: /en/events/2020/gpnj-2/gp-new-jersey-day-1-highlights
 title: GP New Jersey Day 1 Highlights
 published: '2017-12-16'
 column_slug: null

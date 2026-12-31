@@ -2,7 +2,6 @@
 id: 0vtfzwms
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/12-01-cest-la-fin
 title: C'est la fin
 published: '2002-12-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ambzc97w
 kind: article
 lang: en
-path: /en/articles/uncategorised/2013/01-08-dragons-maze-product-information
 title: Dragon's Maze Product Information
 published: '2013-01-08'
 column_slug: uncategorised

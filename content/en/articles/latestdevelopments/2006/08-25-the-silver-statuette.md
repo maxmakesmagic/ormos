@@ -2,7 +2,6 @@
 id: 3x6818ga
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/08-25-the-silver-statuette
 title: The Silver Statuette
 published: '2006-08-25'
 column_slug: latestdevelopments

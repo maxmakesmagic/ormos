@@ -2,7 +2,6 @@
 id: 4mtqxvww
 kind: event
 lang: en
-path: /en/events/2003/detroit03/grand-prix-detroit
 title: Grand Prix - Detroit
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9t39fn8v
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-29-results-round-6
 title: Results Round 6
 published: '2008-08-29'
 column_slug: event-coverage

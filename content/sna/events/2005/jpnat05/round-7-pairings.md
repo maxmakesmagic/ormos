@@ -2,7 +2,6 @@
 id: 4rwsdt1r
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

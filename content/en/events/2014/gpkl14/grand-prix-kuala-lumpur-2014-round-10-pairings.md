@@ -2,7 +2,6 @@
 id: frm23mk2
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-round-10-pairings
 title: Grand Prix Kuala Lumpur 2014 Round 10 Pairings
 published: '2014-01-25'
 column_slug: null

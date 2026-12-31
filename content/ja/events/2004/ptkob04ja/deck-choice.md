@@ -2,7 +2,6 @@
 id: hc151dtg
 kind: event
 lang: ja
-path: /ja/events/2004/ptkob04ja/deck-choice
 title: Deck Choice
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vra57qa9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-seville-2015
 title: GRAND PRIX SEVILLE 2015
 published: null
 column_slug: event-coverage

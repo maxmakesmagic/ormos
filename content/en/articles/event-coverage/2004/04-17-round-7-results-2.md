@@ -2,7 +2,6 @@
 id: 3kw7ttp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-7-results-2
 title: Round 7 Results
 published: '2004-04-17'
 column_slug: event-coverage

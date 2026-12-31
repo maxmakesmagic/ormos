@@ -2,7 +2,6 @@
 id: z7q3rw06
 kind: event
 lang: en
-path: /en/events/2004/gpbir04/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ayfn3ba
 kind: event
 lang: en
-path: /en/events/2003/gpana03/gp-trial-decks-9am
 title: GP Trial Decks - 9AM
 published: null
 column_slug: null

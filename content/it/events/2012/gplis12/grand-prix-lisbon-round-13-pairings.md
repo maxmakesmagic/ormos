@@ -2,7 +2,6 @@
 id: 1k99zc41
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-13-pairings
 title: Grand Prix Lisbon Round 13 Pairings
 published: '2012-12-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3sa0y68t
 kind: event
 lang: en
-path: /en/events/2015/sealed-bfz-block-mocs-2015-12-27/sealed-bfz-block-mocs
 title: Sealed BFZ Block MOCS
 published: '2015-12-27'
 column_slug: null

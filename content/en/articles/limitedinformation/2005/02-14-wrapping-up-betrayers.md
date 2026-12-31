@@ -2,7 +2,6 @@
 id: 1yeg3djb
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/02-14-wrapping-up-betrayers
 title: Wrapping up Betrayers
 published: '2005-02-14'
 column_slug: limitedinformation

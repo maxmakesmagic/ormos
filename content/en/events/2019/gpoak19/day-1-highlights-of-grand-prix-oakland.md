@@ -2,7 +2,6 @@
 id: 7pxwb4pq
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/day-1-highlights-of-grand-prix-oakland
 title: Day 1 Highlights of Grand Prix Oakland
 published: '2019-01-06'
 column_slug: null

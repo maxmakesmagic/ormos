@@ -2,7 +2,6 @@
 id: p8g226f8
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

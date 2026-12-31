@@ -2,7 +2,6 @@
 id: hc7f52x4
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/all-time-spiral-all-the-time
 title: All Time Spiral, All the Time
 published: null
 column_slug: podcasts

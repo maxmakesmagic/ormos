@@ -2,7 +2,6 @@
 id: a3eev9cy
 kind: event
 lang: it
-path: /it/events/2004/worlds04/2004-world-championships-17
 title: 2004 World Championships
 published: null
 column_slug: null

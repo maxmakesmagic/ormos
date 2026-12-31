@@ -2,7 +2,6 @@
 id: kyh2xz55
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/11-30-round-8-pairings
 title: Round 8 Pairings
 published: '2002-11-30'
 column_slug: event-coverage

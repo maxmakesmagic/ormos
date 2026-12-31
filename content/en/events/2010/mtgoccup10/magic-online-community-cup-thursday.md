@@ -2,7 +2,6 @@
 id: 7v4t2gzs
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-thursday
 title: 'Magic Online Community Cup: Thursday'
 published: '2010-06-10'
 column_slug: null

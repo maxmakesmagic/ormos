@@ -2,7 +2,6 @@
 id: gpp55n9t
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-03-a-new-era
 title: A New Era
 published: '2018-05-03'
 column_slug: feature

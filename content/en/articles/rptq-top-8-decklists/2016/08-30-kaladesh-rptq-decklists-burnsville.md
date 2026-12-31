@@ -2,7 +2,6 @@
 id: 34f8dp9a
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/08-30-kaladesh-rptq-decklists-burnsville
 title: Kaladesh RPTQ Decklists Burnsville
 published: '2016-08-30'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 3p2yxwhq
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-7-blue-pairings
 title: Round 7 Blue Pairings
 published: '2010-07-31'
 column_slug: null

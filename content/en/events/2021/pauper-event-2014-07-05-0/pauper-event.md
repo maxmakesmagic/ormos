@@ -2,7 +2,6 @@
 id: 1k117g2a
 kind: event
 lang: en
-path: /en/events/2021/pauper-event-2014-07-05-0/pauper-event
 title: Pauper Event
 published: '2014-07-05'
 column_slug: null

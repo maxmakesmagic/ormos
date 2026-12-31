@@ -2,7 +2,6 @@
 id: 9hykarqh
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-24-grand-prix-zurich
 title: Grand Prix - Zurich
 published: '2004-05-24'
 column_slug: feature

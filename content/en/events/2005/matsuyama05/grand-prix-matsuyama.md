@@ -2,7 +2,6 @@
 id: dtzh5etj
 kind: event
 lang: en
-path: /en/events/2005/matsuyama05/grand-prix-matsuyama
 title: Grand Prix - Matsuyama
 published: null
 column_slug: null

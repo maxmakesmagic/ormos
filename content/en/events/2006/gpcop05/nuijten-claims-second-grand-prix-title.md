@@ -2,7 +2,6 @@
 id: ba9x6m73
 kind: event
 lang: en
-path: /en/events/2006/gpcop05/nuijten-claims-second-grand-prix-title
 title: Nuijten Claims Second Grand Prix Title
 published: null
 column_slug: null

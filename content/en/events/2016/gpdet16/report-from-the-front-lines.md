@@ -2,7 +2,6 @@
 id: bgm81v70
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/report-from-the-front-lines
 title: Report from the Front Lines
 published: '2016-03-06'
 column_slug: null

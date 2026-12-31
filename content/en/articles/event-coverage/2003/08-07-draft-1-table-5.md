@@ -2,7 +2,6 @@
 id: pvfyb6d1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-07-draft-1-table-5
 title: 'Draft 1: Table 5'
 published: '2003-08-07'
 column_slug: event-coverage

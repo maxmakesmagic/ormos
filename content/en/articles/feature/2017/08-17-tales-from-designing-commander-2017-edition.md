@@ -2,7 +2,6 @@
 id: qmfvwe8f
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-17-tales-from-designing-commander-2017-edition
 title: Tales from Designing Commander (2017 Edition)
 published: '2017-08-17'
 column_slug: feature

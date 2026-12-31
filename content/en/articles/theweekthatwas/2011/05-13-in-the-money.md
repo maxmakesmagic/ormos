@@ -2,7 +2,6 @@
 id: x8t4d35f
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/05-13-in-the-money
 title: In the Money
 published: '2011-05-13'
 column_slug: theweekthatwas

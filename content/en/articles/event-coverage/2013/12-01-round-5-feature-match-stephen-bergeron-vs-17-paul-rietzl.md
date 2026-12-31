@@ -2,7 +2,6 @@
 id: vanwnk3t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-round-5-feature-match-stephen-bergeron-vs-17-paul-rietzl
 title: Round 5 Feature Match - Stephen Bergeron vs. (17) Paul Rietzl
 published: '2013-12-01'
 column_slug: event-coverage

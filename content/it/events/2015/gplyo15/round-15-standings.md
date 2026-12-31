@@ -2,7 +2,6 @@
 id: xses15dh
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-15-standings
 title: Round 15 Standings
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xtc6gzy0
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-3-results
 title: Pro Tour Philadelphia Round 3 Results
 published: '2011-09-02'
 column_slug: null

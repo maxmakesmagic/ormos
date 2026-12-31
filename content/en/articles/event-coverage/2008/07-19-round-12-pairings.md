@@ -2,7 +2,6 @@
 id: tw63cmr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-12-pairings
 title: Round 12 Pairings
 published: '2008-07-19'
 column_slug: event-coverage

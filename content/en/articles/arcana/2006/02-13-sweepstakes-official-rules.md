@@ -2,7 +2,6 @@
 id: 8waj12s2
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-13-sweepstakes-official-rules
 title: Sweepstakes Official Rules
 published: '2006-02-13'
 column_slug: arcana

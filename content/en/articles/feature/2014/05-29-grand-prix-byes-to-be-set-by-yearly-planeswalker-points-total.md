@@ -2,7 +2,6 @@
 id: dxs4p357
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-29-grand-prix-byes-to-be-set-by-yearly-planeswalker-points-total
 title: Grand Prix Byes to be Set by Yearly Planeswalker Points Total
 published: '2014-05-29'
 column_slug: feature

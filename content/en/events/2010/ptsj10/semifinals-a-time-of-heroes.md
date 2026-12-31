@@ -2,7 +2,6 @@
 id: mw21s956
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/semifinals-a-time-of-heroes
 title: 'Semifinals: A Time of Heroes'
 published: '2010-05-30'
 column_slug: null

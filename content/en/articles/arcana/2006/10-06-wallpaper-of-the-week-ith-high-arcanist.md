@@ -2,7 +2,6 @@
 id: bw62e6xj
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-06-wallpaper-of-the-week-ith-high-arcanist
 title: 'Wallpaper of the Week: Ith, High Arcanist'
 published: '2006-10-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 858hc9aw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-14-pairings
 title: Round 14 Pairings
 published: '2003-12-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3zym4r4a
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

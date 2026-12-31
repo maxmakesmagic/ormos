@@ -2,7 +2,6 @@
 id: gr621eqw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-15-dolmens
 title: Dolmens
 published: '2007-11-15'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jjcy40yn
 kind: event
 lang: en
-path: /en/events/2015/gphou16/top-5-moments-from-grand-prix-houston-2016
 title: Top 5 Moments from Grand Prix Houston 2016
 published: '2016-02-28'
 column_slug: null

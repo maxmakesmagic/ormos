@@ -2,7 +2,6 @@
 id: pwb1sqe5
 kind: event
 lang: en
-path: /en/events/2015/gpatcity15/semifinal-christian-calcano-white-black-vs-bryan-gottlieb-red-green
 title: 'Semifinal: Christian Calcano (White-Black) vs. Bryan Gottlieb (Red-Green)'
 published: '2015-05-10'
 column_slug: null

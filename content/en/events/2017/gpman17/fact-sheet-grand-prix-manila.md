@@ -2,7 +2,6 @@
 id: n1fd0bwg
 kind: event
 lang: en
-path: /en/events/2017/gpman17/fact-sheet-grand-prix-manila
 title: FACT SHEET GRAND PRIX MANILA
 published: null
 column_slug: null

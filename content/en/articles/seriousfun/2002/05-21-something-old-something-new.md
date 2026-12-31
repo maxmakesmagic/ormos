@@ -2,7 +2,6 @@
 id: wmvbkdm2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/05-21-something-old-something-new
 title: Something Old, Something New
 published: '2002-05-21'
 column_slug: seriousfun

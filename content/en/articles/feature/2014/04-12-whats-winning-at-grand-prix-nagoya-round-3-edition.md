@@ -2,7 +2,6 @@
 id: 16r0ec7g
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-whats-winning-at-grand-prix-nagoya-round-3-edition
 title: WHAT'S WINNING AT GRAND PRIX NAGOYA ROUND 3 EDITION
 published: '2014-04-12'
 column_slug: feature

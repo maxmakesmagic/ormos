@@ -2,7 +2,6 @@
 id: 27xs187m
 kind: event
 lang: nob
-path: /nob/events/2004/gpbir04/decks
 title: 'Decks:'
 published: null
 column_slug: null

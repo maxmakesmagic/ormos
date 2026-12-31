@@ -2,7 +2,6 @@
 id: htybsq9m
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-16-wallpaper-of-the-week-archive-trap
 title: 'Wallpaper of the Week: Archive Trap'
 published: '2009-10-16'
 column_slug: feature

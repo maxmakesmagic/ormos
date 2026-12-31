@@ -2,7 +2,6 @@
 id: ze4nqxcq
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-07-wandering-with-the-wolves
 title: Wandering With the Wolves
 published: '2013-08-07'
 column_slug: feature

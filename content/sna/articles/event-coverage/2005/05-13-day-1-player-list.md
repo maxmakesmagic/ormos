@@ -2,7 +2,6 @@
 id: 2yzqy22v
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-day-1-player-list
 title: Day 1 Player List
 published: '2005-05-13'
 column_slug: event-coverage

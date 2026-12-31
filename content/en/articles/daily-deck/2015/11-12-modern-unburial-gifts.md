@@ -2,7 +2,6 @@
 id: w47sap5a
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-12-modern-unburial-gifts
 title: Modern Unburial Gifts
 published: '2015-11-12'
 column_slug: daily-deck

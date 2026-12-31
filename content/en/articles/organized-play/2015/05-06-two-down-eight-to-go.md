@@ -2,7 +2,6 @@
 id: 1vmhssx3
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/05-06-two-down-eight-to-go
 title: Two Down, Eight to Go
 published: '2015-05-06'
 column_slug: organized-play

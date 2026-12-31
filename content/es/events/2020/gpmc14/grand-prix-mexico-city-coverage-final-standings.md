@@ -2,7 +2,6 @@
 id: ww0h771z
 kind: event
 lang: es
-path: /es/events/2020/gpmc14/grand-prix-mexico-city-coverage-final-standings
 title: Grand Prix Mexico City Coverage Final Standings
 published: '2014-02-15'
 column_slug: null

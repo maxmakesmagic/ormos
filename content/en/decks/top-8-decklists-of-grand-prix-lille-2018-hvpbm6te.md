@@ -2,7 +2,6 @@
 id: hvpbm6te
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-lille-2018-hvpbm6te
 title: Top 8 Decklists of Grand Prix Lille 2018
 published: 2018-10-28
 event_code: null

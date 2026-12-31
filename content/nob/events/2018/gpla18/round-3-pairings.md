@@ -2,7 +2,6 @@
 id: r71eypwh
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-08-17'
 column_slug: null

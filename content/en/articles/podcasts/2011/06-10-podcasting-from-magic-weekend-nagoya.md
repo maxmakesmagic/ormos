@@ -2,7 +2,6 @@
 id: qv1s4279
 kind: article
 lang: en
-path: /en/articles/podcasts/2011/06-10-podcasting-from-magic-weekend-nagoya
 title: Podcasting from Magic Weekend Nagoya
 published: '2011-06-10'
 column_slug: podcasts

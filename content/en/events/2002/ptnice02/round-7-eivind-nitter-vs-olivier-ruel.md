@@ -2,7 +2,6 @@
 id: beny6esw
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-7-eivind-nitter-vs-olivier-ruel
 title: 'Round 7: Eivind Nitter vs. Olivier Ruel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxy2202t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-18-pairings-round-13
 title: Pairings Round 13
 published: '2008-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: faqvebm5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-semifinals-tom-van-de-logt-vs-antoine-ruel
 title: 'Semifinals: Tom Van de Logt VS Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

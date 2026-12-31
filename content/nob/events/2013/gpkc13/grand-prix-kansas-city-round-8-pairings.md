@@ -2,7 +2,6 @@
 id: 79dpmb0a
 kind: event
 lang: nob
-path: /nob/events/2013/gpkc13/grand-prix-kansas-city-round-8-pairings
 title: Grand Prix Kansas City Round 8 Pairings
 published: '2013-07-06'
 column_slug: null

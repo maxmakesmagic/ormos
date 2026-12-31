@@ -2,7 +2,6 @@
 id: hymmahhn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-round-15-team-standings
 title: Round 15 Team Standings
 published: '2002-08-16'
 column_slug: event-coverage

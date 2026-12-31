@@ -2,7 +2,6 @@
 id: qtfyy5fx
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-26-dark-ascension-intro-pack-decklists
 title: Dark Ascension Intro Pack Decklists
 published: '2012-01-26'
 column_slug: arcana

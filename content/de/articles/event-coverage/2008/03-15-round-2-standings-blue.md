@@ -2,7 +2,6 @@
 id: ppnsd2dm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: '2008-03-15'
 column_slug: event-coverage

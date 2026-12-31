@@ -2,7 +2,6 @@
 id: kgktmb3d
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-4-results
 title: Grand Prix Melbourne Coverage Round 4 Results
 published: '2014-03-01'
 column_slug: null

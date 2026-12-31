@@ -2,7 +2,6 @@
 id: 19fvvgqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2015-inductee-results-by-event
 title: MAGIC PRO TOUR HALL OF FAME 2015 INDUCTEE RESULTS BY EVENT
 published: null
 column_slug: event-coverage

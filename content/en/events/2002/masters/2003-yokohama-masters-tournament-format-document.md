@@ -2,7 +2,6 @@
 id: m60c2mh7
 kind: event
 lang: en
-path: /en/events/2002/masters/2003-yokohama-masters-tournament-format-document
 title: 2003 Yokohama Masters Tournament Format Document
 published: null
 column_slug: null

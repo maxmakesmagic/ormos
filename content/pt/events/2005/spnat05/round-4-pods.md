@@ -2,7 +2,6 @@
 id: y9z48nh4
 kind: event
 lang: pt
-path: /pt/events/2005/spnat05/round-4-pods
 title: Round 4 Pods
 published: null
 column_slug: null

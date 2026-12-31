@@ -2,7 +2,6 @@
 id: zfhf5vzp
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-08-best-of-2013-bonfire-of-the-duke
 title: 'Best of 2013: Bonfire of the Duke'
 published: '2014-01-08'
 column_slug: feature

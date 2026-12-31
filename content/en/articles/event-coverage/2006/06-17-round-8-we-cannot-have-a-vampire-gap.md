@@ -2,7 +2,6 @@
 id: w6gpeyfe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-8-we-cannot-have-a-vampire-gap
 title: 'Round 8: We Cannot Have a Vampire Gap!'
 published: '2006-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a6wrq6tf
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-02-14'
 column_slug: null

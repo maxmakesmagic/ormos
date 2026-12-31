@@ -2,7 +2,6 @@
 id: kqgrt0tx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/08-26-mulligan-factors
 title: Mulligan Factors
 published: '2015-08-26'
 column_slug: limitedinformation

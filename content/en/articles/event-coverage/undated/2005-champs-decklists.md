@@ -2,7 +2,6 @@
 id: p21jzgtb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2005-champs-decklists
 title: 2005 Champs Decklists
 published: null
 column_slug: event-coverage

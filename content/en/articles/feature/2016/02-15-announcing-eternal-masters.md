@@ -2,7 +2,6 @@
 id: rhgxh4ms
 kind: article
 lang: en
-path: /en/articles/feature/2016/02-15-announcing-eternal-masters
 title: Announcing Eternal Masters
 published: '2016-02-15'
 column_slug: feature

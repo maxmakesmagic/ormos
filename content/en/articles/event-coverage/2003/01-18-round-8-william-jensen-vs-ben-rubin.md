@@ -2,7 +2,6 @@
 id: 0g1ch6xv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-8-william-jensen-vs-ben-rubin
 title: 'Round 8: William Jensen vs. Ben Rubin'
 published: '2003-01-18'
 column_slug: event-coverage

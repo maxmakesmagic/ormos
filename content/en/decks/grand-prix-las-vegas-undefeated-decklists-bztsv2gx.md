@@ -2,7 +2,6 @@
 id: bztsv2gx
 kind: deck
 lang: en
-path: /en/decks/grand-prix-las-vegas-undefeated-decklists-bztsv2gx
 title: Grand Prix Las Vegas Undefeated Decklists
 published: 2015-05-31
 event_code: null

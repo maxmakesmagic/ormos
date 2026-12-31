@@ -2,7 +2,6 @@
 id: k9w0xfag
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gn6n1ajr
 kind: event
 lang: en
-path: /en/events/2010/mtgoccup10/magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-results
 title: 'Magic Online Community Cup: Rise of the Eldrazi Sealed Deck Results'
 published: '2010-06-10'
 column_slug: null

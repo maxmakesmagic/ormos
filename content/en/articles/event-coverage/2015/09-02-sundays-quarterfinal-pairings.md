@@ -2,7 +2,6 @@
 id: y7nx72jn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-sundays-quarterfinal-pairings
 title: Sunday's Quarterfinal Pairings
 published: '2015-09-02'
 column_slug: event-coverage

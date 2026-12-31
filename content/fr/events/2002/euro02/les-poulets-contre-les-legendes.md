@@ -2,7 +2,6 @@
 id: at3n4ncq
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/les-poulets-contre-les-legendes
 title: Les poulets contre les légendes
 published: null
 column_slug: null

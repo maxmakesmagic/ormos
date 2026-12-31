@@ -2,7 +2,6 @@
 id: q5satecs
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/09-27-the-shapers
 title: The Shapers
 published: '2017-09-27'
 column_slug: magic-story

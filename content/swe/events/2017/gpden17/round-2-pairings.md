@@ -2,7 +2,6 @@
 id: 98prk8ma
 kind: event
 lang: swe
-path: /swe/events/2017/gpden17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-08-19'
 column_slug: null

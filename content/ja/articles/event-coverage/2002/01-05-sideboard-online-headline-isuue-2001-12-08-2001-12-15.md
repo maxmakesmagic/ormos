@@ -2,7 +2,6 @@
 id: 34sr27cf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/01-05-sideboard-online-headline-isuue-2001-12-08-2001-12-15
 title: Sideboard Online Headline [ isuue :2001/12/08 - 2001/12/15]
 published: '2002-01-05'
 column_slug: event-coverage

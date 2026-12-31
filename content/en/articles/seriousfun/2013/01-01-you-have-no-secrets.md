@@ -2,7 +2,6 @@
 id: 0hzcbebr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-01-you-have-no-secrets
 title: You Have No Secrets
 published: '2013-01-01'
 column_slug: seriousfun

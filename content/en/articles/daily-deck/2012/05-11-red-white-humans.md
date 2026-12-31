@@ -2,7 +2,6 @@
 id: ef4vgky9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/05-11-red-white-humans
 title: Red-White Humans
 published: '2012-05-11'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6kevs4vk
 kind: deck
 lang: en
-path: /en/decks/tournaments-results-decklists-6kevs4vk
 title: Tournaments Results & Decklists
 published: null
 event_code: null

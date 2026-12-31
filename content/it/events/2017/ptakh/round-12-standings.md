@@ -2,7 +2,6 @@
 id: r7bev8e4
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-05-13'
 column_slug: null

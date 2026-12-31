@@ -2,7 +2,6 @@
 id: jt9ndjmg
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/09-23-the-september-23-2016-update
 title: The September 23, 2016 update
 published: '2016-09-23'
 column_slug: daily-magic-update

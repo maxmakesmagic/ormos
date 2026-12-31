@@ -2,7 +2,6 @@
 id: a9pywbwx
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

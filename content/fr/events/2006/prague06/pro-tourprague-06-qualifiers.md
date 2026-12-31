@@ -2,7 +2,6 @@
 id: sfen1pxq
 kind: event
 lang: fr
-path: /fr/events/2006/prague06/pro-tourprague-06-qualifiers
 title: Pro Tour–Prague 06 Qualifiers
 published: null
 column_slug: null

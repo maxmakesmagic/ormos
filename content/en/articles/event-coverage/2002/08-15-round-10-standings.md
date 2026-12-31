@@ -2,7 +2,6 @@
 id: k63zy61b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-10-standings
 title: Round 10 Standings
 published: '2002-08-15'
 column_slug: event-coverage

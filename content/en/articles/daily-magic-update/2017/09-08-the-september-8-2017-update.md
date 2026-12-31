@@ -2,7 +2,6 @@
 id: a2890066
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/09-08-the-september-8-2017-update
 title: The September 8, 2017 Update
 published: '2017-09-08'
 column_slug: daily-magic-update

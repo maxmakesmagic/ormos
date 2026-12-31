@@ -2,7 +2,6 @@
 id: kggdj7rv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-05-quarterfinals-no-owls-allowed-at-this-zoo
 title: 'Quarterfinals: No Owls Allowed at This Zoo'
 published: '2006-03-05'
 column_slug: event-coverage

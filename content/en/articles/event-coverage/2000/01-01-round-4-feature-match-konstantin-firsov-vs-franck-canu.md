@@ -2,7 +2,6 @@
 id: cp2s8ap0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-konstantin-firsov-vs-franck-canu
 title: 'Round 4 Feature Match: Konstantin Firsov vs. Franck Canu'
 published: '2000-01-01'
 column_slug: event-coverage

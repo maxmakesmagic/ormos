@@ -2,7 +2,6 @@
 id: 0s834a7p
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-standard-2
 title: '2010 National Qualifiers: Standard'
 published: null
 column_slug: null

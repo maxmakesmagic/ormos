@@ -2,7 +2,6 @@
 id: 4tx5fjmp
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-6-marco-blume-vs-satoshi-nakamura
 title: 'Round 6: Marco Blume vs. Satoshi Nakamura'
 published: null
 column_slug: null

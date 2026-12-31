@@ -2,7 +2,6 @@
 id: mv92zazj
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/02-07-wise-words
 title: Wise Words：プロツアー・シカゴ
 published: '2003-02-07'
 column_slug: event-coverage

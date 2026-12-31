@@ -2,7 +2,6 @@
 id: j7dvz0a0
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-8-standings
 title: Grand Prix Shanghai 2011 - Round 8 Standings
 published: '2011-08-20'
 column_slug: null

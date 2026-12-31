@@ -2,7 +2,6 @@
 id: 2p6xzd1z
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1qdztczn
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-04-spiders
 title: Spiders!
 published: '2010-01-04'
 column_slug: feature

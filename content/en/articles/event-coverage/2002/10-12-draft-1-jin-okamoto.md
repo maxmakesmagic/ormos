@@ -2,7 +2,6 @@
 id: yf6npyj2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-draft-1-jin-okamoto
 title: 'Draft 1: Jin Okamoto'
 published: '2002-10-12'
 column_slug: event-coverage

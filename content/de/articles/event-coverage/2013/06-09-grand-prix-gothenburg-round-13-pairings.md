@@ -2,7 +2,6 @@
 id: wkxepc23
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-round-13-pairings
 title: Grand Prix Gothenburg Round 13 Pairings
 published: '2013-06-09'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7wv9b78f
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/09-03-sarkhan-the-dragonspeaker
 title: Sarkhan, the Dragonspeaker
 published: '2014-09-03'
 column_slug: wallpapers

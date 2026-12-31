@@ -2,7 +2,6 @@
 id: x1a66gje
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-7-undefeateds-take-center-stage
 title: 'Round 7: Undefeateds Take Center Stage'
 published: null
 column_slug: null

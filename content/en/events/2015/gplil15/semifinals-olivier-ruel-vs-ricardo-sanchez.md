@@ -2,7 +2,6 @@
 id: qys7g50r
 kind: event
 lang: en
-path: /en/events/2015/gplil15/semifinals-olivier-ruel-vs-ricardo-sanchez
 title: 'Semifinals: Olivier Ruel vs. Ricardo Sánchez'
 published: '2015-07-05'
 column_slug: null

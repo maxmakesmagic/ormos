@@ -2,7 +2,6 @@
 id: dsnv2md6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-10-round-2-standings
 title: Round 2 Standings
 published: '2004-06-10'
 column_slug: event-coverage

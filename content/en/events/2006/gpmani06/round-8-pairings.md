@@ -2,7 +2,6 @@
 id: 945fx5yb
 kind: event
 lang: en
-path: /en/events/2006/gpmani06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

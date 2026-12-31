@@ -2,7 +2,6 @@
 id: ydqx7w2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-30-semifinals-martin-juza-v-geertjan-woltjes
 title: Semifinals – Martin Juza v Geertjan Woltjes
 published: '2010-10-30'
 column_slug: event-coverage

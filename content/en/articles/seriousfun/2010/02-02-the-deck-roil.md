@@ -2,7 +2,6 @@
 id: 1m8azgvj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/02-02-the-deck-roil
 title: The Deck Roil
 published: '2010-02-02'
 column_slug: seriousfun

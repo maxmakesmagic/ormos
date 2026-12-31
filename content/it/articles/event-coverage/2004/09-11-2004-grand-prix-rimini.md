@@ -2,7 +2,6 @@
 id: 02mg35w4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/09-11-2004-grand-prix-rimini
 title: 2004 Grand Prix Rimini
 published: '2004-09-11'
 column_slug: event-coverage

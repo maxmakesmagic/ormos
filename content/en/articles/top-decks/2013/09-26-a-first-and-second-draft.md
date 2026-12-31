@@ -2,7 +2,6 @@
 id: j2thq97w
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/09-26-a-first-and-second-draft
 title: A First (And Second) Draft
 published: '2013-09-26'
 column_slug: top-decks

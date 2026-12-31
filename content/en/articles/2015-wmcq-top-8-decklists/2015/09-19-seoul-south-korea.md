@@ -2,7 +2,6 @@
 id: e3x6m4ex
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-seoul-south-korea
 title: Seoul, South Korea
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

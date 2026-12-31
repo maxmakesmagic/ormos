@@ -2,7 +2,6 @@
 id: j6gmy2cx
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/11-06-counting-the-days
 title: Counting the Days
 published: '2009-11-06'
 column_slug: theweekthatwas

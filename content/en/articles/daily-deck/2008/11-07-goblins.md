@@ -2,7 +2,6 @@
 id: z177z3zr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-07-goblins
 title: Goblins!
 published: '2008-11-07'
 column_slug: daily-deck

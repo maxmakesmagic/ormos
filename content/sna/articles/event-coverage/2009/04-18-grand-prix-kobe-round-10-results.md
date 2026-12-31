@@ -2,7 +2,6 @@
 id: p3c1mk9f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/04-18-grand-prix-kobe-round-10-results
 title: 'Grand-Prix Kobe: Round 10 Results'
 published: '2009-04-18'
 column_slug: event-coverage

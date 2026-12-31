@@ -2,7 +2,6 @@
 id: rhc1fct9
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-19-grand-prix-san-diego-2011-trials
 title: Grand Prix San Diego 2011 Trials
 published: '2011-07-19'
 column_slug: feature

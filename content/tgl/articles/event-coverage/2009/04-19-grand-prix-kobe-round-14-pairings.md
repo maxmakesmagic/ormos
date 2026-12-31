@@ -2,7 +2,6 @@
 id: kxhqmcee
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2009/04-19-grand-prix-kobe-round-14-pairings
 title: 'Grand-Prix Kobe: Round 14 Pairings'
 published: '2009-04-19'
 column_slug: event-coverage

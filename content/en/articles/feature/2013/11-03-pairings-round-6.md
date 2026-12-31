@@ -2,7 +2,6 @@
 id: b41wqrfq
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-pairings-round-6
 title: Pairings Round 6
 published: '2013-11-03'
 column_slug: feature

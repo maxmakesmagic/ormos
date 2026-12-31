@@ -2,7 +2,6 @@
 id: w9er4300
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2002/10-13-runde-13-allan-hellegaard-mod-tryllejan-srensen
 title: 'Runde 13: Allan Hellegaard mod ''Trylle''Jan Sørensen'
 published: '2002-10-13'
 column_slug: event-coverage

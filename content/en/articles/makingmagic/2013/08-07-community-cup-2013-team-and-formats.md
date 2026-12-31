@@ -2,7 +2,6 @@
 id: ycp2kwqk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats
 title: Community Cup 2013 Team and Formats
 published: '2013-08-07'
 column_slug: makingmagic

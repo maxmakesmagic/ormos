@@ -2,7 +2,6 @@
 id: 92pjvrm8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-13-legacy-aggro-loam
 title: Legacy Aggro Loam
 published: '2015-07-13'
 column_slug: daily-deck

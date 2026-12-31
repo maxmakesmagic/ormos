@@ -2,7 +2,6 @@
 id: tnp8e9px
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/10-13-magic-online-feedback-programfirst-survey
 title: Magic Online Feedback Program—First Survey
 published: '2015-10-13'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: a2ex2p7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-lenny-collins-vs-rob-nadebaum
 title: 'Round 9 Feature Match: Lenny Collins vs. Rob Nadebaum'
 published: '2000-01-01'
 column_slug: event-coverage

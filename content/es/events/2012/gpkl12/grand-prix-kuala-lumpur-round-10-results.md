@@ -2,7 +2,6 @@
 id: 8ve0ygm3
 kind: event
 lang: es
-path: /es/events/2012/gpkl12/grand-prix-kuala-lumpur-round-10-results
 title: Grand Prix Kuala Lumpur Round 10 Results
 published: null
 column_slug: null

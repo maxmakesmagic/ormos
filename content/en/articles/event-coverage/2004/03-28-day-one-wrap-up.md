@@ -2,7 +2,6 @@
 id: ekhketw2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-day-one-wrap-up
 title: Day One Wrap-Up
 published: '2004-03-28'
 column_slug: event-coverage

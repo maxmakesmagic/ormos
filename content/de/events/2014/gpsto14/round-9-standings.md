@@ -2,7 +2,6 @@
 id: 88hqswhp
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-10-25'
 column_slug: null

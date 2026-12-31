@@ -2,7 +2,6 @@
 id: 2tg15vhe
 kind: event
 lang: de
-path: /de/events/2017/gpcle17/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ew9hczce
 kind: article
 lang: en
-path: /en/articles/announcements/2022/08-29-dominaria-united-product-delays
 title: Dominaria United Product Delays
 published: '2022-08-29'
 column_slug: announcements

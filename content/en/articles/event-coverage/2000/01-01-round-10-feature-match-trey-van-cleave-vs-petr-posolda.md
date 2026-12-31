@@ -2,7 +2,6 @@
 id: pnd9d1mg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-trey-van-cleave-vs-petr-posolda
 title: 'Round 10 Feature Match: Trey van Cleave vs. Petr Posolda'
 published: '2000-01-01'
 column_slug: event-coverage

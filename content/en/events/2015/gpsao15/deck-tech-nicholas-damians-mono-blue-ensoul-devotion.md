@@ -2,7 +2,6 @@
 id: 3m45swmh
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/deck-tech-nicholas-damians-mono-blue-ensoul-devotion
 title: 'Deck Tech: Nicholas Damian''s Mono-Blue Ensoul Devotion'
 published: '2015-05-02'
 column_slug: null

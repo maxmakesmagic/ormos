@@ -2,7 +2,6 @@
 id: dzkapkm8
 kind: event
 lang: en
-path: /en/events/2002/gputs02/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

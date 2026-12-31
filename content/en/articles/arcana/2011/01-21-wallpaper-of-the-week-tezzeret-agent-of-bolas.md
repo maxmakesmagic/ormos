@@ -2,7 +2,6 @@
 id: eawecaga
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-21-wallpaper-of-the-week-tezzeret-agent-of-bolas
 title: 'Wallpaper of the Week: Tezzeret, Agent of Bolas'
 published: '2011-01-21'
 column_slug: arcana

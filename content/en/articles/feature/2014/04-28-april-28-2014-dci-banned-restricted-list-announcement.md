@@ -2,7 +2,6 @@
 id: csjazedn
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-28-april-28-2014-dci-banned-restricted-list-announcement
 title: April 28, 2014, DCI Banned & Restricted List Announcement
 published: '2014-04-28'
 column_slug: feature

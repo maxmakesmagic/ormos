@@ -2,7 +2,6 @@
 id: 3a47fmbk
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-12-sketches-timetwister
 title: 'Sketches: Timetwister'
 published: '2004-08-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 5n0y0emk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/09-30-artifacts-and-color-identity
 title: Artifacts and Color Identity
 published: '2016-09-30'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 82r3crcz
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/05-15-brilliant
 title: Brilliant!
 published: '2014-05-15'
 column_slug: command-tower

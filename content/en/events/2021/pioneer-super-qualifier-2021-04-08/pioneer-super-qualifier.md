@@ -2,7 +2,6 @@
 id: ma00sycs
 kind: event
 lang: en
-path: /en/events/2021/pioneer-super-qualifier-2021-04-08/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2021-04-08'
 column_slug: null

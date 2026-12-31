@@ -2,7 +2,6 @@
 id: 91t7x4tb
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-05-30/team-draft-super-league
 title: Team Draft Super League
 published: '2017-05-30'
 column_slug: null

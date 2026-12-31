@@ -2,7 +2,6 @@
 id: dkvc91t0
 kind: event
 lang: de
-path: /de/events/2015/gpsd15/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2015-08-08'
 column_slug: null

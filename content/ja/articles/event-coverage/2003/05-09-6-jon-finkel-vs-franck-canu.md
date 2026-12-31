@@ -2,7 +2,6 @@
 id: 00adp9pb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-6-jon-finkel-vs-franck-canu
 title: 'ラウンド 6: Jon Finkel vs. Franck Canu'
 published: '2003-05-09'
 column_slug: event-coverage

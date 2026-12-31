@@ -2,7 +2,6 @@
 id: 8m125we1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-round-15-crawling-past-the-finish-line
 title: 'Round 15: Crawling Past the Finish Line'
 published: '2013-05-18'
 column_slug: event-coverage

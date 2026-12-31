@@ -2,7 +2,6 @@
 id: v284v6xk
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-08-whats-bad-about-life
 title: What's bad about life?
 published: '2008-09-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tnf6t0t7
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/event-coverage-daily-mtg-magic-the-gathering-2
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

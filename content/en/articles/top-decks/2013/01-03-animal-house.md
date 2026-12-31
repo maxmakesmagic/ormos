@@ -2,7 +2,6 @@
 id: jzbvpk93
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-03-animal-house
 title: Animal House
 published: '2013-01-03'
 column_slug: top-decks

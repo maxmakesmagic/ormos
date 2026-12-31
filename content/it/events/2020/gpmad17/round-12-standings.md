@@ -2,7 +2,6 @@
 id: 15wm1ccg
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-12-10'
 column_slug: null

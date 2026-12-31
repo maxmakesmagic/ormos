@@ -2,7 +2,6 @@
 id: dfaq7xsa
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-30-selecting-ninth-edition-week-12
 title: Selecting Ninth Edition Week 12
 published: '2004-08-30'
 column_slug: feature

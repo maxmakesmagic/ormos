@@ -2,7 +2,6 @@
 id: rsekg45k
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/08-21-get-it-unhinged-edition-part-2
 title: Get It? Unhinged Edition, Part 2
 published: '2017-08-21'
 column_slug: makingmagic

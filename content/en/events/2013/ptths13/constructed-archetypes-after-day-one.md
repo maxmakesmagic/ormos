@@ -2,7 +2,6 @@
 id: 23jr9vck
 kind: event
 lang: en
-path: /en/events/2013/ptths13/constructed-archetypes-after-day-one
 title: Constructed Archetypes After Day One
 published: '2013-10-12'
 column_slug: null

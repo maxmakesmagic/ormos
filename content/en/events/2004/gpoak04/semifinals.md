@@ -2,7 +2,6 @@
 id: kga3j0d2
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/semifinals
 title: 'Semifinals:'
 published: null
 column_slug: null

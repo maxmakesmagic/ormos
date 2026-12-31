@@ -2,7 +2,6 @@
 id: em020gb4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-11-return-to-ravnica-promo-cards
 title: Return to Ravnica Promo Cards
 published: '2012-09-11'
 column_slug: arcana

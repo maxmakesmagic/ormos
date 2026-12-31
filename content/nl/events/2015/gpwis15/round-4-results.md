@@ -2,7 +2,6 @@
 id: whz0jrgf
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-10-11'
 column_slug: null

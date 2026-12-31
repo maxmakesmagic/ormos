@@ -2,7 +2,6 @@
 id: 97dy2k94
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/drafting-darksteel-with-ben-rubin
 title: Drafting Darksteel With Ben Rubin
 published: null
 column_slug: null

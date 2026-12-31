@@ -2,7 +2,6 @@
 id: 4x37pgr2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/06-11-modern-red-green-tron
 title: Modern Red-Green Tron
 published: '2015-06-11'
 column_slug: daily-deck

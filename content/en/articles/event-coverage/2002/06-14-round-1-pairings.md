@@ -2,7 +2,6 @@
 id: t1ntez4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-1-pairings
 title: Round 1 Pairings
 published: '2002-06-14'
 column_slug: event-coverage

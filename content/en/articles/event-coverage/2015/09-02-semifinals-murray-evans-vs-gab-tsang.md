@@ -2,7 +2,6 @@
 id: m98qaq4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-semifinals-murray-evans-vs-gab-tsang
 title: 'Semifinals: Murray Evans vs. Gab Tsang'
 published: '2015-09-02'
 column_slug: event-coverage

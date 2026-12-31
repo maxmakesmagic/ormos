@@ -2,7 +2,6 @@
 id: 09rms4jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-decks
 title: Top 8 Decks
 published: '2002-06-01'
 column_slug: event-coverage

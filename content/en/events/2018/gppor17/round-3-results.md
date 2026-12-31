@@ -2,7 +2,6 @@
 id: 9v3pr88g
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-11-18'
 column_slug: null

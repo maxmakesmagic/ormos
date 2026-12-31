@@ -2,7 +2,6 @@
 id: e8xxamez
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-hiroaki-hoshino-vs-kohei-yamadaya
 title: 'Round 14: Hiroaki Hoshino vs. Kohei Yamadaya'
 published: null
 column_slug: event-coverage

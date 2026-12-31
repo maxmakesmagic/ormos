@@ -2,7 +2,6 @@
 id: dfta7qvw
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/round-8-suspending-their-sentence
 title: 'Round 8: Suspending their Sentence'
 published: null
 column_slug: null

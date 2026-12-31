@@ -2,7 +2,6 @@
 id: f86fbyp0
 kind: event
 lang: dan
-path: /dan/events/2022/pauper-constructed-league-2017-09-25/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-09-25'
 column_slug: null

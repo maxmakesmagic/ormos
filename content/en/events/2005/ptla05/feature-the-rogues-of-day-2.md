@@ -2,7 +2,6 @@
 id: vsgv1561
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-the-rogues-of-day-2
 title: 'Feature: The Rogues of Day 2'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dtwrfbm
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-18-magic-online-programs-update-mocs-mopr-and-more
 title: 'Magic Online Programs Update: MOCS, MOPR, and More'
 published: '2012-12-18'
 column_slug: magiconline

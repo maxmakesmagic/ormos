@@ -2,7 +2,6 @@
 id: 17y91a2h
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/10-03-world-championship-preview
 title: World Championship Preview
 published: '2017-10-03'
 column_slug: organized-play

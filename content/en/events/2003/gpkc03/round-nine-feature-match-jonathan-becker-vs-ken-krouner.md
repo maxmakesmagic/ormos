@@ -2,7 +2,6 @@
 id: m092d5vv
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-nine-feature-match-jonathan-becker-vs-ken-krouner
 title: 'Round Nine Feature Match: Jonathan Becker vs. Ken Krouner'
 published: null
 column_slug: null

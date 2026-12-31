@@ -2,7 +2,6 @@
 id: msc19k5w
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-7-pairings-blue
 title: Round 7 Pairings (Blue)
 published: null
 column_slug: null

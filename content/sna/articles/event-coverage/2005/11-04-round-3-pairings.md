@@ -2,7 +2,6 @@
 id: 8gmrsrz3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/11-04-round-3-pairings
 title: Round 3 Pairings
 published: '2005-11-04'
 column_slug: event-coverage

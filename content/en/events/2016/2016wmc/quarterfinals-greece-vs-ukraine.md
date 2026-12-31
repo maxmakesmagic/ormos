@@ -2,7 +2,6 @@
 id: 1py5bh9b
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/quarterfinals-greece-vs-ukraine
 title: 'Quarterfinals: Greece vs. Ukraine'
 published: '2016-11-20'
 column_slug: null

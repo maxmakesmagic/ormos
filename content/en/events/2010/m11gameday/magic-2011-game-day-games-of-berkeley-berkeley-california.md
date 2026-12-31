@@ -2,7 +2,6 @@
 id: we724y82
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-games-of-berkeley-berkeley-california
 title: 'Magic 2011 Game Day: Games of Berkeley, Berkeley, California'
 published: null
 column_slug: null

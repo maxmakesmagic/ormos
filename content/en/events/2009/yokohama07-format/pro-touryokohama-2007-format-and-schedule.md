@@ -2,7 +2,6 @@
 id: kvx7zcfe
 kind: event
 lang: en
-path: /en/events/2009/yokohama07-format/pro-touryokohama-2007-format-and-schedule
 title: Pro Tour–Yokohama 2007 Format and Schedule
 published: null
 column_slug: null

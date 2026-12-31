@@ -2,7 +2,6 @@
 id: 7qh3cc2k
 kind: event
 lang: en
-path: /en/events/2012/gpboc12/juza-repeats-in-bochum
 title: Jůza Repeats in Bochum
 published: '2012-11-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wt3k942v
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-26-the-midrange-archetype-2
 title: The Midrange Archetype
 published: '2007-03-26'
 column_slug: feature

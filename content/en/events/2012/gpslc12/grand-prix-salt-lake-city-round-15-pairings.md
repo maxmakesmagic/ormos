@@ -2,7 +2,6 @@
 id: 5r1mkk61
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-15-pairings
 title: Grand Prix Salt Lake City Round 15 Pairings
 published: '2012-04-01'
 column_slug: null

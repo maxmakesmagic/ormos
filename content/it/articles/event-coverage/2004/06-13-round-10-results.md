@@ -2,7 +2,6 @@
 id: byctzc5n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-13-round-10-results
 title: Round 10 Results
 published: '2004-06-13'
 column_slug: event-coverage

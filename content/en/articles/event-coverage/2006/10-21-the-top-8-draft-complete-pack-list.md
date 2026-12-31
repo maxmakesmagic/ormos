@@ -2,7 +2,6 @@
 id: 3d5twz35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-the-top-8-draft-complete-pack-list
 title: 'The Top 8 Draft: Complete Pack List'
 published: '2006-10-21'
 column_slug: event-coverage

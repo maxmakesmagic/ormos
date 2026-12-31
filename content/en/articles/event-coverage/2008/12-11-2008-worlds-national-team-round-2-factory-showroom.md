@@ -2,7 +2,6 @@
 id: g417gp3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-11-2008-worlds-national-team-round-2-factory-showroom
 title: '2008 Worlds National Team Round 2: Factory Showroom'
 published: '2008-12-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m2cbp11y
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kamiel-cornelissen-magic-pro-tour-hall-of-fame
 title: 'Kamiel Cornelissen : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

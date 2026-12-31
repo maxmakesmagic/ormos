@@ -2,7 +2,6 @@
 id: 0wa2jx04
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/07-02-double-double-toil-and-trouble
 title: Double, Double Toil and Trouble
 published: '2013-07-02'
 column_slug: seriousfun

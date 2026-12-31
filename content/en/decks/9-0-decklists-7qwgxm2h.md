@@ -2,7 +2,6 @@
 id: 7qwgxm2h
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-7qwgxm2h
 title: 9-0 Decklists
 published: 2015-05-17
 event_code: null

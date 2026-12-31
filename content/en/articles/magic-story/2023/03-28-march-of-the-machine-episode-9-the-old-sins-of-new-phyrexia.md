@@ -2,7 +2,6 @@
 id: nycyr21n
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/03-28-march-of-the-machine-episode-9-the-old-sins-of-new-phyrexia
 title: 'March of the Machine | Episode 9: The Old Sins of New Phyrexia'
 published: '2023-03-28'
 column_slug: magic-story

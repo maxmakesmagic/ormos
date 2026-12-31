@@ -2,7 +2,6 @@
 id: y525vk31
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/01-06-rivals-of-ixalan
 title: Rivals of Ixalan
 published: '2018-01-06'
 column_slug: card-image-gallery

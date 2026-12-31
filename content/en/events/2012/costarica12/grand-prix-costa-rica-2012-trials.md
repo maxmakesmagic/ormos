@@ -2,7 +2,6 @@
 id: kp0hspg1
 kind: event
 lang: en
-path: /en/events/2012/costarica12/grand-prix-costa-rica-2012-trials
 title: Grand Prix Costa Rica 2012 Trials
 published: null
 column_slug: null

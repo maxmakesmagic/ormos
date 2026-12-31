@@ -2,7 +2,6 @@
 id: t4qsyr36
 kind: article
 lang: ko
-path: /ko/articles/uncategorised/undated/t4qsyr36
 title: 수정 앵무조개
 published: null
 column_slug: uncategorised

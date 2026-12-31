@@ -2,7 +2,6 @@
 id: qnpvjt3a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-7-chi-chung-hwang-vs-itaru-ishida
 title: 'Round 7: Chi-Chung Hwang vs. Itaru Ishida'
 published: '2003-07-12'
 column_slug: event-coverage

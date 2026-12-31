@@ -2,7 +2,6 @@
 id: qn303cnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-12-order-in-the-court
 title: 'Round 12: Order in the Court'
 published: '2007-07-28'
 column_slug: event-coverage

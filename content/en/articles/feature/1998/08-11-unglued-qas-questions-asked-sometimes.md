@@ -2,7 +2,6 @@
 id: pttqw2h0
 kind: article
 lang: en
-path: /en/articles/feature/1998/08-11-unglued-qas-questions-asked-sometimes
 title: Unglued QAS (Questions Asked, Sometimes)
 published: '1998-08-11'
 column_slug: feature

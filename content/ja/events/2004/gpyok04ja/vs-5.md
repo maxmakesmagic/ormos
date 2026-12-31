@@ -2,7 +2,6 @@
 id: wd1paxwx
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/vs-5
 title: '準々決勝 : 森田 雅彦 vs. 加藤 一貴'
 published: null
 column_slug: null

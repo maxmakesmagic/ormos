@@ -2,7 +2,6 @@
 id: tp22cd43
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/07-12-adventures-in-the-forgotten-realms-art-cards
 title: Adventures in the Forgotten Realms Art Cards
 published: '2021-07-12'
 column_slug: card-image-gallery

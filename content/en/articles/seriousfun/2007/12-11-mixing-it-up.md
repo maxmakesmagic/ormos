@@ -2,7 +2,6 @@
 id: mts8jbq4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/12-11-mixing-it-up
 title: Mixing It Up
 published: '2007-12-11'
 column_slug: seriousfun

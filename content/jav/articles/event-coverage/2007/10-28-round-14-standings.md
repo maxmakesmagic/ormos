@@ -2,7 +2,6 @@
 id: 1c1wdkg3
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2007/10-28-round-14-standings
 title: Round 14 Standings
 published: '2007-10-28'
 column_slug: event-coverage

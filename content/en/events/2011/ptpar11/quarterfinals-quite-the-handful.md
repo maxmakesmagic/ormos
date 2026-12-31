@@ -2,7 +2,6 @@
 id: gkerva38
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/quarterfinals-quite-the-handful
 title: 'Quarterfinals: Quite the Handful'
 published: '2011-02-13'
 column_slug: null

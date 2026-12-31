@@ -2,7 +2,6 @@
 id: vsxt6ret
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-osaka-fu
 title: '2004 Champs: Osaka-fu'
 published: '2004-11-04'
 column_slug: event-coverage

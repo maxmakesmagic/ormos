@@ -2,7 +2,6 @@
 id: b9zm0643
 kind: article
 lang: en
-path: /en/articles/wallpapers/2009/01-23-progenitus
 title: Progenitus
 published: '2009-01-23'
 column_slug: wallpapers

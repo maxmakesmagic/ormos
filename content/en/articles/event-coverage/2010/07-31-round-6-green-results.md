@@ -2,7 +2,6 @@
 id: 64gz3cxm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-31-round-6-green-results
 title: Round 6 Green Results
 published: '2010-07-31'
 column_slug: event-coverage

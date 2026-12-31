@@ -2,7 +2,6 @@
 id: 104069zf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-feature-match-3-4th-place-play-off-justin-west-vs-bryce-trevilyan
 title: 'Feature Match 3/4th place play off: Justin West vs Bryce Trevilyan'
 published: '2003-05-29'
 column_slug: event-coverage

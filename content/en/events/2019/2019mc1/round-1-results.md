@@ -2,7 +2,6 @@
 id: ndcjyr7q
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-1-results
 title: Round 1 Results
 published: '2019-02-19'
 column_slug: null

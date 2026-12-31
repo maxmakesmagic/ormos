@@ -2,7 +2,6 @@
 id: 3dbwa2ep
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/10-02-a-full-moon-over-legacy
 title: A Full Moon Over Legacy
 published: '2013-10-02'
 column_slug: daily-deck

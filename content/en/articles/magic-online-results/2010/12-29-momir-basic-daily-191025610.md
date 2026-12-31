@@ -2,7 +2,6 @@
 id: m40abhky
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-29-momir-basic-daily-191025610
 title: 'Momir Basic Daily #191025610'
 published: '2010-12-29'
 column_slug: magic-online-results

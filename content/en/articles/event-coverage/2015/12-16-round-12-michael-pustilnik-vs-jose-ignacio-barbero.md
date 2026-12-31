@@ -2,7 +2,6 @@
 id: yksrkntd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-12-michael-pustilnik-vs-jose-ignacio-barbero
 title: 'Round 12: Michael Pustilnik vs. Jose Ignacio Barbero'
 published: '2015-12-16'
 column_slug: event-coverage

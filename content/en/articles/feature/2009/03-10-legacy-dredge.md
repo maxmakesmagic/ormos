@@ -2,7 +2,6 @@
 id: k9f4n0jz
 kind: article
 lang: en
-path: /en/articles/feature/2009/03-10-legacy-dredge
 title: Legacy Dredge
 published: '2009-03-10'
 column_slug: feature

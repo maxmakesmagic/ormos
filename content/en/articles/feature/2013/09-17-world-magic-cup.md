@@ -2,7 +2,6 @@
 id: 7ajdx2q2
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-world-magic-cup
 title: World Magic Cup
 published: '2013-09-17'
 column_slug: feature

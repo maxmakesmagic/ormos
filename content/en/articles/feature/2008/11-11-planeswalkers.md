@@ -2,7 +2,6 @@
 id: s26zbrd5
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-11-planeswalkers
 title: Planeswalkers!
 published: '2008-11-11'
 column_slug: feature

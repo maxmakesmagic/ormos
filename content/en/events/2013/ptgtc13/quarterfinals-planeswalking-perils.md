@@ -2,7 +2,6 @@
 id: v384ycp7
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/quarterfinals-planeswalking-perils
 title: 'Quarterfinals: Planeswalking Perils'
 published: '2013-02-17'
 column_slug: null

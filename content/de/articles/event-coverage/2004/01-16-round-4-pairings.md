@@ -2,7 +2,6 @@
 id: xv3a74j1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/01-16-round-4-pairings
 title: Round 4 Pairings
 published: '2004-01-16'
 column_slug: event-coverage

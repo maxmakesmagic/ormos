@@ -2,7 +2,6 @@
 id: hm5z4h6t
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

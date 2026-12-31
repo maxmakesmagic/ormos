@@ -2,7 +2,6 @@
 id: cpskj8hh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

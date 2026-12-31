@@ -2,7 +2,6 @@
 id: 2qjknebv
 kind: article
 lang: en
-path: /en/articles/arcana/2013/02-20-watching-the-hybridization
 title: Watching the Hybridization
 published: '2013-02-20'
 column_slug: arcana

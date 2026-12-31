@@ -2,7 +2,6 @@
 id: hxkc7ms7
 kind: event
 lang: en
-path: /en/events/2003/gpno03/semifinal-diego-ostrovich-vs-zvi-mowshowitz
 title: 'Semifinal: Diego Ostrovich vs. Zvi Mowshowitz'
 published: null
 column_slug: null

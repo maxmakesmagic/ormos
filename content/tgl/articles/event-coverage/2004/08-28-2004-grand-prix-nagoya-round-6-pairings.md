@@ -2,7 +2,6 @@
 id: 65tevt6m
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/08-28-2004-grand-prix-nagoya-round-6-pairings
 title: 2004 Grand Prix Nagoya Round 6 Pairings
 published: '2004-08-28'
 column_slug: event-coverage

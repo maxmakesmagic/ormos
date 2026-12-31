@@ -2,7 +2,6 @@
 id: ymzsacrj
 kind: article
 lang: en
-path: /en/articles/announcements/2020/12-08-on-magic-story-and-regionally-blocked-stories
 title: On Magic Story and Regionally Blocked Stories
 published: '2020-12-08'
 column_slug: announcements

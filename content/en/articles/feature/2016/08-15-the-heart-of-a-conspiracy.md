@@ -2,7 +2,6 @@
 id: aymzytwq
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-15-the-heart-of-a-conspiracy
 title: The Heart of a Conspiracy
 published: '2016-08-15'
 column_slug: feature

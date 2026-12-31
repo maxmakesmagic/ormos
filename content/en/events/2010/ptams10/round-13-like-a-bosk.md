@@ -2,7 +2,6 @@
 id: 6y92ea70
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-13-like-a-bosk
 title: 'Round 13: Like a Bosk'
 published: '2010-09-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14ey81ez
 kind: event
 lang: nl
-path: /nl/events/2007/gpmon07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

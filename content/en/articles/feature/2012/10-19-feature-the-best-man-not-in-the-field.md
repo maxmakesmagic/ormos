@@ -2,7 +2,6 @@
 id: 6hfy6pq0
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-feature-the-best-man-not-in-the-field
 title: 'Feature: The Best Man Not in the Field'
 published: '2012-10-19'
 column_slug: feature

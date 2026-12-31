@@ -2,7 +2,6 @@
 id: rvac6vrv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-round-14-standings
 title: Round 14 Standings
 published: '2004-05-15'
 column_slug: event-coverage

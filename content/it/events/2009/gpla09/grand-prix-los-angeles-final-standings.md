@@ -2,7 +2,6 @@
 id: 5gy8ajzc
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-final-standings
 title: 'Grand-Prix Los Angeles: Final Standings'
 published: '2008-10-18'
 column_slug: null

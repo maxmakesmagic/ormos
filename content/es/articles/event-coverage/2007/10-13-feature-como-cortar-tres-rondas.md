@@ -2,7 +2,6 @@
 id: pafkm54r
 kind: event
 lang: es
-path: /es/articles/event-coverage/2007/10-13-feature-como-cortar-tres-rondas
 title: 'Feature: Cómo Cortar Tres Rondas'
 published: '2007-10-13'
 column_slug: event-coverage

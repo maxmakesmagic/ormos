@@ -2,7 +2,6 @@
 id: 6wb9686q
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/cheon-conquers-in-krakow
 title: Cheon Conquers in Krakow
 published: null
 column_slug: null

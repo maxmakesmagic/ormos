@@ -2,7 +2,6 @@
 id: j9x29hmy
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pajdnk7z
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-6-pairings-temur
 title: ROUND 6 PAIRINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

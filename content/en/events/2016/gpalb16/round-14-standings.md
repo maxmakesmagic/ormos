@@ -2,7 +2,6 @@
 id: fm5a5mss
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-04-17'
 column_slug: null

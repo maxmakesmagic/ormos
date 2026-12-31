@@ -2,7 +2,6 @@
 id: jz3172xb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-semifinals-seth-manfield-vs-lucas-siow
 title: 'SEMIFINALS: SETH MANFIELD VS. LUCAS SIOW'
 published: '2014-11-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6tm6bjbc
 kind: article
 lang: en
-path: /en/articles/arcana/2004/04-12-art-close-up-quiz-1
 title: 'Art Close-Up Quiz #1'
 published: '2004-04-12'
 column_slug: arcana

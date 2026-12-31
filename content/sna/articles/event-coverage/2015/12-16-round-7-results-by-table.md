@@ -2,7 +2,6 @@
 id: stefse7z
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-7-results-by-table
 title: Round 7 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

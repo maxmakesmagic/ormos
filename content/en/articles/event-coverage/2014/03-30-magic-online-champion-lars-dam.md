@@ -2,7 +2,6 @@
 id: m5m4r13h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-30-magic-online-champion-lars-dam
 title: Magic Online Champion - Lars Dam
 published: '2014-03-30'
 column_slug: event-coverage

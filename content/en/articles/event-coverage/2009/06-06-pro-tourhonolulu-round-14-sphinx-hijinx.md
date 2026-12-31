@@ -2,7 +2,6 @@
 id: 2j2w34sc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-14-sphinx-hijinx
 title: 'Pro Tour–Honolulu Round 14: Sphinx Hijinx'
 published: '2009-06-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0pp5wwdt
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-7-standings-green-bracket
 title: Round 7 Standings (Green Bracket)
 published: null
 column_slug: null

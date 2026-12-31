@@ -2,7 +2,6 @@
 id: q9kkw9em
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-08-06'
 column_slug: null

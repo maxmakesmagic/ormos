@@ -2,7 +2,6 @@
 id: bdsx63xx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-jorge-rodriguez-vs-gerardo-godinez
 title: 'Semifinals: Jorge Rodriguez vs. Gerardo Godinez'
 published: '2000-01-01'
 column_slug: event-coverage

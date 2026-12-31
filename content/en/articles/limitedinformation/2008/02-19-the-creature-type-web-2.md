@@ -2,7 +2,6 @@
 id: k493zmwt
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/02-19-the-creature-type-web-2
 title: The Creature Type Web
 published: '2008-02-19'
 column_slug: limitedinformation

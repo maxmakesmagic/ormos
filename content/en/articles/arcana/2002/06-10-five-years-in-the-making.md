@@ -2,7 +2,6 @@
 id: qsxxtj5g
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-10-five-years-in-the-making
 title: Five Years in the Making
 published: '2002-06-10'
 column_slug: arcana

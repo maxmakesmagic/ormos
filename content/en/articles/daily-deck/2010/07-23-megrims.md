@@ -2,7 +2,6 @@
 id: b9frtepb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-23-megrims
 title: Megrims!
 published: '2010-07-23'
 column_slug: daily-deck

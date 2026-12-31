@@ -2,7 +2,6 @@
 id: 78d3bt32
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2019-12-29/modern-challenge
 title: Modern Challenge
 published: '2019-12-29'
 column_slug: null

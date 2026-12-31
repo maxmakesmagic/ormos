@@ -2,7 +2,6 @@
 id: 3xp8ndqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-sunday-july-24-12-46p-m-the-judges-of-course
 title: 'Sunday, July 24: 12:46p.m. - The Judges (of course!)'
 published: '2011-07-23'
 column_slug: event-coverage

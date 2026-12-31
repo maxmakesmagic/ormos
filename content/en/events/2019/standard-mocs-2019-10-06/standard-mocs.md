@@ -2,7 +2,6 @@
 id: 9xae2v3w
 kind: event
 lang: en
-path: /en/events/2019/standard-mocs-2019-10-06/standard-mocs
 title: Standard MOCS
 published: '2019-10-06'
 column_slug: null

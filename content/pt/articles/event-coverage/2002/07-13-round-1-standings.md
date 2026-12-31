@@ -2,7 +2,6 @@
 id: 3bsstz6e
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-13-round-1-standings
 title: Round 1 Standings
 published: '2002-07-13'
 column_slug: event-coverage

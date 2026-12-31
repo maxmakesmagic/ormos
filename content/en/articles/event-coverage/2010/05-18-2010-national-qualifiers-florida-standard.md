@@ -2,7 +2,6 @@
 id: 1850tg0a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-florida-standard
 title: '2010 National Qualifiers: Florida, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

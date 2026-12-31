@@ -2,7 +2,6 @@
 id: s00dxwwa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-13-pro-tour-atlanta-finals-nova-vs-we-add-3
 title: 'Pro Tour Atlanta Finals: Nova vs. We Add'
 published: '2005-03-13'
 column_slug: event-coverage

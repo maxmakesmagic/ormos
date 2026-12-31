@@ -2,7 +2,6 @@
 id: 11dvdpq9
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-14-duel-decks-izzet-vs-golgari
 title: 'Duel Decks: Izzet vs. Golgari'
 published: '2012-08-14'
 column_slug: feature

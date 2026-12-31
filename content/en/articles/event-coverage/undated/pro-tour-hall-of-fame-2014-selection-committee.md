@@ -2,7 +2,6 @@
 id: ced4hxq8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-hall-of-fame-2014-selection-committee
 title: PRO TOUR HALL OF FAME 2014 SELECTION COMMITTEE
 published: null
 column_slug: event-coverage

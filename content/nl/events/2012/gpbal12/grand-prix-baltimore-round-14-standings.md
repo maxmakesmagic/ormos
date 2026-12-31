@@ -2,7 +2,6 @@
 id: 8qj3np3z
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-14-standings
 title: Grand Prix Baltimore Round 14 Standings
 published: '2012-02-25'
 column_slug: null

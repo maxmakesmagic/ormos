@@ -2,7 +2,6 @@
 id: 1cqq8dx9
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/03-18-you-make-the-card-2-step-4
 title: You Make The Card 2 - Step 4
 published: '2003-03-18'
 column_slug: youmakethecard2

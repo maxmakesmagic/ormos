@@ -2,7 +2,6 @@
 id: rs1dc11f
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-9-pairings
 title: 'France Nationals: Round 9 Pairings'
 published: '2011-07-23'
 column_slug: null

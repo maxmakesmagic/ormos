@@ -2,7 +2,6 @@
 id: cwtgwfc4
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2009-puerto-rico-national-championship
 title: 2009 Puerto Rico National Championship
 published: null
 column_slug: event-coverage

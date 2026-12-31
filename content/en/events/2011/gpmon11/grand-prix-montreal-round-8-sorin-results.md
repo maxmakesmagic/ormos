@@ -2,7 +2,6 @@
 id: f5qr27p0
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-8-sorin-results
 title: Grand Prix Montreal Round 8 "Sorin" Results
 published: '2011-09-17'
 column_slug: null

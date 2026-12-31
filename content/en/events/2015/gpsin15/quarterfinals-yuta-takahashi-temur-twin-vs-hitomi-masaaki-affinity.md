@@ -2,7 +2,6 @@
 id: b5455n7c
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/quarterfinals-yuta-takahashi-temur-twin-vs-hitomi-masaaki-affinity
 title: 'Quarterfinals: Yuta Takahashi (Temur Twin) vs. Hitomi Masaaki (Affinity)'
 published: '2015-06-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4jpvr1yh
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

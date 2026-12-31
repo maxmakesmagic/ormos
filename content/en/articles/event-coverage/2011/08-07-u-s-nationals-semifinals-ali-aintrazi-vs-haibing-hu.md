@@ -2,7 +2,6 @@
 id: 5cjsnh3r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-07-u-s-nationals-semifinals-ali-aintrazi-vs-haibing-hu
 title: U.S. Nationals Semifinals – Ali Aintrazi vs. Haibing Hu
 published: '2011-08-07'
 column_slug: event-coverage

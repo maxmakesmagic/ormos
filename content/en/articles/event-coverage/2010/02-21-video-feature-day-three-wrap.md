@@ -2,7 +2,6 @@
 id: 3ca4yq71
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-21-video-feature-day-three-wrap
 title: 'Video Feature: Day Three Wrap'
 published: '2010-02-21'
 column_slug: event-coverage

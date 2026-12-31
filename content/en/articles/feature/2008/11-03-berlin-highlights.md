@@ -2,7 +2,6 @@
 id: xe4z5z99
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-03-berlin-highlights
 title: Berlin Highlights
 published: '2008-11-03'
 column_slug: feature

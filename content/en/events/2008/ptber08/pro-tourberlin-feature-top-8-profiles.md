@@ -2,7 +2,6 @@
 id: 1hfc8erf
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-top-8-profiles
 title: 'Pro Tour–Berlin Feature: Top 8 Profiles'
 published: null
 column_slug: null

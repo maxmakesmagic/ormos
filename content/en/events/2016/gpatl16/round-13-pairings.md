@@ -2,7 +2,6 @@
 id: 5qyhsy36
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2016-10-09'
 column_slug: null

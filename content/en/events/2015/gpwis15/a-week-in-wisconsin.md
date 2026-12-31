@@ -2,7 +2,6 @@
 id: ybtw836a
 kind: event
 lang: en
-path: /en/events/2015/gpwis15/a-week-in-wisconsin
 title: A Week in Wisconsin
 published: '2015-10-11'
 column_slug: null

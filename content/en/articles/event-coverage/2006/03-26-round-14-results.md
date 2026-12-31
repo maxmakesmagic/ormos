@@ -2,7 +2,6 @@
 id: hvckh30z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-14-results
 title: Round 14 Results
 published: '2006-03-26'
 column_slug: event-coverage

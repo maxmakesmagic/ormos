@@ -2,7 +2,6 @@
 id: nm0n9833
 kind: event
 lang: en
-path: /en/events/2003/lyon03/grand-prix-lyon
 title: Grand Prix - Lyon
 published: '2003-10-25'
 column_slug: null

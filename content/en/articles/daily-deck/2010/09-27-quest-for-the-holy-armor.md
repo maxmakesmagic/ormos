@@ -2,7 +2,6 @@
 id: 1j1pa3ze
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/09-27-quest-for-the-holy-armor
 title: Quest for the Holy Armor
 published: '2010-09-27'
 column_slug: daily-deck

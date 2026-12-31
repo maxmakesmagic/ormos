@@ -2,7 +2,6 @@
 id: 87e2f9t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-2002-pro-tour-boston-round-1-results
 title: 2002 Pro Tour Boston Round 1 Results
 published: '2002-09-27'
 column_slug: event-coverage

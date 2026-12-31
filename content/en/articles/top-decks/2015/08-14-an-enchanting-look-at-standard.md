@@ -2,7 +2,6 @@
 id: ftr3dre7
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/08-14-an-enchanting-look-at-standard
 title: An Enchanting Look at Standard
 published: '2015-08-14'
 column_slug: top-decks

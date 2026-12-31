@@ -2,7 +2,6 @@
 id: 6vaq69xz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/07-01-scoop-week
 title: Scoop Week
 published: '2005-07-01'
 column_slug: theweekthatwas

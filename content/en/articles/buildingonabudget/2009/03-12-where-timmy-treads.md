@@ -2,7 +2,6 @@
 id: c4h66txn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/03-12-where-timmy-treads
 title: Where Timmy Treads
 published: '2009-03-12'
 column_slug: buildingonabudget

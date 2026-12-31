@@ -2,7 +2,6 @@
 id: yq6fdskj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-3-standings-by-score
 title: Round 3 Standings (by Score)
 published: null
 column_slug: event-coverage

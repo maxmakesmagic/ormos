@@ -2,7 +2,6 @@
 id: rpa5xr0v
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-03-06'
 column_slug: null

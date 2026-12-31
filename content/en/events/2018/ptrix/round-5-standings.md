@@ -2,7 +2,6 @@
 id: nyhqpa1s
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-5-standings
 title: Round 5 Standings
 published: '2018-02-02'
 column_slug: null

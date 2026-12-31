@@ -2,7 +2,6 @@
 id: n5se9937
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-12-16'
 column_slug: null

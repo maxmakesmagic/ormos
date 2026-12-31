@@ -2,7 +2,6 @@
 id: n6w09s87
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/quarterfinals-steve-rubin-green-white-tokens-vs-23-brad-nelson-red-green-goggle
 title: 'Quarterfinals: Steve Rubin (Green-White Tokens) vs (23) Brad Nelson (Red-Green
   Goggle Ramp)'
 published: '2016-04-24'

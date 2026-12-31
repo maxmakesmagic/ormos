@@ -2,7 +2,6 @@
 id: tj6cct42
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/03-14-romao-playing-to-his-own-tune
 title: Romão Playing to His Own Tune
 published: '2019-03-14'
 column_slug: competitive-gaming

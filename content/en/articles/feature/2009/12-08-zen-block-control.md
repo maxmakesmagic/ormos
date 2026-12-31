@@ -2,7 +2,6 @@
 id: q2kxsf9e
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-08-zen-block-control
 title: ZEN Block Control
 published: '2009-12-08'
 column_slug: feature

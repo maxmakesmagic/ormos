@@ -2,7 +2,6 @@
 id: 7sr893kh
 kind: event
 lang: de
-path: /de/events/2011/gppra11/grand-prix-prague-round-3-green-pairings
 title: Grand Prix Prague Round 3 Green Pairings
 published: '2011-05-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y6k2grja
 kind: event
 lang: nob
-path: /nob/events/2017/gpbir17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-08-12'
 column_slug: null

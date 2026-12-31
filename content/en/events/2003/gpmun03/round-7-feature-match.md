@@ -2,7 +2,6 @@
 id: 45rx3nqw
 kind: event
 lang: en
-path: /en/events/2003/gpmun03/round-7-feature-match
 title: 'Round 7 Feature Match:'
 published: null
 column_slug: null

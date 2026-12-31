@@ -2,7 +2,6 @@
 id: 77xq61d3
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-1-standings
 title: Magic World Championship Round 1 Standings
 published: '2013-07-31'
 column_slug: null

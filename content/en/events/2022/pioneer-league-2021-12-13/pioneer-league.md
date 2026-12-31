@@ -2,7 +2,6 @@
 id: xtpcqvk8
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2021-12-13/pioneer-league
 title: Pioneer League
 published: '2021-12-13'
 column_slug: null

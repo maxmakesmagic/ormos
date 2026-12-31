@@ -2,7 +2,6 @@
 id: 5jjh3q8p
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-1-results
 title: Round 1 Results
 published: '2018-02-21'
 column_slug: null

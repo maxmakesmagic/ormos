@@ -2,7 +2,6 @@
 id: r3k1aj2z
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-semifinal-match-the-finite-gyre
 title: '2010 Magic: The Gathering World Championships Semifinal Match: The Finite
   Gyre'
 published: '2010-12-12'

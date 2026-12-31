@@ -2,7 +2,6 @@
 id: 4qh0e3zs
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-19-mental-magic-basic-strategy
 title: 'Mental Magic: Basic Strategy'
 published: '2003-02-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 99gncxpk
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-99gncxpk
 title: Tournament Results & Decklists
 published: null
 event_code: null

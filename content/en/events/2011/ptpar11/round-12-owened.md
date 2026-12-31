@@ -2,7 +2,6 @@
 id: he740evy
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-12-owened
 title: 'Round 12: Owened!'
 published: '2011-02-11'
 column_slug: null

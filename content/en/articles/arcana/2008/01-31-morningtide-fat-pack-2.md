@@ -2,7 +2,6 @@
 id: zv262nwt
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-31-morningtide-fat-pack-2
 title: Morningtide Fat Pack
 published: '2008-01-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 04rhvpkw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-donnie-gallitz-vs-farid-meraghni
 title: 'Semifinal: Donnie Gallitz vs. Farid Meraghni'
 published: '2000-01-01'
 column_slug: event-coverage

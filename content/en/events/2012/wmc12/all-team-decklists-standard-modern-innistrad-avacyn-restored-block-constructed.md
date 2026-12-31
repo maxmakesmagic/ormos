@@ -2,7 +2,6 @@
 id: 0pqhhs8v
 kind: event
 lang: en
-path: /en/events/2012/wmc12/all-team-decklists-standard-modern-innistrad-avacyn-restored-block-constructed
 title: 'All Team Decklists: Standard, Modern, Innistrad/Avacyn Restored Block Constructed'
 published: '2012-08-19'
 column_slug: null

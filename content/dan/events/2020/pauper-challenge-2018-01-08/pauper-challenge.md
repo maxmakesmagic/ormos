@@ -2,7 +2,6 @@
 id: mqwk5gmw
 kind: event
 lang: dan
-path: /dan/events/2020/pauper-challenge-2018-01-08/pauper-challenge
 title: Pauper Challenge
 published: '2018-01-08'
 column_slug: null

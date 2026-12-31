@@ -2,7 +2,6 @@
 id: ev5v4qm6
 kind: article
 lang: en
-path: /en/articles/academy/2006/11-11-the-art-of-the-block
 title: The Art of the Block
 published: '2006-11-11'
 column_slug: academy

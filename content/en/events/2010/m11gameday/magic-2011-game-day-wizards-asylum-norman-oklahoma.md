@@ -2,7 +2,6 @@
 id: m04w4ahh
 kind: event
 lang: en
-path: /en/events/2010/m11gameday/magic-2011-game-day-wizards-asylum-norman-oklahoma
 title: 'Magic 2011 Game Day: Wizard''s Asylum, Norman, Oklahoma'
 published: null
 column_slug: null

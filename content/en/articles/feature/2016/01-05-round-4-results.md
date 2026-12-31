@@ -2,7 +2,6 @@
 id: j2gxq5hq
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-05-round-4-results
 title: Round 4 Results
 published: '2016-01-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3r9gfyd3
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-06-personalizing-commander-2018-exquisite-invention
 title: 'Personalizing Commander 2018: Exquisite Invention'
 published: '2018-08-06'
 column_slug: how-to-build

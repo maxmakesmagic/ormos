@@ -2,7 +2,6 @@
 id: wemt0frk
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/gp-columbus-tournament-highlights
 title: GP Columbus Tournament Highlights
 published: '2018-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j0xt8zv4
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/08-10-throwback-standard-gauntlet-5-ravnica
 title: 'Throwback Standard Gauntlet 5: Ravnica'
 published: '2017-08-10'
 column_slug: magiconline

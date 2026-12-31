@@ -2,7 +2,6 @@
 id: vkkvrm4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-24-grand-prix-quebec-city-round-13-standings
 title: Grand Prix Quebec City Round 13 Standings
 published: '2013-02-24'
 column_slug: event-coverage

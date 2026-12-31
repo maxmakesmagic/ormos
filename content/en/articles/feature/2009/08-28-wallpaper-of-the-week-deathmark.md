@@ -2,7 +2,6 @@
 id: 7nrda2bg
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-28-wallpaper-of-the-week-deathmark
 title: 'Wallpaper of the Week: Deathmark'
 published: '2009-08-28'
 column_slug: feature

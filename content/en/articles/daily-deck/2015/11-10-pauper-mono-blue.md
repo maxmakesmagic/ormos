@@ -2,7 +2,6 @@
 id: 8q2kbnt4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-10-pauper-mono-blue
 title: Pauper Mono-Blue
 published: '2015-11-10'
 column_slug: daily-deck

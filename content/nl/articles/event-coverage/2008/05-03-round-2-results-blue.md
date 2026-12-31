@@ -2,7 +2,6 @@
 id: r539a1w6
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-2-results-blue
 title: Round 2 Results (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

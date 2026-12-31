@@ -2,7 +2,6 @@
 id: zr3qm76s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/03-04-grand-prix-bologna
 title: Grand Prix Bologna
 published: '2016-03-04'
 column_slug: event-coverage

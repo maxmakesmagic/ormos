@@ -2,7 +2,6 @@
 id: ev1aczh8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-7-feature-match-gero-maier-vs-holger-meinecke
 title: 'Round 7 Feature Match: Gero Maier vs. Holger Meinecke'
 published: '2015-09-02'
 column_slug: event-coverage

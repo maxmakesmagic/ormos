@@ -2,7 +2,6 @@
 id: 64katwbv
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2005/02-01-card-of-the-day-february-2005
 title: Card of the Day - February, 2005
 published: '2005-02-01'
 column_slug: cardoftheday

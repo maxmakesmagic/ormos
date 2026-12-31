@@ -2,7 +2,6 @@
 id: 2x2kqye4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/12-18-the-wisdom-of-the-treefolk
 title: The Wisdom of the Treefolk
 published: '2007-12-18'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: m39k0k57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-round-13-results
 title: Round 13 Results
 published: '2002-07-14'
 column_slug: event-coverage

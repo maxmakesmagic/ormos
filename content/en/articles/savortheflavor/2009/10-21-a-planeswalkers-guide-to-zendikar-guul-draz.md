@@ -2,7 +2,6 @@
 id: dzwcynhm
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/10-21-a-planeswalkers-guide-to-zendikar-guul-draz
 title: 'A Planeswalker’s Guide to Zendikar: Guul Draz'
 published: '2009-10-21'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: axpstvqe
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-axpstvqe
 title: Day 1 Undefeated Decklists
 published: 2015-08-30
 event_code: null

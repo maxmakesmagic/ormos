@@ -2,7 +2,6 @@
 id: tn6azp5j
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-16-the-new-legends-of-innistrad-midnight-hunt
 title: 'The New Legends of Innistrad: Midnight Hunt'
 published: '2021-09-16'
 column_slug: feature

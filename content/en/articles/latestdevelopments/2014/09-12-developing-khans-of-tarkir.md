@@ -2,7 +2,6 @@
 id: fxay8efa
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/09-12-developing-khans-of-tarkir
 title: Developing Khans of Tarkir
 published: '2014-09-12'
 column_slug: latestdevelopments

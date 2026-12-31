@@ -2,7 +2,6 @@
 id: w5wpf6wg
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/video-draft-tech-mirrodin-besieged-with-ben-stark
 title: 'Video Draft Tech: Mirrodin Besieged with Ben Stark'
 published: '2011-02-10'
 column_slug: null

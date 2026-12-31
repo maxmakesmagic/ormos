@@ -2,7 +2,6 @@
 id: ryxpfd8q
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/10-20-something-old-something-new
 title: Something Old, Something New
 published: '2005-10-20'
 column_slug: swimmingwithsharks

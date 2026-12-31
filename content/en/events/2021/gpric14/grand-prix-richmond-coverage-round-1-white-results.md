@@ -2,7 +2,6 @@
 id: fh7dxjy5
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-1-white-results
 title: Grand Prix Richmond Coverage Round 1 White Results
 published: '2014-03-08'
 column_slug: null

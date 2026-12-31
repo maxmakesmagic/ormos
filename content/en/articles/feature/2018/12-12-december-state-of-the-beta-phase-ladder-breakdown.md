@@ -2,7 +2,6 @@
 id: ese0nvt5
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-12-december-state-of-the-beta-phase-ladder-breakdown
 title: 'December State of the Beta: Phase Ladder Breakdown'
 published: '2018-12-12'
 column_slug: feature

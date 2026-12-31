@@ -2,7 +2,6 @@
 id: 19pdqsyx
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/03-31-ravnica-block-rgd-sealed-deck-tournament-iii
 title: Ravnica Block (RGD) Sealed Deck Tournament III
 published: '2009-03-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 1kv3ta7y
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-10-survival-bant
 title: Survival Bant
 published: '2010-03-10'
 column_slug: feature

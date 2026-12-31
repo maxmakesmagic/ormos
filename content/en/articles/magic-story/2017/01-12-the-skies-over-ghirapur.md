@@ -2,7 +2,6 @@
 id: 6pwfp834
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/01-12-the-skies-over-ghirapur
 title: The Skies over Ghirapur
 published: '2017-01-12'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: a0cwxa7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-2-standings
 title: Round 2 Standings
 published: '2003-06-28'
 column_slug: event-coverage

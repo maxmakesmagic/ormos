@@ -2,7 +2,6 @@
 id: ytjk5htm
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-11-helmut-summersberger-vs-diego-ostravich
 title: 'Feature Match Round 11: Helmut Summersberger vs. Diego Ostravich'
 published: null
 column_slug: null

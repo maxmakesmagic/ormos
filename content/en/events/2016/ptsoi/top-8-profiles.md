@@ -2,7 +2,6 @@
 id: jd9k7rby
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-04-23'
 column_slug: null

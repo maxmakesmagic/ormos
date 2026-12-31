@@ -2,7 +2,6 @@
 id: errzqe0g
 kind: event
 lang: en
-path: /en/events/2002/pthou02/quarterfinals-mattias-jorstedt-vs-darwin-kastle
 title: 'Quarterfinals: Mattias Jorstedt vs. Darwin Kastle'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: tq6kyx9n
 kind: article
 lang: en
-path: /en/articles/feature/2024/06-18-magic-the-gathering-assassins-creed-mechanics
 title: 'Magic: The Gathering® – Assassin''s Creed® Mechanics'
 published: '2024-06-18'
 column_slug: feature

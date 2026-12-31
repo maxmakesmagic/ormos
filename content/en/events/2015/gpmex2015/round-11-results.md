@@ -2,7 +2,6 @@
 id: 0we4gdev
 kind: event
 lang: en
-path: /en/events/2015/gpmex2015/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-02-01'
 column_slug: null

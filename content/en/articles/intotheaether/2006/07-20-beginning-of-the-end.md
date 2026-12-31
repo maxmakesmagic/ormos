@@ -2,7 +2,6 @@
 id: s551hq1w
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/07-20-beginning-of-the-end
 title: Beginning of the End
 published: '2006-07-20'
 column_slug: intotheaether

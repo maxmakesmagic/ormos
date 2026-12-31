@@ -2,7 +2,6 @@
 id: t4v2sg7r
 kind: event
 lang: nob
-path: /nob/events/2022/sealed-iko-block-super-qualifier-2020-05-13/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-05-13'
 column_slug: null

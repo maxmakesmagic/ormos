@@ -2,7 +2,6 @@
 id: sf7m3y1a
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-06-11'
 column_slug: null

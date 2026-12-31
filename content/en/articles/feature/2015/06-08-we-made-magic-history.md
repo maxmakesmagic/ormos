@@ -2,7 +2,6 @@
 id: 5s1mfcjq
 kind: article
 lang: en
-path: /en/articles/feature/2015/06-08-we-made-magic-history
 title: We Made Magic History
 published: '2015-06-08'
 column_slug: feature

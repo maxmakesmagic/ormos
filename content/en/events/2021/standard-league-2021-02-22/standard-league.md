@@ -2,7 +2,6 @@
 id: yd4ywg83
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-02-22/standard-league
 title: Standard League
 published: '2021-02-22'
 column_slug: null

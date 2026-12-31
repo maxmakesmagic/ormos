@@ -2,7 +2,6 @@
 id: whyhz1b3
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-02-totally-found
 title: Totally Found
 published: '2019-04-02'
 column_slug: card-preview

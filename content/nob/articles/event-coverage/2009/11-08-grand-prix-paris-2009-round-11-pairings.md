@@ -2,7 +2,6 @@
 id: 8098ywej
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2009/11-08-grand-prix-paris-2009-round-11-pairings
 title: 'Grand Prix Paris 2009: Round 11 Pairings'
 published: '2009-11-08'
 column_slug: event-coverage

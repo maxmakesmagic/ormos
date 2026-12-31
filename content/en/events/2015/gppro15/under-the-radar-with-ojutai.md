@@ -2,7 +2,6 @@
 id: jz8j79cp
 kind: event
 lang: en
-path: /en/events/2015/gppro15/under-the-radar-with-ojutai
 title: Under the Radar with Ojutai
 published: '2015-06-21'
 column_slug: null

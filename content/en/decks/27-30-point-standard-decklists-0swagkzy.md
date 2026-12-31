@@ -2,7 +2,6 @@
 id: 0swagkzy
 kind: deck
 lang: en
-path: /en/decks/27-30-point-standard-decklists-0swagkzy
 title: 27-30 Point Standard Decklists
 published: 2017-02-04
 event_code: null

@@ -2,7 +2,6 @@
 id: nz3q5gv3
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/finals
 title: ～「場」の戦いだったFinals～
 published: null
 column_slug: null

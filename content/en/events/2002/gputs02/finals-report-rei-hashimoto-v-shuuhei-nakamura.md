@@ -2,7 +2,6 @@
 id: rveja4v3
 kind: event
 lang: en
-path: /en/events/2002/gputs02/finals-report-rei-hashimoto-v-shuuhei-nakamura
 title: 'Finals Report: Rei Hashimoto v. Shuuhei Nakamura'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bvseng7p
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-06-24'
 column_slug: null

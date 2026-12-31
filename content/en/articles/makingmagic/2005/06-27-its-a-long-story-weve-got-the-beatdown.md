@@ -2,7 +2,6 @@
 id: ejrf4sc1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/06-27-its-a-long-story-weve-got-the-beatdown
 title: It’s a Long Story/We’ve Got the Beatdown
 published: '2005-06-27'
 column_slug: makingmagic

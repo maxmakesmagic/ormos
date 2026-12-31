@@ -2,7 +2,6 @@
 id: 502jen4n
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quarterfinals-jason-chung-red-green-dragons-vs-shota-yasooka-blue-black-control
 title: 'Quarterfinals: Jason Chung (Red-Green Dragons) vs. Shota Yasooka (Blue-Black
   Control)'
 published: '2015-04-12'

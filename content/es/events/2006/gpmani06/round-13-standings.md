@@ -2,7 +2,6 @@
 id: a552nw6s
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

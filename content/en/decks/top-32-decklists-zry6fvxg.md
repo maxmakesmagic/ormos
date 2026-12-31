@@ -2,7 +2,6 @@
 id: zry6fvxg
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-zry6fvxg
 title: Top 32 Decklists
 published: 2015-11-09
 event_code: null

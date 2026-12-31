@@ -2,7 +2,6 @@
 id: bn0yvt7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-9-damn-damn-and-double-damn
 title: 'Round 9: Damn, Damn, and Double Damn!'
 published: '2007-04-20'
 column_slug: event-coverage

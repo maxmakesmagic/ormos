@@ -2,7 +2,6 @@
 id: mh64pd2k
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-12-standings
 title: Grand Prix Bilbao Round 12 Standings
 published: '2013-01-20'
 column_slug: null

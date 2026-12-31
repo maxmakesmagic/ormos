@@ -2,7 +2,6 @@
 id: h8q91f9k
 kind: event
 lang: it
-path: /it/events/2013/gppra14/grand-prix-prague-2014-round-6-pairings
 title: Grand Prix Prague 2014 Round 6 Pairings
 published: '2014-01-11'
 column_slug: null

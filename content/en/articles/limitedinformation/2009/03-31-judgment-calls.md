@@ -2,7 +2,6 @@
 id: e04evcen
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/03-31-judgment-calls
 title: Judgment Calls
 published: '2009-03-31'
 column_slug: limitedinformation

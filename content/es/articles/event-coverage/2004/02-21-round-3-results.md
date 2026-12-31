@@ -2,7 +2,6 @@
 id: p9bs14se
 kind: event
 lang: es
-path: /es/articles/event-coverage/2004/02-21-round-3-results
 title: Round 3 Results
 published: '2004-02-21'
 column_slug: event-coverage

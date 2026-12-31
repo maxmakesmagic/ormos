@@ -2,7 +2,6 @@
 id: zed1qbjp
 kind: article
 lang: en
-path: /en/articles/announcements/2021/03-10-time-spiral-remastered-and-challenger-decks-2021-delayed-in-russia
 title: Time Spiral Remastered and Challenger Decks 2021 Delayed in Russia
 published: '2021-03-10'
 column_slug: announcements

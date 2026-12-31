@@ -2,7 +2,6 @@
 id: 98z45m8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-5-chris-pikula-vs-dave-humpherys
 title: 'Round 5: Chris Pikula vs. Dave Humpherys'
 published: '2002-10-18'
 column_slug: event-coverage

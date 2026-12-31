@@ -2,7 +2,6 @@
 id: 18hwrkxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-pro-tourkyoto-blog-day-2
 title: 'Pro Tour–Kyoto Blog: Day 2'
 published: '2009-02-27'
 column_slug: event-coverage

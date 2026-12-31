@@ -2,7 +2,6 @@
 id: zy06zk5h
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-13-round-12-standings
 title: Round 12 Standings
 published: '2003-07-13'
 column_slug: event-coverage

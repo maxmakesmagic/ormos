@@ -2,7 +2,6 @@
 id: 4mf6d3p8
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-30-tweet-mtg
 title: Tweet MTG
 published: '2010-07-30'
 column_slug: feature

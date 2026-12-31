@@ -2,7 +2,6 @@
 id: e32cetkr
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-12-03/modern-daily
 title: Modern Daily
 published: '2015-12-03'
 column_slug: null

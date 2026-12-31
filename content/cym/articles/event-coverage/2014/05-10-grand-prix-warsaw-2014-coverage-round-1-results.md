@@ -2,7 +2,6 @@
 id: s5g7shv3
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-1-results
 title: Grand Prix Warsaw 2014 Coverage Round 1 Results
 published: '2014-05-10'
 column_slug: event-coverage

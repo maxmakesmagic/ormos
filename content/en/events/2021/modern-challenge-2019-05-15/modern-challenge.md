@@ -2,7 +2,6 @@
 id: tar4zvaf
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2019-05-15/modern-challenge
 title: Modern Challenge
 published: '2019-05-15'
 column_slug: null

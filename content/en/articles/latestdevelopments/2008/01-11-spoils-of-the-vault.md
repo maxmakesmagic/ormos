@@ -2,7 +2,6 @@
 id: h62rgjtv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/01-11-spoils-of-the-vault
 title: Spoils of the Vault
 published: '2008-01-11'
 column_slug: latestdevelopments

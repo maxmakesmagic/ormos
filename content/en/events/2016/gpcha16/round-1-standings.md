@@ -2,7 +2,6 @@
 id: 2sb4wnxe
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-05-21'
 column_slug: null

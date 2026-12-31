@@ -2,7 +2,6 @@
 id: af8t50tw
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-19-standard-super-league-episode-3-recap
 title: Standard Super League Episode 3 Recap
 published: '2015-05-19'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 2v95s4vt
 kind: event
 lang: en
-path: /en/events/2007/gpkra07/day-2-country-breakdown
 title: Day 2 Country Breakdown
 published: null
 column_slug: null

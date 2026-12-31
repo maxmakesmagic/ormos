@@ -2,7 +2,6 @@
 id: fcczffxm
 kind: event
 lang: en
-path: /en/events/2015/gpsj2015/lax-fennell-wescoe-a-new-power-team
 title: 'Lax, Fennell, Wescoe: A New Power Team?'
 published: '2015-02-01'
 column_slug: null

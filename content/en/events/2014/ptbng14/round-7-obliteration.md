@@ -2,7 +2,6 @@
 id: b1bp9rsb
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-7-obliteration
 title: 'Round 7: Obliteration'
 published: '2014-02-21'
 column_slug: null

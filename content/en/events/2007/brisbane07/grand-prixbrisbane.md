@@ -2,7 +2,6 @@
 id: 68776qjg
 kind: event
 lang: en
-path: /en/events/2007/brisbane07/grand-prixbrisbane
 title: Grand Prix–Brisbane
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j8x7q5sq
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/01-23-born-of-the-gods-previewsatyr-firedancer
 title: Born of the Gods Preview—Satyr Firedancer
 published: '2014-01-23'
 column_slug: perilous-research

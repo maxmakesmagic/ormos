@@ -2,7 +2,6 @@
 id: k54g6hg5
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/12-01-round-17-standings
 title: Round 17 Standings
 published: '2006-12-01'
 column_slug: event-coverage

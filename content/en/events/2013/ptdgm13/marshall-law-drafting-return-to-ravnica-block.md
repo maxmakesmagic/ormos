@@ -2,7 +2,6 @@
 id: yz0wfyvs
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/marshall-law-drafting-return-to-ravnica-block
 title: Marshall Law - Drafting Return to Ravnica Block
 published: '2013-05-17'
 column_slug: null

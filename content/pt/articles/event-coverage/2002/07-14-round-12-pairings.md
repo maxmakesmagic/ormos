@@ -2,7 +2,6 @@
 id: xghewcvm
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2002/07-14-round-12-pairings
 title: Round 12 Pairings
 published: '2002-07-14'
 column_slug: event-coverage

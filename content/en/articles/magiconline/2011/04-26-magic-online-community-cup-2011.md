@@ -2,7 +2,6 @@
 id: hz730598
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/04-26-magic-online-community-cup-2011
 title: Magic Online Community Cup 2011
 published: '2011-04-26'
 column_slug: magiconline

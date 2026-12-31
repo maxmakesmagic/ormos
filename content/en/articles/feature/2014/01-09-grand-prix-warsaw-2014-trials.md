@@ -2,7 +2,6 @@
 id: z6xp8n6j
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-09-grand-prix-warsaw-2014-trials
 title: Grand Prix Warsaw 2014 Trials
 published: '2014-01-09'
 column_slug: feature

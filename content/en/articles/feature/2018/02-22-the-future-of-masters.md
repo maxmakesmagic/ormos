@@ -2,7 +2,6 @@
 id: zt8kabfx
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-22-the-future-of-masters
 title: The Future of Masters
 published: '2018-02-22'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: pq4j01b2
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/12-13-magic-online-winter-celebration
 title: Magic Online Winter Celebration!
 published: '2011-12-13'
 column_slug: magiconline

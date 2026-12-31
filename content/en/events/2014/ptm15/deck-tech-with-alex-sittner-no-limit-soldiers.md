@@ -2,7 +2,6 @@
 id: sxp1rz8v
 kind: event
 lang: en
-path: /en/events/2014/ptm15/deck-tech-with-alex-sittner-no-limit-soldiers
 title: DECK TECH WITH ALEX SITTNER - "NO LIMIT SOLDIERS"
 published: '2014-08-02'
 column_slug: null

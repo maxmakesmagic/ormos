@@ -2,7 +2,6 @@
 id: sym7xx9p
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/day-1-player-list-2
 title: Day 1 Player List
 published: null
 column_slug: null

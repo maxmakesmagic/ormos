@@ -2,7 +2,6 @@
 id: 73jtkvc8
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/08-16-selecting-tenth-edition-week-10
 title: Selecting Tenth Edition Week 10
 published: '2006-08-16'
 column_slug: selecting10e

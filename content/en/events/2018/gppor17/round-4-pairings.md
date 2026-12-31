@@ -2,7 +2,6 @@
 id: a21xgq5w
 kind: event
 lang: en
-path: /en/events/2018/gppor17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-11-18'
 column_slug: null

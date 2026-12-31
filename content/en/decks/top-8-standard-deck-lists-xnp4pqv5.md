@@ -2,7 +2,6 @@
 id: xnp4pqv5
 kind: deck
 lang: en
-path: /en/decks/top-8-standard-deck-lists-xnp4pqv5
 title: Top 8 Standard Deck Lists
 published: 2010-12-10
 event_code: null

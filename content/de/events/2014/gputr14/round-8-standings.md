@@ -2,7 +2,6 @@
 id: 155zx4ed
 kind: event
 lang: de
-path: /de/events/2014/gputr14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-09'
 column_slug: null

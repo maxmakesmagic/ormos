@@ -2,7 +2,6 @@
 id: 8waw9we6
 kind: article
 lang: it
-path: /it/articles/makingmagic/2008/06-02-the-year-of-living-changerously
 title: L'Anno delle Rischiose Trasformazioni
 published: '2008-06-02'
 column_slug: makingmagic

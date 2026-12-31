@@ -2,7 +2,6 @@
 id: rg2rg9zb
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2012-10-19'
 column_slug: null

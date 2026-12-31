@@ -2,7 +2,6 @@
 id: h34bj3n3
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-20-pro-tour-spectacle-coming-to-valencia
 title: Pro Tour Spectacle Coming to Valencia
 published: '2013-12-20'
 column_slug: feature

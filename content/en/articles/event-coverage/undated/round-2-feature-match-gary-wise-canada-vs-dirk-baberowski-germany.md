@@ -2,7 +2,6 @@
 id: zc5b7krc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-gary-wise-canada-vs-dirk-baberowski-germany
 title: 'Round 2 Feature Match: Gary Wise (Canada) vs. Dirk Baberowski (Germany)'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zf00nkx6
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-18-magic-online-bug-blog-june-18-2015
 title: Magic Online Bug Blog June 18, 2015
 published: '2015-06-18'
 column_slug: magiconline

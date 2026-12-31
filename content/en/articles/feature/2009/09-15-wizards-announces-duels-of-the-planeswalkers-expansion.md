@@ -2,7 +2,6 @@
 id: 7jr2r5zq
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-15-wizards-announces-duels-of-the-planeswalkers-expansion
 title: Wizards Announces Duels of the Planeswalkers Expansion
 published: '2009-09-15'
 column_slug: feature

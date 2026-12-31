@@ -2,7 +2,6 @@
 id: pjzanf05
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/08-02-pro-tour-25th-anniversary-faq
 title: Pro Tour 25th Anniversary FAQ
 published: '2018-08-02'
 column_slug: organized-play

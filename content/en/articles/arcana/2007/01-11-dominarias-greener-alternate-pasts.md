@@ -2,7 +2,6 @@
 id: 06xcka5z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-11-dominarias-greener-alternate-pasts
 title: Dominaria’s Greener Alternate Pasts
 published: '2007-01-11'
 column_slug: arcana

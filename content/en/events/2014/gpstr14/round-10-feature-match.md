@@ -2,7 +2,6 @@
 id: x7tnpd99
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-10-feature-match
 title: ROUND 10 FEATURE MATCH
 published: '2014-11-30'
 column_slug: null

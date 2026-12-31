@@ -2,7 +2,6 @@
 id: 1zv1pbsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-katsuhiro-mori-vs-reiji-ando
 title: 'Round 13: Katsuhiro Mori vs. Reiji Ando'
 published: '2000-01-01'
 column_slug: event-coverage

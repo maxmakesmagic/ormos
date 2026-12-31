@@ -2,7 +2,6 @@
 id: af4z6g6c
 kind: event
 lang: nob
-path: /nob/events/2009/gpsea09/grand-prix-seatle-tacoma-round-3-pairings
 title: 'Grand-Prix Seatle-Tacoma: Round 3 Pairings'
 published: '2009-05-30'
 column_slug: null

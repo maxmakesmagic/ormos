@@ -2,7 +2,6 @@
 id: 90eaxtb0
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/02-16-feature-match-round-2-vs
 title: 'Feature Match Round 2: 日高歩 vs. 和栗朗'
 published: '2002-02-16'
 column_slug: event-coverage

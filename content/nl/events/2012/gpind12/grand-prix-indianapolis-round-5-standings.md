@@ -2,7 +2,6 @@
 id: rwtc923v
 kind: event
 lang: nl
-path: /nl/events/2012/gpind12/grand-prix-indianapolis-round-5-standings
 title: Grand Prix Indianapolis Round 5 Standings
 published: '2012-03-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gxm2q3j1
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-9-bob-maher-vs-igor-frayman
 title: 'Round 9: Bob Maher vs. Igor Frayman'
 published: null
 column_slug: null

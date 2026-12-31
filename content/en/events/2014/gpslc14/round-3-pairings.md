@@ -2,7 +2,6 @@
 id: 41eftw0b
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-09-06'
 column_slug: null

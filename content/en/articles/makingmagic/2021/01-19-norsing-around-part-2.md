@@ -2,7 +2,6 @@
 id: en53a509
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/01-19-norsing-around-part-2
 title: Norsing Around, Part 2
 published: '2021-01-19'
 column_slug: makingmagic

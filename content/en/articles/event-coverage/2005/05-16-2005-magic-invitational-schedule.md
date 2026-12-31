@@ -2,7 +2,6 @@
 id: x06ns7z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-16-2005-magic-invitational-schedule
 title: 2005 Magic Invitational Schedule
 published: '2005-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 177psbh7
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-14-david-brucker-vs-fabio-reinhardt
 title: 'Round 14: David Brucker vs. Fabio Reinhardt'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y8cbeewb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-pairings-by-table-10
 title: Round 14 Pairings (by Table)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j48mvx70
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-convocation-news-world-championships
 title: 'Convocation News: World Championships'
 published: '2004-08-23'
 column_slug: feature

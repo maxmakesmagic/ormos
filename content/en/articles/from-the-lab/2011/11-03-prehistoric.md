@@ -2,7 +2,6 @@
 id: 61e1n8bg
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/11-03-prehistoric
 title: Prehistoric
 published: '2011-11-03'
 column_slug: from-the-lab

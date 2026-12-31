@@ -2,7 +2,6 @@
 id: k0za8mkh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/01-23-extended-hat-trick
 title: Extended Hat Trick
 published: '2009-01-23'
 column_slug: theweekthatwas

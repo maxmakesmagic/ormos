@@ -2,7 +2,6 @@
 id: cf2488yd
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/10-08-singing-in-the-reins
 title: Singing in the Reins
 published: '2010-10-08'
 column_slug: theweekthatwas

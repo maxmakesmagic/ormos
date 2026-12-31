@@ -2,7 +2,6 @@
 id: e5sve5r3
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/soi-limited-with-neal-oliver
 title: SOI Limited with Neal Oliver
 published: '2016-04-16'
 column_slug: null

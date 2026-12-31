@@ -2,7 +2,6 @@
 id: qvpddegf
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-18-troll-a-tog
 title: Troll-a-Tog
 published: '2009-09-18'
 column_slug: feature

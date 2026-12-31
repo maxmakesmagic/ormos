@@ -2,7 +2,6 @@
 id: hfnjetgt
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-15-results
 title: ROUND 15 RESULTS
 published: '2014-10-26'
 column_slug: null

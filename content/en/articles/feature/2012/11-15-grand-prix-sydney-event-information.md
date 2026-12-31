@@ -2,7 +2,6 @@
 id: qqw14hvh
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-15-grand-prix-sydney-event-information
 title: Grand Prix Sydney Event Information
 published: '2012-11-15'
 column_slug: feature

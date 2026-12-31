@@ -2,7 +2,6 @@
 id: 6z5jxek5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-29-grand-prix-shanghairound-11-pairings
 title: Grand Prix ShanghaiRound 11 Pairings
 published: '2012-07-29'
 column_slug: event-coverage

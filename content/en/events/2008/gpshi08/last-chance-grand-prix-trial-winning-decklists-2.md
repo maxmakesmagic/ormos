@@ -2,7 +2,6 @@
 id: w1jgm16w
 kind: event
 lang: en
-path: /en/events/2008/gpshi08/last-chance-grand-prix-trial-winning-decklists-2
 title: Last Chance Grand Prix Trial Winning Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rqw8ppvp
 kind: event
 lang: en
-path: /en/events/2006/pthon06/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

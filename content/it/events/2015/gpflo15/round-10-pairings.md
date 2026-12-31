@@ -2,7 +2,6 @@
 id: 6fhzsfrf
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-05-17'
 column_slug: null

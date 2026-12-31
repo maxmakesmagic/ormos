@@ -2,7 +2,6 @@
 id: gry1xgrm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/12-15-my-love-of-eggs
 title: My Love of Eggs
 published: '2006-12-15'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 7kv277m6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-3-alphabetaunlimited-com-vs-dekiru-kana
 title: 'Draft 3: AlphaBetaUnlimited.com vs. Dekiru-Kana?'
 published: '2000-01-01'
 column_slug: feature

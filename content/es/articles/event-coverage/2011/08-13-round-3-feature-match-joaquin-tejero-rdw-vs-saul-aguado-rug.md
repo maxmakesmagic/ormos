@@ -2,7 +2,6 @@
 id: aysfczpp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-3-feature-match-joaquin-tejero-rdw-vs-saul-aguado-rug
 title: 'Round 3: Feature Match - Joaquín Tejero (RDW) vs. Saúl Aguado (RUG)'
 published: '2011-08-13'
 column_slug: event-coverage

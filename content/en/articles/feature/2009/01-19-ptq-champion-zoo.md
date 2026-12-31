@@ -2,7 +2,6 @@
 id: wj04wsna
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-19-ptq-champion-zoo
 title: PTQ Champion Zoo
 published: '2009-01-19'
 column_slug: feature

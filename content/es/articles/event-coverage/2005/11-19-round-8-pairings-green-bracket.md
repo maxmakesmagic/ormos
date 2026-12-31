@@ -2,7 +2,6 @@
 id: rbx9z8xh
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-19-round-8-pairings-green-bracket
 title: Round 8 Pairings (Green Bracket)
 published: '2005-11-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 23ymzkez
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/11-03-round-8-standings-blue
 title: Round 8 Standings (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bgybbxka
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-28-green-bracket-pairings-results-standings
 title: Green Bracket - Pairings, Results & Standings
 published: '2010-08-28'
 column_slug: event-coverage

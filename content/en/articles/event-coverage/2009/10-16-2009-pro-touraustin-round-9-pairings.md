@@ -2,7 +2,6 @@
 id: 0597cxnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-2009-pro-touraustin-round-9-pairings
 title: '2009 Pro Tour–Austin: Round 9 Pairings'
 published: '2009-10-16'
 column_slug: event-coverage

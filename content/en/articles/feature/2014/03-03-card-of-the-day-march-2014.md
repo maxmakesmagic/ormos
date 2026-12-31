@@ -2,7 +2,6 @@
 id: nn9qn9eq
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-03-card-of-the-day-march-2014
 title: Card of the Day - March, 2014
 published: '2014-03-03'
 column_slug: feature

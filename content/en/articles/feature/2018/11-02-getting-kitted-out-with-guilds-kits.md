@@ -2,7 +2,6 @@
 id: 77wvsx62
 kind: article
 lang: en
-path: /en/articles/feature/2018/11-02-getting-kitted-out-with-guilds-kits
 title: Getting Kitted Out with Guilds Kits
 published: '2018-11-02'
 column_slug: feature

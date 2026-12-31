@@ -2,7 +2,6 @@
 id: kcmy8qqk
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-10-core-vore
 title: Core 'Vore
 published: '2009-12-10'
 column_slug: daily-deck

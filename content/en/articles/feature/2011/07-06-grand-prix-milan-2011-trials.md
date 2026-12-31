@@ -2,7 +2,6 @@
 id: qzdzh9qj
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-06-grand-prix-milan-2011-trials
 title: Grand Prix Milan 2011 Trials
 published: '2011-07-06'
 column_slug: feature

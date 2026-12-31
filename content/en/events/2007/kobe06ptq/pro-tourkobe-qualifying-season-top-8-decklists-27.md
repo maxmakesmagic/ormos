@@ -2,7 +2,6 @@
 id: r7b96nyd
 kind: event
 lang: en
-path: /en/events/2007/kobe06ptq/pro-tourkobe-qualifying-season-top-8-decklists-27
 title: 'Pro Tour–Kobe Qualifying Season: Top 8 Decklists'
 published: null
 column_slug: null

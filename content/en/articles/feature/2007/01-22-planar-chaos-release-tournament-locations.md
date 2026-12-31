@@ -2,7 +2,6 @@
 id: wwnw3998
 kind: article
 lang: en
-path: /en/articles/feature/2007/01-22-planar-chaos-release-tournament-locations
 title: Planar Chaos Release Tournament Locations
 published: '2007-01-22'
 column_slug: feature

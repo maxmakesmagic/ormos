@@ -2,7 +2,6 @@
 id: p51ayvf7
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-8-fire-in-the-sky
 title: 'Round 8: Fire in the Sky'
 published: null
 column_slug: null

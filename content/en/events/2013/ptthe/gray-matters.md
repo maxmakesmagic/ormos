@@ -2,7 +2,6 @@
 id: 7vrf1qm5
 kind: event
 lang: en
-path: /en/events/2013/ptthe/gray-matters
 title: Gray Matters
 published: '2013-10-09'
 column_slug: null

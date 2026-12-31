@@ -2,7 +2,6 @@
 id: 4jnqx5q2
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/through-their-eyes
 title: Through Their Eyes
 published: '2016-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q7fzget2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-14-rend-renderings-2
 title: '"Rend" Renderings'
 published: '2004-10-14'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: skxdjc9d
 kind: event
 lang: nl
-path: /nl/events/2014/gpman14/grand-prix-manchester-2014-coverage-round-4-pairings
 title: Grand Prix Manchester 2014 Coverage Round 4 Pairings
 published: '2014-05-31'
 column_slug: null

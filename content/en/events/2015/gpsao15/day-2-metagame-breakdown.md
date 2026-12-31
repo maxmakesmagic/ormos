@@ -2,7 +2,6 @@
 id: 1qq5mw3d
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2015-05-03'
 column_slug: null

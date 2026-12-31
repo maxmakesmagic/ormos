@@ -2,7 +2,6 @@
 id: as3m7k9f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-feature-match-casey-mccarrel-vs-michelle-bush
 title: 'Round 9 Feature Match: Casey McCarrel vs. Michelle Bush'
 published: '2000-01-01'
 column_slug: event-coverage

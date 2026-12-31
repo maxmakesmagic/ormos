@@ -2,7 +2,6 @@
 id: w52qr51z
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-17-keeping-on-top-of-tings
 title: 'Round 17: Keeping on Top of Tings'
 published: null
 column_slug: null

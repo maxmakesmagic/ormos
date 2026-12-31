@@ -2,7 +2,6 @@
 id: q7najt4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-25-multiball-wacky-draft-results
 title: Multiball Wacky Draft Results
 published: '2012-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0drm4rgm
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-20-tribal-wars-results
 title: Tribal Wars Results!
 published: '2008-02-20'
 column_slug: arcana

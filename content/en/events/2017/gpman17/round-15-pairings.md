@@ -2,7 +2,6 @@
 id: 97t1xnf2
 kind: event
 lang: en
-path: /en/events/2017/gpman17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-06-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zg5gxvqp
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-20-round-13-standings
 title: Round 13 Standings
 published: '2005-11-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: j49adcy3
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/01-07-sophomore-roundtable
 title: Sophomore Roundtable
 published: '2011-01-07'
 column_slug: theweekthatwas

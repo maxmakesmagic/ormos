@@ -2,7 +2,6 @@
 id: nkxy9bxs
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/04-01-literally
 title: Literally!
 published: '2011-04-01'
 column_slug: theweekthatwas

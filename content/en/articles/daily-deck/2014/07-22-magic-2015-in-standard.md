@@ -2,7 +2,6 @@
 id: v6xa9djj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-22-magic-2015-in-standard
 title: Magic 2015 in Standard
 published: '2014-07-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: kegthegp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-ben-angel-vs-osyp-lebedowicz
 title: 'Round 4: Ben Angel vs. Osyp Lebedowicz'
 published: '2000-01-01'
 column_slug: event-coverage

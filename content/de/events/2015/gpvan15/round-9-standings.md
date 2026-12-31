@@ -2,7 +2,6 @@
 id: 554g2yzp
 kind: event
 lang: de
-path: /de/events/2015/gpvan15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2015-02-22'
 column_slug: null

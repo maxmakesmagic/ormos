@@ -2,7 +2,6 @@
 id: wa5bg492
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-3-feature-match-matt-place-vs-brian-hacker
 title: 'Round 3 Feature Match: Matt Place vs. Brian Hacker'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z970fjv3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-04-draft-report-vs
 title: 'Draft Report: 日本代表 vs. アメリカ代表'
 published: '2005-12-04'
 column_slug: event-coverage

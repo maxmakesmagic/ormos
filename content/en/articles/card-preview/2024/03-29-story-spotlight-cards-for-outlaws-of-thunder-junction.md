@@ -2,7 +2,6 @@
 id: 6ds0g1z3
 kind: article
 lang: en
-path: /en/articles/card-preview/2024/03-29-story-spotlight-cards-for-outlaws-of-thunder-junction
 title: Story Spotlight Cards for Outlaws of Thunder Junction
 published: '2024-03-29'
 column_slug: card-preview

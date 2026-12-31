@@ -2,7 +2,6 @@
 id: 3wgt4pv9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/10-18-mtg-arena-state-of-the-game-october-2019
 title: 'MTG Arena: State of the Game – October 2019'
 published: '2019-10-18'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: fg2nqnvj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2010-world-championships-prize-payout
 title: 2010 World Championships Prize Payout
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b1w7x0v6
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-13-pairings
 title: 'Grand-Prix Bochum: Round 13 Pairings'
 published: '2010-10-31'
 column_slug: null

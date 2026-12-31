@@ -2,7 +2,6 @@
 id: 394j093h
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-9-gothams-finest-face-off
 title: 'Round 9: Gotham''s Finest Face Off'
 published: null
 column_slug: null

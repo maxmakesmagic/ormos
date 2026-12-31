@@ -2,7 +2,6 @@
 id: r5fvqk3k
 kind: deck
 lang: en
-path: /en/decks/mol392201-r5fvqk3k
 title: Magic Online Premier Event Top 8 Decklists (mol392201)
 published: null
 event_code: null

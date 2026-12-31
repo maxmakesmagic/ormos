@@ -2,7 +2,6 @@
 id: h54eqzms
 kind: event
 lang: en
-path: /en/events/2013/gptor13/grand-prix-toronto-2013-round-2-standings
 title: Grand Prix Toronto 2013 Round 2 Standings
 published: '2013-11-30'
 column_slug: null

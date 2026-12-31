@@ -2,7 +2,6 @@
 id: 4j08y60k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-round-3-results
 title: Round 3 Results
 published: '2007-10-13'
 column_slug: event-coverage

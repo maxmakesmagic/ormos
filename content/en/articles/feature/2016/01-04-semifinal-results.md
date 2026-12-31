@@ -2,7 +2,6 @@
 id: edx5cjvv
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-semifinal-results
 title: Semifinal Results
 published: '2016-01-04'
 column_slug: feature

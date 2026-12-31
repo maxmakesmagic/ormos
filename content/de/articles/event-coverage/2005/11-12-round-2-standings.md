@@ -2,7 +2,6 @@
 id: f88wjmr1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-12-round-2-standings
 title: Round 2 Standings
 published: '2005-11-12'
 column_slug: event-coverage

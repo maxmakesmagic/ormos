@@ -2,7 +2,6 @@
 id: 3xwf41x8
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-11-standings
 title: Round 11 Standings
 published: '2018-06-07'
 column_slug: null

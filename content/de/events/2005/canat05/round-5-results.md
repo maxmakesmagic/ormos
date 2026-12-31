@@ -2,7 +2,6 @@
 id: vrxjhzw1
 kind: event
 lang: de
-path: /de/events/2005/canat05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

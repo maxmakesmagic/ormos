@@ -2,7 +2,6 @@
 id: q3wdqpa9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/11-30-designing-for-spike
 title: Designing for Spike
 published: '2009-11-30'
 column_slug: makingmagic

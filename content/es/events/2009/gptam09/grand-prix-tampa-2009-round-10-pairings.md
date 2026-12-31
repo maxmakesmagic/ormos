@@ -2,7 +2,6 @@
 id: vgfmftg0
 kind: event
 lang: es
-path: /es/events/2009/gptam09/grand-prix-tampa-2009-round-10-pairings
 title: 'Grand Prix Tampa 2009: Round 10 Pairings'
 published: '2009-10-25'
 column_slug: null

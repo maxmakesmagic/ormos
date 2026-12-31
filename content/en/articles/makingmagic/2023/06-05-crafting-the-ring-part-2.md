@@ -2,7 +2,6 @@
 id: fwzzyej4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/06-05-crafting-the-ring-part-2
 title: Crafting the Ring, Part 2
 published: '2023-06-05'
 column_slug: makingmagic

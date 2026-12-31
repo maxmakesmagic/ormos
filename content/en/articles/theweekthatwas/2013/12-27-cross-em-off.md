@@ -2,7 +2,6 @@
 id: c7fgh5d7
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/12-27-cross-em-off
 title: Cross 'Em Off
 published: '2013-12-27'
 column_slug: theweekthatwas

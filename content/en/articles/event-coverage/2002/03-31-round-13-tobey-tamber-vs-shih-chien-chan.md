@@ -2,7 +2,6 @@
 id: 9k7rwm39
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-round-13-tobey-tamber-vs-shih-chien-chan
 title: 'Round 13: Tobey Tamber vs. Shih Chien Chan'
 published: '2002-03-31'
 column_slug: event-coverage

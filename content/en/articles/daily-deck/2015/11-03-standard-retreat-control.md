@@ -2,7 +2,6 @@
 id: x4b9enns
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/11-03-standard-retreat-control
 title: Standard Retreat Control
 published: '2015-11-03'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jwtaj20g
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-madison
 title: Magic Origins RTPQ Madison
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 8pzw62b5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-15-zvi-mowshowitz-vs-steve-omahoney-schwartz
 title: 'Round 15: Zvi Mowshowitz vs. Steve O''Mahoney-Schwartz'
 published: '2002-08-15'
 column_slug: event-coverage

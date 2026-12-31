@@ -2,7 +2,6 @@
 id: chcgrme6
 kind: event
 lang: en
-path: /en/events/2007/ptsdg07/sliver-kids-stun-san-diego
 title: Sliver Kids Stun San Diego
 published: null
 column_slug: null

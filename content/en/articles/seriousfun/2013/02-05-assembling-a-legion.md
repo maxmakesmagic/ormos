@@ -2,7 +2,6 @@
 id: 6e9bph64
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/02-05-assembling-a-legion
 title: Assembling a Legion
 published: '2013-02-05'
 column_slug: seriousfun

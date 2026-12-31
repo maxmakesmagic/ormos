@@ -2,7 +2,6 @@
 id: 7v6tvvyx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-17-standard-mardu-dragons
 title: Standard Mardu Dragons
 published: '2015-09-17'
 column_slug: daily-deck

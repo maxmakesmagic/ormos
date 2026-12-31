@@ -2,7 +2,6 @@
 id: c5460nyj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2016/04-14-friday-night-magic-with-shadows-over-innistradweek-one
 title: Friday Night Magic with Shadows over Innistrad—Week One
 published: '2016-04-14'
 column_slug: uncategorised

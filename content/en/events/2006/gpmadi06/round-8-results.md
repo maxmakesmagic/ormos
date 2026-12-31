@@ -2,7 +2,6 @@
 id: yz2ekh2w
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

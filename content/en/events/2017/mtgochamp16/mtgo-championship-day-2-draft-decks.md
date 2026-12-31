@@ -2,7 +2,6 @@
 id: 4d7684n5
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/mtgo-championship-day-2-draft-decks
 title: MTGO Championship Day 2 Draft Decks
 published: '2017-03-04'
 column_slug: null

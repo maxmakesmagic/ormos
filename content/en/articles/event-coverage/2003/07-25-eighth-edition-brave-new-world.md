@@ -2,7 +2,6 @@
 id: tq3ctnar
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-25-eighth-edition-brave-new-world
 title: 'Eighth Edition: Brave New World'
 published: '2003-07-25'
 column_slug: event-coverage

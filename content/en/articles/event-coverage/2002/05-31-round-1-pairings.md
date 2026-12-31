@@ -2,7 +2,6 @@
 id: b56h8v0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-1-pairings
 title: Round 1 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

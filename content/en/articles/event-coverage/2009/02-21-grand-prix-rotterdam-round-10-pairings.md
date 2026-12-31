@@ -2,7 +2,6 @@
 id: 5q3mf4r5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-rotterdam-round-10-pairings
 title: 'Grand-Prix Rotterdam: Round 10 Pairings'
 published: '2009-02-21'
 column_slug: event-coverage

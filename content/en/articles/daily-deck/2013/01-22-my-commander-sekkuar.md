@@ -2,7 +2,6 @@
 id: gw7mc6ey
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/01-22-my-commander-sekkuar
 title: My Commander, Sek'Kuar
 published: '2013-01-22'
 column_slug: daily-deck

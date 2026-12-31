@@ -2,7 +2,6 @@
 id: ac0gw81x
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-11-pairings-by-table
 title: Round 11 Pairings (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

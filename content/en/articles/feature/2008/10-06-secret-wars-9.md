@@ -2,7 +2,6 @@
 id: zkgshy1q
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-06-secret-wars-9
 title: Secret Wars
 published: '2008-10-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 72qq11f1
 kind: event
 lang: en
-path: /en/events/2015/gppit15/deck-tech-slivers-with-adam-bowman
 title: 'Deck Tech: Slivers with Adam Bowman'
 published: '2015-11-22'
 column_slug: null

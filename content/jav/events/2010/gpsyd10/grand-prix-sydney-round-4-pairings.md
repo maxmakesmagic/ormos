@@ -2,7 +2,6 @@
 id: pqj3xasc
 kind: event
 lang: jav
-path: /jav/events/2010/gpsyd10/grand-prix-sydney-round-4-pairings
 title: 'Grand-Prix Sydney: Round 4 Pairings'
 published: '2010-10-09'
 column_slug: null

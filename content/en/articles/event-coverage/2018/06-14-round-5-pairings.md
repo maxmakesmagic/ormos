@@ -2,7 +2,6 @@
 id: aqa32rks
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-5-pairings
 title: Round 5 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

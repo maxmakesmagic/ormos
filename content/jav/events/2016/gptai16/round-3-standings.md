@@ -2,7 +2,6 @@
 id: 90tvgd90
 kind: event
 lang: jav
-path: /jav/events/2016/gptai16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-06-25'
 column_slug: null

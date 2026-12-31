@@ -2,7 +2,6 @@
 id: 96ngnjgn
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-11-urzas-legacy
 title: Urza's Legacy
 published: '2008-08-11'
 column_slug: feature

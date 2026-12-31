@@ -2,7 +2,6 @@
 id: 5sfg4cgm
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

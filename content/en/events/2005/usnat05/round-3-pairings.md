@@ -2,7 +2,6 @@
 id: gz3mq4fk
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

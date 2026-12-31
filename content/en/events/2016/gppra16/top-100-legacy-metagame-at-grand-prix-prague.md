@@ -2,7 +2,6 @@
 id: y9cd1vjc
 kind: event
 lang: en
-path: /en/events/2016/gppra16/top-100-legacy-metagame-at-grand-prix-prague
 title: Top 100 Legacy Metagame at Grand Prix Prague
 published: '2016-06-12'
 column_slug: null

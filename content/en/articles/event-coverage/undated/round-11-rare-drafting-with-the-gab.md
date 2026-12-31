@@ -2,7 +2,6 @@
 id: abeg06f6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-rare-drafting-with-the-gab
 title: 'Round 11: Rare Drafting with the Gab'
 published: null
 column_slug: event-coverage

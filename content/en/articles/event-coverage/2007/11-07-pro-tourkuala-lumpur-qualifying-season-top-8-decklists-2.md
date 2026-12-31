@@ -2,7 +2,6 @@
 id: fbcct2ag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-07-pro-tourkuala-lumpur-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Kuala Lumpur Qualifying Season: Top 8 Decklists'
 published: '2007-11-07'
 column_slug: event-coverage

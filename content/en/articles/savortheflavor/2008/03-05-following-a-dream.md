@@ -2,7 +2,6 @@
 id: 1sqyx3d8
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/03-05-following-a-dream
 title: Following a Dream
 published: '2008-03-05'
 column_slug: savortheflavor

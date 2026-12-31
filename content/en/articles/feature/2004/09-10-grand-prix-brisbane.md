@@ -2,7 +2,6 @@
 id: px9794gv
 kind: article
 lang: en
-path: /en/articles/feature/2004/09-10-grand-prix-brisbane
 title: Grand Prix - Brisbane
 published: '2004-09-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5pmj7zp0
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2019-12-25/standard-preliminary
 title: Standard Preliminary
 published: '2019-12-25'
 column_slug: null

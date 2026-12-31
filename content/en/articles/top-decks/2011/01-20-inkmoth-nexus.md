@@ -2,7 +2,6 @@
 id: d0e596nc
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/01-20-inkmoth-nexus
 title: Inkmoth Nexus
 published: '2011-01-20'
 column_slug: top-decks

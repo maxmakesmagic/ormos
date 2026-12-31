@@ -2,7 +2,6 @@
 id: ksqz49dc
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/round-8-feature-match-yuta-takahashi-vs-sun-bo-twin-vs-burn
 title: 'Round 8 Feature Match: Yuta Takahashi vs. Sun Bo (Twin vs Burn)'
 published: '2015-06-27'
 column_slug: null

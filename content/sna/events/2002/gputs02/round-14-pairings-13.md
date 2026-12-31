@@ -2,7 +2,6 @@
 id: z2nwfezq
 kind: event
 lang: sna
-path: /sna/events/2002/gputs02/round-14-pairings-13
 title: Round 14 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b8vwnb01
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-4-pairings
 title: Grand Prix Dallas Round 4 Pairings
 published: '2011-04-09'
 column_slug: null

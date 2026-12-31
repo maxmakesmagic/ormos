@@ -2,7 +2,6 @@
 id: 5hh0n88w
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-1-courtneys-boys-vs-slay-pillage-gerard
 title: 'Draft 1: Courtney''s Boys vs. Slay-Pillage-Gerard'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mmsfz7hs
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-15-khans-of-tarkir-ptq-memphis-tn
 title: Khans of Tarkir PTQ Memphis, TN
 published: '2014-08-15'
 column_slug: feature

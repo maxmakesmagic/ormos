@@ -2,7 +2,6 @@
 id: 2wgmnmxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-24-day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: '2004-07-24'
 column_slug: event-coverage

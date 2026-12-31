@@ -2,7 +2,6 @@
 id: bmxta2f7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-14-feature-match-kai-budde-vs-bernardo-da-costa-cabral
 title: 'Round 14 Feature Match: Kai Budde vs. Bernardo Da Costa Cabral'
 published: '2004-05-30'
 column_slug: event-coverage

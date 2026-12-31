@@ -2,7 +2,6 @@
 id: 048j4sv3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/05-04-are-you-from-the-future
 title: Are You From the Future?
 published: '2007-05-04'
 column_slug: latestdevelopments

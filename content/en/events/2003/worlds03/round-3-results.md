@@ -2,7 +2,6 @@
 id: a8n5b84f
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

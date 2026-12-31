@@ -2,7 +2,6 @@
 id: 6kkv6xa0
 kind: article
 lang: en
-path: /en/articles/arcana/2015/01-12-witness-the-change
 title: Witness the Change
 published: '2015-01-12'
 column_slug: arcana

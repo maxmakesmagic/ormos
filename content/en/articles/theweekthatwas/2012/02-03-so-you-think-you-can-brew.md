@@ -2,7 +2,6 @@
 id: 77cr6z73
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/02-03-so-you-think-you-can-brew
 title: So You Think You Can Brew?
 published: '2012-02-03'
 column_slug: theweekthatwas

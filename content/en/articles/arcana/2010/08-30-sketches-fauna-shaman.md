@@ -2,7 +2,6 @@
 id: akq75qz5
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-30-sketches-fauna-shaman
 title: 'Sketches: Fauna Shaman'
 published: '2010-08-30'
 column_slug: arcana

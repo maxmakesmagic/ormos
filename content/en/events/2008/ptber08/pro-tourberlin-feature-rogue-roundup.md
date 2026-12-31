@@ -2,7 +2,6 @@
 id: tp5by7at
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-rogue-roundup
 title: 'Pro Tour–Berlin Feature: Rogue Roundup'
 published: null
 column_slug: null

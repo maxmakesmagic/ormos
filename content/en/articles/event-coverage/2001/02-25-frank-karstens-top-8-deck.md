@@ -2,7 +2,6 @@
 id: 7tdps5kz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/02-25-frank-karstens-top-8-deck
 title: Frank Karsten's Top 8 Deck
 published: '2001-02-25'
 column_slug: event-coverage

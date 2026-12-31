@@ -2,7 +2,6 @@
 id: n56qh44t
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-1-results
 title: ROUND 1 RESULTS
 published: '2016-06-11'
 column_slug: event-coverage

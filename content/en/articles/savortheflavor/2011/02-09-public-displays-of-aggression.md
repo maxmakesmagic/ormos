@@ -2,7 +2,6 @@
 id: r6dw1nbd
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/02-09-public-displays-of-aggression
 title: Public Displays of Aggression
 published: '2011-02-09'
 column_slug: savortheflavor

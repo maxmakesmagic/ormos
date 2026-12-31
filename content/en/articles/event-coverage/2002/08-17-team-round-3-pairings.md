@@ -2,7 +2,6 @@
 id: 7szr4ne4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-3-pairings
 title: Team Round 3 Pairings
 published: '2002-08-17'
 column_slug: event-coverage

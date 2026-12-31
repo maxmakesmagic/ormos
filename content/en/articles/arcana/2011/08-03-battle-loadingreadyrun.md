@@ -2,7 +2,6 @@
 id: dc36ad4v
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-03-battle-loadingreadyrun
 title: Battle LoadingReadyRun!
 published: '2011-08-03'
 column_slug: arcana

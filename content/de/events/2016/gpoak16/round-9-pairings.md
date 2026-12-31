@@ -2,7 +2,6 @@
 id: djtsye2f
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2016-01-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5njgrd29
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-08-round-9-pods
 title: Round 9 Pods
 published: '2004-02-08'
 column_slug: event-coverage

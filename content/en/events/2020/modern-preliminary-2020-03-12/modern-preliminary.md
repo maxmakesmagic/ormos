@@ -2,7 +2,6 @@
 id: 7cq9rmse
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-03-12/modern-preliminary
 title: Modern Preliminary
 published: '2020-03-12'
 column_slug: null

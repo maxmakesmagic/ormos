@@ -2,7 +2,6 @@
 id: dsx54bde
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/01-21-on-winged-feet
 title: On Winged Feet
 published: '2003-01-21'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: 7eda7ywm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-feature-match-jan-brinkmann-vs-mario-zemke
 title: 'Round 9 Feature Match: Jan Brinkmann vs. Mario Zemke'
 published: '2015-09-02'
 column_slug: event-coverage

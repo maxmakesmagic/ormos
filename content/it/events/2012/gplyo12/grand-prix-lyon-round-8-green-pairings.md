@@ -2,7 +2,6 @@
 id: a70j8avf
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-8-green-pairings
 title: Grand Prix Lyon Round 8 Green Pairings
 published: '2012-11-03'
 column_slug: null

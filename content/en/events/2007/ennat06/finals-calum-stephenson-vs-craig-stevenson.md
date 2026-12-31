@@ -2,7 +2,6 @@
 id: stjy0zzf
 kind: event
 lang: en
-path: /en/events/2007/ennat06/finals-calum-stephenson-vs-craig-stevenson
 title: 'Finals: Calum Stephenson vs. Craig Stevenson'
 published: null
 column_slug: null

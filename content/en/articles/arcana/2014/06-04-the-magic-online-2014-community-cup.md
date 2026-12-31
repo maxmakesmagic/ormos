@@ -2,7 +2,6 @@
 id: 0rdakgar
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-04-the-magic-online-2014-community-cup
 title: The Magic Online 2014 Community Cup
 published: '2014-06-04'
 column_slug: arcana

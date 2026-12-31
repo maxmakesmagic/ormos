@@ -2,7 +2,6 @@
 id: 62gh06z1
 kind: event
 lang: en
-path: /en/events/2016/gplon16/closing-the-first-day-the-9-0-players
 title: 'Closing the First Day: The 9-0 Players'
 published: '2016-10-09'
 column_slug: null

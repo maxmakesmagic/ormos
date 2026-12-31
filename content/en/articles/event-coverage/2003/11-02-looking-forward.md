@@ -2,7 +2,6 @@
 id: 2f6nn4tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-02-looking-forward
 title: Looking Forward
 published: '2003-11-02'
 column_slug: event-coverage

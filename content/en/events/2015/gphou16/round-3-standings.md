@@ -2,7 +2,6 @@
 id: egt7ypqr
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-02-27'
 column_slug: null

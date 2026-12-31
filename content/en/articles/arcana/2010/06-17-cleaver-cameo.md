@@ -2,7 +2,6 @@
 id: 7vh4213m
 kind: article
 lang: en
-path: /en/articles/arcana/2010/06-17-cleaver-cameo
 title: Cleaver Cameo
 published: '2010-06-17'
 column_slug: arcana

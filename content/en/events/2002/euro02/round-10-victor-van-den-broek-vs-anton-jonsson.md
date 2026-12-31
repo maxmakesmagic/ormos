@@ -2,7 +2,6 @@
 id: 0xk0sd20
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-10-victor-van-den-broek-vs-anton-jonsson
 title: 'Round 10: Victor van den Broek vs. Anton Jonsson'
 published: null
 column_slug: null

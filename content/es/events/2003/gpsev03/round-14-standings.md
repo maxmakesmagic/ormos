@@ -2,7 +2,6 @@
 id: eyqydysd
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

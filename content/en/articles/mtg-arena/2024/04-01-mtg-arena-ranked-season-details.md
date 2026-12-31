@@ -2,7 +2,6 @@
 id: 2e8h4nxb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-01-mtg-arena-ranked-season-details
 title: MTG Arena Ranked Season Details
 published: '2024-04-01'
 column_slug: mtg-arena

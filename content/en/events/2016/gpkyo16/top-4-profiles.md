@@ -2,7 +2,6 @@
 id: rnxawa6d
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/top-4-profiles
 title: Top 4 Profiles
 published: '2016-09-11'
 column_slug: null

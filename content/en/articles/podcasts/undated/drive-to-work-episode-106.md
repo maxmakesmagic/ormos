@@ -2,7 +2,6 @@
 id: c3terwmm
 kind: article
 lang: en
-path: /en/articles/podcasts/undated/drive-to-work-episode-106
 title: 'Drive to Work: Episode 106'
 published: null
 column_slug: podcasts

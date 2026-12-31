@@ -2,7 +2,6 @@
 id: hdjb34jy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-round-2-pairings-gateway
 title: Round 2 Pairings - Gateway
 published: '2002-03-13'
 column_slug: event-coverage

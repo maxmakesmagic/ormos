@@ -2,7 +2,6 @@
 id: esmta9jy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-20-top-25-rankings-february-20-2014
 title: 'Top 25 Rankings: February 20, 2014'
 published: '2014-02-20'
 column_slug: makingmagic

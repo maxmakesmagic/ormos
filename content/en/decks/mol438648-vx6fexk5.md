@@ -2,7 +2,6 @@
 id: vx6fexk5
 kind: deck
 lang: en
-path: /en/decks/mol438648-vx6fexk5
 title: Magic Online Premier Event Top 8 Decklists (mol438648)
 published: null
 event_code: null

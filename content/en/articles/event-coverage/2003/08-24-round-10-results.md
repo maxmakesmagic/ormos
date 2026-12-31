@@ -2,7 +2,6 @@
 id: ybj2hksg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-10-results
 title: Round 10 Results
 published: '2003-08-24'
 column_slug: event-coverage

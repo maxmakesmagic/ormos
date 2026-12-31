@@ -2,7 +2,6 @@
 id: geakmw3x
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-27-grand-prix-vancouver-b-c-winning-decklist
 title: Grand Prix Vancouver B.C. Winning Decklist
 published: '2014-01-27'
 column_slug: feature

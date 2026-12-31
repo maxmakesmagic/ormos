@@ -2,7 +2,6 @@
 id: ws0tazf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-6-silence-is-deadly
 title: 'Round 6: Silence is Deadly'
 published: '2006-05-05'
 column_slug: event-coverage

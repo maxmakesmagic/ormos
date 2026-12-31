@@ -2,7 +2,6 @@
 id: 22qzrpfz
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-9-kai-budde-vs-gert-coeckelbergh
 title: 'Round 9: Kai Budde vs. Gert Coeckelbergh'
 published: null
 column_slug: null

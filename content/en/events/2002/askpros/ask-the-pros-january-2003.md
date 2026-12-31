@@ -2,7 +2,6 @@
 id: gq4hfe5g
 kind: event
 lang: en
-path: /en/events/2002/askpros/ask-the-pros-january-2003
 title: Ask the Pros - January, 2003
 published: null
 column_slug: null

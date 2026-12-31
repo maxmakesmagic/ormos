@@ -2,7 +2,6 @@
 id: eshm6v5g
 kind: event
 lang: de
-path: /de/events/2008/gpcop08/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

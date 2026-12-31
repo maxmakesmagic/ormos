@@ -2,7 +2,6 @@
 id: scmttvwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-top-8-profile-tooru-maegawa
 title: 'Top 8 Profile: Tooru Maegawa'
 published: '2003-06-22'
 column_slug: event-coverage

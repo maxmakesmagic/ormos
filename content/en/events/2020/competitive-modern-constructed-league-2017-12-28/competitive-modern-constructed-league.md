@@ -2,7 +2,6 @@
 id: prbn0nga
 kind: event
 lang: en
-path: /en/events/2020/competitive-modern-constructed-league-2017-12-28/competitive-modern-constructed-league
 title: Competitive Modern Constructed League
 published: '2017-12-28'
 column_slug: null

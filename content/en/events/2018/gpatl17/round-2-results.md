@@ -2,7 +2,6 @@
 id: pcz93aqx
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-11-11'
 column_slug: null

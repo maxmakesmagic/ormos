@@ -2,7 +2,6 @@
 id: jqj0dtg8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-13-grand-prix-sao-paulo-event-information
 title: Grand Prix São Paulo Event Information
 published: '2014-03-13'
 column_slug: feature

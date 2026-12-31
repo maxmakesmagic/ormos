@@ -2,7 +2,6 @@
 id: tacrvhw0
 kind: event
 lang: en
-path: /en/events/2020/gplil18/list-of-gp-lille-swiss-matches-shown-on-twitch
 title: List of GP Lille Swiss Matches Shown on Twitch
 published: '2018-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8rf309ba
 kind: article
 lang: en
-path: /en/articles/feature/2024/02-27-magic-the-gathering-fallout-release-notes
 title: 'Magic: The Gathering® – Fallout® Release Notes'
 published: '2024-02-27'
 column_slug: feature

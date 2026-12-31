@@ -2,7 +2,6 @@
 id: 7v433p1x
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/03-18-round-15-results
 title: Round 15 Results
 published: '2007-03-18'
 column_slug: event-coverage

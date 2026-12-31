@@ -2,7 +2,6 @@
 id: tyw1vv6q
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-06-14'
 column_slug: null

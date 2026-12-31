@@ -2,7 +2,6 @@
 id: j378a7m5
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/standings-round-14
 title: Standings Round 14
 published: '2008-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1ct40rqn
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-11-awakenings-part-1
 title: Awakenings, Part 1
 published: '2010-03-11'
 column_slug: feature

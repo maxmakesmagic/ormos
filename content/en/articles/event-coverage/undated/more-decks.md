@@ -2,7 +2,6 @@
 id: y4st7asz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/more-decks
 title: More Decks
 published: null
 column_slug: event-coverage

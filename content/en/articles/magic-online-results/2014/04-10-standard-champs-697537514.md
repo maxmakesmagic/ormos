@@ -2,7 +2,6 @@
 id: kg945esf
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/04-10-standard-champs-697537514
 title: 'Standard Champs #697537514'
 published: '2014-04-10'
 column_slug: magic-online-results

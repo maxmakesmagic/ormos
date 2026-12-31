@@ -2,7 +2,6 @@
 id: gnyrzanm
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/decklists-the-undefeated-decks-of-day-1
 title: 'Decklists: The Undefeated Decks of Day 1'
 published: null
 column_slug: null

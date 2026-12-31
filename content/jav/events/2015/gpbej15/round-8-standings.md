@@ -2,7 +2,6 @@
 id: dy6pyvkk
 kind: event
 lang: jav
-path: /jav/events/2015/gpbej15/round-8-standings
 title: Round 8 Standings
 published: '2015-10-24'
 column_slug: null

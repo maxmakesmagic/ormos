@@ -2,7 +2,6 @@
 id: 32fxrke5
 kind: event
 lang: it
-path: /it/events/2004/itnat04/quarti-di-finale-pancini-gubitta
 title: 'Quarti di Finale: Pancini - Gubitta'
 published: null
 column_slug: null

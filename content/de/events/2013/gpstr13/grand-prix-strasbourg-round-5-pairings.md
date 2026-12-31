@@ -2,7 +2,6 @@
 id: grgv3b6a
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-5-pairings
 title: Grand Prix Strasbourg Round 5 Pairings
 published: '2013-04-13'
 column_slug: null

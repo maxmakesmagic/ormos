@@ -2,7 +2,6 @@
 id: zsjm3e94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-round-14-feature-match-chapman-sim-vs-krissapas-kuptimitr-u-g-mirror
 title: Round 14 Feature Match - Chapman Sim vs Krissapas Kuptimitr (U/G Mirror)
 published: '2014-01-25'
 column_slug: event-coverage

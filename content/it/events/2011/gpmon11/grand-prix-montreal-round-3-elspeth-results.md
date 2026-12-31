@@ -2,7 +2,6 @@
 id: fjj5rkch
 kind: event
 lang: it
-path: /it/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-results
 title: Grand Prix Montreal Round 3 "Elspeth" Results
 published: '2011-09-17'
 column_slug: null

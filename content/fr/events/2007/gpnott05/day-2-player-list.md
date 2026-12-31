@@ -2,7 +2,6 @@
 id: yza82e0c
 kind: event
 lang: fr
-path: /fr/events/2007/gpnott05/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

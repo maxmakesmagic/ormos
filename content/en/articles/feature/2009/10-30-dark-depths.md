@@ -2,7 +2,6 @@
 id: t2cb4yys
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-30-dark-depths
 title: Dark Depths
 published: '2009-10-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aqfwhcp1
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/round-7-feature-match
 title: ROUND 7 FEATURE MATCH
 published: '2014-10-25'
 column_slug: null

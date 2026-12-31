@@ -2,7 +2,6 @@
 id: 26pbt410
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/02-22-the-games-we-play
 title: The Games We Play
 published: '2008-02-22'
 column_slug: latestdevelopments

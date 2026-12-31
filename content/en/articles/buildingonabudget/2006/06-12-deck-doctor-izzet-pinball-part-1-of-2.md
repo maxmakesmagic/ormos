@@ -2,7 +2,6 @@
 id: 3p7wxc8y
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2006/06-12-deck-doctor-izzet-pinball-part-1-of-2
 title: 'Deck Doctor: Izzet Pinball (Part 1 of 2)'
 published: '2006-06-12'
 column_slug: buildingonabudget

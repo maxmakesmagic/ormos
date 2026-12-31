@@ -2,7 +2,6 @@
 id: szvg7p47
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/the-veteran-david-ochoa-marks-100th-grand-prix
 title: 'The Veteran: David Ochoa marks 100th Grand Prix'
 published: '2016-03-05'
 column_slug: null

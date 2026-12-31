@@ -2,7 +2,6 @@
 id: 59r5escb
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-24-wallpaper-of-the-week-sliver-queen
 title: 'Wallpaper of the Week: Sliver Queen'
 published: '2003-10-24'
 column_slug: feature

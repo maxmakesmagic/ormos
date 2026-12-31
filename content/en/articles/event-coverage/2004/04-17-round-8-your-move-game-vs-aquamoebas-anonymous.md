@@ -2,7 +2,6 @@
 id: f1s7vden
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-8-your-move-game-vs-aquamoebas-anonymous
 title: 'Round 8: Your Move Game vs. Aquamoebas Anonymous'
 published: '2004-04-17'
 column_slug: event-coverage

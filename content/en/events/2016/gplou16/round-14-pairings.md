@@ -2,7 +2,6 @@
 id: xj6r91ft
 kind: event
 lang: en
-path: /en/events/2016/gplou16/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2016-09-11'
 column_slug: null

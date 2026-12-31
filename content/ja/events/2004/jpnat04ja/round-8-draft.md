@@ -2,7 +2,6 @@
 id: qakgnt5q
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/round-8-draft
 title: 'Round 8 Draft: 藤田 憲一'
 published: null
 column_slug: null

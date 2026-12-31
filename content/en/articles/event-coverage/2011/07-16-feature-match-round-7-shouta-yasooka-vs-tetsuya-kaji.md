@@ -2,7 +2,6 @@
 id: 532r416y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-16-feature-match-round-7-shouta-yasooka-vs-tetsuya-kaji
 title: 'Feature Match: Round 7 – Shouta Yasooka vs. Tetsuya Kaji'
 published: '2011-07-16'
 column_slug: event-coverage

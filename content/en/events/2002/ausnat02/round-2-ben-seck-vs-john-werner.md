@@ -2,7 +2,6 @@
 id: kvct8xe5
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-2-ben-seck-vs-john-werner
 title: 'Round 2: Ben Seck vs. John Werner'
 published: null
 column_slug: null

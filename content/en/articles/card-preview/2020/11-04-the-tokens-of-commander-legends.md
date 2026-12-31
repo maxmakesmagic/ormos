@@ -2,7 +2,6 @@
 id: tt9t8p5s
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/11-04-the-tokens-of-commander-legends
 title: The Tokens of Commander Legends
 published: '2020-11-04'
 column_slug: card-preview

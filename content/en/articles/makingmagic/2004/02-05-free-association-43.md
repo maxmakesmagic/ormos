@@ -2,7 +2,6 @@
 id: jhr39s5n
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-43
 title: "Free Association: Don't"
 published: '2004-02-05'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ddmkg28z
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-10-pro-tour-kaladesh-preview
 title: Pro Tour Kaladesh Preview
 published: '2016-10-10'
 column_slug: feature

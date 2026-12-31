@@ -2,7 +2,6 @@
 id: 89g8khwg
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-09-02'
 column_slug: null

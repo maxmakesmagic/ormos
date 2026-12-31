@@ -2,7 +2,6 @@
 id: 4r58gjgy
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-saturday-at-worlds
 title: 'Video: Saturday at Worlds'
 published: '2009-11-21'
 column_slug: null

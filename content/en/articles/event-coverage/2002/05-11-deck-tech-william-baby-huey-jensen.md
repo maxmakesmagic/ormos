@@ -2,7 +2,6 @@
 id: 80vchpab
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-deck-tech-william-baby-huey-jensen
 title: 'Deck Tech: William "Baby Huey" Jensen'
 published: '2002-05-11'
 column_slug: event-coverage

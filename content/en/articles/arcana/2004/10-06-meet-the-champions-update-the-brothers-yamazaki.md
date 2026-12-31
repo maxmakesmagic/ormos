@@ -2,7 +2,6 @@
 id: r199hgd9
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-06-meet-the-champions-update-the-brothers-yamazaki
 title: 'Meet the Champions Update: The Brothers Yamazaki'
 published: '2004-10-06'
 column_slug: arcana

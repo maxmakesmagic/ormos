@@ -2,7 +2,6 @@
 id: hjw0a09y
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-milwaukee-2018-hjw0a09y
 title: Top 8 Decklists of Grand Prix Milwaukee 2018
 published: 2018-11-18
 event_code: null

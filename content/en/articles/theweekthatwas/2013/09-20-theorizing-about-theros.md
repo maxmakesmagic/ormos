@@ -2,7 +2,6 @@
 id: 2m58ymd2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/09-20-theorizing-about-theros
 title: Theorizing About Theros
 published: '2013-09-20'
 column_slug: theweekthatwas

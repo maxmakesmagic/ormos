@@ -2,7 +2,6 @@
 id: pxwpnvgw
 kind: event
 lang: tgl
-path: /tgl/events/2006/gpkita05/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

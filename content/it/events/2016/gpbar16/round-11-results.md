@@ -2,7 +2,6 @@
 id: 6wne5kgr
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-04-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 28kdrgn7
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-23-future-sight-sortable-spoiler
 title: Future Sight Sortable Spoiler
 published: '2007-04-23'
 column_slug: feature

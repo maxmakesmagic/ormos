@@ -2,7 +2,6 @@
 id: 2sm7xa87
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-31-round-3-results
 title: Round 3 Results
 published: '2007-03-31'
 column_slug: event-coverage

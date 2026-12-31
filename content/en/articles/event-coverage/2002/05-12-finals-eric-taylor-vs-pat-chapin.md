@@ -2,7 +2,6 @@
 id: 76qdk5pc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-finals-eric-taylor-vs-pat-chapin
 title: Finals - Eric Taylor vs. Pat Chapin
 published: '2002-05-12'
 column_slug: event-coverage

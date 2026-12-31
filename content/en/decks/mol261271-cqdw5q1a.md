@@ -2,7 +2,6 @@
 id: cqdw5q1a
 kind: deck
 lang: en
-path: /en/decks/mol261271-cqdw5q1a
 title: Magic Online Premier Event Top 8 Decklists (mol261271)
 published: null
 event_code: null

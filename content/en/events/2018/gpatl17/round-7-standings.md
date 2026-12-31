@@ -2,7 +2,6 @@
 id: hd36wdnn
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-11-11'
 column_slug: null

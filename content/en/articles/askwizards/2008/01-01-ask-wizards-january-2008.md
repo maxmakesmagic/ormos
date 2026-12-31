@@ -2,7 +2,6 @@
 id: vb738htw
 kind: article
 lang: en
-path: /en/articles/askwizards/2008/01-01-ask-wizards-january-2008
 title: Ask Wizards - January, 2008
 published: '2008-01-01'
 column_slug: askwizards

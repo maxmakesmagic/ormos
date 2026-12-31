@@ -2,7 +2,6 @@
 id: 479af5ce
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/33-i-never-metagame-i-didnt-like
 title: 'I Never Metagame I Didn''t Like: The History of the Magic Metagame'
 published: '1999'
 column_slug: duelist-features

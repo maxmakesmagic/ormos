@@ -2,7 +2,6 @@
 id: w35kb6r5
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

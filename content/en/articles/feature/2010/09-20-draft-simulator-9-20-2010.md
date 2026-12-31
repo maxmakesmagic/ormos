@@ -2,7 +2,6 @@
 id: 9fc9bzvn
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-20-draft-simulator-9-20-2010
 title: 'Draft Simulator: 9/20/2010'
 published: '2010-09-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dw9ckgxg
 kind: event
 lang: en
-path: /en/events/2005/gposaka05/p-s-2-repeats-in-osaka
 title: P.S. 2 Repeats in Osaka!
 published: null
 column_slug: null

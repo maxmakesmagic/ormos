@@ -2,7 +2,6 @@
 id: tqwb4msr
 kind: event
 lang: en
-path: /en/events/2003/masterschi03/2003-chicago-masters-top-4-decks
 title: 2003 Chicago Masters Top 4 Decks
 published: null
 column_slug: null

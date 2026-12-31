@@ -2,7 +2,6 @@
 id: ee6e3sqj
 kind: event
 lang: en
-path: /en/events/2003/sydney03/grand-prix-sydney-trial-schedule
 title: Grand Prix - Sydney Trial Schedule
 published: null
 column_slug: null

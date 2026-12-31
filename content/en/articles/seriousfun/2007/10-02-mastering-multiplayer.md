@@ -2,7 +2,6 @@
 id: 6ypje9mb
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/10-02-mastering-multiplayer
 title: Mastering Multiplayer
 published: '2007-10-02'
 column_slug: seriousfun

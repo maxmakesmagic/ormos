@@ -2,7 +2,6 @@
 id: m5x0typv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-copenhagen
 title: Live Coverage of 2002 Grand Prix Copenhagen
 published: null
 column_slug: event-coverage

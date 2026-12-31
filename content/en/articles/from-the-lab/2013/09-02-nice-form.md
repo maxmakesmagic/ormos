@@ -2,7 +2,6 @@
 id: 1zd79jcc
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/09-02-nice-form
 title: Nice Form
 published: '2013-09-02'
 column_slug: from-the-lab

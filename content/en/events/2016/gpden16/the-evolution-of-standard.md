@@ -2,7 +2,6 @@
 id: d5hntr91
 kind: event
 lang: en
-path: /en/events/2016/gpden16/the-evolution-of-standard
 title: The Evolution of Standard
 published: '2016-12-03'
 column_slug: null

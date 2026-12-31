@@ -2,7 +2,6 @@
 id: vtvf819j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-16-grand-prix-montreal-coverage-round-10-standings
 title: Grand Prix Montreal Coverage Round 10 Standings
 published: '2014-03-16'
 column_slug: event-coverage

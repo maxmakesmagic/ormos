@@ -2,7 +2,6 @@
 id: 1bx46tmn
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/02-13-viva-la-magicthegathering-com
 title: Viva la magicthegathering.com!
 published: '2004-02-13'
 column_slug: buildingonabudget

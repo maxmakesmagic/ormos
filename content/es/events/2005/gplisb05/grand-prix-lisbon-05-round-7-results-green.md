@@ -2,7 +2,6 @@
 id: 4d49g1yp
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-7-results-green
 title: Grand Prix Lisbon 05 - Round 7 Results (Green)
 published: null
 column_slug: null

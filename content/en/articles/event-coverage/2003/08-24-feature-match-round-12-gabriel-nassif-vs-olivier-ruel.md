@@ -2,7 +2,6 @@
 id: nkkq8wmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-feature-match-round-12-gabriel-nassif-vs-olivier-ruel
 title: 'Feature Match Round 12: Gabriel Nassif vs. Olivier Ruel'
 published: '2003-08-24'
 column_slug: event-coverage

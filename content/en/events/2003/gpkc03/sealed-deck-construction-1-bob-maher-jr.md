@@ -2,7 +2,6 @@
 id: ye3zabmb
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/sealed-deck-construction-1-bob-maher-jr
 title: 'Sealed Deck Construction #1: Bob Maher, Jr.'
 published: null
 column_slug: null

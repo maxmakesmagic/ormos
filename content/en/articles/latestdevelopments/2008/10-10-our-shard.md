@@ -2,7 +2,6 @@
 id: 9kt90xz4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/10-10-our-shard
 title: Our Shard
 published: '2008-10-10'
 column_slug: latestdevelopments

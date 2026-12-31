@@ -2,7 +2,6 @@
 id: rw2g1m9k
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

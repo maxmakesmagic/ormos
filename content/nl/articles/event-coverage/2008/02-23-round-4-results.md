@@ -2,7 +2,6 @@
 id: gxte87wx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-4-results
 title: Round 4 Results
 published: '2008-02-23'
 column_slug: event-coverage

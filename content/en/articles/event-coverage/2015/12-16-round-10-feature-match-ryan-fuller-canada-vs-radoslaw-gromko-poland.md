@@ -2,7 +2,6 @@
 id: etq88btg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-ryan-fuller-canada-vs-radoslaw-gromko-poland
 title: 'Round 10 Feature Match: Ryan Fuller (Canada) vs. Radoslaw Gromko (Poland)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: faja1d14
 kind: event
 lang: en
-path: /en/events/2005/ptla05/decklists-complete-decklists-a-f
 title: 'Decklists: Complete Decklists A-F'
 published: null
 column_slug: null

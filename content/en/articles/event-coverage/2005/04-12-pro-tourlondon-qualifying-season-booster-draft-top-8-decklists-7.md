@@ -2,7 +2,6 @@
 id: pvxsadek
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-12-pro-tourlondon-qualifying-season-booster-draft-top-8-decklists-7
 title: 'Pro Tour–London Qualifying Season: Booster Draft Top 8 Decklists'
 published: '2005-04-12'
 column_slug: event-coverage

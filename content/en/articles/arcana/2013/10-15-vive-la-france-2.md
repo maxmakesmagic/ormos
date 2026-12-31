@@ -2,7 +2,6 @@
 id: ssk1pwxz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/10-15-vive-la-france-2
 title: Vive la France!
 published: '2013-10-15'
 column_slug: arcana

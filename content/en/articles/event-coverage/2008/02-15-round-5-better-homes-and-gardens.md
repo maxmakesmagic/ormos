@@ -2,7 +2,6 @@
 id: 5d4zmc3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-5-better-homes-and-gardens
 title: 'Round 5: Better Homes and Gardens'
 published: '2008-02-15'
 column_slug: event-coverage

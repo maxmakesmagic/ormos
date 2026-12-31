@@ -2,7 +2,6 @@
 id: m8rybtrr
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-16-results
 title: ROUND 16 RESULTS
 published: '2017-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjgccfg0
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/02-21-an-old-pro-and-magic-online
 title: An Old Pro and Magic Online
 published: '2002-02-21'
 column_slug: magiconline

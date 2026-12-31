@@ -2,7 +2,6 @@
 id: r09nwbjt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-gary-wise
 title: 'Draft 1: Gary Wise'
 published: '2000-01-01'
 column_slug: event-coverage

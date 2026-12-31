@@ -2,7 +2,6 @@
 id: x8j53vd3
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/2002-grand-prix-copenhagen-photo-coverage
 title: 2002 Grand Prix Copenhagen Photo Coverage
 published: null
 column_slug: null

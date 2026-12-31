@@ -2,7 +2,6 @@
 id: hw38qzzv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-3-peter-szigeti-vs-eric-taylor
 title: 'Round 3: Peter Szigeti vs. Eric Taylor'
 published: '2002-02-23'
 column_slug: event-coverage

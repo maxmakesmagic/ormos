@@ -2,7 +2,6 @@
 id: kg245dnb
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-02-07'
 column_slug: null

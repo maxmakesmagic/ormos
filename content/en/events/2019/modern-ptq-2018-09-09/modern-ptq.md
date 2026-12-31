@@ -2,7 +2,6 @@
 id: rjq6wfsz
 kind: event
 lang: en
-path: /en/events/2019/modern-ptq-2018-09-09/modern-ptq
 title: Modern PTQ
 published: '2018-09-09'
 column_slug: null

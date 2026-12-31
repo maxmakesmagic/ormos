@@ -2,7 +2,6 @@
 id: hr24aycy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-01-grand-prixtoronto-champ
 title: Grand Prix–Toronto Champ
 published: '2010-11-01'
 column_slug: daily-deck

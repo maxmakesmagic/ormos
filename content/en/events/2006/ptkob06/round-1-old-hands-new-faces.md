@@ -2,7 +2,6 @@
 id: mk050md4
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/round-1-old-hands-new-faces
 title: 'Round 1: Old Hands, New Faces'
 published: null
 column_slug: null

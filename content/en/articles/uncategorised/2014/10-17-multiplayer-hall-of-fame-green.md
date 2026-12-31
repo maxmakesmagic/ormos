@@ -2,7 +2,6 @@
 id: tmm6enb1
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-17-multiplayer-hall-of-fame-green
 title: 'Multiplayer Hall of Fame: Green'
 published: '2014-10-17'
 column_slug: uncategorised

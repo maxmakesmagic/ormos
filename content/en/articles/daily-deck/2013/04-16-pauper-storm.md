@@ -2,7 +2,6 @@
 id: q5bseb9n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-16-pauper-storm
 title: Pauper Storm
 published: '2013-04-16'
 column_slug: daily-deck

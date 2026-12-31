@@ -2,7 +2,6 @@
 id: b7b53ky8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-31-round-6-feature-match-marco-blume-vs-bob-maher
 title: 'Round 6 Feature Match: Marco Blume vs Bob Maher'
 published: '2002-08-31'
 column_slug: event-coverage

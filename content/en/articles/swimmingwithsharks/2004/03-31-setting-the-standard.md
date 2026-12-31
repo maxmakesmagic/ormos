@@ -2,7 +2,6 @@
 id: px8hbst8
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/03-31-setting-the-standard
 title: Setting the Standard
 published: '2004-03-31'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: dhts6dt4
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-20-color-pair-building-blocks
 title: Color Pair Building Blocks
 published: '2015-05-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3n33vdm5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/top5-2
 title: スカージコモンTOP５
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7e6a3wvg
 kind: story
 lang: en
-path: /story/planeswalkers/ajani-goldmane
 title: AJANI GOLDMANE
 published: null
 authors: []

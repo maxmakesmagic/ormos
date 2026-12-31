@@ -2,7 +2,6 @@
 id: 4xvf2dw2
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-11-standings
 title: Round 11 Standings
 published: '2010-09-04'
 column_slug: null

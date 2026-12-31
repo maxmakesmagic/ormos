@@ -2,7 +2,6 @@
 id: radpkf5d
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2019-09-22/vintage-league
 title: Vintage League
 published: '2019-09-22'
 column_slug: null

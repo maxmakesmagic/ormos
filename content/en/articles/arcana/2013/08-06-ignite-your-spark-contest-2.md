@@ -2,7 +2,6 @@
 id: mv8wxdgt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-06-ignite-your-spark-contest-2
 title: Ignite Your Spark Contest
 published: '2013-08-06'
 column_slug: arcana

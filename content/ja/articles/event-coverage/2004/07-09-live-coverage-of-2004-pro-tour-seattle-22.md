@@ -2,7 +2,6 @@
 id: kys9gx52
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2004/07-09-live-coverage-of-2004-pro-tour-seattle-22
 title: Live Coverage of 2004 Pro Tour Seattle
 published: '2004-07-09'
 column_slug: event-coverage

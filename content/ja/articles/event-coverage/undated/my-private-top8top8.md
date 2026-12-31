@@ -2,7 +2,6 @@
 id: 8zas470c
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-private-top8top8
 title: My Private TOP8「これが見たいTOP8日本編」
 published: null
 column_slug: event-coverage

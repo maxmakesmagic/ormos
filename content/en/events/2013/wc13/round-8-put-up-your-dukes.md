@@ -2,7 +2,6 @@
 id: ya7pftgv
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-8-put-up-your-dukes
 title: 'Round 8: Put Up Your Dukes'
 published: '2013-08-01'
 column_slug: null

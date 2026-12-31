@@ -2,7 +2,6 @@
 id: 71j57ebg
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/3-vs
 title: '国別対抗戦ラウンド 3: 日本代表 vs. アメリカ代表'
 published: null
 column_slug: null

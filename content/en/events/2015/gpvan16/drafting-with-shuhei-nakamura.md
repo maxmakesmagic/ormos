@@ -2,7 +2,6 @@
 id: q0g0cr66
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/drafting-with-shuhei-nakamura
 title: Drafting with Shuhei Nakamura
 published: '2016-01-31'
 column_slug: null

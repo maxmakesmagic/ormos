@@ -2,7 +2,6 @@
 id: 1a7pnq5g
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-19-wallpaper-of-the-week-aura-fracture
 title: 'Wallpaper of the Week: Aura Fracture'
 published: '2003-12-19'
 column_slug: arcana

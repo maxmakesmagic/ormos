@@ -2,7 +2,6 @@
 id: sh8m7qwn
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/top-5-cards
 title: Top 5 Cards
 published: '2015-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9b5ga9rb
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-6-standings
 title: Round 6 Standings
 published: '2006-08-19'
 column_slug: event-coverage

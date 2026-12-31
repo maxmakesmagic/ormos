@@ -2,7 +2,6 @@
 id: jz4dj9dn
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-11-top-twelve-magic-online-client-tips
 title: Top Twelve Magic Online Client Tips
 published: '2014-07-11'
 column_slug: magiconline

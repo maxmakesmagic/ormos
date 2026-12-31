@@ -2,7 +2,6 @@
 id: 61avhcsw
 kind: event
 lang: en
-path: /en/events/2021/vintage-daily-2015-02-15/vintage-daily
 title: Vintage Daily
 published: '2015-02-15'
 column_slug: null

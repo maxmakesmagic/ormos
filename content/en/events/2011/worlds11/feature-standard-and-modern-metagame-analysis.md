@@ -2,7 +2,6 @@
 id: 5pynefgv
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-standard-and-modern-metagame-analysis
 title: 'Feature: Standard and Modern Metagame Analysis'
 published: '2011-11-19'
 column_slug: null

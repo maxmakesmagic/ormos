@@ -2,7 +2,6 @@
 id: a1qkfmd5
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/duel-decks-heroes-vs-monsters-card-set-archive-products-game-info
 title: 'DUEL DECKS: HEROES VS. MONSTERS - CARD SET ARCHIVE - PRODUCTS - GAME INFO'
 published: null
 column_slug: card-set-archive

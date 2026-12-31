@@ -2,7 +2,6 @@
 id: 13ck5w5a
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/round-4-feature-match-eduardo-dos-santos-viera-abzan-megamorph-vs-thiago
 title: 'Round 4 Feature Match: Eduardo dos Santos Viera (Abzan Megamorph) vs. Thiago
   Saporito (Bant Megamorph)'
 published: '2015-05-02'

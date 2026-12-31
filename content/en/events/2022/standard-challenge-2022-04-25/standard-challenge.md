@@ -2,7 +2,6 @@
 id: m2shk01v
 kind: event
 lang: en
-path: /en/events/2022/standard-challenge-2022-04-25/standard-challenge
 title: Standard Challenge
 published: '2022-04-25'
 column_slug: null

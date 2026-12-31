@@ -2,7 +2,6 @@
 id: t4dq7scz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/01-19-gatewatch-me-work-part-2
 title: Gatewatch Me Work, Part 2
 published: '2016-01-19'
 column_slug: makingmagic

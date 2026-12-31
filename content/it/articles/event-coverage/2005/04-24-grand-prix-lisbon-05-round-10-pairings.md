@@ -2,7 +2,6 @@
 id: mwwqs8mm
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/04-24-grand-prix-lisbon-05-round-10-pairings
 title: Grand Prix Lisbon 05 - Round 10 Pairings
 published: '2005-04-24'
 column_slug: event-coverage

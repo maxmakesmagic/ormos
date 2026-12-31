@@ -2,7 +2,6 @@
 id: 3f6tdewn
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-05-28'
 column_slug: null

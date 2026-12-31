@@ -2,7 +2,6 @@
 id: avq5egvh
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

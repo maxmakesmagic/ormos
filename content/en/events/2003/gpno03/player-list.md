@@ -2,7 +2,6 @@
 id: 3hyth9h7
 kind: event
 lang: en
-path: /en/events/2003/gpno03/player-list
 title: Player List
 published: null
 column_slug: null

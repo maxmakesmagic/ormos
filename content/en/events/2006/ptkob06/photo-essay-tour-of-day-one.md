@@ -2,7 +2,6 @@
 id: 6ybwtcky
 kind: event
 lang: en
-path: /en/events/2006/ptkob06/photo-essay-tour-of-day-one
 title: 'Photo Essay: Tour of Day One'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9d69wgg8
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-2-results-green
 title: Round 2 Results (Green)
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w05wsv48
 kind: event
 lang: nob
-path: /nob/events/2013/gppit13/grand-prix-pittsburgh-round-8-results
 title: Grand Prix Pittsburgh Round 8 Results
 published: '2013-03-23'
 column_slug: null

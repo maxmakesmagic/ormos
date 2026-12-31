@@ -2,7 +2,6 @@
 id: bw90b8n7
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

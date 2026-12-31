@@ -2,7 +2,6 @@
 id: fx5f5sha
 kind: event
 lang: it
-path: /it/events/2013/ptdgm13/pro-tour-dragons-maze-final-standings
 title: Pro Tour Dragon's Maze Final Standings
 published: '2013-05-19'
 column_slug: null

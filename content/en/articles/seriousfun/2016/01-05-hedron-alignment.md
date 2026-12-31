@@ -2,7 +2,6 @@
 id: zsh02j9y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2016/01-05-hedron-alignment
 title: Hedron Alignment
 published: '2016-01-05'
 column_slug: seriousfun

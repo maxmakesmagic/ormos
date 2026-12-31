@@ -2,7 +2,6 @@
 id: ygj0szzj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/05-23-eternal-formats-of-the-spotless-mind
 title: Eternal Formats of the Spotless Mind
 published: '2016-05-23'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: cvgf200a
 kind: event
 lang: es
-path: /es/events/2009/worlds09/2009-world-championships-round-1-results
 title: '2009 World Championships: Round 1 Results'
 published: '2009-11-14'
 column_slug: null

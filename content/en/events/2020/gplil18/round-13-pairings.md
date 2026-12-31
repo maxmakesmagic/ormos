@@ -2,7 +2,6 @@
 id: tvk23sdn
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-10-25'
 column_slug: null

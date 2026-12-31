@@ -2,7 +2,6 @@
 id: nk6331y2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-16-magic-online-new-beginnings
 title: 'Magic Online: New Beginnings'
 published: '2014-07-16'
 column_slug: magiconline

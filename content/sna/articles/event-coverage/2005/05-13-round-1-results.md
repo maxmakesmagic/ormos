@@ -2,7 +2,6 @@
 id: mbrx7tzh
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-1-results
 title: Round 1 Results
 published: '2005-05-13'
 column_slug: event-coverage

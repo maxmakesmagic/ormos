@@ -2,7 +2,6 @@
 id: wmqskbh0
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-24-the-mega-grinder
 title: THE MEGA GRINDER!
 published: '2014-05-24'
 column_slug: feature

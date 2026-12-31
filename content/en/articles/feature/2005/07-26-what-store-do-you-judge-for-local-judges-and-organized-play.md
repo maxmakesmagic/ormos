@@ -2,7 +2,6 @@
 id: baagg7nm
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-26-what-store-do-you-judge-for-local-judges-and-organized-play
 title: '"What store do you judge for?" - Local Judges and Organized Play'
 published: '2005-07-26'
 column_slug: feature

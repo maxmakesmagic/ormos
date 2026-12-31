@@ -2,7 +2,6 @@
 id: 547w2nv4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: event-coverage

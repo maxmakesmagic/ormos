@@ -2,7 +2,6 @@
 id: km8wvfgb
 kind: event
 lang: nob
-path: /nob/events/2013/gpsyd13/grand-prix-sydney-round-5-results
 title: Grand Prix Sydney Round 5 Results
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yqcy6ftv
 kind: event
 lang: swe
-path: /swe/events/2012/gpsj12/grand-prix-san-jose-round-10-pairings
 title: Grand Prix San Jose Round 10 Pairings
 published: '2012-10-13'
 column_slug: null

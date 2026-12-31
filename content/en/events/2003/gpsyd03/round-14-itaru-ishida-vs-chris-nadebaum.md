@@ -2,7 +2,6 @@
 id: pqnk6emc
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-14-itaru-ishida-vs-chris-nadebaum
 title: 'Round 14: Itaru Ishida vs. Chris Nadebaum'
 published: null
 column_slug: null

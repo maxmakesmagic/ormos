@@ -2,7 +2,6 @@
 id: 149vwenv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-masaya-mori-vs-masashiro-kuroda
 title: 'Quarterfinals: Masaya Mori vs. Masashiro Kuroda'
 published: '2000-01-01'
 column_slug: event-coverage

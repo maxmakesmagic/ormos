@@ -2,7 +2,6 @@
 id: tn40s10r
 kind: event
 lang: en
-path: /en/events/2006/pthon06/quarterfinals-no-owls-allowed-at-this-zoo
 title: 'Quarterfinals: No Owls Allowed at This Zoo'
 published: null
 column_slug: null

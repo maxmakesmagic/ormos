@@ -2,7 +2,6 @@
 id: ww3c34wx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/04-15-a-maze-ing-grace-part-2
 title: A Maze-ing Grace, Part 2
 published: '2013-04-15'
 column_slug: makingmagic

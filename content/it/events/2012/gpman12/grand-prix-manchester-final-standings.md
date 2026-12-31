@@ -2,7 +2,6 @@
 id: yzax3v5m
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-final-standings
 title: Grand Prix Manchester Final Standings
 published: '2012-04-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nj4dc631
 kind: article
 lang: en
-path: /en/articles/command-tower/2016/01-07-doubling-down
 title: Doubling Down
 published: '2016-01-07'
 column_slug: command-tower

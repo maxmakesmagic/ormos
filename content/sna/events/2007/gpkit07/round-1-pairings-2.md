@@ -2,7 +2,6 @@
 id: vfd2ydd5
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-1-pairings-2
 title: Round 1 Pairings
 published: null
 column_slug: null

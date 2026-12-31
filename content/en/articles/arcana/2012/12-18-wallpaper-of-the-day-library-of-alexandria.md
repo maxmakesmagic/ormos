@@ -2,7 +2,6 @@
 id: 4hnbpz7v
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-18-wallpaper-of-the-day-library-of-alexandria
 title: 'Wallpaper of the Day: Library of Alexandria'
 published: '2012-12-18'
 column_slug: arcana

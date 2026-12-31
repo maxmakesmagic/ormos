@@ -2,7 +2,6 @@
 id: j2bkhtag
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-bye-information
 title: Grand Prix Bye Information
 published: null
 column_slug: event-coverage

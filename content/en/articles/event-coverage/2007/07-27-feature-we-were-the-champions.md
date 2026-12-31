@@ -2,7 +2,6 @@
 id: by1chrk5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-feature-we-were-the-champions
 title: 'Feature: We Were the Champions'
 published: '2007-07-27'
 column_slug: event-coverage

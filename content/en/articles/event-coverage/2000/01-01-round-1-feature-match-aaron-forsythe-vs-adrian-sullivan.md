@@ -2,7 +2,6 @@
 id: bnz7n55z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-1-feature-match-aaron-forsythe-vs-adrian-sullivan
 title: 'Round 1 Feature Match: Aaron Forsythe vs. Adrian Sullivan'
 published: '2000-01-01'
 column_slug: event-coverage

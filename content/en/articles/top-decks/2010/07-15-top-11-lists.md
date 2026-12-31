@@ -2,7 +2,6 @@
 id: f2vpafxw
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/07-15-top-11-lists
 title: Top 11 Lists
 published: '2010-07-15'
 column_slug: top-decks

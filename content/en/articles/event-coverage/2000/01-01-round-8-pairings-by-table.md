@@ -2,7 +2,6 @@
 id: ygzmt6sf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-pairings-by-table
 title: Round 8 Pairings (by Table)
 published: '2000-01-01'
 column_slug: event-coverage

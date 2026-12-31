@@ -2,7 +2,6 @@
 id: 1d79vwag
 kind: event
 lang: en
-path: /en/events/2017/ptakh/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-05-13'
 column_slug: null

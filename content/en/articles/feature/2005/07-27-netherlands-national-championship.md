@@ -2,7 +2,6 @@
 id: e3ryn510
 kind: article
 lang: en
-path: /en/articles/feature/2005/07-27-netherlands-national-championship
 title: Netherlands National Championship
 published: '2005-07-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a03mha3p
 kind: event
 lang: en
-path: /en/events/2014/gpkob14/round-6-feature-match
 title: ROUND 6 FEATURE MATCH
 published: '2014-08-23'
 column_slug: null

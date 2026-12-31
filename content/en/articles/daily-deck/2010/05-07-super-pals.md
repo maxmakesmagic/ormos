@@ -2,7 +2,6 @@
 id: ftvx84a0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-07-super-pals
 title: Super Pals
 published: '2010-05-07'
 column_slug: daily-deck

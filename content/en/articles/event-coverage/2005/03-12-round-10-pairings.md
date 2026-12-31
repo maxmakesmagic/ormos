@@ -2,7 +2,6 @@
 id: tpp7151g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-round-10-pairings
 title: Round 10 Pairings
 published: '2005-03-12'
 column_slug: event-coverage

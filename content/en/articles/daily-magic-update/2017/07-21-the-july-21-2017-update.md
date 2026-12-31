@@ -2,7 +2,6 @@
 id: nzv91hsh
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/07-21-the-july-21-2017-update
 title: The July 21, 2017 Update
 published: '2017-07-21'
 column_slug: daily-magic-update

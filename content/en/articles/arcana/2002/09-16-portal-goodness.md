@@ -2,7 +2,6 @@
 id: c6y0fq0e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/09-16-portal-goodness
 title: Portal goodness
 published: '2002-09-16'
 column_slug: arcana

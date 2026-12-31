@@ -2,7 +2,6 @@
 id: ge4d7mnk
 kind: event
 lang: it
-path: /it/events/2013/gpque13/grand-prix-quebec-city-round-4-pairings
 title: Grand Prix Quebec City Round 4 Pairings
 published: '2013-02-23'
 column_slug: null

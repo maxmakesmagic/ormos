@@ -2,7 +2,6 @@
 id: 78y479hn
 kind: event
 lang: nl
-path: /nl/events/2014/eternalweekend14/legacy-round-4-results
 title: LEGACY ROUND 4 RESULTS
 published: '2014-10-25'
 column_slug: null

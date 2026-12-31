@@ -2,7 +2,6 @@
 id: '0xb7d45b'
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-08-grand-prixlyon-round-10-blue-pairings
 title: 'Grand Prix–Lyon: Round 10 Blue Pairings'
 published: '2010-05-08'
 column_slug: event-coverage

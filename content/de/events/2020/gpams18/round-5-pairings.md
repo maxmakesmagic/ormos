@@ -2,7 +2,6 @@
 id: 8mt02zrh
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-03-30'
 column_slug: null

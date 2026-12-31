@@ -2,7 +2,6 @@
 id: hxdx67nr
 kind: event
 lang: en
-path: /en/events/2015/vintage-premier-2015-11-29/vintage-premier
 title: Vintage Premier
 published: '2015-11-29'
 column_slug: null

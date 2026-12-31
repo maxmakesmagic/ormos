@@ -2,7 +2,6 @@
 id: v7957fty
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpkyo15/round-6-blue-pairings
 title: ROUND 6 BLUE PAIRINGS
 published: '2015-04-18'
 column_slug: null

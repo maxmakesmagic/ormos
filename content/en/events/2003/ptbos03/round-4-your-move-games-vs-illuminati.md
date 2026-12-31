@@ -2,7 +2,6 @@
 id: hwe28ws8
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-4-your-move-games-vs-illuminati
 title: 'Round 4: Your Move Games vs. Illuminati'
 published: null
 column_slug: null

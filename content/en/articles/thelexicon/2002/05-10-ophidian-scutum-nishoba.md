@@ -2,7 +2,6 @@
 id: q2n5vrnh
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/05-10-ophidian-scutum-nishoba
 title: o·phid·i·an, scu·tum, ni·sho·ba
 published: '2002-05-10'
 column_slug: thelexicon

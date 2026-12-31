@@ -2,7 +2,6 @@
 id: thp1e7ne
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-3-standings
 title: Round 3 Standings
 published: '2018-07-26'
 column_slug: null

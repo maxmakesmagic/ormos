@@ -2,7 +2,6 @@
 id: 7mq58xd0
 kind: event
 lang: it
-path: /it/events/2015/gppoa15/round-1-results
 title: Round 1 Results
 published: '2015-11-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p57bznk7
 kind: event
 lang: en
-path: /en/events/2009/geneva07-invitations/2007-pro-tourgeneva
 title: 2007 Pro Tour–Geneva
 published: null
 column_slug: null

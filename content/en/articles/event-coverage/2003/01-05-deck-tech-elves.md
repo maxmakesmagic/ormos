@@ -2,7 +2,6 @@
 id: 0z765rhr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-deck-tech-elves
 title: 'Deck Tech: Elves!'
 published: '2003-01-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w01aq1xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/07-21-grand-prix-columbusround-2-pairings
 title: Grand Prix ColumbusRound 2 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7n39e0hn
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/10-21-david-ochoa-vs
 title: 準決勝：鏡なんて壊すほどDavid Ochoa(アメリカ) vs. 渡辺 雄也(日本)
 published: '2012-10-21'
 column_slug: event-coverage

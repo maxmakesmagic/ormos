@@ -2,7 +2,6 @@
 id: 4xn2jdc3
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/06-26-the-origins-of-an-elf-deck
 title: The Origins of an Elf Deck
 published: '2015-06-26'
 column_slug: top-decks

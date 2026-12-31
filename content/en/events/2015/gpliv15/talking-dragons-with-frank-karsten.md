@@ -2,7 +2,6 @@
 id: ddbe62ra
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/talking-dragons-with-frank-karsten
 title: Talking Dragons with Frank Karsten
 published: '2015-03-08'
 column_slug: null

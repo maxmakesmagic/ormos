@@ -2,7 +2,6 @@
 id: q50cpa46
 kind: event
 lang: fr
-path: /fr/events/2003/natcan03/demi-finale-guillaume-daoust-contre-nathon-braymore
 title: 'Demi-Finale : Guillaume Daoust contre Nathon Braymore'
 published: null
 column_slug: null

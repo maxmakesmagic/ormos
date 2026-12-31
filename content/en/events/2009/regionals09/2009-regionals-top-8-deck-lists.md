@@ -2,7 +2,6 @@
 id: gt096hh9
 kind: event
 lang: en
-path: /en/events/2009/regionals09/2009-regionals-top-8-deck-lists
 title: 2009 Regionals Top 8 Deck Lists
 published: null
 column_slug: null

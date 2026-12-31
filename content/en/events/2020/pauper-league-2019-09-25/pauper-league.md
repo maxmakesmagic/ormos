@@ -2,7 +2,6 @@
 id: gb37khnp
 kind: event
 lang: en
-path: /en/events/2020/pauper-league-2019-09-25/pauper-league
 title: Pauper League
 published: '2019-09-25'
 column_slug: null

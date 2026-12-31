@@ -2,7 +2,6 @@
 id: v4k9h0km
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-13-pairings
 title: 'Round 13: Pairings'
 published: null
 column_slug: null

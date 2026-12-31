@@ -2,7 +2,6 @@
 id: 5rhphaz5
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2012/10-01-scrubbed-mind
 title: Scrubbed Mind
 published: '2012-10-01'
 column_slug: from-the-lab

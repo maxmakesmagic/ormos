@@ -2,7 +2,6 @@
 id: hpe70gze
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-japan-national-championship-invitation-list
 title: 2009 Japan National Championship Invitation List
 published: null
 column_slug: event-coverage

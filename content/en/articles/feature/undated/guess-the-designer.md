@@ -2,7 +2,6 @@
 id: zd97774f
 kind: article
 lang: en
-path: /en/articles/feature/undated/guess-the-designer
 title: Guess the Designer
 published: null
 column_slug: feature

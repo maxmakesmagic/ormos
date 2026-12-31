@@ -2,7 +2,6 @@
 id: 9362hyjv
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-12-wallpaper-of-the-week-distress
 title: 'Wallpaper of the Week: Distress'
 published: '2011-08-12'
 column_slug: arcana

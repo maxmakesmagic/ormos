@@ -2,7 +2,6 @@
 id: s7n3f82y
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/judge-list
 title: Judge List
 published: null
 column_slug: event-coverage

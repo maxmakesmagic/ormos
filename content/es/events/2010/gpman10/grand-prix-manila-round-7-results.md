@@ -2,7 +2,6 @@
 id: b4jfy9qe
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-7-results
 title: Grand Prix-Manila Round 7 Results
 published: '2010-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6ba3y9rj
 kind: event
 lang: de
-path: /de/events/2007/gpnott05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

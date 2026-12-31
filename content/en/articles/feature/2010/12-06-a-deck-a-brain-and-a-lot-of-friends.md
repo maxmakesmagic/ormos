@@ -2,7 +2,6 @@
 id: vpt032cs
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-06-a-deck-a-brain-and-a-lot-of-friends
 title: A Deck, a Brain, and a Lot of Friends
 published: '2010-12-06'
 column_slug: feature

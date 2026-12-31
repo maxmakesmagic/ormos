@@ -2,7 +2,6 @@
 id: kdag8dwj
 kind: event
 lang: en
-path: /en/events/2017/competitive-vintage-constructed-league-2017-09-29/competitive-vintage-constructed-league
 title: Competitive Vintage Constructed League
 published: '2017-09-29'
 column_slug: null

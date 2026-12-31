@@ -2,7 +2,6 @@
 id: 5c0wf8aj
 kind: article
 lang: en
-path: /en/articles/feature/1999/10-21-keeping-your-cool
 title: Keeping your Cool
 published: '1999-10-21'
 column_slug: feature

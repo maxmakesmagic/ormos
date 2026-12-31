@@ -2,7 +2,6 @@
 id: ngs0y51p
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/01-06-writing-comics
 title: Writing Comics
 published: '2010-01-06'
 column_slug: savortheflavor

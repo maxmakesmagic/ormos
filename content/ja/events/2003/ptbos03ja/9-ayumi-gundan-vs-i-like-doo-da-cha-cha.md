@@ -2,7 +2,6 @@
 id: m9dmmq1s
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/9-ayumi-gundan-vs-i-like-doo-da-cha-cha
 title: 'ラウンド 9: Ayumi Gundan vs I like doo da cha cha'
 published: null
 column_slug: null

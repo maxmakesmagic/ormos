@@ -2,7 +2,6 @@
 id: h84gtygw
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-15-comprehensive-rules-changes
 title: Comprehensive Rules Changes
 published: '2021-07-15'
 column_slug: announcements

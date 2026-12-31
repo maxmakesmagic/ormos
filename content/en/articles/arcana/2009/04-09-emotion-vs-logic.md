@@ -2,7 +2,6 @@
 id: 7y95g021
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-09-emotion-vs-logic
 title: Emotion vs. Logic
 published: '2009-04-09'
 column_slug: arcana

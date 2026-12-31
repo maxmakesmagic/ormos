@@ -2,7 +2,6 @@
 id: 7b7t7g2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-round-12-results
 title: Round 12 Results
 published: '2008-02-24'
 column_slug: event-coverage

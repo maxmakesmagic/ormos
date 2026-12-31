@@ -2,7 +2,6 @@
 id: mnewdgvs
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-11-grand-prix-kitakyushu-event-information
 title: Grand Prix Kitakyūshū Event Information
 published: '2013-07-11'
 column_slug: feature

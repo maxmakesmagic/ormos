@@ -2,7 +2,6 @@
 id: 29s32bs4
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2015/12-16-round-5-standings-by-player
 title: Round 5 Standings (by Player)
 published: '2015-12-16'
 column_slug: event-coverage

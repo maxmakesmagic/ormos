@@ -2,7 +2,6 @@
 id: zw5km1h9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/09-12-round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2015-09-12'
 column_slug: event-coverage

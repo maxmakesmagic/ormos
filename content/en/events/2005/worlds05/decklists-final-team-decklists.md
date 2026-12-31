@@ -2,7 +2,6 @@
 id: 0gdtpyqg
 kind: event
 lang: en
-path: /en/events/2005/worlds05/decklists-final-team-decklists
 title: 'Decklists: Final Team Decklists'
 published: null
 column_slug: null

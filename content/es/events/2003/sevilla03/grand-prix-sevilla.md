@@ -2,7 +2,6 @@
 id: 34t7v3g5
 kind: event
 lang: es
-path: /es/events/2003/sevilla03/grand-prix-sevilla
 title: Grand Prix - Sevilla
 published: null
 column_slug: null

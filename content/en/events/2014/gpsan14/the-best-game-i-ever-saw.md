@@ -2,7 +2,6 @@
 id: fjtaetka
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/the-best-game-i-ever-saw
 title: THE BEST GAME I EVER SAW
 published: '2014-11-02'
 column_slug: null

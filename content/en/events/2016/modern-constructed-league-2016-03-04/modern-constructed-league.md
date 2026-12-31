@@ -2,7 +2,6 @@
 id: ghpdty6a
 kind: event
 lang: en
-path: /en/events/2016/modern-constructed-league-2016-03-04/modern-constructed-league
 title: Modern Constructed League
 published: '2016-03-04'
 column_slug: null

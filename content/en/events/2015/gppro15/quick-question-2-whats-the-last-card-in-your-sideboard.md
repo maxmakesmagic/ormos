@@ -2,7 +2,6 @@
 id: hsb5p6bq
 kind: event
 lang: en
-path: /en/events/2015/gppro15/quick-question-2-whats-the-last-card-in-your-sideboard
 title: 'Quick Question 2: What''s The Last Card In Your Sideboard?'
 published: '2015-06-20'
 column_slug: null

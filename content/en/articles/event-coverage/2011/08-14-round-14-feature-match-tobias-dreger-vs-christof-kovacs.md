@@ -2,7 +2,6 @@
 id: x2rqw0nn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-14-round-14-feature-match-tobias-dreger-vs-christof-kovacs
 title: 'Round 14: Feature Match - Tobias Dreger vs. Christof Kovacs'
 published: '2011-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c0s65ab5
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

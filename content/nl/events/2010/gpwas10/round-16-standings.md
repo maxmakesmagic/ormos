@@ -2,7 +2,6 @@
 id: 406x4p59
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-16-standings
 title: Round 16 Standings
 published: '2010-05-22'
 column_slug: null

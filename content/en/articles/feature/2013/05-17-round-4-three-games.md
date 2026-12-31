@@ -2,7 +2,6 @@
 id: 6jrc11cj
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-round-4-three-games
 title: 'Round 4: Three "Games"'
 published: '2013-05-17'
 column_slug: feature

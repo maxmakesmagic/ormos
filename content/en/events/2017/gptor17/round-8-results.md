@@ -2,7 +2,6 @@
 id: 7h4ywn0f
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-07-22'
 column_slug: null

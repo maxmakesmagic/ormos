@@ -2,7 +2,6 @@
 id: 90ms7tsd
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-08-meet-team-mexico
 title: Meet Team Mexico
 published: '2016-02-08'
 column_slug: magic-lifestyle

@@ -2,7 +2,6 @@
 id: ec6m44cv
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/04-06-the-drownyard-temple
 title: The Drownyard Temple
 published: '2016-04-06'
 column_slug: magic-story

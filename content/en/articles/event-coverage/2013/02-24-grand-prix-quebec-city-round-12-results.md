@@ -2,7 +2,6 @@
 id: 73cx23tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-24-grand-prix-quebec-city-round-12-results
 title: Grand Prix Quebec City Round 12 Results
 published: '2013-02-24'
 column_slug: event-coverage

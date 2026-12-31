@@ -2,7 +2,6 @@
 id: 1mksy039
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-29-wallpaper-of-the-week-karn-liberated
 title: 'Wallpaper of the Week: Karn Liberated'
 published: '2011-04-29'
 column_slug: arcana

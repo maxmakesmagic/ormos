@@ -2,7 +2,6 @@
 id: 87nacm1c
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/nova-burns-brightest-in-atlanta
 title: Nova Burns Brightest in Atlanta!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cp2wjksg
 kind: event
 lang: en
-path: /en/events/2003/euro03/semifinals-jussi-salovaara-vs-nicolai-herzog
 title: 'Semifinals: Jussi Salovaara vs. Nicolai Herzog'
 published: null
 column_slug: null

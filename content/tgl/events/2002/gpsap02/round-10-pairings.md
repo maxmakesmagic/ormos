@@ -2,7 +2,6 @@
 id: dr8gvgws
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

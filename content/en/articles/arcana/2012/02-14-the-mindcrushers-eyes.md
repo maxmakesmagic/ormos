@@ -2,7 +2,6 @@
 id: 0eh9e1c9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/02-14-the-mindcrushers-eyes
 title: The Mindcrusher's Eyes
 published: '2012-02-14'
 column_slug: arcana

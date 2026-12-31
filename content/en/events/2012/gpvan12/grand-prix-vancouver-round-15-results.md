@@ -2,7 +2,6 @@
 id: 9x7qkqxg
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-15-results
 title: Grand Prix Vancouver Round 15 Results
 published: '2012-06-24'
 column_slug: null

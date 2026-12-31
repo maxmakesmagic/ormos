@@ -2,7 +2,6 @@
 id: 5h8rj2t1
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-1-results-blue-bracket
 title: Round 1 Results (Blue Bracket)
 published: null
 column_slug: null

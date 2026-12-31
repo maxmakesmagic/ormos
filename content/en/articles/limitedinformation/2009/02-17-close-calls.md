@@ -2,7 +2,6 @@
 id: k1hv59qk
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/02-17-close-calls
 title: Close Calls
 published: '2009-02-17'
 column_slug: limitedinformation

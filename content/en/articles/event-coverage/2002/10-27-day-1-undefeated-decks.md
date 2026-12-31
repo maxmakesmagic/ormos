@@ -2,7 +2,6 @@
 id: cncb7j9v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2002-10-27'
 column_slug: event-coverage

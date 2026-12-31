@@ -2,7 +2,6 @@
 id: 1z3m6f9x
 kind: event
 lang: es
-path: /es/events/2008/gpman08/grand-prix-manila-final-standings
 title: Grand Prix-Manila Final Standings
 published: null
 column_slug: null

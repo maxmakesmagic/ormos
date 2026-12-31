@@ -2,7 +2,6 @@
 id: 8m8evm69
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-team-semifinals-no-help-there-japan-vs-team-america
 title: '2008 WORLDS TEAM SEMIFINALS: NO HELP THERE - JAPAN VS TEAM AMERICA'
 published: '2008-12-15'
 column_slug: null

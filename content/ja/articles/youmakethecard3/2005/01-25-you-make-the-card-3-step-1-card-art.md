@@ -2,7 +2,6 @@
 id: fstbn0gs
 kind: article
 lang: ja
-path: /ja/articles/youmakethecard3/2005/01-25-you-make-the-card-3-step-1-card-art
 title: 第３回「カードを作るのは君だ！」
 published: '2005-01-25'
 column_slug: youmakethecard3

@@ -2,7 +2,6 @@
 id: vdme63z2
 kind: article
 lang: en
-path: /en/articles/feature/2015/03-10-our-vision-for-magic-events
 title: Our Vision For Magic Events
 published: '2015-03-10'
 column_slug: feature

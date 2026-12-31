@@ -2,7 +2,6 @@
 id: zfjecq96
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/12-09-magic-in-the-hoodie
 title: Magic in the Hoodie
 published: '2013-12-09'
 column_slug: daily-deck

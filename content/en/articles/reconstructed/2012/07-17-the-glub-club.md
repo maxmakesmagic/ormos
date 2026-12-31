@@ -2,7 +2,6 @@
 id: 3zxjsxyv
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/07-17-the-glub-club
 title: The Glub Club
 published: '2012-07-17'
 column_slug: reconstructed

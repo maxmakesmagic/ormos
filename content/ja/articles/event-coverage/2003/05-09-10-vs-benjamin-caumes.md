@@ -2,7 +2,6 @@
 id: 2v3fzy06
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-10-vs-benjamin-caumes
 title: 'ラウンド 10: 大礒 vs Benjamin Caumes'
 published: '2003-05-09'
 column_slug: event-coverage

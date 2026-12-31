@@ -2,7 +2,6 @@
 id: 4x9y2zbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-sideboard-online-event-coverage-9
 title: Sideboard Online Event Coverage
 published: '2015-12-18'
 column_slug: event-coverage

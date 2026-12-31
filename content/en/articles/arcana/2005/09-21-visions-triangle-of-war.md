@@ -2,7 +2,6 @@
 id: f3pc2f36
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-21-visions-triangle-of-war
 title: Visions' Triangle of War
 published: '2005-09-21'
 column_slug: arcana

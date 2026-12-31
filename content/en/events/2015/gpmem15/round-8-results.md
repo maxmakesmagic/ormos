@@ -2,7 +2,6 @@
 id: tct2nkqd
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/round-8-results
 title: ROUND 8 RESULTS
 published: '2015-02-21'
 column_slug: null

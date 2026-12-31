@@ -2,7 +2,6 @@
 id: qqg3n1t3
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-world-championships-invitation-list
 title: 2011 World Championships Invitation List
 published: null
 column_slug: event-coverage

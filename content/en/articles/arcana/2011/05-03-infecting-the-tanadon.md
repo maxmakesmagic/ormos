@@ -2,7 +2,6 @@
 id: 4bz7xcx6
 kind: article
 lang: en
-path: /en/articles/arcana/2011/05-03-infecting-the-tanadon
 title: Infecting the Tanadon
 published: '2011-05-03'
 column_slug: arcana

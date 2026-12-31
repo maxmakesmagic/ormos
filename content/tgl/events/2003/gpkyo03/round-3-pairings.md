@@ -2,7 +2,6 @@
 id: n24nsfcs
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

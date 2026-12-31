@@ -2,7 +2,6 @@
 id: 7wh49tf8
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-2-justin-gary-vs-bob-maher
 title: 'Round 2: Justin Gary vs. Bob Maher'
 published: null
 column_slug: null

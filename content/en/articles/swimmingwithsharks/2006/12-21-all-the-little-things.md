@@ -2,7 +2,6 @@
 id: 2wdqt3jh
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/12-21-all-the-little-things
 title: All the Little Things...
 published: '2006-12-21'
 column_slug: swimmingwithsharks

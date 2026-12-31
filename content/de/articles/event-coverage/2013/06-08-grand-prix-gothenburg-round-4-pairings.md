@@ -2,7 +2,6 @@
 id: cbv8h4m3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-08-grand-prix-gothenburg-round-4-pairings
 title: Grand Prix Gothenburg Round 4 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

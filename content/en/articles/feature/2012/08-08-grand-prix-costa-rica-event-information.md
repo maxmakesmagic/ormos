@@ -2,7 +2,6 @@
 id: shy4hr31
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-08-grand-prix-costa-rica-event-information
 title: Grand Prix Costa Rica Event Information
 published: '2012-08-08'
 column_slug: feature

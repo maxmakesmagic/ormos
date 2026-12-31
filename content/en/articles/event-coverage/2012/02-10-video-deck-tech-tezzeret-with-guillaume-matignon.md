@@ -2,7 +2,6 @@
 id: bcc06j3e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-video-deck-tech-tezzeret-with-guillaume-matignon
 title: 'Video Deck Tech: Tezzeret with Guillaume Matignon'
 published: '2012-02-10'
 column_slug: event-coverage

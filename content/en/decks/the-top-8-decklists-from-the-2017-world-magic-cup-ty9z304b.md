@@ -2,7 +2,6 @@
 id: ty9z304b
 kind: deck
 lang: en
-path: /en/decks/the-top-8-decklists-from-the-2017-world-magic-cup-ty9z304b
 title: The Top 8 Decklists from the 2017 World Magic Cup
 published: 2017-12-02
 event_code: null

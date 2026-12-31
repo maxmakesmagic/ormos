@@ -2,7 +2,6 @@
 id: z51vyb05
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-30-cephalid-breakfast
 title: Cephalid Breakfast
 published: '2011-03-30'
 column_slug: feature

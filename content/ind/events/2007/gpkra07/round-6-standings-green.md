@@ -2,7 +2,6 @@
 id: en9fs7xe
 kind: event
 lang: ind
-path: /ind/events/2007/gpkra07/round-6-standings-green
 title: Round 6 Standings (Green)
 published: null
 column_slug: null

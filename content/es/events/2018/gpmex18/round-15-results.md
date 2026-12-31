@@ -2,7 +2,6 @@
 id: wn8wm3c9
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-15-results
 title: Round 15 Results
 published: '2018-10-04'
 column_slug: null

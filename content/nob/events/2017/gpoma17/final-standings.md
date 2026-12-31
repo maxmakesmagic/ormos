@@ -2,7 +2,6 @@
 id: knrjptgr
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/final-standings
 title: Final Standings
 published: '2017-06-05'
 column_slug: null

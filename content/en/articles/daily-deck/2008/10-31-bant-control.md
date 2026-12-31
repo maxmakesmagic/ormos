@@ -2,7 +2,6 @@
 id: t596wqf4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-31-bant-control
 title: Bant Control
 published: '2008-10-31'
 column_slug: daily-deck

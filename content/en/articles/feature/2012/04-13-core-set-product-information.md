@@ -2,7 +2,6 @@
 id: mkdkpede
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-13-core-set-product-information
 title: Core Set Product Information
 published: '2012-04-13'
 column_slug: feature

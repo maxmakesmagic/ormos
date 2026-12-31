@@ -2,7 +2,6 @@
 id: c0rbhv3e
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-4-white-standings
 title: ROUND 4 WHITE STANDINGS
 published: '2015-08-15'
 column_slug: null

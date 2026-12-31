@@ -2,7 +2,6 @@
 id: gxm1t70g
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-07-getting-to-know-your-magic-online-client
 title: Getting to Know Your Magic Online Client
 published: '2014-07-07'
 column_slug: magiconline

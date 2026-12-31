@@ -2,7 +2,6 @@
 id: 0db17ze4
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/02-12-twincasting-call-in-san-diego
 title: Twincasting Call in San Diego
 published: '2010-02-12'
 column_slug: theweekthatwas

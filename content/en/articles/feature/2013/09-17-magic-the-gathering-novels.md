@@ -2,7 +2,6 @@
 id: pf3gg021
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-17-magic-the-gathering-novels
 title: 'Magic: The Gathering Novels'
 published: '2013-09-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 07keg8th
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/deck-tech-through-the-breach
 title: 'DECK TECH: THROUGH THE BREACH'
 published: '2014-11-16'
 column_slug: null

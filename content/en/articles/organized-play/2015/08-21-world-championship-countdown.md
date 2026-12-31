@@ -2,7 +2,6 @@
 id: 70wqxcjc
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/08-21-world-championship-countdown
 title: World Championship Countdown
 published: '2015-08-21'
 column_slug: organized-play

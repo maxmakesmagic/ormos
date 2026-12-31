@@ -2,7 +2,6 @@
 id: 1tyh2f0q
 kind: event
 lang: en
-path: /en/events/2018/gpden18/highlights-of-grand-prix-denver-day-1
 title: Highlights of Grand Prix Denver Day 1
 published: '2018-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b19tqcph
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/03-23-mirror-gallery
 title: Mirror Gallery
 published: '2005-03-23'
 column_slug: singlecardstrategies

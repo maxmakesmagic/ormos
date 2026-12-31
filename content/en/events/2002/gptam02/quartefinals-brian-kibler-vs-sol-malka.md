@@ -2,7 +2,6 @@
 id: dcnmgggf
 kind: event
 lang: en
-path: /en/events/2002/gptam02/quartefinals-brian-kibler-vs-sol-malka
 title: 'Quartefinals: Brian Kibler vs. Sol Malka'
 published: null
 column_slug: null

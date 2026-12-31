@@ -2,7 +2,6 @@
 id: jtp1vsec
 kind: event
 lang: it
-path: /it/events/2007/itnat07/italy-national-champion-crowned
 title: Italy National Champion Crowned!
 published: null
 column_slug: null

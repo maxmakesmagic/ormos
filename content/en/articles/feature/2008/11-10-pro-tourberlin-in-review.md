@@ -2,7 +2,6 @@
 id: 9zev6nmq
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-10-pro-tourberlin-in-review
 title: Pro Tour–Berlin in Review
 published: '2008-11-10'
 column_slug: feature

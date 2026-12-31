@@ -2,7 +2,6 @@
 id: 5hxjnw2p
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

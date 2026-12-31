@@ -2,7 +2,6 @@
 id: zvbp4w5a
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-8-results
 title: 2008 Grand Prix–Denver Round 8 Results
 published: '2008-08-09'
 column_slug: event-coverage

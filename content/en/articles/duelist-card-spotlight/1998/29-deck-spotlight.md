@@ -2,7 +2,6 @@
 id: b915eb81
 kind: article
 lang: en
-path: /en/articles/duelist-card-spotlight/1998/29-deck-spotlight
 title: 'Deck Spotlight: Featuring Jackalope Herd'
 published: '1998'
 column_slug: duelist-card-spotlight

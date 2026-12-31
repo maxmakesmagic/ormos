@@ -2,7 +2,6 @@
 id: jx26jw7t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/12-01-grand-prix-vienna-2013-round-15-pairings
 title: Grand Prix Vienna 2013 Round 15 Pairings
 published: '2013-12-01'
 column_slug: event-coverage

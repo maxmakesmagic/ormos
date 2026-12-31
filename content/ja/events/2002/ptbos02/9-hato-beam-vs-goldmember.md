@@ -2,7 +2,6 @@
 id: ed9w7gzr
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/9-hato-beam-vs-goldmember
 title: 'ラウンド 9: Hato Beam vs. Goldmember'
 published: null
 column_slug: null

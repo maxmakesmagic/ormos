@@ -2,7 +2,6 @@
 id: g5d6m48c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-jon-finkel-vs-alan-comer
 title: 'Round 13 Feature Match: Jon Finkel vs. Alan Comer'
 published: '2000-01-01'
 column_slug: event-coverage

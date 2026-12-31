@@ -2,7 +2,6 @@
 id: jkpa3cra
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-draft-1-rob-dougherty
 title: 'Draft 1: Rob Dougherty'
 published: '2003-05-08'
 column_slug: event-coverage

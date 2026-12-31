@@ -2,7 +2,6 @@
 id: b7ajggy7
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-round-8-green-results
 title: Grand Prix Utrecht Round 8 Green Results
 published: '2013-03-16'
 column_slug: null

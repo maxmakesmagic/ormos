@@ -2,7 +2,6 @@
 id: 3k1xa9hr
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-30-magic-online-community-cup
 title: Magic Online Community Cup
 published: '2010-04-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vm93rg0x
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-06-top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-04-06'
 column_slug: feature

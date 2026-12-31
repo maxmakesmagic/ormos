@@ -2,7 +2,6 @@
 id: m3nhq2jf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-01-draft-report-draft-2-pod-3
 title: 'Draft Report: Draft 2- Pod 3 藤田 修'
 published: '2005-12-01'
 column_slug: event-coverage

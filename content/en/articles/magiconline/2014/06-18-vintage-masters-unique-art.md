@@ -2,7 +2,6 @@
 id: c1kvmf19
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-18-vintage-masters-unique-art
 title: Vintage Masters Unique Art
 published: '2014-06-18'
 column_slug: magiconline

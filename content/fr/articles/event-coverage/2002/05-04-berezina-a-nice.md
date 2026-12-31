@@ -2,7 +2,6 @@
 id: jm1ap8p1
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/05-04-berezina-a-nice
 title: Berezina à Nice
 published: '2002-05-04'
 column_slug: event-coverage

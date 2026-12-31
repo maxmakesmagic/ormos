@@ -2,7 +2,6 @@
 id: rfcpmkj2
 kind: event
 lang: it
-path: /it/events/2017/gpman17/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-06-03'
 column_slug: null

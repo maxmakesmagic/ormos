@@ -2,7 +2,6 @@
 id: qh650g6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-sealed-grinders
 title: Sealed Grinders
 published: '2010-07-23'
 column_slug: event-coverage

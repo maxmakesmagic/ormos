@@ -2,7 +2,6 @@
 id: v87myts5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-top-8-vintage-player-profiles
 title: Top 8 Vintage – Player Profiles
 published: '2011-08-05'
 column_slug: event-coverage

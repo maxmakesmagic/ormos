@@ -2,7 +2,6 @@
 id: 6j87p61q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/02-03-kessig-curse-run
 title: Kessig Curse Run
 published: '2012-02-03'
 column_slug: daily-deck

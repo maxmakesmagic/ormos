@@ -2,7 +2,6 @@
 id: n2mqq67s
 kind: event
 lang: de
-path: /de/events/2020/gpmel18/round-2-standings
 title: Round 2 Standings
 published: '2018-11-15'
 column_slug: null

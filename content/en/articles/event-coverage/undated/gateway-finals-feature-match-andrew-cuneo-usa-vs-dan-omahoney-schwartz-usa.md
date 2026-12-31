@@ -2,7 +2,6 @@
 id: 318vdz06
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-finals-feature-match-andrew-cuneo-usa-vs-dan-omahoney-schwartz-usa
 title: 'Gateway Finals Feature Match: Andrew Cuneo (USA) vs. Dan O''Mahoney-Schwartz
   (USA)'
 published: null

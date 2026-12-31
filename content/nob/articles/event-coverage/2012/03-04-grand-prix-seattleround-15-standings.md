@@ -2,7 +2,6 @@
 id: vxjpvqt9
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/03-04-grand-prix-seattleround-15-standings
 title: Grand Prix SeattleRound 15 Standings
 published: '2012-03-04'
 column_slug: event-coverage

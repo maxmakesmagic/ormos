@@ -2,7 +2,6 @@
 id: erdkjxag
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-01-khans-of-tarkir-trailer-video
 title: Khans of Tarkir Trailer Video
 published: '2014-09-01'
 column_slug: feature

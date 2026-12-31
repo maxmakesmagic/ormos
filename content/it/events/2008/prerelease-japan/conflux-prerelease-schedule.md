@@ -2,7 +2,6 @@
 id: fdkc2rhd
 kind: event
 lang: it
-path: /it/events/2008/prerelease-japan/conflux-prerelease-schedule
 title: Conflux Prerelease Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1z8f4px9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-08-2005-magic-invitational-judges-pick
 title: 2005 Magic Invitational Judges Pick
 published: '2005-03-08'
 column_slug: event-coverage

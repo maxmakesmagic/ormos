@@ -2,7 +2,6 @@
 id: sndapz30
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-7-steven-wolfman-vs-brian-kibler
 title: 'Round 7: Steven Wolfman vs. Brian Kibler'
 published: null
 column_slug: null

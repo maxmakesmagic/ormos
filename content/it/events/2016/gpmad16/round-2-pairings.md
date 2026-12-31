@@ -2,7 +2,6 @@
 id: kx8m87ef
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-12-03'
 column_slug: null

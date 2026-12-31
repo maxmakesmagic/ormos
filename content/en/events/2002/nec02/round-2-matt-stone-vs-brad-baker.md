@@ -2,7 +2,6 @@
 id: a7bwxp95
 kind: event
 lang: en
-path: /en/events/2002/nec02/round-2-matt-stone-vs-brad-baker
 title: 'Round 2: Matt Stone vs. Brad Baker'
 published: null
 column_slug: null

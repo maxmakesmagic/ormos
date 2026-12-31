@@ -2,7 +2,6 @@
 id: yge0cj4x
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

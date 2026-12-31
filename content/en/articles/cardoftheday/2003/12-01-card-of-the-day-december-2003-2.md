@@ -2,7 +2,6 @@
 id: z1gtnn2w
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2003/12-01-card-of-the-day-december-2003-2
 title: Card of the Day - December, 2003
 published: '2003-12-01'
 column_slug: cardoftheday

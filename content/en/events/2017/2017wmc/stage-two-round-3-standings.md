@@ -2,7 +2,6 @@
 id: ftqw11g4
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/stage-two-round-3-standings
 title: STAGE TWO ROUND 3 STANDINGS
 published: '2017-12-02'
 column_slug: null

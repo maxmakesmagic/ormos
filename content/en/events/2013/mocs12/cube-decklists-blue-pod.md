@@ -2,7 +2,6 @@
 id: 2j1smkcf
 kind: event
 lang: en
-path: /en/events/2013/mocs12/cube-decklists-blue-pod
 title: 'Cube Decklists: Blue Pod'
 published: '2013-03-22'
 column_slug: null

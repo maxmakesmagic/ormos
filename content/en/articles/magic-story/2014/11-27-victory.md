@@ -2,7 +2,6 @@
 id: bp0p7ajv
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/11-27-victory
 title: Victory
 published: '2014-11-27'
 column_slug: magic-story

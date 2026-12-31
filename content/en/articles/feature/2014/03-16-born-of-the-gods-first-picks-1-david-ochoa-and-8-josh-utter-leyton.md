@@ -2,7 +2,6 @@
 id: sgxasp0j
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-born-of-the-gods-first-picks-1-david-ochoa-and-8-josh-utter-leyton
 title: 'BORN OF THE GODS FIRST PICKS #1 - DAVID OCHOA AND (8) JOSH UTTER-LEYTON'
 published: '2014-03-16'
 column_slug: feature

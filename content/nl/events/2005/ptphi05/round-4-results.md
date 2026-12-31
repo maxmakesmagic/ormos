@@ -2,7 +2,6 @@
 id: t3ympras
 kind: event
 lang: nl
-path: /nl/events/2005/ptphi05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

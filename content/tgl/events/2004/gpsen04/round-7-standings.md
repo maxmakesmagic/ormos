@@ -2,7 +2,6 @@
 id: jyq16t3s
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vwpv5rfq
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-2-results
 title: ROUND 2 RESULTS
 published: '2016-06-11'
 column_slug: event-coverage

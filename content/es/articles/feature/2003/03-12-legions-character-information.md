@@ -2,7 +2,6 @@
 id: bs5wd2wd
 kind: article
 lang: es
-path: /es/articles/feature/2003/03-12-legions-character-information
 title: Información de personajes
 published: '2003-03-12'
 column_slug: feature

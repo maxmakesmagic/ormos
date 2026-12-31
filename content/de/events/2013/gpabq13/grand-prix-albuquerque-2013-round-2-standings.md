@@ -2,7 +2,6 @@
 id: tppzf2cw
 kind: event
 lang: de
-path: /de/events/2013/gpabq13/grand-prix-albuquerque-2013-round-2-standings
 title: Grand Prix Albuquerque 2013 Round 2 Standings
 published: '2013-11-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jtt8f41t
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/06-28-summer-good
 title: Summer Good
 published: '2006-06-28'
 column_slug: houseofcards

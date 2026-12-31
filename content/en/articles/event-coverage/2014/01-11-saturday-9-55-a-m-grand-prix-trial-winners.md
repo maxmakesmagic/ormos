@@ -2,7 +2,6 @@
 id: pagebnfx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-saturday-9-55-a-m-grand-prix-trial-winners
 title: Saturday, 9:55 a.m. – Grand Prix Trial Winners
 published: '2014-01-11'
 column_slug: event-coverage

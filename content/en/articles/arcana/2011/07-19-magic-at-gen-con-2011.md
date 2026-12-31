@@ -2,7 +2,6 @@
 id: 11d1wbkq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-19-magic-at-gen-con-2011
 title: Magic at Gen Con 2011
 published: '2011-07-19'
 column_slug: arcana

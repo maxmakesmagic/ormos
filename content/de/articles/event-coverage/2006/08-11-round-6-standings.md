@@ -2,7 +2,6 @@
 id: ag2n70bs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-6-standings
 title: Round 6 Standings
 published: '2006-08-11'
 column_slug: event-coverage

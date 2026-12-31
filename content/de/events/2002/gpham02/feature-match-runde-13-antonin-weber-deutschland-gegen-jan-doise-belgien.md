@@ -2,7 +2,6 @@
 id: 8yh5rsrq
 kind: event
 lang: de
-path: /de/events/2002/gpham02/feature-match-runde-13-antonin-weber-deutschland-gegen-jan-doise-belgien
 title: 'Feature Match Runde 13: Antonin Weber (Deutschland) gegen Jan Doise (Belgien)'
 published: null
 column_slug: null

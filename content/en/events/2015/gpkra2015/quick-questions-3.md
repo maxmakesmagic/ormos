@@ -2,7 +2,6 @@
 id: 0sjvnfs4
 kind: event
 lang: en
-path: /en/events/2015/gpkra2015/quick-questions-3
 title: 'QUICK QUESTIONS #3'
 published: '2015-04-18'
 column_slug: null

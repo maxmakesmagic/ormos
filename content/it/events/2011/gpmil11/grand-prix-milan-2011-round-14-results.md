@@ -2,7 +2,6 @@
 id: dkbq1zrk
 kind: event
 lang: it
-path: /it/events/2011/gpmil11/grand-prix-milan-2011-round-14-results
 title: Grand Prix Milan 2011 Round 14 Results
 published: '2011-10-09'
 column_slug: null

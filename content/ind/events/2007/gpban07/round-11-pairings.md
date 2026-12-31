@@ -2,7 +2,6 @@
 id: k7xzkhwt
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

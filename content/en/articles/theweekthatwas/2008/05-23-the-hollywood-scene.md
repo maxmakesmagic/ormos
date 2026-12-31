@@ -2,7 +2,6 @@
 id: 7b8wabga
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/05-23-the-hollywood-scene
 title: The Hollywood Scene
 published: '2008-05-23'
 column_slug: theweekthatwas

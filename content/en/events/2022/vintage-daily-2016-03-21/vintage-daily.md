@@ -2,7 +2,6 @@
 id: 8kwxbanp
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2016-03-21/vintage-daily
 title: Vintage Daily
 published: '2016-03-21'
 column_slug: null

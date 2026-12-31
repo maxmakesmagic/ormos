@@ -2,7 +2,6 @@
 id: 89dn71k5
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

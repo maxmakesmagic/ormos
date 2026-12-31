@@ -2,7 +2,6 @@
 id: 7r1wmmzn
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-2-ancient-kavus-vs-team-outland-2002
 title: 'Round 2: Ancient Kavus vs. Team Outland 2002'
 published: null
 column_slug: null

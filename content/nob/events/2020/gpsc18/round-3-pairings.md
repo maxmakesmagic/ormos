@@ -2,7 +2,6 @@
 id: r6z9h4ra
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-01-04'
 column_slug: null

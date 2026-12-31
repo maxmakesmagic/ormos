@@ -2,7 +2,6 @@
 id: kzjgrtnm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-three-standings
 title: Round Three Standings
 published: '2000-01-01'
 column_slug: event-coverage

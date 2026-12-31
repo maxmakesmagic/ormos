@@ -2,7 +2,6 @@
 id: cy2n1ac3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-6-pairings-by-table
 title: Round 6 Pairings By Table
 published: '2015-12-16'
 column_slug: event-coverage

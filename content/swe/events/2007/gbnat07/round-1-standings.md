@@ -2,7 +2,6 @@
 id: xd5aqxnn
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q56sg3ea
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-25-arena-of-the-planeswalkers
 title: Arena of the Planeswalkers
 published: '2015-02-25'
 column_slug: arcana

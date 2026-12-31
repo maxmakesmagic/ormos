@@ -2,7 +2,6 @@
 id: 14fmce59
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2000-chicago-masters
 title: 2000 Chicago Masters
 published: '2000-01-01'
 column_slug: event-coverage

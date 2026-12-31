@@ -2,7 +2,6 @@
 id: 37djwf9j
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/09-02-see-the-unwritten
 title: See the Unwritten
 published: '2014-09-02'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: fypm9bfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-quarterfinals-kyle-goodman-vs-josh-tabak
 title: 'Quarterfinals: Kyle Goodman vs. Josh Tabak'
 published: '2003-06-29'
 column_slug: event-coverage

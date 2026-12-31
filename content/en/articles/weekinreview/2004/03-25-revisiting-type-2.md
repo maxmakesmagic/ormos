@@ -2,7 +2,6 @@
 id: j2p22bnr
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/03-25-revisiting-type-2
 title: Revisiting Type 2
 published: '2004-03-25'
 column_slug: weekinreview

@@ -2,7 +2,6 @@
 id: qd15beed
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-8-kai-budde-vs-dirk-baberowski
 title: 'Round 8: Kai Budde vs. Dirk Baberowski'
 published: null
 column_slug: null

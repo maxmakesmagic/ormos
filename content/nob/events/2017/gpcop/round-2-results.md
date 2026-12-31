@@ -2,7 +2,6 @@
 id: mnz0nke5
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-05-27'
 column_slug: null

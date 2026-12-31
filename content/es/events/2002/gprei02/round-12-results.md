@@ -2,7 +2,6 @@
 id: t54n8tna
 kind: event
 lang: es
-path: /es/events/2002/gprei02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

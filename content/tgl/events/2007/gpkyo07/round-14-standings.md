@@ -2,7 +2,6 @@
 id: a9stpzms
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

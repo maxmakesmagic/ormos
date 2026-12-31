@@ -2,7 +2,6 @@
 id: mf733txs
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

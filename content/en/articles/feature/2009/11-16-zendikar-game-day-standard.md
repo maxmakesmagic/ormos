@@ -2,7 +2,6 @@
 id: 7ttghcb1
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-16-zendikar-game-day-standard
 title: Zendikar Game Day Standard
 published: '2009-11-16'
 column_slug: feature

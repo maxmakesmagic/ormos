@@ -2,7 +2,6 @@
 id: n09se075
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-12-meet-immanuel-gerschenson
 title: Meet Immanuel Gerschenson
 published: '2015-09-12'
 column_slug: uncategorised

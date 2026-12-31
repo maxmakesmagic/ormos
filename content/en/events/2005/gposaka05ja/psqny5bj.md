@@ -2,7 +2,6 @@
 id: psqny5bj
 kind: event
 lang: en
-path: /en/events/2005/gposaka05ja/psqny5bj
 title: Untitled document
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 98p3z5rc
 kind: article
 lang: en
-path: /en/articles/feature/2003/12-19-wallpaper-of-the-week-aura-fracture
 title: 'Wallpaper of the Week: Aura Fracture'
 published: '2003-12-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nxdaxbf2
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-16-grand-prix-valencia-event-information
 title: Grand Prix Valencia Event Information
 published: '2013-08-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b8pynp42
 kind: article
 lang: en
-path: /en/articles/feature/undated/you-make-the-card-4-rules-bracket
 title: You Make the Card 4 – Rules Bracket
 published: null
 column_slug: feature

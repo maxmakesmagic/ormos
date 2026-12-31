@@ -2,7 +2,6 @@
 id: j31q9jxy
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-25-magic-online-announcements-september-25-2018
 title: Magic Online Announcements, September 25, 2018
 published: '2018-09-25'
 column_slug: magiconline

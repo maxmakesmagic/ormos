@@ -2,7 +2,6 @@
 id: mevw1r7z
 kind: event
 lang: en
-path: /en/events/2012/gpslc12/grand-prix-salt-lake-city-round-8-pairings
 title: Grand Prix Salt Lake City Round 8 Pairings
 published: '2012-03-31'
 column_slug: null

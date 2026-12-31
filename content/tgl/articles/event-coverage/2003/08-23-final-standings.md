@@ -2,7 +2,6 @@
 id: v1fqbyb0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/08-23-final-standings
 title: Final Standings
 published: '2003-08-23'
 column_slug: event-coverage

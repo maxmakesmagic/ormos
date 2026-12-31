@@ -2,7 +2,6 @@
 id: 3n0fawj4
 kind: event
 lang: en
-path: /en/events/2016/gprot16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jxsr8e15
 kind: event
 lang: pt
-path: /pt/events/2016/gpsao16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-07-02'
 column_slug: null

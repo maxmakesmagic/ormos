@@ -2,7 +2,6 @@
 id: kc62e85z
 kind: event
 lang: en
-path: /en/events/2015/2010wc/finals-theres-no-jace-like-guillaume
 title: 'Finals: There''s No Jace Like Guillaume'
 published: '2010-12-13'
 column_slug: null

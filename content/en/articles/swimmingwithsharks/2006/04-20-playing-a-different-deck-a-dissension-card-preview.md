@@ -2,7 +2,6 @@
 id: 5trqmgvz
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/04-20-playing-a-different-deck-a-dissension-card-preview
 title: 'Playing a Different Deck: A Dissension Card Preview'
 published: '2006-04-20'
 column_slug: swimmingwithsharks

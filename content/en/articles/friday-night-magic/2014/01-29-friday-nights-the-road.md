@@ -2,7 +2,6 @@
 id: vs2fac4s
 kind: article
 lang: en
-path: /en/articles/friday-night-magic/2014/01-29-friday-nights-the-road
 title: 'Friday Nights: “The Road”'
 published: '2014-01-29'
 column_slug: friday-night-magic

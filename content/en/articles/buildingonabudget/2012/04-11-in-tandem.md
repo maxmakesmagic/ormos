@@ -2,7 +2,6 @@
 id: qgmaenem
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/04-11-in-tandem
 title: In Tandem
 published: '2012-04-11'
 column_slug: buildingonabudget

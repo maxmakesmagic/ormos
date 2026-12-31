@@ -2,7 +2,6 @@
 id: dah3agjf
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-14-big-white
 title: Big White
 published: '2010-05-14'
 column_slug: feature

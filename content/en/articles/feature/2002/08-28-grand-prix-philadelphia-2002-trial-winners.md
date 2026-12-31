@@ -2,7 +2,6 @@
 id: s6x9d3ay
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-28-grand-prix-philadelphia-2002-trial-winners
 title: Grand Prix - Philadelphia 2002 Trial Winners
 published: '2002-08-28'
 column_slug: feature

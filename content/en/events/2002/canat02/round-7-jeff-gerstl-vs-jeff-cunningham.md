@@ -2,7 +2,6 @@
 id: pc9f66gk
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-7-jeff-gerstl-vs-jeff-cunningham
 title: 'Round 7: Jeff Gerstl vs. Jeff Cunningham'
 published: null
 column_slug: null

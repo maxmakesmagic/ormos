@@ -2,7 +2,6 @@
 id: rmqgjbp3
 kind: article
 lang: en
-path: /en/articles/ptq-top-8-decklists/2015/01-22-dragons-of-tarkir-ptq-roswell
 title: Dragons of Tarkir PTQ Roswell
 published: '2015-01-22'
 column_slug: ptq-top-8-decklists

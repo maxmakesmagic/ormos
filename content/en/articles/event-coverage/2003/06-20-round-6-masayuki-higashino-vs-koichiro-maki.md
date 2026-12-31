@@ -2,7 +2,6 @@
 id: vqa5kmkm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-6-masayuki-higashino-vs-koichiro-maki
 title: 'Round 6: Masayuki Higashino vs. Koichiro Maki'
 published: '2003-06-20'
 column_slug: event-coverage

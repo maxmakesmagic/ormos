@@ -2,7 +2,6 @@
 id: favqma4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-07-round-14-feature-match-2
 title: 'Round 14 Feature Match:'
 published: '2003-12-07'
 column_slug: event-coverage

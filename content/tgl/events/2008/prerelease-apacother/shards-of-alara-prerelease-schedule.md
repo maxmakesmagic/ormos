@@ -2,7 +2,6 @@
 id: 26d0664y
 kind: event
 lang: tgl
-path: /tgl/events/2008/prerelease-apacother/shards-of-alara-prerelease-schedule
 title: Shards of Alara Prerelease Schedule
 published: null
 column_slug: null

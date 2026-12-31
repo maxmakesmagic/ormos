@@ -2,7 +2,6 @@
 id: 0yx03x7f
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-12-the-greenseekers-travels
 title: The Greenseeker's Travels
 published: '2007-04-12'
 column_slug: arcana

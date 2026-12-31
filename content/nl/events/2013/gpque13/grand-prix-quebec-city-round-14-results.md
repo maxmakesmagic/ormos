@@ -2,7 +2,6 @@
 id: gx2eg27v
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-14-results
 title: Grand Prix Quebec City Round 14 Results
 published: '2013-02-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zvmm91kp
 kind: article
 lang: en
-path: /en/articles/feature/2022/10-04-kicking-off-magics-30th-anniversary-celebration
 title: Kicking off Magic's 30th Anniversary Celebration
 published: '2022-10-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: djsjwh8y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-18-round-4-standings-blue-bracket
 title: 'Round 4: Standings (Blue Bracket)'
 published: '2006-02-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d6rp6aw4
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-26-guardians-of-the-multiverse
 title: Guardians of the Multiverse
 published: '2014-06-26'
 column_slug: feature

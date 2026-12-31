@@ -2,7 +2,6 @@
 id: vk0x9j6d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-29-round-5-memories-ignited-visions-burst
 title: 'Round 5: Memories Ignited, Visions Burst'
 published: '2006-11-29'
 column_slug: event-coverage

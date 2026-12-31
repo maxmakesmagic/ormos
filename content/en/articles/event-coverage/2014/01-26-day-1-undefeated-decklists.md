@@ -2,7 +2,6 @@
 id: 5nvny55x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-day-1-undefeated-decklists
 title: Day 1 Undefeated Decklists
 published: '2014-01-26'
 column_slug: event-coverage

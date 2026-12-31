@@ -2,7 +2,6 @@
 id: eh1mq01f
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-13-grand-prix-manchester-event-information
 title: Grand Prix Manchester Event Information
 published: '2012-03-13'
 column_slug: feature

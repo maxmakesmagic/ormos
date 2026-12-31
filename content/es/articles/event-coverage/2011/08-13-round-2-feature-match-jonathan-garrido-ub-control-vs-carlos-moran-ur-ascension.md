@@ -2,7 +2,6 @@
 id: b4gvzwm1
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-13-round-2-feature-match-jonathan-garrido-ub-control-vs-carlos-moran-ur-ascension
 title: 'Round 2: Feature Match Jonathan Garrido (UB Control) vs. Carlos Morán (UR
   Ascension)'
 published: '2011-08-13'

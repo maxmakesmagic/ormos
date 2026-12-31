@@ -2,7 +2,6 @@
 id: za22fkvk
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/10-22-card-of-the-day-week-of-october-22-2007
 title: Card of the Day - Week of October 22, 2007
 published: '2007-10-22'
 column_slug: cardoftheday

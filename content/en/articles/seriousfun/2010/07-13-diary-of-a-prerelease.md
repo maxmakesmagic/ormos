@@ -2,7 +2,6 @@
 id: arcbe1mf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/07-13-diary-of-a-prerelease
 title: Diary of a Prerelease
 published: '2010-07-13'
 column_slug: seriousfun

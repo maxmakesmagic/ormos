@@ -2,7 +2,6 @@
 id: aad0nnh2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/06-19-the-lonely-island
 title: The Lonely Island
 published: '2012-06-19'
 column_slug: seriousfun

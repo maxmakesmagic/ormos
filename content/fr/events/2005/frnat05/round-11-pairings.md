@@ -2,7 +2,6 @@
 id: td690gj2
 kind: event
 lang: fr
-path: /fr/events/2005/frnat05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

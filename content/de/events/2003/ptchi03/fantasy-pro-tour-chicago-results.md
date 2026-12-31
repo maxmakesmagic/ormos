@@ -2,7 +2,6 @@
 id: bn13a4td
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/fantasy-pro-tour-chicago-results
 title: Fantasy Pro Tour Chicago Results
 published: '2003-01-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hwvacg6v
 kind: deck
 lang: en
-path: /en/decks/mol132784-hwvacg6v
 title: Magic Online Premier Event Top 8 Decklists (mol132784)
 published: null
 event_code: null

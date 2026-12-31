@@ -2,7 +2,6 @@
 id: 8wh4146d
 kind: event
 lang: jav
-path: /jav/events/2007/gpban07/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: z424cdfq
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-14-standings
 title: Grand Prix Paris Round 14 Standings
 published: '2011-02-13'
 column_slug: null

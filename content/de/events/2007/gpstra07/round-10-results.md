@@ -2,7 +2,6 @@
 id: a9cf6xb4
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

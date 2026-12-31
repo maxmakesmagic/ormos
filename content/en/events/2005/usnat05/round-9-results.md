@@ -2,7 +2,6 @@
 id: svbxdm8c
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

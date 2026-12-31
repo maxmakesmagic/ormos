@@ -2,7 +2,6 @@
 id: xbm51v6m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/09-08-equip-of-the-iceberg
 title: Equip of the Iceberg
 published: '2003-09-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: k3rzjsrq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/11-14-selesnya-united-the-token-beats
 title: 'Selesnya United: The Token Beats'
 published: '2005-11-14'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: p7n4djds
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-quarterfinals-stefano-fiore-vs-julien-nuijten
 title: 'Quarterfinals: Stefano Fiore vs. Julien Nuijten'
 published: '2004-05-30'
 column_slug: event-coverage

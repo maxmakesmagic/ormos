@@ -2,7 +2,6 @@
 id: p2zded64
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-19-pro-tour-journey-into-nyx-winner-2
 title: Pro Tour Journey into Nyx Winner
 published: '2014-05-19'
 column_slug: daily-deck

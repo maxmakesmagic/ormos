@@ -2,7 +2,6 @@
 id: wgk3rk9s
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-03-march-through-may-fnm-promo-update-2
 title: March Through May FNM Promo Update
 published: '2014-03-03'
 column_slug: arcana

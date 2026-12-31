@@ -2,7 +2,6 @@
 id: ey1rg6nr
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2tkrg6ef
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-01-duskmantle-delver
 title: Duskmantle Delver
 published: '2013-03-01'
 column_slug: daily-deck

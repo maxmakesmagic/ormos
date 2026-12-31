@@ -2,7 +2,6 @@
 id: eav5793b
 kind: event
 lang: sna
-path: /sna/events/2007/gpsin07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

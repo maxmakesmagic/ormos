@@ -2,7 +2,6 @@
 id: esejzh5t
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-10-steve-wolfman-vs-ben-page
 title: 'Round 10: Steve Wolfman vs. Ben Page'
 published: null
 column_slug: null

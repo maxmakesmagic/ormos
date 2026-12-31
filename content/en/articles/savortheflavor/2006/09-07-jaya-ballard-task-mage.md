@@ -2,7 +2,6 @@
 id: tehzb51d
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/09-07-jaya-ballard-task-mage
 title: Jaya Ballard, Task Mage
 published: '2006-09-07'
 column_slug: savortheflavor

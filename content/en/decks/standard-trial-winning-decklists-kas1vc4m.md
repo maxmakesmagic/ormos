@@ -2,7 +2,6 @@
 id: kas1vc4m
 kind: deck
 lang: en
-path: /en/decks/standard-trial-winning-decklists-kas1vc4m
 title: Standard Trial Winning Decklists
 published: 2018-05-12
 event_code: null

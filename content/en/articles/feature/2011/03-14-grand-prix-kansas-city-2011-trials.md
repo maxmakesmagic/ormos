@@ -2,7 +2,6 @@
 id: dhs1vyc7
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-14-grand-prix-kansas-city-2011-trials
 title: Grand Prix Kansas City 2011 Trials
 published: '2011-03-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1nve55fh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/coverage-of-2003-dutch-nationals
 title: Coverage of 2003 Dutch Nationals
 published: null
 column_slug: event-coverage

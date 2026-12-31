@@ -2,7 +2,6 @@
 id: 43sv556k
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/02-11-five-by-five
 title: Five by Five
 published: '2010-02-11'
 column_slug: top-decks

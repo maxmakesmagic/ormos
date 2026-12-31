@@ -2,7 +2,6 @@
 id: fak313v0
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/round-15-results
 title: ROUND 15 RESULTS
 published: '2016-06-05'
 column_slug: null

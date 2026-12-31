@@ -2,7 +2,6 @@
 id: nf0asqak
 kind: event
 lang: zh
-path: /zh/articles/event-coverage/2011/07-02-china-national-championship-day-1-coverage
 title: China National Championship Day 1 Coverage
 published: '2011-07-02'
 column_slug: event-coverage

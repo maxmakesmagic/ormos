@@ -2,7 +2,6 @@
 id: 1952rzf2
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-9-standings
 title: Round 9 Standings
 published: '2018-02-03'
 column_slug: null

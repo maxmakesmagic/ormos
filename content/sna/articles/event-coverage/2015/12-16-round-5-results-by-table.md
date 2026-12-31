@@ -2,7 +2,6 @@
 id: newpbe6f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-5-results-by-table
 title: Round 5 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

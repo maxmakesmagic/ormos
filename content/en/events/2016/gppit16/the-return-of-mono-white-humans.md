@@ -2,7 +2,6 @@
 id: r1r9za4h
 kind: event
 lang: en
-path: /en/events/2016/gppit16/the-return-of-mono-white-humans
 title: The Return of Mono-White Humans
 published: '2016-06-26'
 column_slug: null

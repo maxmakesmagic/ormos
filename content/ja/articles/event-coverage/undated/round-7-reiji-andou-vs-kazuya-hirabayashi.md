@@ -2,7 +2,6 @@
 id: re75bz2w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/round-7-reiji-andou-vs-kazuya-hirabayashi
 title: 'Round 7: Reiji Andou Vs. Kazuya Hirabayashi'
 published: null
 column_slug: event-coverage

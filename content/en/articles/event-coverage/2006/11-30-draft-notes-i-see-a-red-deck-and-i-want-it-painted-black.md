@@ -2,7 +2,6 @@
 id: k2t22apt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-draft-notes-i-see-a-red-deck-and-i-want-it-painted-black
 title: 'Draft Notes: I See A Red Deck And I Want It Painted Black'
 published: '2006-11-30'
 column_slug: event-coverage

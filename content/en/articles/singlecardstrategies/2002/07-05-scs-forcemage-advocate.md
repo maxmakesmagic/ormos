@@ -2,7 +2,6 @@
 id: 93vmwa9f
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2002/07-05-scs-forcemage-advocate
 title: 'SCS: Forcemage Advocate'
 published: '2002-07-05'
 column_slug: singlecardstrategies

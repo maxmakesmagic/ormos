@@ -2,7 +2,6 @@
 id: 4m24mvpf
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-09-grand-prix-shizuoka-artist-rob-alexander
 title: 'Grand Prix Shizuoka Artist: Rob Alexander'
 published: '2003-09-09'
 column_slug: feature

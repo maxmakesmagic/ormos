@@ -2,7 +2,6 @@
 id: r8jps2a4
 kind: event
 lang: en
-path: /en/events/2004/gpmad04/round-four-feature-match-2
 title: 'Round Four Feature Match:'
 published: null
 column_slug: null

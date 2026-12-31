@@ -2,7 +2,6 @@
 id: 16khywe4
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-06-three-times-the-fun
 title: Three Times the Fun
 published: '2004-04-06'
 column_slug: feature

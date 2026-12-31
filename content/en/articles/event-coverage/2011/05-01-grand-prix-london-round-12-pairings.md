@@ -2,7 +2,6 @@
 id: ncajr35m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-12-pairings
 title: Grand Prix London Round 12 Pairings
 published: '2011-05-01'
 column_slug: event-coverage

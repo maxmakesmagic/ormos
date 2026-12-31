@@ -2,7 +2,6 @@
 id: 4e1afe19
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-09-03'
 column_slug: null

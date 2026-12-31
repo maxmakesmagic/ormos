@@ -2,7 +2,6 @@
 id: fpqj3by6
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-quarterfinals-tom-van-de-logt-vs-benedikt-klauser
 title: 'Quarterfinals: Tom Van de Logt vs. Benedikt Klauser'
 published: '2000-01-01'
 column_slug: feature

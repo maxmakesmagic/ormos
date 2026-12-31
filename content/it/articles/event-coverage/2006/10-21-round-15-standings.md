@@ -2,7 +2,6 @@
 id: xcn25h3j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/10-21-round-15-standings
 title: Round 15 Standings
 published: '2006-10-21'
 column_slug: event-coverage

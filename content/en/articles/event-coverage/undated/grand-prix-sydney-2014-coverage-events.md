@@ -2,7 +2,6 @@
 id: tcm4q9wc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sydney-2014-coverage-events
 title: GRAND PRIX SYDNEY 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

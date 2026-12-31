@@ -2,7 +2,6 @@
 id: 7c1vavbc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-15-grand-prix-albuquerque
 title: Grand Prix Albuquerque
 published: '2016-04-15'
 column_slug: event-coverage

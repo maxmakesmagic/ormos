@@ -2,7 +2,6 @@
 id: t7y7skdf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-24-grand-prix-san-antonio-round-1-standings
 title: Grand Prix San Antonio Round 1 Standings
 published: '2012-11-24'
 column_slug: event-coverage

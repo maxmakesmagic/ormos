@@ -2,7 +2,6 @@
 id: 1s44w0xv
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/05-03-round-1-results
 title: Round 1 Results
 published: '2002-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mvvsj59m
 kind: event
 lang: en
-path: /en/events/2016/gplou16/the-undefeated-grand-prix-louisville
 title: The Undefeated – Grand Prix Louisville
 published: '2016-09-10'
 column_slug: null

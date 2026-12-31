@@ -2,7 +2,6 @@
 id: fpb8tne4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-24-kota-tozukas-eternal-fest-elves
 title: Kōta Tozuka's Eternal Fest Elves
 published: '2014-11-24'
 column_slug: daily-deck

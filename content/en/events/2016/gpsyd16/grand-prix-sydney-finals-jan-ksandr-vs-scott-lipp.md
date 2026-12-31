@@ -2,7 +2,6 @@
 id: 3p1vmdt2
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/grand-prix-sydney-finals-jan-ksandr-vs-scott-lipp
 title: Grand Prix Sydney - Finals - Jan Ksandr vs. Scott Lipp
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t9bmge4k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-draft-report-team-draft-strategies
 title: 'Draft Report: Team Draft Strategies'
 published: '2004-04-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2x5t5pyx
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-7-melissa-detora-vs-jon-finkel
 title: 'ROUND 7: MELISSA DETORA VS. JON FINKEL'
 published: '2014-08-02'
 column_slug: null

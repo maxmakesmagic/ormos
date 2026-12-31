@@ -2,7 +2,6 @@
 id: k9zqxdmw
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-27-round-12-pairings
 title: Round 12 Pairings
 published: '2003-04-27'
 column_slug: event-coverage

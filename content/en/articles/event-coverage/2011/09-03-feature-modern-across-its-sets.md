@@ -2,7 +2,6 @@
 id: qr7yf18n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-feature-modern-across-its-sets
 title: 'Feature: Modern Across Its Sets'
 published: '2011-09-03'
 column_slug: event-coverage

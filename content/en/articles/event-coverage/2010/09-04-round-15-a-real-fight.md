@@ -2,7 +2,6 @@
 id: fqnjkmsz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-04-round-15-a-real-fight
 title: 'Round 15: A Real Fight'
 published: '2010-09-04'
 column_slug: event-coverage

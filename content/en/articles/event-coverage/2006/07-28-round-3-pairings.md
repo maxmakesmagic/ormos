@@ -2,7 +2,6 @@
 id: bqwnmtvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-3-pairings
 title: Round 3 Pairings
 published: '2006-07-28'
 column_slug: event-coverage

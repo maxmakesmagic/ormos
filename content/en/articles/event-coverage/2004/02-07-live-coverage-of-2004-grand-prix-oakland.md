@@ -2,7 +2,6 @@
 id: 91zvp9p9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-07-live-coverage-of-2004-grand-prix-oakland
 title: Live Coverage of 2004 Grand Prix Oakland
 published: '2004-02-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: snb8v03s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-strategy-car-acrobatic-taem-vs-panzer-hunter
 title: 'Draft Strategy: Car Acrobatic Taem vs. Panzer Hunter'
 published: '2000-01-01'
 column_slug: event-coverage

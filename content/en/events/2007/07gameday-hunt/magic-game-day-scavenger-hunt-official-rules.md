@@ -2,7 +2,6 @@
 id: 8br787kx
 kind: event
 lang: en
-path: /en/events/2007/07gameday-hunt/magic-game-day-scavenger-hunt-official-rules
 title: Magic Game Day Scavenger Hunt Official Rules
 published: null
 column_slug: null

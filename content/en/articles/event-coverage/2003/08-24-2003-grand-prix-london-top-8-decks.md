@@ -2,7 +2,6 @@
 id: 5krepa5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-2003-grand-prix-london-top-8-decks
 title: 2003 Grand Prix London Top 8 Decks
 published: '2003-08-24'
 column_slug: event-coverage

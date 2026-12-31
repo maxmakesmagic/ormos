@@ -2,7 +2,6 @@
 id: gx7qm624
 kind: event
 lang: dan
-path: /dan/events/2003/gpatl03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

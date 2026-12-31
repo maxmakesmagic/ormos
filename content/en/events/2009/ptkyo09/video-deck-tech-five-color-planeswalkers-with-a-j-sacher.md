@@ -2,7 +2,6 @@
 id: csm4tvah
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/video-deck-tech-five-color-planeswalkers-with-a-j-sacher
 title: 'Video Deck Tech: Five-Color Planeswalkers with A.J. Sacher'
 published: '2009-02-28'
 column_slug: null

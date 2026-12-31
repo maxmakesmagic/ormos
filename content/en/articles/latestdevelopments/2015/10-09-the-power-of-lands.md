@@ -2,7 +2,6 @@
 id: baqygc6g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/10-09-the-power-of-lands
 title: The Power of Lands
 published: '2015-10-09'
 column_slug: latestdevelopments

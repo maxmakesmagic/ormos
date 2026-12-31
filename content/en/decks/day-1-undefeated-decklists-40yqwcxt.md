@@ -2,7 +2,6 @@
 id: 40yqwcxt
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-40yqwcxt
 title: Day 1 Undefeated Decklists
 published: 2015-06-28
 event_code: null

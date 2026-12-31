@@ -2,7 +2,6 @@
 id: ddqvpvar
 kind: event
 lang: en
-path: /en/events/2007/mi07/willy-edel-is-the-top-player-in-latin-america
 title: Willy Edel is the Top Player in Latin America!
 published: '2007-07-26'
 column_slug: null

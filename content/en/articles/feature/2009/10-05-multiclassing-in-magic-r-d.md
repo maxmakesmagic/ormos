@@ -2,7 +2,6 @@
 id: twwwt10v
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-05-multiclassing-in-magic-r-d
 title: Multiclassing in Magic R&D
 published: '2009-10-05'
 column_slug: feature

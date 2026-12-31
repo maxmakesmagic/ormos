@@ -2,7 +2,6 @@
 id: tfmnzft3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-2003-us-national-championship-top-8-decks
 title: 2003 US National Championship Top 8 Decks
 published: '2003-06-28'
 column_slug: event-coverage

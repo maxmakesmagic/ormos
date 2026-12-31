@@ -2,7 +2,6 @@
 id: 7by14c33
 kind: event
 lang: en
-path: /en/events/2021/modern-super-qualifier-2021-05-17/modern-super-qualifier
 title: Modern Super Qualifier
 published: '2021-05-17'
 column_slug: null

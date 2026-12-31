@@ -2,7 +2,6 @@
 id: v962gcc6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-09-grand-prix-providence-round-11-results
 title: Grand Prix Providence Round 11 Results
 published: '2013-06-09'
 column_slug: event-coverage

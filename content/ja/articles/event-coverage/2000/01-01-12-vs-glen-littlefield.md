@@ -2,7 +2,6 @@
 id: wkb5b50g
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-12-vs-glen-littlefield
 title: 'ラウンド 12: 岡本尋 vs. Glen Littlefield'
 published: '2000-01-01'
 column_slug: event-coverage

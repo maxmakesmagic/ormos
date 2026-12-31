@@ -2,7 +2,6 @@
 id: degdz7as
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-4-standings-temur
 title: ROUND 4 STANDINGS - TEMUR
 published: '2014-10-04'
 column_slug: null

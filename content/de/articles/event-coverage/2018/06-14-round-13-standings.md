@@ -2,7 +2,6 @@
 id: 3qxn52h7
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-13-standings
 title: Round 13 Standings
 published: '2018-06-14'
 column_slug: event-coverage

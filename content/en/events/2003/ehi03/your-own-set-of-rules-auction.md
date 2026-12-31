@@ -2,7 +2,6 @@
 id: wwzp5kvd
 kind: event
 lang: en
-path: /en/events/2003/ehi03/your-own-set-of-rules-auction
 title: Your Own Set of Rules Auction
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sb65av7n
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/03-26-pro-toursan-diego-qualifying-season-top-4-decklists
 title: 'Pro Tour–San Diego Qualifying Season: Top 4 Decklists'
 published: '2007-03-26'
 column_slug: event-coverage

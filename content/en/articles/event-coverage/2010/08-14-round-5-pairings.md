@@ -2,7 +2,6 @@
 id: k4mzxx80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-14-round-5-pairings
 title: Round 5 Pairings
 published: '2010-08-14'
 column_slug: event-coverage

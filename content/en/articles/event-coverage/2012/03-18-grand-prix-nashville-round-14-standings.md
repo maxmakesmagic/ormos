@@ -2,7 +2,6 @@
 id: 07ez8290
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-14-standings
 title: Grand Prix Nashville Round 14 Standings
 published: '2012-03-18'
 column_slug: event-coverage

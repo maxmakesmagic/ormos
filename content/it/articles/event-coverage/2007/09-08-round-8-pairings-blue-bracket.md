@@ -2,7 +2,6 @@
 id: 9bz4m341
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-8-pairings-blue-bracket
 title: Round 8 Pairings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

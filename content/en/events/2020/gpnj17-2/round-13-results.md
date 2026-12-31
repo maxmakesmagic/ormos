@@ -2,7 +2,6 @@
 id: zh53pk1h
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-12-17'
 column_slug: null

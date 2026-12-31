@@ -2,7 +2,6 @@
 id: 5dabky4d
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-06-25'
 column_slug: null

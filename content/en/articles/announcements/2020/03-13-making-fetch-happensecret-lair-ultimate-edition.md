@@ -2,7 +2,6 @@
 id: fkx6hc4e
 kind: article
 lang: en
-path: /en/articles/announcements/2020/03-13-making-fetch-happensecret-lair-ultimate-edition
 title: 'Making Fetch Happen—Secret Lair: Ultimate Edition'
 published: '2020-03-13'
 column_slug: announcements

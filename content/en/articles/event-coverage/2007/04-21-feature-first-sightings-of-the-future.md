@@ -2,7 +2,6 @@
 id: awd06daf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-feature-first-sightings-of-the-future
 title: 'Feature: First Sightings of the Future'
 published: '2007-04-21'
 column_slug: event-coverage

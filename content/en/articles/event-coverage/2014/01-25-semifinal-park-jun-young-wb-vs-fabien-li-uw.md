@@ -2,7 +2,6 @@
 id: tqm7s63r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-semifinal-park-jun-young-wb-vs-fabien-li-uw
 title: Semifinal – Park Jun Young (WB) vs Fabien Li (UW)
 published: '2014-01-25'
 column_slug: event-coverage

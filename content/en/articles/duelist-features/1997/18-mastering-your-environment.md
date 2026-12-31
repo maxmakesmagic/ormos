@@ -2,7 +2,6 @@
 id: c324b1fe
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/18-mastering-your-environment
 title: 'Mastering Your Environment: How to Keep Up with Standard Play'
 published: '1997'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: 5gd493f2
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-15-results
 title: Round 15 Results
 published: '2017-11-12'
 column_slug: null

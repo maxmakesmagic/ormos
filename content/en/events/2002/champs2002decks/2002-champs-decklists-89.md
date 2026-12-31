@@ -2,7 +2,6 @@
 id: qjr0m2xf
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-89
 title: 2002 Champs Decklists
 published: null
 column_slug: null

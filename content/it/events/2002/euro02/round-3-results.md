@@ -2,7 +2,6 @@
 id: hht98tz1
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

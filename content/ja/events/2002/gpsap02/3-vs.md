@@ -2,7 +2,6 @@
 id: 31v5f0va
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/3-vs
 title: 'ラウンド 3: 原田洋 vs. 桧垣貴生'
 published: null
 column_slug: null

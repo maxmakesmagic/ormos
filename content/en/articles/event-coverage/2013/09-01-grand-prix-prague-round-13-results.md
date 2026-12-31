@@ -2,7 +2,6 @@
 id: ema2daw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-grand-prix-prague-round-13-results
 title: Grand Prix Prague Round 13 Results
 published: '2013-09-01'
 column_slug: event-coverage

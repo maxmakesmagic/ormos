@@ -2,7 +2,6 @@
 id: f993v302
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-17-rwu-control
 title: RWU Control
 published: '2013-06-17'
 column_slug: daily-deck

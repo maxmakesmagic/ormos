@@ -2,7 +2,6 @@
 id: tw5pc824
 kind: event
 lang: en
-path: /en/events/2013/wc13/semifinals-flashes-of-lightning
 title: 'Semifinals: Flashes of Lightning'
 published: '2013-08-01'
 column_slug: null

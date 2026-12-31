@@ -2,7 +2,6 @@
 id: hvvaqq64
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-7-denniz-rachid-vs-ben-seck
 title: 'ROUND 7: DENNIZ RACHID VS. BEN SECK'
 published: '2014-05-10'
 column_slug: feature

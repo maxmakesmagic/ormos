@@ -2,7 +2,6 @@
 id: yvewdvbv
 kind: event
 lang: tgl
-path: /tgl/events/2020/2018natjp/round-3-standings
 title: Round 3 Standings
 published: '2018-09-07'
 column_slug: null

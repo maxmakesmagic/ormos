@@ -2,7 +2,6 @@
 id: 38q1h0m6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-day-1-player-list
 title: Day 1 Player List
 published: '2006-07-28'
 column_slug: event-coverage

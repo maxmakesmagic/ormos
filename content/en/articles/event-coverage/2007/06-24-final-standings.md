@@ -2,7 +2,6 @@
 id: wms5xvc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-final-standings
 title: Final Standings
 published: '2007-06-24'
 column_slug: event-coverage

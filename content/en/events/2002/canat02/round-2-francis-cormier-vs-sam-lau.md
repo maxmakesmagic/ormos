@@ -2,7 +2,6 @@
 id: 7bavkwyr
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-2-francis-cormier-vs-sam-lau
 title: 'Round 2: Francis Cormier vs. Sam Lau'
 published: null
 column_slug: null

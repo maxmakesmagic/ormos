@@ -2,7 +2,6 @@
 id: tx70w5jm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-3-time-to-kill
 title: 'Round 3: Time to Kill'
 published: '2008-05-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rb6de7a2
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-lille-2018-rb6de7a2
 title: Trial Winning Decklists of Grand Prix Lille 2018
 published: 2018-10-27
 event_code: null

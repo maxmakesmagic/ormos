@@ -2,7 +2,6 @@
 id: jr45z88c
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-21-duels-of-the-planeswalkers-expansion-pack-1
 title: Duels of the Planeswalkers Expansion Pack 1
 published: '2009-10-21'
 column_slug: feature

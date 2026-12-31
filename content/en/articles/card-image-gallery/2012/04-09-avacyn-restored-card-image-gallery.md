@@ -2,7 +2,6 @@
 id: pawd0556
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2012/04-09-avacyn-restored-card-image-gallery
 title: Avacyn Restored Card Image Gallery
 published: '2012-04-09'
 column_slug: card-image-gallery

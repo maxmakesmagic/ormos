@@ -2,7 +2,6 @@
 id: rcabyjgj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-10-round-3-masashiro-kuroda-vs-toshiki-tsukamoto
 title: 'Round 3: Masashiro Kuroda vs. Toshiki Tsukamoto'
 published: '2004-06-10'
 column_slug: event-coverage

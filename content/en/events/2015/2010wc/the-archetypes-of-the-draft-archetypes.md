@@ -2,7 +2,6 @@
 id: r3rekzhq
 kind: event
 lang: en
-path: /en/events/2015/2010wc/the-archetypes-of-the-draft-archetypes
 title: The Archetypes of the Draft Archetypes
 published: '2010-12-09'
 column_slug: null

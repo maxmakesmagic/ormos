@@ -2,7 +2,6 @@
 id: ck7tmfj2
 kind: event
 lang: en
-path: /en/events/2002/canat02/semifinal-jurgen-hahn-vs-ray-weiss
 title: 'Semifinal: Jürgen Hahn vs. Ray Weiss'
 published: null
 column_slug: null

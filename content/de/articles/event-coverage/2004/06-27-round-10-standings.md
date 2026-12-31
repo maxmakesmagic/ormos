@@ -2,7 +2,6 @@
 id: rz3pxq9g
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-27-round-10-standings
 title: Round 10 Standings
 published: '2004-06-27'
 column_slug: event-coverage

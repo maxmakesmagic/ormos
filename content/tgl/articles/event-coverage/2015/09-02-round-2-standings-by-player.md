@@ -2,7 +2,6 @@
 id: jxnrhpyj
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-2-standings-by-player
 title: Round 2 Standings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

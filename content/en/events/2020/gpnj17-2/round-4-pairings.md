@@ -2,7 +2,6 @@
 id: r1gmacd5
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-12-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sq2t2zcb
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-10-19'
 column_slug: null

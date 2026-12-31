@@ -2,7 +2,6 @@
 id: q6wqa6ns
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/10-22-kith-and-kin
 title: Kith and Kin
 published: '2007-10-22'
 column_slug: makingmagic

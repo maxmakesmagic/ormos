@@ -2,7 +2,6 @@
 id: x09nkgw2
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-14-robert-b-wintermute
 title: Robert B. Wintermute
 published: '2010-04-14'
 column_slug: feature

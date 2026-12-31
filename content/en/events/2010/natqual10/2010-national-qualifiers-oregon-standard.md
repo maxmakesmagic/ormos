@@ -2,7 +2,6 @@
 id: z4m73qay
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-oregon-standard
 title: '2010 National Qualifiers: Oregon, Standard'
 published: null
 column_slug: null

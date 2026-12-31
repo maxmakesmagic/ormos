@@ -2,7 +2,6 @@
 id: 3aqh2trn
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/09-05-sapphire-division-top-4-preview
 title: Sapphire Division Top 4 Preview
 published: '2019-09-05'
 column_slug: competitive-gaming

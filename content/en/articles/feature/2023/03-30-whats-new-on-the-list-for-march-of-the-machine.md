@@ -2,7 +2,6 @@
 id: qgvpjjkt
 kind: article
 lang: en
-path: /en/articles/feature/2023/03-30-whats-new-on-the-list-for-march-of-the-machine
 title: What's New on The List for March of the Machine
 published: '2023-03-30'
 column_slug: feature

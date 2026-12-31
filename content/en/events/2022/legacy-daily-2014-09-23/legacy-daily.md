@@ -2,7 +2,6 @@
 id: mgpt4smw
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-09-23/legacy-daily
 title: Legacy Daily
 published: '2014-09-23'
 column_slug: null

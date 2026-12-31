@@ -2,7 +2,6 @@
 id: 517b31mq
 kind: event
 lang: it
-path: /it/events/2002/gpphi02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

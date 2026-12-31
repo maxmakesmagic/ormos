@@ -2,7 +2,6 @@
 id: n6kqcm63
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/11-10-grand-prix-chicago-round-6-pairings
 title: Grand Prix Chicago Round 6 Pairings
 published: '2012-11-10'
 column_slug: event-coverage

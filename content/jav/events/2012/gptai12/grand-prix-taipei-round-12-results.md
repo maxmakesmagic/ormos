@@ -2,7 +2,6 @@
 id: ymcrdtmg
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-12-results
 title: Grand Prix Taipei Round 12 Results
 published: '2012-11-25'
 column_slug: null

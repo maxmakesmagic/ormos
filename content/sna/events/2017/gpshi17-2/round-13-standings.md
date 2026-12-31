@@ -2,7 +2,6 @@
 id: h385tnnv
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2017-10-01'
 column_slug: null

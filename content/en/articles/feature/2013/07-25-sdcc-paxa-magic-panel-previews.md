@@ -2,7 +2,6 @@
 id: py4gy25k
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-25-sdcc-paxa-magic-panel-previews
 title: SDCC & PAXA Magic Panel Previews
 published: '2013-07-25'
 column_slug: feature

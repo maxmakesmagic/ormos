@@ -2,7 +2,6 @@
 id: 05fv4r5e
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-13-ken-krouner-vs-mike-pustilnik
 title: 'Round 13: Ken Krouner vs. Mike Pustilnik'
 published: null
 column_slug: null

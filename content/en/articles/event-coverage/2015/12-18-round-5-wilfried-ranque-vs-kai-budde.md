@@ -2,7 +2,6 @@
 id: 8w2d7qyg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-wilfried-ranque-vs-kai-budde
 title: 'Round 5: Wilfried Ranque vs. Kai Budde'
 published: '2015-12-18'
 column_slug: event-coverage

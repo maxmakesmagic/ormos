@@ -2,7 +2,6 @@
 id: 567rqn7n
 kind: article
 lang: en
-path: /en/articles/academy/2006/11-18-wax-on-wax-off
 title: Wax On, Wax Off
 published: '2006-11-18'
 column_slug: academy

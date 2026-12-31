@@ -2,7 +2,6 @@
 id: m04fs818
 kind: event
 lang: en
-path: /en/events/2016/standard-champ-qual-2016-02-25-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-25'
 column_slug: null

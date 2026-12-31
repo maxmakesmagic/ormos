@@ -2,7 +2,6 @@
 id: d1sdk8ye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-thomas-felsberg-vs-gerardo-godinez-estrada
 title: Quarterfinals - Thomas Felsberg vs. Gerardo Godinez-Estrada
 published: '2000-01-01'
 column_slug: event-coverage

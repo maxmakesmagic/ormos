@@ -2,7 +2,6 @@
 id: ch83dh8r
 kind: event
 lang: en
-path: /en/events/2013/gpcha13/grand-prix-charlotte-round-16-pairings
 title: Grand Prix Charlotte Round 16 Pairings
 published: '2013-02-24'
 column_slug: null

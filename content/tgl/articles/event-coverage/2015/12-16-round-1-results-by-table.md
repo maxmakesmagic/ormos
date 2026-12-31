@@ -2,7 +2,6 @@
 id: kmfhc24t
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-1-results-by-table
 title: Round 1 Results (By Table)
 published: '2015-12-16'
 column_slug: event-coverage

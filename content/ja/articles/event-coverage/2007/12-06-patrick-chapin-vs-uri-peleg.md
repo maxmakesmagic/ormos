@@ -2,7 +2,6 @@
 id: hcvg7hca
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2007/12-06-patrick-chapin-vs-uri-peleg
 title: '決勝戦: Patrick Chapin(アメリカ) vs. Uri Peleg(イスラエル)'
 published: '2007-12-06'
 column_slug: event-coverage

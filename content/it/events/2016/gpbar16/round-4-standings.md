@@ -2,7 +2,6 @@
 id: 114jsbk5
 kind: event
 lang: it
-path: /it/events/2016/gpbar16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-04-17'
 column_slug: null

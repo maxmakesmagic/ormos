@@ -2,7 +2,6 @@
 id: s3wghp1g
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-photo-essay-thursday-and-friday-in-pro-tour-paris
 title: 'Feature: Photo Essay - Thursday and Friday in Pro Tour Paris'
 published: '2011-02-10'
 column_slug: null

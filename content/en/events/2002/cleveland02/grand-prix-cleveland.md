@@ -2,7 +2,6 @@
 id: qrx0wspt
 kind: event
 lang: en
-path: /en/events/2002/cleveland02/grand-prix-cleveland
 title: Grand Prix - Cleveland
 published: null
 column_slug: null

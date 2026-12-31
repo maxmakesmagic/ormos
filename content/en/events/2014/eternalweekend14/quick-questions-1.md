@@ -2,7 +2,6 @@
 id: z9cvay37
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/quick-questions-1
 title: 'QUICK QUESTIONS #1'
 published: '2014-10-25'
 column_slug: null

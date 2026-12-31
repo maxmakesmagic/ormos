@@ -2,7 +2,6 @@
 id: 7jdv3qdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-14-feature-match
 title: 'Round 14 Feature Match:'
 published: '2006-01-29'
 column_slug: event-coverage

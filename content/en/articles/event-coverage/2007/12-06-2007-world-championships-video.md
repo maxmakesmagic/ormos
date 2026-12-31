@@ -2,7 +2,6 @@
 id: hb8n3gfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-06-2007-world-championships-video
 title: 2007 World Championships Video
 published: '2007-12-06'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x30f6612
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/quarterfinals-alex-shvartsman-vs-zvi-mowshowitz
 title: 'Quarterfinals: Alex Shvartsman vs Zvi Mowshowitz'
 published: null
 column_slug: null

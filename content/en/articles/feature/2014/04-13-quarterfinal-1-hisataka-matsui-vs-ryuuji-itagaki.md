@@ -2,7 +2,6 @@
 id: aad0bcbe
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-quarterfinal-1-hisataka-matsui-vs-ryuuji-itagaki
 title: QUARTERFINAL 1 - HISATAKA MATSUI VS. RYUUJI ITAGAKI
 published: '2014-04-13'
 column_slug: feature

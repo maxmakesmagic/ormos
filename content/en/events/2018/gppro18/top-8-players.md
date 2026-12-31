@@ -2,7 +2,6 @@
 id: bg5s31g5
 kind: event
 lang: en
-path: /en/events/2018/gppro18/top-8-players
 title: Top 8 Players
 published: '2018-08-19'
 column_slug: null

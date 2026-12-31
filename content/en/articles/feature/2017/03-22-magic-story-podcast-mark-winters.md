@@ -2,7 +2,6 @@
 id: zss492gr
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-22-magic-story-podcast-mark-winters
 title: 'Magic Story Podcast: Mark Winters'
 published: '2017-03-22'
 column_slug: feature

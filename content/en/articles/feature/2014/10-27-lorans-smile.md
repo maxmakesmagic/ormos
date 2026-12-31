@@ -2,7 +2,6 @@
 id: 4rgxdkn1
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-27-lorans-smile
 title: Loran's Smile
 published: '2014-10-27'
 column_slug: feature

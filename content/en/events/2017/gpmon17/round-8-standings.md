@@ -2,7 +2,6 @@
 id: 77namgjt
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sp2sg2zn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/09-09-round-11-standings
 title: Round 11 Standings
 published: '2006-09-09'
 column_slug: event-coverage

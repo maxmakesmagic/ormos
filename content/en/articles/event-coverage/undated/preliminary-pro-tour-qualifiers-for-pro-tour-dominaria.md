@@ -2,7 +2,6 @@
 id: f5kqcn5h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-dominaria
 title: Preliminary Pro Tour Qualifiers for Pro Tour Dominaria
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x5qsxg8x
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/semifinal-draft-report-les-baltringues-de-ludipia-vs-we-add
 title: 'Semifinal Draft Report: Les baltringues de Ludipia vs. We Add'
 published: null
 column_slug: null

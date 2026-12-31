@@ -2,7 +2,6 @@
 id: akcdht1y
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/10-23-modern-cruising
 title: Modern Cruising
 published: '2014-10-23'
 column_slug: perilous-research

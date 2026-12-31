@@ -2,7 +2,6 @@
 id: hgg05n8y
 kind: event
 lang: it
-path: /it/events/2021/gplyon19/grand-prix-lyon-2019-final-standings
 title: Grand Prix Lyon 2019 Final Standings
 published: '2019-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gk0b6f41
 kind: event
 lang: en
-path: /en/events/2003/natus03/jssers-at-nationals
 title: JSS'ers at Nationals
 published: null
 column_slug: null

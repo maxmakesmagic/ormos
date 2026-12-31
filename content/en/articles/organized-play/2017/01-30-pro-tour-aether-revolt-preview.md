@@ -2,7 +2,6 @@
 id: 0c4fsqbe
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/01-30-pro-tour-aether-revolt-preview
 title: Pro Tour Aether Revolt Preview
 published: '2017-01-30'
 column_slug: organized-play

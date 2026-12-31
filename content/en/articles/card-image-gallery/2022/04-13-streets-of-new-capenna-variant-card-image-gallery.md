@@ -2,7 +2,6 @@
 id: 04rgjqjj
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2022/04-13-streets-of-new-capenna-variant-card-image-gallery
 title: Streets of New Capenna Variant Card Image Gallery
 published: '2022-04-13'
 column_slug: card-image-gallery

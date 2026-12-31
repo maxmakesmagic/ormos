@@ -2,7 +2,6 @@
 id: 7ddm570n
 kind: event
 lang: en
-path: /en/events/2018/gpmex18/top-moments-of-grand-prix-mexico-city-2018
 title: Top Moments of Grand Prix Mexico City 2018
 published: '2018-10-08'
 column_slug: null

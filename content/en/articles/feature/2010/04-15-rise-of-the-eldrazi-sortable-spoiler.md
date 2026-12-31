@@ -2,7 +2,6 @@
 id: adctc55a
 kind: article
 lang: en
-path: /en/articles/feature/2010/04-15-rise-of-the-eldrazi-sortable-spoiler
 title: Rise of the Eldrazi Sortable Spoiler
 published: '2010-04-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ybvjff82
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2006/11-30-gaeas-blessing
 title: Gaea’s Blessing
 published: '2006-11-30'
 column_slug: singlecardstrategies

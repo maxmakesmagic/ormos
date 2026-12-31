@@ -2,7 +2,6 @@
 id: frcfv7ch
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/5-cards-to-watch-out-for-this-weekend
 title: 5 Cards to Watch Out For This Weekend
 published: '2013-02-15'
 column_slug: null

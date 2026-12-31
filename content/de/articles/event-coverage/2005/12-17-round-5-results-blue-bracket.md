@@ -2,7 +2,6 @@
 id: dbww1z35
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-5-results-blue-bracket
 title: Round 5 Results (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

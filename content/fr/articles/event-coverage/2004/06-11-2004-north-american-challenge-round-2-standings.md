@@ -2,7 +2,6 @@
 id: x1aqs8wn
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2004/06-11-2004-north-american-challenge-round-2-standings
 title: 2004 North American Challenge Round 2 Standings
 published: '2004-06-11'
 column_slug: event-coverage

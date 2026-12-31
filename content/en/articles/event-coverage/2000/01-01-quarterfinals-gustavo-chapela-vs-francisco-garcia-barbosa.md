@@ -2,7 +2,6 @@
 id: xghk83sh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-gustavo-chapela-vs-francisco-garcia-barbosa
 title: Quarterfinals - Gustavo Chapela vs. Francisco Garcia Barbosa
 published: '2000-01-01'
 column_slug: event-coverage

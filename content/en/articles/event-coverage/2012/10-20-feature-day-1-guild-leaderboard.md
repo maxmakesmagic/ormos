@@ -2,7 +2,6 @@
 id: sgamyke7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-20-feature-day-1-guild-leaderboard
 title: 'Feature: Day 1 Guild Leaderboard'
 published: '2012-10-20'
 column_slug: event-coverage

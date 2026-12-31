@@ -2,7 +2,6 @@
 id: d5386a5j
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-05-lorwyn-logo-and-expansion-symbol
 title: Lorwyn Logo and Expansion Symbol
 published: '2007-06-05'
 column_slug: arcana

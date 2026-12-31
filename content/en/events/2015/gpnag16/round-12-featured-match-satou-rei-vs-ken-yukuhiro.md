@@ -2,7 +2,6 @@
 id: fy33y3nx
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/round-12-featured-match-satou-rei-vs-ken-yukuhiro
 title: 'Round 12 Featured Match: Satou Rei vs. Ken Yukuhiro'
 published: '2016-01-31'
 column_slug: null

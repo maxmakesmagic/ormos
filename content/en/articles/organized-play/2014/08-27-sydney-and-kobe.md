@@ -2,7 +2,6 @@
 id: y6ygc0y5
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/08-27-sydney-and-kobe
 title: Sydney and Kōbe
 published: '2014-08-27'
 column_slug: organized-play

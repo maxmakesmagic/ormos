@@ -2,7 +2,6 @@
 id: 5yt96117
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-6-results
 title: Round 6 Results
 published: '2019-02-19'
 column_slug: null

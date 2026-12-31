@@ -2,7 +2,6 @@
 id: 5s71xzft
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/mtgo-trading
 title: MTGO Trading
 published: null
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: rbrxsgq2
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-17-team-standings
 title: Round 17 Team Standings
 published: null
 column_slug: null

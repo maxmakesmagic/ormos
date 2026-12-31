@@ -2,7 +2,6 @@
 id: n329fyvz
 kind: article
 lang: en
-path: /en/articles/play-design/2019/01-25-m-files-ravnica-allegiance-monocolor
 title: 'M-Files: Ravnica Allegiance – Monocolor'
 published: '2019-01-25'
 column_slug: play-design

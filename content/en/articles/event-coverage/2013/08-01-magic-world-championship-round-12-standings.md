@@ -2,7 +2,6 @@
 id: rh18esgh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-01-magic-world-championship-round-12-standings
 title: Magic World Championship Round 12 Standings
 published: '2013-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tgr4deyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-17-round-4-schietkoe-vs-von-dutch
 title: 'Round 4: Schietkoe vs. Von Dutch'
 published: '2004-04-17'
 column_slug: event-coverage

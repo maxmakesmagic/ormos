@@ -2,7 +2,6 @@
 id: vb6dejp7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-gateway-round-4-jeff-cunningham-vs-nicolai-herzog
 title: 'Gateway Round 4: Jeff Cunningham vs. Nicolai Herzog'
 published: '2002-05-02'
 column_slug: event-coverage

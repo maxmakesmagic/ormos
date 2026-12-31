@@ -2,7 +2,6 @@
 id: zk8mm0rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-12-2003-grand-prix-prague-photo-coverage
 title: 2003 Grand Prix Prague Photo Coverage
 published: '2003-04-12'
 column_slug: event-coverage

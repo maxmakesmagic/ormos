@@ -2,7 +2,6 @@
 id: qz59qcbq
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/13-vs-nicolas-olivieri
 title: 'ラウンド 13: 池田剛 vs Nicolas Olivieri'
 published: null
 column_slug: null

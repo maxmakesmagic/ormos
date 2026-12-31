@@ -2,7 +2,6 @@
 id: fgec2ffm
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-03-26'
 column_slug: null

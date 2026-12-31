@@ -2,7 +2,6 @@
 id: cek5br1v
 kind: event
 lang: nl
-path: /nl/events/2003/gpdet03/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

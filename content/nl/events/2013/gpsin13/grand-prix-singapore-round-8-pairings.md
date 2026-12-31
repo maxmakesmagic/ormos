@@ -2,7 +2,6 @@
 id: 6b0c28v4
 kind: event
 lang: nl
-path: /nl/events/2013/gpsin13/grand-prix-singapore-round-8-pairings
 title: Grand Prix Singapore Round 8 Pairings
 published: '2013-01-12'
 column_slug: null

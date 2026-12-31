@@ -2,7 +2,6 @@
 id: z8vqdqkq
 kind: event
 lang: nob
-path: /nob/events/2003/gpno03/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

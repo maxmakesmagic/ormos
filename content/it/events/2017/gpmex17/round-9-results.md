@@ -2,7 +2,6 @@
 id: nk17qpk9
 kind: event
 lang: it
-path: /it/events/2017/gpmex17/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-04-08'
 column_slug: null

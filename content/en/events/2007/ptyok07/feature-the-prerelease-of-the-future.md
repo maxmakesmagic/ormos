@@ -2,7 +2,6 @@
 id: f3ebsmbk
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/feature-the-prerelease-of-the-future
 title: 'Feature: The Prerelease of the Future'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ra8rebp9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/02-09-one-foot-in-one-foot-out
 title: One Foot In, One Foot Out
 published: '2007-02-09'
 column_slug: latestdevelopments

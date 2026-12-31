@@ -2,7 +2,6 @@
 id: v6tw239b
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-18-2014-community-cup-player-profiles
 title: '2014 Community Cup: Player Profiles'
 published: '2014-08-18'
 column_slug: magiconline

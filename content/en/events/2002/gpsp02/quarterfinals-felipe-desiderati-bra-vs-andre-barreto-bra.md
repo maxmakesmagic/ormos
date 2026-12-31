@@ -2,7 +2,6 @@
 id: wd028qqg
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/quarterfinals-felipe-desiderati-bra-vs-andre-barreto-bra
 title: 'Quarterfinals: Felipe Desiderati (BRA) vs. André Barreto (BRA)'
 published: null
 column_slug: null

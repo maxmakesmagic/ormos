@@ -2,7 +2,6 @@
 id: 6qysfgt8
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/results-round-1
 title: Results Round 1
 published: '2008-09-13'
 column_slug: null

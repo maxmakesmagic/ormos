@@ -2,7 +2,6 @@
 id: 2ghfqs3j
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/09-11-worlds-and-questions-and-champions-oh-my
 title: Worlds and Questions and Champions, Oh My!
 published: '2004-09-11'
 column_slug: saturdayschool

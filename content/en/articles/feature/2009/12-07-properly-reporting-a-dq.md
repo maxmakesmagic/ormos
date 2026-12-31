@@ -2,7 +2,6 @@
 id: 6n545c78
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-07-properly-reporting-a-dq
 title: Properly Reporting a DQ
 published: '2009-12-07'
 column_slug: feature

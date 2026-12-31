@@ -2,7 +2,6 @@
 id: pe5kh82m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-24-2005-champs-decklists-ohio
 title: '2005 Champs Decklists: Ohio'
 published: '2005-10-24'
 column_slug: event-coverage

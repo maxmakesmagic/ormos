@@ -2,7 +2,6 @@
 id: q9nra1mh
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-10-card-redemption-announcement
 title: Card Redemption Announcement
 published: '2002-12-10'
 column_slug: magiconline

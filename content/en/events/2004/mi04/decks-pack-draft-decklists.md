@@ -2,7 +2,6 @@
 id: hv1w2qbw
 kind: event
 lang: en
-path: /en/events/2004/mi04/decks-pack-draft-decklists
 title: 'Decks: Pack Draft Decklists'
 published: null
 column_slug: null

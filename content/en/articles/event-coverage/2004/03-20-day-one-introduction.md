@@ -2,7 +2,6 @@
 id: 823yc9hm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-20-day-one-introduction
 title: Day One Introduction
 published: '2004-03-20'
 column_slug: event-coverage

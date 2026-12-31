@@ -2,7 +2,6 @@
 id: n4h6xryv
 kind: event
 lang: de
-path: /de/events/2017/ptxln/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-11-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59x8tmkp
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/08-28-world-championship-rosters
 title: World Championship Rosters
 published: '2015-08-28'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 0pahe6c2
 kind: event
 lang: en
-path: /en/events/2003/gpban03/2003-grand-prix-bangkok-photo-coverage
 title: 2003 Grand Prix Bangkok Photo Coverage
 published: null
 column_slug: null

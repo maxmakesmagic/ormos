@@ -2,7 +2,6 @@
 id: n68wgjym
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-05-magic-dossier-kelly-digges
 title: 'Magic Dossier: Kelly Digges'
 published: '2007-07-05'
 column_slug: arcana

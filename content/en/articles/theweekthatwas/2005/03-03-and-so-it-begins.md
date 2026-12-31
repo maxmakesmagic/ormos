@@ -2,7 +2,6 @@
 id: 9ef9pege
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/03-03-and-so-it-begins
 title: And So It Begins
 published: '2005-03-03'
 column_slug: theweekthatwas

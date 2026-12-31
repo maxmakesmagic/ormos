@@ -2,7 +2,6 @@
 id: a7nf8fgv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-round-10-pairings-2
 title: Round 10 Pairings
 published: '2006-03-26'
 column_slug: event-coverage

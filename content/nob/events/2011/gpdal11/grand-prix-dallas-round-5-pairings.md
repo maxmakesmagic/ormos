@@ -2,7 +2,6 @@
 id: 3x1gx3xx
 kind: event
 lang: nob
-path: /nob/events/2011/gpdal11/grand-prix-dallas-round-5-pairings
 title: Grand Prix Dallas Round 5 Pairings
 published: '2011-04-09'
 column_slug: null

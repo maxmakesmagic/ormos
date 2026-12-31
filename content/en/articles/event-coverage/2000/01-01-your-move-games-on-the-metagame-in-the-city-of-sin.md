@@ -2,7 +2,6 @@
 id: 38wwsqjd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-your-move-games-on-the-metagame-in-the-city-of-sin
 title: Your Move Games, on the Metagame in the City of Sin
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aq7eh6w4
 kind: event
 lang: en
-path: /en/events/2003/euro03/quarterfinals-nicolai-herzog-vs-stuart-wright
 title: 'Quarterfinals: Nicolai Herzog vs. Stuart Wright'
 published: null
 column_slug: null

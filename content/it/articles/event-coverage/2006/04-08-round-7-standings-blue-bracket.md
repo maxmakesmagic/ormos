@@ -2,7 +2,6 @@
 id: 7rdtt489
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/04-08-round-7-standings-blue-bracket
 title: Round 7 Standings (Blue Bracket)
 published: '2006-04-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hgfm21sz
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/11-10-the-future-of-leagues
 title: The Future of Leagues
 published: '2015-11-10'
 column_slug: magiconline

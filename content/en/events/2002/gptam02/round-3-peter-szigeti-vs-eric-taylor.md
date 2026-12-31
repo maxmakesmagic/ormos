@@ -2,7 +2,6 @@
 id: gnnjdh0t
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-3-peter-szigeti-vs-eric-taylor
 title: 'Round 3: Peter Szigeti vs. Eric Taylor'
 published: null
 column_slug: null

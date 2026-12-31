@@ -2,7 +2,6 @@
 id: sz0kav1r
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-27-so-much-amonkhet-news
 title: So Much Amonkhet News
 published: '2017-03-27'
 column_slug: feature

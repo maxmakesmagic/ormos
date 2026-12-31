@@ -2,7 +2,6 @@
 id: bse202ng
 kind: event
 lang: en
-path: /en/events/2013/gppor13/grand-prix-portland-day-2-coverage
 title: Grand Prix Portland Day 2 Coverage
 published: '2013-05-11'
 column_slug: null

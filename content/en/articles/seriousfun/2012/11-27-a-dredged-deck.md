@@ -2,7 +2,6 @@
 id: byy2kqke
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/11-27-a-dredged-deck
 title: A Dredged Deck
 published: '2012-11-27'
 column_slug: seriousfun

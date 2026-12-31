@@ -2,7 +2,6 @@
 id: jmcpcqsc
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/01-28-all-pro-tour-all-the-time
 title: All Pro Tour, All the Time
 published: '2015-01-28'
 column_slug: organized-play

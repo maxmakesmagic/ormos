@@ -2,7 +2,6 @@
 id: phnb13e1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/04-08-outlaws-of-thunder-junction-vision-design-handoff-document-part-1
 title: Outlaws of Thunder Junction Vision Design Handoff Document, Part 1
 published: '2024-04-08'
 column_slug: makingmagic

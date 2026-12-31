@@ -2,7 +2,6 @@
 id: h1edfbp8
 kind: event
 lang: en
-path: /en/events/2014/gputr14/round-9-feature-match
 title: ROUND 9 FEATURE MATCH
 published: '2014-08-09'
 column_slug: null

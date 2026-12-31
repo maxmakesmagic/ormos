@@ -2,7 +2,6 @@
 id: 74mcmdnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-13-round-seven-feature-match-thomas-preyer-aut-vs-quentin-martin-eng
 title: 'Round Seven Feature Match: Thomas Preyer (AUT) vs. Quentin Martin (ENG)'
 published: '2003-09-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2fejwc7v
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-15-titanic
 title: Titanic
 published: '2010-07-15'
 column_slug: feature

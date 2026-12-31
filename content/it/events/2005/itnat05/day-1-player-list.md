@@ -2,7 +2,6 @@
 id: m88xse5b
 kind: event
 lang: it
-path: /it/events/2005/itnat05/day-1-player-list
 title: Day 1 Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: j4xgtndb
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-14-something-for-legacy-veterans
 title: Something for Legacy Veterans
 published: '2014-02-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3z7f2kec
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-28-style-guide-soldiers
 title: Style Guide - Soldiers
 published: '2003-02-28'
 column_slug: arcana

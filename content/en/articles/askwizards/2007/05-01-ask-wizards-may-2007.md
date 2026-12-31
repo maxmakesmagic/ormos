@@ -2,7 +2,6 @@
 id: bnmrgksc
 kind: article
 lang: en
-path: /en/articles/askwizards/2007/05-01-ask-wizards-may-2007
 title: Ask Wizards - May, 2007
 published: '2007-05-01'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: z2pchnra
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/second-draft-pods-6
 title: Second Draft Pods
 published: null
 column_slug: event-coverage

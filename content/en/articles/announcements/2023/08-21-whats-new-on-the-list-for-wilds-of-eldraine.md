@@ -2,7 +2,6 @@
 id: wq2h562q
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-21-whats-new-on-the-list-for-wilds-of-eldraine
 title: What's New on The List for Wilds of Eldraine
 published: '2023-08-21'
 column_slug: announcements

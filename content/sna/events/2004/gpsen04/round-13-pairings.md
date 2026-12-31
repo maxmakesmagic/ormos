@@ -2,7 +2,6 @@
 id: msj716ys
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

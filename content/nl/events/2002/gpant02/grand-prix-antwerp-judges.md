@@ -2,7 +2,6 @@
 id: q4k19grj
 kind: event
 lang: nl
-path: /nl/events/2002/gpant02/grand-prix-antwerp-judges
 title: Grand Prix Antwerp Judges
 published: null
 column_slug: null

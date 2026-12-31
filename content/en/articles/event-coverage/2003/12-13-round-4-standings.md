@@ -2,7 +2,6 @@
 id: k7mmv3pt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-4-standings
 title: Round 4 Standings
 published: '2003-12-13'
 column_slug: event-coverage

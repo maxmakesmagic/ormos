@@ -2,7 +2,6 @@
 id: ss05zyhm
 kind: event
 lang: en
-path: /en/events/2015/gpshi15/a-mulligan-exercise-in-khans-of-tarkir-limited
 title: A MULLIGAN EXERCISE IN KHANS OF TARKIR LIMITED
 published: '2015-01-11'
 column_slug: null

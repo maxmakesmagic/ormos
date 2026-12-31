@@ -2,7 +2,6 @@
 id: 47b20shv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/05-27-grand-prix-manchester
 title: Grand Prix Manchester
 published: '2016-05-27'
 column_slug: event-coverage

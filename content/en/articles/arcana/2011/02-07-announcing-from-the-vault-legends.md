@@ -2,7 +2,6 @@
 id: cbecccyq
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-07-announcing-from-the-vault-legends
 title: 'Announcing From the Vault: Legends'
 published: '2011-02-07'
 column_slug: arcana

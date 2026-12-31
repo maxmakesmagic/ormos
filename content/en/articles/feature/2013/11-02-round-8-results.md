@@ -2,7 +2,6 @@
 id: v0b77s3f
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-02-round-8-results
 title: Round 8 Results
 published: '2013-11-02'
 column_slug: feature

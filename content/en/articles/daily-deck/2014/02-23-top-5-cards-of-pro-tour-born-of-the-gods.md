@@ -2,7 +2,6 @@
 id: ee40ew11
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-23-top-5-cards-of-pro-tour-born-of-the-gods
 title: Top 5 Cards of Pro Tour Born of the Gods
 published: '2014-02-23'
 column_slug: daily-deck

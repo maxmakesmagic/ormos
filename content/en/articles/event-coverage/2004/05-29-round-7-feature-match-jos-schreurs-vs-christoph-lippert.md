@@ -2,7 +2,6 @@
 id: 4r3b19ah
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-7-feature-match-jos-schreurs-vs-christoph-lippert
 title: 'Round 7 Feature Match: Jos Schreurs vs. Christoph Lippert'
 published: '2004-05-29'
 column_slug: event-coverage

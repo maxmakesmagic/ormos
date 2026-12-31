@@ -2,7 +2,6 @@
 id: sysv40fm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-july-15-21
 title: 'Week in Review: July 15-21'
 published: null
 column_slug: event-coverage

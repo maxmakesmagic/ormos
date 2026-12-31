@@ -2,7 +2,6 @@
 id: w11016m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-pro-tour-dark-ascension-top-8-decks
 title: Pro Tour Dark Ascension Top 8 Decks
 published: '2012-02-10'
 column_slug: event-coverage

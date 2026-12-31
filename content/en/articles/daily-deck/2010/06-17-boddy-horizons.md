@@ -2,7 +2,6 @@
 id: 4af8r0b0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/06-17-boddy-horizons
 title: Boddy Horizons
 published: '2010-06-17'
 column_slug: daily-deck

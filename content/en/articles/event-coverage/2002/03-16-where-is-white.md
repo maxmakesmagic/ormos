@@ -2,7 +2,6 @@
 id: wnraf1qp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-where-is-white
 title: Where is White?
 published: '2002-03-16'
 column_slug: event-coverage

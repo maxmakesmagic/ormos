@@ -2,7 +2,6 @@
 id: x7450ayk
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/2010-national-championship-invitations
 title: 2010 National Championship Invitations
 published: null
 column_slug: event-coverage

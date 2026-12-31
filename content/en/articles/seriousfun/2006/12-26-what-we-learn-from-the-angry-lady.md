@@ -2,7 +2,6 @@
 id: rzrtx4nf
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/12-26-what-we-learn-from-the-angry-lady
 title: What We Learn From The Angry Lady
 published: '2006-12-26'
 column_slug: seriousfun

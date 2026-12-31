@@ -2,7 +2,6 @@
 id: 4tcxx7xt
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-17-duels-of-the-planeswalkers-the-magic-engine
 title: 'Duels of the Planeswalkers: The Magic Engine'
 published: '2009-06-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5z179vnn
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-8-pairings
 title: Round 8 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

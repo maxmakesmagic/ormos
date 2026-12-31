@@ -2,7 +2,6 @@
 id: be13rfrg
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/repeat
 title: REPEAT!
 published: '2014-10-26'
 column_slug: null

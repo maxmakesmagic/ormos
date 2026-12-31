@@ -2,7 +2,6 @@
 id: 5nsvqgrw
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-10-pairings
 title: Grand Prix Leipzig 05 - Round 10 Pairings
 published: null
 column_slug: null

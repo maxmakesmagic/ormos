@@ -2,7 +2,6 @@
 id: aqzyhg8g
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-3-vs
 title: 'Round 3: 八十岡 翔太（神奈川） vs. 片山 英典（大阪）'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3cm8c481
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-31-vintage-super-league-episode-9
 title: Vintage Super League Episode 9
 published: '2015-03-31'
 column_slug: magiconline

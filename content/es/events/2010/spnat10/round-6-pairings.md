@@ -2,7 +2,6 @@
 id: vbjs6j4q
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-08-07'
 column_slug: null

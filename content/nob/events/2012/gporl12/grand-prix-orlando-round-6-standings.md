@@ -2,7 +2,6 @@
 id: h327q1y5
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-6-standings
 title: Grand Prix Orlando Round 6 Standings
 published: '2012-01-14'
 column_slug: null

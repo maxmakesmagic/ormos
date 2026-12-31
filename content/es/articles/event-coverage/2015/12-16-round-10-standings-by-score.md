@@ -2,7 +2,6 @@
 id: reyydpkj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-10-standings-by-score
 title: Round 10 Standings By Score
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z0vvwm4h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-feature-match-car-acrobatic-team-vs-being-zvi-mowshowitz
 title: 'Round 3 Feature Match: Car Acrobatic Team vs. Being Zvi Mowshowitz'
 published: null
 column_slug: event-coverage

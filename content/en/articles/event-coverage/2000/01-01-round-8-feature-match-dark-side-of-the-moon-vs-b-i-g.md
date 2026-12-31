@@ -2,7 +2,6 @@
 id: nqg20df9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-dark-side-of-the-moon-vs-b-i-g
 title: 'Round 8 Feature Match: Dark Side of the Moon vs. B.I.G.'
 published: '2000-01-01'
 column_slug: event-coverage

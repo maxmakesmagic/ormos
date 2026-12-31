@@ -2,7 +2,6 @@
 id: dqwb54fd
 kind: article
 lang: en
-path: /en/articles/askwizards/2005/01-03-ask-wizards-january-2005
 title: Ask Wizards - January, 2005
 published: '2005-01-03'
 column_slug: askwizards

@@ -2,7 +2,6 @@
 id: k9279vx8
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2003/10-18-round-2-standings
 title: Round 2 Standings
 published: '2003-10-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g3y3hbmm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-final
 title: 'Final:'
 published: '2004-03-28'
 column_slug: event-coverage

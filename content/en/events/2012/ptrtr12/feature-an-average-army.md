@@ -2,7 +2,6 @@
 id: ehk9nefb
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-an-average-army
 title: 'Feature: An Average Army'
 published: '2012-10-20'
 column_slug: null

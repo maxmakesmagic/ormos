@@ -2,7 +2,6 @@
 id: bfdv8py5
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/10-31-arena-open-dominaria-sealed-november-56
 title: 'Arena Open: Dominaria Sealed, November 5–6'
 published: '2022-10-31'
 column_slug: mtg-arena

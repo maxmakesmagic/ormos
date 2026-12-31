@@ -2,7 +2,6 @@
 id: y95t9b9e
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/quarterfinals-nam-sung-wook-abzan-aggro-vs-lin-yang-green-red-devotion
 title: 'Quarterfinals: Nam Sung Wook (Abzan Aggro) vs. Lin Yang (Green Red Devotion)'
 published: '2015-05-17'
 column_slug: null

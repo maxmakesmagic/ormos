@@ -2,7 +2,6 @@
 id: twqy2kne
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2016-03-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ychg837z
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-9-pairings
 title: Grand Prix Providence Green Round 9 Pairings
 published: '2011-05-28'
 column_slug: null

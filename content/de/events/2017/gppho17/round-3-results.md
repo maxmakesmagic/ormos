@@ -2,7 +2,6 @@
 id: 2kcm924e
 kind: event
 lang: de
-path: /de/events/2017/gppho17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-10-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: sf299t68
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gabriel-nassif-magic-pro-tour-hall-of-fame
 title: 'Gabriel Nassif : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

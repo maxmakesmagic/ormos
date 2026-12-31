@@ -2,7 +2,6 @@
 id: xhd3qkcd
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/round-6-feature-match-kenji-tsumura-vs-kazuyuki-takimura
 title: 'Round 6 Feature Match: Kenji Tsumura vs. Kazuyuki Takimura'
 published: '2015-11-21'
 column_slug: null

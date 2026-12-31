@@ -2,7 +2,6 @@
 id: s8sc00ax
 kind: event
 lang: en
-path: /en/events/2019/gphk18/top-8-profiles
 title: Top 8 Profiles
 published: '2018-09-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59xy1fa1
 kind: article
 lang: en
-path: /en/articles/columns/undated/top-decks-archive
 title: Top Decks Archive
 published: null
 column_slug: columns

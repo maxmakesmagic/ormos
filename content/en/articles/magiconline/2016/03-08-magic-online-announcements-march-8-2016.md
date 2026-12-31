@@ -2,7 +2,6 @@
 id: ant7hrab
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/03-08-magic-online-announcements-march-8-2016
 title: Magic Online Announcements March 8, 2016
 published: '2016-03-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: v8vh4c0w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-round-10-milton-figueroa-vs-michael-kuhman
 title: 'Round 10: Milton Figueroa vs. Michael Kuhman'
 published: '2004-07-25'
 column_slug: event-coverage

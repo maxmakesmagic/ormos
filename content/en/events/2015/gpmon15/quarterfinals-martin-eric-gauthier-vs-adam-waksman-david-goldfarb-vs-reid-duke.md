@@ -2,7 +2,6 @@
 id: dvd3v1e3
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/quarterfinals-martin-eric-gauthier-vs-adam-waksman-david-goldfarb-vs-reid-duke
 title: 'Quarterfinals: Martin-Eric Gauthier vs. Adam Waksman; David Goldfarb vs. Reid
   Duke'
 published: '2015-07-06'

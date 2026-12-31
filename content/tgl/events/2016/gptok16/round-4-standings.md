@@ -2,7 +2,6 @@
 id: m5ts3czd
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-05-07'
 column_slug: null

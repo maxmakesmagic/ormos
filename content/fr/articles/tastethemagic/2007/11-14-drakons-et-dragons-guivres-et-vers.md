@@ -2,7 +2,6 @@
 id: 09z158ve
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2007/11-14-drakons-et-dragons-guivres-et-vers
 title: Drakôns et dragons, guivres et vers
 published: '2007-11-14'
 column_slug: tastethemagic

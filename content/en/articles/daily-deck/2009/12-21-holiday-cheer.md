@@ -2,7 +2,6 @@
 id: xc0y73eb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/12-21-holiday-cheer
 title: Holiday Cheer
 published: '2009-12-21'
 column_slug: daily-deck

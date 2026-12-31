@@ -2,7 +2,6 @@
 id: rsf9vwvp
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/03-29-swimming-with-lipids
 title: Swimming with Lipids
 published: '2007-03-29'
 column_slug: swimmingwithsharks

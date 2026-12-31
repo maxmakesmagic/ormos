@@ -2,7 +2,6 @@
 id: ykb2zrjq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-7-brian-kibler-vs-justin-gary
 title: 'Round 7: Brian Kibler vs. Justin Gary'
 published: '2002-10-27'
 column_slug: event-coverage

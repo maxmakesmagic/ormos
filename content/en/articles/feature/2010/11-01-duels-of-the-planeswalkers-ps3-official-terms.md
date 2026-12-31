@@ -2,7 +2,6 @@
 id: ky455j90
 kind: article
 lang: en
-path: /en/articles/feature/2010/11-01-duels-of-the-planeswalkers-ps3-official-terms
 title: Duels of the Planeswalkers PS3 Official Terms
 published: '2010-11-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: s094b6x3
 kind: event
 lang: it
-path: /it/events/2013/ptths13/pro-tour-theros-round-16-standings
 title: Pro Tour Theros Round 16 Standings
 published: '2013-10-12'
 column_slug: null

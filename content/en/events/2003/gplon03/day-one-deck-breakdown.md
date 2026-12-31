@@ -2,7 +2,6 @@
 id: yykfjmv7
 kind: event
 lang: en
-path: /en/events/2003/gplon03/day-one-deck-breakdown
 title: Day One Deck Breakdown
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: p1rpxmxc
 kind: event
 lang: de
-path: /de/events/2002/gptam02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

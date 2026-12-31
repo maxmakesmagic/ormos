@@ -2,7 +2,6 @@
 id: 0vvp48cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-info-list-of-competitors
 title: 'Info: List of Competitors'
 published: '2012-08-29'
 column_slug: event-coverage

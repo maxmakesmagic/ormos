@@ -2,7 +2,6 @@
 id: vnmbrh01
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-21-pro-tour-return-to-ravnica-standings-by-format
 title: Pro Tour Return to Ravnica - Standings by Format
 published: '2012-10-21'
 column_slug: event-coverage

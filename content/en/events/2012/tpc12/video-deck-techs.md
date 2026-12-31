@@ -2,7 +2,6 @@
 id: 3phbknyn
 kind: event
 lang: en
-path: /en/events/2012/tpc12/video-deck-techs
 title: Video Deck Techs
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kx2w8kva
 kind: event
 lang: en
-path: /en/events/2020/pioneer-super-qualifier-2020-03-29/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2020-03-29'
 column_slug: null

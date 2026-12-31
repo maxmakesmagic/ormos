@@ -2,7 +2,6 @@
 id: xsby2qjg
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-18-slivers-for-paupers
 title: Slivers for Paupers
 published: '2009-02-18'
 column_slug: feature

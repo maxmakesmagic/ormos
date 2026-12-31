@@ -2,7 +2,6 @@
 id: 6d4azaby
 kind: deck
 lang: en
-path: /en/decks/mol206184-6d4azaby
 title: Magic Online Premier Event Top 8 Decklists (mol206184)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: e39nexf6
 kind: article
 lang: en
-path: /en/articles/arcana/2015/02-04-funko-pop-planeswalkers-part-deux
 title: Funko Pop! Planeswalkers, Part Deux
 published: '2015-02-04'
 column_slug: arcana

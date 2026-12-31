@@ -2,7 +2,6 @@
 id: 0g8dw9q2
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

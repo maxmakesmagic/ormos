@@ -2,7 +2,6 @@
 id: k56pgkf0
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/quarterfinals-lemoine-sour
 title: 'Quarterfinals: Lemoine Sour'
 published: '2011-02-13'
 column_slug: null

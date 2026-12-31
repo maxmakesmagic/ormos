@@ -2,7 +2,6 @@
 id: zd6jhhh8
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-16-qualifiers-for-pro-tour-in-honolulu
 title: Qualifiers for Pro Tour in Honolulu
 published: '2014-04-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: vjq2eppz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-round-13-franck-canu-vs-jon-finkel
 title: 'Round 13: Franck Canu vs. Jon Finkel'
 published: '2003-05-10'
 column_slug: event-coverage

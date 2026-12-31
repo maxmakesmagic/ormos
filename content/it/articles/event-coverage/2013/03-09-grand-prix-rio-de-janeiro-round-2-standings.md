@@ -2,7 +2,6 @@
 id: edy7ecbe
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/03-09-grand-prix-rio-de-janeiro-round-2-standings
 title: Grand Prix Rio De Janeiro Round 2 Standings
 published: '2013-03-09'
 column_slug: event-coverage

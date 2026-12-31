@@ -2,7 +2,6 @@
 id: zkwv9r3s
 kind: event
 lang: en
-path: /en/events/2013/prague13/grand-prix-prague-2013-trials
 title: Grand Prix Prague 2013 Trials
 published: null
 column_slug: null

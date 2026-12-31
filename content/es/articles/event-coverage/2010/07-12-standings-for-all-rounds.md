@@ -2,7 +2,6 @@
 id: 1n1pd4da
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/07-12-standings-for-all-rounds
 title: Standings for All Rounds
 published: '2010-07-12'
 column_slug: event-coverage

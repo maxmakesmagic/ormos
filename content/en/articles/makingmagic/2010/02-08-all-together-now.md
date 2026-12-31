@@ -2,7 +2,6 @@
 id: nas1heqm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/02-08-all-together-now
 title: All Together Now
 published: '2010-02-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: vsdvekvw
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2016-02-26/standard-daily
 title: Standard Daily
 published: '2016-02-26'
 column_slug: null

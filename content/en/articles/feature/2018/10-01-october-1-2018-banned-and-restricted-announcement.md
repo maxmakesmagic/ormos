@@ -2,7 +2,6 @@
 id: cpr1bzw0
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-01-october-1-2018-banned-and-restricted-announcement
 title: October 1, 2018 Banned and Restricted Announcement
 published: '2018-10-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 1pytc2hg
 kind: event
 lang: en
-path: /en/events/2018/gpsac18/round-5-results
 title: Round 5 Results
 published: '2018-07-18'
 column_slug: null

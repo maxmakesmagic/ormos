@@ -2,7 +2,6 @@
 id: 8jg5tefj
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-04-24'
 column_slug: null

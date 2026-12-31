@@ -2,7 +2,6 @@
 id: p26qd55r
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-6-results
 title: Round 6 Results
 published: '2018-12-06'
 column_slug: null

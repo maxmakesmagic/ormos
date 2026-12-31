@@ -2,7 +2,6 @@
 id: 0pb5820p
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/12-13-magic-online-bug-blog-december-13-2018
 title: Magic Online Bug Blog December 13, 2018
 published: '2018-12-13'
 column_slug: magiconline

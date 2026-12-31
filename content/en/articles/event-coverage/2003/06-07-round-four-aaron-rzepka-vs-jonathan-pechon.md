@@ -2,7 +2,6 @@
 id: pvyqzvzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-four-aaron-rzepka-vs-jonathan-pechon
 title: 'Round four: Aaron Rzepka vs. Jonathan Pechon'
 published: '2003-06-07'
 column_slug: event-coverage

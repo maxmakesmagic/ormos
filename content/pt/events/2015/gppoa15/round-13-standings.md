@@ -2,7 +2,6 @@
 id: dh3f43z3
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-13-standings
 title: Round 13 Standings
 published: '2015-11-02'
 column_slug: null

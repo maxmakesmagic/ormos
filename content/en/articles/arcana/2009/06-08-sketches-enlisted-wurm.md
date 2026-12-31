@@ -2,7 +2,6 @@
 id: 2ty0vzg7
 kind: article
 lang: en
-path: /en/articles/arcana/2009/06-08-sketches-enlisted-wurm
 title: 'Sketches: Enlisted Wurm'
 published: '2009-06-08'
 column_slug: arcana

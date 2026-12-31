@@ -2,7 +2,6 @@
 id: 79ajf8nf
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/12-11-dailymtg-com-podcast-6
 title: 'DailyMTG.com Podcast #6'
 published: '2012-12-11'
 column_slug: uncategorised

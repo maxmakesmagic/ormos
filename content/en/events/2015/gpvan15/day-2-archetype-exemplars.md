@@ -2,7 +2,6 @@
 id: p1a5v4mv
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/day-2-archetype-exemplars
 title: Day 2 Archetype Exemplars
 published: '2015-02-22'
 column_slug: null

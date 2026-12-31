@@ -2,7 +2,6 @@
 id: 4kj8s764
 kind: article
 lang: en
-path: /en/articles/feature/2004/05-25-grand-prix-rimini-byes
 title: Grand Prix Rimini Byes
 published: '2004-05-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: nykbv9hp
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/day-1-highlights-of-grand-prix-milwaukee-2018
 title: Day 1 Highlights of Grand Prix Milwaukee 2018
 published: '2018-11-18'
 column_slug: null

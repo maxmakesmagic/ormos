@@ -2,7 +2,6 @@
 id: zv0tgw63
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-15-weve-been-here-before
 title: 'Round 15: We''ve Been Here Before'
 published: '2011-09-03'
 column_slug: null

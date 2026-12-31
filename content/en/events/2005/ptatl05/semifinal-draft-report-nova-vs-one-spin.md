@@ -2,7 +2,6 @@
 id: tx9nnzpy
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/semifinal-draft-report-nova-vs-one-spin
 title: 'Semifinal Draft Report: Nova vs. One Spin'
 published: null
 column_slug: null

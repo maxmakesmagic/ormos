@@ -2,7 +2,6 @@
 id: 0ks08qny
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/meet-team-dice-bag-games
 title: Meet Team Dice Bag Games!
 published: '2016-01-31'
 column_slug: null

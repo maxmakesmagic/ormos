@@ -2,7 +2,6 @@
 id: 73ka2bk5
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-06-21'
 column_slug: null

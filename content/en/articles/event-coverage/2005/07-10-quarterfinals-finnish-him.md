@@ -2,7 +2,6 @@
 id: ddyvk9b6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-10-quarterfinals-finnish-him
 title: 'Quarterfinals: Finnish Him!'
 published: '2005-07-10'
 column_slug: event-coverage

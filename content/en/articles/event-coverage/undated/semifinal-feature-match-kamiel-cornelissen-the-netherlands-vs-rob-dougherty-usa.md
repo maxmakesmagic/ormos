@@ -2,7 +2,6 @@
 id: 93fxqn8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-kamiel-cornelissen-the-netherlands-vs-rob-dougherty-usa
 title: 'Semifinal Feature Match: Kamiel Cornelissen (The Netherlands) vs. Rob Dougherty
   (USA)'
 published: null

@@ -2,7 +2,6 @@
 id: 6xdhpcy9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-02-chewing-the-fat-scourge
 title: 'Chewing the Fat: Scourge'
 published: '2003-06-02'
 column_slug: event-coverage

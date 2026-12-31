@@ -2,7 +2,6 @@
 id: cffbc1sg
 kind: deck
 lang: en
-path: /en/decks/mol509036-cffbc1sg
 title: Magic Online Premier Event Top 8 Decklists (mol509036)
 published: null
 event_code: null

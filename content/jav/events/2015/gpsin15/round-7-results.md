@@ -2,7 +2,6 @@
 id: zdj4q0vd
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-06-27'
 column_slug: null

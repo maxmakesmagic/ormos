@@ -2,7 +2,6 @@
 id: k3y3zvar
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/quarterfinals-dont-blink-or-youll-miss-it
 title: 'Quarterfinals: Don''t Blink, or You''ll Miss It'
 published: null
 column_slug: null

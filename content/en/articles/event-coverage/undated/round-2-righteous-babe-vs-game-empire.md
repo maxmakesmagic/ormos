@@ -2,7 +2,6 @@
 id: 7d7mh1qj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-righteous-babe-vs-game-empire
 title: 'Round 2: Righteous Babe vs. Game Empire'
 published: null
 column_slug: event-coverage

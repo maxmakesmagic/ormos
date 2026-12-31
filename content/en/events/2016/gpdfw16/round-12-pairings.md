@@ -2,7 +2,6 @@
 id: bzzpbhc0
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-11-06'
 column_slug: null

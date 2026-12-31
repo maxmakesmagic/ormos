@@ -2,7 +2,6 @@
 id: mem27n4a
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

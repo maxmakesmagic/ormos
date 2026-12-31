@@ -2,7 +2,6 @@
 id: 44n82v83
 kind: event
 lang: en
-path: /en/events/2012/mtgoccup12/multiball-red-pod
 title: Multiball Red Pod
 published: '2012-10-25'
 column_slug: null

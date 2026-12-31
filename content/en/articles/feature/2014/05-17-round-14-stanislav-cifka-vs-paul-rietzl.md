@@ -2,7 +2,6 @@
 id: q67gj531
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-14-stanislav-cifka-vs-paul-rietzl
 title: 'ROUND 14: STANISLAV CIFKA VS. PAUL RIETZL'
 published: '2014-05-17'
 column_slug: feature

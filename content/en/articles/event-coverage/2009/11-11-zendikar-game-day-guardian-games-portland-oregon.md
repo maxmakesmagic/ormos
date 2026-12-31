@@ -2,7 +2,6 @@
 id: vz9t7bpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-11-zendikar-game-day-guardian-games-portland-oregon
 title: 'Zendikar Game Day: Guardian Games, Portland, Oregon'
 published: '2009-11-11'
 column_slug: event-coverage

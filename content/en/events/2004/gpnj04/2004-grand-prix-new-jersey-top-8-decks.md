@@ -2,7 +2,6 @@
 id: m6yaw9kk
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/2004-grand-prix-new-jersey-top-8-decks
 title: 2004 Grand Prix New Jersey Top 8 Decks
 published: null
 column_slug: null

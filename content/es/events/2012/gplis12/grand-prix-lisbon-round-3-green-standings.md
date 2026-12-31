@@ -2,7 +2,6 @@
 id: hxjm9v2v
 kind: event
 lang: es
-path: /es/events/2012/gplis12/grand-prix-lisbon-round-3-green-standings
 title: Grand Prix Lisbon Round 3 Green Standings
 published: '2012-12-01'
 column_slug: null

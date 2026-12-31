@@ -2,7 +2,6 @@
 id: pfj5xejr
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-8-blue-results
 title: Grand Prix Philadelphia Round 8 Blue Results
 published: '2012-10-27'
 column_slug: null

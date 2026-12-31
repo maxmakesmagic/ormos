@@ -2,7 +2,6 @@
 id: 31ezzpj5
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/11-06-i-iroan
 title: I Iroan
 published: '2013-11-06'
 column_slug: magic-story

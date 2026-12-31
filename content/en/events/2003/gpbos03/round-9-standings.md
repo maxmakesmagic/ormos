@@ -2,7 +2,6 @@
 id: 6ra05rrr
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

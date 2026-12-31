@@ -2,7 +2,6 @@
 id: dzw7c0kr
 kind: event
 lang: nob
-path: /nob/events/2018/ptdom/round-11-pairings
 title: Round 11 Pairings
 published: '2018-05-30'
 column_slug: null

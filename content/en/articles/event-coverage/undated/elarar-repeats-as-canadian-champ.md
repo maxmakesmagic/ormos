@@ -2,7 +2,6 @@
 id: qpw5psbz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/elarar-repeats-as-canadian-champ
 title: Elarar Repeats as Canadian Champ
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bn53eytm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-queensland
 title: '2004 Champs: Queensland'
 published: '2004-10-25'
 column_slug: event-coverage

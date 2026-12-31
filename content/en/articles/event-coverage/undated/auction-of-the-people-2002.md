@@ -2,7 +2,6 @@
 id: cq5xvgvy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/auction-of-the-people-2002
 title: Auction of the People - 2002
 published: null
 column_slug: event-coverage

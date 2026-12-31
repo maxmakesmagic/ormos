@@ -2,7 +2,6 @@
 id: g0398mxt
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-08-a-new-calling
 title: A New Calling
 published: '2014-07-08'
 column_slug: feature

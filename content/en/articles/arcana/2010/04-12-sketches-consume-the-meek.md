@@ -2,7 +2,6 @@
 id: 492ej8pn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-12-sketches-consume-the-meek
 title: 'Sketches: Consume the Meek'
 published: '2010-04-12'
 column_slug: arcana

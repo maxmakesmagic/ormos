@@ -2,7 +2,6 @@
 id: e9d9ncxy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/09-27-official-coverage-of-the-2011-innistrad-prerelease
 title: Official Coverage of the 2011 Innistrad Prerelease
 published: '2011-09-27'
 column_slug: seriousfun

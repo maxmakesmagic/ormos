@@ -2,7 +2,6 @@
 id: qy5p9hta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-china-national-championship-round-2-results
 title: China National Championship Round 2 Results
 published: '2011-07-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: awa0b8qt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-photo-coverage-of-latin-american-championships-2000
 title: Photo Coverage of Latin American Championships 2000
 published: '2000-01-01'
 column_slug: event-coverage

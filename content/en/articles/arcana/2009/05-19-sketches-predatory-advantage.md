@@ -2,7 +2,6 @@
 id: gg5kw5ez
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-19-sketches-predatory-advantage
 title: 'Sketches: Predatory Advantage'
 published: '2009-05-19'
 column_slug: arcana

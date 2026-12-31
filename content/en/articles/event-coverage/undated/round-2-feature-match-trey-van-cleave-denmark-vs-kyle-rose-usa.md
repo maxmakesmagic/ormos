@@ -2,7 +2,6 @@
 id: 6hhxkth9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-trey-van-cleave-denmark-vs-kyle-rose-usa
 title: 'Round 2 Feature Match: Trey Van Cleave (Denmark) vs. Kyle Rose (USA)'
 published: null
 column_slug: event-coverage

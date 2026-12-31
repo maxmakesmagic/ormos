@@ -2,7 +2,6 @@
 id: 57kh5yax
 kind: event
 lang: en
-path: /en/events/2021/standard-ptq-2018-04-29/standard-ptq
 title: Standard PTQ
 published: '2018-04-29'
 column_slug: null

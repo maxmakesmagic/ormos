@@ -2,7 +2,6 @@
 id: 5zcyhg2t
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/03-25-draft-strategies
 title: Draft Strategies
 published: '2006-03-25'
 column_slug: olivierscorner

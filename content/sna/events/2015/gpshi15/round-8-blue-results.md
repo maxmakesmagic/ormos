@@ -2,7 +2,6 @@
 id: 36sgh69a
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-8-blue-results
 title: ROUND 8 BLUE RESULTS
 published: '2015-01-10'
 column_slug: null

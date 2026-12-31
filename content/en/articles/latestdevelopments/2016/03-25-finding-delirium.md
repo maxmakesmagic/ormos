@@ -2,7 +2,6 @@
 id: nfyxegdf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/03-25-finding-delirium
 title: Finding Delirium
 published: '2016-03-25'
 column_slug: latestdevelopments

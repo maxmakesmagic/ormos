@@ -2,7 +2,6 @@
 id: 7877zbg5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-pro-tour-qualifiers-for-pro-tour-rivals-of-ixalan
 title: Preliminary Pro Tour Qualifiers for Pro Tour Rivals of Ixalan
 published: null
 column_slug: event-coverage

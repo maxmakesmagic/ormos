@@ -2,7 +2,6 @@
 id: 4cj434sd
 kind: event
 lang: en
-path: /en/events/2007/mi07/tomoharu-saito-is-the-top-player-in-the-apac-region
 title: Tomoharu Saito is the Top Player in the APAC Region!
 published: '2007-07-12'
 column_slug: null

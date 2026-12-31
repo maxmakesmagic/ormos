@@ -2,7 +2,6 @@
 id: d4ffz18b
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-10-standings
 title: Round 10 Standings
 published: '2010-05-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f10pewrp
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-10-10'
 column_slug: null

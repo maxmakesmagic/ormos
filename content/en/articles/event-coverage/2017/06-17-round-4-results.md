@@ -2,7 +2,6 @@
 id: nvpsxjwb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-4-results
 title: ROUND 4 RESULTS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4w9jv5vq
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2018/07-27-commander-2018-edition
 title: Commander (2018 Edition)
 published: '2018-07-27'
 column_slug: card-image-gallery

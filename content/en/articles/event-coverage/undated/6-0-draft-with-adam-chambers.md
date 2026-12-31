@@ -2,7 +2,6 @@
 id: n5h7v4wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/6-0-draft-with-adam-chambers
 title: 6-0 Draft with Adam Chambers
 published: null
 column_slug: event-coverage

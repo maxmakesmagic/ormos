@@ -2,7 +2,6 @@
 id: mrrm157t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-07-round-1-william-the-ferrett-steinmetz-vs-brad-klabik
 title: 'Round 1: William "The Ferrett" Steinmetz vs. Brad Klabik'
 published: '2002-09-07'
 column_slug: event-coverage

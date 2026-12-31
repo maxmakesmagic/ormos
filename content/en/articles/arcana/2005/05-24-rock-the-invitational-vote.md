@@ -2,7 +2,6 @@
 id: n331b5c7
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-24-rock-the-invitational-vote
 title: Rock the Invitational Vote!
 published: '2005-05-24'
 column_slug: arcana

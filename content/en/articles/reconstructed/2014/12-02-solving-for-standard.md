@@ -2,7 +2,6 @@
 id: 4j4r4g5s
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/12-02-solving-for-standard
 title: Solving for Standard
 published: '2014-12-02'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: 4z1bh8j9
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-of-grand-prix-turin-2018-4z1bh8j9
 title: Grand Prix Trial Winning Decklists of Grand Prix Turin 2018
 published: 2018-07-28
 event_code: null

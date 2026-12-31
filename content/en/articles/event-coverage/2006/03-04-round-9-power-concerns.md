@@ -2,7 +2,6 @@
 id: 018vnc8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-9-power-concerns
 title: 'Round 9: Power Concerns'
 published: '2006-03-04'
 column_slug: event-coverage

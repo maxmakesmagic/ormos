@@ -2,7 +2,6 @@
 id: sxk4em0p
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-18-national-championship-slovakia-2005
 title: National Championship Slovakia 2005
 published: '2005-08-18'
 column_slug: feature

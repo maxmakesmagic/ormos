@@ -2,7 +2,6 @@
 id: 2yvg5j7a
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/team-scotland-never-misses-day-two
 title: Team Scotland Never Misses Day Two
 published: '2017-12-02'
 column_slug: null

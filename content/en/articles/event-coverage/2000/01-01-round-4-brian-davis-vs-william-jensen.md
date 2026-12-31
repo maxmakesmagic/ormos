@@ -2,7 +2,6 @@
 id: g1jrskfd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-brian-davis-vs-william-jensen
 title: 'Round 4: Brian Davis vs. William Jensen'
 published: '2000-01-01'
 column_slug: event-coverage

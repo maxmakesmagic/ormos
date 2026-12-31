@@ -2,7 +2,6 @@
 id: kvpd3v46
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y159z3h6
 kind: event
 lang: it
-path: /it/events/2003/worlds03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

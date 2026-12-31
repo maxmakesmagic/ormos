@@ -2,7 +2,6 @@
 id: 7yghtxfh
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/02-26-getting-draked-over-the-coals-in-cleveland
 title: Getting Draked over the Coals in Cleveland
 published: '2019-02-26'
 column_slug: competitive-gaming

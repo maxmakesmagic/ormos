@@ -2,7 +2,6 @@
 id: 5mh36tm3
 kind: event
 lang: en
-path: /en/events/2013/gpgua13/martinez-salvages-victory-in-guadalajara
 title: Martinez Salvages Victory in Guadalajara
 published: '2013-05-26'
 column_slug: null

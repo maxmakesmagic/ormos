@@ -2,7 +2,6 @@
 id: a72632mf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/12-30-five-amazing-threes
 title: Five Amazing Threes
 published: '2015-12-30'
 column_slug: limitedinformation

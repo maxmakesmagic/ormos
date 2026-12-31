@@ -2,7 +2,6 @@
 id: y42hryrc
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-round-10-standings
 title: Grand Prix Yokohama Round 10 Standings
 published: '2013-03-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9rd5w0bz
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-02-28'
 column_slug: null

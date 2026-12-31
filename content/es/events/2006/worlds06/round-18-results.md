@@ -2,7 +2,6 @@
 id: b0kbrtaw
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-18-results
 title: Round 18 Results
 published: null
 column_slug: null

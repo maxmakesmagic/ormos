@@ -2,7 +2,6 @@
 id: d06xsm8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-29-round-15-pairings
 title: Round 15 Pairings
 published: '2010-08-29'
 column_slug: event-coverage

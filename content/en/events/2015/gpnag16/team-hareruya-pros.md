@@ -2,7 +2,6 @@
 id: 3wgm73s0
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/team-hareruya-pros
 title: Team Hareruya Pros
 published: '2016-01-30'
 column_slug: null

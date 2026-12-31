@@ -2,7 +2,6 @@
 id: jh120m5r
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

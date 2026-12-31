@@ -2,7 +2,6 @@
 id: fwsjrv7g
 kind: event
 lang: en
-path: /en/events/2016/gpman16/semifinals-raphael-levy-green-white-tokens-with-chandra-vs-oscar-christensen
 title: 'Semifinals: Raphaël Lévy (Green-White Tokens with Chandra) vs. Oscar Christensen
   (Green-White Tokens without Chandra)'
 published: '2016-05-29'

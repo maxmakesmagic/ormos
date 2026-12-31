@@ -2,7 +2,6 @@
 id: ksay023a
 kind: event
 lang: en
-path: /en/events/2014/2014wc/modern-metagame-of-the-world-championship
 title: MODERN METAGAME OF THE WORLD CHAMPIONSHIP
 published: '2014-12-02'
 column_slug: null

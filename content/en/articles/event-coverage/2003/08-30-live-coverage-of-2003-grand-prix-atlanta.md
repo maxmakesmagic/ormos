@@ -2,7 +2,6 @@
 id: stzt04vd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-live-coverage-of-2003-grand-prix-atlanta
 title: Live Coverage of 2003 Grand Prix Atlanta
 published: '2003-08-30'
 column_slug: event-coverage

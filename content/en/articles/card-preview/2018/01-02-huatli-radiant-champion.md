@@ -2,7 +2,6 @@
 id: whzc8rpb
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-02-huatli-radiant-champion
 title: Huatli, Radiant Champion
 published: '2018-01-02'
 column_slug: card-preview

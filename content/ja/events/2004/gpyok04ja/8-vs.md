@@ -2,7 +2,6 @@
 id: wrdgp0qe
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/8-vs
 title: 'ラウンド 8: 岡本 尋 vs. 中村 修平'
 published: null
 column_slug: null

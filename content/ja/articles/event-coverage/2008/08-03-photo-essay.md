@@ -2,7 +2,6 @@
 id: 7grrs58q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/08-03-photo-essay
 title: Photo Essay
 published: '2008-08-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9jsyxhj8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-07-staticasting-zegana
 title: Staticasting Zegana
 published: '2013-03-07'
 column_slug: daily-deck

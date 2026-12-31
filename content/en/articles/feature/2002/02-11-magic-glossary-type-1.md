@@ -2,7 +2,6 @@
 id: xp5mrf6h
 kind: article
 lang: en
-path: /en/articles/feature/2002/02-11-magic-glossary-type-1
 title: 'Magic Glossary: Type 1'
 published: '2002-02-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0a7apa68
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-4-pairings-by-player
 title: Round 4 Pairings (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

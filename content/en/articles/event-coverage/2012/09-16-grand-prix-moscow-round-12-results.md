@@ -2,7 +2,6 @@
 id: 2sdgtg2b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/09-16-grand-prix-moscow-round-12-results
 title: Grand Prix Moscow Round 12 Results
 published: '2012-09-16'
 column_slug: event-coverage

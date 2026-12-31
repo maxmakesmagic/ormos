@@ -2,7 +2,6 @@
 id: rjzjzkr2
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/rjzjzkr2
 title: Untitled document
 published: null
 column_slug: null

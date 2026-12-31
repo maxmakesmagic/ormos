@@ -2,7 +2,6 @@
 id: ebpe9jpm
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-05-27'
 column_slug: null

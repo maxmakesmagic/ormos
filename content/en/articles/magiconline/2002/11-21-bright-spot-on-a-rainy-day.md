@@ -2,7 +2,6 @@
 id: 4na888a2
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/11-21-bright-spot-on-a-rainy-day
 title: Bright Spot On A Rainy Day
 published: '2002-11-21'
 column_slug: magiconline

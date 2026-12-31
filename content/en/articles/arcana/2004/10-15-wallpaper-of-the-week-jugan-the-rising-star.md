@@ -2,7 +2,6 @@
 id: 6fqaqsvb
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-15-wallpaper-of-the-week-jugan-the-rising-star
 title: 'Wallpaper of the Week: Jugan, the Rising Star'
 published: '2004-10-15'
 column_slug: arcana

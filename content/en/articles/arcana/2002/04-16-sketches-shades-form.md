@@ -2,7 +2,6 @@
 id: kkjxzszc
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-16-sketches-shades-form
 title: 'Sketches: Shade''s Form'
 published: '2002-04-16'
 column_slug: arcana

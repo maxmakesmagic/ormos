@@ -2,7 +2,6 @@
 id: yxn4y2tr
 kind: event
 lang: en
-path: /en/events/2018/gpden18/top-stories-of-grand-prix-denver-2018
 title: Top Stories of Grand Prix Denver 2018
 published: '2018-10-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3jn3ffbm
 kind: event
 lang: en
-path: /en/events/2003/natfra03/round-11-alexandre-peset-vs-bastien-perez
 title: 'Round 11: Alexandre Peset vs. Bastien Perez'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3w88s4ga
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-2-results
 title: Round 2 Results
 published: '2002-10-12'
 column_slug: event-coverage

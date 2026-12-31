@@ -2,7 +2,6 @@
 id: f3b89bje
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-30-top-8-decklists
 title: TOP 8 DECKLISTS
 published: '2014-06-30'
 column_slug: uncategorised

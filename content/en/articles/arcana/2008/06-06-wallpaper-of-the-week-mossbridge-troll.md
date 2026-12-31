@@ -2,7 +2,6 @@
 id: haqa3dqj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-06-wallpaper-of-the-week-mossbridge-troll
 title: 'Wallpaper of the Week: Mossbridge Troll'
 published: '2008-06-06'
 column_slug: arcana

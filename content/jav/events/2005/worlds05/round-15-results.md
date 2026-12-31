@@ -2,7 +2,6 @@
 id: 4xst0jpb
 kind: event
 lang: jav
-path: /jav/events/2005/worlds05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

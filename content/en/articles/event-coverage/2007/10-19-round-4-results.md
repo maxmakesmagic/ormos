@@ -2,7 +2,6 @@
 id: kvmr768h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-19-round-4-results
 title: Round 4 Results
 published: '2007-10-19'
 column_slug: event-coverage

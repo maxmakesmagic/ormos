@@ -2,7 +2,6 @@
 id: a450zeys
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-round-8-standings
 title: Grand Prix St. Louis Round 8 Standings
 published: '2000-01-01'
 column_slug: feature

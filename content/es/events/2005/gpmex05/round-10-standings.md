@@ -2,7 +2,6 @@
 id: qwbrt0x3
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

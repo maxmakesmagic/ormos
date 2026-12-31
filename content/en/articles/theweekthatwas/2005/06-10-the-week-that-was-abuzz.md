@@ -2,7 +2,6 @@
 id: pq3x734a
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/06-10-the-week-that-was-abuzz
 title: The Week That Was Abuzz
 published: '2005-06-10'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 61s55w9y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-14
 title: 'Feature Match - Round 14:'
 published: '2003-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0ym3w7b0
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/1st-draft
 title: 1st Draft：黒田正城
 published: null
 column_slug: null

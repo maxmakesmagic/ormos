@@ -2,7 +2,6 @@
 id: 2qr8pcre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-17-round-11-standings
 title: Round 11 Standings
 published: '2005-07-17'
 column_slug: event-coverage

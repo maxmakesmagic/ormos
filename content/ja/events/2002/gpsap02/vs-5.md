@@ -2,7 +2,6 @@
 id: rn7g2ssk
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/vs-5
 title: '準々決勝: 森田雅彦 vs. 木元健児'
 published: null
 column_slug: null

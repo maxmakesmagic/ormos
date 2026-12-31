@@ -2,7 +2,6 @@
 id: ygh6r28q
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/d3-go-2016-17-team-series
 title: D3 GO! | 2016-17 Team Series
 published: null
 column_slug: event-coverage

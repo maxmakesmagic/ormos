@@ -2,7 +2,6 @@
 id: 9vnk30jj
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-23-persistence-of-memory
 title: Persistence of Memory
 published: '2013-01-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 712t1zyw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-17
 title: "Free Association: Feedback"
 published: '2004-02-05'
 column_slug: makingmagic

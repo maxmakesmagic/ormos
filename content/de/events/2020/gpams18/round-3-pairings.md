@@ -2,7 +2,6 @@
 id: kcd0hfxd
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-03-30'
 column_slug: null

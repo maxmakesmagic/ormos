@@ -2,7 +2,6 @@
 id: ze37eeb8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-30-grand-prix-atlanta-round-2-standings
 title: Grand Prix Atlanta Round 2 Standings
 published: '2012-06-30'
 column_slug: event-coverage

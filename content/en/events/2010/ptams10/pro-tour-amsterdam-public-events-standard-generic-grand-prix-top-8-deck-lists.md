@@ -2,7 +2,6 @@
 id: 08248f2r
 kind: event
 lang: en
-path: /en/events/2010/ptams10/pro-tour-amsterdam-public-events-standard-generic-grand-prix-top-8-deck-lists
 title: 'Pro Tour-Amsterdam Public Events: Standard Generic Grand Prix Top 8 Deck Lists'
 published: '2010-09-04'
 column_slug: null

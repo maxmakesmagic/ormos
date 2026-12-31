@@ -2,7 +2,6 @@
 id: tn9x1jcn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-wednesday-at-the-2005-magic-invitational
 title: Wednesday at the 2005 Magic Invitational
 published: '2005-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 34z67512
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-2-pairings
 title: Grand Prix Orlando Round 2 Pairings
 published: '2012-01-14'
 column_slug: null

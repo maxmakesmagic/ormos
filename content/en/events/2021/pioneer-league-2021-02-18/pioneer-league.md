@@ -2,7 +2,6 @@
 id: 15y2y0qe
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-02-18/pioneer-league
 title: Pioneer League
 published: '2021-02-18'
 column_slug: null

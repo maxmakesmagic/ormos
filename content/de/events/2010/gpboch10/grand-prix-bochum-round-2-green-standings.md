@@ -2,7 +2,6 @@
 id: b1abr44x
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-2-green-standings
 title: 'Grand-Prix Bochum: Round 2 Green Standings'
 published: '2010-10-30'
 column_slug: null

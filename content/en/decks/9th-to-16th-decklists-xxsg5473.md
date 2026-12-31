@@ -2,7 +2,6 @@
 id: xxsg5473
 kind: deck
 lang: en
-path: /en/decks/9th-to-16th-decklists-xxsg5473
 title: 9th to 16th Decklists
 published: 2016-05-08
 event_code: null

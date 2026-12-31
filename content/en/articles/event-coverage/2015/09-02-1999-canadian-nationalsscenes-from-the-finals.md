@@ -2,7 +2,6 @@
 id: 7dhmbrza
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsscenes-from-the-finals
 title: 1999 Canadian NationalsScenes From The Finals
 published: '2015-09-02'
 column_slug: event-coverage

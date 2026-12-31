@@ -2,7 +2,6 @@
 id: 3h2dmfs1
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/06-25-insert-bad-life-wordplay-here
 title: Insert Bad "Life" Wordplay Here
 published: '2002-06-25'
 column_slug: seriousfun

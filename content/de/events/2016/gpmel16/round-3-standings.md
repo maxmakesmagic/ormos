@@ -2,7 +2,6 @@
 id: tbn6kmgp
 kind: event
 lang: de
-path: /de/events/2016/gpmel16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-03-06'
 column_slug: null

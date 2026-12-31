@@ -2,7 +2,6 @@
 id: 8d3m0mdk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/10-28-grand-prix-philadelphia-round-16-standings
 title: Grand Prix Philadelphia Round 16 Standings
 published: '2012-10-28'
 column_slug: event-coverage

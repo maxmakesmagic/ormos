@@ -2,7 +2,6 @@
 id: mxzwqb95
 kind: event
 lang: en
-path: /en/events/2021/standard-showcase-challenge-2021-04-11/standard-showcase-challenge
 title: Standard Showcase Challenge
 published: '2021-04-11'
 column_slug: null

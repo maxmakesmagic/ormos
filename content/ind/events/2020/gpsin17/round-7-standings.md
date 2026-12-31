@@ -2,7 +2,6 @@
 id: k31ww8t3
 kind: event
 lang: ind
-path: /ind/events/2020/gpsin17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-12-16'
 column_slug: null

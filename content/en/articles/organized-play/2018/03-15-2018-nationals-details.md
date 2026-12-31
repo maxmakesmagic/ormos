@@ -2,7 +2,6 @@
 id: j44t314r
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/03-15-2018-nationals-details
 title: 2018 Nationals Details
 published: '2018-03-15'
 column_slug: organized-play

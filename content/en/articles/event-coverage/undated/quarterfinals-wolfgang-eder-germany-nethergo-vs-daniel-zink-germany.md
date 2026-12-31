@@ -2,7 +2,6 @@
 id: 0a55r0wj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-wolfgang-eder-germany-nethergo-vs-daniel-zink-germany
 title: 'Quarterfinals: Wolfgang Eder (Germany - NetherGo) vs. Daniel Zink (Germany
   - CounterRebels)'
 published: null

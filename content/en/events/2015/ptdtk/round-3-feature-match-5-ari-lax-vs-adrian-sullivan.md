@@ -2,7 +2,6 @@
 id: brd1c88v
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-3-feature-match-5-ari-lax-vs-adrian-sullivan
 title: 'Round 3 Feature Match: (5) Ari Lax vs. Adrian Sullivan'
 published: '2015-04-10'
 column_slug: null

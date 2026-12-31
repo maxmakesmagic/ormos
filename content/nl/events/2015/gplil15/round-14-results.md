@@ -2,7 +2,6 @@
 id: f6bt8prm
 kind: event
 lang: nl
-path: /nl/events/2015/gplil15/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-07-05'
 column_slug: null

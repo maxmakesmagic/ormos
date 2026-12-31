@@ -2,7 +2,6 @@
 id: 4ncmn2ht
 kind: article
 lang: en
-path: /en/articles/arcana/2007/04-24-saltskitter-salt-plains-survivor
 title: 'Saltskitter: Salt Plains Survivor'
 published: '2007-04-24'
 column_slug: arcana

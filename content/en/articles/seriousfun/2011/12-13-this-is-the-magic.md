@@ -2,7 +2,6 @@
 id: 4hpeeq4a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/12-13-this-is-the-magic
 title: This Is the Magic
 published: '2011-12-13'
 column_slug: seriousfun

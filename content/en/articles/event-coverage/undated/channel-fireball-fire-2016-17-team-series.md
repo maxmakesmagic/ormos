@@ -2,7 +2,6 @@
 id: 8qnvh1hy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/channel-fireball-fire-2016-17-team-series
 title: Channel Fireball Fire | 2016-17 Team Series
 published: null
 column_slug: event-coverage

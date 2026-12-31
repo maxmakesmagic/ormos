@@ -2,7 +2,6 @@
 id: 8qzytxk0
 kind: event
 lang: en
-path: /en/events/2015/gpsin15/previously-at-grand-prix-singapore
 title: Previously, at Grand Prix Singapore...
 published: '2015-06-26'
 column_slug: null

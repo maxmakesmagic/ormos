@@ -2,7 +2,6 @@
 id: he3a447h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-world-championships-invitation-list-2
 title: 2008 World Championships Invitation List
 published: null
 column_slug: event-coverage

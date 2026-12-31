@@ -2,7 +2,6 @@
 id: gm5ww79d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-round-1-kai-budde-vs-jon-sonne-give-that-man-100
 title: 'Round 1: Kai Budde vs. Jon Sonne: Give That Man $100'
 published: '2005-05-06'
 column_slug: event-coverage

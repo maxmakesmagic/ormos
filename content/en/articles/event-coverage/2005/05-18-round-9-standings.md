@@ -2,7 +2,6 @@
 id: s8t3jkm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-18-round-9-standings
 title: Round 9 Standings
 published: '2005-05-18'
 column_slug: event-coverage

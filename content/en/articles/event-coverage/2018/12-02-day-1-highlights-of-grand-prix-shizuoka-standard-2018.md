@@ -2,7 +2,6 @@
 id: ytkq4wz5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/12-02-day-1-highlights-of-grand-prix-shizuoka-standard-2018
 title: Day 1 Highlights of Grand Prix Shizuoka (Standard) 2018
 published: '2018-12-02'
 column_slug: event-coverage

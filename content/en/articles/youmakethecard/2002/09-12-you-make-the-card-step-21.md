@@ -2,7 +2,6 @@
 id: zm2ygp3q
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/09-12-you-make-the-card-step-21
 title: You Make The Card - Step 21
 published: '2002-09-12'
 column_slug: youmakethecard

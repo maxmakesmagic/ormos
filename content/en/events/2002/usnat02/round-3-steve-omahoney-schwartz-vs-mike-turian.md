@@ -2,7 +2,6 @@
 id: t38khz87
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-3-steve-omahoney-schwartz-vs-mike-turian
 title: 'Round 3: Steve O''Mahoney-Schwartz vs. Mike Turian'
 published: null
 column_slug: null

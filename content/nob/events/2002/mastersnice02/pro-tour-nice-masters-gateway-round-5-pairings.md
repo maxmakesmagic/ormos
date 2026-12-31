@@ -2,7 +2,6 @@
 id: 9mz9q3eb
 kind: event
 lang: nob
-path: /nob/events/2002/mastersnice02/pro-tour-nice-masters-gateway-round-5-pairings
 title: Pro Tour Nice Masters Gateway Round 5 Pairings
 published: null
 column_slug: null

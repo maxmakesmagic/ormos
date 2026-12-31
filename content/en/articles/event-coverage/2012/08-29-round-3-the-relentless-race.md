@@ -2,7 +2,6 @@
 id: 155zs5sd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-round-3-the-relentless-race
 title: 'Round 3: The Relentless Race'
 published: '2012-08-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ajhsm0gq
 kind: deck
 lang: en
-path: /en/decks/mol336721-ajhsm0gq
 title: Magic Online Premier Event Top 8 Decklists (mol336721)
 published: null
 event_code: null

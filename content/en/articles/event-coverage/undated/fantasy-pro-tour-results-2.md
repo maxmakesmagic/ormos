@@ -2,7 +2,6 @@
 id: d6w9n51r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-results-2
 title: Fantasy Pro Tour Results
 published: null
 column_slug: event-coverage

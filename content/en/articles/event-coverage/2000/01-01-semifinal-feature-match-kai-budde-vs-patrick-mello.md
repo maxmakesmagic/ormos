@@ -2,7 +2,6 @@
 id: a8a4nvyk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-kai-budde-vs-patrick-mello
 title: 'Semifinal Feature Match: Kai Budde vs. Patrick Mello'
 published: '2000-01-01'
 column_slug: event-coverage

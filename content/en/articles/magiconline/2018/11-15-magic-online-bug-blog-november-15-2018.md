@@ -2,7 +2,6 @@
 id: 8dsbme7b
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/11-15-magic-online-bug-blog-november-15-2018
 title: Magic Online Bug Blog November 15, 2018
 published: '2018-11-15'
 column_slug: magiconline

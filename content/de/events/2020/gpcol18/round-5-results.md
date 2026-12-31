@@ -2,7 +2,6 @@
 id: r8jv2rm1
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-5-results
 title: Round 5 Results
 published: '2018-04-24'
 column_slug: null

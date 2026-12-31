@@ -2,7 +2,6 @@
 id: ysy9yxqs
 kind: event
 lang: nl
-path: /nl/events/2013/ptthe/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-10-11'
 column_slug: null

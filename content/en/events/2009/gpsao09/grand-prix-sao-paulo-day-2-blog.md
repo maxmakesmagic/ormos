@@ -2,7 +2,6 @@
 id: 2vjnmw4v
 kind: event
 lang: en
-path: /en/events/2009/gpsao09/grand-prix-sao-paulo-day-2-blog
 title: 'Grand-Prix Sao Paulo: Day 2 Blog'
 published: '2009-06-13'
 column_slug: null

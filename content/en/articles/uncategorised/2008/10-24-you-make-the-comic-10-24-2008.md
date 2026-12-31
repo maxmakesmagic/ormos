@@ -2,7 +2,6 @@
 id: daa44wzj
 kind: article
 lang: en
-path: /en/articles/uncategorised/2008/10-24-you-make-the-comic-10-24-2008
 title: 'You Make the Comic: 10/24/2008'
 published: '2008-10-24'
 column_slug: uncategorised

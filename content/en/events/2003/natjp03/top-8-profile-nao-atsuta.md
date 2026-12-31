@@ -2,7 +2,6 @@
 id: 43dysvzz
 kind: event
 lang: en
-path: /en/events/2003/natjp03/top-8-profile-nao-atsuta
 title: Top 8 Profile：Nao Atsuta
 published: null
 column_slug: null

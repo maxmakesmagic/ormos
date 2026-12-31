@@ -2,7 +2,6 @@
 id: cbgnzjj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-results-round-14
 title: Results Round 14
 published: '2008-11-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wxg786km
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-02-02/modern-challenge
 title: Modern Challenge
 published: '2020-02-02'
 column_slug: null

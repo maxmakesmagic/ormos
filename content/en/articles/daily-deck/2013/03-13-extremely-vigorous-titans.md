@@ -2,7 +2,6 @@
 id: txmxm7ty
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-13-extremely-vigorous-titans
 title: Extremely Vigorous Titans
 published: '2013-03-13'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: sa70f7r5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/07-22-round-1-pairings
 title: Round 1 Pairings
 published: '2006-07-22'
 column_slug: event-coverage

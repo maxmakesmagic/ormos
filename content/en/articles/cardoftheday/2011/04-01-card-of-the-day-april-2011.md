@@ -2,7 +2,6 @@
 id: r035k5at
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2011/04-01-card-of-the-day-april-2011
 title: Card of the Day - April, 2011
 published: '2011-04-01'
 column_slug: cardoftheday

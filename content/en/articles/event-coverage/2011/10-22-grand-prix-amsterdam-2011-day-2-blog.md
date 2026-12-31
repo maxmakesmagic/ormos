@@ -2,7 +2,6 @@
 id: x59vf72f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-22-grand-prix-amsterdam-2011-day-2-blog
 title: Grand Prix Amsterdam 2011 Day 2 Blog
 published: '2011-10-22'
 column_slug: event-coverage

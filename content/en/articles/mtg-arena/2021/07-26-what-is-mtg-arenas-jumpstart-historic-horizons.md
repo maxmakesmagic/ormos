@@ -2,7 +2,6 @@
 id: 32y8gpzk
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/07-26-what-is-mtg-arenas-jumpstart-historic-horizons
 title: 'What Is MTG Arena''s Jumpstart: Historic Horizons?'
 published: '2021-07-26'
 column_slug: mtg-arena

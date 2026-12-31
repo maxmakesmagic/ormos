@@ -2,7 +2,6 @@
 id: 6k11rz64
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-25-the-brothers-war-chapter-4-the-dark
 title: 'The Brothers'' War | Chapter 4: The Dark'
 published: '2022-10-25'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: s5k805ja
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-28-magic-online-may-2014-events-update
 title: Magic Online May 2014 Events Update
 published: '2014-05-28'
 column_slug: feature

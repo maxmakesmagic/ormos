@@ -2,7 +2,6 @@
 id: pd4x74kb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-15-quarterfinals-brian-kibler-vs-jan-holland
 title: 'Quarterfinals: Brian Kibler vs. Jan Holland'
 published: '2004-08-15'
 column_slug: event-coverage

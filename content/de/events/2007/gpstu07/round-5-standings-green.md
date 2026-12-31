@@ -2,7 +2,6 @@
 id: 7cvx583s
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-5-standings-green
 title: Round 5 Standings (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sqme1nwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-24-round-14-phil-freneau-vs-zvi-mowshowitz
 title: 'Round 14: Phil Freneau vs. Zvi Mowshowitz'
 published: '2002-11-24'
 column_slug: event-coverage

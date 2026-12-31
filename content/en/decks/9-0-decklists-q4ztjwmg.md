@@ -2,7 +2,6 @@
 id: q4ztjwmg
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-q4ztjwmg
 title: 9-0 Decklists
 published: 2015-04-19
 event_code: null

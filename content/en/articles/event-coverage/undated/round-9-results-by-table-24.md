@@ -2,7 +2,6 @@
 id: z9e75ng8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-results-by-table-24
 title: Round 9 Results (by Table)
 published: null
 column_slug: event-coverage

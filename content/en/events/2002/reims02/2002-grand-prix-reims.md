@@ -2,7 +2,6 @@
 id: gw57dpjk
 kind: event
 lang: en
-path: /en/events/2002/reims02/2002-grand-prix-reims
 title: 2002 Grand Prix Reims
 published: '2002-10-03'
 column_slug: null

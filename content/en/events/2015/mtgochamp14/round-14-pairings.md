@@ -2,7 +2,6 @@
 id: 33ppbp4k
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-16'
 column_slug: null

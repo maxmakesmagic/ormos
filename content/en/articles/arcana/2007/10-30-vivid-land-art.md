@@ -2,7 +2,6 @@
 id: bbebxcy5
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-30-vivid-land-art
 title: Vivid Land Art
 published: '2007-10-30'
 column_slug: arcana

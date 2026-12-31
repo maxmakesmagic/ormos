@@ -2,7 +2,6 @@
 id: kkf8y8ex
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-30-grand-prix-hiroshima-day-2-blog
 title: Grand Prix Hiroshima Day 2 Blog
 published: '2011-10-30'
 column_slug: event-coverage

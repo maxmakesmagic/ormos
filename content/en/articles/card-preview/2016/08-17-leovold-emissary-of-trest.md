@@ -2,7 +2,6 @@
 id: 60fr85ft
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/08-17-leovold-emissary-of-trest
 title: Leovold, Emissary of Trest
 published: '2016-08-17'
 column_slug: card-preview

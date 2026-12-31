@@ -2,7 +2,6 @@
 id: 8ry2ft63
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/10-11-zendikar-magic-online-prerelease
 title: Zendikar Magic Online Prerelease
 published: '2009-10-11'
 column_slug: magiconline

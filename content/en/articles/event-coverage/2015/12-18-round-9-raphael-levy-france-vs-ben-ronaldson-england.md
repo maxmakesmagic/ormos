@@ -2,7 +2,6 @@
 id: yyrefymy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-raphael-levy-france-vs-ben-ronaldson-england
 title: 'Round 9: Raphael Levy (France) vs. Ben Ronaldson (England)'
 published: '2015-12-18'
 column_slug: event-coverage

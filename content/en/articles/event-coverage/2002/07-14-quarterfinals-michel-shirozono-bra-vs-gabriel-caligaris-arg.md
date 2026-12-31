@@ -2,7 +2,6 @@
 id: 7gv6x571
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-quarterfinals-michel-shirozono-bra-vs-gabriel-caligaris-arg
 title: 'Quarterfinals: Michel Shirozono (BRA) vs. Gabriel Caligaris (ARG)'
 published: '2002-07-14'
 column_slug: event-coverage

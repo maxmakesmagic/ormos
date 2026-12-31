@@ -2,7 +2,6 @@
 id: 64vm9afd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-quarterfinals
 title: 'Quarterfinals:'
 published: '2003-12-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w1yhvsn0
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-03-05'
 column_slug: null

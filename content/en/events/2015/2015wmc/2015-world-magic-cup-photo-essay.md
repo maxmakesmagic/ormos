@@ -2,7 +2,6 @@
 id: hvgjh2xc
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/2015-world-magic-cup-photo-essay
 title: 2015 World Magic Cup Photo Essay
 published: '2015-12-13'
 column_slug: null

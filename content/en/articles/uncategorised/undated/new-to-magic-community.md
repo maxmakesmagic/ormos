@@ -2,7 +2,6 @@
 id: m2hgz91c
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/new-to-magic-community
 title: New to Magic Community
 published: null
 column_slug: uncategorised

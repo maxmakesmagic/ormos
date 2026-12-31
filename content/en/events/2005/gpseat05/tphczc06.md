@@ -2,7 +2,6 @@
 id: tphczc06
 kind: event
 lang: en
-path: /en/events/2005/gpseat05/tphczc06
 title: Untitled document
 published: null
 column_slug: null

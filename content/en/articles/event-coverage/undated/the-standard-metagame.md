@@ -2,7 +2,6 @@
 id: 6j67ra80
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-standard-metagame
 title: The Standard Metagame
 published: null
 column_slug: event-coverage

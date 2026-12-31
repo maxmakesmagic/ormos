@@ -2,7 +2,6 @@
 id: vmfe1tqf
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-7-results
 title: '2009 World Championships: Round 7 Results'
 published: '2009-11-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xmayrj3t
 kind: event
 lang: ja
-path: /ja/events/2004/gpsen04/top-8-player-profiles
 title: Top 8 Player Profiles
 published: null
 column_slug: null

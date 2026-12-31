@@ -2,7 +2,6 @@
 id: 4w99gxzp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2013/12-22-grand-prix-shizuoka-2013-round-12-pairings
 title: Grand Prix Shizuoka 2013 Round 12 Pairings
 published: '2013-12-22'
 column_slug: event-coverage

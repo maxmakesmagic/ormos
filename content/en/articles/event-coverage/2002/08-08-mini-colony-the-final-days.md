@@ -2,7 +2,6 @@
 id: t7ye5k7j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-08-mini-colony-the-final-days
 title: 'Mini-Colony: The Final Days'
 published: '2002-08-08'
 column_slug: event-coverage

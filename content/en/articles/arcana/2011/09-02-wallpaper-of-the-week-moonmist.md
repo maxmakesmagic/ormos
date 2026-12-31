@@ -2,7 +2,6 @@
 id: brkd9gyc
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-02-wallpaper-of-the-week-moonmist
 title: 'Wallpaper of the Week: Moonmist'
 published: '2011-09-02'
 column_slug: arcana

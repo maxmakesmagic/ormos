@@ -2,7 +2,6 @@
 id: 5sx9t0tq
 kind: event
 lang: nl
-path: /nl/events/2002/gplon02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

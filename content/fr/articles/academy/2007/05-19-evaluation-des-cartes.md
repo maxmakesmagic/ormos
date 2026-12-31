@@ -2,7 +2,6 @@
 id: bm0ffp6f
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/05-19-evaluation-des-cartes
 title: Évaluation des cartes
 published: '2007-05-19'
 column_slug: academy

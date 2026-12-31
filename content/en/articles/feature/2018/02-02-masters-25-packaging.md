@@ -2,7 +2,6 @@
 id: 4zw7y1ee
 kind: article
 lang: en
-path: /en/articles/feature/2018/02-02-masters-25-packaging
 title: Masters 25 Packaging
 published: '2018-02-02'
 column_slug: feature

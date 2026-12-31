@@ -2,7 +2,6 @@
 id: x7gxh461
 kind: event
 lang: en
-path: /en/events/2015/2015wc/the-old-guard
 title: The Old Guard
 published: '2015-08-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 13fmwdh9
 kind: event
 lang: en
-path: /en/events/2013/gprim13/rimini-falls-to-aukenthaler
 title: Rimini Falls To Aukenthaler
 published: '2013-07-28'
 column_slug: null

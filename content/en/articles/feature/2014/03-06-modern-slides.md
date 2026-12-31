@@ -2,7 +2,6 @@
 id: d3fphxx0
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-06-modern-slides
 title: Modern Slides
 published: '2014-03-06'
 column_slug: feature

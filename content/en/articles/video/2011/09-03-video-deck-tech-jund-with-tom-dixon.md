@@ -2,7 +2,6 @@
 id: tjqp7ny9
 kind: article
 lang: en
-path: /en/articles/video/2011/09-03-video-deck-tech-jund-with-tom-dixon
 title: 'Video Deck Tech: Jund with Tom Dixon'
 published: '2011-09-03'
 column_slug: video

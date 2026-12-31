@@ -2,7 +2,6 @@
 id: bmm2g702
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-10-magic-online-event-tickets
 title: Magic Online Event Tickets
 published: '2014-06-10'
 column_slug: magiconline

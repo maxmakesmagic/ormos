@@ -2,7 +2,6 @@
 id: dpvcbz17
 kind: event
 lang: nob
-path: /nob/events/2017/gpoma17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-06-03'
 column_slug: null

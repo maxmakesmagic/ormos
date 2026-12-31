@@ -2,7 +2,6 @@
 id: arw4b6dk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-hiroaki-hoshino-vs-kohei-yamadaya
 title: 'Round 14: Hiroaki Hoshino vs. Kohei Yamadaya'
 published: '2000-01-01'
 column_slug: event-coverage

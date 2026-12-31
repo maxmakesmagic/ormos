@@ -2,7 +2,6 @@
 id: damkj4a4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/01-28-bolass-secret-minions
 title: Bolas's Secret Minions
 published: '2009-01-28'
 column_slug: savortheflavor

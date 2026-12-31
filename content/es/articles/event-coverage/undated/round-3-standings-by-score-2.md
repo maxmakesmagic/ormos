@@ -2,7 +2,6 @@
 id: 35m326gv
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/round-3-standings-by-score-2
 title: Round 3 Standings (by Score)
 published: null
 column_slug: event-coverage

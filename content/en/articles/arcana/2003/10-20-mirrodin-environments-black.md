@@ -2,7 +2,6 @@
 id: cm02kh6c
 kind: article
 lang: en
-path: /en/articles/arcana/2003/10-20-mirrodin-environments-black
 title: 'Mirrodin Environments: Black'
 published: '2003-10-20'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2mfp2ycd
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-12-results
 title: ROUND 12 RESULTS
 published: '2014-11-02'
 column_slug: null

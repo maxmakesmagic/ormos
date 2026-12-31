@@ -2,7 +2,6 @@
 id: w0tvgy9q
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/02-22-round-14-pairings
 title: Round 14 Pairings
 published: '2004-02-22'
 column_slug: event-coverage

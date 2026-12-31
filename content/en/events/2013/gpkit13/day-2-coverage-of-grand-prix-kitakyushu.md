@@ -2,7 +2,6 @@
 id: 7ph5yvn0
 kind: event
 lang: en
-path: /en/events/2013/gpkit13/day-2-coverage-of-grand-prix-kitakyushu
 title: Day 2 Coverage of Grand Prix Kitakyushu
 published: '2013-08-25'
 column_slug: null

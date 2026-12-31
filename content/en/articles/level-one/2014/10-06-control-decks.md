@@ -2,7 +2,6 @@
 id: qwh84cdh
 kind: article
 lang: en
-path: /en/articles/level-one/2014/10-06-control-decks
 title: Control Decks
 published: '2014-10-06'
 column_slug: level-one

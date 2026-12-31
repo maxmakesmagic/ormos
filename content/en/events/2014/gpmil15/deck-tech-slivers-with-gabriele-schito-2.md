@@ -2,7 +2,6 @@
 id: g33jnkbd
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/deck-tech-slivers-with-gabriele-schito-2
 title: 'DECK TECH: SLIVERS, WITH GABRIELE SCHITO'
 published: '2014-12-14'
 column_slug: null

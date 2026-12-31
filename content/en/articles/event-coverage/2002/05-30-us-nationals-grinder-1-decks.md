@@ -2,7 +2,6 @@
 id: 01fg14t6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-30-us-nationals-grinder-1-decks
 title: US Nationals Grinder 1 Decks
 published: '2002-05-30'
 column_slug: event-coverage

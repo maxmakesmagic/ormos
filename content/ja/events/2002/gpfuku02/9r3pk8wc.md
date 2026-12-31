@@ -2,7 +2,6 @@
 id: 9r3pk8wc
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/9r3pk8wc
 title: シールド構築：山田屋耕平
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 14wr203d
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-10-18/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-10-18'
 column_slug: null

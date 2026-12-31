@@ -2,7 +2,6 @@
 id: cpyrrgs7
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/07-29-round-12-standings
 title: Round 12 Standings
 published: '2007-07-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 15r39t4j
 kind: event
 lang: fin
-path: /fin/articles/event-coverage/2000/10-29-round-9-standings-by-player
 title: Round 9 Standings (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

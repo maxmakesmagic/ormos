@@ -2,7 +2,6 @@
 id: cf2vyej0
 kind: article
 lang: en
-path: /en/articles/event-coverage/2013/07-31-2013-modern-masters
 title: マジック世界選手権2013 『Modern Masters』ドラフト全デッキリスト
 published: '2013-07-31'
 column_slug: event-coverage

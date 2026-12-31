@@ -2,7 +2,6 @@
 id: hswvz0h8
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/top-5-moments
 title: Top 5 Moments
 published: '2016-05-30'
 column_slug: null

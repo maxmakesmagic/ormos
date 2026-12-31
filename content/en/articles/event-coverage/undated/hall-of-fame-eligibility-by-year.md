@@ -2,7 +2,6 @@
 id: qnehq0ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hall-of-fame-eligibility-by-year
 title: Hall of Fame Eligibility, by Year
 published: null
 column_slug: event-coverage

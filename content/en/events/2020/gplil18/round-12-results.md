@@ -2,7 +2,6 @@
 id: nfdfnj8a
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-12-results
 title: Round 12 Results
 published: '2018-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ntrja183
 kind: event
 lang: en
-path: /en/events/2021/pauper-preliminary-2021-04-21/pauper-preliminary
 title: Pauper Preliminary
 published: '2021-04-21'
 column_slug: null

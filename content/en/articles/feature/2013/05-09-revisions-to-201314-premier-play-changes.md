@@ -2,7 +2,6 @@
 id: rc8qq4ms
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-09-revisions-to-201314-premier-play-changes
 title: Revisions to 2013–14 Premier Play Changes
 published: '2013-05-09'
 column_slug: feature

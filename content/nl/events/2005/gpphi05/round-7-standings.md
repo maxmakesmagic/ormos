@@ -2,7 +2,6 @@
 id: 7qe9xb3e
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

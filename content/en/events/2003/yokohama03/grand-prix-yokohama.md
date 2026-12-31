@@ -2,7 +2,6 @@
 id: 06envm4n
 kind: event
 lang: en
-path: /en/events/2003/yokohama03/grand-prix-yokohama
 title: Grand Prix - Yokohama
 published: null
 column_slug: null

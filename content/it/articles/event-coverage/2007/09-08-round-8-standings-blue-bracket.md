@@ -2,7 +2,6 @@
 id: 3q7ha31t
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-8-standings-blue-bracket
 title: Round 8 Standings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

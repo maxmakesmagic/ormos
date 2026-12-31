@@ -2,7 +2,6 @@
 id: qe3jh0nz
 kind: deck
 lang: en
-path: /en/decks/mol138894-qe3jh0nz
 title: Magic Online Premier Event Top 8 Decklists (mol138894)
 published: null
 event_code: null

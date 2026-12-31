@@ -2,7 +2,6 @@
 id: 4vhhfwje
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/05-21-wallpaper-of-the-week-paliano-the-high-city
 title: Wallpaper of the Week:Paliano, the High City
 published: '2014-05-21'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: zksyvawk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-yoshitaka-nakano
 title: Top 8 Profile：Yoshitaka Nakano
 published: '2002-06-01'
 column_slug: event-coverage

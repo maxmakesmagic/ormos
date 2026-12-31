@@ -2,7 +2,6 @@
 id: tr7djryh
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-5-feature-match-your-move-games-vs-bergerons
 title: 'Round 5 Feature Match: Your Move Games vs. Bergerons'
 published: null
 column_slug: null

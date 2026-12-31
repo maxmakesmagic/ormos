@@ -2,7 +2,6 @@
 id: 5c78jeyd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-gateway-round-3-unluckys-vs-ccghouse-com
 title: 'Gateway Round 3: Unlucky''s vs. CCGHouse.com'
 published: '2002-03-13'
 column_slug: event-coverage

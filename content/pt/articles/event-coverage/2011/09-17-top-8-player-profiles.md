@@ -2,7 +2,6 @@
 id: ppf7yy3k
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2011/09-17-top-8-player-profiles
 title: Top 8 - Player Profiles
 published: '2011-09-17'
 column_slug: event-coverage

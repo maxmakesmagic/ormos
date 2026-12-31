@@ -2,7 +2,6 @@
 id: xef8pzzb
 kind: event
 lang: en
-path: /en/events/2019/2019mc4/key-modern-additions-from-war-of-the-spark-and-modern-horizons
 title: Key Modern additions from War of the Spark and Modern Horizons
 published: '2019-07-26'
 column_slug: null

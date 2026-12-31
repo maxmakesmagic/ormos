@@ -2,7 +2,6 @@
 id: 9cnmc1gt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-18-coldsnap-product-shots
 title: Coldsnap Product Shots
 published: '2006-05-18'
 column_slug: arcana

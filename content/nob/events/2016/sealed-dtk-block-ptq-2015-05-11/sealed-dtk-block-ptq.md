@@ -2,7 +2,6 @@
 id: nx44mz0k
 kind: event
 lang: nob
-path: /nob/events/2016/sealed-dtk-block-ptq-2015-05-11/sealed-dtk-block-ptq
 title: Sealed DTK Block PTQ
 published: '2015-05-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wwkvp670
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/05-31-isd-block-constructed-tnmo-391861212
 title: 'ISD Block Constructed TNMO #391861212'
 published: '2012-05-31'
 column_slug: magic-online-results

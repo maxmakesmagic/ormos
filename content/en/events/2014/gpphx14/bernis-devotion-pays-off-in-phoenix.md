@@ -2,7 +2,6 @@
 id: fwszcgch
 kind: event
 lang: en
-path: /en/events/2014/gpphx14/bernis-devotion-pays-off-in-phoenix
 title: Berni's Devotion Pays off in Phoenix
 published: '2014-04-06'
 column_slug: null

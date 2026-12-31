@@ -2,7 +2,6 @@
 id: 677k2m56
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/quick-question-1
 title: 'QUICK QUESTION #1'
 published: '2014-08-22'
 column_slug: null

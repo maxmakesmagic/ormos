@@ -2,7 +2,6 @@
 id: y3wjtsa2
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/dealing-with-the-dealers
 title: Dealing with the Dealers
 published: null
 column_slug: null

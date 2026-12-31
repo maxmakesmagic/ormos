@@ -2,7 +2,6 @@
 id: bb3bvhcr
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/player-list
 title: Player List
 published: null
 column_slug: null

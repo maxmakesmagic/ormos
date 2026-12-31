@@ -2,7 +2,6 @@
 id: q7vm828d
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7hgmmftr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-10-car-acrobatic-team-the-interview
 title: 'Car Acrobatic Team: The Interview'
 published: '2001-10-10'
 column_slug: event-coverage

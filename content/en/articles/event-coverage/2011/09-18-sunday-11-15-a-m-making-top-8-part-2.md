@@ -2,7 +2,6 @@
 id: 7t38bf8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-sunday-11-15-a-m-making-top-8-part-2
 title: Sunday, 11:15 a.m. - Making Top 8, Part 2
 published: '2011-09-18'
 column_slug: event-coverage

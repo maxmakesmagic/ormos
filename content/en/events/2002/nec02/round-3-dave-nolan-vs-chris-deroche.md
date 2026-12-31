@@ -2,7 +2,6 @@
 id: r69nhzvf
 kind: event
 lang: en
-path: /en/events/2002/nec02/round-3-dave-nolan-vs-chris-deroche
 title: 'Round 3: Dave Nolan vs. Chris Deroche'
 published: null
 column_slug: null

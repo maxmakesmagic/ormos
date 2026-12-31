@@ -2,7 +2,6 @@
 id: db23v6gd
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/top-8-draft
 title: Top 8 Draft
 published: null
 column_slug: null

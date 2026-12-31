@@ -2,7 +2,6 @@
 id: a2ga2b54
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/07-14-beacon-of-creation
 title: Beacon of Creation
 published: '2004-07-14'
 column_slug: singlecardstrategies

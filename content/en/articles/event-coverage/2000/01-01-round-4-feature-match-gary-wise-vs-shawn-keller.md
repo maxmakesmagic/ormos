@@ -2,7 +2,6 @@
 id: wryv0m4m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-gary-wise-vs-shawn-keller
 title: 'Round 4 Feature Match: Gary Wise vs. Shawn Keller'
 published: '2000-01-01'
 column_slug: event-coverage

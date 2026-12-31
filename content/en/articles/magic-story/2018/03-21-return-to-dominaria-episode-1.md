@@ -2,7 +2,6 @@
 id: aw3tjbz3
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/03-21-return-to-dominaria-episode-1
 title: 'Return to Dominaria: Episode 1'
 published: '2018-03-21'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: b18d9n0q
 kind: article
 lang: en
-path: /en/articles/feature/2019/06-25-core-set-2020-release-notes
 title: Core Set 2020 Release Notes
 published: '2019-06-25'
 column_slug: feature

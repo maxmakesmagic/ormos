@@ -2,7 +2,6 @@
 id: rvcznx1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-31-round-14-matt-linde-vs-matias-gabrenja
 title: 'Round 14: Matt Linde vs. Matias Gabrenja'
 published: '2003-08-31'
 column_slug: event-coverage

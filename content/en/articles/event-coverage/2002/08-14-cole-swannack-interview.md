@@ -2,7 +2,6 @@
 id: vwmtwmng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-cole-swannack-interview
 title: Cole Swannack Interview
 published: '2002-08-14'
 column_slug: event-coverage

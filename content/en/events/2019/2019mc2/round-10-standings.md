@@ -2,7 +2,6 @@
 id: v67rw0tg
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-10-standings
 title: Round 10 Standings
 published: '2019-04-24'
 column_slug: null

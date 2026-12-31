@@ -2,7 +2,6 @@
 id: b8cawq1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2002-houston-masters
 title: Live Coverage of 2002 Houston Masters
 published: null
 column_slug: event-coverage

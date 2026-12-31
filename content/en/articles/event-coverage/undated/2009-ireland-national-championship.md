@@ -2,7 +2,6 @@
 id: 5rwdqa5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-ireland-national-championship
 title: 2009 Ireland National Championship
 published: null
 column_slug: event-coverage

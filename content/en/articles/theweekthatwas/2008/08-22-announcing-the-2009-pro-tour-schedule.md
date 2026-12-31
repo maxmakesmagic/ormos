@@ -2,7 +2,6 @@
 id: frn4mnka
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/08-22-announcing-the-2009-pro-tour-schedule
 title: Announcing the 2009 Pro Tour Schedule
 published: '2008-08-22'
 column_slug: theweekthatwas

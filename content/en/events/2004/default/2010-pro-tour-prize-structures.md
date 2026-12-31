@@ -2,7 +2,6 @@
 id: 7bmrhkar
 kind: event
 lang: en
-path: /en/events/2004/default/2010-pro-tour-prize-structures
 title: 2010 Pro Tour Prize Structures
 published: null
 column_slug: null

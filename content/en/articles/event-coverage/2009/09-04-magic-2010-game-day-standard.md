@@ -2,7 +2,6 @@
 id: fe2aj6y4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/09-04-magic-2010-game-day-standard
 title: 'Magic 2010 Game Day: Standard'
 published: '2009-09-04'
 column_slug: event-coverage

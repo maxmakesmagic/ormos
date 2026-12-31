@@ -2,7 +2,6 @@
 id: 40mggc9f
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-feature-day-one-wrap
 title: 'Video Feature: Day One Wrap'
 published: '2010-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3nvxakf9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/05-05-draft-4-decklists
 title: Draft 4 Decklists
 published: '2001-05-05'
 column_slug: event-coverage

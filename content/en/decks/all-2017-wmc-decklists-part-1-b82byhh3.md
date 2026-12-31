@@ -2,7 +2,6 @@
 id: b82byhh3
 kind: deck
 lang: en
-path: /en/decks/all-2017-wmc-decklists-part-1-b82byhh3
 title: All 2017 WMC Decklists Part 1
 published: 2017-12-02
 event_code: null

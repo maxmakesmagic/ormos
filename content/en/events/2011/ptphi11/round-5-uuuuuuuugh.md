@@ -2,7 +2,6 @@
 id: 3zvsvad4
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/round-5-uuuuuuuugh
 title: 'Round 5: "Uuuuuuuugh"'
 published: '2011-09-02'
 column_slug: null

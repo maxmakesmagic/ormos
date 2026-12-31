@@ -2,7 +2,6 @@
 id: hg36s2r5
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-4-is-that-in-the-format
 title: '2008 Worlds Round 4: “Is That in the Format?”'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: w3z1yqb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/tapas-2016-17-team-series
 title: Tapas | 2016-17 Team Series
 published: null
 column_slug: event-coverage

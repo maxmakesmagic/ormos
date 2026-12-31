@@ -2,7 +2,6 @@
 id: sffwrqr7
 kind: event
 lang: de
-path: /de/events/2009/usnat09/round-13-results-2009-us-national-championship
 title: 'Round 13 Results: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

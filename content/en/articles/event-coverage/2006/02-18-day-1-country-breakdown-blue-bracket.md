@@ -2,7 +2,6 @@
 id: dr90y7nc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-18-day-1-country-breakdown-blue-bracket
 title: Day 1 Country Breakdown (Blue Bracket)
 published: '2006-02-18'
 column_slug: event-coverage

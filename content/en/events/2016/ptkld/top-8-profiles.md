@@ -2,7 +2,6 @@
 id: zpy5da2s
 kind: event
 lang: en
-path: /en/events/2016/ptkld/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-10-15'
 column_slug: null

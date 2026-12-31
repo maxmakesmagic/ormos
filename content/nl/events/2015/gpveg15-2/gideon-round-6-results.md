@@ -2,7 +2,6 @@
 id: brp40vft
 kind: event
 lang: nl
-path: /nl/events/2015/gpveg15-2/gideon-round-6-results
 title: GIDEON ROUND 6 RESULTS
 published: '2015-05-30'
 column_slug: null

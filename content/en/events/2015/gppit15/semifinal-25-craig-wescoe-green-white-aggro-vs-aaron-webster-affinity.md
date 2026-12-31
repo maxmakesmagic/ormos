@@ -2,7 +2,6 @@
 id: 8spxr7tp
 kind: event
 lang: en
-path: /en/events/2015/gppit15/semifinal-25-craig-wescoe-green-white-aggro-vs-aaron-webster-affinity
 title: 'Semifinal: [25] Craig Wescoe (Green-White Aggro) vs. Aaron Webster (Affinity)'
 published: '2015-11-22'
 column_slug: null

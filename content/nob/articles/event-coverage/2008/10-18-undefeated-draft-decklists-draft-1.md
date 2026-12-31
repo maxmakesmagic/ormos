@@ -2,7 +2,6 @@
 id: 6tf04b8e
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/10-18-undefeated-draft-decklists-draft-1
 title: Undefeated Draft Decklists Draft 1
 published: '2008-10-18'
 column_slug: event-coverage

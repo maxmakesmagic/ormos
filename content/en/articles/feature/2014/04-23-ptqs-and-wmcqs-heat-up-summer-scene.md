@@ -2,7 +2,6 @@
 id: 0fh36veg
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-23-ptqs-and-wmcqs-heat-up-summer-scene
 title: PTQs and WMCQs Heat up Summer Scene
 published: '2014-04-23'
 column_slug: feature

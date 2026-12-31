@@ -2,7 +2,6 @@
 id: g9mkz3nd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-19-drafting-seventh-part-1
 title: 'Drafting Seventh: Part 1'
 published: '2002-07-19'
 column_slug: event-coverage

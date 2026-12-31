@@ -2,7 +2,6 @@
 id: g59nqnw5
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/03-22-6-reasons-we-love-mirrodin
 title: 6 Reasons We Love Mirrodin
 published: '2011-03-22'
 column_slug: seriousfun

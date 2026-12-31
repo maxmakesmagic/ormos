@@ -2,7 +2,6 @@
 id: p5sghs5k
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-29-wallpaper-of-the-week-kaervek-the-merciless
 title: 'Wallpaper of the Week: Kaervek the Merciless'
 published: '2006-09-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: g5h3fyc5
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/06-17-if-you-cant-beat-them
 title: If You Can't Beat Them...
 published: '2011-06-17'
 column_slug: theweekthatwas

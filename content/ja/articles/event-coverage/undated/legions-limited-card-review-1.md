@@ -2,7 +2,6 @@
 id: mcjqwt0b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/legions-limited-card-review-1
 title: 'Legions Limited Card Review #1'
 published: null
 column_slug: event-coverage

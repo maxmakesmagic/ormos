@@ -2,7 +2,6 @@
 id: p9cv5a3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-results-round-17
 title: Results Round 17
 published: '2011-11-19'
 column_slug: event-coverage

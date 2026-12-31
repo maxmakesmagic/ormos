@@ -2,7 +2,6 @@
 id: v4s9bs0r
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/06-24-introducing-arena-direct
 title: Introducing Arena Direct
 published: '2024-06-24'
 column_slug: mtg-arena

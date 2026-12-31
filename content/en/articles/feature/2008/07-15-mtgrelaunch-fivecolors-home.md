@@ -2,7 +2,6 @@
 id: afp8tkey
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-mtgrelaunch-fivecolors-home
 title: mtgrelaunch_fivecolors_home
 published: '2008-07-15'
 column_slug: feature

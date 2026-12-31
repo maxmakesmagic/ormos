@@ -2,7 +2,6 @@
 id: fgja7akz
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2014/10-31-hate-bears-in-commander
 title: Hate Bears in Commander
 published: '2014-10-31'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: y747ad2q
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells
 title: When Artifacts Aren't Spells
 published: '2003-09-05'
 column_slug: latestdevelopments

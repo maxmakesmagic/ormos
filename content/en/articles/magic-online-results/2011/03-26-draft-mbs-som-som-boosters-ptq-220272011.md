@@ -2,7 +2,6 @@
 id: 5sj64rfr
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/03-26-draft-mbs-som-som-boosters-ptq-220272011
 title: 'Draft MBS SOM SOM Boosters PTQ #220272011'
 published: '2011-03-26'
 column_slug: magic-online-results

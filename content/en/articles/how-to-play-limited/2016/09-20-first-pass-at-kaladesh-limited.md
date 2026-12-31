@@ -2,7 +2,6 @@
 id: kmnnvyny
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/09-20-first-pass-at-kaladesh-limited
 title: First Pass at Kaladesh Limited
 published: '2016-09-20'
 column_slug: how-to-play-limited

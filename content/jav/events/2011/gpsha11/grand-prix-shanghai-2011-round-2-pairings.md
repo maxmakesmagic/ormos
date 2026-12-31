@@ -2,7 +2,6 @@
 id: mrwc2g41
 kind: event
 lang: jav
-path: /jav/events/2011/gpsha11/grand-prix-shanghai-2011-round-2-pairings
 title: Grand Prix Shanghai 2011 - Round 2 Pairings
 published: '2011-08-20'
 column_slug: null

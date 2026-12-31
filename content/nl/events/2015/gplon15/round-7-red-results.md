@@ -2,7 +2,6 @@
 id: 02v792y6
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-7-red-results
 title: ROUND 7 RED RESULTS
 published: '2015-08-15'
 column_slug: null

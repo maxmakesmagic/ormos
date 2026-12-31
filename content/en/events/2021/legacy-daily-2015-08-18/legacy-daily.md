@@ -2,7 +2,6 @@
 id: bmqxnmjp
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-08-18/legacy-daily
 title: Legacy Daily
 published: '2015-08-18'
 column_slug: null

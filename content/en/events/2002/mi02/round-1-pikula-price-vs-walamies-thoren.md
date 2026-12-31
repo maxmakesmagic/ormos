@@ -2,7 +2,6 @@
 id: g10mn2kp
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-1-pikula-price-vs-walamies-thoren
 title: 'Round 1: Pikula & Price vs. Walamies & Thoren'
 published: null
 column_slug: null

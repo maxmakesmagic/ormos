@@ -2,7 +2,6 @@
 id: 9rpxeph6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/09-03-round-6-pairings
 title: Round 6 Pairings
 published: '2010-09-03'
 column_slug: event-coverage

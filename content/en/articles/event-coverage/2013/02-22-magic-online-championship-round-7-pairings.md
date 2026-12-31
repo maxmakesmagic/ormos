@@ -2,7 +2,6 @@
 id: 8jh2vqbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-7-pairings
 title: Magic Online Championship Round 7 Pairings
 published: '2013-02-22'
 column_slug: event-coverage

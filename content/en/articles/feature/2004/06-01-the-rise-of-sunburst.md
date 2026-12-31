@@ -2,7 +2,6 @@
 id: dvanjdwe
 kind: article
 lang: en
-path: /en/articles/feature/2004/06-01-the-rise-of-sunburst
 title: The Rise of Sunburst
 published: '2004-06-01'
 column_slug: feature

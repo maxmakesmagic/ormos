@@ -2,7 +2,6 @@
 id: j19r7chr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-pairings-round-5
 title: Pairings Round 5
 published: '2011-11-17'
 column_slug: event-coverage

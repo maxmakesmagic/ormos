@@ -2,7 +2,6 @@
 id: kse384s8
 kind: event
 lang: es
-path: /es/articles/event-coverage/2009/11-19-2009-world-championships-round-6-team-standings
 title: '2009 World Championships: Round 6 Team Standings'
 published: '2009-11-19'
 column_slug: event-coverage

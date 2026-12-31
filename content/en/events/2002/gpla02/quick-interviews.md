@@ -2,7 +2,6 @@
 id: 162z8a8b
 kind: event
 lang: en
-path: /en/events/2002/gpla02/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e4hpm7mj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-feature-match-felix-flores-gonzales-vs-satoshi-nakamura
 title: 'Round 5 Feature Match: Felix Flores Gonzales vs. Satoshi Nakamura'
 published: null
 column_slug: event-coverage

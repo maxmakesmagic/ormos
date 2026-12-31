@@ -2,7 +2,6 @@
 id: v9cyq7v2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-20-stonewall-stonebrow
 title: Stonewall Stonebrow
 published: '2012-09-20'
 column_slug: daily-deck

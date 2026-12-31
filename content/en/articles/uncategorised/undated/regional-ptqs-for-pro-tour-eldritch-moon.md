@@ -2,7 +2,6 @@
 id: qxngxtdb
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/regional-ptqs-for-pro-tour-eldritch-moon
 title: Regional PTQs for Pro Tour Eldritch Moon
 published: null
 column_slug: uncategorised

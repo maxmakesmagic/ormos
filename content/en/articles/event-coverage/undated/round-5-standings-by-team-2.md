@@ -2,7 +2,6 @@
 id: 86zvvvbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-standings-by-team-2
 title: Round 5 Standings (by Team)
 published: null
 column_slug: event-coverage

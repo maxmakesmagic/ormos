@@ -2,7 +2,6 @@
 id: 9amz4jzq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-zvi-mowshowitz-vs-craig-jones
 title: 'Round 10 Feature Match: Zvi Mowshowitz vs. Craig Jones'
 published: '2000-01-01'
 column_slug: event-coverage

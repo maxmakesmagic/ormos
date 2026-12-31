@@ -2,7 +2,6 @@
 id: kjakc89r
 kind: event
 lang: de
-path: /de/events/2013/gpdet13/grand-prix-detroit-round-10-results
 title: Grand Prix Detroit Round 10 Results
 published: '2013-09-15'
 column_slug: null

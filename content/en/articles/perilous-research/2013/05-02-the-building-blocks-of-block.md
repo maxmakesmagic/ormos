@@ -2,7 +2,6 @@
 id: 3kgfkdj1
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/05-02-the-building-blocks-of-block
 title: The Building Blocks of Block
 published: '2013-05-02'
 column_slug: perilous-research

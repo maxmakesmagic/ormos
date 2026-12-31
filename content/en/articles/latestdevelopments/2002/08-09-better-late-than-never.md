@@ -2,7 +2,6 @@
 id: b3j6tpdh
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/08-09-better-late-than-never
 title: Better Late Than Never
 published: '2002-08-09'
 column_slug: latestdevelopments

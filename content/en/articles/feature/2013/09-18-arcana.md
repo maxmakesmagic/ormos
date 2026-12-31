@@ -2,7 +2,6 @@
 id: sx4ct7x0
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-arcana
 title: ARCANA
 published: '2013-09-18'
 column_slug: feature

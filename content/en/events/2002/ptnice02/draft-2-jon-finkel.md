@@ -2,7 +2,6 @@
 id: a42qwhah
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/draft-2-jon-finkel
 title: 'Draft 2: Jon Finkel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nyysk7m8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-12-results
 title: Round 12 Results
 published: '2005-05-19'
 column_slug: event-coverage

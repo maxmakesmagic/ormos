@@ -2,7 +2,6 @@
 id: v24j642t
 kind: event
 lang: en
-path: /en/events/2016/gpmel16/if-you-cant-beat-em-join-em
 title: If you can’t beat ‘em, join ‘em!
 published: '2016-03-05'
 column_slug: null

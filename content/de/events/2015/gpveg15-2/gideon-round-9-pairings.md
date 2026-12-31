@@ -2,7 +2,6 @@
 id: 66hkypz1
 kind: event
 lang: de
-path: /de/events/2015/gpveg15-2/gideon-round-9-pairings
 title: GIDEON ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

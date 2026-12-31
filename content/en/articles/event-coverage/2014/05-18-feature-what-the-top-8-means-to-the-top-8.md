@@ -2,7 +2,6 @@
 id: f2mhq6k4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-18-feature-what-the-top-8-means-to-the-top-8
 title: 'Feature: What the Top 8 means to the Top 8'
 published: '2014-05-18'
 column_slug: event-coverage

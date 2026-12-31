@@ -2,7 +2,6 @@
 id: 0hz4h5yd
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-13-pax-prime-pinny-arcade
 title: PAX Prime Pinny Arcade
 published: '2013-08-13'
 column_slug: arcana

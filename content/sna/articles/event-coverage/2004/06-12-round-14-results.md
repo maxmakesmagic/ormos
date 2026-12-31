@@ -2,7 +2,6 @@
 id: hc5pmp3n
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-14-results
 title: Round 14 Results
 published: '2004-06-12'
 column_slug: event-coverage

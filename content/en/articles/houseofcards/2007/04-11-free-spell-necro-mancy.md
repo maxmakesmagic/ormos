@@ -2,7 +2,6 @@
 id: qm3f8hyc
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/04-11-free-spell-necro-mancy
 title: Free-Spell Necro(mancy)
 published: '2007-04-11'
 column_slug: houseofcards

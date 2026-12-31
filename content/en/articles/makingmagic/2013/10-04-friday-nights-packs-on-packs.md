@@ -2,7 +2,6 @@
 id: mzhhpay6
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/10-04-friday-nights-packs-on-packs
 title: 'Friday Nights: "Packs on Packs"'
 published: '2013-10-04'
 column_slug: makingmagic

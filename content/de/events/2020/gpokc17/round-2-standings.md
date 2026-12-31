@@ -2,7 +2,6 @@
 id: yqgdqp9s
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-12-09'
 column_slug: null

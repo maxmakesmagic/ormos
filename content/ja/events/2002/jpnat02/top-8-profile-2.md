@@ -2,7 +2,6 @@
 id: 4964c9d5
 kind: event
 lang: ja
-path: /ja/events/2002/jpnat02/top-8-profile-2
 title: Top 8 Profile：東野将幸
 published: '2002-06-02'
 column_slug: null

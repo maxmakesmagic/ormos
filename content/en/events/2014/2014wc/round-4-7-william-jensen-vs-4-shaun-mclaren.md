@@ -2,7 +2,6 @@
 id: ve9ph04m
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-4-7-william-jensen-vs-4-shaun-mclaren
 title: 'ROUND 4: (7) WILLIAM JENSEN VS. (4) SHAUN MCLAREN'
 published: '2014-12-02'
 column_slug: null

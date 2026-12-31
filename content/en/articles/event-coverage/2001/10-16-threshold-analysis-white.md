@@ -2,7 +2,6 @@
 id: bkx4vgp8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-16-threshold-analysis-white
 title: 'Threshold Analysis: White'
 published: '2001-10-16'
 column_slug: event-coverage

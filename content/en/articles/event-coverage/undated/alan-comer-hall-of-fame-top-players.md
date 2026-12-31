@@ -2,7 +2,6 @@
 id: f6zpksj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/alan-comer-hall-of-fame-top-players
 title: ALAN COMER - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

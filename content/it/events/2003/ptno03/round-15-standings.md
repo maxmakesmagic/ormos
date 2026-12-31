@@ -2,7 +2,6 @@
 id: 7ntgjr8g
 kind: event
 lang: it
-path: /it/events/2003/ptno03/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xh4er42r
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/drafting-with-chris-pikula
 title: Drafting with Chris Pikula
 published: '2016-10-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ry260q1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinals-carlos-romao-vs-rafael-le-saux
 title: Semifinals - Carlos Romao vs. Rafael Le Saux
 published: '2000-01-01'
 column_slug: event-coverage

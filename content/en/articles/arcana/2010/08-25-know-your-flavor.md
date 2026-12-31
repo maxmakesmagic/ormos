@@ -2,7 +2,6 @@
 id: xq3frv6j
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-25-know-your-flavor
 title: Know Your Flavor
 published: '2010-08-25'
 column_slug: arcana

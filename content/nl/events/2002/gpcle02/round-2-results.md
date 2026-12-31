@@ -2,7 +2,6 @@
 id: mpvz0nxp
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

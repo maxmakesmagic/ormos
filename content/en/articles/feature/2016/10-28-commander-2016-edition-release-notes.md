@@ -2,7 +2,6 @@
 id: 5n7q8c42
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-28-commander-2016-edition-release-notes
 title: Commander (2016 Edition) Release Notes
 published: '2016-10-28'
 column_slug: feature

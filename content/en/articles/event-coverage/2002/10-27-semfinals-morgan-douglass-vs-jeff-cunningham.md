@@ -2,7 +2,6 @@
 id: qw02vjk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-semfinals-morgan-douglass-vs-jeff-cunningham
 title: 'Semfinals: Morgan Douglass vs. Jeff Cunningham'
 published: '2002-10-27'
 column_slug: event-coverage

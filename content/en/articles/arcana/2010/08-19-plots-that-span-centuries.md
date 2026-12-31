@@ -2,7 +2,6 @@
 id: 63jxpnkf
 kind: article
 lang: en
-path: /en/articles/arcana/2010/08-19-plots-that-span-centuries
 title: Plots That Span Centuries
 published: '2010-08-19'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: wmg134hb
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-round-18-vs-bas-postema
 title: 'Round 18: 森 勝洋(東京) vs. Bas Postema(オランダ)'
 published: '2005-12-02'
 column_slug: event-coverage

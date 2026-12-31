@@ -2,7 +2,6 @@
 id: 87ra99dm
 kind: event
 lang: en
-path: /en/events/2016/gpkyo16/grand-prix-kyoto-2016-photo-journal
 title: Grand Prix Kyoto 2016 Photo Journal
 published: '2016-09-10'
 column_slug: null

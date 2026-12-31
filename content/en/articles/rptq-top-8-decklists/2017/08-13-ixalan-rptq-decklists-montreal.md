@@ -2,7 +2,6 @@
 id: f1xacxdm
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-13-ixalan-rptq-decklists-montreal
 title: Ixalan RPTQ Decklists Montreal
 published: '2017-08-13'
 column_slug: rptq-top-8-decklists

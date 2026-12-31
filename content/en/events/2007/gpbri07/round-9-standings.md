@@ -2,7 +2,6 @@
 id: gk0z5smq
 kind: event
 lang: en
-path: /en/events/2007/gpbri07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

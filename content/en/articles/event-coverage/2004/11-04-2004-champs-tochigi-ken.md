@@ -2,7 +2,6 @@
 id: kjsm4h8y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-tochigi-ken
 title: '2004 Champs: Tochigi-ken'
 published: '2004-11-04'
 column_slug: event-coverage

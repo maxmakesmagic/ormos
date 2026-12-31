@@ -2,7 +2,6 @@
 id: mcpy300z
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-05-lorwyn-tribe-posters-1
 title: Lorwyn Tribe Posters 1
 published: '2007-09-05'
 column_slug: arcana

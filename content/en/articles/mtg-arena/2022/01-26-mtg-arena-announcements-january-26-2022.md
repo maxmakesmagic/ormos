@@ -2,7 +2,6 @@
 id: j0a7hhj4
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/01-26-mtg-arena-announcements-january-26-2022
 title: MTG Arena Announcements, January 26, 2022
 published: '2022-01-26'
 column_slug: mtg-arena

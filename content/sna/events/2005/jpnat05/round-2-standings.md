@@ -2,7 +2,6 @@
 id: ngk37hv0
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

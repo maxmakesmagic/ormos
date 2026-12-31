@@ -2,7 +2,6 @@
 id: q3nvmt79
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/05-13-round-1-pairings
 title: Round 1 Pairings
 published: '2005-05-13'
 column_slug: event-coverage

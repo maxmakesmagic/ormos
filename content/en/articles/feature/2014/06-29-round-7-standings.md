@@ -2,7 +2,6 @@
 id: yj50vshb
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-7-standings
 title: ROUND 7 STANDINGS
 published: '2014-06-29'
 column_slug: feature

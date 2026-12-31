@@ -2,7 +2,6 @@
 id: 0sgx2sk7
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2008-regionals
 title: 2008 Regionals
 published: null
 column_slug: event-coverage

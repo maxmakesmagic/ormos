@@ -2,7 +2,6 @@
 id: sxrtda2r
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-round-4-pairings
 title: Gateway Round 4 Pairings
 published: null
 column_slug: null

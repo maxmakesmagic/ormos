@@ -2,7 +2,6 @@
 id: f0250b15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-10-results
 title: Round 10 Results
 published: '2006-10-07'
 column_slug: event-coverage

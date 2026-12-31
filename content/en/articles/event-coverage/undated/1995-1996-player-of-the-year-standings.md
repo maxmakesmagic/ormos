@@ -2,7 +2,6 @@
 id: qd74wbrq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1995-1996-player-of-the-year-standings
 title: 1995-1996 Player of the Year Standings
 published: null
 column_slug: event-coverage

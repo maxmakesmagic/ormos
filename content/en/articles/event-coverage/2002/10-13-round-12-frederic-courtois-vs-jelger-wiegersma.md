@@ -2,7 +2,6 @@
 id: yft90s5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-12-frederic-courtois-vs-jelger-wiegersma
 title: 'Round 12: Frederic Courtois vs. Jelger Wiegersma'
 published: '2002-10-13'
 column_slug: event-coverage

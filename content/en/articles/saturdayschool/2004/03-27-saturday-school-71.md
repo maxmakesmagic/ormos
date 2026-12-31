@@ -2,7 +2,6 @@
 id: 3eh6wvzz
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/03-27-saturday-school-71
 title: 'Saturday School #71'
 published: '2004-03-27'
 column_slug: saturdayschool

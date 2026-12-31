@@ -2,7 +2,6 @@
 id: tmrp95mt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-3-akihiro-kashima-vs-yuusuke-nakamura
 title: 'Round 3: Akihiro Kashima vs. Yuusuke Nakamura'
 published: '2003-03-28'
 column_slug: event-coverage

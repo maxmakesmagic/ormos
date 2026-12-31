@@ -2,7 +2,6 @@
 id: 809wkfth
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-7-results-by-player
 title: Round 7 Results (by Player)
 published: null
 column_slug: event-coverage

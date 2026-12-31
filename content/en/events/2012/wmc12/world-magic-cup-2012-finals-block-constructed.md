@@ -2,7 +2,6 @@
 id: c54rhnj0
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-finals-block-constructed
 title: World Magic Cup 2012 Finals Block Constructed
 published: '2012-08-19'
 column_slug: null

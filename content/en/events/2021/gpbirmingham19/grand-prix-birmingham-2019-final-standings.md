@@ -2,7 +2,6 @@
 id: x1nkzhga
 kind: event
 lang: en
-path: /en/events/2021/gpbirmingham19/grand-prix-birmingham-2019-final-standings
 title: Grand Prix Birmingham 2019 Final Standings
 published: '2019-08-19'
 column_slug: null

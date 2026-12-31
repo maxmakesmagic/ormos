@@ -2,7 +2,6 @@
 id: kdxqpnmr
 kind: event
 lang: en
-path: /en/events/2015/ptbng/round-8-dead-end
 title: 'Round 8: Dead End'
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 611q6mhf
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-05-whats-new-on-the-list-for-outlaws-of-thunder-junction
 title: What's New on The List for Outlaws of Thunder Junction
 published: '2024-04-05'
 column_slug: announcements

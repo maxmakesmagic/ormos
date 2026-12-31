@@ -2,7 +2,6 @@
 id: grcke0z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-2-pairings
 title: Gateway Round 2 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

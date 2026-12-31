@@ -2,7 +2,6 @@
 id: 7q7arp6k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-player-list
 title: Player List
 published: '2015-12-18'
 column_slug: event-coverage

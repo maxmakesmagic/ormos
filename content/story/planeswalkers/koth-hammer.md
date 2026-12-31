@@ -2,7 +2,6 @@
 id: 7exxwq6w
 kind: story
 lang: en
-path: /story/planeswalkers/koth-hammer
 title: KOTH OF THE HAMMER
 published: null
 authors: []

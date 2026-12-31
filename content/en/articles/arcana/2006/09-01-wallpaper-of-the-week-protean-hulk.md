@@ -2,7 +2,6 @@
 id: qmy2hce7
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-01-wallpaper-of-the-week-protean-hulk
 title: 'Wallpaper of the Week: Protean Hulk'
 published: '2006-09-01'
 column_slug: arcana

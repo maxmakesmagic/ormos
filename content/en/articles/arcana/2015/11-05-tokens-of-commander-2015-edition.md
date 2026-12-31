@@ -2,7 +2,6 @@
 id: trtdv4m8
 kind: article
 lang: en
-path: /en/articles/arcana/2015/11-05-tokens-of-commander-2015-edition
 title: Tokens of Commander (2015 Edition)
 published: '2015-11-05'
 column_slug: arcana

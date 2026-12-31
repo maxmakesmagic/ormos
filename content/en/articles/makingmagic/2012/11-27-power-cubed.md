@@ -2,7 +2,6 @@
 id: 0wg583pg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-27-power-cubed
 title: Power, Cubed
 published: '2012-11-27'
 column_slug: makingmagic

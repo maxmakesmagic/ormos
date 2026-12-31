@@ -2,7 +2,6 @@
 id: ve5kfyrd
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-judge-points-writing-judge-reports
 title: 'JUDGE POINTS: Writing Judge Reports'
 published: '2015-12-08'
 column_slug: feature

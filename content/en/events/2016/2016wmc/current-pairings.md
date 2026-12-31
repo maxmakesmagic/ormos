@@ -2,7 +2,6 @@
 id: 11ram914
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/current-pairings
 title: CURRENT PAIRINGS
 published: '2016-11-18'
 column_slug: null

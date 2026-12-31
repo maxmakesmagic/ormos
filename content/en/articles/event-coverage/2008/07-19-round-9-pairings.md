@@ -2,7 +2,6 @@
 id: wp96xvs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-round-9-pairings
 title: Round 9 Pairings
 published: '2008-07-19'
 column_slug: event-coverage

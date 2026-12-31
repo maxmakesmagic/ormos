@@ -2,7 +2,6 @@
 id: jk2hvamq
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

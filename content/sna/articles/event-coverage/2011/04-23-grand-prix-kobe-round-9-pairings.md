@@ -2,7 +2,6 @@
 id: rc9ch9d6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/04-23-grand-prix-kobe-round-9-pairings
 title: Grand Prix Kobe Round 9 Pairings
 published: '2011-04-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: e9zzs452
 kind: article
 lang: en
-path: /en/articles/announcements/2024/04-05-secret-lair-equinox-superdrop-2024
 title: Secret Lair Equinox Superdrop 2024
 published: '2024-04-05'
 column_slug: announcements

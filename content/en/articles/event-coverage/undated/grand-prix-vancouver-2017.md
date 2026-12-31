@@ -2,7 +2,6 @@
 id: zs7xcnza
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-vancouver-2017
 title: GRAND PRIX VANCOUVER 2017
 published: null
 column_slug: event-coverage

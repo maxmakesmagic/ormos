@@ -2,7 +2,6 @@
 id: qn7kbxhh
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-28-grand-prixportland-event-information
 title: Grand Prix–Portland Event Information
 published: '2010-06-28'
 column_slug: feature

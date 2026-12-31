@@ -2,7 +2,6 @@
 id: vmge0c27
 kind: event
 lang: en
-path: /en/events/2013/oakland13/grand-prix-oakland-2013-trials
 title: Grand Prix Oakland 2013 Trials
 published: null
 column_slug: null

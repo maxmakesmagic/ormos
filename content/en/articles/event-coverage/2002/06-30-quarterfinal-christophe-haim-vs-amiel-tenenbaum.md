@@ -2,7 +2,6 @@
 id: b3kfvcmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-quarterfinal-christophe-haim-vs-amiel-tenenbaum
 title: 'Quarterfinal: Christophe Haim vs. Amiel Tenenbaum'
 published: '2002-06-30'
 column_slug: event-coverage

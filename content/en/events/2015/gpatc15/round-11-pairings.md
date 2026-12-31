@@ -2,7 +2,6 @@
 id: 4kvfyyvz
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-05-10'
 column_slug: null

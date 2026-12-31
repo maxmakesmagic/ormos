@@ -2,7 +2,6 @@
 id: h61pscy8
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-06-invitational-vintage
 title: Invitational Vintage
 published: '2010-07-06'
 column_slug: feature

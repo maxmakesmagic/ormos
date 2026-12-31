@@ -2,7 +2,6 @@
 id: 5wc587sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-27-results-round-12
 title: Results Round 12
 published: '2008-11-27'
 column_slug: event-coverage

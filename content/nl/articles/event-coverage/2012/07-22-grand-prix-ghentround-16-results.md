@@ -2,7 +2,6 @@
 id: 9rm34ed4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-22-grand-prix-ghentround-16-results
 title: Grand Prix GhentRound 16 Results
 published: '2012-07-22'
 column_slug: event-coverage

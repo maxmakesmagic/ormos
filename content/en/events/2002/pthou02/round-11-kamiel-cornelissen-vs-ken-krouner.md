@@ -2,7 +2,6 @@
 id: mme8n8a7
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-11-kamiel-cornelissen-vs-ken-krouner
 title: 'Round 11: Kamiel Cornelissen vs. Ken Krouner'
 published: null
 column_slug: null

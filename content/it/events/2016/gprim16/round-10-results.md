@@ -2,7 +2,6 @@
 id: atp7wvjv
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-08-14'
 column_slug: null

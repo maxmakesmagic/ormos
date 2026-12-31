@@ -2,7 +2,6 @@
 id: s1xmtts2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-09-magic-online-community-cup-wednesday
 title: 'Magic Online Community Cup: Wednesday'
 published: '2010-06-09'
 column_slug: event-coverage

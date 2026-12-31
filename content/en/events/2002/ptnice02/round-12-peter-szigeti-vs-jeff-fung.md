@@ -2,7 +2,6 @@
 id: 29g9tam9
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-12-peter-szigeti-vs-jeff-fung
 title: 'Round 12: Peter Szigeti vs. Jeff Fung'
 published: null
 column_slug: null

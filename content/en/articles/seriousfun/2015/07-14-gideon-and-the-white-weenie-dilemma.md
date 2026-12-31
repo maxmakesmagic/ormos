@@ -2,7 +2,6 @@
 id: 6fck4nkx
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/07-14-gideon-and-the-white-weenie-dilemma
 title: Gideon and the White Weenie Dilemma
 published: '2015-07-14'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: gjde583t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-round-7-feature-match-mons-johnson-vs-gerardo-estrada-godinez
 title: Round 7 Feature Match - Mons Johnson vs Gerardo Estrada Godinez
 published: '2002-05-12'
 column_slug: event-coverage

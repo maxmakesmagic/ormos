@@ -2,7 +2,6 @@
 id: sf1y7wrj
 kind: event
 lang: en
-path: /en/events/2016/ptemn/the-6-0-drafters-of-pro-tour-eldritch-moon
 title: The 6-0 Drafters of Pro Tour Eldritch Moon
 published: '2016-08-06'
 column_slug: null

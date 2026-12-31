@@ -2,7 +2,6 @@
 id: pssxdrjj
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-08-06'
 column_slug: null

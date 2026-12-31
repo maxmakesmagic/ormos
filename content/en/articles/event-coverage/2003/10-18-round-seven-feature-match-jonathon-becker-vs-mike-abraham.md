@@ -2,7 +2,6 @@
 id: cpnw6zsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-seven-feature-match-jonathon-becker-vs-mike-abraham
 title: 'Round Seven Feature Match: Jonathon Becker vs. Mike Abraham'
 published: '2003-10-18'
 column_slug: event-coverage

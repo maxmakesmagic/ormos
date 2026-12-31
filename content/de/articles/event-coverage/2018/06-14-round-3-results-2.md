@@ -2,7 +2,6 @@
 id: zrnm27qe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-3-results-2
 title: Round 3 Results
 published: '2018-06-14'
 column_slug: event-coverage

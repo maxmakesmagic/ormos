@@ -2,7 +2,6 @@
 id: 30ep7xff
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/scott-vargas-repeats-in-golden-state
 title: Scott-Vargas Repeats in Golden State!
 published: null
 column_slug: event-coverage

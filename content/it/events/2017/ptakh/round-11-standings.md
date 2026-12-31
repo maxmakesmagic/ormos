@@ -2,7 +2,6 @@
 id: kaf12s8r
 kind: event
 lang: it
-path: /it/events/2017/ptakh/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-05-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mgwk818b
 kind: deck
 lang: en
-path: /en/decks/2017-magic-online-championship-day-two-draft-decklists-mgwk818b
 title: 2017 Magic Online Championship Day Two Draft Decklists
 published: 2018-03-03
 event_code: null

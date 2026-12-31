@@ -2,7 +2,6 @@
 id: 2m44gya7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/07-27-round-12-standings
 title: Round 12 Standings
 published: '2005-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wawj8w37
 kind: event
 lang: en
-path: /en/events/2002/gptai02/deck-tech-hsias-monstrosity
 title: 'Deck Tech: Hsia''s Monstrosity'
 published: null
 column_slug: null

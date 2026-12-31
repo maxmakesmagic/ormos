@@ -2,7 +2,6 @@
 id: fx6b1e07
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-9-results-2
 title: Round 9 Results
 published: null
 column_slug: null

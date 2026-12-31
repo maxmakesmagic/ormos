@@ -2,7 +2,6 @@
 id: 9yhgs3mc
 kind: event
 lang: en
-path: /en/events/2020/gpmil18/round-3-results
 title: Round 3 Results
 published: '2018-11-15'
 column_slug: null

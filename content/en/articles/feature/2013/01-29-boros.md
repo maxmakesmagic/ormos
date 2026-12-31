@@ -2,7 +2,6 @@
 id: cvxd7xkh
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-29-boros
 title: Boros
 published: '2013-01-29'
 column_slug: feature

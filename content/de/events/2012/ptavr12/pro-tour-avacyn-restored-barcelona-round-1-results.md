@@ -2,7 +2,6 @@
 id: 482gbpbm
 kind: event
 lang: de
-path: /de/events/2012/ptavr12/pro-tour-avacyn-restored-barcelona-round-1-results
 title: Pro Tour Avacyn Restored Barcelona Round 1 Results
 published: '2012-05-11'
 column_slug: null

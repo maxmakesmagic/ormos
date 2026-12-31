@@ -2,7 +2,6 @@
 id: cbp637wx
 kind: article
 lang: en
-path: /en/articles/uncategorised/2012/05-11-round-2-results
 title: Round 2 Results
 published: '2012-05-11'
 column_slug: uncategorised

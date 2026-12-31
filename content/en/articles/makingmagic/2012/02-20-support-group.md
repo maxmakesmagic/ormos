@@ -2,7 +2,6 @@
 id: 9ckq0afy
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/02-20-support-group
 title: Support Group
 published: '2012-02-20'
 column_slug: makingmagic

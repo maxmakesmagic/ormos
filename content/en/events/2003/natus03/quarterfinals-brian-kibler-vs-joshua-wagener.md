@@ -2,7 +2,6 @@
 id: 06pqnrc1
 kind: event
 lang: en
-path: /en/events/2003/natus03/quarterfinals-brian-kibler-vs-joshua-wagener
 title: 'Quarterfinals: Brian Kibler vs. Joshua Wagener'
 published: null
 column_slug: null

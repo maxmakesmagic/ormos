@@ -2,7 +2,6 @@
 id: 7h2v4161
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/12-14-the-planes-of-planechase
 title: The Planes of Planechase
 published: '2009-12-14'
 column_slug: savortheflavor

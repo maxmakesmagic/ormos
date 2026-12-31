@@ -2,7 +2,6 @@
 id: 4p5eyx93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-quarterfinal-report-tsuyoshi-fujita-v-jin-okamoto
 title: 'Quarterfinal Report: Tsuyoshi Fujita v. Jin Okamoto'
 published: '2002-10-13'
 column_slug: event-coverage

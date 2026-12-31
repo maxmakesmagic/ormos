@@ -2,7 +2,6 @@
 id: rkr6xe21
 kind: event
 lang: en
-path: /en/events/2003/jss03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

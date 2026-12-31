@@ -2,7 +2,6 @@
 id: h0n4s3ps
 kind: event
 lang: en
-path: /en/events/2021/standard-preliminary-2020-12-30/standard-preliminary
 title: Standard Preliminary
 published: '2020-12-30'
 column_slug: null

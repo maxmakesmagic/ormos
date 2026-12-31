@@ -2,7 +2,6 @@
 id: 5dp2snbf
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-06-sketches-raving-oni-slave
 title: 'Sketches: Raving Oni-Slave'
 published: '2005-07-06'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: rqx61ccq
 kind: event
 lang: en
-path: /en/events/2021/pauper-showcase-challenge-2021-09-19/pauper-showcase-challenge
 title: Pauper Showcase Challenge
 published: '2021-09-19'
 column_slug: null

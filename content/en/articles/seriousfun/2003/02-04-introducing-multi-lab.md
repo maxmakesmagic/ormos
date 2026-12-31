@@ -2,7 +2,6 @@
 id: rhc0n1ze
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/02-04-introducing-multi-lab
 title: Introducing Multi-Lab!
 published: '2003-02-04'
 column_slug: seriousfun

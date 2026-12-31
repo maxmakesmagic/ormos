@@ -2,7 +2,6 @@
 id: 3mc5qshw
 kind: event
 lang: jav
-path: /jav/events/2016/gpgua16/round-8-results
 title: ROUND 8 RESULTS
 published: '2016-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: asn7sd0b
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-30-playtest-card-roundup
 title: Playtest Card Roundup!
 published: '2010-11-30'
 column_slug: arcana

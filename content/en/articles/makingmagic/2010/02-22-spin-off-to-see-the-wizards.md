@@ -2,7 +2,6 @@
 id: e2qnz85y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/02-22-spin-off-to-see-the-wizards
 title: Spin-Off to See the Wizards
 published: '2010-02-22'
 column_slug: makingmagic

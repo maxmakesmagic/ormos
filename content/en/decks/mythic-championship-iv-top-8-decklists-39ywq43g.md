@@ -2,7 +2,6 @@
 id: 39ywq43g
 kind: deck
 lang: en
-path: /en/decks/mythic-championship-iv-top-8-decklists-39ywq43g
 title: Mythic Championship IV Top 8 Decklists
 published: 2019-07-27
 event_code: null

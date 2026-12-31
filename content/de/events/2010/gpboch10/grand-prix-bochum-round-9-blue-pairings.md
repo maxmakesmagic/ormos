@@ -2,7 +2,6 @@
 id: d03rstmz
 kind: event
 lang: de
-path: /de/events/2010/gpboch10/grand-prix-bochum-round-9-blue-pairings
 title: 'Grand-Prix Bochum: Round 9 Blue Pairings'
 published: '2010-10-30'
 column_slug: null

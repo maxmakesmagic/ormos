@@ -2,7 +2,6 @@
 id: 77rdm9xx
 kind: event
 lang: en
-path: /en/events/2002/ww/wise-words-yesterdays-heroes
 title: 'Wise Words: Yesterday''s Heroes'
 published: '2002-11-21'
 column_slug: null

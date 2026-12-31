@@ -2,7 +2,6 @@
 id: e2gk9ybf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-understanding-the-day-2-field
 title: Understanding the Day 2 Field
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6jhr2y93
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-22-australian-national-championships-day-1-blog
 title: Australian National Championships Day 1 Blog
 published: '2011-07-22'
 column_slug: event-coverage

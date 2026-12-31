@@ -2,7 +2,6 @@
 id: dpwq647b
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-hoping-for-top-8
 title: Hoping for Top 8
 published: '2000-01-01'
 column_slug: feature

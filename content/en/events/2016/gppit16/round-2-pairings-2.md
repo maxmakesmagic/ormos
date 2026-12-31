@@ -2,7 +2,6 @@
 id: qxs89ds2
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-2-pairings-2
 title: ROUND 2 PAIRINGS
 published: '2016-06-25'
 column_slug: null

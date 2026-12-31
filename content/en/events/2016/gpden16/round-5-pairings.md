@@ -2,7 +2,6 @@
 id: hgnc8d20
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-12-03'
 column_slug: null

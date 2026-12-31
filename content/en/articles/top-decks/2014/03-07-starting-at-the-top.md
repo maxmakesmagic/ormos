@@ -2,7 +2,6 @@
 id: tfceva4c
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/03-07-starting-at-the-top
 title: Starting at the Top
 published: '2014-03-07'
 column_slug: top-decks

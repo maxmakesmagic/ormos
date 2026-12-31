@@ -2,7 +2,6 @@
 id: 96rfr1qa
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/pro-tour-osaka-masters-gateway-player-list
 title: Pro Tour Osaka Masters Gateway Player List
 published: null
 column_slug: null

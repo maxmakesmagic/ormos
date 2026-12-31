@@ -2,7 +2,6 @@
 id: znacze25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-26-final-standings-2
 title: Final Standings
 published: '2006-03-26'
 column_slug: event-coverage

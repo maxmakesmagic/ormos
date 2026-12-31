@@ -2,7 +2,6 @@
 id: m8hxb50a
 kind: event
 lang: de
-path: /de/events/2007/gpphx06/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

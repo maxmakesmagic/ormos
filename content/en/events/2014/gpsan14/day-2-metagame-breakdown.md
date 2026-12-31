@@ -2,7 +2,6 @@
 id: r73bgsaw
 kind: event
 lang: en
-path: /en/events/2014/gpsan14/day-2-metagame-breakdown
 title: DAY 2 METAGAME BREAKDOWN
 published: '2014-11-02'
 column_slug: null

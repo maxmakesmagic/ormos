@@ -2,7 +2,6 @@
 id: v852d1g9
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-3-white-results
 title: ROUND 3 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: k6t73r83
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-10-15'
 column_slug: null

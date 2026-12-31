@@ -2,7 +2,6 @@
 id: s64308sm
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-29-round-3-standings
 title: Round 3 Standings
 published: '2007-06-29'
 column_slug: event-coverage

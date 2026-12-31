@@ -2,7 +2,6 @@
 id: w747wjj9
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-29-duelist-cover-art-2
 title: Duelist Cover Art
 published: '2012-03-29'
 column_slug: arcana

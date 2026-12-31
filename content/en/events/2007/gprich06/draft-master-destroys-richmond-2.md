@@ -2,7 +2,6 @@
 id: kdzcetdt
 kind: event
 lang: en
-path: /en/events/2007/gprich06/draft-master-destroys-richmond-2
 title: Draft Master Destroys Richmond!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4rcv52mc
 kind: event
 lang: en
-path: /en/events/2019/pauper-daily-2015-01-18/pauper-daily
 title: Pauper Daily
 published: '2015-01-18'
 column_slug: null

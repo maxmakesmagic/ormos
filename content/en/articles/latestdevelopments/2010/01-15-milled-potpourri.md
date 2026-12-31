@@ -2,7 +2,6 @@
 id: e0s7b3tx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/01-15-milled-potpourri
 title: Milled Potpourri
 published: '2010-01-15'
 column_slug: latestdevelopments

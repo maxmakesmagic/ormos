@@ -2,7 +2,6 @@
 id: xy5ybbm1
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-07-the-brothers-war-prelease-primer
 title: The Brothers' War Prelease Primer
 published: '2022-11-07'
 column_slug: feature

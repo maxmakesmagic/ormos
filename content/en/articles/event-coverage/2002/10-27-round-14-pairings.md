@@ -2,7 +2,6 @@
 id: jef8y5hf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-14-pairings
 title: Round 14 Pairings
 published: '2002-10-27'
 column_slug: event-coverage

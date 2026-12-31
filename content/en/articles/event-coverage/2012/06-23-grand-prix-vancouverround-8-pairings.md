@@ -2,7 +2,6 @@
 id: 15e67mgx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-8-pairings
 title: Grand Prix VancouverRound 8 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

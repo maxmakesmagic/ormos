@@ -2,7 +2,6 @@
 id: dp3ht1t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-local-talent-in-contention
 title: Local Talent in Contention
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dhp57a0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-day-2-overview
 title: Day 2 Overview
 published: '2002-06-01'
 column_slug: event-coverage

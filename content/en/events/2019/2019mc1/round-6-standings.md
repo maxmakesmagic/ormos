@@ -2,7 +2,6 @@
 id: 9qfemnny
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-6-standings
 title: Round 6 Standings
 published: '2019-02-19'
 column_slug: null

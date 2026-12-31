@@ -2,7 +2,6 @@
 id: 959hgw8w
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-08-how-enormous
 title: How Enormous?
 published: '2009-09-08'
 column_slug: arcana

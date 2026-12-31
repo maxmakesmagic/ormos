@@ -2,7 +2,6 @@
 id: 3na18ye7
 kind: event
 lang: en
-path: /en/events/2007/gpmon07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dc7r4hy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-12-pairings
 title: Round 12 Pairings
 published: '2006-09-03'
 column_slug: event-coverage

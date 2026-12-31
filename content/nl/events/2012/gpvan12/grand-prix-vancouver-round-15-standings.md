@@ -2,7 +2,6 @@
 id: qmwaemfz
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-15-standings
 title: Grand Prix Vancouver Round 15 Standings
 published: '2012-06-24'
 column_slug: null

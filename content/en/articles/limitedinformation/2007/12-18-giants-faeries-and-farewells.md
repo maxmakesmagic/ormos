@@ -2,7 +2,6 @@
 id: 2r3jygkf
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/12-18-giants-faeries-and-farewells
 title: Giants, Faeries, and Farewells
 published: '2007-12-18'
 column_slug: limitedinformation

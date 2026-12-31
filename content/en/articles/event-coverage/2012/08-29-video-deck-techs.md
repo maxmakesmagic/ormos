@@ -2,7 +2,6 @@
 id: 455h1ktp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-video-deck-techs
 title: Video Deck Techs
 published: '2012-08-29'
 column_slug: event-coverage

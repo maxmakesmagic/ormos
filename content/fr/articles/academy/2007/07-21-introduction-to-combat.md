@@ -2,7 +2,6 @@
 id: 90ftjytp
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/07-21-introduction-to-combat
 title: Introduction au combat
 published: '2007-07-21'
 column_slug: academy

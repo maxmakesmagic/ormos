@@ -2,7 +2,6 @@
 id: e17e7eed
 kind: event
 lang: de
-path: /de/events/2015/gpsyd15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-10-10'
 column_slug: null

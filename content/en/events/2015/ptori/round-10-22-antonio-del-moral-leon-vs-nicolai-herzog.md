@@ -2,7 +2,6 @@
 id: 9txe18k1
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-10-22-antonio-del-moral-leon-vs-nicolai-herzog
 title: 'Round 10: (22) Antonio Del Moral León vs. Nicolai Herzog'
 published: '2015-08-01'
 column_slug: null

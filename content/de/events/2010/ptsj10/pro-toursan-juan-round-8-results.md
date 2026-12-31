@@ -2,7 +2,6 @@
 id: wnxd9haw
 kind: event
 lang: de
-path: /de/events/2010/ptsj10/pro-toursan-juan-round-8-results
 title: Pro Tour–San Juan Round 8 Results
 published: '2010-05-28'
 column_slug: null

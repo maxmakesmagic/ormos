@@ -2,7 +2,6 @@
 id: vkve7ad9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-11-attack-time-vs-phoenix-foundation
 title: 'Round 11: Attack Time vs. Phoenix Foundation'
 published: '2002-09-28'
 column_slug: event-coverage

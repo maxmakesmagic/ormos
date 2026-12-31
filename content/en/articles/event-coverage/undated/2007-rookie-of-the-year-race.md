@@ -2,7 +2,6 @@
 id: k2kkxmgf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2007-rookie-of-the-year-race
 title: 2007 Rookie of the Year Race
 published: null
 column_slug: event-coverage

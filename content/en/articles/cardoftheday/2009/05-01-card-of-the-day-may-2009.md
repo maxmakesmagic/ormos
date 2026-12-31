@@ -2,7 +2,6 @@
 id: as7k4dby
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2009/05-01-card-of-the-day-may-2009
 title: Card of the Day - May, 2009
 published: '2009-05-01'
 column_slug: cardoftheday

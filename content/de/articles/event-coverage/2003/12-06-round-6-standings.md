@@ -2,7 +2,6 @@
 id: 34h85745
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-06-round-6-standings
 title: Round 6 Standings
 published: '2003-12-06'
 column_slug: event-coverage

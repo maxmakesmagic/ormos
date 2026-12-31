@@ -2,7 +2,6 @@
 id: e446yr08
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/05-17-great-designer-search-3-challenge-1
 title: 'Great Designer Search 3 – Challenge #1'
 published: '2018-05-17'
 column_slug: greatdesignersearch3

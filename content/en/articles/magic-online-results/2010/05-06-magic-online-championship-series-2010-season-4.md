@@ -2,7 +2,6 @@
 id: ye68z7m6
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/05-06-magic-online-championship-series-2010-season-4
 title: Magic Online Championship Series - 2010 Season 4
 published: '2010-05-06'
 column_slug: magic-online-results

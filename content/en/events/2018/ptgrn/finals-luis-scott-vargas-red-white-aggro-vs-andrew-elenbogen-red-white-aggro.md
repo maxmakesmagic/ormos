@@ -2,7 +2,6 @@
 id: n6y6ze22
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/finals-luis-scott-vargas-red-white-aggro-vs-andrew-elenbogen-red-white-aggro
 title: 'Finals: Luis Scott-Vargas (Red-White Aggro) vs Andrew Elenbogen (Red-White
   Aggro)'
 published: '2018-11-11'

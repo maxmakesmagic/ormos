@@ -2,7 +2,6 @@
 id: xjjdqwt8
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

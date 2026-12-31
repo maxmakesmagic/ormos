@@ -2,7 +2,6 @@
 id: p941hsjs
 kind: event
 lang: nl
-path: /nl/events/2012/gpmal12/grand-prix-malmo-round-9-results-blue-bracket
 title: Grand Prix Malmo Round 9 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

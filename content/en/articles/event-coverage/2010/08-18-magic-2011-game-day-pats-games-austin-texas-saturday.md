@@ -2,7 +2,6 @@
 id: c8sb74f2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/08-18-magic-2011-game-day-pats-games-austin-texas-saturday
 title: 'Magic 2011 Game Day: Pat''s Games, Austin, Texas (Saturday)'
 published: '2010-08-18'
 column_slug: event-coverage

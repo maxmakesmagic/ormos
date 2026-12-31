@@ -2,7 +2,6 @@
 id: a4js4506
 kind: article
 lang: en
-path: /en/articles/wallpapers/2007/08-03-wallpaper-of-the-week-evacuation
 title: 'Wallpaper of the Week: Evacuation'
 published: '2007-08-03'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 0rx9s516
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2008/03-15-round-2-results-green
 title: Round 2 Results(Green)
 published: '2008-03-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mayh1ngv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-04-england-wmcq-winning-decklist
 title: England WMCQ Winning Decklist
 published: '2014-09-04'
 column_slug: daily-deck

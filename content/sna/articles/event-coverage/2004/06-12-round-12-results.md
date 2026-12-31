@@ -2,7 +2,6 @@
 id: g134xsvq
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-12-results
 title: Round 12 Results
 published: '2004-06-12'
 column_slug: event-coverage

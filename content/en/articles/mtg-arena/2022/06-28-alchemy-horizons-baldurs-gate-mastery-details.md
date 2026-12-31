@@ -2,7 +2,6 @@
 id: z2kth62x
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/06-28-alchemy-horizons-baldurs-gate-mastery-details
 title: 'Alchemy Horizons: Baldur''s Gate Mastery Details'
 published: '2022-06-28'
 column_slug: mtg-arena

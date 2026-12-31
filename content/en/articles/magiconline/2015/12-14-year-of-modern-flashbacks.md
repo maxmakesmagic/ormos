@@ -2,7 +2,6 @@
 id: zqwa4hz3
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-14-year-of-modern-flashbacks
 title: Year of Modern Flashbacks
 published: '2015-12-14'
 column_slug: magiconline

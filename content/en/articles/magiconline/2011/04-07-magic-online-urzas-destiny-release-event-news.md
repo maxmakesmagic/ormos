@@ -2,7 +2,6 @@
 id: 7p81tygj
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/04-07-magic-online-urzas-destiny-release-event-news
 title: Magic Online Urza's Destiny Release Event News
 published: '2011-04-07'
 column_slug: magiconline

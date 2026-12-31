@@ -2,7 +2,6 @@
 id: w0dnrycd
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-7-pairings-2
 title: Round 7 Pairings
 published: null
 column_slug: null

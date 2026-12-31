@@ -2,7 +2,6 @@
 id: gayxq3t5
 kind: event
 lang: dan
-path: /dan/events/2003/gpno03/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

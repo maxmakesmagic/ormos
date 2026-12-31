@@ -2,7 +2,6 @@
 id: t28qkkcs
 kind: event
 lang: en
-path: /en/events/2003/gplyo03/round-15-results-5
 title: Round 15 Results
 published: null
 column_slug: null

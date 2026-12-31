@@ -2,7 +2,6 @@
 id: gbvv0297
 kind: event
 lang: dan
-path: /dan/events/2015/gpsea15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-11-08'
 column_slug: null

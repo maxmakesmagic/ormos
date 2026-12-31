@@ -2,7 +2,6 @@
 id: 62bc8s5j
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2018/04-23-dominaria-draft-primer
 title: Dominaria Draft Primer
 published: '2018-04-23'
 column_slug: how-to-play-limited

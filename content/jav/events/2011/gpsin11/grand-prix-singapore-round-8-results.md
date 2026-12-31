@@ -2,7 +2,6 @@
 id: pj2mye7z
 kind: event
 lang: jav
-path: /jav/events/2011/gpsin11/grand-prix-singapore-round-8-results
 title: Grand Prix Singapore Round 8 Results
 published: '2011-06-04'
 column_slug: null

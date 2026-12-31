@@ -2,7 +2,6 @@
 id: n4gr3xtc
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-2
 title: Standings Round 2
 published: '2008-10-18'
 column_slug: null

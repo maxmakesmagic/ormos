@@ -2,7 +2,6 @@
 id: c192gdpq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/world-championships-introduction
 title: World Championships Introduction
 published: null
 column_slug: event-coverage

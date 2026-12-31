@@ -2,7 +2,6 @@
 id: 68vd37p9
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

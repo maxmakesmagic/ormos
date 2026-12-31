@@ -2,7 +2,6 @@
 id: emg291v1
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-7-time-is-not-on-his-side
 title: 'Round 7: Time is Not on His Side'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vt1mbpas
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-chandras-ultimate-page-4
 title: Chandra's Ultimate Page 4
 published: '2007-10-22'
 column_slug: feature

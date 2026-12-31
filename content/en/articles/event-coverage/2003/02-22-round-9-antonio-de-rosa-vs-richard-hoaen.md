@@ -2,7 +2,6 @@
 id: yy6ga5an
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-round-9-antonio-de-rosa-vs-richard-hoaen
 title: 'Round 9: Antonio de Rosa vs. Richard Hoaen'
 published: '2003-02-22'
 column_slug: event-coverage

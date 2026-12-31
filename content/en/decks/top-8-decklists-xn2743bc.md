@@ -2,7 +2,6 @@
 id: xn2743bc
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-xn2743bc
 title: Top 8 Decklists
 published: 2015-06-28
 event_code: null

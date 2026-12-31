@@ -2,7 +2,6 @@
 id: sdvx5vnx
 kind: event
 lang: it
-path: /it/events/2005/gpslc05/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

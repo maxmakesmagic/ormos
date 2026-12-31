@@ -2,7 +2,6 @@
 id: 4c113vnb
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/quarterfinals-andrew-ohlschwager-blue-black-control-vs-ondrej-strasky-green
 title: 'Quarterfinals: Andrew Ohlschwager (Blue-Black Control) vs. Ondrej Strasky
   (Green Devotion)'
 published: '2015-04-12'

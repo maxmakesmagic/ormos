@@ -2,7 +2,6 @@
 id: 5f0z9vct
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/01-04-incremental-implementation
 title: Incremental Implementation
 published: '2017-01-04'
 column_slug: card-preview

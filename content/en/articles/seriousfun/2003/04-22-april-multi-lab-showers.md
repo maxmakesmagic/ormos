@@ -2,7 +2,6 @@
 id: r1ketyr7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/04-22-april-multi-lab-showers
 title: April Multi-Lab Showers...
 published: '2003-04-22'
 column_slug: seriousfun

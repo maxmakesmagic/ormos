@@ -2,7 +2,6 @@
 id: m3bvvggv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-feature-match-adam-katz-vs-gary-krakower
 title: 'Round 10 Feature Match: Adam Katz vs. Gary Krakower'
 published: '2015-09-02'
 column_slug: event-coverage

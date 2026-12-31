@@ -2,7 +2,6 @@
 id: 4sp6463b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-06-sketches-ghost-quarter
 title: 'Sketches: Ghost Quarter'
 published: '2011-09-06'
 column_slug: arcana

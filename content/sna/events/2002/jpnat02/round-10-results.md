@@ -2,7 +2,6 @@
 id: sm7erbzq
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-10-results
 title: Round 10 Results
 published: '2002-06-01'
 column_slug: null

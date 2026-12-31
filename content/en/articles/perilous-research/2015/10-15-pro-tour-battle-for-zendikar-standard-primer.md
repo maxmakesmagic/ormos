@@ -2,7 +2,6 @@
 id: 4tbbg9vz
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/10-15-pro-tour-battle-for-zendikar-standard-primer
 title: Pro Tour Battle for Zendikar Standard Primer
 published: '2015-10-15'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: gpfdb4bx
 kind: article
 lang: en
-path: /en/articles/feature/2018/10-09-what-to-expect-with-magic-story
 title: What to Expect with Magic Story
 published: '2018-10-09'
 column_slug: feature

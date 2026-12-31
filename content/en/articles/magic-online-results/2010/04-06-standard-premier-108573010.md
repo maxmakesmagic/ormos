@@ -2,7 +2,6 @@
 id: tky61ykg
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/04-06-standard-premier-108573010
 title: 'Standard Premier #108573010'
 published: '2010-04-06'
 column_slug: magic-online-results

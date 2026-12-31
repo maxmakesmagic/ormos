@@ -2,7 +2,6 @@
 id: b77myk66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-17-grand-prix-nashville-day-1-coverage
 title: Grand Prix Nashville Day 1 Coverage
 published: '2012-03-17'
 column_slug: event-coverage

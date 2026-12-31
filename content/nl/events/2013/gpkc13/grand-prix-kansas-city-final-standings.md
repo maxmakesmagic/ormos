@@ -2,7 +2,6 @@
 id: 40v5yss3
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-final-standings
 title: Grand Prix Kansas City Final Standings
 published: '2013-07-07'
 column_slug: null

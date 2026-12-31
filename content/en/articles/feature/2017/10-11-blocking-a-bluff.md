@@ -2,7 +2,6 @@
 id: 8z3b91tc
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-11-blocking-a-bluff
 title: Blocking a Bluff
 published: '2017-10-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2shwk449
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-12-pro-tourberlin-day-1-decklists-e-h
 title: 'Pro Tour–Berlin Day 1 Decklists: E-H'
 published: '2008-11-12'
 column_slug: event-coverage

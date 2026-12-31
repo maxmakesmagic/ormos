@@ -2,7 +2,6 @@
 id: h6h1x8rk
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-07-so-you-want-to-go-to-a-grand-prix
 title: So You Want to Go to a Grand Prix?
 published: '2013-03-07'
 column_slug: arcana

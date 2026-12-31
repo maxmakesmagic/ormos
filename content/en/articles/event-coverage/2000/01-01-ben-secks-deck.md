@@ -2,7 +2,6 @@
 id: 5ez4mtnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-ben-secks-deck
 title: Ben Seck's Deck
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: epvc43mz
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-06-the-inaugural-magic-the-gathering-game-dev-rumble
 title: 'The Inaugural Magic: The Gathering Game Dev Rumble'
 published: '2013-02-06'
 column_slug: feature

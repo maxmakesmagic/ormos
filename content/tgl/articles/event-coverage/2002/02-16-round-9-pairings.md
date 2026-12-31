@@ -2,7 +2,6 @@
 id: ekbxygqp
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/02-16-round-9-pairings
 title: Round 9 Pairings
 published: '2002-02-16'
 column_slug: event-coverage

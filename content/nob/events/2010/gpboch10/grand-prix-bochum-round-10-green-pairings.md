@@ -2,7 +2,6 @@
 id: ytere3q2
 kind: event
 lang: nob
-path: /nob/events/2010/gpboch10/grand-prix-bochum-round-10-green-pairings
 title: 'Grand-Prix Bochum: Round 10 Green Pairings'
 published: '2010-10-30'
 column_slug: null

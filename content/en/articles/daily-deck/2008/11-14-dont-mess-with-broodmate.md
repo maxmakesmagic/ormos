@@ -2,7 +2,6 @@
 id: s951sw7x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-14-dont-mess-with-broodmate
 title: Don’t Mess with Broodmate
 published: '2008-11-14'
 column_slug: daily-deck

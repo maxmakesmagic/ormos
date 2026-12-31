@@ -2,7 +2,6 @@
 id: 2w0xegpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-17-round-2-results
 title: Round 2 Results
 published: '2005-12-17'
 column_slug: event-coverage

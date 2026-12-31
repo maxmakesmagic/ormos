@@ -2,7 +2,6 @@
 id: pz7zv8r3
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/finals-a-champion-levels-up
 title: 'Finals: A Champion Levels Up'
 published: '2010-05-30'
 column_slug: null

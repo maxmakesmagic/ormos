@@ -2,7 +2,6 @@
 id: 1e91h9xv
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

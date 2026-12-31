@@ -2,7 +2,6 @@
 id: sapv4540
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/09-13-decisions-decisions
 title: Decisions, Decisions
 published: '2013-09-13'
 column_slug: latestdevelopments

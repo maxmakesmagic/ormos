@@ -2,7 +2,6 @@
 id: ecwdan53
 kind: event
 lang: en
-path: /en/events/2013/mocs12/magic-online-championship-round-1-results
 title: Magic Online Championship Round 1 Results
 published: '2013-02-22'
 column_slug: null

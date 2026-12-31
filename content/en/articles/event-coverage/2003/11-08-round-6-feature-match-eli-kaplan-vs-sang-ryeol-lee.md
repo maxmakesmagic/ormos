@@ -2,7 +2,6 @@
 id: ay1g8aye
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-6-feature-match-eli-kaplan-vs-sang-ryeol-lee
 title: 'Round 6 Feature Match: Eli Kaplan vs. Sang-ryeol Lee'
 published: '2003-11-08'
 column_slug: event-coverage

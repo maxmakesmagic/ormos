@@ -2,7 +2,6 @@
 id: j871z9fy
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-14-pairings
 title: 'Grand Prix–Houston: Round 14 Pairings'
 published: '2010-04-03'
 column_slug: null

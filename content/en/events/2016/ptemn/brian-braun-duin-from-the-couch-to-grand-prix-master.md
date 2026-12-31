@@ -2,7 +2,6 @@
 id: ckpg0439
 kind: event
 lang: en
-path: /en/events/2016/ptemn/brian-braun-duin-from-the-couch-to-grand-prix-master
 title: 'Brian Braun-Duin: From the Couch to Grand Prix Master'
 published: '2016-08-06'
 column_slug: null

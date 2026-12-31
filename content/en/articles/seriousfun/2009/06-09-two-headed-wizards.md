@@ -2,7 +2,6 @@
 id: 5e7x9zd2
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/06-09-two-headed-wizards
 title: Two-Headed Wizards
 published: '2009-06-09'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: c8g5jq22
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-semifinals-neal-oliver-vs-xavier-allegrucci
 title: 'SEMIFINALS: NEAL OLIVER VS. XAVIER ALLEGRUCCI'
 published: '2014-11-23'
 column_slug: event-coverage

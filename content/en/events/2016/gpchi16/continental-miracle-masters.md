@@ -2,7 +2,6 @@
 id: 048r52zw
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/continental-miracle-masters
 title: Continental Miracle Masters
 published: '2016-11-26'
 column_slug: null

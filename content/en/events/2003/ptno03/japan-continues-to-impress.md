@@ -2,7 +2,6 @@
 id: gsmxmwwc
 kind: event
 lang: en
-path: /en/events/2003/ptno03/japan-continues-to-impress
 title: Japan Continues to Impress
 published: null
 column_slug: null

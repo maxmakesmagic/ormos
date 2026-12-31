@@ -2,7 +2,6 @@
 id: t6hsyz91
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/06-16-stating-the-obvious
 title: Stating the Obvious
 published: '2008-06-16'
 column_slug: makingmagic

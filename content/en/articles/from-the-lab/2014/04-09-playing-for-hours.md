@@ -2,7 +2,6 @@
 id: 1fn1nh45
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/04-09-playing-for-hours
 title: Playing for Hours
 published: '2014-04-09'
 column_slug: from-the-lab

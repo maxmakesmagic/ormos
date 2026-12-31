@@ -2,7 +2,6 @@
 id: t36mgvkd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-diego-ostrovich-v-lucas-ramirez
 title: Round 12 - Diego Ostrovich v. Lucas Ramirez
 published: '2000-01-01'
 column_slug: event-coverage

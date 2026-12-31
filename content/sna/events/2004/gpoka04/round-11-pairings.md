@@ -2,7 +2,6 @@
 id: zhzb4xya
 kind: event
 lang: sna
-path: /sna/events/2004/gpoka04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

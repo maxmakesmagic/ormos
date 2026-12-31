@@ -2,7 +2,6 @@
 id: 0r5d9dxm
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-22-bearscape-of-the-dead
 title: Bearscape of the Dead
 published: '2002-01-22'
 column_slug: arcana

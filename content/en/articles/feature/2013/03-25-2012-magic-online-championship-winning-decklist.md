@@ -2,7 +2,6 @@
 id: 5d7pjebc
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-25-2012-magic-online-championship-winning-decklist
 title: 2012 Magic Online Championship Winning Decklist
 published: '2013-03-25'
 column_slug: feature

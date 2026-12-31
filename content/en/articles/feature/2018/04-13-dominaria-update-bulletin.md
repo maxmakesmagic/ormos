@@ -2,7 +2,6 @@
 id: m3gcz82f
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-13-dominaria-update-bulletin
 title: Dominaria Update Bulletin
 published: '2018-04-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8xxa1fs5
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-28'
 column_slug: null

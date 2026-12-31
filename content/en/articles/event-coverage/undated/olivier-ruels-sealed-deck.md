@@ -2,7 +2,6 @@
 id: zgjm99pp
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/olivier-ruels-sealed-deck
 title: Olivier Ruel's Sealed Deck
 published: null
 column_slug: event-coverage

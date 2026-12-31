@@ -2,7 +2,6 @@
 id: kj9t7jmh
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/05-12-the-may-12-2017-update
 title: The May 12, 2017 Update
 published: '2017-05-12'
 column_slug: daily-magic-update

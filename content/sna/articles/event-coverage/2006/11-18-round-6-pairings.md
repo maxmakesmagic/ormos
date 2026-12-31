@@ -2,7 +2,6 @@
 id: eg8chsbc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/11-18-round-6-pairings
 title: Round 6 Pairings
 published: '2006-11-18'
 column_slug: event-coverage

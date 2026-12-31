@@ -2,7 +2,6 @@
 id: 29ga75mt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/07-27-you-can-go-home-again
 title: You Can Go Home Again
 published: '2007-07-27'
 column_slug: latestdevelopments

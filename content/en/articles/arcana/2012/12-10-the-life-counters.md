@@ -2,7 +2,6 @@
 id: j616pqp4
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-10-the-life-counters
 title: The Life Counters
 published: '2012-12-10'
 column_slug: arcana

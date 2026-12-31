@@ -2,7 +2,6 @@
 id: 93kmmw0p
 kind: event
 lang: en
-path: /en/events/2002/gpant02/quarterfinals-mattias-jorstedt-vs-christoph-lippert
 title: 'Quarterfinals: Mattias Jorstedt vs. Christoph Lippert'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2fqgeftz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-04-round-2-results
 title: Round 2 Results
 published: '2018-04-04'
 column_slug: event-coverage

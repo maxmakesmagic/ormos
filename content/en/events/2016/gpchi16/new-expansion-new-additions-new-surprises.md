@@ -2,7 +2,6 @@
 id: frheq3q0
 kind: event
 lang: en
-path: /en/events/2016/gpchi16/new-expansion-new-additions-new-surprises
 title: New Expansion, New Additions, New Surprises
 published: '2016-11-26'
 column_slug: null

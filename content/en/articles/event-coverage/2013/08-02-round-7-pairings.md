@@ -2,7 +2,6 @@
 id: 2r771v53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-7-pairings
 title: Round 7 Pairings
 published: '2013-08-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m2ces8pj
 kind: event
 lang: en
-path: /en/events/2003/gplon03/quarterfinals-diego-ostrovich-vs-jose-barbero
 title: 'Quarterfinals: Diego Ostrovich vs. Jose Barbero'
 published: null
 column_slug: null

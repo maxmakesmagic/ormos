@@ -2,7 +2,6 @@
 id: sqwa04vx
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2020-09-27/modern-challenge
 title: Modern Challenge
 published: '2020-09-27'
 column_slug: null

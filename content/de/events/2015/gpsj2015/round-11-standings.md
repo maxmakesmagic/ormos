@@ -2,7 +2,6 @@
 id: j86hka6d
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-02-01'
 column_slug: null

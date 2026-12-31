@@ -2,7 +2,6 @@
 id: fhxqr23x
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-masters-round-3-feature-match-dirk-baberowski-vs-trey-van-cleave
 title: 'Masters Round 3 Feature Match: Dirk Baberowski vs. Trey Van Cleave'
 published: '2000-01-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hy7sre8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-round-2-standings
 title: Round 2 Standings
 published: '2002-05-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wfj1148t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-decks-and-players-to-watch
 title: Decks and Players to Watch
 published: '2000-01-01'
 column_slug: event-coverage

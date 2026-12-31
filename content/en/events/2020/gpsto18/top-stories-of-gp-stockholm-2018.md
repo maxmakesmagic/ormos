@@ -2,7 +2,6 @@
 id: exng7h69
 kind: event
 lang: en
-path: /en/events/2020/gpsto18/top-stories-of-gp-stockholm-2018
 title: Top Stories of GP Stockholm 2018
 published: '2018-09-16'
 column_slug: null

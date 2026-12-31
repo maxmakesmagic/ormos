@@ -2,7 +2,6 @@
 id: 4gqdt7e8
 kind: event
 lang: en
-path: /en/events/2007/dallas07-trials/grand-prixdallas
 title: Grand Prix–Dallas
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ncnanzam
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-05-14'
 column_slug: null

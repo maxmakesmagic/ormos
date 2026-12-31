@@ -2,7 +2,6 @@
 id: 5me00rbk
 kind: event
 lang: en
-path: /en/events/2007/gernat07/veteran-stages-triumphant-return
 title: Veteran Stages Triumphant Return!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xmy87r1g
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 12zdhf5v
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-24-tempest-archive
 title: Tempest Archive
 published: '2008-11-24'
 column_slug: magiconline

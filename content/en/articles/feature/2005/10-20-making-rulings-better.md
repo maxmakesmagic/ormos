@@ -2,7 +2,6 @@
 id: fvysb8h0
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-20-making-rulings-better
 title: Making Rulings Better
 published: '2005-10-20'
 column_slug: feature

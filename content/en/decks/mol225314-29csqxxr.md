@@ -2,7 +2,6 @@
 id: 29csqxxr
 kind: deck
 lang: en
-path: /en/decks/mol225314-29csqxxr
 title: Magic Online Premier Event Top 8 Decklists (mol225314)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: sb1cpmsz
 kind: event
 lang: en
-path: /en/events/2005/gplisb05/local-levels-lisbon
 title: Local Levels Lisbon!
 published: null
 column_slug: null

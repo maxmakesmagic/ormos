@@ -2,7 +2,6 @@
 id: 7g5gyv9g
 kind: event
 lang: nob
-path: /nob/events/2007/gbnat07/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

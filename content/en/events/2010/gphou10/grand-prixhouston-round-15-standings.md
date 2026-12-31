@@ -2,7 +2,6 @@
 id: cy19ke0m
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-round-15-standings
 title: 'Grand Prix–Houston: Round 15 Standings'
 published: '2010-04-03'
 column_slug: null

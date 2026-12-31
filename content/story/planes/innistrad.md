@@ -2,7 +2,6 @@
 id: sy2jk9g8
 kind: story
 lang: en
-path: /story/planes/innistrad
 title: INNISTRAD
 published: null
 authors: []

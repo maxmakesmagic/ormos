@@ -2,7 +2,6 @@
 id: pnx2yjbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-toronto-1997-results
 title: Grand Prix Toronto 1997 Results
 published: null
 column_slug: event-coverage

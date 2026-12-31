@@ -2,7 +2,6 @@
 id: 3btem9x5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-05-kyoto-elves
 title: Kyoto Elves
 published: '2009-03-05'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 5mfkgjtg
 kind: deck
 lang: en
-path: /en/decks/mol168800-5mfkgjtg
 title: Magic Online Premier Event Top 8 Decklists (mol168800)
 published: null
 event_code: null

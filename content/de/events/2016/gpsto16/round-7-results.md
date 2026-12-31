@@ -2,7 +2,6 @@
 id: sc1ak9gg
 kind: event
 lang: de
-path: /de/events/2016/gpsto16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-07-08'
 column_slug: null

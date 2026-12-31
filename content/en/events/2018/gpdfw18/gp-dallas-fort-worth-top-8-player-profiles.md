@@ -2,7 +2,6 @@
 id: h65ta9ej
 kind: event
 lang: en
-path: /en/events/2018/gpdfw18/gp-dallas-fort-worth-top-8-player-profiles
 title: GP Dallas-Fort Worth Top 8 Player Profiles
 published: '2018-05-06'
 column_slug: null

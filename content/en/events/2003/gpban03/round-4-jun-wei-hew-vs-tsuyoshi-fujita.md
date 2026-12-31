@@ -2,7 +2,6 @@
 id: sjyfem1w
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-4-jun-wei-hew-vs-tsuyoshi-fujita
 title: 'Round 4: Jun-Wei Hew vs. Tsuyoshi Fujita'
 published: null
 column_slug: null

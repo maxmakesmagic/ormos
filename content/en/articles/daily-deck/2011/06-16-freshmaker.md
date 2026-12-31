@@ -2,7 +2,6 @@
 id: 1wzed27k
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-16-freshmaker
 title: Freshmaker
 published: '2011-06-16'
 column_slug: daily-deck

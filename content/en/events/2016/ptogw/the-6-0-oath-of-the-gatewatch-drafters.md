@@ -2,7 +2,6 @@
 id: daywtnes
 kind: event
 lang: en
-path: /en/events/2016/ptogw/the-6-0-oath-of-the-gatewatch-drafters
 title: The 6-0 Oath of the Gatewatch Drafters
 published: '2016-02-06'
 column_slug: null

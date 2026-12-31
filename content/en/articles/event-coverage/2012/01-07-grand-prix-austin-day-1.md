@@ -2,7 +2,6 @@
 id: qkdy1kk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-07-grand-prix-austin-day-1
 title: Grand Prix Austin Day 1
 published: '2012-01-07'
 column_slug: event-coverage

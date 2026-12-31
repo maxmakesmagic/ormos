@@ -2,7 +2,6 @@
 id: vrxash7g
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-alex-shvartsman-vs-kiyoshi-sasanuma
 title: 'Round 11 Feature Match: Alex Shvartsman vs. Kiyoshi Sasanuma'
 published: null
 column_slug: event-coverage

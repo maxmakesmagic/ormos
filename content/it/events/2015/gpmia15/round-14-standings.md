@@ -2,7 +2,6 @@
 id: p2s38t7q
 kind: event
 lang: it
-path: /it/events/2015/gpmia15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-03-08'
 column_slug: null

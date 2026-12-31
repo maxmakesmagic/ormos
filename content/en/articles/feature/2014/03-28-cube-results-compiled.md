@@ -2,7 +2,6 @@
 id: se94qd8z
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-28-cube-results-compiled
 title: CUBE RESULTS COMPILED
 published: '2014-03-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wb2rdtcr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-08-experiment-jund
 title: Experiment Jund
 published: '2013-02-08'
 column_slug: daily-deck

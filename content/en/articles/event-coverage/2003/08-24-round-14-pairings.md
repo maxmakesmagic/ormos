@@ -2,7 +2,6 @@
 id: sf09w25y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-14-pairings
 title: Round 14 Pairings
 published: '2003-08-24'
 column_slug: event-coverage

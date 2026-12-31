@@ -2,7 +2,6 @@
 id: sqbyndch
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/01-24-2-rarely-2-good
 title: 2 Rarely 2 Good
 published: '2007-01-24'
 column_slug: houseofcards

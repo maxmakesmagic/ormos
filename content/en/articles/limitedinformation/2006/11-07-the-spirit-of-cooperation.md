@@ -2,7 +2,6 @@
 id: kk4qtbek
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/11-07-the-spirit-of-cooperation
 title: The Spirit of Cooperation
 published: '2006-11-07'
 column_slug: limitedinformation

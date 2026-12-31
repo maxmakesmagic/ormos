@@ -2,7 +2,6 @@
 id: wdmddqx0
 kind: event
 lang: en
-path: /en/events/2010/sendai10/grand-prixsendai-trials
 title: Grand Prix–Sendai Trials
 published: null
 column_slug: null

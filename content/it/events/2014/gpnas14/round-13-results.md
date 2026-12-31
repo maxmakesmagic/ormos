@@ -2,7 +2,6 @@
 id: yhpdfa6w
 kind: event
 lang: it
-path: /it/events/2014/gpnas14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-11-02'
 column_slug: null

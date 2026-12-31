@@ -2,7 +2,6 @@
 id: cdtev2cn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-28-round-8-results-blue-bracket
 title: 'Round 8: Results (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

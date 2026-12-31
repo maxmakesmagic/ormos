@@ -2,7 +2,6 @@
 id: 9tv1hrmj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-08-flight-of-the-white-cat-part-1
 title: Flight of the White Cat, Part 1
 published: '2008-10-08'
 column_slug: arcana

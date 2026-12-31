@@ -2,7 +2,6 @@
 id: x8mj9j5p
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-12-11'
 column_slug: null

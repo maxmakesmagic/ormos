@@ -2,7 +2,6 @@
 id: n761zbfk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/04-12-write-away
 title: Write Away
 published: '2004-04-12'
 column_slug: makingmagic

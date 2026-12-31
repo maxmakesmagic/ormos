@@ -2,7 +2,6 @@
 id: 286gtg2p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-16-round-12-pairings
 title: Round 12 Pairings
 published: '2005-10-16'
 column_slug: event-coverage

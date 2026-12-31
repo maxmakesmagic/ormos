@@ -2,7 +2,6 @@
 id: tvsmcvwe
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-8-pairings-2
 title: Round 8 Pairings
 published: null
 column_slug: null

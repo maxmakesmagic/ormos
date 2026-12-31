@@ -2,7 +2,6 @@
 id: t6sgppgd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-final-standings
 title: Final Standings
 published: '2006-08-20'
 column_slug: event-coverage

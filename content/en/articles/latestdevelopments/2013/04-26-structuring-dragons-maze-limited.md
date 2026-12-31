@@ -2,7 +2,6 @@
 id: 9vagdg6f
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/04-26-structuring-dragons-maze-limited
 title: Structuring Dragon's Maze Limited
 published: '2013-04-26'
 column_slug: latestdevelopments

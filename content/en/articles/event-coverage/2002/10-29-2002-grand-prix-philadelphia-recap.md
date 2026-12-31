@@ -2,7 +2,6 @@
 id: rz6rjpwc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-29-2002-grand-prix-philadelphia-recap
 title: 2002 Grand Prix Philadelphia Recap
 published: '2002-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fcv9sscd
 kind: event
 lang: en
-path: /en/events/2003/gpana03/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

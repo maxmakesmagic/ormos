@@ -2,7 +2,6 @@
 id: 063ctrjn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/08-20-round-10-johan-verhulst-vs-raphael-levy
 title: 'ROUND 10: JOHAN VERHULST VS. RAPHAEL LEVY'
 published: '2014-08-20'
 column_slug: uncategorised

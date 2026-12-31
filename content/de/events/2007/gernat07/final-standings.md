@@ -2,7 +2,6 @@
 id: v4qkaf74
 kind: event
 lang: de
-path: /de/events/2007/gernat07/final-standings
 title: Final Standings
 published: null
 column_slug: null

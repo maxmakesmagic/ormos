@@ -2,7 +2,6 @@
 id: 7esep2pq
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-23-round-2-pairings
 title: Round 2 Pairings
 published: '2002-11-23'
 column_slug: event-coverage

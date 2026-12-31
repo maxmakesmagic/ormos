@@ -2,7 +2,6 @@
 id: fe6112g8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-3-b-versus-shonichide-pon
 title: 'Pro Tour Atlanta Round 3: :B versus Shonichide Pon'
 published: '2005-03-11'
 column_slug: event-coverage

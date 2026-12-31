@@ -2,7 +2,6 @@
 id: mrs94by1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-katsuhiro-mori-vs-goro-matsuo
 title: Round 9 Feature Match - Katsuhiro Mori vs. Goro Matsuo
 published: '2015-12-16'
 column_slug: event-coverage

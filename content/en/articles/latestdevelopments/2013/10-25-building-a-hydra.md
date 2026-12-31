@@ -2,7 +2,6 @@
 id: 2dhgf0b2
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/10-25-building-a-hydra
 title: Building a Hydra
 published: '2013-10-25'
 column_slug: latestdevelopments

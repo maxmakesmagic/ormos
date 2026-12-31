@@ -2,7 +2,6 @@
 id: t33rvbbf
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

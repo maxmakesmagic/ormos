@@ -2,7 +2,6 @@
 id: 3wagdddn
 kind: event
 lang: en
-path: /en/events/2005/mi05/2005-magic-invitational-pro-players-pick
 title: 2005 Magic Invitational Pro Players Pick
 published: null
 column_slug: null

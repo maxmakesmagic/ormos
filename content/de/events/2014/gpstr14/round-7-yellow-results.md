@@ -2,7 +2,6 @@
 id: 5zmbhxe4
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-7-yellow-results
 title: ROUND 7 YELLOW RESULTS
 published: '2014-11-29'
 column_slug: null

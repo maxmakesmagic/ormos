@@ -2,7 +2,6 @@
 id: 0rmnkc3b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-3-pairings
 title: Round 3 Pairings
 published: '2003-12-13'
 column_slug: event-coverage

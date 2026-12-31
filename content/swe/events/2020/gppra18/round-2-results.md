@@ -2,7 +2,6 @@
 id: 0a5h8pa6
 kind: event
 lang: swe
-path: /swe/events/2020/gppra18/round-2-results
 title: Round 2 Results
 published: '2018-08-24'
 column_slug: null

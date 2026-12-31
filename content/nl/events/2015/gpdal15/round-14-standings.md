@@ -2,7 +2,6 @@
 id: hg8psc91
 kind: event
 lang: nl
-path: /nl/events/2015/gpdal15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-07-26'
 column_slug: null

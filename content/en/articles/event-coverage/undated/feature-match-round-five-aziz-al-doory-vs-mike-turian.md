@@ -2,7 +2,6 @@
 id: a2smb3zk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-five-aziz-al-doory-vs-mike-turian
 title: Feature Match Round Five - Aziz al-Doory vs. Mike Turian
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1zb98dfk
 kind: article
 lang: en
-path: /en/articles/feature/2002/08-29-grand-prix-utsunomiya-byes
 title: Grand Prix Utsunomiya Byes
 published: '2002-08-29'
 column_slug: feature

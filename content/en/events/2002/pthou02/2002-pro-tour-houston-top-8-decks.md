@@ -2,7 +2,6 @@
 id: de2fqghk
 kind: event
 lang: en
-path: /en/events/2002/pthou02/2002-pro-tour-houston-top-8-decks
 title: 2002 Pro Tour Houston Top 8 Decks
 published: null
 column_slug: null

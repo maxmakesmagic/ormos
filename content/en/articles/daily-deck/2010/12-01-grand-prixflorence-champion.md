@@ -2,7 +2,6 @@
 id: 91exq15b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-01-grand-prixflorence-champion
 title: Grand Prix–Florence Champion
 published: '2010-12-01'
 column_slug: daily-deck

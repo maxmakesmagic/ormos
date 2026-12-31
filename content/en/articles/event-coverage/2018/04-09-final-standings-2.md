@@ -2,7 +2,6 @@
 id: pems8c34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-09-final-standings-2
 title: Final Standings
 published: '2018-04-09'
 column_slug: event-coverage

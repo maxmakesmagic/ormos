@@ -2,7 +2,6 @@
 id: 5psm0q1y
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/03-11-current-standings
 title: Current Standings
 published: '2017-03-11'
 column_slug: event-coverage

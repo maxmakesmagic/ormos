@@ -2,7 +2,6 @@
 id: 74cpjm7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-4-standings
 title: Team Round 4 Standings
 published: '2002-08-17'
 column_slug: event-coverage

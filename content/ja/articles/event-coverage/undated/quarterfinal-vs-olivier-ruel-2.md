@@ -2,7 +2,6 @@
 id: pafafc26
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/quarterfinal-vs-olivier-ruel-2
 title: 'Quarterfinal: 堂山 剛志 vs Olivier Ruel'
 published: null
 column_slug: event-coverage

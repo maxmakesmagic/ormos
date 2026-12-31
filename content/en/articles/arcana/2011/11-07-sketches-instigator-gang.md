@@ -2,7 +2,6 @@
 id: kys8tg31
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-07-sketches-instigator-gang
 title: 'Sketches: Instigator Gang'
 published: '2011-11-07'
 column_slug: arcana

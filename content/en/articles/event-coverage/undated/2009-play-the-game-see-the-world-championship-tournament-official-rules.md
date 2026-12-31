@@ -2,7 +2,6 @@
 id: w02xd6aq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-play-the-game-see-the-world-championship-tournament-official-rules
 title: 2009 PLAY THE GAME, SEE THE WORLD Championship Tournament Official Rules
 published: null
 column_slug: event-coverage

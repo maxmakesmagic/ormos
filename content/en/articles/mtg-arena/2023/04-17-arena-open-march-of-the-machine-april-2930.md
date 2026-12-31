@@ -2,7 +2,6 @@
 id: kzvjdsnq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/04-17-arena-open-march-of-the-machine-april-2930
 title: 'Arena Open: March of the Machine, April 29–30'
 published: '2023-04-17'
 column_slug: mtg-arena

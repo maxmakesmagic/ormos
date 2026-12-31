@@ -2,7 +2,6 @@
 id: 40sm1d5z
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-6-standings
 title: Round 6 Standings
 published: '2018-08-17'
 column_slug: null

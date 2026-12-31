@@ -2,7 +2,6 @@
 id: a96z412c
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-09-07'
 column_slug: null

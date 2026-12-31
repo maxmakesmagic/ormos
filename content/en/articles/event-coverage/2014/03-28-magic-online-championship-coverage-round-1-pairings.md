@@ -2,7 +2,6 @@
 id: ndknx8v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-coverage-round-1-pairings
 title: Magic Online Championship Coverage Round 1 Pairings
 published: '2014-03-28'
 column_slug: event-coverage

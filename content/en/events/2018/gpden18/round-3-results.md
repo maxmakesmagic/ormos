@@ -2,7 +2,6 @@
 id: v5nahcc5
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-3-results
 title: Round 3 Results
 published: '2018-10-11'
 column_slug: null

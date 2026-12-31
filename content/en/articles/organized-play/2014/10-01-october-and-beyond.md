@@ -2,7 +2,6 @@
 id: 1112xqns
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/10-01-october-and-beyond
 title: October and Beyond!
 published: '2014-10-01'
 column_slug: organized-play

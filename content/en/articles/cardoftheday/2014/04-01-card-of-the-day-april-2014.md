@@ -2,7 +2,6 @@
 id: gvwzbvyv
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2014/04-01-card-of-the-day-april-2014
 title: Card of the Day - April, 2014
 published: '2014-04-01'
 column_slug: cardoftheday

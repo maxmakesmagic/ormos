@@ -2,7 +2,6 @@
 id: mh72wbdw
 kind: event
 lang: en
-path: /en/events/2014/ptm15/part-3-top-standard-decks-m-s
 title: PART 3 - TOP STANDARD DECKS M-S
 published: '2014-08-03'
 column_slug: null

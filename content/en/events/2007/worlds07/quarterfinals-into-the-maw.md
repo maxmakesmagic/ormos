@@ -2,7 +2,6 @@
 id: f0x1evy7
 kind: event
 lang: en
-path: /en/events/2007/worlds07/quarterfinals-into-the-maw
 title: 'Quarterfinals: Into the Maw'
 published: null
 column_slug: null

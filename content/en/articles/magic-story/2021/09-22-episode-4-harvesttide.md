@@ -2,7 +2,6 @@
 id: nssp4wc3
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-22-episode-4-harvesttide
 title: 'Episode 4: Harvesttide'
 published: '2021-09-22'
 column_slug: magic-story

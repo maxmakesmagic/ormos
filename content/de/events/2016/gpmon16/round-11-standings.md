@@ -2,7 +2,6 @@
 id: f4kf9gxw
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dk5vct13
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-06-28'
 column_slug: null

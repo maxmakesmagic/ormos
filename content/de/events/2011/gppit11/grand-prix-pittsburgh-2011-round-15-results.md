@@ -2,7 +2,6 @@
 id: jb32pd23
 kind: event
 lang: de
-path: /de/events/2011/gppit11/grand-prix-pittsburgh-2011-round-15-results
 title: Grand Prix Pittsburgh 2011 - Round 15 Results
 published: '2011-08-28'
 column_slug: null

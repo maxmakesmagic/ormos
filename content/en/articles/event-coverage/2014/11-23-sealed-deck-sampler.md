@@ -2,7 +2,6 @@
 id: bvddjzhz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-23-sealed-deck-sampler
 title: SEALED DECK SAMPLER
 published: '2014-11-23'
 column_slug: event-coverage

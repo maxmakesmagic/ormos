@@ -2,7 +2,6 @@
 id: h947qy14
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/10-19-grand-prix-louisville-2013-round-9-results
 title: Grand Prix Louisville 2013 Round 9 Results
 published: '2013-10-19'
 column_slug: event-coverage

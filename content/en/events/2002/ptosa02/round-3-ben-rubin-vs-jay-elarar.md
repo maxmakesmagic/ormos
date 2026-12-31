@@ -2,7 +2,6 @@
 id: e9srav3t
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-3-ben-rubin-vs-jay-elarar
 title: 'Round 3: Ben Rubin vs. Jay Elarar'
 published: null
 column_slug: null

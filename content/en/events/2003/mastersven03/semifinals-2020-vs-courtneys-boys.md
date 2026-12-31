@@ -2,7 +2,6 @@
 id: aw73df28
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/semifinals-2020-vs-courtneys-boys
 title: 'Semifinals: 2020 vs. Courtney’s Boys'
 published: null
 column_slug: null

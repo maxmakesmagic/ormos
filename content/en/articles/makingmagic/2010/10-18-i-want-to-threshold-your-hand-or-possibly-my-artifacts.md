@@ -2,7 +2,6 @@
 id: 9seega1e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/10-18-i-want-to-threshold-your-hand-or-possibly-my-artifacts
 title: I Want to Threshold Your Hand (Or Possibly My Artifacts)
 published: '2010-10-18'
 column_slug: makingmagic

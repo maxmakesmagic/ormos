@@ -2,7 +2,6 @@
 id: 6d8chcf1
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-18-quarterfinals-stanislav-cifka-vs-josh-utter-leyton
 title: 'QUARTERFINALS: STANISLAV CIFKA VS. JOSH UTTER-LEYTON'
 published: '2014-05-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: espepn48
 kind: event
 lang: de
-path: /de/events/2003/gpana03/round-11-standings-2
 title: Round 11 Standings
 published: null
 column_slug: null

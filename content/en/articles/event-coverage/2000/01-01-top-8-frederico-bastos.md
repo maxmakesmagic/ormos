@@ -2,7 +2,6 @@
 id: c8yqfw6b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-frederico-bastos
 title: 'Top 8: Frederico Bastos'
 published: '2000-01-01'
 column_slug: event-coverage

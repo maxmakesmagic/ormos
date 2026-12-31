@@ -2,7 +2,6 @@
 id: 03ny4cbp
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/09-12-cataclysmic-gearhulk
 title: Cataclysmic Gearhulk
 published: '2016-09-12'
 column_slug: card-preview

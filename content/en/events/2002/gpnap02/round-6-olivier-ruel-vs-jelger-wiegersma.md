@@ -2,7 +2,6 @@
 id: 22m1am43
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-6-olivier-ruel-vs-jelger-wiegersma
 title: 'Round 6: Olivier Ruel vs. Jelger Wiegersma'
 published: null
 column_slug: null

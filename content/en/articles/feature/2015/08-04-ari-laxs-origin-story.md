@@ -2,7 +2,6 @@
 id: c4ad17y0
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-04-ari-laxs-origin-story
 title: Ari Lax's Origin Story
 published: '2015-08-04'
 column_slug: feature

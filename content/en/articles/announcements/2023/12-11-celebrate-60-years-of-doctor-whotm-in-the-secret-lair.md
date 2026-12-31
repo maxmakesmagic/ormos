@@ -2,7 +2,6 @@
 id: bt4dr50q
 kind: article
 lang: en
-path: /en/articles/announcements/2023/12-11-celebrate-60-years-of-doctor-whotm-in-the-secret-lair
 title: Celebrate 60 years of Doctor Who™ in the Secret Lair
 published: '2023-12-11'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: rghf65fh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/03-30-esper-planeswalkers
 title: Esper Planeswalkers
 published: '2012-03-30'
 column_slug: daily-deck

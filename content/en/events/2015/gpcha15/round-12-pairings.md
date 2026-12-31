@@ -2,7 +2,6 @@
 id: nrxh2e8b
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-06-14'
 column_slug: null

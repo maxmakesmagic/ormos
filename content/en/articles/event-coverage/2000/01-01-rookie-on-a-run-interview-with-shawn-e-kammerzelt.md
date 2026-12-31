@@ -2,7 +2,6 @@
 id: k0daxhnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-rookie-on-a-run-interview-with-shawn-e-kammerzelt
 title: Rookie on a Run - Interview with Shawn E. Kammerzelt
 published: '2000-01-01'
 column_slug: event-coverage

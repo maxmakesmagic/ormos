@@ -2,7 +2,6 @@
 id: 1eaj3ccr
 kind: event
 lang: en
-path: /en/events/2003/anaheim03/grand-prix-anaheim-at-gen-con-so-cal
 title: Grand Prix - Anaheim at Gen Con So Cal
 published: null
 column_slug: null

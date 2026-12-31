@@ -2,7 +2,6 @@
 id: x240h1nx
 kind: event
 lang: jav
-path: /jav/events/2009/ptaus09/2009-pro-touraustin-day-2-player-list
 title: 2009 Pro Tour–Austin Day 2 Player List
 published: '2009-10-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1gdp8crf
 kind: event
 lang: jav
-path: /jav/events/2020/gpsin17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-12-16'
 column_slug: null

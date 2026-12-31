@@ -2,7 +2,6 @@
 id: 1s8eydg4
 kind: event
 lang: nl
-path: /nl/events/2009/gppra09/grand-prix-prague-2009-round-10-pairings
 title: 'Grand Prix Prague 2009: Round 10 Pairings'
 published: '2009-09-05'
 column_slug: null

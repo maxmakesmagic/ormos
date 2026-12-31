@@ -2,7 +2,6 @@
 id: 3jnxqbzx
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-09-wallpaper-of-the-week-balefire-dragon
 title: 'Wallpaper of the Week: Balefire Dragon'
 published: '2011-12-09'
 column_slug: arcana

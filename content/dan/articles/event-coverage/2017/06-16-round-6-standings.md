@@ -2,7 +2,6 @@
 id: 9jaj2ndy
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-16-round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-06-16'
 column_slug: event-coverage

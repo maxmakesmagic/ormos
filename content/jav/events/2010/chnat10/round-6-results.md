@@ -2,7 +2,6 @@
 id: spsr2p7k
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-6-results
 title: Round 6 Results
 published: '2010-08-14'
 column_slug: null

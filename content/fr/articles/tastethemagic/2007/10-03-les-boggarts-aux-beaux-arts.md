@@ -2,7 +2,6 @@
 id: g1wystyw
 kind: article
 lang: fr
-path: /fr/articles/tastethemagic/2007/10-03-les-boggarts-aux-beaux-arts
 title: Les boggarts aux Beaux-Arts
 published: '2007-10-03'
 column_slug: tastethemagic

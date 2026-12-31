@@ -2,7 +2,6 @@
 id: 4r51c9vv
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-23-sketches-memnarch
 title: 'Sketches: Memnarch'
 published: '2004-02-23'
 column_slug: arcana

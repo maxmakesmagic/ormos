@@ -2,7 +2,6 @@
 id: rnsrt9qk
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-3-results
 title: Round 3 Results
 published: '2018-02-14'
 column_slug: null

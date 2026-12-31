@@ -2,7 +2,6 @@
 id: n3xah4nc
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-02-wallpaper-of-the-week-cloak-of-feathers
 title: 'Wallpaper of the Week: Cloak of Feathers'
 published: '2004-04-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9xmwa979
 kind: event
 lang: dan
-path: /dan/events/2002/usnat02/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

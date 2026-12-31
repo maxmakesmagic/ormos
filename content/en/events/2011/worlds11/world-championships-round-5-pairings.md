@@ -2,7 +2,6 @@
 id: c1d849gw
 kind: event
 lang: en
-path: /en/events/2011/worlds11/world-championships-round-5-pairings
 title: World Championships Round 5 Pairings
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: grjdk3em
 kind: event
 lang: it
-path: /it/events/2011/usnat11/2011-u-s-national-championship-round-7-pairings
 title: 2011 U.S. National Championship - Round 7 Pairings
 published: '2011-08-05'
 column_slug: null

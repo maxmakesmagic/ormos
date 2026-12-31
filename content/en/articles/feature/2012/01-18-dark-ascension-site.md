@@ -2,7 +2,6 @@
 id: cxte81s7
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-18-dark-ascension-site
 title: Dark Ascension Site
 published: '2012-01-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6m82fgrj
 kind: event
 lang: it
-path: /it/events/2009/berlin08-italy/pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: null
 column_slug: null

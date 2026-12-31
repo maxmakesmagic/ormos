@@ -2,7 +2,6 @@
 id: vy64gey3
 kind: event
 lang: nl
-path: /nl/events/2004/nac04/2004-north-american-challenge-round-6-standings
 title: 2004 North American Challenge Round 6 Standings
 published: null
 column_slug: null

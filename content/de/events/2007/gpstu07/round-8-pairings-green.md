@@ -2,7 +2,6 @@
 id: w09ehkck
 kind: event
 lang: de
-path: /de/events/2007/gpstu07/round-8-pairings-green
 title: Round 8 Pairings (Green)
 published: null
 column_slug: null

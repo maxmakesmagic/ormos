@@ -2,7 +2,6 @@
 id: w9nmdpcf
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-feature-comparative-elves
 title: 'Pro Tour–Berlin Feature: Comparative Elves!'
 published: null
 column_slug: null

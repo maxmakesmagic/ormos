@@ -2,7 +2,6 @@
 id: vm1derp0
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-29-improving-the-grand-prix
 title: Improving the Grand Prix
 published: '2014-07-29'
 column_slug: feature

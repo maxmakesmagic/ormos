@@ -2,7 +2,6 @@
 id: a86mbk3p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-6-andrew-gordon-vs-kim-brebach
 title: 'Round 6: Andrew Gordon vs. Kim Brebach'
 published: null
 column_slug: event-coverage

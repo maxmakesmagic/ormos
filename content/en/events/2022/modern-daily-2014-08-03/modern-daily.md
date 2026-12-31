@@ -2,7 +2,6 @@
 id: vzn37g0v
 kind: event
 lang: en
-path: /en/events/2022/modern-daily-2014-08-03/modern-daily
 title: Modern Daily
 published: '2014-08-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9rj7bd48
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/stage-one-round-3-standings
 title: STAGE ONE ROUND 3 STANDINGS
 published: '2015-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hwk8eeaw
 kind: article
 lang: ja
-path: /ja/articles/feature/2005/07-08-2006-pro-tour-schedule-revealed
 title: ２００６年プロツアーのスケジュール発表
 published: '2005-07-08'
 column_slug: feature

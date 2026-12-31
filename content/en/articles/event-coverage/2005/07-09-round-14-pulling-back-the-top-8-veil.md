@@ -2,7 +2,6 @@
 id: 6kyhrx5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/07-09-round-14-pulling-back-the-top-8-veil
 title: 'Round 14: Pulling Back the Top 8 Veil'
 published: '2005-07-09'
 column_slug: event-coverage

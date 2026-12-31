@@ -2,7 +2,6 @@
 id: rd1mdhg1
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/06-27-the-teachings-of-montreal
 title: The Teachings of Montreal
 published: '2007-06-27'
 column_slug: onlinetech

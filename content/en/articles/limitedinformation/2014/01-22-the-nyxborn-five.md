@@ -2,7 +2,6 @@
 id: t2e7qp5m
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/01-22-the-nyxborn-five
 title: The Nyxborn Five
 published: '2014-01-22'
 column_slug: limitedinformation

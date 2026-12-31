@@ -2,7 +2,6 @@
 id: tt3zgxhw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-olivier-ruel-vs-bram-snepvangers
 title: 'Round 12 Feature Match: Olivier Ruel vs. Bram Snepvangers'
 published: '2000-01-01'
 column_slug: event-coverage

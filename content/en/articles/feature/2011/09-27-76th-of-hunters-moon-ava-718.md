@@ -2,7 +2,6 @@
 id: 5qxbrsw0
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-27-76th-of-hunters-moon-ava-718
 title: 76th of Hunter's Moon, Ava 718
 published: '2011-09-27'
 column_slug: feature

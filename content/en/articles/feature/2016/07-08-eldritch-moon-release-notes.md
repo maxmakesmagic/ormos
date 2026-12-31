@@ -2,7 +2,6 @@
 id: tgn5zy7k
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-08-eldritch-moon-release-notes
 title: Eldritch Moon Release Notes
 published: '2016-07-08'
 column_slug: feature

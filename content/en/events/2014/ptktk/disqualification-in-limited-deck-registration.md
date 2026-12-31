@@ -2,7 +2,6 @@
 id: yzx701eh
 kind: event
 lang: en
-path: /en/events/2014/ptktk/disqualification-in-limited-deck-registration
 title: DISQUALIFICATION IN LIMITED DECK REGISTRATION
 published: '2014-10-11'
 column_slug: null

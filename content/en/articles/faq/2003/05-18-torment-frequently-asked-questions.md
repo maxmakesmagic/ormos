@@ -2,7 +2,6 @@
 id: 3wcpx8e4
 kind: article
 lang: en
-path: /en/articles/faq/2003/05-18-torment-frequently-asked-questions
 title: Torment Frequently Asked Questions
 published: '2003-05-18'
 column_slug: faq

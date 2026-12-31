@@ -2,7 +2,6 @@
 id: n46sz81y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-day-2-card-breakdown
 title: Day 2 Card Breakdown
 published: '2002-09-01'
 column_slug: event-coverage

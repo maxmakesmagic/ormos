@@ -2,7 +2,6 @@
 id: sse4b16j
 kind: event
 lang: de
-path: /de/events/2012/gpchi12/grand-prix-chicago-round-6-standings
 title: Grand Prix Chicago Round 6 Standings
 published: '2012-11-10'
 column_slug: null

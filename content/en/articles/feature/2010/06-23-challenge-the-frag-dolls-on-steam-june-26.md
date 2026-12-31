@@ -2,7 +2,6 @@
 id: 5bfv0ah1
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-23-challenge-the-frag-dolls-on-steam-june-26
 title: 'Challenge the Frag Dolls on Steam: June 26'
 published: '2010-06-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n157qcb1
 kind: event
 lang: en
-path: /en/events/2003/wi03/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

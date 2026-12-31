@@ -2,7 +2,6 @@
 id: sj12jk2k
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/12-08-rptq-decklists-pro-tour-aether-revolt-edition
 title: 'RPTQ Decklists: Pro Tour Aether Revolt Edition'
 published: '2016-12-08'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 00z9n8fz
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-richie-aces-his-first-draft
 title: 'Feature: Richie Aces His First Draft'
 published: null
 column_slug: null

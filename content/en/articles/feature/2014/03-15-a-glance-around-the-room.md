@@ -2,7 +2,6 @@
 id: hm0hbwkh
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-15-a-glance-around-the-room
 title: A GLANCE AROUND THE ROOM
 published: '2014-03-15'
 column_slug: feature

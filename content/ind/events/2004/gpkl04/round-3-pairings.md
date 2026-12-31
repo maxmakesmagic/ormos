@@ -2,7 +2,6 @@
 id: x6fq4e1c
 kind: event
 lang: ind
-path: /ind/events/2004/gpkl04/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

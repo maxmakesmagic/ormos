@@ -2,7 +2,6 @@
 id: 8t4gga63
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-ben-seck
 title: 'Draft 1: Ben Seck'
 published: null
 column_slug: event-coverage

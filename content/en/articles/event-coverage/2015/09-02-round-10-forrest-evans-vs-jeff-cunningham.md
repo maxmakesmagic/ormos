@@ -2,7 +2,6 @@
 id: ephagxrx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-10-forrest-evans-vs-jeff-cunningham
 title: 'Round 10: Forrest Evans vs. Jeff Cunningham'
 published: '2015-09-02'
 column_slug: event-coverage

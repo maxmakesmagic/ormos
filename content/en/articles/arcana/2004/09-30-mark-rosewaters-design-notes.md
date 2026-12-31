@@ -2,7 +2,6 @@
 id: dc1q5x3s
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-30-mark-rosewaters-design-notes
 title: Mark Rosewater's Design Notes
 published: '2004-09-30'
 column_slug: arcana

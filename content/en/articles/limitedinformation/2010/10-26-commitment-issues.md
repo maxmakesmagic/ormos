@@ -2,7 +2,6 @@
 id: ewhar2a3
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/10-26-commitment-issues
 title: Commitment Issues
 published: '2010-10-26'
 column_slug: limitedinformation

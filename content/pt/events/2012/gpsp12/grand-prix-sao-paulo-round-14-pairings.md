@@ -2,7 +2,6 @@
 id: 4w7cqt5r
 kind: event
 lang: pt
-path: /pt/events/2012/gpsp12/grand-prix-sao-paulo-round-14-pairings
 title: Grand Prix São Paulo Round 14 Pairings
 published: '2012-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: am10s042
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-04-07/standard-constructed-league
 title: Standard Constructed League
 published: '2016-04-07'
 column_slug: null

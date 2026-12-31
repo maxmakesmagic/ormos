@@ -2,7 +2,6 @@
 id: 5by7a9qy
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-5-results
 title: Round 5 Results
 published: '2010-07-31'
 column_slug: null

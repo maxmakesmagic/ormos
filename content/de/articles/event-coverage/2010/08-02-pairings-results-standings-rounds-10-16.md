@@ -2,7 +2,6 @@
 id: 38awwf56
 kind: event
 lang: de
-path: /de/articles/event-coverage/2010/08-02-pairings-results-standings-rounds-10-16
 title: Pairings, Results & Standings (Rounds 10-16)
 published: '2010-08-02'
 column_slug: event-coverage

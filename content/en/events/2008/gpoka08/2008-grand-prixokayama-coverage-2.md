@@ -2,7 +2,6 @@
 id: kkask0dv
 kind: event
 lang: en
-path: /en/events/2008/gpoka08/2008-grand-prixokayama-coverage-2
 title: 2008 Grand Prix–Okayama Coverage
 published: '2008-11-21'
 column_slug: null

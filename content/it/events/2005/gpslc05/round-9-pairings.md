@@ -2,7 +2,6 @@
 id: 5522ae4p
 kind: event
 lang: it
-path: /it/events/2005/gpslc05/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

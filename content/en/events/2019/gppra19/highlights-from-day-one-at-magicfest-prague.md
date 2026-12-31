@@ -2,7 +2,6 @@
 id: d254mx7z
 kind: event
 lang: en
-path: /en/events/2019/gppra19/highlights-from-day-one-at-magicfest-prague
 title: Highlights from Day One at MagicFest Prague
 published: '2019-01-12'
 column_slug: null

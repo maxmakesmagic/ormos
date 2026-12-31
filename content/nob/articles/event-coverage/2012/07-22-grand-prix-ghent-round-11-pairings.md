@@ -2,7 +2,6 @@
 id: sbt8see3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-ghent-round-11-pairings
 title: Grand Prix Ghent Round 11 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

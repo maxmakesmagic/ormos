@@ -2,7 +2,6 @@
 id: e37as3jw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-round-11-feature-match-marc-lalague-vs-gilbert-leon
 title: Round 11 Feature Match – Marc Lalague vs. Gilbert Leon
 published: '2014-02-15'
 column_slug: event-coverage

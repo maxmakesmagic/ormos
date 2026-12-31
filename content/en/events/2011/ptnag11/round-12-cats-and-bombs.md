@@ -2,7 +2,6 @@
 id: rfn30em2
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/round-12-cats-and-bombs
 title: 'Round 12: Cats and Bombs'
 published: '2011-06-11'
 column_slug: null

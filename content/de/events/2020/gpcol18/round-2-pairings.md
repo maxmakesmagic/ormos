@@ -2,7 +2,6 @@
 id: kv0dxfey
 kind: event
 lang: de
-path: /de/events/2020/gpcol18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-04-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xs36gwv7
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2017-09-11-0/modern-challenge
 title: Modern Challenge
 published: '2017-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ss5djd9z
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-7-kai-budde-vs-svend-geertsen
 title: 'Round 7: Kai Budde vs. Svend Geertsen'
 published: null
 column_slug: null

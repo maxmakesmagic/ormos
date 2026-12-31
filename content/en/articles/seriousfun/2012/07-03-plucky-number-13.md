@@ -2,7 +2,6 @@
 id: 4t5xvghg
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/07-03-plucky-number-13
 title: Plucky Number 13
 published: '2012-07-03'
 column_slug: seriousfun

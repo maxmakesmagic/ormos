@@ -2,7 +2,6 @@
 id: 7j31h61n
 kind: event
 lang: en
-path: /en/events/2004/nagoya05/pro-tour-tm-nagoya-05-qualifiers
 title: Pro Tour TM –Nagoya 05 Qualifiers
 published: null
 column_slug: null

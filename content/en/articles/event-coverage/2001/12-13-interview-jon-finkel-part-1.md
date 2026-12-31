@@ -2,7 +2,6 @@
 id: fag48bd3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/12-13-interview-jon-finkel-part-1
 title: 'Interview: Jon Finkel Part 1'
 published: '2001-12-13'
 column_slug: event-coverage

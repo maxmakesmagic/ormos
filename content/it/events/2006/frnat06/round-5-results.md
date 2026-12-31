@@ -2,7 +2,6 @@
 id: rd2kqtzc
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

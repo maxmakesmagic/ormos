@@ -2,7 +2,6 @@
 id: ttwpk2k0
 kind: event
 lang: sna
-path: /sna/events/2004/gpsen04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

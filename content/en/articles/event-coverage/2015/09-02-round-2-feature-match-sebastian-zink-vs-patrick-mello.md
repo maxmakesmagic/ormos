@@ -2,7 +2,6 @@
 id: z3sxj3w4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-2-feature-match-sebastian-zink-vs-patrick-mello
 title: 'Round 2 Feature Match: Sebastian Zink vs. Patrick Mello'
 published: '2015-09-02'
 column_slug: event-coverage

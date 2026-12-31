@@ -2,7 +2,6 @@
 id: z38894rm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-15-dont-leave-empty-handed
 title: Don’t Leave Empty-Handed
 published: '2005-04-15'
 column_slug: latestdevelopments

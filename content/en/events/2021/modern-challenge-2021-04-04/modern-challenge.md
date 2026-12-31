@@ -2,7 +2,6 @@
 id: tvrksxp6
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-04-04/modern-challenge
 title: Modern Challenge
 published: '2021-04-04'
 column_slug: null

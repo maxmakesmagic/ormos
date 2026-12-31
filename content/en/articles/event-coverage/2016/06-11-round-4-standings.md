@@ -2,7 +2,6 @@
 id: kem9563g
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/06-11-round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-06-11'
 column_slug: event-coverage

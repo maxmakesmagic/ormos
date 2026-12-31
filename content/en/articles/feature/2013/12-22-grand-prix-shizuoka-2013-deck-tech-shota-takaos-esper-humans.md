@@ -2,7 +2,6 @@
 id: k5rp9ysz
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-22-grand-prix-shizuoka-2013-deck-tech-shota-takaos-esper-humans
 title: 'GRAND PRIX SHIZUOKA 2013 - DECK TECH: SHOTA TAKAO''S ESPER HUMANS'
 published: '2013-12-22'
 column_slug: feature

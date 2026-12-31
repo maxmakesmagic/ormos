@@ -2,7 +2,6 @@
 id: 8cpamstj
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/11-28-tgif-tomorrow
 title: TGIF (Tomorrow)
 published: '2013-11-28'
 column_slug: perilous-research

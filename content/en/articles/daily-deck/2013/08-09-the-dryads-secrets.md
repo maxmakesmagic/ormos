@@ -2,7 +2,6 @@
 id: dkfn7k8c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-09-the-dryads-secrets
 title: The Dryad's Secrets
 published: '2013-08-09'
 column_slug: daily-deck

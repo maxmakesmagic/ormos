@@ -2,7 +2,6 @@
 id: smv7w2wg
 kind: event
 lang: en
-path: /en/events/2021/modern-preliminary-2021-01-29/modern-preliminary
 title: Modern Preliminary
 published: '2021-01-29'
 column_slug: null

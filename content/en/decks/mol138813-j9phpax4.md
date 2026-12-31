@@ -2,7 +2,6 @@
 id: j9phpax4
 kind: deck
 lang: en
-path: /en/decks/mol138813-j9phpax4
 title: Magic Online Premier Event Top 8 Decklists (mol138813)
 published: null
 event_code: null

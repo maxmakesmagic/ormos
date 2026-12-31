@@ -2,7 +2,6 @@
 id: nn0zcnsf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-15-steel-artifact
 title: Steel Artifact
 published: '2010-12-15'
 column_slug: daily-deck

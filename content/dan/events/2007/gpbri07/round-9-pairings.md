@@ -2,7 +2,6 @@
 id: 67963jtz
 kind: event
 lang: dan
-path: /dan/events/2007/gpbri07/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

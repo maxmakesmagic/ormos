@@ -2,7 +2,6 @@
 id: 843q3qps
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

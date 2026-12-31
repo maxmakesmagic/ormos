@@ -2,7 +2,6 @@
 id: 3ywb8kky
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/3ywb8kky
 title: スカージ導入後のオンスロートブロックリミテッド環境の変化について
 published: null
 column_slug: event-coverage

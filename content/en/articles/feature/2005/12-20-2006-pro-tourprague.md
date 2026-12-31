@@ -2,7 +2,6 @@
 id: s0jbaqpn
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-20-2006-pro-tourprague
 title: 2006 Pro Tour–Prague
 published: '2005-12-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: as75ffp8
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

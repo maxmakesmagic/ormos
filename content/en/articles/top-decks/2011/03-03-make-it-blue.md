@@ -2,7 +2,6 @@
 id: hcad19m6
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/03-03-make-it-blue
 title: Make It Blue
 published: '2011-03-03'
 column_slug: top-decks

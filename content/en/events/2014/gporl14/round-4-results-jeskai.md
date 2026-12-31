@@ -2,7 +2,6 @@
 id: h3j62h3z
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-4-results-jeskai
 title: ROUND 4 RESULTS - JESKAI
 published: '2014-10-04'
 column_slug: null

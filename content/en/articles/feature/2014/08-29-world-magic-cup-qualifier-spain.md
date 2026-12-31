@@ -2,7 +2,6 @@
 id: 65e301ak
 kind: article
 lang: en
-path: /en/articles/feature/2014/08-29-world-magic-cup-qualifier-spain
 title: World Magic Cup Qualifier Spain
 published: '2014-08-29'
 column_slug: feature

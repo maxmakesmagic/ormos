@@ -2,7 +2,6 @@
 id: 5g3a97y6
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-27-kamigawa-neon-dynasty-product-overview
 title: 'Kamigawa: Neon Dynasty Product Overview'
 published: '2022-01-27'
 column_slug: feature

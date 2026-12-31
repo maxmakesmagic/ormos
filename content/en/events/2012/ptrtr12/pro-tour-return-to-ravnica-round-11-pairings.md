@@ -2,7 +2,6 @@
 id: 48q6rb6q
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-11-pairings
 title: Pro Tour Return to Ravnica Round 11 Pairings
 published: '2012-10-20'
 column_slug: null

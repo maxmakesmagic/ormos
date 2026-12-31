@@ -2,7 +2,6 @@
 id: kw65t3jv
 kind: event
 lang: en
-path: /en/events/2016/gppro16/finals-3-seth-manfield-vs-wang-yichen
 title: 'Finals: (3) Seth Manfield vs. Wang Yichen'
 published: '2016-10-23'
 column_slug: null

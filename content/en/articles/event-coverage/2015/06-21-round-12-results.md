@@ -2,7 +2,6 @@
 id: 96g6k372
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/06-21-round-12-results
 title: ROUND 12 RESULTS
 published: '2015-06-21'
 column_slug: event-coverage

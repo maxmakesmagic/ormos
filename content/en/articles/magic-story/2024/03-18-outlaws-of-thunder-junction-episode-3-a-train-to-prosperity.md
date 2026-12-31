@@ -2,7 +2,6 @@
 id: 8js4377b
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/03-18-outlaws-of-thunder-junction-episode-3-a-train-to-prosperity
 title: 'Outlaws of Thunder Junction | Episode 3: A Train to Prosperity'
 published: '2024-03-18'
 column_slug: magic-story

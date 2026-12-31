@@ -2,7 +2,6 @@
 id: syfm29v4
 kind: event
 lang: en
-path: /en/events/2017/modern-mocs-2017-07-03/modern-mocs
 title: Modern MOCS
 published: '2017-07-03'
 column_slug: null

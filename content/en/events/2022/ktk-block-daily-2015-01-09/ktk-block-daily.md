@@ -2,7 +2,6 @@
 id: tn6gqbv1
 kind: event
 lang: en
-path: /en/events/2022/ktk-block-daily-2015-01-09/ktk-block-daily
 title: KTK Block Daily
 published: '2015-01-09'
 column_slug: null

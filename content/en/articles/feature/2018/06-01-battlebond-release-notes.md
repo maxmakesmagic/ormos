@@ -2,7 +2,6 @@
 id: xpsg6v19
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-01-battlebond-release-notes
 title: Battlebond Release Notes
 published: '2018-06-01'
 column_slug: feature

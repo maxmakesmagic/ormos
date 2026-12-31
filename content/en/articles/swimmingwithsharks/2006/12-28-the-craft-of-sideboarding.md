@@ -2,7 +2,6 @@
 id: m60j0wx7
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/12-28-the-craft-of-sideboarding
 title: The Craft of Sideboarding
 published: '2006-12-28'
 column_slug: swimmingwithsharks

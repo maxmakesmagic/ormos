@@ -2,7 +2,6 @@
 id: yppps1cy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-4-standings-by-score-2
 title: Round 4 Standings by Score
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9rn7vm05
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-07-ur-delver-splash-w-at-gp-madrid
 title: UR Delver (splash W) at GP Madrid
 published: '2015-01-07'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 8andfrww
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-8andfrww
 title: Grand Prix Trial Winning Decklists
 published: 2016-03-05
 event_code: null

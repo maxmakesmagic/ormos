@@ -2,7 +2,6 @@
 id: cabdqfmz
 kind: deck
 lang: en
-path: /en/decks/27-30-point-standard-deck-lists-cabdqfmz
 title: 27-30 Point Standard Deck Lists
 published: 2017-07-30
 event_code: null

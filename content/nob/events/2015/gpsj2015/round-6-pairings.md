@@ -2,7 +2,6 @@
 id: saeks1pz
 kind: event
 lang: nob
-path: /nob/events/2015/gpsj2015/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-01-26'
 column_slug: null

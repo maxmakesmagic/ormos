@@ -2,7 +2,6 @@
 id: bfv28y6f
 kind: event
 lang: en
-path: /en/events/2013/wc13/video-deck-tech-uwr-flash-with-tom-martell
 title: 'Video Deck Tech: UWR Flash with Tom Martell'
 published: '2013-07-31'
 column_slug: null

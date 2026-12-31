@@ -2,7 +2,6 @@
 id: 02rm83va
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-the-top-8-player-profiles
 title: The Top 8 Player Profiles
 published: '2004-03-28'
 column_slug: event-coverage

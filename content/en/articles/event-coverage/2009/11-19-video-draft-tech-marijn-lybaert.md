@@ -2,7 +2,6 @@
 id: pp63z5bf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-draft-tech-marijn-lybaert
 title: 'Video Draft Tech: Marijn Lybaert'
 published: '2009-11-19'
 column_slug: event-coverage

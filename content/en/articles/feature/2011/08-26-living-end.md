@@ -2,7 +2,6 @@
 id: 6zjva6n2
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-26-living-end
 title: Living End
 published: '2011-08-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 5r2esv7q
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-brian-kibler
 title: 'Player Profile: Brian Kibler'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0edez7et
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/10-16-surprise-take-3
 title: Surprise! Take 3!
 published: '2012-10-16'
 column_slug: reconstructed

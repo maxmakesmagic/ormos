@@ -2,7 +2,6 @@
 id: 9e974w68
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/11-07-kithkin-militia-victorious-part-1-of-2
 title: Kithkin Militia Victorious! (Part 1 of 2)
 published: '2007-11-07'
 column_slug: buildingonabudget

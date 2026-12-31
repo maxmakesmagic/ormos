@@ -2,7 +2,6 @@
 id: w27ba2fx
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

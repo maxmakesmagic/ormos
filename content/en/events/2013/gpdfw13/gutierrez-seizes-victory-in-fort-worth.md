@@ -2,7 +2,6 @@
 id: 5sg9arq3
 kind: event
 lang: en
-path: /en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth
 title: Gutierrez Seizes Victory in Fort Worth!
 published: '2013-12-08'
 column_slug: null

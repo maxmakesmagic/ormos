@@ -2,7 +2,6 @@
 id: c9kcqamv
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-02-13-0/standard-league
 title: Standard League
 published: '2020-02-13'
 column_slug: null

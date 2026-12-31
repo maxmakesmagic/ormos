@@ -2,7 +2,6 @@
 id: arcjjmx0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-22-canadian-wmcq-winning-decklist
 title: Canadian WMCQ Winning Decklist
 published: '2014-08-22'
 column_slug: daily-deck

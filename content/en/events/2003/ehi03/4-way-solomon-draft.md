@@ -2,7 +2,6 @@
 id: ng2c0naq
 kind: event
 lang: en
-path: /en/events/2003/ehi03/4-way-solomon-draft
 title: 4-way Solomon Draft
 published: null
 column_slug: null

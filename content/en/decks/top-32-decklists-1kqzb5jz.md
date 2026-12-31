@@ -2,7 +2,6 @@
 id: 1kqzb5jz
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-1kqzb5jz
 title: TOP 32 DECKLISTS
 published: 2016-03-06
 event_code: null

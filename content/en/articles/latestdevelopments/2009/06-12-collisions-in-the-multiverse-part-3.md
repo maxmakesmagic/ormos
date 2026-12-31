@@ -2,7 +2,6 @@
 id: kb2a1j78
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/06-12-collisions-in-the-multiverse-part-3
 title: Collisions in the Multiverse, Part 3
 published: '2009-06-12'
 column_slug: latestdevelopments

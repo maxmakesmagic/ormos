@@ -2,7 +2,6 @@
 id: q1gs3r3r
 kind: event
 lang: nob
-path: /nob/events/2015/legacychamp15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-08-23'
 column_slug: null

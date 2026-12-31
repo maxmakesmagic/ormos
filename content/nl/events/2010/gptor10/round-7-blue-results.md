@@ -2,7 +2,6 @@
 id: cxzg7nqm
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-7-blue-results
 title: Round 7 Blue Results
 published: '2010-10-23'
 column_slug: null

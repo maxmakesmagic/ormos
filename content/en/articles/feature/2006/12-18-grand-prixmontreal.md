@@ -2,7 +2,6 @@
 id: 8y5gb929
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-18-grand-prixmontreal
 title: Grand Prix–Montreal
 published: '2006-12-18'
 column_slug: feature

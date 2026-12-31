@@ -2,7 +2,6 @@
 id: rtzbkjcc
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-29-pro-tour-theros-2013-invitations
 title: Pro Tour Theros 2013 Invitations
 published: '2013-05-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3yxs63d8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-12-results-by-player-2
 title: Round 12 Results by Player
 published: '2015-09-02'
 column_slug: event-coverage

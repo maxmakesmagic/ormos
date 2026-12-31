@@ -2,7 +2,6 @@
 id: x17c5rdx
 kind: event
 lang: nl
-path: /nl/events/2012/gpind13/grand-prix-indianapolis-round-3-results
 title: Grand Prix Indianapolis Round 3 Results
 published: '2012-12-22'
 column_slug: null

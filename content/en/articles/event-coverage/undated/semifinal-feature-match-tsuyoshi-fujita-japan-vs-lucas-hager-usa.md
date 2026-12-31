@@ -2,7 +2,6 @@
 id: adctc8hq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-tsuyoshi-fujita-japan-vs-lucas-hager-usa
 title: 'Semifinal Feature Match: Tsuyoshi Fujita (Japan) vs. Lucas Hager (USA)'
 published: null
 column_slug: event-coverage

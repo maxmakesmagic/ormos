@@ -2,7 +2,6 @@
 id: 6y9cy572
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-13-a-mexican-magic-tale
 title: A Mexican Magic Tale
 published: '2015-09-13'
 column_slug: feature

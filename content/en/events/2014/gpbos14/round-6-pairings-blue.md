@@ -2,7 +2,6 @@
 id: 3f4c2z43
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-6-pairings-blue
 title: ROUND 6 PAIRINGS - BLUE
 published: '2014-07-26'
 column_slug: null

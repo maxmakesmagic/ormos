@@ -2,7 +2,6 @@
 id: 50rmdmn3
 kind: event
 lang: en
-path: /en/events/2015/gpdal15/living-up-to-expectations
 title: Living up to Expectations
 published: '2015-07-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m23e0s0d
 kind: event
 lang: dan
-path: /dan/events/2018/gppor17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-11-19'
 column_slug: null

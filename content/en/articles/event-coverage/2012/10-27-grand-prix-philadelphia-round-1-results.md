@@ -2,7 +2,6 @@
 id: 969jdj5j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-27-grand-prix-philadelphia-round-1-results
 title: Grand Prix Philadelphia Round 1 Results
 published: '2012-10-27'
 column_slug: event-coverage

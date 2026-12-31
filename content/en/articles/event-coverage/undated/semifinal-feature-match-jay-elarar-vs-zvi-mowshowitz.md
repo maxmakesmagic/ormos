@@ -2,7 +2,6 @@
 id: rktzkd74
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-jay-elarar-vs-zvi-mowshowitz
 title: 'Semifinal Feature Match: Jay Elarar vs. Zvi Mowshowitz'
 published: null
 column_slug: event-coverage

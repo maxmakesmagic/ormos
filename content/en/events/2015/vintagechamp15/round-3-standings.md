@@ -2,7 +2,6 @@
 id: h8aqcndc
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-08-23'
 column_slug: null

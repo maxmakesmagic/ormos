@@ -2,7 +2,6 @@
 id: kh5czsx0
 kind: event
 lang: es
-path: /es/events/2008/gpman08/standings-round-1
 title: Standings Round 1
 published: '2008-08-29'
 column_slug: null

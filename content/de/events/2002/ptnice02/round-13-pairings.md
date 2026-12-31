@@ -2,7 +2,6 @@
 id: hc3381v9
 kind: event
 lang: de
-path: /de/events/2002/ptnice02/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

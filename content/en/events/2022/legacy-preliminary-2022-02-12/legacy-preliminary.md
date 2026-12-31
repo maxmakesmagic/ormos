@@ -2,7 +2,6 @@
 id: qwgh9xg1
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-02-12/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-02-12'
 column_slug: null

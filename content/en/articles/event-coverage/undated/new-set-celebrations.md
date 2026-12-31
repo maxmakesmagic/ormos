@@ -2,7 +2,6 @@
 id: da5qw9r6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/new-set-celebrations
 title: New Set Celebrations
 published: null
 column_slug: event-coverage

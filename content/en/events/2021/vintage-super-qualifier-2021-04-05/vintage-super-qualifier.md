@@ -2,7 +2,6 @@
 id: rn19r0he
 kind: event
 lang: en
-path: /en/events/2021/vintage-super-qualifier-2021-04-05/vintage-super-qualifier
 title: Vintage Super Qualifier
 published: '2021-04-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9v2r9b02
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-hiveworld-koln-germany
 title: 'Rise of the Eldrazi Game Day: Hiveworld, Koln, Germany'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0hrqn99g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-decklists-the-top-128-decks
 title: 'Decklists: The Top 128 Decks'
 published: '2005-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xw6ncm3j
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-14-hypergenesis
 title: Hypergenesis
 published: '2009-07-14'
 column_slug: feature

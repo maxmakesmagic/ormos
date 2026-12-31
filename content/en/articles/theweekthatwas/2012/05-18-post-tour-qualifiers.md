@@ -2,7 +2,6 @@
 id: bzy9fsmz
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/05-18-post-tour-qualifiers
 title: Post Tour Qualifiers
 published: '2012-05-18'
 column_slug: theweekthatwas

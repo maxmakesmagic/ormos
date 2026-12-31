@@ -2,7 +2,6 @@
 id: dwes5f0s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-sturla-bingen-vs-warren-marsh
 title: 'Round 5: Sturla Bingen vs. Warren Marsh'
 published: '2015-12-18'
 column_slug: event-coverage

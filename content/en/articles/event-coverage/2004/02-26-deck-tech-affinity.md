@@ -2,7 +2,6 @@
 id: y8534hkn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-26-deck-tech-affinity
 title: 'Deck Tech: Affinity'
 published: '2004-02-26'
 column_slug: event-coverage

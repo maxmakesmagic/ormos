@@ -2,7 +2,6 @@
 id: zaq4vjjm
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

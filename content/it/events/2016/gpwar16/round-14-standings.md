@@ -2,7 +2,6 @@
 id: aa1m55v1
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-10-26'
 column_slug: null

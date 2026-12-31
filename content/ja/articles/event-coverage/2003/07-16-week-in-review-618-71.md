@@ -2,7 +2,6 @@
 id: e40c5h3m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/07-16-week-in-review-618-71
 title: Week in Review特大号：６月18～７月１日
 published: '2003-07-16'
 column_slug: event-coverage

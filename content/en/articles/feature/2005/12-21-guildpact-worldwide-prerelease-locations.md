@@ -2,7 +2,6 @@
 id: 62ssrqes
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-21-guildpact-worldwide-prerelease-locations
 title: Guildpact Worldwide Prerelease Locations
 published: '2005-12-21'
 column_slug: feature

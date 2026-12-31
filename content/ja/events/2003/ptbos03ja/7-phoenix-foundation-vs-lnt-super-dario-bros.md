@@ -2,7 +2,6 @@
 id: 3wzjgh7e
 kind: event
 lang: ja
-path: /ja/events/2003/ptbos03ja/7-phoenix-foundation-vs-lnt-super-dario-bros
 title: 'ラウンド 7: Phoenix Foundation vs. LNT Super Dario Bros'
 published: null
 column_slug: null

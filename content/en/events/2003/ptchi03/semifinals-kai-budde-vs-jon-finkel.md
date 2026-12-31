@@ -2,7 +2,6 @@
 id: a0gg15mz
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/semifinals-kai-budde-vs-jon-finkel
 title: 'Semifinals: Kai Budde vs. Jon Finkel'
 published: null
 column_slug: null

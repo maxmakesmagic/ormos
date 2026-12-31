@@ -2,7 +2,6 @@
 id: 3dadg6wa
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/06-26-the-lord-of-the-rings-tales-of-middle-earthtm-story-decks
 title: 'The Lord of the Rings: Tales of Middle-earth™ Story Decks'
 published: '2023-06-26'
 column_slug: mtg-arena

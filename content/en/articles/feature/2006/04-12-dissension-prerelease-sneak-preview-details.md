@@ -2,7 +2,6 @@
 id: gbtq05ay
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-12-dissension-prerelease-sneak-preview-details
 title: Dissension Prerelease & Sneak Preview Details
 published: '2006-04-12'
 column_slug: feature

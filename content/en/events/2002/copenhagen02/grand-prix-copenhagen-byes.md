@@ -2,7 +2,6 @@
 id: awa884ck
 kind: event
 lang: en
-path: /en/events/2002/copenhagen02/grand-prix-copenhagen-byes
 title: Grand Prix Copenhagen Byes
 published: null
 column_slug: null

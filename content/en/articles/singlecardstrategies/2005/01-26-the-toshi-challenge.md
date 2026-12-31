@@ -2,7 +2,6 @@
 id: 9jpjx85z
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/01-26-the-toshi-challenge
 title: The Toshi Challenge
 published: '2005-01-26'
 column_slug: singlecardstrategies

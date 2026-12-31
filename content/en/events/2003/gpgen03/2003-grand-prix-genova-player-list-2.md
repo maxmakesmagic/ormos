@@ -2,7 +2,6 @@
 id: 6g6pdtna
 kind: event
 lang: en
-path: /en/events/2003/gpgen03/2003-grand-prix-genova-player-list-2
 title: 2003 Grand Prix Genova Player List
 published: null
 column_slug: null

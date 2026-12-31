@@ -2,7 +2,6 @@
 id: wkd6p17p
 kind: event
 lang: it
-path: /it/events/2014/ptbng14/pro-tour-born-of-the-gods-round-13-pairings
 title: Pro Tour Born of the Gods Round 13 Pairings
 published: '2014-02-22'
 column_slug: null

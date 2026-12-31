@@ -2,7 +2,6 @@
 id: pa39wpry
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-10-dirk-baberowski-vs-andrea-santin
 title: 'Round 10: Dirk Baberowski vs. Andrea Santin'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9c4g4agx
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-10-the-training-cycle
 title: The Training Cycle
 published: '2007-12-10'
 column_slug: feature

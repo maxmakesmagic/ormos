@@ -2,7 +2,6 @@
 id: pxjkj6a4
 kind: event
 lang: es
-path: /es/events/2014/gpsan14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-11-02'
 column_slug: null

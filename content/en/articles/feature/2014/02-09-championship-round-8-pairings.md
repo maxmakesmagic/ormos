@@ -2,7 +2,6 @@
 id: 1fwcbswy
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-09-championship-round-8-pairings
 title: Championship Round 8 Pairings
 published: '2014-02-09'
 column_slug: feature

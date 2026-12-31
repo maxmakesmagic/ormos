@@ -2,7 +2,6 @@
 id: rvg5j5np
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-09-11/legacy-league
 title: Legacy League
 published: '2021-09-11'
 column_slug: null

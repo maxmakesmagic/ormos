@@ -2,7 +2,6 @@
 id: 08k0q4rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-kobe-2014-coverage-events
 title: GRAND PRIX KOBE 2014 - COVERAGE - EVENTS
 published: null
 column_slug: event-coverage

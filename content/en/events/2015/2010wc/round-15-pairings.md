@@ -2,7 +2,6 @@
 id: dv56r5s6
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-15-pairings
 title: Round 15 Pairings
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7f93a00m
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-6-standings
 title: Round 6 Standings
 published: '2009-07-18'
 column_slug: null

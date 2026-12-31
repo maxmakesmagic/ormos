@@ -2,7 +2,6 @@
 id: 95xfv1cd
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/07-30-guide-to-pro-tour-magic-2015
 title: Guide to Pro Tour Magic 2015
 published: '2014-07-30'
 column_slug: limitedinformation

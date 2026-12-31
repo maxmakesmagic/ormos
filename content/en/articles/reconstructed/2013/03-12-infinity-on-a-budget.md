@@ -2,7 +2,6 @@
 id: 6n1tdd1j
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/03-12-infinity-on-a-budget
 title: Infinity on a Budget
 published: '2013-03-12'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: wewgzgdx
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-05-playtest-names-2
 title: Playtest names
 published: '2002-02-05'
 column_slug: arcana

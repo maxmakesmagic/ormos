@@ -2,7 +2,6 @@
 id: wha0xs8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-18-grand-prix-montreal-day-2-blog
 title: Grand Prix Montreal Day 2 Blog
 published: '2011-09-18'
 column_slug: event-coverage

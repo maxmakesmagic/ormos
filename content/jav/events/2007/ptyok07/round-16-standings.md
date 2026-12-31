@@ -2,7 +2,6 @@
 id: 64811e08
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-16-standings
 title: Round 16 Standings
 published: null
 column_slug: null

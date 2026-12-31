@@ -2,7 +2,6 @@
 id: saxgfsjy
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-08-update-not-switching-back-to-live-server-tuesday-morning
 title: 'UPDATE: Not Switching Back To Live Server Tuesday Morning'
 published: '2004-03-08'
 column_slug: feature

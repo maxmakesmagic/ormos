@@ -2,7 +2,6 @@
 id: 0arbbmfa
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-monty-ashley-archive
 title: Monty Ashley Archive
 published: '2010-08-16'
 column_slug: feature

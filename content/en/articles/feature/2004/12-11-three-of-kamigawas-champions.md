@@ -2,7 +2,6 @@
 id: edyr9n42
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-11-three-of-kamigawas-champions
 title: Three of Kamigawa’s Champions
 published: '2004-12-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: a4z1nhrf
 kind: event
 lang: it
-path: /it/events/2008/gpphi08/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ntjf188v
 kind: event
 lang: en
-path: /en/events/2012/gpsj12/grand-prix-san-jose-round-6-results
 title: Grand Prix San Jose Round 6 Results
 published: '2012-10-13'
 column_slug: null

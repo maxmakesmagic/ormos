@@ -2,7 +2,6 @@
 id: vg4ervby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-13-zvi-mowshowitz-vs-joshua-wagener
 title: 'Round 13: Zvi Mowshowitz vs. Joshua Wagener'
 published: '2003-02-23'
 column_slug: event-coverage

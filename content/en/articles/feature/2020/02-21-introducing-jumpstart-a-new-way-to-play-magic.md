@@ -2,7 +2,6 @@
 id: v6rzyes1
 kind: article
 lang: en
-path: /en/articles/feature/2020/02-21-introducing-jumpstart-a-new-way-to-play-magic
 title: 'Introducing Jumpstart: A New Way to Play Magic'
 published: '2020-02-21'
 column_slug: feature

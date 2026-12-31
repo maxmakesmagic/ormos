@@ -2,7 +2,6 @@
 id: 5x665n6w
 kind: event
 lang: en
-path: /en/events/2016/gppor16/semifinals-travis-woo-w-b-control-vs-max-mick-bant-company
 title: 'Semifinals: Travis Woo (W/B Control) vs. Max Mick (Bant Company)'
 published: '2016-08-14'
 column_slug: null

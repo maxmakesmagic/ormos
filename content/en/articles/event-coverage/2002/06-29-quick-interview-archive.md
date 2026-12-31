@@ -2,7 +2,6 @@
 id: 3pk2gmfw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-quick-interview-archive
 title: Quick Interview Archive
 published: '2002-06-29'
 column_slug: event-coverage

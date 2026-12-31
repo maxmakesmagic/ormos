@@ -2,7 +2,6 @@
 id: h7tn6sc0
 kind: article
 lang: en
-path: /en/articles/feature/2005/06-27-grand-prix-niigata
 title: Grand Prix - Niigata
 published: '2005-06-27'
 column_slug: feature

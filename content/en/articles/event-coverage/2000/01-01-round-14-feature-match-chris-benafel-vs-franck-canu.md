@@ -2,7 +2,6 @@
 id: a9y2y33w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-14-feature-match-chris-benafel-vs-franck-canu
 title: 'Round 14 Feature Match: Chris Benafel vs. Franck Canu'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nz1xgg46
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2018-03-11/modern-challenge
 title: Modern Challenge
 published: '2018-03-11'
 column_slug: null

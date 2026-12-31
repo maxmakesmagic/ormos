@@ -2,7 +2,6 @@
 id: 4d2ye4aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2017-nationals
 title: 2017 NATIONALS
 published: null
 column_slug: event-coverage

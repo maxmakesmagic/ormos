@@ -2,7 +2,6 @@
 id: ykgdsjzd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/11-01-pro-tourberlin-day-2-player-list
 title: Pro Tour–Berlin Day 2 Player List
 published: '2008-11-01'
 column_slug: event-coverage

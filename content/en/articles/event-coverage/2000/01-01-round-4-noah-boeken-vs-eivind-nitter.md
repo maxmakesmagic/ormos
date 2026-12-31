@@ -2,7 +2,6 @@
 id: x0ypm757
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-noah-boeken-vs-eivind-nitter
 title: 'Round 4: Noah Boeken vs. Eivind Nitter'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tkdjvpf0
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-29-swimming-with-lipids
 title: Swimming with Lipids
 published: '2007-03-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8j0c46bv
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/10-09-alchemy-eldraine-card-image-gallery
 title: 'Alchemy: Eldraine Card Image Gallery'
 published: '2023-10-09'
 column_slug: mtg-arena

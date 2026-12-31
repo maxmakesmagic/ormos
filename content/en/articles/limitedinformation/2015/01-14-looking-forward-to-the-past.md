@@ -2,7 +2,6 @@
 id: z9r8mnm9
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/01-14-looking-forward-to-the-past
 title: Looking Forward to the Past
 published: '2015-01-14'
 column_slug: limitedinformation

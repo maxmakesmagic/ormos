@@ -2,7 +2,6 @@
 id: 3brxjf66
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2007/06-30-round-12-pairings
 title: Round 12 Pairings
 published: '2007-06-30'
 column_slug: event-coverage

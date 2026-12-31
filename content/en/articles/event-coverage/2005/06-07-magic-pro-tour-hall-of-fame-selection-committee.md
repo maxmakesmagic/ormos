@@ -2,7 +2,6 @@
 id: 1znx68f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-07-magic-pro-tour-hall-of-fame-selection-committee
 title: Magic Pro Tour Hall of Fame Selection Committee
 published: '2005-06-07'
 column_slug: event-coverage

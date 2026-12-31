@@ -2,7 +2,6 @@
 id: 3br6ny85
 kind: event
 lang: nl
-path: /nl/events/2006/gpcard06/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

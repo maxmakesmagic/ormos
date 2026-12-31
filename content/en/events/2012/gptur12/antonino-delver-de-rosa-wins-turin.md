@@ -2,7 +2,6 @@
 id: qkwe6sxf
 kind: event
 lang: en
-path: /en/events/2012/gptur12/antonino-delver-de-rosa-wins-turin
 title: Antonino "Delver" De Rosa Wins Turin
 published: '2012-04-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: qh7sdysb
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-9-zvi-mowshowitz-vs-alex-shvartsman
 title: 'Round 9: Zvi Mowshowitz vs. Alex Shvartsman'
 published: null
 column_slug: null

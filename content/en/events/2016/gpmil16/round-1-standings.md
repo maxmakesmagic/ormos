@@ -2,7 +2,6 @@
 id: j7a466c6
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2016-12-10'
 column_slug: null

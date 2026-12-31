@@ -2,7 +2,6 @@
 id: fnsy4k6x
 kind: article
 lang: en
-path: /en/articles/wise-words/2006/12-01-the-last-word
 title: The Last Word
 published: '2006-12-01'
 column_slug: wise-words

@@ -2,7 +2,6 @@
 id: wws28yx0
 kind: event
 lang: nl
-path: /nl/events/2009/ptaus09/2009-pro-touraustin-round-12-results
 title: '2009 Pro Tour–Austin: Round 12 Results'
 published: '2009-10-17'
 column_slug: null

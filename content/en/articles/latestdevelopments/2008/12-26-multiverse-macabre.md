@@ -2,7 +2,6 @@
 id: wzkvq8n5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/12-26-multiverse-macabre
 title: Multiverse Macabre
 published: '2008-12-26'
 column_slug: latestdevelopments

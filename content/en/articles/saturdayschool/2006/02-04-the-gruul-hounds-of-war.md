@@ -2,7 +2,6 @@
 id: xmbs8any
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/02-04-the-gruul-hounds-of-war
 title: The Gruul Hounds of War
 published: '2006-02-04'
 column_slug: saturdayschool

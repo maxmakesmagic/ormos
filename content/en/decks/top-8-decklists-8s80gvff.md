@@ -2,7 +2,6 @@
 id: 8s80gvff
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-8s80gvff
 title: Top 8 Decklists
 published: 2015-11-01
 event_code: null

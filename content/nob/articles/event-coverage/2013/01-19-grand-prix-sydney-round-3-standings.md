@@ -2,7 +2,6 @@
 id: 9dsdmw29
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/01-19-grand-prix-sydney-round-3-standings
 title: Grand Prix Sydney Round 3 Standings
 published: '2013-01-19'
 column_slug: event-coverage

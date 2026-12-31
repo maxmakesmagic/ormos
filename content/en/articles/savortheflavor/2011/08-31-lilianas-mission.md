@@ -2,7 +2,6 @@
 id: 2qznvank
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/08-31-lilianas-mission
 title: Liliana's Mission
 published: '2011-08-31'
 column_slug: savortheflavor

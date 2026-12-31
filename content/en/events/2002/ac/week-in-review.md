@@ -2,7 +2,6 @@
 id: ctn1az2y
 kind: event
 lang: en
-path: /en/events/2002/ac/week-in-review
 title: Week in Review
 published: null
 column_slug: null

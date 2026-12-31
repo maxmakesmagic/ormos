@@ -2,7 +2,6 @@
 id: gavz0g06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-one-draft-two-deck-breakdown
 title: 'Day One, Draft Two: Deck Breakdown'
 published: '2000-01-01'
 column_slug: event-coverage

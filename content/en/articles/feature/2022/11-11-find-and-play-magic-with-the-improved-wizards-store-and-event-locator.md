@@ -2,7 +2,6 @@
 id: x5c78d3x
 kind: article
 lang: en
-path: /en/articles/feature/2022/11-11-find-and-play-magic-with-the-improved-wizards-store-and-event-locator
 title: Find and Play Magic with the Improved Wizards Store and Event Locator
 published: '2022-11-11'
 column_slug: feature

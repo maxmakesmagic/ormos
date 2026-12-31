@@ -2,7 +2,6 @@
 id: rc5kfmsa
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-05-magic-the-puzzling-betrayers-edition-solution
 title: 'Magic: The Puzzling - Betrayers Edition - Solution'
 published: '2005-04-05'
 column_slug: feature

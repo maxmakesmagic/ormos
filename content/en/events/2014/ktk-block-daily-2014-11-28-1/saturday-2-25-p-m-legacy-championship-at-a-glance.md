@@ -2,7 +2,6 @@
 id: wqr799p0
 kind: event
 lang: en
-path: /en/events/2014/ktk-block-daily-2014-11-28-1/saturday-2-25-p-m-legacy-championship-at-a-glance
 title: Saturday, 2:25 p.m. – Legacy Championship at a Glance
 published: '2011-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kvr89zw3
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-05-23'
 column_slug: null

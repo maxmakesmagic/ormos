@@ -2,7 +2,6 @@
 id: y2habebj
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/04-16-temples-of-the-hidden-legends
 title: Temples of the Hidden Legends
 published: '2015-04-16'
 column_slug: command-tower

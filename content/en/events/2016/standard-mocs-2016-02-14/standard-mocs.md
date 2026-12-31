@@ -2,7 +2,6 @@
 id: 8mrpg7bm
 kind: event
 lang: en
-path: /en/events/2016/standard-mocs-2016-02-14/standard-mocs
 title: Standard MOCS
 published: '2016-02-14'
 column_slug: null

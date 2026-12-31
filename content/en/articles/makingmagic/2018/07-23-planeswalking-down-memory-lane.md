@@ -2,7 +2,6 @@
 id: 1gynp35g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/07-23-planeswalking-down-memory-lane
 title: Planeswalking Down Memory Lane
 published: '2018-07-23'
 column_slug: makingmagic

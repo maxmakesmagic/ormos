@@ -2,7 +2,6 @@
 id: x77cd8y5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-draft-2-germany-vs-the-netherlands
 title: 'Team Draft 2: Germany vs. The Netherlands'
 published: '2002-08-16'
 column_slug: event-coverage

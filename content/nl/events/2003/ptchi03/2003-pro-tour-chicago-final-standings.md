@@ -2,7 +2,6 @@
 id: xv73ykzn
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/2003-pro-tour-chicago-final-standings
 title: 2003 Pro Tour Chicago Final Standings
 published: null
 column_slug: null

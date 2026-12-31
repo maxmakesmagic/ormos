@@ -2,7 +2,6 @@
 id: p7yyj3y7
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-04-interrupts-that-target-permanents-2
 title: Interrupts that Target Permanents?
 published: '2005-01-04'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4jvx9hwf
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/sticking-to-the-plan
 title: Sticking to the Plan
 published: '2015-02-07'
 column_slug: null

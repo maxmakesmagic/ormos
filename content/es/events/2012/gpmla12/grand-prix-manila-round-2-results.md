@@ -2,7 +2,6 @@
 id: 0jjaqzyd
 kind: event
 lang: es
-path: /es/events/2012/gpmla12/grand-prix-manila-round-2-results
 title: Grand Prix Manila Round 2 Results
 published: '2012-06-16'
 column_slug: null

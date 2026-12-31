@@ -2,7 +2,6 @@
 id: qdz5ybkz
 kind: event
 lang: it
-path: /it/events/2010/gpwas10/round-9-green-pairings
 title: Round 9 Green Pairings
 published: '2010-05-22'
 column_slug: null

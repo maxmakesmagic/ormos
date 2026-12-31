@@ -2,7 +2,6 @@
 id: ws7301vd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-25-grand-prix-taipei-round-10-results
 title: Grand Prix Taipei Round 10 Results
 published: '2012-11-25'
 column_slug: event-coverage

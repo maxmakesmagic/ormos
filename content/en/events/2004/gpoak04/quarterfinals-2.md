@@ -2,7 +2,6 @@
 id: h7g0q8x0
 kind: event
 lang: en
-path: /en/events/2004/gpoak04/quarterfinals-2
 title: 'Quarterfinals:'
 published: null
 column_slug: null

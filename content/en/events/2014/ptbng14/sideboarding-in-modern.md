@@ -2,7 +2,6 @@
 id: 3nvyetxr
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/sideboarding-in-modern
 title: Sideboarding in Modern
 published: '2014-02-22'
 column_slug: null

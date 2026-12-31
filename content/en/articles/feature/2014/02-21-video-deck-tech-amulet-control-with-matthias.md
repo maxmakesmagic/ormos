@@ -2,7 +2,6 @@
 id: 5ttaza1f
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-video-deck-tech-amulet-control-with-matthias
 title: 'VIDEO DECK TECH: AMULET CONTROL WITH MATTHIAS'
 published: '2014-02-21'
 column_slug: feature

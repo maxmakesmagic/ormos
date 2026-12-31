@@ -2,7 +2,6 @@
 id: 0qn62x70
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2010/03-21-grand-prixyokohama-round-15-results
 title: 'Grand Prix–Yokohama: Round 15 Results'
 published: '2010-03-21'
 column_slug: event-coverage

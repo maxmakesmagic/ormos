@@ -2,7 +2,6 @@
 id: e5xgd0fn
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2004/07-24-round-7-standings
 title: Round 7 Standings
 published: '2004-07-24'
 column_slug: event-coverage

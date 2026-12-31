@@ -2,7 +2,6 @@
 id: xrhbx6j3
 kind: event
 lang: en
-path: /en/events/2006/pthon06/quarterfinals-good-council
 title: 'Quarterfinals: Good Council'
 published: null
 column_slug: null

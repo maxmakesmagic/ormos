@@ -2,7 +2,6 @@
 id: 4kh6bg2e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-29-round-15-results
 title: Round 15 Results
 published: '2005-10-29'
 column_slug: event-coverage

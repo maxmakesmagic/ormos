@@ -2,7 +2,6 @@
 id: 4bsdsa3n
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a6y0hnqy
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

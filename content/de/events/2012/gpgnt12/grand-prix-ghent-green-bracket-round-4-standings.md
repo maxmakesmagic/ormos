@@ -2,7 +2,6 @@
 id: yk798qfv
 kind: event
 lang: de
-path: /de/events/2012/gpgnt12/grand-prix-ghent-green-bracket-round-4-standings
 title: Grand Prix Ghent Green Bracket Round 4 Standings
 published: '2012-07-21'
 column_slug: null

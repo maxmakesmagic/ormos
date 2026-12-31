@@ -2,7 +2,6 @@
 id: z79h67fw
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-1-pairings
 title: Round 1 Pairings
 published: '2010-09-11'
 column_slug: null

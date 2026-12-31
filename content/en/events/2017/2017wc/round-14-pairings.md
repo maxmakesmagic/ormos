@@ -2,7 +2,6 @@
 id: 7ckd9vkh
 kind: event
 lang: en
-path: /en/events/2017/2017wc/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-10-07'
 column_slug: null

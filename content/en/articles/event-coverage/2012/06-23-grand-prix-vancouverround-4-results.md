@@ -2,7 +2,6 @@
 id: ttwart8g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-4-results
 title: Grand Prix VancouverRound 4 Results
 published: '2012-06-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xrdvdyv1
 kind: event
 lang: en
-path: /en/events/2016/gpmon16/early-impressions-eldritch-moon-sealed
 title: Early Impressions — Eldritch Moon Sealed
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h679g2b6
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-11-12'
 column_slug: null

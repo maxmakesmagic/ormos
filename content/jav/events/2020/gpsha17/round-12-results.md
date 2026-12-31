@@ -2,7 +2,6 @@
 id: 7ksrnr9k
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-11-13'
 column_slug: null

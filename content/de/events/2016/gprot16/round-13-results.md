@@ -2,7 +2,6 @@
 id: p1khc8we
 kind: event
 lang: de
-path: /de/events/2016/gprot16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-11-13'
 column_slug: null

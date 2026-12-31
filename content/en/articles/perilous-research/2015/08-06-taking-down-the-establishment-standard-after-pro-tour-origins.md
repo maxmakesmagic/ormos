@@ -2,7 +2,6 @@
 id: jhyypcs6
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/08-06-taking-down-the-establishment-standard-after-pro-tour-origins
 title: Taking Down the Establishment (Standard After Pro Tour Origins)
 published: '2015-08-06'
 column_slug: perilous-research

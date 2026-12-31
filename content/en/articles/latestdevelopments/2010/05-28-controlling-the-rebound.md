@@ -2,7 +2,6 @@
 id: jjsqrkms
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/05-28-controlling-the-rebound
 title: Controlling the Rebound
 published: '2010-05-28'
 column_slug: latestdevelopments

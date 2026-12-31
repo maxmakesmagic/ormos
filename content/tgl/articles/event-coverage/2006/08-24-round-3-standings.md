@@ -2,7 +2,6 @@
 id: nh7x3veg
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2006/08-24-round-3-standings
 title: Round 3 Standings
 published: '2006-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1x7y9nsa
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-13-semifinal-2-ryousuke-kasuga-vs-hisataka-matsui
 title: SEMIFINAL 2 - RYOUSUKE KASUGA VS. HISATAKA MATSUI
 published: '2014-04-13'
 column_slug: feature

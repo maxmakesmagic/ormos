@@ -2,7 +2,6 @@
 id: h3pdefqx
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-20-pride-on-the-line
 title: 'Round 20: Pride on the Line'
 published: null
 column_slug: null

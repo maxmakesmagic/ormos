@@ -2,7 +2,6 @@
 id: vb47pjp3
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-05-17'
 column_slug: null

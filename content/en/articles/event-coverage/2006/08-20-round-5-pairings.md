@@ -2,7 +2,6 @@
 id: tqc09tj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-5-pairings
 title: Round 5 Pairings
 published: '2006-08-20'
 column_slug: event-coverage

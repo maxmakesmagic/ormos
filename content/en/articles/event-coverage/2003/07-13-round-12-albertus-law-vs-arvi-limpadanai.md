@@ -2,7 +2,6 @@
 id: v5marj6c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-12-albertus-law-vs-arvi-limpadanai
 title: 'Round 12: Albertus Law vs. Arvi Limpadanai'
 published: '2003-07-13'
 column_slug: event-coverage

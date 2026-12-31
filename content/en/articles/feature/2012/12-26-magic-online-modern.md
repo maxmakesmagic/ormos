@@ -2,7 +2,6 @@
 id: 5s7cxsn0
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-26-magic-online-modern
 title: Magic Online Modern
 published: '2012-12-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 0qk9k013
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/03-04-grand-prix-lille-round-16-standings
 title: Grand Prix Lille Round 16 Standings
 published: '2012-03-04'
 column_slug: event-coverage

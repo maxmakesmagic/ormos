@@ -2,7 +2,6 @@
 id: 585prxwx
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/03-12-legacys-allure-2k9
 title: Legacy's Allure 2K9
 published: '2009-03-12'
 column_slug: top-decks

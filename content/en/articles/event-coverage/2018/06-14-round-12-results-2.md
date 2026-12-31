@@ -2,7 +2,6 @@
 id: tr92npb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-12-results-2
 title: Round 12 Results
 published: '2018-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3q47b1dm
 kind: article
 lang: en
-path: /en/articles/magiconline/2008/11-11-onslaught-block-ols-sealed-deck-tournament-ii
 title: Onslaught Block (OLS) Sealed Deck Tournament II
 published: '2008-11-11'
 column_slug: magiconline

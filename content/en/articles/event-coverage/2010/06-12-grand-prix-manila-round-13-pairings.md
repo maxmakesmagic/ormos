@@ -2,7 +2,6 @@
 id: c4se27hn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/06-12-grand-prix-manila-round-13-pairings
 title: Grand Prix-Manila Round 13 Pairings
 published: '2010-06-12'
 column_slug: event-coverage

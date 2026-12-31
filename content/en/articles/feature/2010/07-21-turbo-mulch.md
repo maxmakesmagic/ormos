@@ -2,7 +2,6 @@
 id: yb5pq5jq
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-21-turbo-mulch
 title: Turbo Mulch
 published: '2010-07-21'
 column_slug: feature

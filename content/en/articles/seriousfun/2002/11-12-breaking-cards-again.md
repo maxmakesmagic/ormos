@@ -2,7 +2,6 @@
 id: byg2n98y
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/11-12-breaking-cards-again
 title: Breaking Cards Again
 published: '2002-11-12'
 column_slug: seriousfun

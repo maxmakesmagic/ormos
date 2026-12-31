@@ -2,7 +2,6 @@
 id: pt9qrdhr
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/03-09-almost-there-abzan-tokens
 title: 'Almost There: Abzan Tokens'
 published: '2018-03-09'
 column_slug: how-to-build

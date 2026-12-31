@@ -2,7 +2,6 @@
 id: q054n5hw
 kind: event
 lang: en
-path: /en/events/2015/ptdtk/round-14-kyle-boggemes-vs-3-eric-froehlich
 title: 'Round 14: Kyle Boggemes vs. (3) Eric Froehlich'
 published: '2015-04-11'
 column_slug: null

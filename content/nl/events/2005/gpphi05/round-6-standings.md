@@ -2,7 +2,6 @@
 id: 5nd0kkv6
 kind: event
 lang: nl
-path: /nl/events/2005/gpphi05/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

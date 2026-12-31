@@ -2,7 +2,6 @@
 id: n15w3f46
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-day-three-wrap
 title: 'Video Feature: Day Three Wrap'
 published: '2010-05-30'
 column_slug: null

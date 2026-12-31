@@ -2,7 +2,6 @@
 id: 0pcvygzt
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-final-standings-by-player
 title: Final Standings (By Player)
 published: '2015-09-02'
 column_slug: event-coverage

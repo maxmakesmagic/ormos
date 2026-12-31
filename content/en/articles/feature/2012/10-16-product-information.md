@@ -2,7 +2,6 @@
 id: 7v7z4zhy
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-16-product-information
 title: Product Information
 published: '2012-10-16'
 column_slug: feature

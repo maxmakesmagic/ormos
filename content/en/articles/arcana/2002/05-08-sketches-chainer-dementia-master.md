@@ -2,7 +2,6 @@
 id: 7gj4m6mz
 kind: article
 lang: en
-path: /en/articles/arcana/2002/05-08-sketches-chainer-dementia-master
 title: 'Sketches: Chainer, Dementia Master'
 published: '2002-05-08'
 column_slug: arcana

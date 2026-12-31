@@ -2,7 +2,6 @@
 id: 980ghtcp
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-02-theros-artist-focus-adam-paquette
 title: 'Theros Artist Focus: Adam Paquette'
 published: '2013-12-02'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2aag4spy
 kind: article
 lang: en
-path: /en/articles/feature/2011/05-30-soul-sisters
 title: Soul Sisters
 published: '2011-05-30'
 column_slug: feature

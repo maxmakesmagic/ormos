@@ -2,7 +2,6 @@
 id: v1gy33x4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/11-21-live-coverage-of-2004-grand-prix-yokohama-2
 title: Live Coverage of 2004 Grand Prix Yokohama
 published: '2004-11-21'
 column_slug: event-coverage

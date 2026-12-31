@@ -2,7 +2,6 @@
 id: f9065kyj
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/pro-tour-paris-round-15-pairings
 title: Pro Tour Paris Round 15 Pairings
 published: '2011-02-11'
 column_slug: null

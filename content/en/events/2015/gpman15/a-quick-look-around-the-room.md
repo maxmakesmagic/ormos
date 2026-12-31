@@ -2,7 +2,6 @@
 id: eqyreqyf
 kind: event
 lang: en
-path: /en/events/2015/gpman15/a-quick-look-around-the-room
 title: A QUICK LOOK AROUND THE ROOM
 published: '2015-01-04'
 column_slug: null

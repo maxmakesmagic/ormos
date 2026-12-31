@@ -2,7 +2,6 @@
 id: jxew6n8j
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkob09/grand-prix-kobe-round-3-standings
 title: 'Grand-Prix Kobe: Round 3 Standings'
 published: '2008-10-18'
 column_slug: null

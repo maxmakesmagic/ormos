@@ -2,7 +2,6 @@
 id: 6pqn74gy
 kind: event
 lang: nl
-path: /nl/events/2005/frnat05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

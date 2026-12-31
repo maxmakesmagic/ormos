@@ -2,7 +2,6 @@
 id: gbtk0vkt
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-8-banes-blue-spells-and-brawls
 title: 'Round 8: Banes, Blue Spells, and Brawls'
 published: '2013-02-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w3yrmeqa
 kind: event
 lang: ind
-path: /ind/events/2011/worlds11/2011-world-championships-round-6-team-standings
 title: 2011 World Championships Round 6 Team Standings
 published: '2011-11-17'
 column_slug: null

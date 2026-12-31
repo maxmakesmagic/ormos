@@ -2,7 +2,6 @@
 id: e1jhmt1b
 kind: event
 lang: en
-path: /en/events/2007/ptval07/feature-how-to-cut-three-rounds
 title: 'Feature: How to Cut Three Rounds'
 published: null
 column_slug: null

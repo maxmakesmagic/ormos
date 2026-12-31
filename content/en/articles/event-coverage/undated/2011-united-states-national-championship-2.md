@@ -2,7 +2,6 @@
 id: e1ymrstg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-united-states-national-championship-2
 title: 2011 United States National Championship
 published: null
 column_slug: event-coverage

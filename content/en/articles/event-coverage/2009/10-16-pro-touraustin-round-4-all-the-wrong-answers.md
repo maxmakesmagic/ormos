@@ -2,7 +2,6 @@
 id: wh79qrr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-pro-touraustin-round-4-all-the-wrong-answers
 title: 'Pro Tour–Austin Round 4: All the Wrong Answers'
 published: '2009-10-16'
 column_slug: event-coverage

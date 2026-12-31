@@ -2,7 +2,6 @@
 id: 13z1trvz
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-10-feature-match-michael-pustilnik-vs-trey-van-cleave
 title: 'Round 10 Feature Match: Michael Pustilnik vs. Trey Van Cleave'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7xr6zq20
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/06-02-grand-plans
 title: Grand Plans
 published: '2006-06-02'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: tcssh5k1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-alphabetaunlimited-com-sealed-decks
 title: Team AlphaBetaUnlimited.com Sealed Decks
 published: '2000-01-01'
 column_slug: feature

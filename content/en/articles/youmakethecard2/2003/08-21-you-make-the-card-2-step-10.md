@@ -2,7 +2,6 @@
 id: bgbeczx4
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/08-21-you-make-the-card-2-step-10
 title: You Make The Card 2 - Step 10
 published: '2003-08-21'
 column_slug: youmakethecard2

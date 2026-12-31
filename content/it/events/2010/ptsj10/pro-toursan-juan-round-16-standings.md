@@ -2,7 +2,6 @@
 id: 8dq22c94
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-16-standings
 title: Pro Tour–San Juan Round 16 Standings
 published: '2010-05-28'
 column_slug: null

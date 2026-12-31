@@ -2,7 +2,6 @@
 id: vppqddf4
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/05-11-almost-there-bant-superfriends
 title: 'Almost There: Bant Superfriends'
 published: '2018-05-11'
 column_slug: how-to-build

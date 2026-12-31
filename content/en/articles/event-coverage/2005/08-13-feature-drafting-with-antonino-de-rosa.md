@@ -2,7 +2,6 @@
 id: kbnkwn09
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-drafting-with-antonino-de-rosa
 title: 'Feature: Drafting with Antonino De Rosa'
 published: '2005-08-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dq589ax3
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-19-round-5-pairings
 title: Round 5 Pairings
 published: '2007-04-19'
 column_slug: event-coverage

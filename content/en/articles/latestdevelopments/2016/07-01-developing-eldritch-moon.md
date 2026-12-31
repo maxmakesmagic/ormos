@@ -2,7 +2,6 @@
 id: ehn0c0bt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/07-01-developing-eldritch-moon
 title: Developing Eldritch Moon
 published: '2016-07-01'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: dxzq2e9p
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/05-26-regional-bias
 title: Regional Bias
 published: '2006-05-26'
 column_slug: theweekthatwas

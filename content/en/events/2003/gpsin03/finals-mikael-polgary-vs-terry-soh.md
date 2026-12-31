@@ -2,7 +2,6 @@
 id: 2r77t83s
 kind: event
 lang: en
-path: /en/events/2003/gpsin03/finals-mikael-polgary-vs-terry-soh
 title: 'Finals: Mikael Polgary vs. Terry Soh'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ahq7eqr
 kind: article
 lang: fr
-path: /fr/articles/event-coverage/2003/05-04-quarterfinals-stephane-damizet-vs-yann-hamon
 title: 'Quarterfinals: Stéphane Damizet vs. Yann Hamon'
 published: '2003-05-04'
 column_slug: event-coverage

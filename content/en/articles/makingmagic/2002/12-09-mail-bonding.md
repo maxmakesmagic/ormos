@@ -2,7 +2,6 @@
 id: mk0qzw75
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/12-09-mail-bonding
 title: Mail Bonding
 published: '2002-12-09'
 column_slug: makingmagic

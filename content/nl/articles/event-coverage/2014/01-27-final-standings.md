@@ -2,7 +2,6 @@
 id: xn80f59k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/01-27-final-standings
 title: Final Standings
 published: '2014-01-27'
 column_slug: event-coverage

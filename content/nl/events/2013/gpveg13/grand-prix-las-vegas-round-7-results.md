@@ -2,7 +2,6 @@
 id: gqb63c8p
 kind: event
 lang: nl
-path: /nl/events/2013/gpveg13/grand-prix-las-vegas-round-7-results
 title: Grand Prix Las Vegas Round 7 Results
 published: '2013-06-22'
 column_slug: null

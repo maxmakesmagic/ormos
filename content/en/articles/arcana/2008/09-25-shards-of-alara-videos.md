@@ -2,7 +2,6 @@
 id: y1fz2ryw
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-25-shards-of-alara-videos
 title: Shards of Alara Videos
 published: '2008-09-25'
 column_slug: arcana

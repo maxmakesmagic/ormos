@@ -2,7 +2,6 @@
 id: 1atwb6v1
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2013/11-24-grand-prix-kyoto-2013-round-12-standings
 title: Grand Prix Kyoto 2013 Round 12 Standings
 published: '2013-11-24'
 column_slug: event-coverage

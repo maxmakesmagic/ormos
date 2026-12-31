@@ -2,7 +2,6 @@
 id: fea49zzz
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/commander-2014-card-set-archive-products-game-info
 title: COMMANDER 2014 - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

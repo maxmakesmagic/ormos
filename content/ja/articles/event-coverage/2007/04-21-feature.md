@@ -2,7 +2,6 @@
 id: dcqsb8fp
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2007/04-21-feature
 title: 'Feature: 人間マジック'
 published: '2007-04-21'
 column_slug: event-coverage

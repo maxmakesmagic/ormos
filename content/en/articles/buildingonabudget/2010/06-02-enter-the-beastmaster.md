@@ -2,7 +2,6 @@
 id: ggm787v9
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/06-02-enter-the-beastmaster
 title: Enter the Beastmaster
 published: '2010-06-02'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: d5paq9jv
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-03-round-1-player-list
 title: Round 1 Player List
 published: '2005-09-03'
 column_slug: event-coverage

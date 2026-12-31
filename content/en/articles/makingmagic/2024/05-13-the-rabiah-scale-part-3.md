@@ -2,7 +2,6 @@
 id: 8kga7pgx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2024/05-13-the-rabiah-scale-part-3
 title: The Rabiah Scale, Part 3
 published: '2024-05-13'
 column_slug: makingmagic

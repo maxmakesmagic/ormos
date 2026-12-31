@@ -2,7 +2,6 @@
 id: 76etg59a
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-20-wallpaper-of-the-week-malfegor
 title: 'Wallpaper of the Week: Malfegor'
 published: '2009-03-20'
 column_slug: arcana

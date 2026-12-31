@@ -2,7 +2,6 @@
 id: 80beajq6
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

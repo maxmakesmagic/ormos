@@ -2,7 +2,6 @@
 id: hyvqw2e7
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-05-23'
 column_slug: null

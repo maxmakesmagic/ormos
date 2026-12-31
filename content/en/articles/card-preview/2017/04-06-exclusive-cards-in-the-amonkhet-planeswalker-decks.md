@@ -2,7 +2,6 @@
 id: hs81ngkr
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-06-exclusive-cards-in-the-amonkhet-planeswalker-decks
 title: Exclusive Cards in the Amonkhet Planeswalker Decks
 published: '2017-04-06'
 column_slug: card-preview

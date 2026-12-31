@@ -2,7 +2,6 @@
 id: 7cg4grn5
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-04-whiteboard-update
 title: Whiteboard Update
 published: '2009-03-04'
 column_slug: arcana

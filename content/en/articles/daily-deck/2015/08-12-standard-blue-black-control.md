@@ -2,7 +2,6 @@
 id: jnfmqawg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/08-12-standard-blue-black-control
 title: Standard Blue-Black Control
 published: '2015-08-12'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 80tgd7c4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-09-round-11-kamiel-cornelissen-vs-ken-krouner
 title: 'Round 11: Kamiel Cornelissen vs. Ken Krouner'
 published: '2002-11-09'
 column_slug: event-coverage

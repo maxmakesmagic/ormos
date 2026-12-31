@@ -2,7 +2,6 @@
 id: 54wbdvjb
 kind: event
 lang: en
-path: /en/events/2013/alltime/top-200-all-time-money-leaders
 title: Top 200 All-Time Money Leaders
 published: null
 column_slug: null

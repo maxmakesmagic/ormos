@@ -2,7 +2,6 @@
 id: qmyy71p7
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/the-first-days-9-0-decks-of-grand-prix-birmingham-2017
 title: The First Day's 9-0 Decks of Grand Prix Birmingham 2017
 published: '2017-08-13'
 column_slug: null

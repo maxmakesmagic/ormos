@@ -2,7 +2,6 @@
 id: rrwb0erb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-18-do-i-hear-5-cards-18-life
 title: Do I Hear 5 Cards, 18 Life?
 published: '2007-10-18'
 column_slug: event-coverage

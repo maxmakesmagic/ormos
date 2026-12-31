@@ -2,7 +2,6 @@
 id: k21dftgy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-10-interview-rob-dougherty-part-2
 title: 'Interview: Rob Dougherty Part 2'
 published: '2002-05-10'
 column_slug: event-coverage

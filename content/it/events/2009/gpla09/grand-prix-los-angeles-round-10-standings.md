@@ -2,7 +2,6 @@
 id: dyaskkw8
 kind: event
 lang: it
-path: /it/events/2009/gpla09/grand-prix-los-angeles-round-10-standings
 title: 'Grand-Prix Los Angeles: Round 10 Standings'
 published: '2008-10-18'
 column_slug: null

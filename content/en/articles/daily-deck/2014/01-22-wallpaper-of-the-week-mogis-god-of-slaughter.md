@@ -2,7 +2,6 @@
 id: r678zg1j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-22-wallpaper-of-the-week-mogis-god-of-slaughter
 title: 'Wallpaper of the Week: Mogis, God of Slaughter'
 published: '2014-01-22'
 column_slug: daily-deck

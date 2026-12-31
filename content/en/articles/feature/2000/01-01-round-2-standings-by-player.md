@@ -2,7 +2,6 @@
 id: 8268cqgh
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-2-standings-by-player
 title: Round 2 Standings (by Player)
 published: '2000-01-01'
 column_slug: feature

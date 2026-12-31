@@ -2,7 +2,6 @@
 id: nc02a83a
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-01-31'
 column_slug: null

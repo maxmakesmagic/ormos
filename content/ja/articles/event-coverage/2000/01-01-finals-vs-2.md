@@ -2,7 +2,6 @@
 id: 2ttce8zq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-finals-vs-2
 title: 'Finals: 荒堀和明 vs. 平林和哉'
 published: '2000-01-01'
 column_slug: event-coverage

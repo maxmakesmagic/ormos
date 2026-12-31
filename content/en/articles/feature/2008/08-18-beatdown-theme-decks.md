@@ -2,7 +2,6 @@
 id: my5petfj
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-beatdown-theme-decks
 title: Beatdown Theme Decks
 published: '2008-08-18'
 column_slug: feature

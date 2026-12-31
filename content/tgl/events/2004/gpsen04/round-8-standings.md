@@ -2,7 +2,6 @@
 id: qxp105r2
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

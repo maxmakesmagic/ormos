@@ -2,7 +2,6 @@
 id: q9e3yzyv
 kind: event
 lang: en
-path: /en/events/2006/worlds06/quarterfinals-mori-no-more
 title: 'Quarterfinals: Mori no More'
 published: null
 column_slug: null

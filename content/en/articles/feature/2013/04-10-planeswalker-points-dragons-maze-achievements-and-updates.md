@@ -2,7 +2,6 @@
 id: kk4be2hf
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-10-planeswalker-points-dragons-maze-achievements-and-updates
 title: Planeswalker Points Dragon's Maze Achievements and Updates
 published: '2013-04-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: e4sj6264
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-3-standings
 title: Round 3 Standings
 published: '2019-02-19'
 column_slug: null

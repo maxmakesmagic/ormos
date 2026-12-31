@@ -2,7 +2,6 @@
 id: 827kpm8q
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/06-30-draft-3-avr-boosters-spotlight-403057012
 title: 'Draft 3 AVR boosters Spotlight #403057012'
 published: '2012-06-30'
 column_slug: magic-online-results

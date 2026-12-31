@@ -2,7 +2,6 @@
 id: j3f5q3kp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/11-04-grand-prix-auckland-2012-day-2-blog
 title: Grand Prix Auckland 2012 Day 2 Blog
 published: '2012-11-04'
 column_slug: event-coverage

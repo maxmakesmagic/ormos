@@ -2,7 +2,6 @@
 id: a1s8kdxj
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/10-29-an-introduction-to-sealed-deck
 title: An Introduction to Sealed Deck
 published: '2012-10-29'
 column_slug: makingmagic

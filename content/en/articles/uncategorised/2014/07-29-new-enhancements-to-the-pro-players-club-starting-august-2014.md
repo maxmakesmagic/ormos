@@ -2,7 +2,6 @@
 id: bprbjt5n
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-29-new-enhancements-to-the-pro-players-club-starting-august-2014
 title: New Enhancements to the Pro Players Club Starting August 2014
 published: '2014-07-29'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: vkhvtckp
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-28-round-7-feature-match-gabriele-montresor-vs-flavio-ausilio
 title: 'Round 7: Feature Match – Gabriele Montresor vs. Flavio Ausilio'
 published: '2011-07-28'
 column_slug: event-coverage

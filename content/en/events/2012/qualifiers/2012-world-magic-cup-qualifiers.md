@@ -2,7 +2,6 @@
 id: 3y31d9ww
 kind: event
 lang: en
-path: /en/events/2012/qualifiers/2012-world-magic-cup-qualifiers
 title: 2012 World Magic Cup Qualifiers
 published: '2012-02-24'
 column_slug: null

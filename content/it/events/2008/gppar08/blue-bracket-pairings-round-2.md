@@ -2,7 +2,6 @@
 id: a0sg2dy2
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-pairings-round-2
 title: 'Blue Bracket: Pairings Round 2'
 published: '2008-10-18'
 column_slug: null

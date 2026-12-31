@@ -2,7 +2,6 @@
 id: 4reb8h15
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/03-05-tales-of-a-runner
 title: Tales of a Runner
 published: '2007-03-05'
 column_slug: makingmagic

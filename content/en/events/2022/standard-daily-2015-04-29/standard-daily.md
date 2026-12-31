@@ -2,7 +2,6 @@
 id: kpf70bg6
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2015-04-29/standard-daily
 title: Standard Daily
 published: '2015-04-29'
 column_slug: null

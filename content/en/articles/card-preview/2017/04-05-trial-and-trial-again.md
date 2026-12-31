@@ -2,7 +2,6 @@
 id: 1s9tzmcp
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-05-trial-and-trial-again
 title: Trial and Trial Again
 published: '2017-04-05'
 column_slug: card-preview

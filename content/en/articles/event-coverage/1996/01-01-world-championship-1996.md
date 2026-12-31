@@ -2,7 +2,6 @@
 id: 7bgbvhfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/1996/01-01-world-championship-1996
 title: World Championship 1996
 published: '1996-01-01'
 column_slug: event-coverage

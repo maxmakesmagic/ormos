@@ -2,7 +2,6 @@
 id: dwj3w586
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-6-a-study-in-value
 title: 'Round 6: A Study in Value'
 published: '2011-02-10'
 column_slug: null

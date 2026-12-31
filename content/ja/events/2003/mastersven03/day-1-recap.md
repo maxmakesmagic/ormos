@@ -2,7 +2,6 @@
 id: 6dtry0m9
 kind: event
 lang: ja
-path: /ja/events/2003/mastersven03/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

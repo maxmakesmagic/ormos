@@ -2,7 +2,6 @@
 id: ey4enzd7
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-round-12-standings
 title: Pro Tour–Berlin Round 12 Standings
 published: null
 column_slug: null

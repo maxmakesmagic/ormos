@@ -2,7 +2,6 @@
 id: w6nb2cpn
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/w6nb2cpn
 title: 「オンスロート談義」第六回 アーティファクト・土地
 published: null
 column_slug: event-coverage

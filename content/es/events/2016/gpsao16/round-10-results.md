@@ -2,7 +2,6 @@
 id: 4dktgt3m
 kind: event
 lang: es
-path: /es/events/2016/gpsao16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-07-03'
 column_slug: null

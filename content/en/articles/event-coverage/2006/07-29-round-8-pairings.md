@@ -2,7 +2,6 @@
 id: ee2rbkqr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-8-pairings
 title: Round 8 Pairings
 published: '2006-07-29'
 column_slug: event-coverage

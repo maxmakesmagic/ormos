@@ -2,7 +2,6 @@
 id: c36kgg1w
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-10-pairings
 title: Grand Prix Santiago 2013 Round 10 Pairings
 published: '2013-11-03'
 column_slug: null

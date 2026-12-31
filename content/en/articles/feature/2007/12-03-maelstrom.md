@@ -2,7 +2,6 @@
 id: kdenag7w
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-03-maelstrom
 title: Maelstrom
 published: '2007-12-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dnh0tdy3
 kind: event
 lang: jav
-path: /jav/events/2008/prerelease-apacother/shards-of-alara-prerelease-schedule
 title: Shards of Alara Prerelease Schedule
 published: null
 column_slug: null

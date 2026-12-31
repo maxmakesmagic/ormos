@@ -2,7 +2,6 @@
 id: kj8bm4sf
 kind: event
 lang: en
-path: /en/events/2020/pioneer-champ-qual-2020-10-12/pioneer-champ-qual
 title: Pioneer Champ Qual
 published: '2020-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6wd3jjre
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-26-striding-through-sludge
 title: Striding Through Sludge
 published: '2009-03-26'
 column_slug: arcana

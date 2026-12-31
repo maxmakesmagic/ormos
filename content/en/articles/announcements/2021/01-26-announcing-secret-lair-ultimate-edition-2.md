@@ -2,7 +2,6 @@
 id: 0schbqzz
 kind: article
 lang: en
-path: /en/articles/announcements/2021/01-26-announcing-secret-lair-ultimate-edition-2
 title: 'Announcing Secret Lair: Ultimate Edition 2'
 published: '2021-01-26'
 column_slug: announcements

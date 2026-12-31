@@ -2,7 +2,6 @@
 id: a5fqphxr
 kind: event
 lang: en
-path: /en/events/2003/ptno03/what-to-watch-for
 title: What to Watch For
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3577m1pa
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-05-02'
 column_slug: null

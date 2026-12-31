@@ -2,7 +2,6 @@
 id: qk81t4sc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-deck-analysis
 title: Deck Analysis
 published: '2000-01-01'
 column_slug: event-coverage

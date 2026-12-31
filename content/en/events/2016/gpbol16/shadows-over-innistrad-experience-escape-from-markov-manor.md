@@ -2,7 +2,6 @@
 id: 3jx73kak
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/shadows-over-innistrad-experience-escape-from-markov-manor
 title: 'Shadows over Innistrad Experience: Escape from Markov Manor'
 published: '2016-03-05'
 column_slug: null

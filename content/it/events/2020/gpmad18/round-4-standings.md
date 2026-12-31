@@ -2,7 +2,6 @@
 id: eeebdry0
 kind: event
 lang: it
-path: /it/events/2020/gpmad18/round-4-standings
 title: Round 4 Standings
 published: '2018-03-08'
 column_slug: null

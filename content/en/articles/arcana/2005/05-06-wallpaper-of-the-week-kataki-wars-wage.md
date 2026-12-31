@@ -2,7 +2,6 @@
 id: tvjv6v4a
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-06-wallpaper-of-the-week-kataki-wars-wage
 title: 'Wallpaper of the Week: Kataki, War''s Wage'
 published: '2005-05-06'
 column_slug: arcana

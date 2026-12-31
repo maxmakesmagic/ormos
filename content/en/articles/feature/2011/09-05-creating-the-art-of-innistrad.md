@@ -2,7 +2,6 @@
 id: fhav4znk
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-05-creating-the-art-of-innistrad
 title: Creating the Art of Innistrad
 published: '2011-09-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qzp2z2kx
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/05-24-what-an-elf-wants-what-an-elf-needs
 title: What an Elf Wants (What an Elf Needs)
 published: '2016-05-24'
 column_slug: card-preview

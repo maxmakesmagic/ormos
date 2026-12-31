@@ -2,7 +2,6 @@
 id: r046c6z6
 kind: event
 lang: nob
-path: /nob/events/2016/gplil16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-08-24'
 column_slug: null

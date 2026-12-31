@@ -2,7 +2,6 @@
 id: vjpjamhc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-17-round-7-pairings
 title: Round 7 Pairings
 published: '2007-11-17'
 column_slug: event-coverage

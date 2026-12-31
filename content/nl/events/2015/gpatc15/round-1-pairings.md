@@ -2,7 +2,6 @@
 id: ap80xhp2
 kind: event
 lang: nl
-path: /nl/events/2015/gpatc15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-05-09'
 column_slug: null

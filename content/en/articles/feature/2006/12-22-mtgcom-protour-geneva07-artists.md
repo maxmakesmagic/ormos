@@ -2,7 +2,6 @@
 id: 59w62s08
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-22-mtgcom-protour-geneva07-artists
 title: mtgcom_protour_geneva07-artists
 published: '2006-12-22'
 column_slug: feature

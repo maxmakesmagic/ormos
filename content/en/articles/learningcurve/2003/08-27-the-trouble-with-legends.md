@@ -2,7 +2,6 @@
 id: adfkf4yc
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/08-27-the-trouble-with-legends
 title: The Trouble with Legends
 published: '2003-08-27'
 column_slug: learningcurve

@@ -2,7 +2,6 @@
 id: 0z0ncknj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-aomori-ken
 title: '2004 Champs: Aomori-ken'
 published: '2004-11-03'
 column_slug: event-coverage

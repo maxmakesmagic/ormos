@@ -2,7 +2,6 @@
 id: w2q0efq5
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-29-round-10-results
 title: Round 10 Results
 published: '2008-06-29'
 column_slug: event-coverage

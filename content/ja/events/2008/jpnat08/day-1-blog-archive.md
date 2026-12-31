@@ -2,7 +2,6 @@
 id: 4kwyx2bt
 kind: event
 lang: ja
-path: /ja/events/2008/jpnat08/day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2008-09-18'
 column_slug: null

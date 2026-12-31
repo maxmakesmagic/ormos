@@ -2,7 +2,6 @@
 id: bsekrg4p
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-01-wallpaper-of-the-week-lorthos-the-tidemaker
 title: 'Wallpaper of the Week: Lorthos, the Tidemaker'
 published: '2010-01-01'
 column_slug: feature

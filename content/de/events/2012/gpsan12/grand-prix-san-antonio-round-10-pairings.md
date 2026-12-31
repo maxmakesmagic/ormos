@@ -2,7 +2,6 @@
 id: 45rqqjwn
 kind: event
 lang: de
-path: /de/events/2012/gpsan12/grand-prix-san-antonio-round-10-pairings
 title: Grand Prix San Antonio Round 10 Pairings
 published: '2012-11-25'
 column_slug: null

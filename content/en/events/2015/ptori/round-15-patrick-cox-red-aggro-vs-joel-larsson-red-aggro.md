@@ -2,7 +2,6 @@
 id: g5g4k15s
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-15-patrick-cox-red-aggro-vs-joel-larsson-red-aggro
 title: 'Round 15: Patrick Cox (Red Aggro) vs. Joel Larsson (Red Aggro)'
 published: '2015-08-02'
 column_slug: null

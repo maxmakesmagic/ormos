@@ -2,7 +2,6 @@
 id: f5xvfk0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-12-round-5-feature-match-florian-koch-vs-johannes-jessen
 title: 'Round 5: Feature Match – Florian Koch vs. Johannes Jessen'
 published: '2011-08-12'
 column_slug: event-coverage

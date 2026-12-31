@@ -2,7 +2,6 @@
 id: kfc4kp1h
 kind: event
 lang: en
-path: /en/events/2015/gppar15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-05-10'
 column_slug: null

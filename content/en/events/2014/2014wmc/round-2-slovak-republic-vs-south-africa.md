@@ -2,7 +2,6 @@
 id: rzzrneex
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/round-2-slovak-republic-vs-south-africa
 title: 'ROUND 2: SLOVAK REPUBLIC VS. SOUTH AFRICA'
 published: '2014-12-05'
 column_slug: null

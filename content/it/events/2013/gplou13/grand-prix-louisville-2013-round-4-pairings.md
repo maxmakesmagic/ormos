@@ -2,7 +2,6 @@
 id: 6j5a036f
 kind: event
 lang: it
-path: /it/events/2013/gplou13/grand-prix-louisville-2013-round-4-pairings
 title: Grand Prix Louisville 2013 Round 4 Pairings
 published: '2013-10-19'
 column_slug: null

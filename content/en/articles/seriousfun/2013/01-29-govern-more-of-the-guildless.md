@@ -2,7 +2,6 @@
 id: fdqe7dmz
 kind: article
 lang: en
-path: /en/articles/seriousfun/2013/01-29-govern-more-of-the-guildless
 title: Govern More of the Guildless
 published: '2013-01-29'
 column_slug: seriousfun

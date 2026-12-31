@@ -2,7 +2,6 @@
 id: 0frvj0yd
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-1-standings-by-score
 title: Round 1 Standings (by Score)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gpr0dcm9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/07-10-devastation-information-part-2
 title: Devastation Information, Part 2
 published: '2017-07-10'
 column_slug: makingmagic

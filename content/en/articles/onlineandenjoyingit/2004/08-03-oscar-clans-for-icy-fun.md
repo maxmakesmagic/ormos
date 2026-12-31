@@ -2,7 +2,6 @@
 id: 2ctx74a6
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/08-03-oscar-clans-for-icy-fun
 title: Oscar Clans for Icy Fun
 published: '2004-08-03'
 column_slug: onlineandenjoyingit

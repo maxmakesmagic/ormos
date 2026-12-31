@@ -2,7 +2,6 @@
 id: tpwhgqsh
 kind: event
 lang: en
-path: /en/events/2015/gpnag16/magical-cosplay
 title: Magical Cosplay
 published: '2016-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s7n5900g
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/09-14-parlez-vous-part-deux
 title: Parlez Vous, Part Deux
 published: '2006-09-14'
 column_slug: savortheflavor

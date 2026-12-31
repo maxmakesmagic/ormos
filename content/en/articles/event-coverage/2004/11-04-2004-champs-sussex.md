@@ -2,7 +2,6 @@
 id: 0kgr9m45
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-sussex
 title: '2004 Champs: Sussex'
 published: '2004-11-04'
 column_slug: event-coverage

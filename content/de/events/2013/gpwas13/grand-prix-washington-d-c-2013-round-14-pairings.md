@@ -2,7 +2,6 @@
 id: hbz3q1tw
 kind: event
 lang: de
-path: /de/events/2013/gpwas13/grand-prix-washington-d-c-2013-round-14-pairings
 title: Grand Prix Washington D.C. 2013 Round 14 Pairings
 published: '2013-11-17'
 column_slug: null

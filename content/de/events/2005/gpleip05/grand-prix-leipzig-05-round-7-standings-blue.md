@@ -2,7 +2,6 @@
 id: yp85g97z
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-7-standings-blue
 title: Grand Prix Leipzig 05 - Round 7 Standings (Blue)
 published: null
 column_slug: null

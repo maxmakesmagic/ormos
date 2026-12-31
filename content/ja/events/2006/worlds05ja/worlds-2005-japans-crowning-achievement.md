@@ -2,7 +2,6 @@
 id: 1zq74bpn
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/worlds-2005-japans-crowning-achievement
 title: 'Worlds 2005: Japan''s Crowning Achievement'
 published: null
 column_slug: null

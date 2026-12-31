@@ -2,7 +2,6 @@
 id: ygwbea34
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-chat-recap-day-one
 title: 'Chat Recap: Day One'
 published: '2011-11-17'
 column_slug: event-coverage

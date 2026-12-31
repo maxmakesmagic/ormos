@@ -2,7 +2,6 @@
 id: 5ztt79pv
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-07-herald-and-kumano
 title: Herald and Kumano
 published: '2008-10-07'
 column_slug: feature

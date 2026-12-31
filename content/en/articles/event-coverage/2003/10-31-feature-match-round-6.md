@@ -2,7 +2,6 @@
 id: wvc5dw52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-feature-match-round-6
 title: 'Feature Match - Round 6:'
 published: '2003-10-31'
 column_slug: event-coverage

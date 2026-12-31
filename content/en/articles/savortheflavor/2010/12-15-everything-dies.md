@@ -2,7 +2,6 @@
 id: z5rxd0wy
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/12-15-everything-dies
 title: Everything* Dies
 published: '2010-12-15'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: k0f5r2y1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-photo-essay-your-worlds-05-guided-tour
 title: 'Photo Essay: Your Worlds ''05 Guided Tour'
 published: '2005-12-02'
 column_slug: event-coverage

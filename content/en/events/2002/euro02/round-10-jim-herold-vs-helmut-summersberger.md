@@ -2,7 +2,6 @@
 id: qvam4f5s
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-10-jim-herold-vs-helmut-summersberger
 title: 'Round 10: Jim Herold vs. Helmut Summersberger'
 published: null
 column_slug: null

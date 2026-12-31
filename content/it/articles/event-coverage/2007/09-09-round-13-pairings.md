@@ -2,7 +2,6 @@
 id: 85bq3f6g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-09-round-13-pairings
 title: Round 13 Pairings
 published: '2007-09-09'
 column_slug: event-coverage

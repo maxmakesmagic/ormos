@@ -2,7 +2,6 @@
 id: mezbkgj9
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-08-10'
 column_slug: null

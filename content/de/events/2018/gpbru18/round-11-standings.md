@@ -2,7 +2,6 @@
 id: cvvwrakd
 kind: event
 lang: de
-path: /de/events/2018/gpbru18/round-11-standings
 title: Round 11 Standings
 published: '2018-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2k1ctymf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinal-feature-match-andrew-grain-vs-wei-ren-khoo
 title: 'Quarterfinal Feature Match: Andrew Grain vs. Wei Ren Khoo'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q6gxrbxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sao-paulo-2015
 title: GRAND PRIX SÃO PAULO 2015
 published: null
 column_slug: event-coverage

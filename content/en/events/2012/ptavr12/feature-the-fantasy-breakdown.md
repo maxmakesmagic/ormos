@@ -2,7 +2,6 @@
 id: jk1n77k9
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-the-fantasy-breakdown
 title: 'Feature: The Fantasy Breakdown'
 published: '2012-05-13'
 column_slug: null

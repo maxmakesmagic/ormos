@@ -2,7 +2,6 @@
 id: zypgkjnw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-24-championship-sneak-and-show
 title: Championship Sneak and Show
 published: '2012-08-24'
 column_slug: daily-deck

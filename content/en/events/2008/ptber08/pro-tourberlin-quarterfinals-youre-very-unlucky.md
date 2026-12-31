@@ -2,7 +2,6 @@
 id: 52kpgtg9
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-quarterfinals-youre-very-unlucky
 title: 'Pro Tour–Berlin Quarterfinals: "You''re Very Unlucky"'
 published: null
 column_slug: null

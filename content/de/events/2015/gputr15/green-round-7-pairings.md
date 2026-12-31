@@ -2,7 +2,6 @@
 id: 9n649jjc
 kind: event
 lang: de
-path: /de/events/2015/gputr15/green-round-7-pairings
 title: GREEN ROUND 7 PAIRINGS
 published: '2015-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: bqx128dr
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/taming-teams-in-tennessee
 title: TAMING TEAMS IN TENNESSEE
 published: '2014-11-01'
 column_slug: null

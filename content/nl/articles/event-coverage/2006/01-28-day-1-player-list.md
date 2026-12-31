@@ -2,7 +2,6 @@
 id: bvr6mmsz
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-day-1-player-list
 title: Day 1 Player List
 published: '2006-01-28'
 column_slug: event-coverage

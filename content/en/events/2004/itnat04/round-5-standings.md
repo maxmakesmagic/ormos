@@ -2,7 +2,6 @@
 id: 367hf48t
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

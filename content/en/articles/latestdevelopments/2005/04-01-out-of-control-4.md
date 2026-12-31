@@ -2,7 +2,6 @@
 id: nbmwvkvt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-01-out-of-control-4
 title: Out of Control
 published: '2005-04-01'
 column_slug: latestdevelopments

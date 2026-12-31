@@ -2,7 +2,6 @@
 id: pdq6zw93
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-03-26'
 column_slug: null

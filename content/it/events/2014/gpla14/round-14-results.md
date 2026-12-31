@@ -2,7 +2,6 @@
 id: 9yvt4mr1
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-14-results
 title: ROUND 14 RESULTS
 published: '2014-10-19'
 column_slug: null

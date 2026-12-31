@@ -2,7 +2,6 @@
 id: ndw0h57y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-16-video-feature-day-one-wrap-up
 title: 'Video Feature: Day One Wrap-up'
 published: '2014-05-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 0afez5kp
 kind: event
 lang: en
-path: /en/events/2008/gpvie08/day-1-blog
 title: Day 1 Blog
 published: null
 column_slug: null

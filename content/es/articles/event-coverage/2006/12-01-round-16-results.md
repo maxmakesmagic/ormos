@@ -2,7 +2,6 @@
 id: 7dcmn6tr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-16-results
 title: Round 16 Results
 published: '2006-12-01'
 column_slug: event-coverage

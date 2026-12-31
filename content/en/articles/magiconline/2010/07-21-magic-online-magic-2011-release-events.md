@@ -2,7 +2,6 @@
 id: s3z6gp8z
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/07-21-magic-online-magic-2011-release-events
 title: Magic Online Magic 2011 Release Events
 published: '2010-07-21'
 column_slug: magiconline

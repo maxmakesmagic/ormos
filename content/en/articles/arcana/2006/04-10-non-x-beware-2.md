@@ -2,7 +2,6 @@
 id: svq8pms3
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-10-non-x-beware-2
 title: '"Non-X" Beware!'
 published: '2006-04-10'
 column_slug: arcana

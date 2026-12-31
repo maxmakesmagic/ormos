@@ -2,7 +2,6 @@
 id: 4c14g7t1
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

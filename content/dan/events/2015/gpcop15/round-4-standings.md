@@ -2,7 +2,6 @@
 id: qey2p1zz
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-06-20'
 column_slug: null

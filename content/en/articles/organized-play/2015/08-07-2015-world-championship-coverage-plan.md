@@ -2,7 +2,6 @@
 id: 9d6wrh7k
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/08-07-2015-world-championship-coverage-plan
 title: 2015 World Championship Coverage Plan
 published: '2015-08-07'
 column_slug: organized-play

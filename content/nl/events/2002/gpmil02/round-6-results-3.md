@@ -2,7 +2,6 @@
 id: gab2s7eq
 kind: event
 lang: nl
-path: /nl/events/2002/gpmil02/round-6-results-3
 title: Round 6 Results
 published: null
 column_slug: null

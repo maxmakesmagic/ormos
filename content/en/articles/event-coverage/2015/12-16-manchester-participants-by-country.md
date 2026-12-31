@@ -2,7 +2,6 @@
 id: 76k7hwr3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-manchester-participants-by-country
 title: Manchester Participants, by Country
 published: '2015-12-16'
 column_slug: event-coverage

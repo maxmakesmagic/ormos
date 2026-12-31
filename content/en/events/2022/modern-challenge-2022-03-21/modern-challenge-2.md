@@ -2,7 +2,6 @@
 id: x32zdpa0
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-03-21/modern-challenge-2
 title: Modern Challenge
 published: '2022-03-21'
 column_slug: null

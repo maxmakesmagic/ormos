@@ -2,7 +2,6 @@
 id: 8pz80zs5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-26-day-1-coverage
 title: Day 1 Coverage
 published: '2010-11-26'
 column_slug: event-coverage

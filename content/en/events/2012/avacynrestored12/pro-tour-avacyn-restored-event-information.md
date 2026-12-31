@@ -2,7 +2,6 @@
 id: g6q1374d
 kind: event
 lang: en
-path: /en/events/2012/avacynrestored12/pro-tour-avacyn-restored-event-information
 title: Pro Tour Avacyn Restored Event Information
 published: '2012-03-28'
 column_slug: null

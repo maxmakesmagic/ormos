@@ -2,7 +2,6 @@
 id: 4fhtd0yz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-skilled-silent-swede
 title: Skilled, Silent Swede
 published: '2002-05-03'
 column_slug: event-coverage

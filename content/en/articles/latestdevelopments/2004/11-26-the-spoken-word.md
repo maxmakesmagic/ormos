@@ -2,7 +2,6 @@
 id: txtscfhf
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/11-26-the-spoken-word
 title: The Spoken Word
 published: '2004-11-26'
 column_slug: latestdevelopments

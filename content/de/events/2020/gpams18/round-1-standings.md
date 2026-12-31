@@ -2,7 +2,6 @@
 id: g21a08cc
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-1-standings
 title: Round 1 Standings
 published: '2018-03-30'
 column_slug: null

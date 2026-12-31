@@ -2,7 +2,6 @@
 id: 56wk6fcc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-draft-2-pods
 title: Draft 2 Pods
 published: '2002-10-27'
 column_slug: event-coverage

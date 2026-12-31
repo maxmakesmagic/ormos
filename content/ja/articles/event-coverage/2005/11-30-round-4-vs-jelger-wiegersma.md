@@ -2,7 +2,6 @@
 id: h3x64g9w
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/11-30-round-4-vs-jelger-wiegersma
 title: Round 4:森 勝洋(東京) vs. Jelger Wiegersma(オランダ)
 published: '2005-11-30'
 column_slug: event-coverage

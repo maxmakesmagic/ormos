@@ -2,7 +2,6 @@
 id: hvzvgc3e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/10-31-revising-the-base-set
 title: '"Revising" the base set'
 published: '2002-10-31'
 column_slug: arcana

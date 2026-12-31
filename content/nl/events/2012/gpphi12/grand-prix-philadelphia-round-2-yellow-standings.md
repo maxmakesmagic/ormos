@@ -2,7 +2,6 @@
 id: xx8r9k5s
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-2-yellow-standings
 title: Grand Prix Philadelphia Round 2 Yellow Standings
 published: '2012-10-27'
 column_slug: null

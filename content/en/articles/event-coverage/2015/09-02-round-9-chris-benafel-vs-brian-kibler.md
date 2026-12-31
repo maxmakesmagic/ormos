@@ -2,7 +2,6 @@
 id: tzr302gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-9-chris-benafel-vs-brian-kibler
 title: 'Round 9: Chris Benafel vs. Brian Kibler'
 published: '2015-09-02'
 column_slug: event-coverage

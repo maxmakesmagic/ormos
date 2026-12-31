@@ -2,7 +2,6 @@
 id: c2nx5vga
 kind: event
 lang: en
-path: /en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas
 title: Oliver is the Modern Master in Las Vegas
 published: '2013-06-23'
 column_slug: null

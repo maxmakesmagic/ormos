@@ -2,7 +2,6 @@
 id: p6ygwkbd
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

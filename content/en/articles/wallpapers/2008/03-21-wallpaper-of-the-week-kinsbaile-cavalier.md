@@ -2,7 +2,6 @@
 id: zjfxwqf7
 kind: article
 lang: en
-path: /en/articles/wallpapers/2008/03-21-wallpaper-of-the-week-kinsbaile-cavalier
 title: 'Wallpaper of the Week: Kinsbaile Cavalier'
 published: '2008-03-21'
 column_slug: wallpapers

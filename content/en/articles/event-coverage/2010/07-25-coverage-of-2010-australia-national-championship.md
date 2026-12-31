@@ -2,7 +2,6 @@
 id: 5vprjdv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-25-coverage-of-2010-australia-national-championship
 title: Coverage of 2010 Australia National Championship
 published: '2010-07-25'
 column_slug: event-coverage

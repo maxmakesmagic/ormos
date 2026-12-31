@@ -2,7 +2,6 @@
 id: jc4qr5ky
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/pairings-round-4
 title: Pairings Round 4
 published: '2008-10-18'
 column_slug: null

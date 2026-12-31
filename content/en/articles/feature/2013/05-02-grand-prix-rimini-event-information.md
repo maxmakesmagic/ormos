@@ -2,7 +2,6 @@
 id: fsaj2ewn
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-02-grand-prix-rimini-event-information
 title: Grand Prix Rimini Event Information
 published: '2013-05-02'
 column_slug: feature

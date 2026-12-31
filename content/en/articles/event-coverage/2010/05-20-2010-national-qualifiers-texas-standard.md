@@ -2,7 +2,6 @@
 id: zwajh22k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-20-2010-national-qualifiers-texas-standard
 title: '2010 National Qualifiers: Texas, Standard'
 published: '2010-05-20'
 column_slug: event-coverage

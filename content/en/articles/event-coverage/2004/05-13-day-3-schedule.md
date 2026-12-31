@@ -2,7 +2,6 @@
 id: cdfg4t1j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-day-3-schedule
 title: Day 3 Schedule
 published: '2004-05-13'
 column_slug: event-coverage

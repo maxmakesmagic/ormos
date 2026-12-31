@@ -2,7 +2,6 @@
 id: dvqbqg11
 kind: event
 lang: en
-path: /en/events/2009/sandiego07-italy/pro-tour-san-diego-07-qualifiers
 title: Pro Tour San Diego '07 - Qualifiers
 published: null
 column_slug: null

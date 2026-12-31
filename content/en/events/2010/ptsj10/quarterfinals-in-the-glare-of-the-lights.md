@@ -2,7 +2,6 @@
 id: 64zwf0xt
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/quarterfinals-in-the-glare-of-the-lights
 title: 'Quarterfinals: In the Glare of the Lights'
 published: '2010-05-30'
 column_slug: null

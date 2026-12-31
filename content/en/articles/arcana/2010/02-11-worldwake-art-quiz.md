@@ -2,7 +2,6 @@
 id: 7g1pfqx2
 kind: article
 lang: en
-path: /en/articles/arcana/2010/02-11-worldwake-art-quiz
 title: Worldwake Art Quiz
 published: '2010-02-11'
 column_slug: arcana

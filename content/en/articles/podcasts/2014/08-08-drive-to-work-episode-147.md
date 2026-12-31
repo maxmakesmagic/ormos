@@ -2,7 +2,6 @@
 id: 0r9h19p8
 kind: article
 lang: en
-path: /en/articles/podcasts/2014/08-08-drive-to-work-episode-147
 title: 'Drive to Work: Episode 147'
 published: '2014-08-08'
 column_slug: podcasts

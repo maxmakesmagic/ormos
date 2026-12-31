@@ -2,7 +2,6 @@
 id: tp96jv55
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/7-vs-raphael-levy
 title: 'ラウンド 7: 岡本尋 vs Raphael Levy'
 published: null
 column_slug: null

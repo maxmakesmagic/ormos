@@ -2,7 +2,6 @@
 id: ynjc3k98
 kind: event
 lang: en
-path: /en/events/2022/sealed-ths-block-champ-qual-2014-06-03-1/sealed-ths-block-champ-qual
 title: Sealed THS Block Champ Qual
 published: '2014-06-03'
 column_slug: null

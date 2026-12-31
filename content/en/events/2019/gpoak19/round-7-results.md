@@ -2,7 +2,6 @@
 id: wknawxmh
 kind: event
 lang: en
-path: /en/events/2019/gpoak19/round-7-results
 title: Round 7 Results
 published: '2019-01-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ynkjq0ky
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-04-proliferate-crazy-nights
 title: Proliferate Crazy Nights
 published: '2010-10-04'
 column_slug: greatdesignersearch2

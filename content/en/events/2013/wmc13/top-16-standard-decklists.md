@@ -2,7 +2,6 @@
 id: k07k86pp
 kind: event
 lang: en
-path: /en/events/2013/wmc13/top-16-standard-decklists
 title: Top 16 Standard Decklists
 published: '2013-08-03'
 column_slug: null

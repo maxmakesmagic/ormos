@@ -2,7 +2,6 @@
 id: mwr9e9wf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-3rd-4th-place-playoff-rob-nadebaum-vs-daniel-clifton
 title: '3rd/4th-place Playoff: Rob Nadebaum vs. Daniel Clifton'
 published: '2000-01-01'
 column_slug: event-coverage

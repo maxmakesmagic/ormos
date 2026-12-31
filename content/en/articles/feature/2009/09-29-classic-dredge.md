@@ -2,7 +2,6 @@
 id: bw3y0j7c
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-29-classic-dredge
 title: Classic Dredge
 published: '2009-09-29'
 column_slug: feature

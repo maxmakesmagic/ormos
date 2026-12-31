@@ -2,7 +2,6 @@
 id: btcthrkz
 kind: event
 lang: en
-path: /en/events/2015/gpsev15/single-card-spotlight-whisperwood-elemental
 title: 'Single-Card Spotlight: Whisperwood Elemental'
 published: '2015-02-15'
 column_slug: null

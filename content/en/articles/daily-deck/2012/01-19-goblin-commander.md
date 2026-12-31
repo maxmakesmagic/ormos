@@ -2,7 +2,6 @@
 id: m5k5j26r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/01-19-goblin-commander
 title: Goblin Commander
 published: '2012-01-19'
 column_slug: daily-deck

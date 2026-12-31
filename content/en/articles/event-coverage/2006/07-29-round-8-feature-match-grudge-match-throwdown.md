@@ -2,7 +2,6 @@
 id: ndk08vt1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-round-8-feature-match-grudge-match-throwdown
 title: 'Round 8 Feature Match: Grudge Match Throwdown'
 published: '2006-07-29'
 column_slug: event-coverage

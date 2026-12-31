@@ -2,7 +2,6 @@
 id: 2wd4m28m
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-7-green-results
 title: 'Grand Prix–Lyon: Round 7 Green Results'
 published: '2010-05-08'
 column_slug: null

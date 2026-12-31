@@ -2,7 +2,6 @@
 id: q92ycdxr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-magic-online-release
 title: Fate Reforged Magic Online Release
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6nb49q1k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-top-8-deck-lists
 title: Top 8 Deck Lists
 published: '2002-09-29'
 column_slug: event-coverage

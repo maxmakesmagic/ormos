@@ -2,7 +2,6 @@
 id: b6tkeg7t
 kind: event
 lang: it
-path: /it/events/2020/gpliv18/round-12-standings
 title: Round 12 Standings
 published: '2018-12-06'
 column_slug: null

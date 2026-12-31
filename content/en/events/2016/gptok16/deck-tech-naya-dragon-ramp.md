@@ -2,7 +2,6 @@
 id: fnr5meye
 kind: event
 lang: en
-path: /en/events/2016/gptok16/deck-tech-naya-dragon-ramp
 title: 'Deck Tech: Naya Dragon Ramp'
 published: '2016-05-07'
 column_slug: null

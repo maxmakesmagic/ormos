@@ -2,7 +2,6 @@
 id: cad0xfdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-deck-analysis-three-two-one-ignition
 title: Gateway Deck Analysis Three...two...one...Ignition
 published: '2003-01-17'
 column_slug: event-coverage

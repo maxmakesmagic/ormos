@@ -2,7 +2,6 @@
 id: e2hd25r3
 kind: event
 lang: en
-path: /en/events/2008/pthol08/round-15-droppin-a-deus
 title: 'Round 15: “Droppin’ a Deus”'
 published: null
 column_slug: null

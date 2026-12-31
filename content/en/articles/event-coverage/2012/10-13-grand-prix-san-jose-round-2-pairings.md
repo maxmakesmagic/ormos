@@ -2,7 +2,6 @@
 id: gb0ec6tp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-2-pairings
 title: Grand Prix San Jose Round 2 Pairings
 published: '2012-10-13'
 column_slug: event-coverage

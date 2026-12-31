@@ -2,7 +2,6 @@
 id: mtgv0s68
 kind: event
 lang: it
-path: /it/events/2005/ptlon05/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

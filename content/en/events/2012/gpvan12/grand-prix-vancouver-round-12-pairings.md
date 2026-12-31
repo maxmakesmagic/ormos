@@ -2,7 +2,6 @@
 id: 14zqc79a
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-12-pairings
 title: Grand Prix Vancouver Round 12 Pairings
 published: '2012-06-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j3da0ejd
 kind: event
 lang: en
-path: /en/events/2004/gporl04/deck-tech-d-c-green
 title: 'Deck Tech: D.C. Green'
 published: null
 column_slug: null

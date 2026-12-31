@@ -2,7 +2,6 @@
 id: h8xwbga2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/02-26-wallpaper-of-the-week-anax-duels-the-rageblood-3
 title: 'Wallpaper of the Week: Anax Duels the Rageblood'
 published: '2014-02-26'
 column_slug: wallpapers

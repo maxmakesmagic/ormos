@@ -2,7 +2,6 @@
 id: n50gdm43
 kind: event
 lang: en
-path: /en/events/2007/ptval07/top-8-profiles-2
 title: Top 8 Profiles
 published: '2007-10-14'
 column_slug: null

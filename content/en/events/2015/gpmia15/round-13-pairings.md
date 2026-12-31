@@ -2,7 +2,6 @@
 id: 85py8xzg
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-03-08'
 column_slug: null

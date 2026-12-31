@@ -2,7 +2,6 @@
 id: bwv7v8k8
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-standings-round-1
 title: Standings Round 1
 published: '2013-11-03'
 column_slug: feature

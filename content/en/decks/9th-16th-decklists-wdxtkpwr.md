@@ -2,7 +2,6 @@
 id: wdxtkpwr
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-wdxtkpwr
 title: 9th-16th DECKLISTS
 published: 2016-12-04
 event_code: null

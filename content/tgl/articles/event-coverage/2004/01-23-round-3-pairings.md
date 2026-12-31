@@ -2,7 +2,6 @@
 id: ev73q63t
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/01-23-round-3-pairings
 title: Round 3 Pairings
 published: '2004-01-23'
 column_slug: event-coverage

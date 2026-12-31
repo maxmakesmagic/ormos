@@ -2,7 +2,6 @@
 id: 6m949csm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/alara-reborn-launch-party-schedule
 title: Alara Reborn Launch Party Schedule
 published: null
 column_slug: event-coverage

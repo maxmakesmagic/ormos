@@ -2,7 +2,6 @@
 id: j294zkdk
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-12-magic-online-announcements-may-12-2015
 title: Magic Online Announcements May 12, 2015
 published: '2015-05-12'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 3r4cwr00
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-21-shards-of-alara-prerelease-card
 title: Shards of Alara Prerelease Card!
 published: '2008-08-21'
 column_slug: arcana

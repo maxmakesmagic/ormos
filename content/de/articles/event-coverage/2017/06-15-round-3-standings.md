@@ -2,7 +2,6 @@
 id: kcww5gd5
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

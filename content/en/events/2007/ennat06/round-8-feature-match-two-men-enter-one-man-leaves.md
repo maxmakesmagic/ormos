@@ -2,7 +2,6 @@
 id: 3cmhma2v
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-8-feature-match-two-men-enter-one-man-leaves
 title: 'Round 8 Feature Match: Two Men Enter: One Man Leaves'
 published: null
 column_slug: null

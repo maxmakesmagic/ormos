@@ -2,7 +2,6 @@
 id: rrp1ynsr
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-16-draft-simulator-6-16-2014
 title: 'Draft Simulator: 6/16/2014'
 published: '2014-06-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: knh0tggt
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/06-05-a-boy-and-his-cube
 title: A Boy and his Cube
 published: '2009-06-05'
 column_slug: latestdevelopments

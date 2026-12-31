@@ -2,7 +2,6 @@
 id: as6wa4e7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/03-29-announcing-morningtide
 title: Announcing Morningtide
 published: '2007-03-29'
 column_slug: arcana

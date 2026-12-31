@@ -2,7 +2,6 @@
 id: tcz6e75q
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/09-01-round-11-results
 title: Round 11 Results
 published: '2007-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 69vpzrf5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-14-hammer-time
 title: Hammer Time
 published: '2014-07-14'
 column_slug: daily-deck

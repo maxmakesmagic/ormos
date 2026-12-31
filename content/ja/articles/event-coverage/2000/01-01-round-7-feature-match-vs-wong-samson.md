@@ -2,7 +2,6 @@
 id: nyy552db
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-7-feature-match-vs-wong-samson
 title: 'Round 7 Feature Match: 岡本尋 vs. Wong Samson'
 published: '2000-01-01'
 column_slug: event-coverage

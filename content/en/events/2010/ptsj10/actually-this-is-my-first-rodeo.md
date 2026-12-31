@@ -2,7 +2,6 @@
 id: av1y321v
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/actually-this-is-my-first-rodeo
 title: '"Actually, This Is My First Rodeo"'
 published: '2010-05-29'
 column_slug: null

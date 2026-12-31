@@ -2,7 +2,6 @@
 id: 96ybrg4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/04-07-day-1-highlights-of-grand-prix-seattle-2018-legacy
 title: Day 1 Highlights of Grand Prix Seattle 2018 (Legacy)
 published: '2018-04-07'
 column_slug: event-coverage

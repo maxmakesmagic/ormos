@@ -2,7 +2,6 @@
 id: xyxbzq6r
 kind: event
 lang: en
-path: /en/events/2010/gphou10/grand-prixhouston-top-8-player-profiles
 title: 'Grand Prix–Houston: Top 8 Player Profiles'
 published: '2010-04-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2qyk1gsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-05-pro-tourhonolulu-feature-if-the-shoe-fits
 title: 'Pro Tour–Honolulu Feature: If The Shoe Fits ....'
 published: '2009-06-05'
 column_slug: event-coverage

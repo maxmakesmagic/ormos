@@ -2,7 +2,6 @@
 id: x18320n9
 kind: event
 lang: en
-path: /en/events/2005/regionals05/2005-regionals-6
 title: 2005 Regionals
 published: null
 column_slug: null

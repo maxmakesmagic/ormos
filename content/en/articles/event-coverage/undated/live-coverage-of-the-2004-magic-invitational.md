@@ -2,7 +2,6 @@
 id: ekdktz9j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-the-2004-magic-invitational
 title: Live Coverage of the 2004 Magic Invitational
 published: null
 column_slug: event-coverage

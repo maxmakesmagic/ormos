@@ -2,7 +2,6 @@
 id: 6hm4mmnx
 kind: event
 lang: tgl
-path: /tgl/events/2003/shizuoka03/2003-grand-prix-shizuoka-trials
 title: 2003 Grand Prix Shizuoka Trials
 published: null
 column_slug: null

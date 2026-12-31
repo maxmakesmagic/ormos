@@ -2,7 +2,6 @@
 id: 9h0nz9zm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/06-14-head-games
 title: Head Games
 published: '2004-06-14'
 column_slug: makingmagic

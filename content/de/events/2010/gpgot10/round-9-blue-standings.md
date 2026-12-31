@@ -2,7 +2,6 @@
 id: 9yfkj644
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-9-blue-standings
 title: Round 9 Blue Standings
 published: '2010-08-28'
 column_slug: null

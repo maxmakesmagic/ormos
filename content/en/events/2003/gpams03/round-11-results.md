@@ -2,7 +2,6 @@
 id: rdea8kg6
 kind: event
 lang: en
-path: /en/events/2003/gpams03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

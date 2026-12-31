@@ -2,7 +2,6 @@
 id: 4d453hyf
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-11-pairings
 title: Round 11 Pairings
 published: '2004-03-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: knct7c1z
 kind: event
 lang: en
-path: /en/events/2003/gpana03/day-one-wrap-up
 title: Day One Wrap-Up
 published: null
 column_slug: null

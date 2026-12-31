@@ -2,7 +2,6 @@
 id: 7nnh6tyk
 kind: event
 lang: ja
-path: /ja/events/2004/jpnat04ja/6-vs
 title: 'ラウンド 6: 中野 圭貴 vs. 石田 格'
 published: null
 column_slug: null

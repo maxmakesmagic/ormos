@@ -2,7 +2,6 @@
 id: vgvymkxt
 kind: event
 lang: en
-path: /en/events/2018/gpmin18/round-14-results
 title: Round 14 Results
 published: '2018-07-26'
 column_slug: null

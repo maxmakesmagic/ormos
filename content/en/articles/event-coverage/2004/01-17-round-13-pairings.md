@@ -2,7 +2,6 @@
 id: 38traw8a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-17-round-13-pairings
 title: Round 13 Pairings
 published: '2004-01-17'
 column_slug: event-coverage

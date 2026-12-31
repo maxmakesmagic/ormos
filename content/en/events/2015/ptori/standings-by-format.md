@@ -2,7 +2,6 @@
 id: xh3cnjga
 kind: event
 lang: en
-path: /en/events/2015/ptori/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-08-02'
 column_slug: null

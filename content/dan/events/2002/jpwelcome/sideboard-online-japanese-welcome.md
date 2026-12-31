@@ -2,7 +2,6 @@
 id: j77mprjb
 kind: event
 lang: dan
-path: /dan/events/2002/jpwelcome/sideboard-online-japanese-welcome
 title: Sideboard Online Japanese Welcome
 published: null
 column_slug: null

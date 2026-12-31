@@ -2,7 +2,6 @@
 id: acvec12s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/da-silva-grabs-gold-in-rio
 title: Da Silva Grabs Gold in Rio
 published: null
 column_slug: event-coverage

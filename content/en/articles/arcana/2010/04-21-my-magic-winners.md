@@ -2,7 +2,6 @@
 id: 31fed28c
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-21-my-magic-winners
 title: My Magic Winners
 published: '2010-04-21'
 column_slug: arcana

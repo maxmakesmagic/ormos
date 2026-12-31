@@ -2,7 +2,6 @@
 id: f1msq9j6
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-01-07'
 column_slug: null

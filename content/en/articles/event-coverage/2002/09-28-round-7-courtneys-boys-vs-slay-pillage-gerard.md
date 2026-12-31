@@ -2,7 +2,6 @@
 id: j7jggxqc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-7-courtneys-boys-vs-slay-pillage-gerard
 title: 'Round 7: Courtney''s Boys vs. Slay Pillage Gerard'
 published: '2002-09-28'
 column_slug: event-coverage

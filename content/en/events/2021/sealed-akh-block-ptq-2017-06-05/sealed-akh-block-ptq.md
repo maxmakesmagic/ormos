@@ -2,7 +2,6 @@
 id: g7ddxb49
 kind: event
 lang: en
-path: /en/events/2021/sealed-akh-block-ptq-2017-06-05/sealed-akh-block-ptq
 title: Sealed AKH Block PTQ
 published: '2017-06-05'
 column_slug: null

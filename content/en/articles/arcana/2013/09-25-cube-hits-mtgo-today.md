@@ -2,7 +2,6 @@
 id: 1wx01ava
 kind: article
 lang: en
-path: /en/articles/arcana/2013/09-25-cube-hits-mtgo-today
 title: Cube Hits MTGO Today
 published: '2013-09-25'
 column_slug: arcana

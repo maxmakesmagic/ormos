@@ -2,7 +2,6 @@
 id: 3res4y87
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-06-grand-prix-kansas-city-round-1-standings
 title: Grand Prix Kansas City Round 1 Standings
 published: '2013-07-06'
 column_slug: event-coverage

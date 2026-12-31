@@ -2,7 +2,6 @@
 id: h17w06wr
 kind: article
 lang: en
-path: /en/articles/magicplayerrewards/undated/tools-of-the-trade
 title: Tools of the Trade
 published: null
 column_slug: magicplayerrewards

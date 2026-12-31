@@ -2,7 +2,6 @@
 id: mt61d668
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/01-04-vivify-scrivener-amugaba
 title: viv·i·fy, scriv·en·er, A·mu·ga·ba
 published: '2002-01-04'
 column_slug: thelexicon

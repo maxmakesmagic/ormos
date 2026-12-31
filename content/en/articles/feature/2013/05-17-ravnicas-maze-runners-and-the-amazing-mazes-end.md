@@ -2,7 +2,6 @@
 id: tcahjmax
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-ravnicas-maze-runners-and-the-amazing-mazes-end
 title: Ravnica's Maze Runners and the Amazing Maze's End
 published: '2013-05-17'
 column_slug: feature

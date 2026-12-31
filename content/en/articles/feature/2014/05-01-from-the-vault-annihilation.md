@@ -2,7 +2,6 @@
 id: s4y5en45
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-01-from-the-vault-annihilation
 title: 'From the Vault: Annihilation'
 published: '2014-05-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8t6ncwaf
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-angels-everywhere
 title: 'Feature: Angels Everywhere'
 published: '2012-05-12'
 column_slug: null

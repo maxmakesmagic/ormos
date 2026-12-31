@@ -2,7 +2,6 @@
 id: 1rzhsb0s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-22-lost-in-the-fog
 title: Lost in the Fog
 published: '2013-07-22'
 column_slug: daily-deck

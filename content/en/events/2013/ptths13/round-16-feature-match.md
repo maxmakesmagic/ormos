@@ -2,7 +2,6 @@
 id: vj2bhznc
 kind: event
 lang: en
-path: /en/events/2013/ptths13/round-16-feature-match
 title: Round 16 Feature Match
 published: '2013-10-12'
 column_slug: null

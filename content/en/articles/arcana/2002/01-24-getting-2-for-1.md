@@ -2,7 +2,6 @@
 id: d8gm80cg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-24-getting-2-for-1
 title: Getting 2-for-1
 published: '2002-01-24'
 column_slug: arcana

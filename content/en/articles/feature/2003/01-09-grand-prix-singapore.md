@@ -2,7 +2,6 @@
 id: ex6hngq6
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-09-grand-prix-singapore
 title: Grand Prix - Singapore
 published: '2003-01-09'
 column_slug: feature

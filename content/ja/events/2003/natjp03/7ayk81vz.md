@@ -2,7 +2,6 @@
 id: 7ayk81vz
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/7ayk81vz
 title: 日本最高のマジック
 published: null
 column_slug: null

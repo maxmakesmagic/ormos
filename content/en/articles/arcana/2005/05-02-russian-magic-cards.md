@@ -2,7 +2,6 @@
 id: 1b1f7mhj
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-02-russian-magic-cards
 title: Russian Magic cards?
 published: '2005-05-02'
 column_slug: arcana

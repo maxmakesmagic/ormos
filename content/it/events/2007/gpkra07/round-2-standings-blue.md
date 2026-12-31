@@ -2,7 +2,6 @@
 id: kwac5h97
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-2-standings-blue
 title: Round 2 Standings (Blue)
 published: null
 column_slug: null

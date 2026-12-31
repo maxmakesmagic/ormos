@@ -2,7 +2,6 @@
 id: e7cj58bm
 kind: event
 lang: de
-path: /de/events/2003/gplon03/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

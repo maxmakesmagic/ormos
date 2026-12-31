@@ -2,7 +2,6 @@
 id: pxvk5pst
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/changs-comeback
 title: CHANG'S COMEBACK
 published: '2014-10-26'
 column_slug: null

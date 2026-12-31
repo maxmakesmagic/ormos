@@ -2,7 +2,6 @@
 id: 2q6phdgr
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/insanity-from-the-top-tables
 title: INSANITY FROM THE TOP TABLES
 published: '2014-11-16'
 column_slug: null

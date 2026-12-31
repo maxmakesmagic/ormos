@@ -2,7 +2,6 @@
 id: v124w5vj
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-1-feature-match-2-ivan-floch-vs-21-craig-wescoe
 title: 'Round 1 Feature Match: (2) Ivan Floch vs (21) Craig Wescoe'
 published: '2015-02-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: jzamy9sq
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-7-results
 title: Round 7 Results
 published: '2018-02-02'
 column_slug: null

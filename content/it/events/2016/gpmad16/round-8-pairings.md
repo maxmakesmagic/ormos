@@ -2,7 +2,6 @@
 id: 6bmbtk0x
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-12-03'
 column_slug: null

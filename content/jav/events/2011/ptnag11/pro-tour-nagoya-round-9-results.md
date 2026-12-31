@@ -2,7 +2,6 @@
 id: vc177sz9
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-9-results
 title: Pro Tour Nagoya Round 9 Results
 published: '2011-06-10'
 column_slug: null

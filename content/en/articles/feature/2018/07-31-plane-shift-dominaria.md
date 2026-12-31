@@ -2,7 +2,6 @@
 id: q6mtb305
 kind: article
 lang: en
-path: /en/articles/feature/2018/07-31-plane-shift-dominaria
 title: 'Plane Shift: Dominaria'
 published: '2018-07-31'
 column_slug: feature

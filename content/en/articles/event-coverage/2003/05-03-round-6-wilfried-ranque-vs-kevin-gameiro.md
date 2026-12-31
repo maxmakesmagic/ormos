@@ -2,7 +2,6 @@
 id: dqzdsm81
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-6-wilfried-ranque-vs-kevin-gameiro
 title: 'Round 6: Wilfried Ranque vs. Kevin Gameiro'
 published: '2003-05-03'
 column_slug: event-coverage

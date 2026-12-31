@@ -2,7 +2,6 @@
 id: 4qs9sfy0
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/magic-2015-sample-sealed-pool-1
 title: 'MAGIC 2015 SAMPLE SEALED POOL #1'
 published: '2014-09-06'
 column_slug: null

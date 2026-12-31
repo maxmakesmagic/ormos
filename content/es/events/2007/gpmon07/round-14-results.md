@@ -2,7 +2,6 @@
 id: 100gm7bj
 kind: event
 lang: es
-path: /es/events/2007/gpmon07/round-14-results
 title: Round 14 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: p8rrchqa
 kind: article
 lang: en
-path: /en/articles/podcasts/2007/09-22-inside-lorwyn
 title: Inside Lorwyn
 published: '2007-09-22'
 column_slug: podcasts

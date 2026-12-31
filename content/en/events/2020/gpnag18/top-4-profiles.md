@@ -2,7 +2,6 @@
 id: gptt2xdb
 kind: event
 lang: en
-path: /en/events/2020/gpnag18/top-4-profiles
 title: Top 4 Profiles
 published: '2018-10-14'
 column_slug: null

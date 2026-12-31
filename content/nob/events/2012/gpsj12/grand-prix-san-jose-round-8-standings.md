@@ -2,7 +2,6 @@
 id: b0g859av
 kind: event
 lang: nob
-path: /nob/events/2012/gpsj12/grand-prix-san-jose-round-8-standings
 title: Grand Prix San Jose Round 8 Standings
 published: '2012-10-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kjy3z9kf
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2015/12-16-round-10-results-by-player
 title: Round 10 Results by Player
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mrsmzsyv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-10-blue-results
 title: Round 10 Blue Results
 published: '2010-10-23'
 column_slug: event-coverage

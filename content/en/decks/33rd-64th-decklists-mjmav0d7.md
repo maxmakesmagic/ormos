@@ -2,7 +2,6 @@
 id: mjmav0d7
 kind: deck
 lang: en
-path: /en/decks/33rd-64th-decklists-mjmav0d7
 title: 33rd - 64th Decklists
 published: 2016-08-28
 event_code: null

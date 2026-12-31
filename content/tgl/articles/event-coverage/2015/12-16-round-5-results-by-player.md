@@ -2,7 +2,6 @@
 id: n89b9ads
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-5-results-by-player
 title: Round 5 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7r5gshzt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/your-move-games
 title: Your Move Gamesの内側から
 published: null
 column_slug: event-coverage

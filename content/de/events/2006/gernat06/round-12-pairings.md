@@ -2,7 +2,6 @@
 id: k6s5fy7a
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

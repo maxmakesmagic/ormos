@@ -2,7 +2,6 @@
 id: gtwqfgm3
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/quick-interviews
 title: Quick Interviews
 published: null
 column_slug: null

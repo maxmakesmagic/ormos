@@ -2,7 +2,6 @@
 id: yaw8vc38
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/01-15-delivering-the-verdict
 title: Delivering the Verdict
 published: '2008-01-15'
 column_slug: seriousfun

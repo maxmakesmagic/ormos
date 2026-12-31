@@ -2,7 +2,6 @@
 id: 2bmc58ch
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-10-peter-szigeti-vs-brian-kibler
 title: 'Round 10: Peter Szigeti vs. Brian Kibler'
 published: null
 column_slug: null

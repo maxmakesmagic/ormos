@@ -2,7 +2,6 @@
 id: ax77r7kz
 kind: event
 lang: en
-path: /en/events/2013/warsaw13/grand-prix-warsaw-2013-trials
 title: Grand Prix Warsaw 2013 Trials
 published: null
 column_slug: null

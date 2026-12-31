@@ -2,7 +2,6 @@
 id: f8g3q5gp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-18-fan-the-flames
 title: 'Round 18: Fan the Flames'
 published: '2006-12-01'
 column_slug: event-coverage

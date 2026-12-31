@@ -2,7 +2,6 @@
 id: b5w0wp0y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-01-round-3-feature-match
 title: Round 3 Feature Match
 published: '2014-03-01'
 column_slug: event-coverage

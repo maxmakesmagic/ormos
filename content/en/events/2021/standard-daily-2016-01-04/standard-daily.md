@@ -2,7 +2,6 @@
 id: xf6177c6
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2016-01-04/standard-daily
 title: Standard Daily
 published: '2016-01-04'
 column_slug: null

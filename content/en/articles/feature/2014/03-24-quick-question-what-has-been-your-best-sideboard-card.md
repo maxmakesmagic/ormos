@@ -2,7 +2,6 @@
 id: pxngkzce
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-quick-question-what-has-been-your-best-sideboard-card
 title: QUICK QUESTION - WHAT HAS BEEN YOUR BEST SIDEBOARD CARD?
 published: '2014-03-24'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zx027702
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2003-pro-tour-yokohama
 title: Live Coverage of 2003 Pro Tour Yokohama
 published: null
 column_slug: event-coverage

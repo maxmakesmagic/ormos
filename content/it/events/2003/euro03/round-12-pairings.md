@@ -2,7 +2,6 @@
 id: gv5n931c
 kind: event
 lang: it
-path: /it/events/2003/euro03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

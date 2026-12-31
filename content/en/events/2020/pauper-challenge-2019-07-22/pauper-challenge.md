@@ -2,7 +2,6 @@
 id: 997mtkw0
 kind: event
 lang: en
-path: /en/events/2020/pauper-challenge-2019-07-22/pauper-challenge
 title: Pauper Challenge
 published: '2019-07-22'
 column_slug: null

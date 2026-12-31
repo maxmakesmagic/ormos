@@ -2,7 +2,6 @@
 id: mf68ny70
 kind: article
 lang: en
-path: /en/articles/decks/2013/12-13-kentarou-yamamoto-mono-black-devotion
 title: Kentarou Yamamoto Mono-black Devotion
 published: '2013-12-13'
 column_slug: decks

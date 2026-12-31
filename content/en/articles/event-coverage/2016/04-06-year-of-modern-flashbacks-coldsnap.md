@@ -2,7 +2,6 @@
 id: f0erw4ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-06-year-of-modern-flashbacks-coldsnap
 title: 'Year of Modern Flashbacks: Coldsnap'
 published: '2016-04-06'
 column_slug: event-coverage

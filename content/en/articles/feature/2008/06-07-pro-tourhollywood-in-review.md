@@ -2,7 +2,6 @@
 id: kz1m0vft
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-07-pro-tourhollywood-in-review
 title: Pro Tour–Hollywood in Review
 published: '2008-06-07'
 column_slug: feature

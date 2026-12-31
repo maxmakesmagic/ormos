@@ -2,7 +2,6 @@
 id: chw31s06
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-28-magic-online-championship-coverage-round-2-pairings
 title: Magic Online Championship Coverage Round 2 Pairings
 published: '2014-03-28'
 column_slug: event-coverage

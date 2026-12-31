@@ -2,7 +2,6 @@
 id: qpfht0fn
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7kef9yy1
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-24-frontier-magic
 title: Frontier Magic
 published: '2010-05-24'
 column_slug: feature

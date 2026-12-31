@@ -2,7 +2,6 @@
 id: b500tqkq
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/04-19-servants
 title: Servants
 published: '2017-04-19'
 column_slug: magic-story

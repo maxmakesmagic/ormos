@@ -2,7 +2,6 @@
 id: banjv1vw
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-2-pairings
 title: Round 2 Pairings
 published: '2019-01-09'
 column_slug: null

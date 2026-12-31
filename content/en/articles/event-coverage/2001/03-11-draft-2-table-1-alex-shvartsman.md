@@ -2,7 +2,6 @@
 id: tnkjhdv1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/03-11-draft-2-table-1-alex-shvartsman
 title: 'Draft 2, Table 1: Alex Shvartsman'
 published: '2001-03-11'
 column_slug: event-coverage

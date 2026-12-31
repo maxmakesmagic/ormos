@@ -2,7 +2,6 @@
 id: v0c6ay01
 kind: article
 lang: en
-path: /en/articles/arcana/2012/06-25-krenkos-goons-2
 title: Krenko's Goons
 published: '2012-06-25'
 column_slug: arcana

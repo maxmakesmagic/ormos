@@ -2,7 +2,6 @@
 id: q83scd4s
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-30-communications-theory
 title: Communications Theory
 published: '2013-12-30'
 column_slug: makingmagic

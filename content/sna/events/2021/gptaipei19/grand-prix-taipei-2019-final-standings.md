@@ -2,7 +2,6 @@
 id: mggfyfhn
 kind: event
 lang: sna
-path: /sna/events/2021/gptaipei19/grand-prix-taipei-2019-final-standings
 title: Grand Prix Taipei 2019 Final Standings
 published: '2019-06-10'
 column_slug: null

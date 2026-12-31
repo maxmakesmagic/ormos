@@ -2,7 +2,6 @@
 id: pax63ad8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-07-live-coverage-of-2004-grand-prix-helsinki-13
 title: Live Coverage of 2004 Grand Prix Helsinki
 published: '2004-11-07'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: av5g5xv6
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-01-grand-prixgothenburg-event-information
 title: Grand Prix–Gothenburg Event Information
 published: '2010-07-01'
 column_slug: feature

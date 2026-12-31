@@ -2,7 +2,6 @@
 id: kr0qn0pd
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-9-standings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 9 Standings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: x9t9m8av
 kind: event
 lang: it
-path: /it/events/2017/gpbol17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-05-06'
 column_slug: null

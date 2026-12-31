@@ -2,7 +2,6 @@
 id: efthy0sd
 kind: event
 lang: ja
-path: /ja/events/2002/jpevents/big-cup-event-coverage
 title: Big Cup Event Coverage
 published: '2002-05-03'
 column_slug: null

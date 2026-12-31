@@ -2,7 +2,6 @@
 id: w0f5dm36
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-canada-national-championship-coverage
 title: 2002 Canada National Championship Coverage
 published: null
 column_slug: event-coverage

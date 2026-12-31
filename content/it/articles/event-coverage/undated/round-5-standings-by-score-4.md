@@ -2,7 +2,6 @@
 id: ccjd8wgm
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-5-standings-by-score-4
 title: Round 5 Standings (by Score)
 published: null
 column_slug: event-coverage

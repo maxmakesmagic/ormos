@@ -2,7 +2,6 @@
 id: d09n3gm8
 kind: event
 lang: nl
-path: /nl/events/2012/gporl12/grand-prix-orlando-round-1-pairings
 title: Grand Prix Orlando Round 1 Pairings
 published: '2012-01-14'
 column_slug: null

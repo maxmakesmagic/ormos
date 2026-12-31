@@ -2,7 +2,6 @@
 id: d6st8ez5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-18-pro-touraustin-top-extended-deck-lists
 title: 'Pro Tour–Austin: Top Extended Deck Lists'
 published: '2009-10-18'
 column_slug: event-coverage

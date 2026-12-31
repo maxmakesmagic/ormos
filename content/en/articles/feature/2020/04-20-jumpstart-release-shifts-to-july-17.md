@@ -2,7 +2,6 @@
 id: ktz9s4k0
 kind: article
 lang: en
-path: /en/articles/feature/2020/04-20-jumpstart-release-shifts-to-july-17
 title: Jumpstart Release Shifts to July 17
 published: '2020-04-20'
 column_slug: feature

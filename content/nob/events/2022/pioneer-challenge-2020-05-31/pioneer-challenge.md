@@ -2,7 +2,6 @@
 id: 1cgt92x1
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-challenge-2020-05-31/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-05-31'
 column_slug: null

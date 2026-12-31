@@ -2,7 +2,6 @@
 id: jbw1yfrn
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-13-how-to-get-through-a-day-of-judging
 title: How to Get Through a Day of Judging
 published: '2009-07-13'
 column_slug: feature

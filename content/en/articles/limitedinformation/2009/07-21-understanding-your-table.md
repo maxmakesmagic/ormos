@@ -2,7 +2,6 @@
 id: n8jer5qp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/07-21-understanding-your-table
 title: Understanding Your Table
 published: '2009-07-21'
 column_slug: limitedinformation

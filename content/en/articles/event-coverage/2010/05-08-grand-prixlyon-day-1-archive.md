@@ -2,7 +2,6 @@
 id: 12qbfhcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-08-grand-prixlyon-day-1-archive
 title: 'Grand Prix–Lyon: Day 1 Archive'
 published: '2010-05-08'
 column_slug: event-coverage

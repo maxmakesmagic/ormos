@@ -2,7 +2,6 @@
 id: 9sq8f494
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-07-walking-the-planes-going-pro
 title: 'Walking the Planes: Going Pro'
 published: '2012-12-07'
 column_slug: arcana

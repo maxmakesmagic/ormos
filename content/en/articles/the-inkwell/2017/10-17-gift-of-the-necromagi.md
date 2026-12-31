@@ -2,7 +2,6 @@
 id: j131q4wx
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2017/10-17-gift-of-the-necromagi
 title: Gift of the Necromagi
 published: '2017-10-17'
 column_slug: the-inkwell

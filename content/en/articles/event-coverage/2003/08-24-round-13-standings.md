@@ -2,7 +2,6 @@
 id: 5a4z5yy6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-13-standings
 title: Round 13 Standings
 published: '2003-08-24'
 column_slug: event-coverage

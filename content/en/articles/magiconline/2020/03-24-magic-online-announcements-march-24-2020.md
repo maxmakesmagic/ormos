@@ -2,7 +2,6 @@
 id: jw8bh229
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/03-24-magic-online-announcements-march-24-2020
 title: Magic Online Announcements, March 24, 2020
 published: '2020-03-24'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5yg5fkr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-2-results
 title: Round 2 Results
 published: '2003-05-08'
 column_slug: event-coverage

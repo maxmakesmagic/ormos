@@ -2,7 +2,6 @@
 id: hjrt41r1
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-02-13/vintage-daily
 title: Vintage Daily
 published: '2017-02-13'
 column_slug: null

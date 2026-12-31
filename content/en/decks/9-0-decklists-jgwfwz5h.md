@@ -2,7 +2,6 @@
 id: jgwfwz5h
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-jgwfwz5h
 title: 9-0 DECKLISTS
 published: 2014-10-05
 event_code: null

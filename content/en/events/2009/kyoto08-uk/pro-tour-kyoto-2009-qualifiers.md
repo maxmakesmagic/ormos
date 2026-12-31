@@ -2,7 +2,6 @@
 id: 6e396qz8
 kind: event
 lang: en
-path: /en/events/2009/kyoto08-uk/pro-tour-kyoto-2009-qualifiers
 title: Pro Tour Kyoto 2009 - Qualifiers
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rn1w30x0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-4-ollie-schneider-vs-amiel-tenenbaum
 title: 'Round 4: Ollie Schneider vs. Amiel Tenenbaum'
 published: '2002-08-13'
 column_slug: event-coverage

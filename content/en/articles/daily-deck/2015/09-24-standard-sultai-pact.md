@@ -2,7 +2,6 @@
 id: 983sax26
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-24-standard-sultai-pact
 title: Standard Sultai Pact
 published: '2015-09-24'
 column_slug: daily-deck

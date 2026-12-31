@@ -2,7 +2,6 @@
 id: kd84qcnn
 kind: article
 lang: de
-path: /de/articles/feature/2002/09-23-preparing-for-the-onslaught
 title: Vorbereitung für den Aufmarsch
 published: '2002-10-01'
 column_slug: feature

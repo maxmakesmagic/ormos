@@ -2,7 +2,6 @@
 id: xc4s0t7g
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/06-21-developing-modern
 title: Developing Modern
 published: '2013-06-21'
 column_slug: latestdevelopments

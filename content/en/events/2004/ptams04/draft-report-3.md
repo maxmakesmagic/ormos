@@ -2,7 +2,6 @@
 id: 739gcmpy
 kind: event
 lang: en
-path: /en/events/2004/ptams04/draft-report-3
 title: 'Draft Report:'
 published: null
 column_slug: null

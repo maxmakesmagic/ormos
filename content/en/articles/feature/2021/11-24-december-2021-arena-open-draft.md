@@ -2,7 +2,6 @@
 id: 7cnpfmfm
 kind: article
 lang: en
-path: /en/articles/feature/2021/11-24-december-2021-arena-open-draft
 title: 'December 2021 Arena Open: Draft'
 published: '2021-11-24'
 column_slug: feature

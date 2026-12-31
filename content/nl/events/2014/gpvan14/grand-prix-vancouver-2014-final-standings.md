@@ -2,7 +2,6 @@
 id: 9fsnf6z5
 kind: event
 lang: nl
-path: /nl/events/2014/gpvan14/grand-prix-vancouver-2014-final-standings
 title: Grand Prix Vancouver 2014 Final Standings
 published: '2014-01-26'
 column_slug: null

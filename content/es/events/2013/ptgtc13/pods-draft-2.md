@@ -2,7 +2,6 @@
 id: jytnp9db
 kind: event
 lang: es
-path: /es/events/2013/ptgtc13/pods-draft-2
 title: 'Pods: Draft 2'
 published: '2013-02-16'
 column_slug: null

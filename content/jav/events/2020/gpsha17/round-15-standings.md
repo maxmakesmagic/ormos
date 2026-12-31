@@ -2,7 +2,6 @@
 id: q4gkwp4g
 kind: event
 lang: jav
-path: /jav/events/2020/gpsha17/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2017-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fwwx9yfc
 kind: event
 lang: en
-path: /en/events/2014/gporl14/drafting-with-harry-corvese
 title: DRAFTING WITH HARRY CORVESE
 published: '2014-10-05'
 column_slug: null

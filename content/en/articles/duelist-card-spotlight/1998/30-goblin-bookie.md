@@ -2,7 +2,6 @@
 id: fbcb28ff
 kind: article
 lang: en
-path: /en/articles/duelist-card-spotlight/1998/30-goblin-bookie
 title: Goblin Bookie
 published: '1998'
 column_slug: duelist-card-spotlight

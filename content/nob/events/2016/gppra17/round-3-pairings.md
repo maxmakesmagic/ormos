@@ -2,7 +2,6 @@
 id: 109yams9
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-01-28'
 column_slug: null

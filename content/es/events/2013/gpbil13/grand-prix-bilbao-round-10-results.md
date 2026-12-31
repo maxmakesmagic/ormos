@@ -2,7 +2,6 @@
 id: j8y21q85
 kind: event
 lang: es
-path: /es/events/2013/gpbil13/grand-prix-bilbao-round-10-results
 title: Grand Prix Bilbao Round 10 Results
 published: '2013-01-20'
 column_slug: null

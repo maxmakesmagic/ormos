@@ -2,7 +2,6 @@
 id: bjpqyk2s
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-29-a-quick-chat-with-zhou-quan
 title: A QUICK CHAT WITH ZHOU QUAN
 published: '2014-03-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: kb1kpvfg
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/11-21-formats-under-siege-on-siege-rhinos-modern-and-standard
 title: 'Formats Under Siege: On Siege Rhinos, Modern, and Standard'
 published: '2014-11-21'
 column_slug: top-decks

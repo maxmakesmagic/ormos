@@ -2,7 +2,6 @@
 id: xzdcxy2c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/11-09-keep-it-simple-sometimes
 title: Keep it Simple, Sometimes
 published: '2012-11-09'
 column_slug: latestdevelopments

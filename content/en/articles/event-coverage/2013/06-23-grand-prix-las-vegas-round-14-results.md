@@ -2,7 +2,6 @@
 id: fnfcstdj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/06-23-grand-prix-las-vegas-round-14-results
 title: Grand Prix Las Vegas Round 14 Results
 published: '2013-06-23'
 column_slug: event-coverage

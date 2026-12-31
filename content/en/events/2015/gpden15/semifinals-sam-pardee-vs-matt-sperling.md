@@ -2,7 +2,6 @@
 id: vjb0mm2h
 kind: event
 lang: en
-path: /en/events/2015/gpden15/semifinals-sam-pardee-vs-matt-sperling
 title: 'SEMIFINALS: SAM PARDEE VS. MATT SPERLING'
 published: '2015-01-04'
 column_slug: null

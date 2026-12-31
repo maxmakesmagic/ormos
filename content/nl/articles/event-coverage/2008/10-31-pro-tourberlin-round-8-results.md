@@ -2,7 +2,6 @@
 id: ek3w1vys
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/10-31-pro-tourberlin-round-8-results
 title: Pro Tour–Berlin Round 8 Results
 published: '2008-10-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4g1jnh3s
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-10-26'
 column_slug: null

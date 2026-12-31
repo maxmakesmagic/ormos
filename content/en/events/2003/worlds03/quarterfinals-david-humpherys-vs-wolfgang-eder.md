@@ -2,7 +2,6 @@
 id: hh1ja6n1
 kind: event
 lang: en
-path: /en/events/2003/worlds03/quarterfinals-david-humpherys-vs-wolfgang-eder
 title: 'Quarterfinals: David Humpherys vs. Wolfgang Eder'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bq3tk1v1
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7zxc7xwe
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/05-13-new-standard-synergies
 title: New Standard Synergies
 published: '2016-05-13'
 column_slug: top-decks

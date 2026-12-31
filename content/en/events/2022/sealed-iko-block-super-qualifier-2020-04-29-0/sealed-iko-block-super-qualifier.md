@@ -2,7 +2,6 @@
 id: ddwfct1d
 kind: event
 lang: en
-path: /en/events/2022/sealed-iko-block-super-qualifier-2020-04-29-0/sealed-iko-block-super-qualifier
 title: Sealed IKO Block Super Qualifier
 published: '2020-04-29'
 column_slug: null

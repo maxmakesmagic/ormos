@@ -2,7 +2,6 @@
 id: 5r3vcn3q
 kind: article
 lang: en
-path: /en/articles/arcana/2002/02-12-chinese-art
 title: Chinese art
 published: '2002-02-12'
 column_slug: arcana

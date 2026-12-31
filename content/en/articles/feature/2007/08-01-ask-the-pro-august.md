@@ -2,7 +2,6 @@
 id: w3qfyvhy
 kind: article
 lang: en
-path: /en/articles/feature/2007/08-01-ask-the-pro-august
 title: 'Ask the Pro: August'
 published: '2007-08-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: v4xm7zm5
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/08-21-look-ma-no-mana
 title: Look Ma, No Mana
 published: '2002-08-21'
 column_slug: uncommonknowledge

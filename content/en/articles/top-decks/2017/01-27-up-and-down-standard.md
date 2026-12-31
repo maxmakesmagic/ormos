@@ -2,7 +2,6 @@
 id: s34spw6m
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/01-27-up-and-down-standard
 title: Up and Down Standard
 published: '2017-01-27'
 column_slug: top-decks

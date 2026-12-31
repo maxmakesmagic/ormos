@@ -2,7 +2,6 @@
 id: hgmsqr8t
 kind: event
 lang: it
-path: /it/events/2012/gplis12/grand-prix-lisbon-round-11-results
 title: Grand Prix Lisbon Round 11 Results
 published: '2012-12-02'
 column_slug: null

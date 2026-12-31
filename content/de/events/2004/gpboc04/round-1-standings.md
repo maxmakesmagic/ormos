@@ -2,7 +2,6 @@
 id: 7vb5k9ze
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

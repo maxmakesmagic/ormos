@@ -2,7 +2,6 @@
 id: 6n8js9hs
 kind: event
 lang: de
-path: /de/events/2010/ptsj10/pro-toursan-juan-round-8-pairings
 title: Pro Tour–San Juan Round 8 Pairings
 published: '2010-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fnm93cxk
 kind: event
 lang: es
-path: /es/events/2017/gpman17/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2017-06-03'
 column_slug: null

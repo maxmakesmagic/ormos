@@ -2,7 +2,6 @@
 id: zs67n41y
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/09-19-magic-online-announcements-september-19-2017
 title: Magic Online Announcements September 19, 2017
 published: '2017-09-19'
 column_slug: magiconline

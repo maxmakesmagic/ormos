@@ -2,7 +2,6 @@
 id: 8kp2cybj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-20-round-12-feature-match-brad-nelson-vs-paulo-vitor-damo-da-rosa-standard
 title: 'Round 12 Feature Match: Brad Nelson vs. Paulo Vitor Damo Da Rosa (Standard)'
 published: '2018-05-20'
 column_slug: event-coverage

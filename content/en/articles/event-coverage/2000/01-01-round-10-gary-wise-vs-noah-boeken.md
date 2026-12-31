@@ -2,7 +2,6 @@
 id: 72f7sgae
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-gary-wise-vs-noah-boeken
 title: 'Round 10: Gary Wise vs. Noah Boeken'
 published: '2000-01-01'
 column_slug: event-coverage

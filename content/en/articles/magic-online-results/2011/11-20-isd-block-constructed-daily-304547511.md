@@ -2,7 +2,6 @@
 id: kmfp5301
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-20-isd-block-constructed-daily-304547511
 title: 'ISD Block Constructed Daily #304547511'
 published: '2011-11-20'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: m0qs7jtz
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-quarterfinals-not-a-good-sign
 title: 'Pro Tour–Berlin Quarterfinals: Not a Good Sign'
 published: null
 column_slug: null

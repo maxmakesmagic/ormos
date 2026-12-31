@@ -2,7 +2,6 @@
 id: 3b6s39mp
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/en-avant-vant
 title: En avant vant !
 published: null
 column_slug: null

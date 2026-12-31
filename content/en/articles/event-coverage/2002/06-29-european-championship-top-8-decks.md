@@ -2,7 +2,6 @@
 id: 1f50bp69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-european-championship-top-8-decks
 title: European Championship Top 8 Decks
 published: '2002-06-29'
 column_slug: event-coverage

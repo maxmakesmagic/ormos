@@ -2,7 +2,6 @@
 id: aktt9ww8
 kind: article
 lang: en
-path: /en/articles/feature/2012/12-31-card-of-the-day-january-2013
 title: Card of the Day - January, 2013
 published: '2012-12-31'
 column_slug: feature

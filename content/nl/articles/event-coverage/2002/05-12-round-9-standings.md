@@ -2,7 +2,6 @@
 id: exk5teq3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2002/05-12-round-9-standings
 title: Round 9 Standings
 published: '2002-05-12'
 column_slug: event-coverage

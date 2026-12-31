@@ -2,7 +2,6 @@
 id: qch32v4a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-19-round-1-jinpei-hassaku-vs-masahiko-morita
 title: 'Round 1: Jinpei Hassaku vs. Masahiko Morita'
 published: '2003-06-19'
 column_slug: event-coverage

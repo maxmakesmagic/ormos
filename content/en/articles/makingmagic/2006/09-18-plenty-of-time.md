@@ -2,7 +2,6 @@
 id: qwgc4kef
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/09-18-plenty-of-time
 title: Plenty of Time
 published: '2006-09-18'
 column_slug: makingmagic

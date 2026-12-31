@@ -2,7 +2,6 @@
 id: ehnp9faj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/12-30-stephen-colberts-worst-nightmare
 title: Stephen Colbert’s Worst Nightmare
 published: '2008-12-30'
 column_slug: daily-deck

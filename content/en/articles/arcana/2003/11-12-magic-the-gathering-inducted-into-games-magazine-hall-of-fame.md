@@ -2,7 +2,6 @@
 id: b7zvvnkp
 kind: article
 lang: en
-path: /en/articles/arcana/2003/11-12-magic-the-gathering-inducted-into-games-magazine-hall-of-fame
 title: 'Magic: The Gathering Inducted into Games Magazine Hall of Fame'
 published: '2003-11-12'
 column_slug: arcana

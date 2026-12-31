@@ -2,7 +2,6 @@
 id: s216xmcm
 kind: event
 lang: en
-path: /en/events/2016/gpind16/finals-brandon-burton-naya-burn-vs-rob-pisano-red-green-valakut
 title: 'Finals: Brandon Burton (Naya Burn) vs. Rob Pisano (Red-Green Valakut)'
 published: '2016-08-29'
 column_slug: null

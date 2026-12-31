@@ -2,7 +2,6 @@
 id: 1a3893kd
 kind: event
 lang: it
-path: /it/events/2007/itnat06/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

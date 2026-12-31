@@ -2,7 +2,6 @@
 id: 5jbf3vgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-12-jon-finkel-vs-derek-bruneau
 title: 'Round 12: Jon Finkel vs. Derek Bruneau'
 published: '2003-01-18'
 column_slug: event-coverage

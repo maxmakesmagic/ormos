@@ -2,7 +2,6 @@
 id: r0bqtyvw
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2018-02-28'
 column_slug: null

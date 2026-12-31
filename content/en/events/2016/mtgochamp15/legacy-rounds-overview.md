@@ -2,7 +2,6 @@
 id: p8dm7bkj
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/legacy-rounds-overview
 title: Legacy Rounds Overview
 published: '2016-05-13'
 column_slug: null

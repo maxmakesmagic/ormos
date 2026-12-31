@@ -2,7 +2,6 @@
 id: a5nw88kt
 kind: event
 lang: en
-path: /en/events/2010/gptor10/round-14-standings
 title: Round 14 Standings
 published: '2010-10-23'
 column_slug: null

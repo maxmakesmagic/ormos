@@ -2,7 +2,6 @@
 id: h0pazemq
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch3/2018/03-06-reading-the-designs
 title: Reading the Designs
 published: '2018-03-06'
 column_slug: greatdesignersearch3

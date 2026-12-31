@@ -2,7 +2,6 @@
 id: agfwd238
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/4-vs
 title: 'ラウンド 4: 中村 修平 vs. 森田 雅彦'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: y98j8kfs
 kind: event
 lang: en
-path: /en/events/2013/guadalajara13/grand-prix-guadalajara-event-information
 title: Grand Prix Guadalajara Event Information
 published: null
 column_slug: null

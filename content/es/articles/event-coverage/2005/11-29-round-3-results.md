@@ -2,7 +2,6 @@
 id: 49wcqe4z
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/11-29-round-3-results
 title: Round 3 Results
 published: '2005-11-29'
 column_slug: event-coverage

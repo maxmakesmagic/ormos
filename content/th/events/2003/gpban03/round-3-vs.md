@@ -2,7 +2,6 @@
 id: 62pkv5dx
 kind: event
 lang: th
-path: /th/events/2003/gpban03/round-3-vs
 title: 'Round 3: สุขุม VS โคโซ'
 published: null
 column_slug: null

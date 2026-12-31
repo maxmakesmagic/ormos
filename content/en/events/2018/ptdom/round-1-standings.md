@@ -2,7 +2,6 @@
 id: 3rmpja0n
 kind: event
 lang: en
-path: /en/events/2018/ptdom/round-1-standings
 title: Round 1 Standings
 published: '2018-05-30'
 column_slug: null

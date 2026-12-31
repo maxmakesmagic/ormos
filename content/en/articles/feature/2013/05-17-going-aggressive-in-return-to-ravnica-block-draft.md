@@ -2,7 +2,6 @@
 id: x3n0h02z
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-going-aggressive-in-return-to-ravnica-block-draft
 title: Going Aggressive in Return to Ravnica Block Draft
 published: '2013-05-17'
 column_slug: feature

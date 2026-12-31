@@ -2,7 +2,6 @@
 id: tf2nev8v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-day-2-blog-archive
 title: Day 2 Blog Archive
 published: '2006-01-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bb5120bh
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-12-last-chance-gpt-winners-at-grand-prix-madrid-2015
 title: Last-Chance GPT Winners at Grand Prix Madrid 2015
 published: '2015-09-12'
 column_slug: uncategorised

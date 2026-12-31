@@ -2,7 +2,6 @@
 id: aaf7zepc
 kind: article
 lang: en
-path: /en/articles/feature/2003/01-06-more-drafting-white-in-onslaught
 title: More Drafting White In Onslaught
 published: '2003-01-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k9xsg3v0
 kind: event
 lang: en
-path: /en/events/2005/worlds05/feature-the-top-2-team-profiles
 title: 'Feature: The Top 2 Team Profiles'
 published: null
 column_slug: null

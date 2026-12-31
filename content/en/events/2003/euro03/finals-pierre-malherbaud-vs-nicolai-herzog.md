@@ -2,7 +2,6 @@
 id: j8zp50qz
 kind: event
 lang: en
-path: /en/events/2003/euro03/finals-pierre-malherbaud-vs-nicolai-herzog
 title: 'Finals: Pierre Malherbaud vs. Nicolai Herzog'
 published: null
 column_slug: null

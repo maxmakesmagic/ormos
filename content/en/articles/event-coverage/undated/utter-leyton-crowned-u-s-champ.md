@@ -2,7 +2,6 @@
 id: 3gzttq1s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/utter-leyton-crowned-u-s-champ
 title: Utter-Leyton Crowned U.S. Champ
 published: null
 column_slug: event-coverage

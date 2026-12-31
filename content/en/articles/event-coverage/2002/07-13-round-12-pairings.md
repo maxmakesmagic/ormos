@@ -2,7 +2,6 @@
 id: v5dhja6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-round-12-pairings
 title: Round 12 Pairings
 published: '2002-07-13'
 column_slug: event-coverage

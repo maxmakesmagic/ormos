@@ -2,7 +2,6 @@
 id: 19hhy0yv
 kind: article
 lang: en
-path: /en/articles/arcana/2006/08-01-draft-viewer-coldsnap-at-us-nationals
 title: 'Draft Viewer: Coldsnap at US Nationals'
 published: '2006-08-01'
 column_slug: arcana

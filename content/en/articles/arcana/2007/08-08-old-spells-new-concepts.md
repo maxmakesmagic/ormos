@@ -2,7 +2,6 @@
 id: sadcg7jk
 kind: article
 lang: en
-path: /en/articles/arcana/2007/08-08-old-spells-new-concepts
 title: Old Spells, New Concepts
 published: '2007-08-08'
 column_slug: arcana

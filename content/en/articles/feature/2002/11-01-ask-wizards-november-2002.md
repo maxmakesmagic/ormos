@@ -2,7 +2,6 @@
 id: 473cpng3
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-01-ask-wizards-november-2002
 title: Ask Wizards - November, 2002
 published: '2002-11-01'
 column_slug: feature

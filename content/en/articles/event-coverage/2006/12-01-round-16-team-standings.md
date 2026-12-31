@@ -2,7 +2,6 @@
 id: xf8gzdts
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-16-team-standings
 title: Round 16 Team Standings
 published: '2006-12-01'
 column_slug: event-coverage

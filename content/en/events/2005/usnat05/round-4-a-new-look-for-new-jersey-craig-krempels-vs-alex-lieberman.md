@@ -2,7 +2,6 @@
 id: 2awpw0mc
 kind: event
 lang: en
-path: /en/events/2005/usnat05/round-4-a-new-look-for-new-jersey-craig-krempels-vs-alex-lieberman
 title: 'Round 4: A New Look for New Jersey: Craig Krempels vs. Alex Lieberman'
 published: null
 column_slug: null

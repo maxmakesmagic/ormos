@@ -2,7 +2,6 @@
 id: 9gpktb9a
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-magic-online-december-dozen
 title: 'Video Feature: Magic Online December Dozen'
 published: '2010-12-10'
 column_slug: null

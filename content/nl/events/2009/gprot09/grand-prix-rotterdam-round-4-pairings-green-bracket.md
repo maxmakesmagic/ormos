@@ -2,7 +2,6 @@
 id: nq2779vp
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-4-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 4 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

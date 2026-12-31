@@ -2,7 +2,6 @@
 id: bfx8xgp0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-11-round-4-results
 title: Round 4 Results
 published: '2018-05-11'
 column_slug: event-coverage

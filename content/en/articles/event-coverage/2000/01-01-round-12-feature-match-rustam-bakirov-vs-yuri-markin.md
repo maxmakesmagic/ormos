@@ -2,7 +2,6 @@
 id: yxscq46g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-rustam-bakirov-vs-yuri-markin
 title: 'Round 12 Feature Match: Rustam Bakirov vs. Yuri Markin'
 published: '2000-01-01'
 column_slug: event-coverage

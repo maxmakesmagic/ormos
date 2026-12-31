@@ -2,7 +2,6 @@
 id: 25ttvkh6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-01-grand-prix-prague-round-14-pairings
 title: Grand Prix Prague Round 14 Pairings
 published: '2013-09-01'
 column_slug: event-coverage

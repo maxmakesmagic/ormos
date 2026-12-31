@@ -2,7 +2,6 @@
 id: n0008kvn
 kind: event
 lang: en
-path: /en/events/2002/gpnagoya02/grand-prix-nagoya-finals-s-s-d-vs-p-s-2
 title: 'Grand Prix Nagoya Finals: S.S.D. vs. P.S.2'
 published: null
 column_slug: null

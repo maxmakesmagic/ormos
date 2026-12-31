@@ -2,7 +2,6 @@
 id: 9gyq1tbw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/big-cup-deck-analysis-top-8-decks
 title: Big Cup Deck Analysis –Top 8 Decks
 published: null
 column_slug: event-coverage

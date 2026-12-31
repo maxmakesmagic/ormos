@@ -2,7 +2,6 @@
 id: 2p1cyp1r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-18-top-8-decklists
 title: Top 8 Decklists
 published: '2007-11-18'
 column_slug: event-coverage

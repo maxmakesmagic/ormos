@@ -2,7 +2,6 @@
 id: 5dmygmqr
 kind: event
 lang: en
-path: /en/events/2004/atlanta05/pro-tour-tm-atlanta-05-qualifiers-2
 title: Pro Tour TM –Atlanta 05 Qualifiers
 published: null
 column_slug: null

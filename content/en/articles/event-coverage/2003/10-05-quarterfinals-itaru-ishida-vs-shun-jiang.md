@@ -2,7 +2,6 @@
 id: mxxk7z7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-quarterfinals-itaru-ishida-vs-shun-jiang
 title: 'Quarterfinals: Itaru Ishida vs. Shun Jiang'
 published: '2003-10-05'
 column_slug: event-coverage

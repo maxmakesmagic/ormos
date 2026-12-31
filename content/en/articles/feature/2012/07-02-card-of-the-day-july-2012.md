@@ -2,7 +2,6 @@
 id: dtzxnvvm
 kind: article
 lang: en
-path: /en/articles/feature/2012/07-02-card-of-the-day-july-2012
 title: Card of the Day - July, 2012
 published: '2012-07-02'
 column_slug: feature

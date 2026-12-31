@@ -2,7 +2,6 @@
 id: 7ses9paf
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/01-01-the-first-dci-floor-rules
 title: The First DCI Floor Rules
 published: '2005-01-01'
 column_slug: saturdayschool

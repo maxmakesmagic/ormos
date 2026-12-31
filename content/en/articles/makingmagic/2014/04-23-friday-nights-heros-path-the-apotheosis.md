@@ -2,7 +2,6 @@
 id: vg10296a
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-23-friday-nights-heros-path-the-apotheosis
 title: 'Friday Nights: Hero''s Path – "The Apotheosis"'
 published: '2014-04-23'
 column_slug: makingmagic

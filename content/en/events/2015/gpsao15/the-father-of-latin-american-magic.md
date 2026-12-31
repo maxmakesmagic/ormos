@@ -2,7 +2,6 @@
 id: d55ac574
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/the-father-of-latin-american-magic
 title: The Father of Latin American Magic
 published: '2015-05-02'
 column_slug: null

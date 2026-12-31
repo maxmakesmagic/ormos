@@ -2,7 +2,6 @@
 id: kccbyt5f
 kind: event
 lang: en
-path: /en/events/2003/gpyok03/finals-kazuki-kato-vs-shu-komuro
 title: 'Finals: Kazuki Kato vs. Shu Komuro'
 published: null
 column_slug: null

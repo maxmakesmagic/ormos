@@ -2,7 +2,6 @@
 id: wmsc6gbg
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-5
 title: 'Feature Match - Round 5:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: abkahwy2
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-08-fate-reforged-ptq-vancouver
 title: Fate Reforged PTQ Vancouver
 published: '2014-10-08'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 2wph41fx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-pairings-by-player
 title: Round 4 Pairings by Player
 published: '2015-12-18'
 column_slug: event-coverage

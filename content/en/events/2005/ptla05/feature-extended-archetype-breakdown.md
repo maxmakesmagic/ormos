@@ -2,7 +2,6 @@
 id: zcnx5q61
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-extended-archetype-breakdown
 title: 'Feature: Extended Archetype Breakdown'
 published: null
 column_slug: null

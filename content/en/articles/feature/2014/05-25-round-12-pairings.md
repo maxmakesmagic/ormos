@@ -2,7 +2,6 @@
 id: ernnamzc
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-25-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2014-05-25'
 column_slug: feature

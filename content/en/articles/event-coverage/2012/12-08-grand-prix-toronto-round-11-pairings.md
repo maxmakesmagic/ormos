@@ -2,7 +2,6 @@
 id: 6brx7qj1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-08-grand-prix-toronto-round-11-pairings
 title: Grand Prix Toronto Round 11 Pairings
 published: '2012-12-08'
 column_slug: event-coverage

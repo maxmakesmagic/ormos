@@ -2,7 +2,6 @@
 id: 84qmv58d
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-11-results
 title: ROUND 11 RESULTS
 published: '2016-10-04'
 column_slug: null

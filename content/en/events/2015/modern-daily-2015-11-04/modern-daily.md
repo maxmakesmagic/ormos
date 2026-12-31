@@ -2,7 +2,6 @@
 id: jexs3248
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-11-04/modern-daily
 title: Modern Daily
 published: '2015-11-04'
 column_slug: null

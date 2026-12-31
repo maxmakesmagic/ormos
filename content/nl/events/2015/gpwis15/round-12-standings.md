@@ -2,7 +2,6 @@
 id: ytebfqm2
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-10-12'
 column_slug: null

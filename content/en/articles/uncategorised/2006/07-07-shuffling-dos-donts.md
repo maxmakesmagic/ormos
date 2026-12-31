@@ -2,7 +2,6 @@
 id: 6cf70spb
 kind: article
 lang: en
-path: /en/articles/uncategorised/2006/07-07-shuffling-dos-donts
 title: Shuffling Dos & Don’ts
 published: '2006-07-07'
 column_slug: uncategorised

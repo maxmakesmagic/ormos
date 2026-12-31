@@ -2,7 +2,6 @@
 id: f446dger
 kind: article
 lang: en
-path: /en/articles/level-one/2015/08-10-the-sideboard
 title: The Sideboard
 published: '2015-08-10'
 column_slug: level-one

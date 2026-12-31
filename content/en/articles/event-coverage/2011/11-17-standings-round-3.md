@@ -2,7 +2,6 @@
 id: 2htn4rqf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-standings-round-3
 title: Standings Round 3
 published: '2011-11-17'
 column_slug: event-coverage

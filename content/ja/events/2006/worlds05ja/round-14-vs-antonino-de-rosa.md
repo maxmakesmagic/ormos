@@ -2,7 +2,6 @@
 id: ztezdknv
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-14-vs-antonino-de-rosa
 title: 'Round 14: 中村 修平(大阪) vs. Antonino De Rosa(アメリカ)'
 published: null
 column_slug: null

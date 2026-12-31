@@ -2,7 +2,6 @@
 id: m7vrj9tj
 kind: event
 lang: pt
-path: /pt/events/2002/gpbar02/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

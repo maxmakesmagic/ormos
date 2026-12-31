@@ -2,7 +2,6 @@
 id: 9cr1xzdk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-michelle-bush-vs-kamiel-cornelissen
 title: 'Round 4 Feature Match: Michelle Bush vs. Kamiel Cornelissen'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d1s1ehvr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-draft-2-pods
 title: Draft 2 Pods
 published: '2002-11-23'
 column_slug: event-coverage

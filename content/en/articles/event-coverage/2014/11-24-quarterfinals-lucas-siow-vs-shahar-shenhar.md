@@ -2,7 +2,6 @@
 id: cjt20shq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-24-quarterfinals-lucas-siow-vs-shahar-shenhar
 title: 'QUARTERFINALS: LUCAS SIOW VS. SHAHAR SHENHAR'
 published: '2014-11-24'
 column_slug: event-coverage

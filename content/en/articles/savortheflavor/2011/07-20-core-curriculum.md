@@ -2,7 +2,6 @@
 id: 7hzsejmg
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/07-20-core-curriculum
 title: Core Curriculum
 published: '2011-07-20'
 column_slug: savortheflavor

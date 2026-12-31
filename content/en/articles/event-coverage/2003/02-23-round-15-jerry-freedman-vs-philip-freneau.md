@@ -2,7 +2,6 @@
 id: 949hjy20
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-23-round-15-jerry-freedman-vs-philip-freneau
 title: 'Round 15: Jerry Freedman vs. Philip Freneau'
 published: '2003-02-23'
 column_slug: event-coverage

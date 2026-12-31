@@ -2,7 +2,6 @@
 id: 93ps0a9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-10-pairings
 title: Round 10 Pairings
 published: '2006-08-20'
 column_slug: event-coverage

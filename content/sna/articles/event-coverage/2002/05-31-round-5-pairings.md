@@ -2,7 +2,6 @@
 id: j3saxytn
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/05-31-round-5-pairings
 title: Round 5 Pairings
 published: '2002-05-31'
 column_slug: event-coverage

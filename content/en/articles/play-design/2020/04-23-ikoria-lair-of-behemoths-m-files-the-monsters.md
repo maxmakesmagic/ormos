@@ -2,7 +2,6 @@
 id: b64jttdk
 kind: article
 lang: en
-path: /en/articles/play-design/2020/04-23-ikoria-lair-of-behemoths-m-files-the-monsters
 title: 'Ikoria: Lair of Behemoths M-Files – The Monsters'
 published: '2020-04-23'
 column_slug: play-design

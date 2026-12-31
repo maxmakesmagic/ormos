@@ -2,7 +2,6 @@
 id: 1xcrwe6x
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/05-25-round-7-denniz-rachid-vs-jon-stern
 title: 'ROUND 7: DENNIZ RACHID VS. JON STERN'
 published: '2014-05-25'
 column_slug: uncategorised

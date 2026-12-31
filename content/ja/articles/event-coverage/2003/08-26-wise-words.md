@@ -2,7 +2,6 @@
 id: hk931t8q
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-26-wise-words
 title: Wise Words:投票のススメ
 published: '2003-08-26'
 column_slug: event-coverage

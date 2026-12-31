@@ -2,7 +2,6 @@
 id: pgt8nn50
 kind: event
 lang: tgl
-path: /tgl/events/2004/gpsen04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

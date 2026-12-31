@@ -2,7 +2,6 @@
 id: 2a8b3vxt
 kind: event
 lang: it
-path: /it/events/2004/gpbru04/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 65cv61p8
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-15-community-spotlight-1-15-2009
 title: 'Community Spotlight: 1/15/2009'
 published: '2010-01-15'
 column_slug: feature

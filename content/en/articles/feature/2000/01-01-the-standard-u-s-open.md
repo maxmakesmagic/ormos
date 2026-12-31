@@ -2,7 +2,6 @@
 id: mx0s3079
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-the-standard-u-s-open
 title: The Standard U.S. Open
 published: '2000-01-01'
 column_slug: feature

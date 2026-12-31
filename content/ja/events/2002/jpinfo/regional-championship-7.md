@@ -2,7 +2,6 @@
 id: jm2ze2fj
 kind: event
 lang: ja
-path: /ja/events/2002/jpinfo/regional-championship-7
 title: Regional Championship:関東
 published: '2002-04-01'
 column_slug: null

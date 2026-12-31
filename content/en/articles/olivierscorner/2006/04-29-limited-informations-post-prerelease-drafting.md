@@ -2,7 +2,6 @@
 id: cbdp9enx
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-29-limited-informations-post-prerelease-drafting
 title: 'Limited Informations: Post Prerelease Drafting'
 published: '2006-04-29'
 column_slug: olivierscorner

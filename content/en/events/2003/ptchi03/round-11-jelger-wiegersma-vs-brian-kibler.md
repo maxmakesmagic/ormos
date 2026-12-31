@@ -2,7 +2,6 @@
 id: dfpe6fx3
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-11-jelger-wiegersma-vs-brian-kibler
 title: 'Round 11: Jelger Wiegersma vs. Brian Kibler'
 published: null
 column_slug: null

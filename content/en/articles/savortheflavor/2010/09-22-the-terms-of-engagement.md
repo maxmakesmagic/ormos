@@ -2,7 +2,6 @@
 id: n51j1tw5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/09-22-the-terms-of-engagement
 title: The Terms of Engagement
 published: '2010-09-22'
 column_slug: savortheflavor

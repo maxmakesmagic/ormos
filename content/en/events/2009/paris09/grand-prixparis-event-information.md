@@ -2,7 +2,6 @@
 id: 50f61mhf
 kind: event
 lang: en
-path: /en/events/2009/paris09/grand-prixparis-event-information
 title: Grand Prix–Paris Event Information
 published: '2009-09-10'
 column_slug: null

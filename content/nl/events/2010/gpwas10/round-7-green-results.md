@@ -2,7 +2,6 @@
 id: 43rhedmw
 kind: event
 lang: nl
-path: /nl/events/2010/gpwas10/round-7-green-results
 title: Round 7 Green Results
 published: '2010-05-22'
 column_slug: null

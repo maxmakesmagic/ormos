@@ -2,7 +2,6 @@
 id: zv7ypf94
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-04-01'
 column_slug: null

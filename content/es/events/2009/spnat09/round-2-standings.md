@@ -2,7 +2,6 @@
 id: ndhma1b0
 kind: event
 lang: es
-path: /es/events/2009/spnat09/round-2-standings
 title: Round 2 Standings
 published: '2009-07-18'
 column_slug: null

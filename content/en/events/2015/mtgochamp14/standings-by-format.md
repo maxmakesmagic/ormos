@@ -2,7 +2,6 @@
 id: fvndr9v6
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2015-05-16'
 column_slug: null

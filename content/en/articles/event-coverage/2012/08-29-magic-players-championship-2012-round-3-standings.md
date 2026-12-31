@@ -2,7 +2,6 @@
 id: c0sgjrkh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-29-magic-players-championship-2012-round-3-standings
 title: Magic Players Championship 2012 Round 3 Standings
 published: '2012-08-29'
 column_slug: event-coverage

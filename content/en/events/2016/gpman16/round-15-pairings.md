@@ -2,7 +2,6 @@
 id: va8pyfab
 kind: event
 lang: en
-path: /en/events/2016/gpman16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-05-29'
 column_slug: null

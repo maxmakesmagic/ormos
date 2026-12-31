@@ -2,7 +2,6 @@
 id: a4rpqg46
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-03-magic-online-past-events-archive
 title: Magic Online Past Events Archive
 published: '2014-06-03'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0h0n7ss5
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-pro-tour-born-of-the-gods-round-10-pairings
 title: Pro Tour Born of the Gods Round 10 Pairings
 published: '2014-02-22'
 column_slug: daily-deck

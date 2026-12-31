@@ -2,7 +2,6 @@
 id: pc3edrp4
 kind: event
 lang: de
-path: /de/events/2007/gpstl06/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

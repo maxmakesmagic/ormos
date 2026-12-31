@@ -2,7 +2,6 @@
 id: sxmenqfa
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-08-barbershop-magic
 title: Barbershop Magic
 published: '2009-01-08'
 column_slug: arcana

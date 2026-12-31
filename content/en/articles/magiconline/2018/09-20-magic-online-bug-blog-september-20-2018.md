@@ -2,7 +2,6 @@
 id: sacw45dh
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/09-20-magic-online-bug-blog-september-20-2018
 title: Magic Online Bug Blog September 20, 2018
 published: '2018-09-20'
 column_slug: magiconline

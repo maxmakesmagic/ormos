@@ -2,7 +2,6 @@
 id: qkqyyepd
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-16-pairings
 title: Round 16 Pairings
 published: '2018-02-03'
 column_slug: null

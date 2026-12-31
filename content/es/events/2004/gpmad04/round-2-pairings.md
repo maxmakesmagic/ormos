@@ -2,7 +2,6 @@
 id: jppr89m2
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

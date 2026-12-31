@@ -2,7 +2,6 @@
 id: hzge5s5v
 kind: event
 lang: dan
-path: /dan/events/2020/competitive-standard-constructed-league-2017-09-25/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2017-09-25'
 column_slug: null

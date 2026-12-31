@@ -2,7 +2,6 @@
 id: m3tb38zr
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-02-2010-community-cup-wizards-of-the-coast-team-announced
 title: 2010 Community Cup Wizards of the Coast Team Announced!
 published: '2010-06-02'
 column_slug: feature

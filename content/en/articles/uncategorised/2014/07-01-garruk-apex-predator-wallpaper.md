@@ -2,7 +2,6 @@
 id: 4db3hrzg
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-01-garruk-apex-predator-wallpaper
 title: Garruk, Apex Predator Wallpaper
 published: '2014-07-01'
 column_slug: uncategorised

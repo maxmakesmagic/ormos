@@ -2,7 +2,6 @@
 id: hsf1ez3s
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/12-09-the-december-9-2016-update
 title: The December 9, 2016 Update
 published: '2016-12-09'
 column_slug: daily-magic-update

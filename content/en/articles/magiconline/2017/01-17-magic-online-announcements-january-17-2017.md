@@ -2,7 +2,6 @@
 id: r5zhhwpf
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/01-17-magic-online-announcements-january-17-2017
 title: Magic Online Announcements January 17, 2017
 published: '2017-01-17'
 column_slug: magiconline

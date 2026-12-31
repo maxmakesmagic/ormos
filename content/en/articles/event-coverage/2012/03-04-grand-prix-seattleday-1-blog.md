@@ -2,7 +2,6 @@
 id: evsv09f5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-04-grand-prix-seattleday-1-blog
 title: Grand Prix SeattleDay 1 Blog
 published: '2012-03-04'
 column_slug: event-coverage

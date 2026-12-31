@@ -2,7 +2,6 @@
 id: 8yrapq0f
 kind: article
 lang: en
-path: /en/articles/arcana/2011/02-21-mirrodin-besieged-art-quiz
 title: Mirrodin Besieged Art Quiz
 published: '2011-02-21'
 column_slug: arcana

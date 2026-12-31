@@ -2,7 +2,6 @@
 id: r8d0fsqt
 kind: event
 lang: en
-path: /en/events/2013/gpval13/smarty-marti-vanquishes-valencia
 title: Smarty Marti Vanquishes Valencia
 published: '2013-11-10'
 column_slug: null

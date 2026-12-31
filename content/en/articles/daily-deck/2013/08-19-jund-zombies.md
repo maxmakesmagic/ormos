@@ -2,7 +2,6 @@
 id: jmcdkkxm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-19-jund-zombies
 title: Jund Zombies
 published: '2013-08-19'
 column_slug: daily-deck

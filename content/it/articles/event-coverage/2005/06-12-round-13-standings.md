@@ -2,7 +2,6 @@
 id: pwm1qmxf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-12-round-13-standings
 title: Round 13 Standings
 published: '2005-06-12'
 column_slug: event-coverage

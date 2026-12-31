@@ -2,7 +2,6 @@
 id: a7p94q5y
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-03-wallpaper-of-the-week-wreak-havoc
 title: 'Wallpaper of the Week: Wreak Havoc'
 published: '2006-02-03'
 column_slug: arcana

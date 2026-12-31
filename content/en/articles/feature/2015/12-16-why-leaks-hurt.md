@@ -2,7 +2,6 @@
 id: g1xkjdrg
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-16-why-leaks-hurt
 title: Why Leaks Hurt
 published: '2015-12-16'
 column_slug: feature

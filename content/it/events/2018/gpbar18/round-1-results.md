@@ -2,7 +2,6 @@
 id: 17k4qfgv
 kind: event
 lang: it
-path: /it/events/2018/gpbar18/round-1-results
 title: Round 1 Results
 published: '2018-06-29'
 column_slug: null

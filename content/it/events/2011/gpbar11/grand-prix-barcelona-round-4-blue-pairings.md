@@ -2,7 +2,6 @@
 id: pc5g1ck6
 kind: event
 lang: it
-path: /it/events/2011/gpbar11/grand-prix-barcelona-round-4-blue-pairings
 title: Grand Prix Barcelona Round 4 Blue Pairings
 published: '2011-03-26'
 column_slug: null

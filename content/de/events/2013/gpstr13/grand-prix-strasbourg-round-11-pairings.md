@@ -2,7 +2,6 @@
 id: vmhwy7sb
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-11-pairings
 title: Grand Prix Strasbourg Round 11 Pairings
 published: '2013-04-14'
 column_slug: null

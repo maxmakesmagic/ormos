@@ -2,7 +2,6 @@
 id: x4pjbz78
 kind: event
 lang: dan
-path: /dan/events/2021/competitive-standard-constructed-league-2018-06-11/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2018-06-11'
 column_slug: null

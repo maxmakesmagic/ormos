@@ -2,7 +2,6 @@
 id: saww064t
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/saww064t
 title: 日本選手権レポート
 published: null
 column_slug: event-coverage

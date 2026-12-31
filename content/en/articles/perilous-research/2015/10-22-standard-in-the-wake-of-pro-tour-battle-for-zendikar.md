@@ -2,7 +2,6 @@
 id: kft03kqt
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/10-22-standard-in-the-wake-of-pro-tour-battle-for-zendikar
 title: Standard in the Wake of Pro Tour Battle for Zendikar
 published: '2015-10-22'
 column_slug: perilous-research

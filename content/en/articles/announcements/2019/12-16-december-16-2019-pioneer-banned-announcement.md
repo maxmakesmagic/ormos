@@ -2,7 +2,6 @@
 id: 8vnetzcb
 kind: article
 lang: en
-path: /en/articles/announcements/2019/12-16-december-16-2019-pioneer-banned-announcement
 title: December 16, 2019 Pioneer Banned Announcement
 published: '2019-12-16'
 column_slug: announcements

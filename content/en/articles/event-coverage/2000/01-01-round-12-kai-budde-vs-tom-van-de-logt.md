@@ -2,7 +2,6 @@
 id: 750ach7n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-kai-budde-vs-tom-van-de-logt
 title: 'Round 12: Kai Budde vs. Tom Van de Logt'
 published: '2000-01-01'
 column_slug: event-coverage

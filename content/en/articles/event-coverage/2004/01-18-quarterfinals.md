@@ -2,7 +2,6 @@
 id: 2zma9cjm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-18-quarterfinals
 title: 'Quarterfinals:'
 published: '2004-01-18'
 column_slug: event-coverage

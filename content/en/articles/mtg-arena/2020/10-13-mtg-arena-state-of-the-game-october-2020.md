@@ -2,7 +2,6 @@
 id: h11mk776
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/10-13-mtg-arena-state-of-the-game-october-2020
 title: 'MTG Arena: State of the Game – October 2020'
 published: '2020-10-13'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: a8dy8tht
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-12-standings
 title: Round 12 Standings
 published: '2015-12-18'
 column_slug: event-coverage

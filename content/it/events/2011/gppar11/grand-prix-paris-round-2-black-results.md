@@ -2,7 +2,6 @@
 id: p4da6x35
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-2-black-results
 title: Grand Prix Paris Round 2 Black Results
 published: '2011-02-12'
 column_slug: null

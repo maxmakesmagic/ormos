@@ -2,7 +2,6 @@
 id: r774vqhj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-round-5-slaving-away
 title: 'Round 5: Slaving Away'
 published: '2011-02-10'
 column_slug: event-coverage

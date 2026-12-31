@@ -2,7 +2,6 @@
 id: e1q34kvp
 kind: event
 lang: en
-path: /en/events/2011/worlds11/quarterfinal-reinforcements-not-so-timely
 title: 'Quarterfinal: Reinforcements, not so Timely'
 published: '2011-11-19'
 column_slug: null

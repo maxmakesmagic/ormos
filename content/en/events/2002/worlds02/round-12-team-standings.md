@@ -2,7 +2,6 @@
 id: 3a58p90f
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-12-team-standings
 title: Round 12 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b57arnxg
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-24-duel-the-xbox-developers-june-27-3
 title: 'Duel the Xbox Developers: June 27'
 published: '2009-06-24'
 column_slug: feature

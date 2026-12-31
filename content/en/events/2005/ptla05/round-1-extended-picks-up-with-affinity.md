@@ -2,7 +2,6 @@
 id: w4pahv6x
 kind: event
 lang: en
-path: /en/events/2005/ptla05/round-1-extended-picks-up-with-affinity
 title: 'Round 1: Extended Picks Up With Affinity'
 published: null
 column_slug: null

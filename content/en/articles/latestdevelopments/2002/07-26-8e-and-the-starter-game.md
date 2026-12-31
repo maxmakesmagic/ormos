@@ -2,7 +2,6 @@
 id: 7mqa28s8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/07-26-8e-and-the-starter-game
 title: 8E and the Starter Game
 published: '2002-07-26'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: h402bxcc
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/08-10-no-calm-before-the-storm
 title: No Calm Before the ’Storm
 published: '2006-08-10'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: wq8xskxs
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/11-24-building-on-a-budget-affinity
 title: Building On A Budget - Affinity
 published: '2003-11-24'
 column_slug: buildingonabudget

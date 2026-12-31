@@ -2,7 +2,6 @@
 id: 9tnj2kwd
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/quarterfinals-jens-thoren-vs-osyp-lebedowicz
 title: 'Quarterfinals: Jens Thoren vs. Osyp Lebedowicz'
 published: null
 column_slug: null

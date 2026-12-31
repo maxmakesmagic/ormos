@@ -2,7 +2,6 @@
 id: 4cycsx5p
 kind: event
 lang: en
-path: /en/events/2021/pioneer-league-2021-04-01/pioneer-league
 title: Pioneer League
 published: '2021-04-01'
 column_slug: null

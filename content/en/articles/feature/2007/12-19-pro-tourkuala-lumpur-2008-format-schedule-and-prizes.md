@@ -2,7 +2,6 @@
 id: p3xmzhs9
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-19-pro-tourkuala-lumpur-2008-format-schedule-and-prizes
 title: Pro Tour–Kuala Lumpur 2008 Format, Schedule, and Prizes
 published: '2007-12-19'
 column_slug: feature

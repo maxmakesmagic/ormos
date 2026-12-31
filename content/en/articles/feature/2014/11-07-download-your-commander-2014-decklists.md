@@ -2,7 +2,6 @@
 id: ns8g9364
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-07-download-your-commander-2014-decklists
 title: Download Your Commander 2014 Decklists
 published: '2014-11-07'
 column_slug: feature

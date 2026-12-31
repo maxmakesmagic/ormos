@@ -2,7 +2,6 @@
 id: vvr8jmr1
 kind: event
 lang: en
-path: /en/events/2011/worlds11/round-8-dooming-the-dragonmaster
 title: 'Round 8: Dooming the Dragonmaster'
 published: '2011-11-18'
 column_slug: null

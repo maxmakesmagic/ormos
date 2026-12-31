@@ -2,7 +2,6 @@
 id: 4rkqe9z1
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/12-05-followed-footsteps-gasps-guards-and-gods
 title: 'Followed Footsteps: Gasps, Guards, and Gods'
 published: '2005-12-05'
 column_slug: buildingonabudget

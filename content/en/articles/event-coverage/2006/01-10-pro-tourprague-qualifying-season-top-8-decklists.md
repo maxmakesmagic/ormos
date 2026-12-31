@@ -2,7 +2,6 @@
 id: 5ea7std4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-10-pro-tourprague-qualifying-season-top-8-decklists
 title: 'Pro Tour–Prague Qualifying Season: Top 8 Decklists'
 published: '2006-01-10'
 column_slug: event-coverage

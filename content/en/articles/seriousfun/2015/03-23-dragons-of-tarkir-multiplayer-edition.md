@@ -2,7 +2,6 @@
 id: nw5vd27e
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/03-23-dragons-of-tarkir-multiplayer-edition
 title: 'Dragons of Tarkir: Multiplayer Edition'
 published: '2015-03-23'
 column_slug: seriousfun

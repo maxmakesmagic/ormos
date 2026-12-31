@@ -2,7 +2,6 @@
 id: dk9jhyke
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-4-pairings
 title: Round 4 Pairings
 published: '2007-03-10'
 column_slug: event-coverage

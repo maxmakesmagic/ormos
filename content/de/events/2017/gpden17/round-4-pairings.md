@@ -2,7 +2,6 @@
 id: zayn72r9
 kind: event
 lang: de
-path: /de/events/2017/gpden17/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-08-19'
 column_slug: null

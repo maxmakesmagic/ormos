@@ -2,7 +2,6 @@
 id: vbvrb2bj
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-lifetime-by-event-type
 title: 'Pro Tour Gatecrash Statistics: Lifetime by Event Type'
 published: null
 column_slug: null

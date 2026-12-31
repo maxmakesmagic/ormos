@@ -2,7 +2,6 @@
 id: w8eqnxkw
 kind: event
 lang: en
-path: /en/events/2002/gptam02/draft-2-frank-hernandez
 title: 'Draft 2: Frank Hernandez'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nsq4a3pd
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2020-03-11/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-03-11'
 column_slug: null

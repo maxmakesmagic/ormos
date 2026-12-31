@@ -2,7 +2,6 @@
 id: 24wxmb6r
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/06-26-draft-roe-roe-roe-boosters-premier-135119610
 title: 'Draft ROE ROE ROE Boosters Premier #135119610'
 published: '2010-06-26'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: qdtz2cxz
 kind: event
 lang: en
-path: /en/events/2016/gptai16/day-1-undefeated-analysis
 title: Day 1 Undefeated Analysis
 published: '2016-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: re1vhn2v
 kind: event
 lang: en
-path: /en/events/2002/worlds02/vintage-booster-draft
 title: Vintage Booster Draft
 published: null
 column_slug: null

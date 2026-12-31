@@ -2,7 +2,6 @@
 id: vs6k87zd
 kind: event
 lang: en
-path: /en/events/2015/gpsao15/deck-tech-pedro-carvalhos-abzan
 title: 'Deck Tech: Pedro Carvalho''s Abzan'
 published: '2015-05-03'
 column_slug: null

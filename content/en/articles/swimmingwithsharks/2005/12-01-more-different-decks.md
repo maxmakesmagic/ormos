@@ -2,7 +2,6 @@
 id: 6hyykgva
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/12-01-more-different-decks
 title: More Different Decks
 published: '2005-12-01'
 column_slug: swimmingwithsharks

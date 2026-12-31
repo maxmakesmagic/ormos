@@ -2,7 +2,6 @@
 id: ytgjf0p0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-22-jeskai-control-at-worlds
 title: Jeskai Control at Worlds
 published: '2015-01-22'
 column_slug: daily-deck

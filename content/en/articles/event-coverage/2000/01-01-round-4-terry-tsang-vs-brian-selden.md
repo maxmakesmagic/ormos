@@ -2,7 +2,6 @@
 id: 0xmq07j1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-terry-tsang-vs-brian-selden
 title: 'Round 4: Terry Tsang vs. Brian Selden'
 published: '2000-01-01'
 column_slug: event-coverage

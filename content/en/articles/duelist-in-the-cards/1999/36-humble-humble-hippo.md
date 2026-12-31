@@ -2,7 +2,6 @@
 id: dbf59f55
 kind: article
 lang: en
-path: /en/articles/duelist-in-the-cards/1999/36-humble-humble-hippo
 title: 'Humble Humble Hippo: Playing on Autopilot Can Cost You'
 published: '1999'
 column_slug: duelist-in-the-cards

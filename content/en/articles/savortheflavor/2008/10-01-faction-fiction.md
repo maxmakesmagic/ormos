@@ -2,7 +2,6 @@
 id: 2ws93d7s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/10-01-faction-fiction
 title: Faction + Fiction
 published: '2008-10-01'
 column_slug: savortheflavor

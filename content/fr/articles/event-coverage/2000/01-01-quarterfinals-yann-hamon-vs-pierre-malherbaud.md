@@ -2,7 +2,6 @@
 id: rdts35fc
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-quarterfinals-yann-hamon-vs-pierre-malherbaud
 title: Quarterfinals - Yann Hamon vs. Pierre Malherbaud
 published: '2000-01-01'
 column_slug: event-coverage

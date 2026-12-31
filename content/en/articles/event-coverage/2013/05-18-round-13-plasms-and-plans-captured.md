@@ -2,7 +2,6 @@
 id: yn33wnm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-round-13-plasms-and-plans-captured
 title: 'Round 13: Plasms and Plans Captured'
 published: '2013-05-18'
 column_slug: event-coverage

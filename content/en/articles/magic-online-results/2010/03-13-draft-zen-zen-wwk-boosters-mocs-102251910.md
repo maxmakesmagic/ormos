@@ -2,7 +2,6 @@
 id: zw894dvq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-13-draft-zen-zen-wwk-boosters-mocs-102251910
 title: 'Draft ZEN ZEN WWK Boosters MOCS #102251910'
 published: '2010-03-13'
 column_slug: magic-online-results

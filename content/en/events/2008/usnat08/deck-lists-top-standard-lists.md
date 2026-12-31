@@ -2,7 +2,6 @@
 id: ak8zkbd8
 kind: event
 lang: en
-path: /en/events/2008/usnat08/deck-lists-top-standard-lists
 title: 'Deck Lists: Top Standard Lists'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nmzeb2j1
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-16-qualifiers-for-pro-tour-nagoya-2011
 title: Qualifiers for Pro Tour Nagoya 2011
 published: '2010-12-16'
 column_slug: feature

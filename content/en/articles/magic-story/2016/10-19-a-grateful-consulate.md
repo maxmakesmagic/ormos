@@ -2,7 +2,6 @@
 id: 0rj5fzpf
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/10-19-a-grateful-consulate
 title: A Grateful Consulate
 published: '2016-10-19'
 column_slug: magic-story

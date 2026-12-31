@@ -2,7 +2,6 @@
 id: gk6y0g2s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-29-heartless-demons
 title: Heartless Demons
 published: '2013-05-29'
 column_slug: daily-deck

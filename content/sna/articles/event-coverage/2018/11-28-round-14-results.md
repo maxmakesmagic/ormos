@@ -2,7 +2,6 @@
 id: kekmy7f1
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-14-results
 title: Round 14 Results
 published: '2018-11-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 91kdkwbg
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-13-magic-the-puzzling-puzzle-within-a-puzzle
 title: 'Magic: the Puzzling - Puzzle Within a Puzzle!'
 published: '2004-12-13'
 column_slug: feature

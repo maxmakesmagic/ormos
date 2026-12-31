@@ -2,7 +2,6 @@
 id: vajewd15
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-semifinals-gerry-thompson-vs-conrad-kolos
 title: Semifinals – Gerry Thompson vs Conrad Kolos
 published: '2010-11-20'
 column_slug: event-coverage

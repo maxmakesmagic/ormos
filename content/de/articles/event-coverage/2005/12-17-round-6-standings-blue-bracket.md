@@ -2,7 +2,6 @@
 id: 2m3hhzhm
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-6-standings-blue-bracket
 title: Round 6 Standings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

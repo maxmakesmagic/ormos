@@ -2,7 +2,6 @@
 id: r0depzaq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-31-video-deck-tech-jund-with-eric-froehlich
 title: 'Video Deck Tech: Jund with Eric Froehlich'
 published: '2013-07-31'
 column_slug: event-coverage

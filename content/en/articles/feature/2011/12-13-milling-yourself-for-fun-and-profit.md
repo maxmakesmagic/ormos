@@ -2,7 +2,6 @@
 id: km6kr67g
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-13-milling-yourself-for-fun-and-profit
 title: Milling Yourself for Fun and Profit
 published: '2011-12-13'
 column_slug: feature

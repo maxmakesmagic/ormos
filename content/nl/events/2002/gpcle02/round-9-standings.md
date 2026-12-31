@@ -2,7 +2,6 @@
 id: 3pgf5154
 kind: event
 lang: nl
-path: /nl/events/2002/gpcle02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: e4m2hxwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-7-justin-west-vs-chris-nadebaum
 title: 'Round 7: Justin West vs. Chris Nadebaum'
 published: '2002-11-23'
 column_slug: event-coverage

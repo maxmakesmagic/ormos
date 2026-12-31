@@ -2,7 +2,6 @@
 id: kgd1sarw
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-05-24'
 column_slug: null

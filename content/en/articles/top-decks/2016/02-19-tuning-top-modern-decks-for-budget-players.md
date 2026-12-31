@@ -2,7 +2,6 @@
 id: by2hn84s
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/02-19-tuning-top-modern-decks-for-budget-players
 title: Tuning Top Modern Decks for Budget Players
 published: '2016-02-19'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 28yn6z0y
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/the-few-the-new-the-platinum
 title: The Few, The New, The Platinum
 published: '2015-10-16'
 column_slug: null

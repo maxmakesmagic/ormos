@@ -2,7 +2,6 @@
 id: 77q63dwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-01-semifinal-draft-illuminati-vs-phoque-foundation
 title: 'Semifinal Draft: Illuminati vs. Phoque Foundation'
 published: '2003-06-01'
 column_slug: event-coverage

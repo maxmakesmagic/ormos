@@ -2,7 +2,6 @@
 id: jk0tkxnj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-7-pods
 title: Round 7 Pods
 published: '2007-02-10'
 column_slug: event-coverage

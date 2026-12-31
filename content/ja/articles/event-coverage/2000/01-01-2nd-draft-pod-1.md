@@ -2,7 +2,6 @@
 id: rqfsrg23
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-2nd-draft-pod-1
 title: '2nd Draft:Pod #1'
 published: '2000-01-01'
 column_slug: event-coverage

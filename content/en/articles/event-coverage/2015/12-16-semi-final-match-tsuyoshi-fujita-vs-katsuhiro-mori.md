@@ -2,7 +2,6 @@
 id: g2gz9b7z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semi-final-match-tsuyoshi-fujita-vs-katsuhiro-mori
 title: '>Semi-Final Match: Tsuyoshi Fujita vs. Katsuhiro Mori'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hvwhbk30
 kind: event
 lang: ja
-path: /ja/events/2002/worlds02/carlos-romao-vs-tuomas-kotiranta
 title: '準々決勝: Carlos Romao vs. Tuomas Kotiranta'
 published: null
 column_slug: null

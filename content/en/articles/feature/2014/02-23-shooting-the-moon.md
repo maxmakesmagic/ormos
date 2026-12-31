@@ -2,7 +2,6 @@
 id: h4srr4a9
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-shooting-the-moon
 title: SHOOTING THE MOON
 published: '2014-02-23'
 column_slug: feature

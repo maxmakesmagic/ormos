@@ -2,7 +2,6 @@
 id: er22nxdx
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

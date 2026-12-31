@@ -2,7 +2,6 @@
 id: aws9vam9
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/day-1-blog-archive-grand-prixboston
 title: Day 1 Blog Archive - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zt0y8j62
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-13-standings
 title: Grand Prix Pittsburgh Round 13 Standings
 published: '2013-03-24'
 column_slug: event-coverage

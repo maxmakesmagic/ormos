@@ -2,7 +2,6 @@
 id: gsfy3h3j
 kind: event
 lang: es
-path: /es/events/2018/gpsan18/round-8-standings
 title: Round 8 Standings
 published: '2018-03-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vjm3y3dk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-8-ben-rubin-vs-david-humpherys
 title: 'Round 8: Ben Rubin vs. David Humpherys'
 published: '2003-03-22'
 column_slug: event-coverage

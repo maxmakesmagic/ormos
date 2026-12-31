@@ -2,7 +2,6 @@
 id: 6bj4kmbs
 kind: event
 lang: en
-path: /en/events/2003/engnat03/round-12-quentin-martin-vs-michael-groves
 title: 'Round 12: Quentin Martin vs Michael Groves'
 published: null
 column_slug: null

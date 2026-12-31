@@ -2,7 +2,6 @@
 id: dna20w3w
 kind: event
 lang: nl
-path: /nl/events/2011/gppit11/grand-prix-pittsburgh-2011-round-4-results
 title: Grand Prix Pittsburgh 2011 - Round 4 Results
 published: '2011-08-27'
 column_slug: null

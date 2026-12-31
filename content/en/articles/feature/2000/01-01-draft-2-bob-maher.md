@@ -2,7 +2,6 @@
 id: 5caddpaa
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-2-bob-maher
 title: 'Draft 2: Bob Maher'
 published: '2000-01-01'
 column_slug: feature

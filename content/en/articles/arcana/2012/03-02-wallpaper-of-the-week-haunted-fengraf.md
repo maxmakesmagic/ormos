@@ -2,7 +2,6 @@
 id: 859bz947
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-02-wallpaper-of-the-week-haunted-fengraf
 title: 'Wallpaper of the Week: Haunted Fengraf'
 published: '2012-03-02'
 column_slug: arcana

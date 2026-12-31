@@ -2,7 +2,6 @@
 id: gzcjnnny
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-18-magic-2010-game-day-standard-9
 title: 'Magic 2010 Game Day: Standard'
 published: '2009-08-18'
 column_slug: event-coverage

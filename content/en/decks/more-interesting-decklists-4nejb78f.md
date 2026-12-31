@@ -2,7 +2,6 @@
 id: 4nejb78f
 kind: deck
 lang: en
-path: /en/decks/more-interesting-decklists-4nejb78f
 title: MORE INTERESTING DECKLISTS
 published: 2014-08-10
 event_code: null

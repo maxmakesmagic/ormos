@@ -2,7 +2,6 @@
 id: gkshc33a
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/09-01-magic-online-announcements-september-1-2015
 title: Magic Online Announcements September 1, 2015
 published: '2015-09-01'
 column_slug: magiconline

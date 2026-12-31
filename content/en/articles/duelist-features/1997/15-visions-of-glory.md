@@ -2,7 +2,6 @@
 id: 7a30fd39
 kind: article
 lang: en
-path: /en/articles/duelist-features/1997/15-visions-of-glory
 title: 'Visions of Glory: The Making of Mirage Jr.'
 published: '1997'
 column_slug: duelist-features

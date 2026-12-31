@@ -2,7 +2,6 @@
 id: mrxm1a3r
 kind: event
 lang: ind
-path: /ind/events/2011/gpsha11/grand-prix-shanghai-2011-round-3-standings
 title: Grand Prix Shanghai 2011 - Round 3 Standings
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 97yr0x04
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-prague-2016
 title: GRAND PRIX PRAGUE 2016
 published: null
 column_slug: event-coverage

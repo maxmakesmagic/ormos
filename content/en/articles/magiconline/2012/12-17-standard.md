@@ -2,7 +2,6 @@
 id: ed7xbtvy
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/12-17-standard
 title: Standard
 published: '2012-12-17'
 column_slug: magiconline

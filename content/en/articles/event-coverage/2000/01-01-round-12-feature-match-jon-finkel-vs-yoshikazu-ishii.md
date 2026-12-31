@@ -2,7 +2,6 @@
 id: x9179gka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-feature-match-jon-finkel-vs-yoshikazu-ishii
 title: 'Round 12 Feature Match: Jon Finkel vs. Yoshikazu Ishii'
 published: '2000-01-01'
 column_slug: event-coverage

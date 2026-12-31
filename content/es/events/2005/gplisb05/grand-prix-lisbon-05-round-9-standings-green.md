@@ -2,7 +2,6 @@
 id: 962gcf8w
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-9-standings-green
 title: Grand Prix Lisbon 05 - Round 9 Standings (Green)
 published: null
 column_slug: null

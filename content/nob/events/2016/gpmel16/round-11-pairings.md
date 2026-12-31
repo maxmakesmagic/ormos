@@ -2,7 +2,6 @@
 id: 971tx2x8
 kind: event
 lang: nob
-path: /nob/events/2016/gpmel16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-03-07'
 column_slug: null

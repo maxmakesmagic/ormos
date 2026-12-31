@@ -2,7 +2,6 @@
 id: sv17vj90
 kind: event
 lang: de
-path: /de/events/2006/gernat06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

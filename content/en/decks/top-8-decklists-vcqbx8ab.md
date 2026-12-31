@@ -2,7 +2,6 @@
 id: vcqbx8ab
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-vcqbx8ab
 title: TOP 8 DECKLISTS
 published: 2015-01-05
 event_code: null

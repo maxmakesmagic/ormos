@@ -2,7 +2,6 @@
 id: mahk18yc
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-2-results
 title: Grand Prix Singapore 05 - Round 2 Results
 published: null
 column_slug: null

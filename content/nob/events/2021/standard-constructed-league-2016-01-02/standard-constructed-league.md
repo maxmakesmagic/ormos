@@ -2,7 +2,6 @@
 id: yfmmhebh
 kind: event
 lang: nob
-path: /nob/events/2021/standard-constructed-league-2016-01-02/standard-constructed-league
 title: Standard Constructed League
 published: '2016-01-02'
 column_slug: null

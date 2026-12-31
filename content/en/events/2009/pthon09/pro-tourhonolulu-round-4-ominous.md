@@ -2,7 +2,6 @@
 id: gpn9egf6
 kind: event
 lang: en
-path: /en/events/2009/pthon09/pro-tourhonolulu-round-4-ominous
 title: 'Pro Tour–Honolulu Round 4: Ominous!'
 published: '2009-06-05'
 column_slug: null

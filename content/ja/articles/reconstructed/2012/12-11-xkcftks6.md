@@ -2,7 +2,6 @@
 id: xkcftks6
 kind: article
 lang: ja
-path: /ja/articles/reconstructed/2012/12-11-xkcftks6
 title: 汚濁の時間だ！
 published: '2012-12-11'
 column_slug: reconstructed

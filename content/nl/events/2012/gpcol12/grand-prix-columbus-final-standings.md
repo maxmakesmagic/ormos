@@ -2,7 +2,6 @@
 id: 3m7edcwb
 kind: event
 lang: nl
-path: /nl/events/2012/gpcol12/grand-prix-columbus-final-standings
 title: Grand Prix Columbus Final Standings
 published: '2012-07-22'
 column_slug: null

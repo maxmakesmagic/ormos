@@ -2,7 +2,6 @@
 id: s6mefk7f
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2014-11-30'
 column_slug: null

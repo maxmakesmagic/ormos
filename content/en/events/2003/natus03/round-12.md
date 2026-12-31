@@ -2,7 +2,6 @@
 id: fq49rvzd
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-12
 title: 'Round 12:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nt1dc1h0
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-8-standings-4
 title: Round 8 Standings
 published: null
 column_slug: null

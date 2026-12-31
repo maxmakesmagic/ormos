@@ -2,7 +2,6 @@
 id: hzrrrt7k
 kind: event
 lang: en
-path: /en/events/2017/gpind17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-08-26'
 column_slug: null

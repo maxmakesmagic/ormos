@@ -2,7 +2,6 @@
 id: xtx9ngt1
 kind: event
 lang: de
-path: /de/events/2010/gppor10/round-7-standings
 title: Round 7 Standings
 published: '2010-09-11'
 column_slug: null

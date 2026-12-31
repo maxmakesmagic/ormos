@@ -2,7 +2,6 @@
 id: c7hxee86
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/05-31-a-modern-approach-part-2
 title: A Modern Approach, Part 2
 published: '2021-05-31'
 column_slug: makingmagic

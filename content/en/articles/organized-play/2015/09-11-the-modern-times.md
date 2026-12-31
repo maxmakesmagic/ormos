@@ -2,7 +2,6 @@
 id: y1z903q3
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/09-11-the-modern-times
 title: The Modern Times
 published: '2015-09-11'
 column_slug: organized-play

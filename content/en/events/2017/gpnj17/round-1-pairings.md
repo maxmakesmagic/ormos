@@ -2,7 +2,6 @@
 id: skjs5g7p
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2017-03-11'
 column_slug: null

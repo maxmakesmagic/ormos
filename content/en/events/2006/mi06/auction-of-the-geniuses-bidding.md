@@ -2,7 +2,6 @@
 id: 592fq4e6
 kind: event
 lang: en
-path: /en/events/2006/mi06/auction-of-the-geniuses-bidding
 title: Auction of the Geniuses Bidding
 published: null
 column_slug: null

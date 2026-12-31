@@ -2,7 +2,6 @@
 id: pfyb45rp
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2006/05-24-hellbent-hellbent-for-threshold
 title: Hellbent, Hellbent for Threshold!
 published: '2006-05-24'
 column_slug: savortheflavor

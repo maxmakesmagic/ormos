@@ -2,7 +2,6 @@
 id: r0hd324c
 kind: event
 lang: it
-path: /it/events/2018/gppro18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-08-17'
 column_slug: null

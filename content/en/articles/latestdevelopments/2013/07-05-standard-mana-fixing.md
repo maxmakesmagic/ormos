@@ -2,7 +2,6 @@
 id: 8he1er4b
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/07-05-standard-mana-fixing
 title: Standard Mana Fixing
 published: '2013-07-05'
 column_slug: latestdevelopments

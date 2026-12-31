@@ -2,7 +2,6 @@
 id: pmvdsksw
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-16-pairings
 title: Grand Prix Nagoya Round 16 Pairings
 published: '2012-12-09'
 column_slug: null

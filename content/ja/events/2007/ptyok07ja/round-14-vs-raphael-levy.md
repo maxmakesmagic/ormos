@@ -2,7 +2,6 @@
 id: gnx9nbfa
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-14-vs-raphael-levy
 title: Round 14 :藤田 剛史（大阪） vs. Raphael Levy（スウェーデン）
 published: null
 column_slug: null

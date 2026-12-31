@@ -2,7 +2,6 @@
 id: x72dyzc9
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-9-pairings
 title: 'Grand Prix–Kuala Lumpur: Round 9 Pairings'
 published: '2010-03-14'
 column_slug: null

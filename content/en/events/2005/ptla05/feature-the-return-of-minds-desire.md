@@ -2,7 +2,6 @@
 id: bnqd5zd7
 kind: event
 lang: en
-path: /en/events/2005/ptla05/feature-the-return-of-minds-desire
 title: 'Feature: The Return of Mind''s Desire'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n39186a9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/antoine-ruel-hall-of-fame-top-players
 title: ANTOINE RUEL - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

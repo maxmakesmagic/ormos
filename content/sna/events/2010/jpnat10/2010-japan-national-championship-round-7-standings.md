@@ -2,7 +2,6 @@
 id: 8805276a
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/2010-japan-national-championship-round-7-standings
 title: 2010 Japan National Championship Round 7 Standings
 published: '2010-07-02'
 column_slug: null

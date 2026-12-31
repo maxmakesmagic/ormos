@@ -2,7 +2,6 @@
 id: 820q60c2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-22-finals-koutarou-ootsuka-vs-osamu-fujita
 title: 'Finals: Koutarou Ootsuka vs. Osamu Fujita'
 published: '2003-06-22'
 column_slug: event-coverage

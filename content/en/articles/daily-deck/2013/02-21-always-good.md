@@ -2,7 +2,6 @@
 id: 7c49r49g
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-21-always-good
 title: Always Good!
 published: '2013-02-21'
 column_slug: daily-deck

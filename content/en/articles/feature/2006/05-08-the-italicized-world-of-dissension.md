@@ -2,7 +2,6 @@
 id: t5qhympv
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-08-the-italicized-world-of-dissension
 title: The Italicized World of Dissension
 published: '2006-05-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g5tx69k0
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists
 title: 'Magic: The Gathering Commander Decklists'
 published: '2011-06-14'
 column_slug: arcana

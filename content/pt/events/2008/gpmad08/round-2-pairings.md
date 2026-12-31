@@ -2,7 +2,6 @@
 id: 7jm3dnb5
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b9eyw2w3
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/standings-round-1
 title: Standings Round 1
 published: '2008-09-13'
 column_slug: null

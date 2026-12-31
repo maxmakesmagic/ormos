@@ -2,7 +2,6 @@
 id: fz46jg0w
 kind: article
 lang: en
-path: /en/articles/learningcurve/2004/01-28-my-first-prerelease
 title: My First Prerelease…
 published: '2004-01-28'
 column_slug: learningcurve

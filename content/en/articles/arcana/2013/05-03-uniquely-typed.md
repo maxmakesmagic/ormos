@@ -2,7 +2,6 @@
 id: 77dw1wnt
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-03-uniquely-typed
 title: Uniquely Typed
 published: '2013-05-03'
 column_slug: arcana

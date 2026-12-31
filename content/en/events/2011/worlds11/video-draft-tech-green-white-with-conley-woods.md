@@ -2,7 +2,6 @@
 id: 90q3ye6x
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-draft-tech-green-white-with-conley-woods
 title: 'Video Draft Tech: Green-white with Conley Woods'
 published: '2011-11-18'
 column_slug: null

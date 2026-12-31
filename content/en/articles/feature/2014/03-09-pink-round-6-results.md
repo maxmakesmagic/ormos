@@ -2,7 +2,6 @@
 id: w3appv5y
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-6-results
 title: PINK ROUND 6 RESULTS
 published: '2014-03-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6znd7vr6
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-2-feature-match-derek-mcclasky-vs-j-vanderwielen
 title: 'Round 2 Feature Match: Derek McClasky vs. J Vanderwielen'
 published: null
 column_slug: null

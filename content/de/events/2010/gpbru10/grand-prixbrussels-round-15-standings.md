@@ -2,7 +2,6 @@
 id: 29gkn1r1
 kind: event
 lang: de
-path: /de/events/2010/gpbru10/grand-prixbrussels-round-15-standings
 title: 'Grand Prix–Brussels: Round 15 Standings'
 published: '2010-03-28'
 column_slug: null

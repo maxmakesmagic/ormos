@@ -2,7 +2,6 @@
 id: fbj8wr2p
 kind: article
 lang: en
-path: /en/articles/uncategorised/2009/06-08-agents-of-artifice-fan-art-contest-winners-announced
 title: Agents of Artifice Fan Art Contest Winners Announced
 published: '2009-06-08'
 column_slug: uncategorised

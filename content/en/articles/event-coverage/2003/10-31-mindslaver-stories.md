@@ -2,7 +2,6 @@
 id: rypmwn6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-31-mindslaver-stories
 title: Mindslaver Stories
 published: '2003-10-31'
 column_slug: event-coverage

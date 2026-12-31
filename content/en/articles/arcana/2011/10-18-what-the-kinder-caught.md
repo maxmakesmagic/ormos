@@ -2,7 +2,6 @@
 id: w5nw0r8p
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-18-what-the-kinder-caught
 title: What the Kinder Caught
 published: '2011-10-18'
 column_slug: arcana

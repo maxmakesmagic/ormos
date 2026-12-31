@@ -2,7 +2,6 @@
 id: 962ha81f
 kind: event
 lang: dan
-path: /dan/events/2020/gplyo17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-11-25'
 column_slug: null

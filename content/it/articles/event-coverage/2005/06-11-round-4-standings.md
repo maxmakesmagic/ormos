@@ -2,7 +2,6 @@
 id: b5aak6e0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-4-standings
 title: Round 4 Standings
 published: '2005-06-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4jnywrhx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-04-day-1-player-list
 title: Day 1 Player List
 published: '2006-08-04'
 column_slug: event-coverage

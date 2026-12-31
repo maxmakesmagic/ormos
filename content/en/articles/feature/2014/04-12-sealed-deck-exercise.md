@@ -2,7 +2,6 @@
 id: 4h2xg85t
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-sealed-deck-exercise
 title: SEALED DECK EXERCISE
 published: '2014-04-12'
 column_slug: feature

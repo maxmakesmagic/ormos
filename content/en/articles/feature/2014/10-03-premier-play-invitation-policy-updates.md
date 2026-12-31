@@ -2,7 +2,6 @@
 id: tb2k8fac
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-03-premier-play-invitation-policy-updates
 title: Premier Play Invitation Policy Updates
 published: '2014-10-03'
 column_slug: feature

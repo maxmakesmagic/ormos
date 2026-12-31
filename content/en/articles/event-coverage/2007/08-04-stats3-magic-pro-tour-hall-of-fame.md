@@ -2,7 +2,6 @@
 id: wpvq4pmf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/08-04-stats3-magic-pro-tour-hall-of-fame
 title: 'Stats3 : Magic Pro Tour Hall of Fame'
 published: '2007-08-04'
 column_slug: event-coverage

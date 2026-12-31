@@ -2,7 +2,6 @@
 id: vtmvan1e
 kind: event
 lang: nob
-path: /nob/events/2018/gpla18/round-10-standings
 title: Round 10 Standings
 published: '2018-08-17'
 column_slug: null

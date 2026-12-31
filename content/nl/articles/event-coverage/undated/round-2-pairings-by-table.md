@@ -2,7 +2,6 @@
 id: 5fzrex2v
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-2-pairings-by-table
 title: Round 2 Pairings (by Table)
 published: null
 column_slug: event-coverage

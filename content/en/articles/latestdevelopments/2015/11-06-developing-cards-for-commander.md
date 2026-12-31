@@ -2,7 +2,6 @@
 id: d4msxb0r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/11-06-developing-cards-for-commander
 title: Developing Cards for Commander
 published: '2015-11-06'
 column_slug: latestdevelopments

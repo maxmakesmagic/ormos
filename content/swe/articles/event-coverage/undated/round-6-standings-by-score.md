@@ -2,7 +2,6 @@
 id: ed36ywas
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-6-standings-by-score
 title: Round 6 Standings (by Score)
 published: null
 column_slug: event-coverage

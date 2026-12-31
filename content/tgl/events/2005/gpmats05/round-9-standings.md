@@ -2,7 +2,6 @@
 id: 3bezraa4
 kind: event
 lang: tgl
-path: /tgl/events/2005/gpmats05/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

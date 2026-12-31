@@ -2,7 +2,6 @@
 id: vkrg1hrs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-judge-list
 title: Judge List
 published: '2003-07-13'
 column_slug: event-coverage

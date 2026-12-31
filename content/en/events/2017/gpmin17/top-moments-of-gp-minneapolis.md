@@ -2,7 +2,6 @@
 id: racp48ny
 kind: event
 lang: en
-path: /en/events/2017/gpmin17/top-moments-of-gp-minneapolis
 title: Top Moments of GP Minneapolis
 published: '2017-08-07'
 column_slug: null

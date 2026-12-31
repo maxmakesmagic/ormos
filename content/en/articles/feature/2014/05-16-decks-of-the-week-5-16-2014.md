@@ -2,7 +2,6 @@
 id: qymse817
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-decks-of-the-week-5-16-2014
 title: 'Decks of the Week: 5/16/2014'
 published: '2014-05-16'
 column_slug: feature

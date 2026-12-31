@@ -2,7 +2,6 @@
 id: yw1q1w77
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpchi16/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2016-11-27'
 column_slug: null

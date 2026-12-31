@@ -2,7 +2,6 @@
 id: a8ckdt17
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/05-23-breaking-down-the-decks-of-avacyn-restored-part-two
 title: Breaking Down the Decks of Avacyn Restored, Part Two
 published: '2012-05-23'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 6twxe36n
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-08-magic-online-announcements-july-8-2014
 title: Magic Online Announcements July 8, 2014
 published: '2014-07-08'
 column_slug: magiconline

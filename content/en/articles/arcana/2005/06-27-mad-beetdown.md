@@ -2,7 +2,6 @@
 id: 29mskhnp
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-27-mad-beetdown
 title: Mad Beetdown!
 published: '2005-06-27'
 column_slug: arcana

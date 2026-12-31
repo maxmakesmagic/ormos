@@ -2,7 +2,6 @@
 id: 0kj8pj30
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-19-era-of-enlightenment
 title: Era of Enlightenment
 published: '2022-01-19'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 6qqy1mw6
 kind: event
 lang: en
-path: /en/events/2010/branat10/day-1-coverage
 title: Day 1 Coverage
 published: '2010-09-18'
 column_slug: null

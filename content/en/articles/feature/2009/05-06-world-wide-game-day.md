@@ -2,7 +2,6 @@
 id: gcx7p10m
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-06-world-wide-game-day
 title: World Wide Game Day
 published: '2009-05-06'
 column_slug: feature

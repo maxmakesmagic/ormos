@@ -2,7 +2,6 @@
 id: fdg1yqrj
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2011-campeonato-nacional-ecuador
 title: 2011 Campeonato Nacional Ecuador
 published: null
 column_slug: event-coverage

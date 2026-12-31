@@ -2,7 +2,6 @@
 id: vj7vx8x9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/08-09-merfolk
 title: Merfolk
 published: '2010-08-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: fv0cq313
 kind: event
 lang: swe
-path: /swe/events/2016/gppra16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-06-11'
 column_slug: null

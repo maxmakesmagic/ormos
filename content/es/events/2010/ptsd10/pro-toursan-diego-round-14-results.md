@@ -2,7 +2,6 @@
 id: 23jgc10a
 kind: event
 lang: es
-path: /es/events/2010/ptsd10/pro-toursan-diego-round-14-results
 title: Pro Tour–San Diego Round 14 Results
 published: '2010-02-20'
 column_slug: null

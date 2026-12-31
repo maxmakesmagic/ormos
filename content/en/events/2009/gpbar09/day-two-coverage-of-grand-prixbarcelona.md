@@ -2,7 +2,6 @@
 id: 6bqqspvp
 kind: event
 lang: en
-path: /en/events/2009/gpbar09/day-two-coverage-of-grand-prixbarcelona
 title: Day Two Coverage of Grand Prix–Barcelona
 published: '2009-05-23'
 column_slug: null

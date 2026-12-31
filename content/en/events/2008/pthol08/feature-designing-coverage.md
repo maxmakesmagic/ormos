@@ -2,7 +2,6 @@
 id: z05axy9p
 kind: event
 lang: en
-path: /en/events/2008/pthol08/feature-designing-coverage
 title: 'Feature: Designing Coverage'
 published: null
 column_slug: null

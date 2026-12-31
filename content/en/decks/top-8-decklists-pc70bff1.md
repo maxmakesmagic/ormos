@@ -2,7 +2,6 @@
 id: pc70bff1
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-pc70bff1
 title: Top 8 Decklists
 published: 2017-07-23
 event_code: null

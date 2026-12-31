@@ -2,7 +2,6 @@
 id: 0rr400pb
 kind: event
 lang: en
-path: /en/events/2005/gpmin05/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

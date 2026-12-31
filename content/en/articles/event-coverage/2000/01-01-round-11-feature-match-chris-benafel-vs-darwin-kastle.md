@@ -2,7 +2,6 @@
 id: k8rrjfs8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-chris-benafel-vs-darwin-kastle
 title: 'Round 11 Feature Match: Chris Benafel vs. Darwin Kastle'
 published: '2000-01-01'
 column_slug: event-coverage

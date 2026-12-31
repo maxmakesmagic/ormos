@@ -2,7 +2,6 @@
 id: 4mdbsds7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2006/06-02-unclear-use-of-card-names-on-deck-lists
 title: Unclear use of card names on deck lists
 published: '2006-06-02'
 column_slug: uncategorised

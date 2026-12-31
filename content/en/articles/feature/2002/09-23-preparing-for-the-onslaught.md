@@ -2,7 +2,6 @@
 id: py01tq0h
 kind: article
 lang: en
-path: /en/articles/feature/2002/09-23-preparing-for-the-onslaught
 title: Preparing for the Onslaught
 published: '2002-09-23'
 column_slug: feature

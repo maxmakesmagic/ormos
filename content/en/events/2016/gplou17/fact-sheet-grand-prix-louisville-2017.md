@@ -2,7 +2,6 @@
 id: n3fzj0wv
 kind: event
 lang: en
-path: /en/events/2016/gplou17/fact-sheet-grand-prix-louisville-2017
 title: FACT SHEET GRAND PRIX LOUISVILLE 2017
 published: null
 column_slug: null

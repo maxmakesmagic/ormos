@@ -2,7 +2,6 @@
 id: ex9n96mv
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/10-18-single-card-strategies-bloodcrazed-neonate
 title: 'Single Card Strategies: Bloodcrazed Neonate'
 published: '2011-10-18'
 column_slug: limitedinformation

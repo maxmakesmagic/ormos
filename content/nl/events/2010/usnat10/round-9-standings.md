@@ -2,7 +2,6 @@
 id: t9jgcdk8
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-9-standings
 title: Round 9 Standings
 published: '2010-08-20'
 column_slug: null

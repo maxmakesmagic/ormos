@@ -2,7 +2,6 @@
 id: kqtmzjq4
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/05-03-interesting-flavors-of-deathmist-raptor
 title: Interesting Flavors of Deathmist Raptor
 published: '2015-05-03'
 column_slug: uncategorised

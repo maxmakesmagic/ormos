@@ -2,7 +2,6 @@
 id: kceddynx
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-10-27/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-10-27'
 column_slug: null

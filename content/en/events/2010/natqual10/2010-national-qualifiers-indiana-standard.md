@@ -2,7 +2,6 @@
 id: tcpe3g4v
 kind: event
 lang: en
-path: /en/events/2010/natqual10/2010-national-qualifiers-indiana-standard
 title: '2010 National Qualifiers: Indiana, Standard'
 published: null
 column_slug: null

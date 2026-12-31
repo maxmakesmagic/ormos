@@ -2,7 +2,6 @@
 id: 3f7ve0d7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/05-13-the-great-marshmallow-peep-experiment
 title: The Great Marshmallow Peep Experiment
 published: '2003-05-13'
 column_slug: seriousfun

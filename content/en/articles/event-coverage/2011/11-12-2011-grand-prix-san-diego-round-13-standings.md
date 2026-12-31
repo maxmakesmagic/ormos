@@ -2,7 +2,6 @@
 id: 518qakt6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-12-2011-grand-prix-san-diego-round-13-standings
 title: 2011 Grand Prix San Diego Round 13 Standings
 published: '2011-11-12'
 column_slug: event-coverage

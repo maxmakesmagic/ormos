@@ -2,7 +2,6 @@
 id: emcsxn2j
 kind: deck
 lang: en
-path: /en/decks/mol392154-emcsxn2j
 title: Magic Online Premier Event Top 8 Decklists (mol392154)
 published: null
 event_code: null

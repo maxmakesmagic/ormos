@@ -2,7 +2,6 @@
 id: 5myetpwd
 kind: event
 lang: it
-path: /it/events/2017/gptur17/final-standings
 title: Final Standings
 published: '2017-09-03'
 column_slug: null

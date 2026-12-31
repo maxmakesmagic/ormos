@@ -2,7 +2,6 @@
 id: 5mtt4ksb
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2007/02-10-day-2-player-list
 title: Day 2 Player List
 published: '2007-02-10'
 column_slug: event-coverage

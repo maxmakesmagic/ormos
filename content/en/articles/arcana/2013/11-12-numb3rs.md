@@ -2,7 +2,6 @@
 id: r3q678qp
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-12-numb3rs
 title: Numb3rs
 published: '2013-11-12'
 column_slug: arcana

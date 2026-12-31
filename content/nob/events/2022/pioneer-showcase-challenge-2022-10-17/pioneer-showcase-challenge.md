@@ -2,7 +2,6 @@
 id: 2ge7y2mt
 kind: event
 lang: nob
-path: /nob/events/2022/pioneer-showcase-challenge-2022-10-17/pioneer-showcase-challenge
 title: Pioneer Showcase Challenge
 published: '2022-10-17'
 column_slug: null

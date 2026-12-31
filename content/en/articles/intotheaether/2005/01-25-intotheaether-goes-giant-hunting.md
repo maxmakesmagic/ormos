@@ -2,7 +2,6 @@
 id: 50h9zxcs
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/01-25-intotheaether-goes-giant-hunting
 title: IntoTheAether Goes Giant Hunting
 published: '2005-01-25'
 column_slug: intotheaether

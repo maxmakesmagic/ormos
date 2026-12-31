@@ -2,7 +2,6 @@
 id: t1wbw5ky
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-13-results
 title: Round 13 Results
 published: '2019-05-17'
 column_slug: null

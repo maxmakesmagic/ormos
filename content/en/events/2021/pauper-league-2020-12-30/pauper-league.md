@@ -2,7 +2,6 @@
 id: c0v1vepp
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2020-12-30/pauper-league
 title: Pauper League
 published: '2020-12-30'
 column_slug: null

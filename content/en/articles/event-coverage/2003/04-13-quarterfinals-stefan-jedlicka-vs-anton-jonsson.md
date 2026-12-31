@@ -2,7 +2,6 @@
 id: 6ymv1ttb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-quarterfinals-stefan-jedlicka-vs-anton-jonsson
 title: 'Quarterfinals: Stefan Jedlicka vs. Anton Jonsson'
 published: '2003-04-13'
 column_slug: event-coverage

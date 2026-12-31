@@ -2,7 +2,6 @@
 id: m8zdnk7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-15-round-1-results
 title: Round 1 Results
 published: '2008-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9rtg7kzb
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-05-mastering-the-bomb
 title: Mastering the Bomb
 published: '2011-04-05'
 column_slug: arcana

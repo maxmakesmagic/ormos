@@ -2,7 +2,6 @@
 id: nyq8g0c6
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

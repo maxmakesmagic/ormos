@@ -2,7 +2,6 @@
 id: r6bxp7m1
 kind: article
 lang: en
-path: /en/articles/viewers-guide/2014/10-31-teams-and-more
 title: Teams and More
 published: '2014-10-31'
 column_slug: viewers-guide

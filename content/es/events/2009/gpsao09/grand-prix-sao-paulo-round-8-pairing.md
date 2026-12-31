@@ -2,7 +2,6 @@
 id: vkbm39hd
 kind: event
 lang: es
-path: /es/events/2009/gpsao09/grand-prix-sao-paulo-round-8-pairing
 title: 'Grand-Prix Sao Paulo: Round 8 Pairing'
 published: '2009-06-13'
 column_slug: null

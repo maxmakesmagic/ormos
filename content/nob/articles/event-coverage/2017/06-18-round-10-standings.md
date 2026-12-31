@@ -2,7 +2,6 @@
 id: ayghp0sa
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nhghc79t
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-11-santiago-chile
 title: Santiago, Chile
 published: '2015-09-11'
 column_slug: feature

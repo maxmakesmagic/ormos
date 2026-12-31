@@ -2,7 +2,6 @@
 id: k143h5nd
 kind: article
 lang: en
-path: /en/articles/feature/2014/07-24-drafting-with-limited-information
 title: Drafting with Limited Information
 published: '2014-07-24'
 column_slug: feature

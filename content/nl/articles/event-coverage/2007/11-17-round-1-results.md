@@ -2,7 +2,6 @@
 id: 5rrb0s8b
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-1-results
 title: Round 1 Results
 published: '2007-11-17'
 column_slug: event-coverage

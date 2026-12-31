@@ -2,7 +2,6 @@
 id: 6csfe004
 kind: event
 lang: en
-path: /en/events/2006/pthon06/feature-up-from-the-ranks-of-the-ptqs
 title: 'Feature: Up from the Ranks of the PTQs'
 published: null
 column_slug: null

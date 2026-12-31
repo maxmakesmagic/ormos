@@ -2,7 +2,6 @@
 id: t6dkt9c6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/08-28-making-limited-feel-different
 title: Making Limited Feel Different
 published: '2015-08-28'
 column_slug: latestdevelopments

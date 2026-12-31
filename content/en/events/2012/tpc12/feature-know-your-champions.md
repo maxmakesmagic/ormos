@@ -2,7 +2,6 @@
 id: j7fxzhv8
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-know-your-champions
 title: 'Feature: Know Your Champions'
 published: '2012-08-31'
 column_slug: null

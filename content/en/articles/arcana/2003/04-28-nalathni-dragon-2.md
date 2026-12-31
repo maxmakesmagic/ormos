@@ -2,7 +2,6 @@
 id: y0ag74wf
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-28-nalathni-dragon-2
 title: Nalathni Dragon
 published: '2003-04-28'
 column_slug: arcana

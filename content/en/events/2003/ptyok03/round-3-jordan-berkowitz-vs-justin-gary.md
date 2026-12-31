@@ -2,7 +2,6 @@
 id: t3djys5k
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-3-jordan-berkowitz-vs-justin-gary
 title: 'Round 3: Jordan Berkowitz vs. Justin Gary'
 published: null
 column_slug: null

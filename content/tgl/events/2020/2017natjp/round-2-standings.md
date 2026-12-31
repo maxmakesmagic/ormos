@@ -2,7 +2,6 @@
 id: ftwdkjek
 kind: event
 lang: tgl
-path: /tgl/events/2020/2017natjp/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-09-09'
 column_slug: null

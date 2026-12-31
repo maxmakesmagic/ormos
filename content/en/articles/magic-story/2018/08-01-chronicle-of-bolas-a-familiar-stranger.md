@@ -2,7 +2,6 @@
 id: 0xqm2jz7
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/08-01-chronicle-of-bolas-a-familiar-stranger
 title: 'Chronicle of Bolas: A Familiar Stranger'
 published: '2018-08-01'
 column_slug: magic-story

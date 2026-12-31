@@ -2,7 +2,6 @@
 id: xjk0bxfp
 kind: article
 lang: en
-path: /en/articles/event-coverage/2016/04-17-statement-on-gp-barcelona-top-8-advancement-issue
 title: Statement on GP Barcelona Top 8 Advancement Issue
 published: '2016-04-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: p85hyemb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gateway-round-4-pairings
 title: Gateway Round 4 Pairings
 published: null
 column_slug: event-coverage

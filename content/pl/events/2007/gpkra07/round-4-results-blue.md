@@ -2,7 +2,6 @@
 id: nvn0npej
 kind: event
 lang: pl
-path: /pl/events/2007/gpkra07/round-4-results-blue
 title: Round 4 Results (Blue)
 published: null
 column_slug: null

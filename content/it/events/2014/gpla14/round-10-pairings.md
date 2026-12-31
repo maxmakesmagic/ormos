@@ -2,7 +2,6 @@
 id: kkkprprn
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2014-10-19'
 column_slug: null

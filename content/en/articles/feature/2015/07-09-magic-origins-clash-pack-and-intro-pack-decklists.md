@@ -2,7 +2,6 @@
 id: a9xr4xkm
 kind: article
 lang: en
-path: /en/articles/feature/2015/07-09-magic-origins-clash-pack-and-intro-pack-decklists
 title: Magic Origins Clash Pack and Intro Pack Decklists
 published: '2015-07-09'
 column_slug: feature

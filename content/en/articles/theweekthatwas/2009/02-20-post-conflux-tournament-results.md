@@ -2,7 +2,6 @@
 id: 0sb1p259
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/02-20-post-conflux-tournament-results
 title: Post- Conflux Tournament Results
 published: '2009-02-20'
 column_slug: theweekthatwas

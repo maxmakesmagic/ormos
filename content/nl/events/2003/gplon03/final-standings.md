@@ -2,7 +2,6 @@
 id: 9g5nc1h2
 kind: event
 lang: nl
-path: /nl/events/2003/gplon03/final-standings
 title: Final Standings
 published: null
 column_slug: null

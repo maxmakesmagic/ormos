@@ -2,7 +2,6 @@
 id: ftgsh3m0
 kind: article
 lang: en
-path: /en/articles/feature/2011/10-24-the-cursed-blade
 title: The Cursed Blade
 published: '2011-10-24'
 column_slug: feature

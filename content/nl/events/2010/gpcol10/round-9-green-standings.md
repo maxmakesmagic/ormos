@@ -2,7 +2,6 @@
 id: qnz8sk84
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-9-green-standings
 title: Round 9 Green Standings
 published: '2010-07-31'
 column_slug: null

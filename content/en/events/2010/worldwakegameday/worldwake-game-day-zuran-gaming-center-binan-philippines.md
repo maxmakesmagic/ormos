@@ -2,7 +2,6 @@
 id: 35zktaxf
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-zuran-gaming-center-binan-philippines
 title: 'Worldwake Game Day: Zuran Gaming Center, Binan, Philippines'
 published: null
 column_slug: null

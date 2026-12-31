@@ -2,7 +2,6 @@
 id: d0jt8rpz
 kind: event
 lang: en
-path: /en/events/2007/usnat07/quarterfinals-grinding-out-a-victory
 title: 'Quarterfinals: Grinding Out a Victory'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nv4fv0vk
 kind: event
 lang: de
-path: /de/events/2011/gernat11/2011-germany-national-championship-round-9-pairings
 title: 2011 Germany National Championship - Round 9 Pairings
 published: '2011-08-13'
 column_slug: null

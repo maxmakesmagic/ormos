@@ -2,7 +2,6 @@
 id: 0f34qv8v
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-round-5-kelvin-chew-vs-craig-wescoe
 title: 'ROUND 5: KELVIN CHEW VS. CRAIG WESCOE'
 published: '2014-05-16'
 column_slug: feature

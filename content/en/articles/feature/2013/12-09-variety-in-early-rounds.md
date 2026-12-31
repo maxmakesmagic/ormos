@@ -2,7 +2,6 @@
 id: yv95pt6t
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-variety-in-early-rounds
 title: VARIETY IN EARLY ROUNDS
 published: '2013-12-09'
 column_slug: feature

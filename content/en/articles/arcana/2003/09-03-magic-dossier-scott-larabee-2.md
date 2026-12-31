@@ -2,7 +2,6 @@
 id: nz8x7ab3
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-03-magic-dossier-scott-larabee-2
 title: 'Magic Dossier: Scott Larabee'
 published: '2003-09-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: qa3w6pj7
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/cards-of-the-day-archive
 title: Cards of the Day Archive
 published: null
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 6q5p31az
 kind: event
 lang: it
-path: /it/events/2011/itnat11/2011-italy-national-championship-round-8-pairings
 title: 2011 Italy National Championship - Round 8 Pairings
 published: '2011-07-30'
 column_slug: null

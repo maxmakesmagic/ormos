@@ -2,7 +2,6 @@
 id: 6f6z95zf
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-7-green-pairings
 title: Grand Prix Lyon Round 7 Green Pairings
 published: '2012-11-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7gmqxypd
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-26-the-swelling-ground
 title: The Swelling Ground
 published: '2010-01-26'
 column_slug: arcana

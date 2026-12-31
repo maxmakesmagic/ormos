@@ -2,7 +2,6 @@
 id: b0d1g70q
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/08-03-playing-around
 title: Playing Around
 published: '2005-08-03'
 column_slug: theplaysthething

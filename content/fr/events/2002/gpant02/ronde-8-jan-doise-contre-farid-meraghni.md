@@ -2,7 +2,6 @@
 id: apb90pm2
 kind: event
 lang: fr
-path: /fr/events/2002/gpant02/ronde-8-jan-doise-contre-farid-meraghni
 title: 'Ronde 8: Jan Doise contre Farid Meraghni'
 published: null
 column_slug: null

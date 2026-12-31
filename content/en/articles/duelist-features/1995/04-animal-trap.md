@@ -2,7 +2,6 @@
 id: 6ae4b84a
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/04-animal-trap
 title: Animal Trap
 published: '1995'
 column_slug: duelist-features

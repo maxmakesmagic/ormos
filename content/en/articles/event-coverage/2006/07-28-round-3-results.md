@@ -2,7 +2,6 @@
 id: 6d4eptv0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-28-round-3-results
 title: Round 3 Results
 published: '2006-07-28'
 column_slug: event-coverage

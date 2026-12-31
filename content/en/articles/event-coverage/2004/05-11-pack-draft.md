@@ -2,7 +2,6 @@
 id: 96gng6cs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-11-pack-draft
 title: Pack Draft
 published: '2004-05-11'
 column_slug: event-coverage

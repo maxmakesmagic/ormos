@@ -2,7 +2,6 @@
 id: hxst0qp5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-17-andrea-santin-vs-eugene-harvey
 title: 'Round 17: Andrea Santin vs. Eugene Harvey'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ahwwj1n1
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-9-ben-rubin-vs-darwin-kastle
 title: 'Round 9: Ben Rubin vs. Darwin Kastle'
 published: null
 column_slug: null

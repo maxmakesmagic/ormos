@@ -2,7 +2,6 @@
 id: zqkmd8pe
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-preview-cards-to-watch
 title: 'Video Preview: Cards to Watch'
 published: '2012-10-19'
 column_slug: feature

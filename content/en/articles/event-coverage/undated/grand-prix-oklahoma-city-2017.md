@@ -2,7 +2,6 @@
 id: 333svy4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-oklahoma-city-2017
 title: Grand Prix Oklahoma City 2017
 published: null
 column_slug: event-coverage

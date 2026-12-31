@@ -2,7 +2,6 @@
 id: 3fta34af
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-syracuse-new-york-play-the-game-read-the-story
 title: 'Rise of the Eldrazi Game Day: Syracuse, New York, Play The Game Read The Story'
 published: null
 column_slug: null

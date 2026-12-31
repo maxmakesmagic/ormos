@@ -2,7 +2,6 @@
 id: xj25a033
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-draft-1-canada-vs-finland
 title: 'Team Draft 1: Canada vs. Finland'
 published: '2000-01-01'
 column_slug: event-coverage

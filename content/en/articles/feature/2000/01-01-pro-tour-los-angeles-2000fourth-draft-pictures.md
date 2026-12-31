@@ -2,7 +2,6 @@
 id: 1x5aa1qx
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-los-angeles-2000fourth-draft-pictures
 title: Pro Tour-Los Angeles 2000Fourth Draft Pictures
 published: '2000-01-01'
 column_slug: feature

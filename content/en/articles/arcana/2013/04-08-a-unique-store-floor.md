@@ -2,7 +2,6 @@
 id: 8xqn5yaf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-08-a-unique-store-floor
 title: A Unique Store Floor
 published: '2013-04-08'
 column_slug: arcana

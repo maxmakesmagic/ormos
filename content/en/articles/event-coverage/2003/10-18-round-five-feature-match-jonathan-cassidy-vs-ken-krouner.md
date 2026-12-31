@@ -2,7 +2,6 @@
 id: bchzkqhg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-five-feature-match-jonathan-cassidy-vs-ken-krouner
 title: 'Round Five Feature Match: Jonathan Cassidy vs. Ken Krouner'
 published: '2003-10-18'
 column_slug: event-coverage

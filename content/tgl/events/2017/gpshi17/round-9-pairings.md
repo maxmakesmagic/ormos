@@ -2,7 +2,6 @@
 id: 8kcw0h3h
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-03-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hq81k5wx
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-17-grand-prix-prague-2013-trials
 title: Grand Prix Prague 2013 Trials
 published: '2013-01-17'
 column_slug: feature

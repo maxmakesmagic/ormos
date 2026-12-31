@@ -2,7 +2,6 @@
 id: vrvegkq6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/07-27-finding-the-right-home
 title: Finding the Right Home
 published: '2010-07-27'
 column_slug: limitedinformation

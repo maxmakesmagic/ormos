@@ -2,7 +2,6 @@
 id: n63hcv7h
 kind: event
 lang: en
-path: /en/events/2006/prague06/pro-tour-prague-info-sheet
 title: Pro Tour Prague Info Sheet
 published: null
 column_slug: null

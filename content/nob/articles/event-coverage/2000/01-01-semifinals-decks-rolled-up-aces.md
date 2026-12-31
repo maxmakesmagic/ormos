@@ -2,7 +2,6 @@
 id: 0sesm11z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/01-01-semifinals-decks-rolled-up-aces
 title: 'Semifinals decks: Rolled-up Aces'
 published: '2000-01-01'
 column_slug: event-coverage

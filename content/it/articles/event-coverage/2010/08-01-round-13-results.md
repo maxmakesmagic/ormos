@@ -2,7 +2,6 @@
 id: 3hpdhydc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-01-round-13-results
 title: Round 13 Results
 published: '2010-08-01'
 column_slug: event-coverage

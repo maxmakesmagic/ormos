@@ -2,7 +2,6 @@
 id: hptjcw82
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-20-apac-lands-i
 title: APAC Lands I
 published: '2002-11-20'
 column_slug: arcana

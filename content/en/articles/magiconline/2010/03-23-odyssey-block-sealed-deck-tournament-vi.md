@@ -2,7 +2,6 @@
 id: s8t42gxa
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/03-23-odyssey-block-sealed-deck-tournament-vi
 title: Odyssey Block Sealed Deck Tournament VI
 published: '2010-03-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5wssy914
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hareruya-latin-2017-18-team-series
 title: Hareruya Latin | 2017-18 Team Series
 published: null
 column_slug: event-coverage

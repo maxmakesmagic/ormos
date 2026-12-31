@@ -2,7 +2,6 @@
 id: 0ycp7b9s
 kind: event
 lang: en
-path: /en/events/2021/modern-league-2021-01-22/modern-league
 title: Modern League
 published: '2021-01-22'
 column_slug: null

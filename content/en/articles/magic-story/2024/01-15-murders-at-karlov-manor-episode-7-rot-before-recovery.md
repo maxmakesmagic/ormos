@@ -2,7 +2,6 @@
 id: r1xdqzbs
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-15-murders-at-karlov-manor-episode-7-rot-before-recovery
 title: 'Murders at Karlov Manor | Episode 7: Rot before Recovery'
 published: '2024-01-15'
 column_slug: magic-story

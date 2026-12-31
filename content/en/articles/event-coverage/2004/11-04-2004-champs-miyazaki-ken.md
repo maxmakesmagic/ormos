@@ -2,7 +2,6 @@
 id: 1zw042ty
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-04-2004-champs-miyazaki-ken
 title: '2004 Champs: Miyazaki-ken'
 published: '2004-11-04'
 column_slug: event-coverage

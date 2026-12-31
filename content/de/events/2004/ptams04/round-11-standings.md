@@ -2,7 +2,6 @@
 id: nxzrehyj
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

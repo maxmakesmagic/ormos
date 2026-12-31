@@ -2,7 +2,6 @@
 id: 849583e1
 kind: article
 lang: en
-path: /en/articles/duelist-deck-clinic/1997/15-deck-clinic
 title: Deck Clinic
 published: '1997'
 column_slug: duelist-deck-clinic

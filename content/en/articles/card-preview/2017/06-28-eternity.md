@@ -2,7 +2,6 @@
 id: zzy993d3
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/06-28-eternity
 title: Eternity
 published: '2017-06-28'
 column_slug: card-preview

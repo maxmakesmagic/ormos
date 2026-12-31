@@ -2,7 +2,6 @@
 id: 9tre2hhf
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

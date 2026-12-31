@@ -2,7 +2,6 @@
 id: d333tfct
 kind: event
 lang: en
-path: /en/events/2016/gpny16/black-eldrazi-control-with-ben-lundquist
 title: Black Eldrazi Control with Ben Lundquist
 published: '2016-05-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g755vcp9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/06-12-round-12-teruya-kakumae-vs-kenji-tsuruma
 title: 'Round 12: Teruya Kakumae vs. Kenji Tsuruma'
 published: '2004-06-12'
 column_slug: event-coverage

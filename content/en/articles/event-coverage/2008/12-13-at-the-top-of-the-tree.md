@@ -2,7 +2,6 @@
 id: s08hzxvt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-13-at-the-top-of-the-tree
 title: At the Top of the Tree
 published: '2008-12-13'
 column_slug: event-coverage

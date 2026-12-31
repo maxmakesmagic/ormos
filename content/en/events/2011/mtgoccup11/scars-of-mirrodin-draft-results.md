@@ -2,7 +2,6 @@
 id: 4f4nh4m4
 kind: event
 lang: en
-path: /en/events/2011/mtgoccup11/scars-of-mirrodin-draft-results
 title: Scars of Mirrodin Draft Results
 published: '2011-06-16'
 column_slug: null

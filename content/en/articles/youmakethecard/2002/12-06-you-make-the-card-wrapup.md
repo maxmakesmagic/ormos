@@ -2,7 +2,6 @@
 id: hedmd3hq
 kind: article
 lang: en
-path: /en/articles/youmakethecard/2002/12-06-you-make-the-card-wrapup
 title: You Make The Card Wrapup
 published: '2002-12-06'
 column_slug: youmakethecard

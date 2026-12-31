@@ -2,7 +2,6 @@
 id: dba37vx1
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-2009-world-championships-preview
 title: 'Video: 2009 World Championships Preview'
 published: '2009-11-18'
 column_slug: null

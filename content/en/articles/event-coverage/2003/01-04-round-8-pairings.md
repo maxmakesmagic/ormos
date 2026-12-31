@@ -2,7 +2,6 @@
 id: fpw88qqq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-round-8-pairings
 title: Round 8 Pairings
 published: '2003-01-04'
 column_slug: event-coverage

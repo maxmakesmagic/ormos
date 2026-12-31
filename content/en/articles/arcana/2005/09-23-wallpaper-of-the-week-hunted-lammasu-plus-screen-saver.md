@@ -2,7 +2,6 @@
 id: 94fcxfzd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/09-23-wallpaper-of-the-week-hunted-lammasu-plus-screen-saver
 title: 'Wallpaper of the Week: Hunted Lammasu plus Screen Saver'
 published: '2005-09-23'
 column_slug: arcana

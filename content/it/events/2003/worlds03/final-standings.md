@@ -2,7 +2,6 @@
 id: whw3gwy1
 kind: event
 lang: it
-path: /it/events/2003/worlds03/final-standings
 title: Final Standings
 published: null
 column_slug: null

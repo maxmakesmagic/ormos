@@ -2,7 +2,6 @@
 id: brzk1zp7
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-feature-match-andrew-corney-vs-andrew-macdonald
 title: Round 9 Feature Match - Andrew Corney vs. Andrew MacDonald
 published: '2000-01-01'
 column_slug: feature

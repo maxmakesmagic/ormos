@@ -2,7 +2,6 @@
 id: qjqee8yg
 kind: event
 lang: nob
-path: /nob/events/2003/gpana03/round-14-standings-2
 title: Round 14 Standings
 published: null
 column_slug: null

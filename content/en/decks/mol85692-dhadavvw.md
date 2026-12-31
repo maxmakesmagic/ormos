@@ -2,7 +2,6 @@
 id: dhadavvw
 kind: deck
 lang: en
-path: /en/decks/mol85692-dhadavvw
 title: Magic Online Premiere Event Top 8 Decklists (mol85692)
 published: null
 event_code: null

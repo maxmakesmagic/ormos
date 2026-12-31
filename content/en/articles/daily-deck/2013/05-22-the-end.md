@@ -2,7 +2,6 @@
 id: a87wcfp3
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/05-22-the-end
 title: The End
 published: '2013-05-22'
 column_slug: daily-deck

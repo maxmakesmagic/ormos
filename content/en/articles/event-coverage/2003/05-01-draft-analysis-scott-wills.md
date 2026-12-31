@@ -2,7 +2,6 @@
 id: v4361hec
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-draft-analysis-scott-wills
 title: Draft Analysis – Scott Wills
 published: '2003-05-01'
 column_slug: event-coverage

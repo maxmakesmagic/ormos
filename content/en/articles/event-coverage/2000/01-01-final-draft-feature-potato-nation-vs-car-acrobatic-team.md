@@ -2,7 +2,6 @@
 id: 45y0qze3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-final-draft-feature-potato-nation-vs-car-acrobatic-team
 title: 'Final Draft Feature: Potato Nation vs. Car Acrobatic Team'
 published: '2000-01-01'
 column_slug: event-coverage

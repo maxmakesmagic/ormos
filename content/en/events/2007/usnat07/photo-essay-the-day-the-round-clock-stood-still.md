@@ -2,7 +2,6 @@
 id: 5rt36vcr
 kind: event
 lang: en
-path: /en/events/2007/usnat07/photo-essay-the-day-the-round-clock-stood-still
 title: 'Photo Essay: The Day the Round Clock Stood Still'
 published: null
 column_slug: null

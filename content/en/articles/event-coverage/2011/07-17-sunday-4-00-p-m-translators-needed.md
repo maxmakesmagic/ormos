@@ -2,7 +2,6 @@
 id: zrze1jmq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sunday-4-00-p-m-translators-needed
 title: Sunday, 4:00 p.m. – Translators Needed
 published: '2011-07-17'
 column_slug: event-coverage

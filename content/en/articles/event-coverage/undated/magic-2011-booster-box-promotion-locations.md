@@ -2,7 +2,6 @@
 id: xespkh0p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-2011-booster-box-promotion-locations
 title: Magic 2011 Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1bnk890n
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-11-13'
 column_slug: null

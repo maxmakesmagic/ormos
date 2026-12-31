@@ -2,7 +2,6 @@
 id: frhzes0a
 kind: event
 lang: en
-path: /en/events/2014/gpla14/deck-tech-temur-with-kibler
 title: 'DECK TECH: TEMUR WITH KIBLER'
 published: '2014-10-19'
 column_slug: null

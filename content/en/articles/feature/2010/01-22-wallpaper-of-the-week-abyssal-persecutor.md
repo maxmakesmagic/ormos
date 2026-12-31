@@ -2,7 +2,6 @@
 id: cwpjhf2x
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-22-wallpaper-of-the-week-abyssal-persecutor
 title: 'Wallpaper of the Week: Abyssal Persecutor'
 published: '2010-01-22'
 column_slug: feature

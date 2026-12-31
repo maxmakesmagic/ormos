@@ -2,7 +2,6 @@
 id: 9pz86kct
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-05-27'
 column_slug: null

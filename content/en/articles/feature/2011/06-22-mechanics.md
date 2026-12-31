@@ -2,7 +2,6 @@
 id: tm1jtw8m
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-22-mechanics
 title: Mechanics
 published: '2011-06-22'
 column_slug: feature

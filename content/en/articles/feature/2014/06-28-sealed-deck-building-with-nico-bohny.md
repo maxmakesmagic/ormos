@@ -2,7 +2,6 @@
 id: mmeb8ssp
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-sealed-deck-building-with-nico-bohny
 title: Sealed Deck Building with Nico Bohny
 published: '2014-06-28'
 column_slug: feature

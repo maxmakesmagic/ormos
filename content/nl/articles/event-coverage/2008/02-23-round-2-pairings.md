@@ -2,7 +2,6 @@
 id: jq1fg2fa
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-23-round-2-pairings
 title: Round 2 Pairings
 published: '2008-02-23'
 column_slug: event-coverage

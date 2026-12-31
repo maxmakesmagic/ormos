@@ -2,7 +2,6 @@
 id: rzh8w6ne
 kind: event
 lang: pt
-path: /pt/events/2015/gpsao15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-05-03'
 column_slug: null

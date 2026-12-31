@@ -2,7 +2,6 @@
 id: h3e5a3zd
 kind: event
 lang: jav
-path: /jav/events/2003/gpban03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

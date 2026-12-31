@@ -2,7 +2,6 @@
 id: 4r007f6a
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-12-pro-tour-san-diego-qualifier-season
 title: Pro Tour San Diego Qualifier Season
 published: '2007-03-12'
 column_slug: feature

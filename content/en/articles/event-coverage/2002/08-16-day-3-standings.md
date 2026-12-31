@@ -2,7 +2,6 @@
 id: mvc3zsfk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-day-3-standings
 title: Day 3 Standings
 published: '2002-08-16'
 column_slug: event-coverage

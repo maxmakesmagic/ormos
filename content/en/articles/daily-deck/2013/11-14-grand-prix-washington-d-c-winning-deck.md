@@ -2,7 +2,6 @@
 id: ereetczt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-14-grand-prix-washington-d-c-winning-deck
 title: Grand Prix Washington D.C. Winning Deck
 published: '2013-11-14'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: bp1q1ac4
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-9-results
 title: Grand Prix Rimini Round 9 Results
 published: '2013-07-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r76nyr5p
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-11-going-through-the-motions
 title: Going Through the Motions
 published: '2015-05-11'
 column_slug: feature

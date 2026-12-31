@@ -2,7 +2,6 @@
 id: hwh3148c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-pairings-round-12
 title: Pairings Round 12
 published: '2012-02-11'
 column_slug: event-coverage

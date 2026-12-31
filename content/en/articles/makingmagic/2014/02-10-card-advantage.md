@@ -2,7 +2,6 @@
 id: qk1nhpm8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/02-10-card-advantage
 title: Card Advantage
 published: '2014-02-10'
 column_slug: makingmagic

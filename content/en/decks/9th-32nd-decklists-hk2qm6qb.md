@@ -2,7 +2,6 @@
 id: hk2qm6qb
 kind: deck
 lang: en
-path: /en/decks/9th-32nd-decklists-hk2qm6qb
 title: 9th-32nd DECKLISTS
 published: 2016-03-07
 event_code: null

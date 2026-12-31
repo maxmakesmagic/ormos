@@ -2,7 +2,6 @@
 id: fkv16rfs
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/semifinals-its-all-in-the-timing
 title: 'Semifinals: It''s All in the Timing'
 published: '2010-05-30'
 column_slug: null

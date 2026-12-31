@@ -2,7 +2,6 @@
 id: 6w5qkxkj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-round-4-antonino-de-rosa-vs-dave-williams
 title: 'Gateway Round 4: Antonino De Rosa vs. Dave Williams'
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4m6ajcbx
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-01-card-of-the-day-august-2012
 title: Card of the Day - August, 2012
 published: '2012-08-01'
 column_slug: feature

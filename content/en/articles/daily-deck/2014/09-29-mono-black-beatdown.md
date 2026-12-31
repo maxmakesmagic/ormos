@@ -2,7 +2,6 @@
 id: b2p7qsh2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-29-mono-black-beatdown
 title: Mono-Black Beatdown
 published: '2014-09-29'
 column_slug: daily-deck

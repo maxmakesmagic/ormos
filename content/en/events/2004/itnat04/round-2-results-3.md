@@ -2,7 +2,6 @@
 id: qxr21kr3
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-2-results-3
 title: Round 2 Results
 published: null
 column_slug: null

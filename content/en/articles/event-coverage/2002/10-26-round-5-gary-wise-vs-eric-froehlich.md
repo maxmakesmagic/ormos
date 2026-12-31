@@ -2,7 +2,6 @@
 id: 5k36vh9g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-round-5-gary-wise-vs-eric-froehlich
 title: 'Round 5: Gary Wise vs. Eric Froehlich'
 published: '2002-10-26'
 column_slug: event-coverage

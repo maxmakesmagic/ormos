@@ -2,7 +2,6 @@
 id: 95r28b2s
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/07-12-gentlemens-duel
 title: Gentlemen's Duel
 published: '2007-07-12'
 column_slug: savortheflavor

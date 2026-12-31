@@ -2,7 +2,6 @@
 id: 7grzbwv8
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/top-8-decklists
 title: 'Top 8: Decklists'
 published: '2011-02-11'
 column_slug: null

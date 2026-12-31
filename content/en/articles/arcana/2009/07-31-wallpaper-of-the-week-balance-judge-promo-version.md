@@ -2,7 +2,6 @@
 id: 9f01wa46
 kind: article
 lang: en
-path: /en/articles/arcana/2009/07-31-wallpaper-of-the-week-balance-judge-promo-version
 title: 'Wallpaper of the Week: Balance (Judge Promo version)'
 published: '2009-07-31'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 6j515331
 kind: event
 lang: en
-path: /en/events/2018/2018natus/round-2-results
 title: Round 2 Results
 published: '2018-06-29'
 column_slug: null

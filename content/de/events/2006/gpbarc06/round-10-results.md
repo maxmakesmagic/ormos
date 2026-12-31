@@ -2,7 +2,6 @@
 id: ph62bdnd
 kind: event
 lang: de
-path: /de/events/2006/gpbarc06/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9rcgskzz
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2014-10-25'
 column_slug: null

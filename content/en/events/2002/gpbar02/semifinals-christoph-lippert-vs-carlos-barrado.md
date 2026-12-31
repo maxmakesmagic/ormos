@@ -2,7 +2,6 @@
 id: bqmq3jbh
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/semifinals-christoph-lippert-vs-carlos-barrado
 title: 'Semifinals: Christoph Lippert vs. Carlos Barrado'
 published: null
 column_slug: null

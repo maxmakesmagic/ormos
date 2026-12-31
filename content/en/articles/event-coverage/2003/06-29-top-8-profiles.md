@@ -2,7 +2,6 @@
 id: cty40gas
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-29-top-8-profiles
 title: Top 8 Profiles
 published: '2003-06-29'
 column_slug: event-coverage

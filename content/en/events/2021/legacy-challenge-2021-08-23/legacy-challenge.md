@@ -2,7 +2,6 @@
 id: pqp2y2ff
 kind: event
 lang: en
-path: /en/events/2021/legacy-challenge-2021-08-23/legacy-challenge
 title: Legacy Challenge
 published: '2021-08-23'
 column_slug: null

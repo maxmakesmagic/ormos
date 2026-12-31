@@ -2,7 +2,6 @@
 id: 9rzjhe7d
 kind: event
 lang: nl
-path: /nl/events/2021/standard-daily-2015-03-06/standard-daily
 title: Standard Daily
 published: '2015-03-06'
 column_slug: null

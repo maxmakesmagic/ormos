@@ -2,7 +2,6 @@
 id: fasenjam
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-results
 title: Round 5 Results
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9gbt3e62
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/12-03-building-on-a-budget-sleighty-fox
 title: 'Building on a Budget: Sleighty Fox'
 published: '2004-12-03'
 column_slug: buildingonabudget

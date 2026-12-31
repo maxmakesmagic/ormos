@@ -2,7 +2,6 @@
 id: b9dab33j
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

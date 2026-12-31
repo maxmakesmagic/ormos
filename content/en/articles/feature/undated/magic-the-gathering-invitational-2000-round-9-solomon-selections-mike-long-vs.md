@@ -2,7 +2,6 @@
 id: 0s1qtvfz
 kind: article
 lang: en
-path: /en/articles/feature/undated/magic-the-gathering-invitational-2000-round-9-solomon-selections-mike-long-vs
 title: 'Magic: The Gathering Invitational 2000 Round 9 Solomon Selections Mike Long
   vs. Brian Hacker'
 published: null

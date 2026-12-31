@@ -2,7 +2,6 @@
 id: p4yh4yp6
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-standard-deck-lists-m-r
 title: 'Pro Tour–San Diego Standard Deck Lists: M-R'
 published: '2010-02-21'
 column_slug: null

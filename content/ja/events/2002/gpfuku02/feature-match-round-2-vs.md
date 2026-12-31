@@ -2,7 +2,6 @@
 id: r8pghsrw
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-2-vs
 title: 'Feature Match Round 2: 荒掘和明 vs. 松下竜一郎'
 published: null
 column_slug: null

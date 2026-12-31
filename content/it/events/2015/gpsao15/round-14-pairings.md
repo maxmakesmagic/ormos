@@ -2,7 +2,6 @@
 id: sykdnx28
 kind: event
 lang: it
-path: /it/events/2015/gpsao15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-03'
 column_slug: null

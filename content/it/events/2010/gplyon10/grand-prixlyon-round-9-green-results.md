@@ -2,7 +2,6 @@
 id: vp6wjhfj
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-9-green-results
 title: 'Grand Prix–Lyon: Round 9 Green Results'
 published: '2010-05-08'
 column_slug: null

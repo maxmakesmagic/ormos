@@ -2,7 +2,6 @@
 id: t0e70h8n
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-2-dirk-baberowski-and-gary-wise
 title: 'Draft 2: Dirk Baberowski and Gary Wise'
 published: null
 column_slug: null

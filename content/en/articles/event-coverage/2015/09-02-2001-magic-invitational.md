@@ -2,7 +2,6 @@
 id: yyqtxcx4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-2001-magic-invitational
 title: 2001 Magic Invitational
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g94ec5b6
 kind: event
 lang: nob
-path: /nob/events/2010/canat10/round-10-results
 title: Round 10 Results
 published: '2010-07-24'
 column_slug: null

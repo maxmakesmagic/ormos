@@ -2,7 +2,6 @@
 id: dk3ygq2t
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-14-pro-tour-theros-winning-deck
 title: Pro Tour Theros Winning Deck
 published: '2013-10-14'
 column_slug: feature

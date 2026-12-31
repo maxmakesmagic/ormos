@@ -2,7 +2,6 @@
 id: erjgxsx5
 kind: event
 lang: nl
-path: /nl/events/2006/pthon06/round-8-pairings
 title: 'Round 8: Pairings'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: eckq1y00
 kind: article
 lang: en
-path: /en/articles/magicthegathering-combos/2002/12-25-magicthegathering-combos
 title: MagicTheGathering.Combos
 published: '2002-12-25'
 column_slug: magicthegathering-combos

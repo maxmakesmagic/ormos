@@ -2,7 +2,6 @@
 id: yr9dn4vj
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

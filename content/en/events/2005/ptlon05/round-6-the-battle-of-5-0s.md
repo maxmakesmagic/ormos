@@ -2,7 +2,6 @@
 id: w8wg7c39
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-6-the-battle-of-5-0s
 title: 'Round 6: The Battle of 5-0s'
 published: null
 column_slug: null

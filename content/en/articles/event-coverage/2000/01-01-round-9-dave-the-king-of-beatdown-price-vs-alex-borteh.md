@@ -2,7 +2,6 @@
 id: 2fbnve88
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-dave-the-king-of-beatdown-price-vs-alex-borteh
 title: 'Round 9: Dave "The King of Beatdown" Price vs. Alex Borteh'
 published: '2000-01-01'
 column_slug: event-coverage

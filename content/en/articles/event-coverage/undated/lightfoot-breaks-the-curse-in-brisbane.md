@@ -2,7 +2,6 @@
 id: kyg83wwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lightfoot-breaks-the-curse-in-brisbane
 title: Lightfoot Breaks the Curse in Brisbane!
 published: null
 column_slug: event-coverage

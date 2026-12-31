@@ -2,7 +2,6 @@
 id: b130ezry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-gp-trial-decks-6pm
 title: GP Trial Decks - 6PM
 published: '2003-12-13'
 column_slug: event-coverage

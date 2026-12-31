@@ -2,7 +2,6 @@
 id: e97nafr6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-11-round-6-results
 title: Round 6 Results
 published: '2004-06-11'
 column_slug: event-coverage

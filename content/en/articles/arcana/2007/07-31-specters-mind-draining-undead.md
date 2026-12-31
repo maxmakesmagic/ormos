@@ -2,7 +2,6 @@
 id: b5y0y0q0
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-31-specters-mind-draining-undead
 title: 'Specters: Mind-Draining Undead'
 published: '2007-07-31'
 column_slug: arcana

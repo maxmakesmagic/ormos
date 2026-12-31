@@ -2,7 +2,6 @@
 id: 026stpsa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-round-11-pairings-by-table
 title: Round 11 Pairings (By Table)
 published: '2000-10-29'
 column_slug: event-coverage

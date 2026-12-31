@@ -2,7 +2,6 @@
 id: cp2re817
 kind: event
 lang: sna
-path: /sna/events/2013/gpkit13/grand-prix-kitakyushu-round-11-results
 title: Grand Prix Kitakyushu Round 11 Results
 published: '2013-08-25'
 column_slug: null

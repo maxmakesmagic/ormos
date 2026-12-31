@@ -2,7 +2,6 @@
 id: 11qjbc0g
 kind: article
 lang: en
-path: /en/articles/arcana/2005/01-05-betrayers-of-kamigawa-site
 title: Betrayers of Kamigawa site
 published: '2005-01-05'
 column_slug: arcana

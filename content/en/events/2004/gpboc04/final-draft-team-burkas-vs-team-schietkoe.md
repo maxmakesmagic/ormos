@@ -2,7 +2,6 @@
 id: mw3tys97
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/final-draft-team-burkas-vs-team-schietkoe
 title: 'Final Draft: Team Burkas vs. Team Schietkoe'
 published: null
 column_slug: null

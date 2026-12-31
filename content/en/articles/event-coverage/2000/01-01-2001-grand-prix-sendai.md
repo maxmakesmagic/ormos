@@ -2,7 +2,6 @@
 id: 74t63z8x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-grand-prix-sendai
 title: 2001 Grand Prix Sendai
 published: '2000-01-01'
 column_slug: event-coverage

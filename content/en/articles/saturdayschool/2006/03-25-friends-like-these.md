@@ -2,7 +2,6 @@
 id: chmg32cp
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2006/03-25-friends-like-these
 title: Friends Like These
 published: '2006-03-25'
 column_slug: saturdayschool

@@ -2,7 +2,6 @@
 id: fdt5hp8t
 kind: event
 lang: ja
-path: /ja/events/2003/ptyok03/vs-jose-barbero
 title: '準々決勝: 大礒正嗣vs. Jose Barbero'
 published: null
 column_slug: null

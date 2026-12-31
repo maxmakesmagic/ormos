@@ -2,7 +2,6 @@
 id: 8qvtavma
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/07-21-turbo-mulch
 title: Turbo Mulch
 published: '2010-07-21'
 column_slug: daily-deck

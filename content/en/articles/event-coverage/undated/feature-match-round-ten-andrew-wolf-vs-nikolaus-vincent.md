@@ -2,7 +2,6 @@
 id: dwkf63dm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-ten-andrew-wolf-vs-nikolaus-vincent
 title: Feature Match Round Ten - Andrew Wolf vs Nikolaus Vincent
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3qpba7z5
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/02-11-infinite-aurelias
 title: Infinite Aurelias
 published: '2014-02-11'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: am7r12g3
 kind: event
 lang: en
-path: /en/events/2009/worlds09/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2009-11-20'
 column_slug: null

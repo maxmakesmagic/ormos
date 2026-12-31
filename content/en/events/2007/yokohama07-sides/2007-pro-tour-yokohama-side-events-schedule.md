@@ -2,7 +2,6 @@
 id: hg9pe4kz
 kind: event
 lang: en
-path: /en/events/2007/yokohama07-sides/2007-pro-tour-yokohama-side-events-schedule
 title: 2007 Pro Tour-Yokohama Side Events Schedule
 published: null
 column_slug: null

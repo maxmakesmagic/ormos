@@ -2,7 +2,6 @@
 id: rmpyx6j2
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-3-decklists-1-rmpyx6j2
 title: Players Tour Online 3 Decklists 1
 published: null
 event_code: null

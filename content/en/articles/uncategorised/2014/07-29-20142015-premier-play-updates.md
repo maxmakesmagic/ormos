@@ -2,7 +2,6 @@
 id: 5wxh77ky
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/07-29-20142015-premier-play-updates
 title: 2014–2015 Premier Play Updates
 published: '2014-07-29'
 column_slug: uncategorised

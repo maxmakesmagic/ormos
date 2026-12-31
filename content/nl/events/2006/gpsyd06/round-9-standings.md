@@ -2,7 +2,6 @@
 id: 9emt26ec
 kind: event
 lang: nl
-path: /nl/events/2006/gpsyd06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

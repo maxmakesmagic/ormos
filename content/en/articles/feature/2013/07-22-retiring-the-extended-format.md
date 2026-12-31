@@ -2,7 +2,6 @@
 id: jsh1bc94
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-22-retiring-the-extended-format
 title: Retiring the Extended Format
 published: '2013-07-22'
 column_slug: feature

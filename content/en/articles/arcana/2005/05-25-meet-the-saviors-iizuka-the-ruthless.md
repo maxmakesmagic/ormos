@@ -2,7 +2,6 @@
 id: vvfs7f0f
 kind: article
 lang: en
-path: /en/articles/arcana/2005/05-25-meet-the-saviors-iizuka-the-ruthless
 title: 'Meet the Saviors: Iizuka the Ruthless'
 published: '2005-05-25'
 column_slug: arcana

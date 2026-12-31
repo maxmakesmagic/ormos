@@ -2,7 +2,6 @@
 id: sc5y0wcq
 kind: event
 lang: en
-path: /en/events/2020/modern-preliminary-2020-03-18/modern-preliminary
 title: Modern Preliminary
 published: '2020-03-18'
 column_slug: null

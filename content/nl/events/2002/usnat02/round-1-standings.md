@@ -2,7 +2,6 @@
 id: fv8v1ne1
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

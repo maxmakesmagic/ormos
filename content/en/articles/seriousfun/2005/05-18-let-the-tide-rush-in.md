@@ -2,7 +2,6 @@
 id: ca29nxdm
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/05-18-let-the-tide-rush-in
 title: Let The Tide Rush In
 published: '2005-05-18'
 column_slug: seriousfun

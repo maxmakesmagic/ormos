@@ -2,7 +2,6 @@
 id: j9h5pm1w
 kind: event
 lang: en
-path: /en/events/2011/worlds11/quarterfinal-slinging-some-fire
 title: 'Quarterfinal: Slinging Some Fire'
 published: '2011-11-19'
 column_slug: null

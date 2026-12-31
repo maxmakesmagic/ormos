@@ -2,7 +2,6 @@
 id: 9r4hwjm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/10-25-2004-champs-wyoming
 title: '2004 Champs: Wyoming'
 published: '2004-10-25'
 column_slug: event-coverage

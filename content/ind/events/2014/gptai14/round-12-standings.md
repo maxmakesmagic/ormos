@@ -2,7 +2,6 @@
 id: ajxe0e3h
 kind: event
 lang: ind
-path: /ind/events/2014/gptai14/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2014-07-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 863v0t6n
 kind: event
 lang: de
-path: /de/events/2002/gpant02/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fjcr5y42
 kind: article
 lang: en
-path: /en/articles/magiconline/2020/10-13-magic-online-announcements-october-13-2020
 title: Magic Online Announcements, October 13, 2020
 published: '2020-10-13'
 column_slug: magiconline

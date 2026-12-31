@@ -2,7 +2,6 @@
 id: h357fwgg
 kind: article
 lang: es
-path: /es/articles/academy/2006/11-11-the-art-of-the-block
 title: El arte de Bloquear
 published: '2006-11-11'
 column_slug: academy

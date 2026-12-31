@@ -2,7 +2,6 @@
 id: a2345frs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-10-alex-shvartsman-vs-rafael-le-saux
 title: 'Round 10: Alex Shvartsman vs. Rafael Le Saux'
 published: '2000-01-01'
 column_slug: feature

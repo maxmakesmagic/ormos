@@ -2,7 +2,6 @@
 id: 97xtv28e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-20-photo-essay-tour-of-day-one
 title: 'Photo Essay: Tour of Day One'
 published: '2006-10-20'
 column_slug: event-coverage

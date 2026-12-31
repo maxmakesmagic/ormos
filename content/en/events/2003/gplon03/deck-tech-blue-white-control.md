@@ -2,7 +2,6 @@
 id: fd6t9d7j
 kind: event
 lang: en
-path: /en/events/2003/gplon03/deck-tech-blue-white-control
 title: 'Deck-Tech: Blue-White Control'
 published: null
 column_slug: null

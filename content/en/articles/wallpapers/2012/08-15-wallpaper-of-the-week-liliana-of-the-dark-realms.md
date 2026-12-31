@@ -2,7 +2,6 @@
 id: kfqcgyk2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/08-15-wallpaper-of-the-week-liliana-of-the-dark-realms
 title: 'Wallpaper of the Week: Liliana of the Dark Realms'
 published: '2012-08-15'
 column_slug: wallpapers

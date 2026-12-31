@@ -2,7 +2,6 @@
 id: 7334zbv6
 kind: article
 lang: en
-path: /en/articles/arcana/2008/10-06-flavor-of-the-feast
 title: Flavor of the Feast
 published: '2008-10-06'
 column_slug: arcana

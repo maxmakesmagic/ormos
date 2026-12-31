@@ -2,7 +2,6 @@
 id: 8e59cwc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-17-grand-prix-montreal-round-2-elspeth-results
 title: Grand Prix Montreal Round 2 "Elspeth" Results
 published: '2011-09-17'
 column_slug: event-coverage

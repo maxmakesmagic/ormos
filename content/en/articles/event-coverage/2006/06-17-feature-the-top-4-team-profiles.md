@@ -2,7 +2,6 @@
 id: xj5mmqy1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-feature-the-top-4-team-profiles
 title: 'Feature: The Top 4 Team Profiles'
 published: '2006-06-17'
 column_slug: event-coverage

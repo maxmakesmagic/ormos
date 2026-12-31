@@ -2,7 +2,6 @@
 id: s1fp3nz6
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-08-30'
 column_slug: null

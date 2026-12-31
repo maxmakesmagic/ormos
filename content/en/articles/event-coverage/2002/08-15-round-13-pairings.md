@@ -2,7 +2,6 @@
 id: 29k3d5b6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-13-pairings
 title: Round 13 Pairings
 published: '2002-08-15'
 column_slug: event-coverage

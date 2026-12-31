@@ -2,7 +2,6 @@
 id: 8m6ym952
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-3-2
 title: 'Feature Match - Round 3:'
 published: null
 column_slug: null

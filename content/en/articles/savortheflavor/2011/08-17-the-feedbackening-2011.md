@@ -2,7 +2,6 @@
 id: mv9jhy49
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/08-17-the-feedbackening-2011
 title: The Feedbackening 2011
 published: '2011-08-17'
 column_slug: savortheflavor

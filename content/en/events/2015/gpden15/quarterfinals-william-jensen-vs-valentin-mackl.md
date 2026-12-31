@@ -2,7 +2,6 @@
 id: sv18kdm1
 kind: event
 lang: en
-path: /en/events/2015/gpden15/quarterfinals-william-jensen-vs-valentin-mackl
 title: 'QUARTERFINALS: WILLIAM JENSEN VS. VALENTIN MACKL'
 published: '2015-01-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ve9r8zsw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/08-01-round-13-pairings
 title: Round 13 Pairings
 published: '2010-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7bp28ry5
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/coveritlive-day-two-session
 title: 'CoverItLive: Day Two Session'
 published: '2012-10-20'
 column_slug: null

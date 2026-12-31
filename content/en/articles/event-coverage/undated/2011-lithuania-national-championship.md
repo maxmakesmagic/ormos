@@ -2,7 +2,6 @@
 id: 7nzz09wv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-lithuania-national-championship
 title: 2011 Lithuania National Championship
 published: null
 column_slug: event-coverage

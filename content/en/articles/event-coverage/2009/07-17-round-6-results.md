@@ -2,7 +2,6 @@
 id: 58xpcs37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/07-17-round-6-results
 title: Round 6 Results
 published: '2009-07-17'
 column_slug: event-coverage

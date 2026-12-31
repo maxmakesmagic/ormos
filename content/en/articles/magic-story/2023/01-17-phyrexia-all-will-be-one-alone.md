@@ -2,7 +2,6 @@
 id: hncvgq3c
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/01-17-phyrexia-all-will-be-one-alone
 title: 'Phyrexia: All Will Be One | Alone'
 published: '2023-01-17'
 column_slug: magic-story

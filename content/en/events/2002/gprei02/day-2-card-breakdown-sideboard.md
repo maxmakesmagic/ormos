@@ -2,7 +2,6 @@
 id: 70x98emm
 kind: event
 lang: en
-path: /en/events/2002/gprei02/day-2-card-breakdown-sideboard
 title: Day 2 Card Breakdown (Sideboard)
 published: null
 column_slug: null

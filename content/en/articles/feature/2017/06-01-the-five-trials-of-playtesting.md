@@ -2,7 +2,6 @@
 id: sp3qsfgp
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-01-the-five-trials-of-playtesting
 title: The Five Trials of Playtesting
 published: '2017-06-01'
 column_slug: feature

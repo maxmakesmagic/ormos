@@ -2,7 +2,6 @@
 id: 0q4j1cr4
 kind: event
 lang: en
-path: /en/events/2012/wmcq12/2012-world-magic-cup-qualifier-top-8-standard-decklists
 title: 2012 World Magic Cup Qualifier Top 8 Standard Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xg4temak
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/2009-pro-tourkyoto-coverage
 title: 2009 Pro Tour–Kyoto Coverage
 published: '2009-02-27'
 column_slug: null

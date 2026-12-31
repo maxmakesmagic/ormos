@@ -2,7 +2,6 @@
 id: h4da55ac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-21-round-14-tricks-and-traps
 title: 'Round 14: Tricks and Traps'
 published: '2006-10-21'
 column_slug: event-coverage

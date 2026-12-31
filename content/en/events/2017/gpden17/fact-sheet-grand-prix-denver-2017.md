@@ -2,7 +2,6 @@
 id: d45cwfeb
 kind: event
 lang: en
-path: /en/events/2017/gpden17/fact-sheet-grand-prix-denver-2017
 title: FACT SHEET GRAND PRIX DENVER 2017
 published: null
 column_slug: null

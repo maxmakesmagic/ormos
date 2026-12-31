@@ -2,7 +2,6 @@
 id: cev3typh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/01-13-whats-cooking
 title: What's Cooking?
 published: '2009-01-13'
 column_slug: seriousfun

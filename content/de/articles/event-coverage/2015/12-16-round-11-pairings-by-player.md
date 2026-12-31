@@ -2,7 +2,6 @@
 id: ceg90zf8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-11-pairings-by-player
 title: Round 11 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

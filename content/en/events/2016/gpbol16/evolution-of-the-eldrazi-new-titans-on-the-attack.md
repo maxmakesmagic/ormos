@@ -2,7 +2,6 @@
 id: akh29m35
 kind: event
 lang: en
-path: /en/events/2016/gpbol16/evolution-of-the-eldrazi-new-titans-on-the-attack
 title: 'Evolution of the Eldrazi: New Titans on the Attack'
 published: '2016-03-06'
 column_slug: null

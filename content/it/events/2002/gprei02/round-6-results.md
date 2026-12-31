@@ -2,7 +2,6 @@
 id: qba59g5v
 kind: event
 lang: it
-path: /it/events/2002/gprei02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

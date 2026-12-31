@@ -2,7 +2,6 @@
 id: kmn3qkc2
 kind: event
 lang: en
-path: /en/events/2003/atlanta03/grand-prix-atlanta
 title: Grand Prix - Atlanta
 published: null
 column_slug: null

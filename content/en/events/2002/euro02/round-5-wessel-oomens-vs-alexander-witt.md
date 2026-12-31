@@ -2,7 +2,6 @@
 id: tn9d4a29
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-5-wessel-oomens-vs-alexander-witt
 title: 'Round 5: Wessel Oomens vs. Alexander Witt'
 published: null
 column_slug: null

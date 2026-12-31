@@ -2,7 +2,6 @@
 id: 7m4nc7bm
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

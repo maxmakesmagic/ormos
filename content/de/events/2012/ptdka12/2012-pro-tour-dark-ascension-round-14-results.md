@@ -2,7 +2,6 @@
 id: bg2cq9gs
 kind: event
 lang: de
-path: /de/events/2012/ptdka12/2012-pro-tour-dark-ascension-round-14-results
 title: 2012 Pro Tour Dark Ascension Round 14 Results
 published: '2012-02-11'
 column_slug: null

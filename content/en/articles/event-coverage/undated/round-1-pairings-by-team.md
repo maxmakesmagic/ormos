@@ -2,7 +2,6 @@
 id: 9qh2vwd2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-pairings-by-team
 title: Round 1 Pairings (by Team)
 published: null
 column_slug: event-coverage

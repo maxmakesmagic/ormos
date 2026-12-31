@@ -2,7 +2,6 @@
 id: q84jq1ry
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-03-08'
 column_slug: null

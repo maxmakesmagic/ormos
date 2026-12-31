@@ -2,7 +2,6 @@
 id: h0dj04q8
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-6-murray-evans-vs-jan-brinkmann-germany-vs-canada
 title: 'Teams Round 6: Murray Evans vs. Jan Brinkmann Germany vs. Canada'
 published: '2000-01-01'
 column_slug: feature

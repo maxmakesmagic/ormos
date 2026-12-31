@@ -2,7 +2,6 @@
 id: wg2t9tj5
 kind: event
 lang: nl
-path: /nl/events/2012/gpphi12/grand-prix-philadelphia-round-8-yellow-standings
 title: Grand Prix Philadelphia Round 8 Yellow Standings
 published: '2012-10-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 81hz0kpj
 kind: event
 lang: en
-path: /en/events/2005/mi05/champions-betrayers-sealed-with-vanguard
 title: Champions-Betrayers Sealed with Vanguard
 published: null
 column_slug: null

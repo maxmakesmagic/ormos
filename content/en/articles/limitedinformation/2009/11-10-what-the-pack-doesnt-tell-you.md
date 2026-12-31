@@ -2,7 +2,6 @@
 id: hn5dtj20
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/11-10-what-the-pack-doesnt-tell-you
 title: What the Pack Doesn't Tell You
 published: '2009-11-10'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: h5dec9py
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-09-round-11-pairings
 title: Round 11 Pairings
 published: '2003-05-09'
 column_slug: event-coverage

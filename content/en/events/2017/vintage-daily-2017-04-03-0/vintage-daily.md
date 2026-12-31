@@ -2,7 +2,6 @@
 id: m60kyr12
 kind: event
 lang: en
-path: /en/events/2017/vintage-daily-2017-04-03-0/vintage-daily
 title: Vintage Daily
 published: '2017-04-03'
 column_slug: null

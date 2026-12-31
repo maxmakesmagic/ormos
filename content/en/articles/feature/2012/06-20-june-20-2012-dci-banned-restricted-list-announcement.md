@@ -2,7 +2,6 @@
 id: 4zxtjngf
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-20-june-20-2012-dci-banned-restricted-list-announcement
 title: June 20, 2012, DCI Banned & Restricted List Announcement
 published: '2012-06-20'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4t4zpgxj
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-10-round-5-results
 title: Round 5 Results
 published: '2007-11-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9c005dfk
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-11-reid-duke-vs-david-foster
 title: 'ROUND 11: REID DUKE VS. DAVID FOSTER'
 published: '2014-12-14'
 column_slug: null

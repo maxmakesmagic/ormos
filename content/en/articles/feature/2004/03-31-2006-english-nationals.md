@@ -2,7 +2,6 @@
 id: v6vcerbq
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-31-2006-english-nationals
 title: 2006 English Nationals
 published: '2004-03-31'
 column_slug: feature

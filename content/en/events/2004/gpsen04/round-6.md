@@ -2,7 +2,6 @@
 id: mqc0ty4k
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/round-6
 title: 'Round 6:'
 published: null
 column_slug: null

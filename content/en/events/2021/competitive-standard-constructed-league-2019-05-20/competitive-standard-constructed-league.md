@@ -2,7 +2,6 @@
 id: ydb3sgvt
 kind: event
 lang: en
-path: /en/events/2021/competitive-standard-constructed-league-2019-05-20/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-05-20'
 column_slug: null

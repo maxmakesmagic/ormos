@@ -2,7 +2,6 @@
 id: yyn27kgr
 kind: deck
 lang: en
-path: /en/decks/mol313866-yyn27kgr
 title: Magic Online Premier Event Top 8 Decklists (mol313866)
 published: null
 event_code: null

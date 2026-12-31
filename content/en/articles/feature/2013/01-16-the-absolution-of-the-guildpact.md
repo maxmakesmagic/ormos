@@ -2,7 +2,6 @@
 id: 5babgfps
 kind: article
 lang: en
-path: /en/articles/feature/2013/01-16-the-absolution-of-the-guildpact
 title: The Absolution of the Guildpact
 published: '2013-01-16'
 column_slug: feature

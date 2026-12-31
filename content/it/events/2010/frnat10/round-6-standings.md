@@ -2,7 +2,6 @@
 id: kqn73p3r
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-6-standings
 title: Round 6 Standings
 published: '2010-07-23'
 column_slug: null

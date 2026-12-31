@@ -2,7 +2,6 @@
 id: x3522x57
 kind: event
 lang: de
-path: /de/events/2011/gpkan11/grand-prix-kansas-city-round-14-standings
 title: Grand Prix Kansas City Round 14 Standings
 published: '2011-06-19'
 column_slug: null

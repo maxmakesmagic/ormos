@@ -2,7 +2,6 @@
 id: x85xae3t
 kind: event
 lang: en
-path: /en/events/2007/ptgen07/round-5-the-melancholy-blues
 title: 'Round 5: The Melancholy Blues'
 published: null
 column_slug: null

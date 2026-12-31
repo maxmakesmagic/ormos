@@ -2,7 +2,6 @@
 id: qf9smreh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/01-09-if-you-guild-it-they-will-come
 title: If You Guild It, They Will Come
 published: '2006-01-09'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ycenf8gy
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-07-26/legacy-challenge
 title: Legacy Challenge
 published: '2020-07-26'
 column_slug: null

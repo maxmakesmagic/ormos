@@ -2,7 +2,6 @@
 id: jajsare5
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/semifinal-report-bob-maher-jr-vs-alex-shvartsman
 title: 'Semifinal Report: Bob Maher, Jr. vs. Alex Shvartsman'
 published: null
 column_slug: null

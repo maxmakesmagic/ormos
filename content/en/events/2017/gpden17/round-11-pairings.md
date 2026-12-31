@@ -2,7 +2,6 @@
 id: 171wy2p6
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-08-20'
 column_slug: null

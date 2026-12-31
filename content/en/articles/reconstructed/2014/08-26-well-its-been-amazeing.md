@@ -2,7 +2,6 @@
 id: gavft355
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/08-26-well-its-been-amazeing
 title: Well It's Been Amazeing
 published: '2014-08-26'
 column_slug: reconstructed

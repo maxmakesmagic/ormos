@@ -2,7 +2,6 @@
 id: j0bmbm5d
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/06-07-magic-online-q-a-panel
 title: Magic Online Q&A Panel
 published: '2004-06-07'
 column_slug: magiconline

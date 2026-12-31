@@ -2,7 +2,6 @@
 id: gw98b1mj
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-3-kyle-bigos-vs-billy-jensen
 title: 'Round 3: Kyle Bigos vs. Billy Jensen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fgcb3fph
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-6-standings
 title: Grand Prix Strasbourg Round 6 Standings
 published: '2013-04-13'
 column_slug: null

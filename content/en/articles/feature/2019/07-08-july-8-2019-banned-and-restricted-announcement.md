@@ -2,7 +2,6 @@
 id: zwq9966k
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-08-july-8-2019-banned-and-restricted-announcement
 title: July 8, 2019 Banned and Restricted Announcement
 published: '2019-07-08'
 column_slug: feature

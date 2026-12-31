@@ -2,7 +2,6 @@
 id: c9ha0rgv
 kind: event
 lang: sna
-path: /sna/events/2015/gpkob15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-11-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c5vvkq6x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-10-grand-prix-dallas-round-12-results
 title: Grand Prix Dallas Round 12 Results
 published: '2011-04-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kq27k6mx
 kind: event
 lang: en
-path: /en/events/2003/gppit03/round-3-illuminati-vs-wascally-weasels
 title: 'Round 3: Illuminati vs. Wascally Weasels'
 published: null
 column_slug: null

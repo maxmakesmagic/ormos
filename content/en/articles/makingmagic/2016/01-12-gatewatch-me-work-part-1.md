@@ -2,7 +2,6 @@
 id: eyjgz7v3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/01-12-gatewatch-me-work-part-1
 title: Gatewatch Me Work, Part 1
 published: '2016-01-12'
 column_slug: makingmagic

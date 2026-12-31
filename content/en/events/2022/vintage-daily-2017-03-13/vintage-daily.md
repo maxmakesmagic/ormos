@@ -2,7 +2,6 @@
 id: gmvcy5rv
 kind: event
 lang: en
-path: /en/events/2022/vintage-daily-2017-03-13/vintage-daily
 title: Vintage Daily
 published: '2017-03-13'
 column_slug: null

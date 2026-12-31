@@ -2,7 +2,6 @@
 id: yacmxswd
 kind: event
 lang: en
-path: /en/events/2015/modern-festival-prelim-2015-07-01-2/modern-festival-prelim
 title: Modern Festival Prelim
 published: '2015-07-01'
 column_slug: null

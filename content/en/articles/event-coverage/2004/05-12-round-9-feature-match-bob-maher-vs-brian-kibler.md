@@ -2,7 +2,6 @@
 id: 5vm1f9md
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-round-9-feature-match-bob-maher-vs-brian-kibler
 title: 'Round 9 Feature Match: Bob Maher vs. Brian Kibler'
 published: '2004-05-12'
 column_slug: event-coverage

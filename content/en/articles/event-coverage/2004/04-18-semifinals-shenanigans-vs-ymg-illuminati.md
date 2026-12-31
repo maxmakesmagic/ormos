@@ -2,7 +2,6 @@
 id: 15cqmzrh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/04-18-semifinals-shenanigans-vs-ymg-illuminati
 title: 'Semifinals: Shenanigans vs. YMG/Illuminati'
 published: '2004-04-18'
 column_slug: event-coverage

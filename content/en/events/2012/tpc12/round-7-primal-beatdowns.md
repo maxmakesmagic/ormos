@@ -2,7 +2,6 @@
 id: g27xbxcc
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-7-primal-beatdowns
 title: 'Round 7: Primal Beatdowns'
 published: '2012-08-30'
 column_slug: null

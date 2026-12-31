@@ -2,7 +2,6 @@
 id: y5a7jnp9
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/white-round-3-results
 title: WHITE ROUND 3 RESULTS
 published: '2015-05-30'
 column_slug: null

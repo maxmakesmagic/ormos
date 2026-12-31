@@ -2,7 +2,6 @@
 id: pxh7m3pc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/09-10-karstens-gg
 title: Karsten's GG
 published: '2009-09-10'
 column_slug: daily-deck

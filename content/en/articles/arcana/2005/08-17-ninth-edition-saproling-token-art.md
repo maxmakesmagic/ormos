@@ -2,7 +2,6 @@
 id: a9q5egmh
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-17-ninth-edition-saproling-token-art
 title: Ninth Edition Saproling Token Art
 published: '2005-08-17'
 column_slug: arcana

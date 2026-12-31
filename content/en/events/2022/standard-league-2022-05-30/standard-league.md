@@ -2,7 +2,6 @@
 id: h9kx8svq
 kind: event
 lang: en
-path: /en/events/2022/standard-league-2022-05-30/standard-league
 title: Standard League
 published: '2022-05-30'
 column_slug: null

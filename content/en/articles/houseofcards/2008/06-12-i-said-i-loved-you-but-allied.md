@@ -2,7 +2,6 @@
 id: 0shrsy8w
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/06-12-i-said-i-loved-you-but-allied
 title: I Said I Loved You, But Allied
 published: '2008-06-12'
 column_slug: houseofcards

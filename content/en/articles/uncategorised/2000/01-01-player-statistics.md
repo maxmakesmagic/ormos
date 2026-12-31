@@ -2,7 +2,6 @@
 id: 8xqy0ya3
 kind: article
 lang: en
-path: /en/articles/uncategorised/2000/01-01-player-statistics
 title: Player Statistics
 published: '2000-01-01'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 25n8nzde
 kind: article
 lang: en
-path: /en/articles/arcana/2007/10-26-wallpaper-of-the-week-planeswalkers
 title: 'Wallpaper of the Week: Planeswalkers'
 published: '2007-10-26'
 column_slug: arcana

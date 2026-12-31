@@ -2,7 +2,6 @@
 id: 92jr14sc
 kind: article
 lang: en
-path: /en/articles/arcana/2015/12-03-podcast-van-lunen-on-the-2hg-pro-tour
 title: 'Podcast: Van Lunen on the 2HG Pro Tour'
 published: '2015-12-03'
 column_slug: arcana

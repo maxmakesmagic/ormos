@@ -2,7 +2,6 @@
 id: 522zqk4r
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/02-13-the-guild-of-deals
 title: The Guild of Deals
 published: '2013-02-13'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: b131xd4b
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-01-31'
 column_slug: null

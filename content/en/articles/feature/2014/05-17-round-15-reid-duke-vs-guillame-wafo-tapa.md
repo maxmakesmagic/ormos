@@ -2,7 +2,6 @@
 id: 8qyc3b7q
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-17-round-15-reid-duke-vs-guillame-wafo-tapa
 title: 'ROUND 15: REID DUKE VS. GUILLAME WAFO-TAPA'
 published: '2014-05-17'
 column_slug: feature

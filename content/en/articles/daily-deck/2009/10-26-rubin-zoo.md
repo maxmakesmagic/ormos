@@ -2,7 +2,6 @@
 id: zdd0a73s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-26-rubin-zoo
 title: Rubin Zoo
 published: '2009-10-26'
 column_slug: daily-deck

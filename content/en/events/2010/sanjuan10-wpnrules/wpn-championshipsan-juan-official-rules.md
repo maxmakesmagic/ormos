@@ -2,7 +2,6 @@
 id: af3dffqt
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-wpnrules/wpn-championshipsan-juan-official-rules
 title: WPN Championship–San Juan Official Rules
 published: null
 column_slug: null

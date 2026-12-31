@@ -2,7 +2,6 @@
 id: ngsxyjtg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-08-wallpaper-of-the-week-vampire-nighthawk
 title: 'Wallpaper of the Week: Vampire Nighthawk'
 published: '2010-01-08'
 column_slug: arcana

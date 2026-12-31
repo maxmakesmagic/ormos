@@ -2,7 +2,6 @@
 id: eaqrk8dx
 kind: event
 lang: de
-path: /de/events/2020/gpliv18/round-9-pairings
 title: Round 9 Pairings
 published: '2018-12-06'
 column_slug: null

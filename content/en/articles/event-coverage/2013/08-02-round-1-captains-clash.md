@@ -2,7 +2,6 @@
 id: sc2wheq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-02-round-1-captains-clash
 title: 'Round 1: Captains Clash'
 published: '2013-08-02'
 column_slug: event-coverage

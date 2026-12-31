@@ -2,7 +2,6 @@
 id: 9e4bm2t8
 kind: event
 lang: it
-path: /it/events/2015/gpbue15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-06-28'
 column_slug: null

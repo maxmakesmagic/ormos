@@ -2,7 +2,6 @@
 id: 553k684v
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-3-pairings
 title: Grand Prix Santiago 2013 Round 3 Pairings
 published: '2013-11-02'
 column_slug: null

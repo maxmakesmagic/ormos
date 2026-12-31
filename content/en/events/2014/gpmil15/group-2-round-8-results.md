@@ -2,7 +2,6 @@
 id: nfkcmnt0
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/group-2-round-8-results
 title: GROUP 2, ROUND 8 RESULTS
 published: '2014-12-13'
 column_slug: null

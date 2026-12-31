@@ -2,7 +2,6 @@
 id: fcns93h0
 kind: event
 lang: nob
-path: /nob/events/2020/gplyo17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-11-26'
 column_slug: null

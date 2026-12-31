@@ -2,7 +2,6 @@
 id: nnp30813
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/12-06-the-power-of-the-skull
 title: The Power of the Skull
 published: '2002-12-06'
 column_slug: latestdevelopments

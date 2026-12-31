@@ -2,7 +2,6 @@
 id: jhv5y3at
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-9-pairings
 title: Round 9 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

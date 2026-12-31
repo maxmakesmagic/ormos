@@ -2,7 +2,6 @@
 id: 6vh034gt
 kind: event
 lang: en
-path: /en/events/2011/chnat11/a-champion-is-born
 title: A Champion is Born!
 published: '2011-07-03'
 column_slug: null

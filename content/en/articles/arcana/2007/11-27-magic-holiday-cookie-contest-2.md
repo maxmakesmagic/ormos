@@ -2,7 +2,6 @@
 id: pby4res9
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-27-magic-holiday-cookie-contest-2
 title: Magic Holiday Cookie Contest
 published: '2007-11-27'
 column_slug: arcana

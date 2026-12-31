@@ -2,7 +2,6 @@
 id: f3newsxb
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-02-more-amonkhet-art-descriptions
 title: More Amonkhet Art Descriptions
 published: '2017-06-02'
 column_slug: feature

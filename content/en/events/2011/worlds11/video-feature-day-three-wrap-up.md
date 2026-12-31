@@ -2,7 +2,6 @@
 id: jnv7g5n8
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2011-11-19'
 column_slug: null

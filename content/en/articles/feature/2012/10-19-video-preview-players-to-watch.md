@@ -2,7 +2,6 @@
 id: vtnspb15
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-preview-players-to-watch
 title: 'Video Preview: Players to Watch'
 published: '2012-10-19'
 column_slug: feature

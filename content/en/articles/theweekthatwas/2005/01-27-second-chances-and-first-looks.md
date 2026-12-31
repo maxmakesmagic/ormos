@@ -2,7 +2,6 @@
 id: 2ha3bj1n
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/01-27-second-chances-and-first-looks
 title: Second Chances and First Looks
 published: '2005-01-27'
 column_slug: theweekthatwas

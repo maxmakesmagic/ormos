@@ -2,7 +2,6 @@
 id: gqyda74d
 kind: event
 lang: en
-path: /en/events/2018/ptrix/finals-luis-salvatto-vs-gerry-thompson
 title: 'Finals: Luis Salvatto vs. Gerry Thompson'
 published: '2018-02-04'
 column_slug: null

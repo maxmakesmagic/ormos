@@ -2,7 +2,6 @@
 id: p92ztm07
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t55jd5fn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-17-finals-triumphant-aristocracy
 title: 'Finals: Triumphant Aristocracy'
 published: '2013-02-17'
 column_slug: event-coverage

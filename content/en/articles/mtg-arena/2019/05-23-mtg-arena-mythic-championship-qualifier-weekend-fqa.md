@@ -2,7 +2,6 @@
 id: qv2g7jqs
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2019/05-23-mtg-arena-mythic-championship-qualifier-weekend-fqa
 title: MTG Arena Mythic Championship Qualifier Weekend - FQA
 published: '2019-05-23'
 column_slug: mtg-arena

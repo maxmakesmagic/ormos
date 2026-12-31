@@ -2,7 +2,6 @@
 id: t6r9bqnv
 kind: event
 lang: en
-path: /en/events/2016/ptogw/current-results
 title: CURRENT RESULTS
 published: '2016-02-05'
 column_slug: null

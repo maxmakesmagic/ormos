@@ -2,7 +2,6 @@
 id: ep1bsm8t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-2006-world-championship
 title: 2006 WORLD CHAMPIONSHIP
 published: '2006-11-30'
 column_slug: event-coverage

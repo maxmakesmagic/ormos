@@ -2,7 +2,6 @@
 id: yk3scgpe
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-7-draft-zabuton-nemonaut-vs-mount-cleverest
 title: 'Round 7 Draft: Zabuton Nemonaut vs. Mount Cleverest'
 published: null
 column_slug: null

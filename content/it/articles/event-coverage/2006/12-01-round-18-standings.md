@@ -2,7 +2,6 @@
 id: gy95c98x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/12-01-round-18-standings
 title: Round 18 Standings
 published: '2006-12-01'
 column_slug: event-coverage

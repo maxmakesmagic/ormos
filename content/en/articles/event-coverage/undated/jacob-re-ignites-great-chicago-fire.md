@@ -2,7 +2,6 @@
 id: sth038qq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jacob-re-ignites-great-chicago-fire
 title: Jacob Re-ignites Great Chicago Fire
 published: null
 column_slug: event-coverage

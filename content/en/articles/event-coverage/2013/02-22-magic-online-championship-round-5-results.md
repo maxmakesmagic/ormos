@@ -2,7 +2,6 @@
 id: wha7kpng
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-22-magic-online-championship-round-5-results
 title: Magic Online Championship Round 5 Results
 published: '2013-02-22'
 column_slug: event-coverage

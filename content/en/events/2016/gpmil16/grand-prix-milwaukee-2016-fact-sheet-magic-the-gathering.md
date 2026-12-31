@@ -2,7 +2,6 @@
 id: sn4fvja9
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/grand-prix-milwaukee-2016-fact-sheet-magic-the-gathering
 title: 'GRAND PRIX MILWAUKEE 2016 FACT SHEET MAGIC: THE GATHERING'
 published: null
 column_slug: null

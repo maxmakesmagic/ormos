@@ -2,7 +2,6 @@
 id: bpddkb43
 kind: article
 lang: en
-path: /en/articles/feature/2018/09-11-european-preview-streams
 title: European Preview Streams
 published: '2018-09-11'
 column_slug: feature

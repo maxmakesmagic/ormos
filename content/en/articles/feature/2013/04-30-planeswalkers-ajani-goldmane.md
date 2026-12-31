@@ -2,7 +2,6 @@
 id: dnw6ev27
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-30-planeswalkers-ajani-goldmane
 title: Planeswalkers Ajani Goldmane
 published: '2013-04-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hwz9pmye
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-video-feature-draft-tech-with-ben-stark
 title: 'Video Feature: Draft Tech with Ben Stark'
 published: '2013-02-16'
 column_slug: feature

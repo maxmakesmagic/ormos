@@ -2,7 +2,6 @@
 id: q3rcjthx
 kind: deck
 lang: en
-path: /en/decks/9th-16th-decklists-q3rcjthx
 title: 9th - 16th Decklists
 published: 2017-11-12
 event_code: null

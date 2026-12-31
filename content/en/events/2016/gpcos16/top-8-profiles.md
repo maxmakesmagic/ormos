@@ -2,7 +2,6 @@
 id: 5pq5a2cx
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/top-8-profiles
 title: TOP 8 PROFILES
 published: '2016-06-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f81v15xy
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-f81v15xy
 title: Day 1 Undefeated Decklists
 published: 2015-05-16
 event_code: null

@@ -2,7 +2,6 @@
 id: sbn84b13
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-15-standings
 title: Round 15 Standings
 published: '2018-12-06'
 column_slug: null

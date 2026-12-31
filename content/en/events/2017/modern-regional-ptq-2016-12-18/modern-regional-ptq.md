@@ -2,7 +2,6 @@
 id: x26cvmfw
 kind: event
 lang: en
-path: /en/events/2017/modern-regional-ptq-2016-12-18/modern-regional-ptq
 title: Modern Regional PTQ
 published: '2016-12-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9y10n1t6
 kind: event
 lang: tgl
-path: /tgl/events/2014/gpkob14/round-4-blue-standings
 title: ROUND 4 BLUE STANDINGS
 published: '2014-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j0a5bmxp
 kind: event
 lang: nob
-path: /nob/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-6-standings
 title: Grand Prix Minneapolis 2014 Coverage Round 6 Standings
 published: '2014-05-10'
 column_slug: null

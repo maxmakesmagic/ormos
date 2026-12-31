@@ -2,7 +2,6 @@
 id: adwzar51
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-29-quick-questions-3
 title: 'Quick Questions #3'
 published: '2014-11-29'
 column_slug: event-coverage

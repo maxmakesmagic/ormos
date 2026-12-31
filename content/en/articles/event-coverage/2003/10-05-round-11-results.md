@@ -2,7 +2,6 @@
 id: eabdvbs4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-11-results
 title: Round 11 Results
 published: '2003-10-05'
 column_slug: event-coverage

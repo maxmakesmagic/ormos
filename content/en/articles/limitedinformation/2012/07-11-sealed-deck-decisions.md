@@ -2,7 +2,6 @@
 id: 1bjmx0t6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2012/07-11-sealed-deck-decisions
 title: Sealed Deck Decisions
 published: '2012-07-11'
 column_slug: limitedinformation

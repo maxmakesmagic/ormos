@@ -2,7 +2,6 @@
 id: ret6f4hx
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/02-22-insidious-thermokarst-metathran
 title: in·sid·i·ous, ther·mo·karst, Me·ta·thran
 published: '2002-02-22'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: yjct32wk
 kind: event
 lang: it
-path: /it/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-14-pairings
 title: Grand Prix Mexico City Coverage Round 14 Pairings
 published: '2014-02-15'
 column_slug: null

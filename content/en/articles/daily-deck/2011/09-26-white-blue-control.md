@@ -2,7 +2,6 @@
 id: srgvnkcn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/09-26-white-blue-control
 title: White-Blue Control
 published: '2011-09-26'
 column_slug: daily-deck

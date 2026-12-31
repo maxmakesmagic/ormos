@@ -2,7 +2,6 @@
 id: jbk06brz
 kind: event
 lang: it
-path: /it/events/2006/worlds06/round-15-team-standings
 title: Round 15 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: g3j1gj01
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/undated/profiles-magic-pro-tour-hall-of-fame
 title: 'Profiles : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

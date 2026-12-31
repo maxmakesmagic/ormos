@@ -2,7 +2,6 @@
 id: w2vs6fn9
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/05-06-even-more-war-games
 title: Even More War Games
 published: '2019-05-06'
 column_slug: makingmagic

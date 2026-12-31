@@ -2,7 +2,6 @@
 id: t9a9ck79
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-09-dealing-with-power-creep
 title: Dealing With Power Creep
 published: '2013-08-09'
 column_slug: feature

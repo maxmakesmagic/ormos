@@ -2,7 +2,6 @@
 id: kvy8x7p7
 kind: event
 lang: nob
-path: /nob/events/2009/gpbos09/round-3-pairings-blue-bracket-grand-prixboston
 title: Round 3 Pairings - Blue Bracket - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

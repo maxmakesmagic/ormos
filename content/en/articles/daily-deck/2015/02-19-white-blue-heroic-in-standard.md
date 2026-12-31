@@ -2,7 +2,6 @@
 id: g8h4rg7f
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-19-white-blue-heroic-in-standard
 title: White-Blue Heroic in Standard
 published: '2015-02-19'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 6s5j6x2n
 kind: article
 lang: en
-path: /en/articles/feature/2012/01-17-legacy-ascension
 title: Legacy Ascension
 published: '2012-01-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: tnq424r1
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/finals-miracle-whipped
 title: 'Finals: Miracle Whipped'
 published: '2012-05-13'
 column_slug: null

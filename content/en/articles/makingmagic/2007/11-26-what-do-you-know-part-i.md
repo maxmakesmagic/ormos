@@ -2,7 +2,6 @@
 id: ye8dzjkg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/11-26-what-do-you-know-part-i
 title: What Do You Know, Part I
 published: '2007-11-26'
 column_slug: makingmagic

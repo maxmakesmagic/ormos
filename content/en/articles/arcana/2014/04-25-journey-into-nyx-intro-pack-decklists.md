@@ -2,7 +2,6 @@
 id: 37n3fb4c
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-25-journey-into-nyx-intro-pack-decklists
 title: Journey into Nyx Intro Pack Decklists
 published: '2014-04-25'
 column_slug: arcana

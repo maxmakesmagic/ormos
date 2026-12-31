@@ -2,7 +2,6 @@
 id: b3e98hmk
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-09-raise-your-banner
 title: Raise Your Banner
 published: '2014-09-09'
 column_slug: arcana

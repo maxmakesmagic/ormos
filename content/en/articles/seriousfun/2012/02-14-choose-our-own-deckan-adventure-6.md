@@ -2,7 +2,6 @@
 id: czwad3wp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/02-14-choose-our-own-deckan-adventure-6
 title: Choose Our Own Deck—An Adventure
 published: '2012-02-14'
 column_slug: seriousfun

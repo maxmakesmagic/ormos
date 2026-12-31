@@ -2,7 +2,6 @@
 id: 01zhz65p
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-round-8-william-baby-huey-jensen-vs-ken-ho
 title: 'Round 8: William "Baby Huey" Jensen vs. Ken Ho'
 published: '2016-01-04'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 2s1b2vm6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-sideboard-ptbos02-stand7
 title: sideboard_ptbos02_stand7
 published: '2002-09-28'
 column_slug: event-coverage

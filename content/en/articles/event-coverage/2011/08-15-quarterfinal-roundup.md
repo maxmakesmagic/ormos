@@ -2,7 +2,6 @@
 id: zc0mvhxj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-15-quarterfinal-roundup
 title: Quarterfinal Roundup
 published: '2011-08-15'
 column_slug: event-coverage

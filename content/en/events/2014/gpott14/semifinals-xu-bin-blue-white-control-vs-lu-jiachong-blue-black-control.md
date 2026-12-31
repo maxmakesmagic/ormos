@@ -2,7 +2,6 @@
 id: 6htvjw02
 kind: event
 lang: en
-path: /en/events/2014/gpott14/semifinals-xu-bin-blue-white-control-vs-lu-jiachong-blue-black-control
 title: Semifinals – Xu Bin (Blue-White Control) vs. Lü Jiachong (Blue-Black Control)
 published: '2011-07-03'
 column_slug: null

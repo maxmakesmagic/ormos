@@ -2,7 +2,6 @@
 id: cxgybr02
 kind: article
 lang: en
-path: /en/articles/feature/2006/12-18-grand-prixcolumbus
 title: Grand Prix–Columbus
 published: '2006-12-18'
 column_slug: feature

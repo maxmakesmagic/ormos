@@ -2,7 +2,6 @@
 id: 8jcg4t82
 kind: event
 lang: nl
-path: /nl/events/2006/gphass06/round-8-standings-blue-bracket
 title: 'Round 8: Standings (Blue Bracket)'
 published: null
 column_slug: null

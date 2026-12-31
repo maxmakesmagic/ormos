@@ -2,7 +2,6 @@
 id: hbsh9386
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/01-02-at-deaths-door-part-1
 title: At Death's Door, Part 1
 published: '2020-01-02'
 column_slug: makingmagic

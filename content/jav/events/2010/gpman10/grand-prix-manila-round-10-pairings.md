@@ -2,7 +2,6 @@
 id: 1jn578y0
 kind: event
 lang: jav
-path: /jav/events/2010/gpman10/grand-prix-manila-round-10-pairings
 title: Grand Prix-Manila Round 10 Pairings
 published: '2010-06-12'
 column_slug: null

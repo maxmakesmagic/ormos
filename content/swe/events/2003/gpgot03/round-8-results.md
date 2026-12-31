@@ -2,7 +2,6 @@
 id: 0a4wpch7
 kind: event
 lang: swe
-path: /swe/events/2003/gpgot03/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

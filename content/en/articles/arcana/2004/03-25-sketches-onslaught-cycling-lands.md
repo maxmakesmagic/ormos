@@ -2,7 +2,6 @@
 id: 2h3wat8z
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-25-sketches-onslaught-cycling-lands
 title: 'Sketches: Onslaught cycling lands'
 published: '2004-03-25'
 column_slug: arcana

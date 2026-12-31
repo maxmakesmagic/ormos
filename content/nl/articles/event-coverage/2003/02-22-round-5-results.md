@@ -2,7 +2,6 @@
 id: ymkmz59c
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/02-22-round-5-results
 title: Round 5 Results
 published: '2003-02-22'
 column_slug: event-coverage

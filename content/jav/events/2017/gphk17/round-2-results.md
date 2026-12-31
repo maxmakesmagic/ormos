@@ -2,7 +2,6 @@
 id: h36et97p
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-10-28'
 column_slug: null

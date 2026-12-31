@@ -2,7 +2,6 @@
 id: jxkn8q17
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-14-ub-control-at-the-world-magic-cup
 title: UB Control at the World Magic Cup
 published: '2015-01-14'
 column_slug: daily-deck

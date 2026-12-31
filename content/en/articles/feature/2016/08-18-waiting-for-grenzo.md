@@ -2,7 +2,6 @@
 id: v1098ye5
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-18-waiting-for-grenzo
 title: Waiting for Grenzo
 published: '2016-08-18'
 column_slug: feature

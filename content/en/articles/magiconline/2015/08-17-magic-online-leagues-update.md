@@ -2,7 +2,6 @@
 id: kxx1hphp
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-17-magic-online-leagues-update
 title: Magic Online Leagues Update
 published: '2015-08-17'
 column_slug: magiconline

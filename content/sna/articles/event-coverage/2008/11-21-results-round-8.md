@@ -2,7 +2,6 @@
 id: jgn1dkna
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-8
 title: Results Round 8
 published: '2008-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wvvvsk70
 kind: event
 lang: fr
-path: /fr/events/2003/masterschi03/semifinals-franck-canu-vs-antoine-ruel
 title: 'Semifinals: Franck Canu vs. Antoine Ruel'
 published: null
 column_slug: null

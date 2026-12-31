@@ -2,7 +2,6 @@
 id: 8pdy9j7m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-3-pairings
 title: Gateway Round 3 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

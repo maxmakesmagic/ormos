@@ -2,7 +2,6 @@
 id: 21xckv7r
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-09-06'
 column_slug: null

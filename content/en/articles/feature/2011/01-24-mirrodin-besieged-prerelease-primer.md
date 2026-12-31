@@ -2,7 +2,6 @@
 id: 1fqnardf
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-24-mirrodin-besieged-prerelease-primer
 title: Mirrodin Besieged Prerelease Primer
 published: '2011-01-24'
 column_slug: feature

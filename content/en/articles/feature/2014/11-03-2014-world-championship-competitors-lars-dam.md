@@ -2,7 +2,6 @@
 id: czvecr7f
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-03-2014-world-championship-competitors-lars-dam
 title: '2014 World Championship Competitors: Lars Dam'
 published: '2014-11-03'
 column_slug: feature

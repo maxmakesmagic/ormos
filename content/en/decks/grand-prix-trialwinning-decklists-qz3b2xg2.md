@@ -2,7 +2,6 @@
 id: qz3b2xg2
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trialwinning-decklists-qz3b2xg2
 title: GRAND PRIX TRIAL–WINNING DECKLISTS
 published: 2016-01-09
 event_code: null

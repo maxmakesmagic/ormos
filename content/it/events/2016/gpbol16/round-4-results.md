@@ -2,7 +2,6 @@
 id: 8bn0a0x6
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-4-results
 title: ROUND 4 RESULTS
 published: '2016-03-05'
 column_slug: null

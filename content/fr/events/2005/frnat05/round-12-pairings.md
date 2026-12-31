@@ -2,7 +2,6 @@
 id: h3pkpwfp
 kind: event
 lang: fr
-path: /fr/events/2005/frnat05/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

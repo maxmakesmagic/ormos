@@ -2,7 +2,6 @@
 id: e5yxvvk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-21-grand-prix-prague-round-15-results
 title: Grand Prix Prague Round 15 Results
 published: '2011-05-21'
 column_slug: event-coverage

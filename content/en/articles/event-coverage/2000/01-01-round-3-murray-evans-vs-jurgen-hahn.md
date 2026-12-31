@@ -2,7 +2,6 @@
 id: rzjb10j5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-murray-evans-vs-jurgen-hahn
 title: 'Round 3: Murray Evans vs. Jurgen Hahn'
 published: '2000-01-01'
 column_slug: event-coverage

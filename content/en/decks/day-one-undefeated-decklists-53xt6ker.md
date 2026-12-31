@@ -2,7 +2,6 @@
 id: 53xt6ker
 kind: deck
 lang: en
-path: /en/decks/day-one-undefeated-decklists-53xt6ker
 title: Day One Undefeated Decklists
 published: 2016-01-10
 event_code: null

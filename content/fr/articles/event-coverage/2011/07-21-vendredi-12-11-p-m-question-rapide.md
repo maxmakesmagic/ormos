@@ -2,7 +2,6 @@
 id: sgpyydqj
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2011/07-21-vendredi-12-11-p-m-question-rapide
 title: Vendredi, 12:11 p.m. – Question Rapide
 published: '2011-07-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 8jtds6sg
 kind: article
 lang: en
-path: /en/articles/feature/2003/02-04-2003-pro-touryokohama
 title: 2003 Pro Tour–Yokohama
 published: '2003-02-04'
 column_slug: feature

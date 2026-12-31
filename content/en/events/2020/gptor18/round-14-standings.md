@@ -2,7 +2,6 @@
 id: xr5j4qb3
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-14-standings
 title: Round 14 Standings
 published: '2018-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t29dgac0
 kind: deck
 lang: en
-path: /en/decks/grand-prix-turin-decklists-9th-16th-t29dgac0
 title: 'Grand Prix Turin Decklists: 9th – 16th'
 published: 2017-09-03
 event_code: null

@@ -2,7 +2,6 @@
 id: jssamp3w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-5-results
 title: Round 5 Results
 published: '2015-12-18'
 column_slug: event-coverage

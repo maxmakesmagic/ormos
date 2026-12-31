@@ -2,7 +2,6 @@
 id: v24kwp8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-draft-3-object-of-affection-vs-cleemans-fan-club
 title: 'Draft 3: Object of Affection vs. Cleeman’s Fan Club'
 published: '2003-06-08'
 column_slug: event-coverage

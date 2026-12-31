@@ -2,7 +2,6 @@
 id: ec9fweer
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/10-31-a-precon-to-call-your-own
 title: A Precon to Call Your Own
 published: '2016-10-31'
 column_slug: how-to-build

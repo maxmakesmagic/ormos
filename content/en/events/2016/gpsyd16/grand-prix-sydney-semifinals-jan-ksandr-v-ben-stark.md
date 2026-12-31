@@ -2,7 +2,6 @@
 id: yj3m4dsp
 kind: event
 lang: en
-path: /en/events/2016/gpsyd16/grand-prix-sydney-semifinals-jan-ksandr-v-ben-stark
 title: Grand Prix Sydney Semifinals - Jan Ksandr v Ben Stark
 published: '2016-07-31'
 column_slug: null

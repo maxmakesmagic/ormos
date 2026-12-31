@@ -2,7 +2,6 @@
 id: djm6vzhm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/12-10-2010-magic-the-gathering-world-championships-draft-2-pods
 title: '2010 Magic: The Gathering World Championships Draft 2 Pods'
 published: '2010-12-10'
 column_slug: event-coverage

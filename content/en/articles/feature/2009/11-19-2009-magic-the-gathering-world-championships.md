@@ -2,7 +2,6 @@
 id: b8tm1n03
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-19-2009-magic-the-gathering-world-championships
 title: '2009 Magic: The Gathering World Championships'
 published: '2009-11-19'
 column_slug: feature

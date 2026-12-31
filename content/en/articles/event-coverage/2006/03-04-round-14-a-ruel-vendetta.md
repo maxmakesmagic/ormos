@@ -2,7 +2,6 @@
 id: khvzatsv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-04-round-14-a-ruel-vendetta
 title: 'Round 14: A Ruel Vendetta'
 published: '2006-03-04'
 column_slug: event-coverage

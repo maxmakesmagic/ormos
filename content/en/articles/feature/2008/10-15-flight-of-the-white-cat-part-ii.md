@@ -2,7 +2,6 @@
 id: a1gss9x7
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-15-flight-of-the-white-cat-part-ii
 title: Flight of the White Cat Part II
 published: '2008-10-15'
 column_slug: feature

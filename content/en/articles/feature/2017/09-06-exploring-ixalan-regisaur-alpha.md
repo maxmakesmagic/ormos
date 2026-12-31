@@ -2,7 +2,6 @@
 id: rkaznf5d
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-06-exploring-ixalan-regisaur-alpha
 title: Exploring Ixalan – Regisaur Alpha
 published: '2017-09-06'
 column_slug: feature

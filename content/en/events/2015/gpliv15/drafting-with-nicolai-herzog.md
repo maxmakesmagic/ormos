@@ -2,7 +2,6 @@
 id: 4gfx59pt
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/drafting-with-nicolai-herzog
 title: Drafting with Nicolai Herzog
 published: '2015-03-08'
 column_slug: null

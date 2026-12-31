@@ -2,7 +2,6 @@
 id: qmcjpqqe
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/02-24-final-standings
 title: Final Standings
 published: '2008-02-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wa6tbqbb
 kind: event
 lang: jav
-path: /jav/events/2014/gpsha14/round-6-results
 title: ROUND 6 RESULTS
 published: '2014-10-04'
 column_slug: null

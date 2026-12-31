@@ -2,7 +2,6 @@
 id: 1bss06wp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/06-06-on-wedge
 title: On Wedge
 published: '2011-06-06'
 column_slug: makingmagic

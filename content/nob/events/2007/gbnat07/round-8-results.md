@@ -2,7 +2,6 @@
 id: 0rypsy1g
 kind: event
 lang: nob
-path: /nob/events/2007/gbnat07/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

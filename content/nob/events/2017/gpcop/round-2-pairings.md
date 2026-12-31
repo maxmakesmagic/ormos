@@ -2,7 +2,6 @@
 id: hah96z3t
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-05-27'
 column_slug: null

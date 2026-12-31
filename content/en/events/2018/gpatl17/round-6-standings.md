@@ -2,7 +2,6 @@
 id: eddcz66m
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-11-11'
 column_slug: null

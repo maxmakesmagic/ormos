@@ -2,7 +2,6 @@
 id: evwh96ey
 kind: event
 lang: en
-path: /en/events/2013/gputr13/grand-prix-utrecht-2013-day-1-coverage
 title: Grand Prix Utrecht 2013 Day 1 Coverage
 published: '2013-03-16'
 column_slug: null

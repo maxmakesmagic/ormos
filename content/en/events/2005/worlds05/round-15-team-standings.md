@@ -2,7 +2,6 @@
 id: fpg9f81y
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-15-team-standings
 title: Round 15 Team Standings
 published: null
 column_slug: null

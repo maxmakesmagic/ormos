@@ -2,7 +2,6 @@
 id: 02j822ys
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/wise-words-10
 title: Wise Words：トップ10一覧
 published: null
 column_slug: event-coverage

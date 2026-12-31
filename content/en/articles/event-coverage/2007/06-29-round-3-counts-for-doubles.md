@@ -2,7 +2,6 @@
 id: c6de8m0n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-29-round-3-counts-for-doubles
 title: 'Round 3: "Counts for Doubles!"'
 published: '2007-06-29'
 column_slug: event-coverage

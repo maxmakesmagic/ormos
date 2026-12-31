@@ -2,7 +2,6 @@
 id: 4d7n0817
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-02-27'
 column_slug: null

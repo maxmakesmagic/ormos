@@ -2,7 +2,6 @@
 id: f6pnx75r
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/12-16-round-9-results-by-player-2
 title: Round 9 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

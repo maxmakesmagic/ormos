@@ -2,7 +2,6 @@
 id: ezzpda1h
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-29-wallpaper-of-the-week-battle-of-wits
 title: 'Wallpaper of the Week: Battle of Wits'
 published: '2012-06-29'
 column_slug: feature

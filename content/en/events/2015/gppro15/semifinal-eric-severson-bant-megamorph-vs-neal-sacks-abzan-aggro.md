@@ -2,7 +2,6 @@
 id: 87a6h1xd
 kind: event
 lang: en
-path: /en/events/2015/gppro15/semifinal-eric-severson-bant-megamorph-vs-neal-sacks-abzan-aggro
 title: 'Semifinal: Eric Severson (Bant Megamorph) vs. Neal Sacks (Abzan Aggro)'
 published: '2015-06-21'
 column_slug: null

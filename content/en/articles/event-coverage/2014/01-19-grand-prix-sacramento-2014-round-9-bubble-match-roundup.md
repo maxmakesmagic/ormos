@@ -2,7 +2,6 @@
 id: 3163avwh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-grand-prix-sacramento-2014-round-9-bubble-match-roundup
 title: Grand Prix Sacramento 2014 - Round 9 Bubble-Match Roundup
 published: '2014-01-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mz1zs8tp
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-06-15/standard-challenge
 title: Standard Challenge
 published: '2020-06-15'
 column_slug: null

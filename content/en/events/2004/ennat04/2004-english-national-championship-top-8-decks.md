@@ -2,7 +2,6 @@
 id: wzedw9b1
 kind: event
 lang: en
-path: /en/events/2004/ennat04/2004-english-national-championship-top-8-decks
 title: 2004 English National Championship Top 8 Decks
 published: null
 column_slug: null

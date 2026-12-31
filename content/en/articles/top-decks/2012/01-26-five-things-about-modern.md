@@ -2,7 +2,6 @@
 id: bjt4bbvt
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/01-26-five-things-about-modern
 title: Five Things About Modern
 published: '2012-01-26'
 column_slug: top-decks

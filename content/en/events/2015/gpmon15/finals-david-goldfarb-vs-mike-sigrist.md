@@ -2,7 +2,6 @@
 id: 0pwc0cnk
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/finals-david-goldfarb-vs-mike-sigrist
 title: 'Finals: David Goldfarb vs Mike Sigrist'
 published: '2015-07-05'
 column_slug: null

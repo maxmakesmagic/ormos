@@ -2,7 +2,6 @@
 id: mz014kg3
 kind: event
 lang: en
-path: /en/events/2021/standard-champ-qual-2015-11-11-1/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-11'
 column_slug: null

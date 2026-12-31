@@ -2,7 +2,6 @@
 id: d4a01key
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-10-dark-ascension-booster-packs
 title: Dark Ascension Booster Packs
 published: '2012-01-10'
 column_slug: arcana

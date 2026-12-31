@@ -2,7 +2,6 @@
 id: yrghav3w
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-finals-jeremy-dezani-vs-aniol-alcaraz
 title: 'FINALS: JEREMY DEZANI VS. ANIOL ALCARAZ'
 published: '2014-03-23'
 column_slug: feature

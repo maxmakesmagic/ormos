@@ -2,7 +2,6 @@
 id: 1chnnqhp
 kind: article
 lang: en
-path: /en/articles/darksteel/2004/02-02-darksteel-release-event-announcement
 title: Darksteel Release Event Announcement
 published: '2004-02-02'
 column_slug: darksteel

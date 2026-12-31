@@ -2,7 +2,6 @@
 id: a3nk0hfm
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-07-04'
 column_slug: null

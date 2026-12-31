@@ -2,7 +2,6 @@
 id: 9wkeg3jb
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-10-feature-match
 title: ROUND 10 FEATURE MATCH
 published: '2014-11-02'
 column_slug: null

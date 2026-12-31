@@ -2,7 +2,6 @@
 id: f6b5fe3a
 kind: event
 lang: es
-path: /es/events/2015/gpsev15/final-standings
 title: FINAL STANDINGS
 published: '2015-02-16'
 column_slug: null

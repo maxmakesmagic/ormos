@@ -2,7 +2,6 @@
 id: c9aa0ymb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/juzas-safe-pair-of-hands
 title: Juza's Safe Pair Of Hands
 published: null
 column_slug: event-coverage

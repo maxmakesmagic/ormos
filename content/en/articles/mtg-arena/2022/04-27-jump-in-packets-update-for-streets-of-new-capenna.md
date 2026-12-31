@@ -2,7 +2,6 @@
 id: bezjg4ee
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/04-27-jump-in-packets-update-for-streets-of-new-capenna
 title: Jump In! Packets Update for Streets of New Capenna
 published: '2022-04-27'
 column_slug: mtg-arena

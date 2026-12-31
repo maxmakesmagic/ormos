@@ -2,7 +2,6 @@
 id: jshhwk8p
 kind: event
 lang: it
-path: /it/events/2018/gpsan18/round-14-pairings
 title: Round 14 Pairings
 published: '2018-03-08'
 column_slug: null

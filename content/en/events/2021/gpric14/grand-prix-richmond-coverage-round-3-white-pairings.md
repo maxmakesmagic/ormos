@@ -2,7 +2,6 @@
 id: z5es5e5c
 kind: event
 lang: en
-path: /en/events/2021/gpric14/grand-prix-richmond-coverage-round-3-white-pairings
 title: Grand Prix Richmond Coverage Round 3 White Pairings
 published: '2014-03-08'
 column_slug: null

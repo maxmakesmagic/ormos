@@ -2,7 +2,6 @@
 id: qbeqma24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-round-1-gary-wise-vs-brian-davis
 title: 'Round 1: Gary Wise vs. Brian Davis'
 published: '2003-01-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wt7v4fp7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-round-8-feature-match-eric-froehlich-vs-abel-jacoby
 title: ROUND 8 FEATURE MATCH - ERIC FROEHLICH VS. ABEL JACOBY
 published: '2014-03-22'
 column_slug: feature

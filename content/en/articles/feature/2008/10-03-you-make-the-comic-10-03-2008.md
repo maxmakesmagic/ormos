@@ -2,7 +2,6 @@
 id: g2nx2txm
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-03-you-make-the-comic-10-03-2008
 title: 'You Make the Comic: 10/03/2008'
 published: '2008-10-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9nr461f3
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-12-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wmba64pb
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

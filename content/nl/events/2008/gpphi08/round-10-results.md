@@ -2,7 +2,6 @@
 id: kw1sveba
 kind: event
 lang: nl
-path: /nl/events/2008/gpphi08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bqrh1wnz
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-13-round-13-standings
 title: Round 13 Standings
 published: '2003-07-13'
 column_slug: event-coverage

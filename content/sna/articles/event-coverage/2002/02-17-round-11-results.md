@@ -2,7 +2,6 @@
 id: s6zsnrwv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2002/02-17-round-11-results
 title: Round 11 Results
 published: '2002-02-17'
 column_slug: event-coverage

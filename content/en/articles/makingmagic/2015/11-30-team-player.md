@@ -2,7 +2,6 @@
 id: 2b1325yp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/11-30-team-player
 title: Team Player
 published: '2015-11-30'
 column_slug: makingmagic

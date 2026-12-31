@@ -2,7 +2,6 @@
 id: fef2dw0m
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/03-23-sacrifice
 title: Sacrifice
 published: '2016-03-23'
 column_slug: magic-story

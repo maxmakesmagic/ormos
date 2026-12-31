@@ -2,7 +2,6 @@
 id: 3m0qtn0b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/06-05-oh-the-humanity
 title: Oh, the Humanity
 published: '2014-06-05'
 column_slug: daily-deck

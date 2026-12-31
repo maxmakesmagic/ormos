@@ -2,7 +2,6 @@
 id: azmtxj6x
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/decklists-k-p
 title: 'Decklists: K-P'
 published: null
 column_slug: null

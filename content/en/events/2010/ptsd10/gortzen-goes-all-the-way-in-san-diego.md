@@ -2,7 +2,6 @@
 id: 8ywxw2da
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego
 title: Görtzen Goes All the Way in San Diego
 published: '2010-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gekckdfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-16-top-8-profile-osyp-lebedowicz
 title: 'Top 8 Profile: Osyp Lebedowicz'
 published: '2002-03-16'
 column_slug: event-coverage

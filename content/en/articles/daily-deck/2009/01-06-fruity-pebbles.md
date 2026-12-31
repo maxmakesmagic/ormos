@@ -2,7 +2,6 @@
 id: 4tgbgg5q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/01-06-fruity-pebbles
 title: Fruity Pebbles
 published: '2009-01-06'
 column_slug: daily-deck

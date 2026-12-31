@@ -2,7 +2,6 @@
 id: f61x5jbn
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/03-14-choosing-the-right-path
 title: Choosing The Right Path
 published: '2005-03-14'
 column_slug: limitedinformation

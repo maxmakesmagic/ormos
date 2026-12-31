@@ -2,7 +2,6 @@
 id: v4xrkgpg
 kind: article
 lang: en
-path: /en/articles/arcana/2009/04-07-nicol-bolas-in-conflux
 title: Nicol Bolas in Conflux
 published: '2009-04-07'
 column_slug: arcana

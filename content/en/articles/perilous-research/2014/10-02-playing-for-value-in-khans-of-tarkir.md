@@ -2,7 +2,6 @@
 id: 7b1vk4gj
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/10-02-playing-for-value-in-khans-of-tarkir
 title: Playing for Value in Khans of Tarkir
 published: '2014-10-02'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: 0y5yq8jw
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/round-6-results-2
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kx8vt1qb
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/09-10-void-where-prohibited
 title: Void Where Prohibited
 published: '2015-09-10'
 column_slug: command-tower

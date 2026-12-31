@@ -2,7 +2,6 @@
 id: 7n16erg2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-feature-commander-overview
 title: 'Video Feature: Commander Overview'
 published: '2011-06-11'
 column_slug: event-coverage

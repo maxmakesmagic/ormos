@@ -2,7 +2,6 @@
 id: gbxq5yj9
 kind: event
 lang: nob
-path: /nob/events/2008/gpden08/2008-grand-prixdenver-round-13-standings
 title: 2008 Grand Prix–Denver Round 13 Standings
 published: null
 column_slug: null

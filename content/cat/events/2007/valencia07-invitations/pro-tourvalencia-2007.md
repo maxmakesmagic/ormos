@@ -2,7 +2,6 @@
 id: 9fwrjhq2
 kind: event
 lang: cat
-path: /cat/events/2007/valencia07-invitations/pro-tourvalencia-2007
 title: Pro Tour–Valencia 2007
 published: null
 column_slug: null

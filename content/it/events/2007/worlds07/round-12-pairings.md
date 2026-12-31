@@ -2,7 +2,6 @@
 id: 5va46v6x
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d3cxvkb8
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-30-grand-prix-salt-lake-city
 title: Grand Prix - Salt Lake City
 published: '2005-03-30'
 column_slug: feature

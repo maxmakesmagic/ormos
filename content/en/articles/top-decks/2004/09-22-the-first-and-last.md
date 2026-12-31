@@ -2,7 +2,6 @@
 id: kf44pm2w
 kind: article
 lang: en
-path: /en/articles/top-decks/2004/09-22-the-first-and-last
 title: The First and Last
 published: '2004-09-22'
 column_slug: top-decks

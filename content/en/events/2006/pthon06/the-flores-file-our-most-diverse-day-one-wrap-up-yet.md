@@ -2,7 +2,6 @@
 id: eqdq4ffh
 kind: event
 lang: en
-path: /en/events/2006/pthon06/the-flores-file-our-most-diverse-day-one-wrap-up-yet
 title: 'The Flores File: Our Most Diverse Day One Wrap-up Yet'
 published: null
 column_slug: null

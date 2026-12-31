@@ -2,7 +2,6 @@
 id: mk2qd0sy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-quick-questions-round-10
 title: 'Quick Questions: Round 10'
 published: '2011-07-23'
 column_slug: event-coverage

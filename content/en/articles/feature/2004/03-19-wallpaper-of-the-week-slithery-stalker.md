@@ -2,7 +2,6 @@
 id: g84mn0m4
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-19-wallpaper-of-the-week-slithery-stalker
 title: 'Wallpaper of the Week: Slithery Stalker'
 published: '2004-03-19'
 column_slug: feature

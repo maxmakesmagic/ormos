@@ -2,7 +2,6 @@
 id: fehyw922
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-28-round-4-masahiko-morita-vs-shuuhei-nakamura
 title: 'Round 4: Masahiko Morita vs. Shuuhei Nakamura'
 published: '2003-03-28'
 column_slug: event-coverage

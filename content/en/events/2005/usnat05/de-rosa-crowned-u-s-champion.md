@@ -2,7 +2,6 @@
 id: 3ehketh1
 kind: event
 lang: en
-path: /en/events/2005/usnat05/de-rosa-crowned-u-s-champion
 title: De Rosa Crowned U.S. Champion
 published: '2005-08-12'
 column_slug: null

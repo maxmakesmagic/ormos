@@ -2,7 +2,6 @@
 id: d0p2axq3
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/limited-resources-2
 title: Limited Resources - テンポ的観点からのオンスロート：兵士
 published: null
 column_slug: event-coverage

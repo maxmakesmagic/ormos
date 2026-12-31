@@ -2,7 +2,6 @@
 id: fac5kheq
 kind: article
 lang: en
-path: /en/articles/feature/2013/04-11-world-magic-cup-qualifiers-top-8-standard-decklists
 title: 'World Magic Cup Qualifiers: Top 8 Standard Decklists'
 published: '2013-04-11'
 column_slug: feature

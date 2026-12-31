@@ -2,7 +2,6 @@
 id: sprde97f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-04-off-the-beaten-path
 title: Off the Beaten Path
 published: '2003-01-04'
 column_slug: event-coverage

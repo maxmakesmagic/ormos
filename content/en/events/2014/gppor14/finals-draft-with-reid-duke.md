@@ -2,7 +2,6 @@
 id: s2pqzym3
 kind: event
 lang: en
-path: /en/events/2014/gppor14/finals-draft-with-reid-duke
 title: FINALS DRAFT WITH REID DUKE
 published: '2014-08-10'
 column_slug: null

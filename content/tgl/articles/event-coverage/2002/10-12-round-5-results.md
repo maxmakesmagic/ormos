@@ -2,7 +2,6 @@
 id: 32p7s6sr
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-5-results
 title: Round 5 Results
 published: '2002-10-12'
 column_slug: event-coverage

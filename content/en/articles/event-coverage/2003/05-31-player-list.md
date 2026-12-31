@@ -2,7 +2,6 @@
 id: yq326bk3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-player-list
 title: Player List
 published: '2003-05-31'
 column_slug: event-coverage

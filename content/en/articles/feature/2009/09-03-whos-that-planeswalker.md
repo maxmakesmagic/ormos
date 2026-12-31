@@ -2,7 +2,6 @@
 id: exb03tqk
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-whos-that-planeswalker
 title: Who's That Planeswalker?
 published: '2009-09-03'
 column_slug: feature

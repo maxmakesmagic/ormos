@@ -2,7 +2,6 @@
 id: 3rgdyx3r
 kind: event
 lang: en
-path: /en/events/2014/gpkl14/grand-prix-kuala-lumpur-2014-day-1-coverage
 title: Grand Prix Kuala Lumpur 2014 Day 1 Coverage
 published: '2014-01-25'
 column_slug: null

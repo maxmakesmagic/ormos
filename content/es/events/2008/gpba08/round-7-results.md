@@ -2,7 +2,6 @@
 id: 4mfevhg2
 kind: event
 lang: es
-path: /es/events/2008/gpba08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

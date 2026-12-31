@@ -2,7 +2,6 @@
 id: zvz8mkp9
 kind: event
 lang: nl
-path: /nl/events/2009/gpmel09/grand-prix-melbourne-2009-round-2-standings
 title: 'Grand Prix Melbourne 2009: Round 2 Standings'
 published: '2009-10-10'
 column_slug: null

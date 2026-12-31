@@ -2,7 +2,6 @@
 id: wdkcctq8
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-marcio-carvalho
 title: '準々決勝: 浅原 晃(神奈川) vs. Marcio Carvalho（ポルトガル）'
 published: null
 column_slug: null

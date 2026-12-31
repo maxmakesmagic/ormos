@@ -2,7 +2,6 @@
 id: c6s0n2sn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-feature-photo-essay-the-colossal-game
 title: 'Feature: Photo Essay – The Colossal Game'
 published: '2007-04-21'
 column_slug: event-coverage

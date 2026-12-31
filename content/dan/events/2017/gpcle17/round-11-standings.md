@@ -2,7 +2,6 @@
 id: arkwwydh
 kind: event
 lang: dan
-path: /dan/events/2017/gpcle17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-06-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ksagdyr2
 kind: event
 lang: nob
-path: /nob/events/2017/gpric17/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2017-05-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wm46cpds
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/10-06-come-together
 title: Come Together
 published: '2003-10-06'
 column_slug: makingmagic

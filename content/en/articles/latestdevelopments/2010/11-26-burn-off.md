@@ -2,7 +2,6 @@
 id: 0ky3jbtj
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/11-26-burn-off
 title: Burn Off
 published: '2010-11-26'
 column_slug: latestdevelopments

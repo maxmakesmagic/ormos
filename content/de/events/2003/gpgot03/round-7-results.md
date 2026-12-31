@@ -2,7 +2,6 @@
 id: 2ydm0sf3
 kind: event
 lang: de
-path: /de/events/2003/gpgot03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

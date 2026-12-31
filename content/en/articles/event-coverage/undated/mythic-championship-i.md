@@ -2,7 +2,6 @@
 id: 7820pkng
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-i
 title: Mythic Championship I
 published: null
 column_slug: event-coverage

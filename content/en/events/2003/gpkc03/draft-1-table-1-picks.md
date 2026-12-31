@@ -2,7 +2,6 @@
 id: 3y61gz77
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/draft-1-table-1-picks
 title: 'Draft 1: Table 1 Picks'
 published: null
 column_slug: null

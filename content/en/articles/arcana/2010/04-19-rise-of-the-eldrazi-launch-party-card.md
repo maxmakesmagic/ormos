@@ -2,7 +2,6 @@
 id: 1ckc57rf
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-19-rise-of-the-eldrazi-launch-party-card
 title: Rise of the Eldrazi Launch Party Card
 published: '2010-04-19'
 column_slug: arcana

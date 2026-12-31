@@ -2,7 +2,6 @@
 id: 81jz0hn9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/komuro-finishes-the-rochester-2
 title: Komuro Finishes the Rochester
 published: null
 column_slug: event-coverage

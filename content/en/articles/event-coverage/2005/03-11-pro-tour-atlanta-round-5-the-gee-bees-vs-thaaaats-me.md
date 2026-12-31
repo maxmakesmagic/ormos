@@ -2,7 +2,6 @@
 id: 54bn2hp1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-round-5-the-gee-bees-vs-thaaaats-me
 title: 'Pro Tour Atlanta Round 5: The Gee-Bees vs. Thaaaat''s Me'
 published: '2005-03-11'
 column_slug: event-coverage

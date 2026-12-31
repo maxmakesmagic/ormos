@@ -2,7 +2,6 @@
 id: rzcf1gy5
 kind: event
 lang: cym
-path: /cym/articles/event-coverage/2014/05-10-grand-prix-warsaw-2014-coverage-round-3-pairings
 title: Grand Prix Warsaw 2014 Coverage Round 3 Pairings
 published: '2014-05-10'
 column_slug: event-coverage

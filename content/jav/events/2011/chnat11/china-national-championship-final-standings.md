@@ -2,7 +2,6 @@
 id: 9gpne3ee
 kind: event
 lang: jav
-path: /jav/events/2011/chnat11/china-national-championship-final-standings
 title: China National Championship Final Standings
 published: '2011-07-03'
 column_slug: null

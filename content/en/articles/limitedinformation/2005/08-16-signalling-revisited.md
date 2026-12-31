@@ -2,7 +2,6 @@
 id: cpknd8f5
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/08-16-signalling-revisited
 title: Signalling Revisited
 published: '2005-08-16'
 column_slug: limitedinformation

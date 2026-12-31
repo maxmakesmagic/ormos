@@ -2,7 +2,6 @@
 id: 12jbz7m5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-semifinals-ken-krouner-vs-phil-freneau
 title: 'Semifinals: Ken Krouner vs. Phil Freneau'
 published: '2002-11-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: n3m85b5f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-6-standings
 title: Round 6 Standings
 published: '2002-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mtq8ancv
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-03-the-card-that-changed-the-world
 title: The Card That Changed the World
 published: '2017-03-03'
 column_slug: feature

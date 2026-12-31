@@ -2,7 +2,6 @@
 id: j4xnnqe7
 kind: article
 lang: en
-path: /en/articles/feature/2007/10-22-keeping-busy-ongoing-judge-tasks
 title: 'Keeping Busy: Ongoing Judge Tasks'
 published: '2007-10-22'
 column_slug: feature

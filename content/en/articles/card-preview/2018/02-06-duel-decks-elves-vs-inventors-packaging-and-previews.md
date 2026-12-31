@@ -2,7 +2,6 @@
 id: py4x00az
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/02-06-duel-decks-elves-vs-inventors-packaging-and-previews
 title: 'Duel Decks: Elves vs. Inventors Packaging and Previews'
 published: '2018-02-06'
 column_slug: card-preview

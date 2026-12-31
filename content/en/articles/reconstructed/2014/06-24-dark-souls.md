@@ -2,7 +2,6 @@
 id: 7vmqhkph
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/06-24-dark-souls
 title: Dark Souls
 published: '2014-06-24'
 column_slug: reconstructed

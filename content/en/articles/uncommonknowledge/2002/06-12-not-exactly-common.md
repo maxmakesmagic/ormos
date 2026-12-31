@@ -2,7 +2,6 @@
 id: gv6b66n1
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/06-12-not-exactly-common
 title: Not Exactly Common
 published: '2002-06-12'
 column_slug: uncommonknowledge

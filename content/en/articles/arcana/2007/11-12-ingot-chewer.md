@@ -2,7 +2,6 @@
 id: 0zf92ztn
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-12-ingot-chewer
 title: Ingot Chewer
 published: '2007-11-12'
 column_slug: arcana

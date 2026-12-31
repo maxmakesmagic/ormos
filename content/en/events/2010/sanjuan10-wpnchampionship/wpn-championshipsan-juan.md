@@ -2,7 +2,6 @@
 id: 5rx0knvv
 kind: event
 lang: en
-path: /en/events/2010/sanjuan10-wpnchampionship/wpn-championshipsan-juan
 title: WPN Championship–San Juan
 published: null
 column_slug: null

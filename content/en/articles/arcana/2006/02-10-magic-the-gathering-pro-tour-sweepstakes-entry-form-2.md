@@ -2,7 +2,6 @@
 id: fgdfj902
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-10-magic-the-gathering-pro-tour-sweepstakes-entry-form-2
 title: 'Magic: The Gathering Pro Tour Sweepstakes Entry Form'
 published: '2006-02-10'
 column_slug: arcana

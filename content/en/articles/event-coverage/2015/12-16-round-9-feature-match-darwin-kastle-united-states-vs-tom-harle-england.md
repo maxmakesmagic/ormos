@@ -2,7 +2,6 @@
 id: 6dpngt5d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-9-feature-match-darwin-kastle-united-states-vs-tom-harle-england
 title: 'Round 9 Feature Match: Darwin Kastle (United States) vs. Tom Harle (England)'
 published: '2015-12-16'
 column_slug: event-coverage

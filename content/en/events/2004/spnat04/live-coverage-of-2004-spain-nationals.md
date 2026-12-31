@@ -2,7 +2,6 @@
 id: zyq8va7h
 kind: event
 lang: en
-path: /en/events/2004/spnat04/live-coverage-of-2004-spain-nationals
 title: Live Coverage of 2004 Spain Nationals
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kbj2w9bm
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-03-08'
 column_slug: null

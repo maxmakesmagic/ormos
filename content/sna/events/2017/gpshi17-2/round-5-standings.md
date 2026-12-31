@@ -2,7 +2,6 @@
 id: 33kesvqh
 kind: event
 lang: sna
-path: /sna/events/2017/gpshi17-2/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-09-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: s0fr8t4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-amiel-tenenbaum-vs-marco-blume
 title: 'Finals: Amiel Tenenbaum vs. Marco Blume'
 published: '2000-01-01'
 column_slug: event-coverage

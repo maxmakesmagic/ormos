@@ -2,7 +2,6 @@
 id: hrqtxdsj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/11-03-2004-champs-kagoshima-ken
 title: '2004 Champs: Kagoshima-ken'
 published: '2004-11-03'
 column_slug: event-coverage

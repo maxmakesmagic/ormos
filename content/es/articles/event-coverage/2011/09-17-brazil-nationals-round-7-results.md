@@ -2,7 +2,6 @@
 id: hmv95c3v
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/09-17-brazil-nationals-round-7-results
 title: Brazil Nationals Round 7 Results
 published: '2011-09-17'
 column_slug: event-coverage

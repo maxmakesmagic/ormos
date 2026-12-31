@@ -2,7 +2,6 @@
 id: necab661
 kind: event
 lang: en
-path: /en/events/2012/returntoravnica12/pro-tour-return-to-ravnica-event-information
 title: Pro Tour Return to Ravnica Event Information
 published: null
 column_slug: null

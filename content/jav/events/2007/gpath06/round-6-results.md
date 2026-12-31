@@ -2,7 +2,6 @@
 id: fwyrca8w
 kind: event
 lang: jav
-path: /jav/events/2007/gpath06/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

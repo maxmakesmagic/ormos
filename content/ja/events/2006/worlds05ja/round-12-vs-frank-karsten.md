@@ -2,7 +2,6 @@
 id: 7zmbn8r9
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-12-vs-frank-karsten
 title: 'Round 12: 森 勝洋(東京) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

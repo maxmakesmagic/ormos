@@ -2,7 +2,6 @@
 id: r55serrs
 kind: event
 lang: de
-path: /de/events/2002/gpcop02/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

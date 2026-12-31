@@ -2,7 +2,6 @@
 id: xvk8d44t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-finals-result-3
 title: Finals Result
 published: '2015-09-02'
 column_slug: event-coverage

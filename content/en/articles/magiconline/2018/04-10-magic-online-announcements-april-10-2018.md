@@ -2,7 +2,6 @@
 id: btkcng5k
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/04-10-magic-online-announcements-april-10-2018
 title: Magic Online Announcements, April 10, 2018
 published: '2018-04-10'
 column_slug: magiconline

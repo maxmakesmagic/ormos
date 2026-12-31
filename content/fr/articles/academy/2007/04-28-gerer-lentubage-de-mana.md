@@ -2,7 +2,6 @@
 id: 49sck1pd
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/04-28-gerer-lentubage-de-mana
 title: Gérer l'entubage de mana
 published: '2007-04-28'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: zhshe3cg
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-gamerz-greenwood-indiana
 title: 'Rise of the Eldrazi Game Day: Gamerz, Greenwood, Indiana'
 published: null
 column_slug: null

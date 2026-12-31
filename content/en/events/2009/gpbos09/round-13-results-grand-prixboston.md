@@ -2,7 +2,6 @@
 id: k21z0hx2
 kind: event
 lang: en
-path: /en/events/2009/gpbos09/round-13-results-grand-prixboston
 title: Round 13 Results - Grand Prix–Boston
 published: '2009-08-01'
 column_slug: null

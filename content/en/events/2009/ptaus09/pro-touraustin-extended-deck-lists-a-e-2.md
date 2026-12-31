@@ -2,7 +2,6 @@
 id: faa7rqs7
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-extended-deck-lists-a-e-2
 title: 'Pro Tour–Austin: Extended Deck Lists A-E'
 published: '2009-10-18'
 column_slug: null

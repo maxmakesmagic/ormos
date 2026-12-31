@@ -2,7 +2,6 @@
 id: 9t41zgv0
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-24-where-to-find-kamigawa-neon-dynasty-previews
 title: 'Where to Find Kamigawa: Neon Dynasty Previews'
 published: '2022-01-24'
 column_slug: feature

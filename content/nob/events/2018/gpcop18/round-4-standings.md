@@ -2,7 +2,6 @@
 id: 5cerft8q
 kind: event
 lang: nob
-path: /nob/events/2018/gpcop18/round-4-standings
 title: Round 4 Standings
 published: '2018-06-07'
 column_slug: null

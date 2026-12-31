@@ -2,7 +2,6 @@
 id: 03ak3ftk
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-15-team-standings
 title: Round 15 Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ra7ktpcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-world-magic-cup-2012finals-block-constructed
 title: World Magic Cup 2012Finals Block Constructed
 published: '2012-08-19'
 column_slug: event-coverage

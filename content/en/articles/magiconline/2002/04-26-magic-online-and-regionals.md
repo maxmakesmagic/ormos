@@ -2,7 +2,6 @@
 id: g7n6wke3
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/04-26-magic-online-and-regionals
 title: Magic Online and Regionals
 published: '2002-04-26'
 column_slug: magiconline

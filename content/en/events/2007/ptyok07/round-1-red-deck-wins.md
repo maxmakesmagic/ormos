@@ -2,7 +2,6 @@
 id: 92pgm7eb
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-1-red-deck-wins
 title: 'Round 1: Red Deck Wins'
 published: null
 column_slug: null

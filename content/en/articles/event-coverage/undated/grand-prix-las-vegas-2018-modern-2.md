@@ -2,7 +2,6 @@
 id: vvfms3nf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-las-vegas-2018-modern-2
 title: Grand Prix Las Vegas 2018 (Modern)
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: phyvmnxv
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-02-wizards-asks-2-2-2010
 title: 'Wizards Asks: 2/2/2010'
 published: '2010-02-02'
 column_slug: feature

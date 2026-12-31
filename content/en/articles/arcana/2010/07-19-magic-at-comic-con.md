@@ -2,7 +2,6 @@
 id: b9wcynp6
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-19-magic-at-comic-con
 title: Magic at Comic Con
 published: '2010-07-19'
 column_slug: arcana

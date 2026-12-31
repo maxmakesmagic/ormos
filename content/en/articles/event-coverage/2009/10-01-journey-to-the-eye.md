@@ -2,7 +2,6 @@
 id: 0e8xx8yz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-01-journey-to-the-eye
 title: Journey to the Eye
 published: '2009-10-01'
 column_slug: event-coverage

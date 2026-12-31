@@ -2,7 +2,6 @@
 id: teh839zn
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

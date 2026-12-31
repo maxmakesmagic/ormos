@@ -2,7 +2,6 @@
 id: 7k79akec
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-29-january-2009-update-bulletin-3
 title: January 2009 Update Bulletin
 published: '2009-01-29'
 column_slug: feature

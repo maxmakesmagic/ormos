@@ -2,7 +2,6 @@
 id: a4sv488s
 kind: event
 lang: en
-path: /en/events/2005/gpphi05/a-legacy-is-established
 title: A Legacy is Established!
 published: null
 column_slug: null

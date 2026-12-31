@@ -2,7 +2,6 @@
 id: wvmq8k9e
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-a-new-u-s-nationals-for-the-year-2000
 title: A New U.S. Nationals for the Year 2000
 published: '2000-01-01'
 column_slug: feature

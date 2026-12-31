@@ -2,7 +2,6 @@
 id: 30gyj0wg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/12-01-december-2004-dci-banned-and-restricted-list-announcement-magic-the-gathering
 title: 'December 2004 DCI Banned and Restricted List Announcement -- Magic: the Gathering'
 published: '2004-12-01'
 column_slug: event-coverage

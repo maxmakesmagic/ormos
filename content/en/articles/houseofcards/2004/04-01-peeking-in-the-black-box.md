@@ -2,7 +2,6 @@
 id: 6xv9whs6
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/04-01-peeking-in-the-black-box
 title: Peeking in the Black Box
 published: '2004-04-01'
 column_slug: houseofcards

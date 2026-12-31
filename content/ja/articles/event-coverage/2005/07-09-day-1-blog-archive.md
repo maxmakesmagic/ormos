@@ -2,7 +2,6 @@
 id: 4k29cvs1
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/07-09-day-1-blog-archive
 title: Day 1 Blog Archive
 published: '2005-07-09'
 column_slug: event-coverage

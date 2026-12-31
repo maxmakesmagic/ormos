@@ -2,7 +2,6 @@
 id: 7v6t2tts
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-30-premier-play-returns-to-magic-online
 title: Premier Play Returns to Magic Online!
 published: '2014-07-30'
 column_slug: magiconline

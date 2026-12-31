@@ -2,7 +2,6 @@
 id: g6xfq0bh
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/06-16-mtg-arena-announcements-june-16-2021
 title: MTG Arena Announcements, June 16, 2021
 published: '2021-06-16'
 column_slug: mtg-arena

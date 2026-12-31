@@ -2,7 +2,6 @@
 id: pjt5060r
 kind: event
 lang: jav
-path: /jav/events/2008/gptai08/standings-round-3
 title: Standings Round 3
 published: '2008-11-27'
 column_slug: null

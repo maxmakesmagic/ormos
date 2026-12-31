@@ -2,7 +2,6 @@
 id: egxft4a1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-30-round-8-pairings
 title: Round 8 Pairings
 published: '2003-08-30'
 column_slug: event-coverage

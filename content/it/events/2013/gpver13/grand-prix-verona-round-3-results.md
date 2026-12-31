@@ -2,7 +2,6 @@
 id: ag35htz3
 kind: event
 lang: it
-path: /it/events/2013/gpver13/grand-prix-verona-round-3-results
 title: Grand Prix Verona Round 3 Results
 published: '2013-03-09'
 column_slug: null

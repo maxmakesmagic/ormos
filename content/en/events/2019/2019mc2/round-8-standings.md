@@ -2,7 +2,6 @@
 id: 6hs6kg7q
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-8-standings
 title: Round 8 Standings
 published: '2019-04-24'
 column_slug: null

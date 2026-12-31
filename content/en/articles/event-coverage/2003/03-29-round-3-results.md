@@ -2,7 +2,6 @@
 id: nfm1hb8b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-29-round-3-results
 title: Round 3 Results
 published: '2003-03-29'
 column_slug: event-coverage

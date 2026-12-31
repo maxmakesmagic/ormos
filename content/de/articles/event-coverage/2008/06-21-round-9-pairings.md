@@ -2,7 +2,6 @@
 id: ytt2rpyw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-21-round-9-pairings
 title: Round 9 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

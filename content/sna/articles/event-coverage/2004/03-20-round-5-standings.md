@@ -2,7 +2,6 @@
 id: d50g4w71
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-20-round-5-standings
 title: Round 5 Standings
 published: '2004-03-20'
 column_slug: event-coverage

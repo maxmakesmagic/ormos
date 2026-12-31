@@ -2,7 +2,6 @@
 id: b13z3nb2
 kind: article
 lang: en
-path: /en/articles/perilous-research/2013/06-26-hit-the-ground-running
 title: Hit the Ground Running
 published: '2013-06-26'
 column_slug: perilous-research

@@ -2,7 +2,6 @@
 id: sm0t3yyn
 kind: event
 lang: en
-path: /en/events/2002/jss02/josh-tabak-interview
 title: Josh Tabak Interview
 published: null
 column_slug: null

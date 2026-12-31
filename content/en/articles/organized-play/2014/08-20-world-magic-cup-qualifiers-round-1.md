@@ -2,7 +2,6 @@
 id: assan7t3
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/08-20-world-magic-cup-qualifiers-round-1
 title: World Magic Cup Qualifiers, Round 1
 published: '2014-08-20'
 column_slug: organized-play

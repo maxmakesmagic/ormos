@@ -2,7 +2,6 @@
 id: 2cp88r9t
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-15-meet-the-champions-update-horobi
 title: 'Meet the Champions Update: Horobi'
 published: '2004-09-15'
 column_slug: arcana

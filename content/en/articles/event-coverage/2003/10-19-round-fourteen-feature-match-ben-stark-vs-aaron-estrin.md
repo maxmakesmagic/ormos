@@ -2,7 +2,6 @@
 id: sn49y23q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-fourteen-feature-match-ben-stark-vs-aaron-estrin
 title: 'Round Fourteen Feature Match: Ben Stark vs. Aaron Estrin'
 published: '2003-10-19'
 column_slug: event-coverage

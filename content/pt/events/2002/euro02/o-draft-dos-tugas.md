@@ -2,7 +2,6 @@
 id: ypevp8vd
 kind: event
 lang: pt
-path: /pt/events/2002/euro02/o-draft-dos-tugas
 title: O Draft dos Tugas
 published: null
 column_slug: null

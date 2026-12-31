@@ -2,7 +2,6 @@
 id: 1b9jw1tr
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-07-july-2011-update-bulletin
 title: July 2011 Update Bulletin
 published: '2011-07-07'
 column_slug: feature

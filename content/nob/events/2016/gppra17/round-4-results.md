@@ -2,7 +2,6 @@
 id: tta5x2bg
 kind: event
 lang: nob
-path: /nob/events/2016/gppra17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 412833g7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-07-round-8-pairings
 title: Round 8 Pairings
 published: '2006-10-07'
 column_slug: event-coverage

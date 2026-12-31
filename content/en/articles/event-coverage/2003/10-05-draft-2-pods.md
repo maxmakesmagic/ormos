@@ -2,7 +2,6 @@
 id: dmf34dk2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-draft-2-pods
 title: Draft 2 Pods
 published: '2003-10-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4r5452qh
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-5-standings
 title: 'Grand Prix–Kuala Lumpur: Round 5 Standings'
 published: '2010-03-13'
 column_slug: null

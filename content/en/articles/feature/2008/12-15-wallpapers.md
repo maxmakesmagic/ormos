@@ -2,7 +2,6 @@
 id: 7nwqany3
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-15-wallpapers
 title: Wallpapers
 published: '2008-12-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 35emqzjq
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-round-8-the-punisher
 title: 'Pro Tour–San Diego Round 8: The Punisher'
 published: '2010-02-19'
 column_slug: null

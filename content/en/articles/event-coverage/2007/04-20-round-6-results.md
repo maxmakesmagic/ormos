@@ -2,7 +2,6 @@
 id: eqzc1m9m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-20-round-6-results
 title: Round 6 Results
 published: '2007-04-20'
 column_slug: event-coverage

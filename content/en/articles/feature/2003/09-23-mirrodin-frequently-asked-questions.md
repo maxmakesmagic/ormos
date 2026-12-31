@@ -2,7 +2,6 @@
 id: zq5a9vby
 kind: article
 lang: en
-path: /en/articles/feature/2003/09-23-mirrodin-frequently-asked-questions
 title: Mirrodin Frequently Asked Questions
 published: '2003-09-23'
 column_slug: feature

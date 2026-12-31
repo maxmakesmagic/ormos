@@ -2,7 +2,6 @@
 id: mdabb9z3
 kind: event
 lang: en
-path: /en/events/2016/standard-event-2016-02-22/standard-event
 title: Standard Event
 published: '2016-02-22'
 column_slug: null

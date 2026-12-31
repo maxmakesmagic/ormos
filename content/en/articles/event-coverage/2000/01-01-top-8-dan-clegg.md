@@ -2,7 +2,6 @@
 id: 9w7tch40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-top-8-dan-clegg
 title: 'Top 8: Dan Clegg'
 published: '2000-01-01'
 column_slug: event-coverage

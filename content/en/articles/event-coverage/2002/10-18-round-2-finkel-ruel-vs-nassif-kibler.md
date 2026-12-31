@@ -2,7 +2,6 @@
 id: v4zf2jmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-18-round-2-finkel-ruel-vs-nassif-kibler
 title: 'Round 2: Finkel & Ruel vs. Nassif & Kibler'
 published: '2002-10-18'
 column_slug: event-coverage

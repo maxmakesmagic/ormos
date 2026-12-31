@@ -2,7 +2,6 @@
 id: fntfcph6
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-24-grand-prix-san-jose-event-information
 title: Grand Prix San Jose Event Information
 published: '2012-09-24'
 column_slug: feature

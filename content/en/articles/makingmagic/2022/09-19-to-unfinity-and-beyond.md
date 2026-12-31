@@ -2,7 +2,6 @@
 id: ket0bnhn
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/09-19-to-unfinity-and-beyond
 title: To Unfinity and Beyond
 published: '2022-09-19'
 column_slug: makingmagic

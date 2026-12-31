@@ -2,7 +2,6 @@
 id: 29vk4w3w
 kind: story
 lang: en
-path: /story/webcomics
 title: Webcomics
 published: '2008-08-05'
 authors:

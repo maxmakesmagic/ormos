@@ -2,7 +2,6 @@
 id: 28k1py22
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-2-results
 title: ROUND 2 RESULTS
 published: '2016-08-13'
 column_slug: null

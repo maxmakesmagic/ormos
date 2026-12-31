@@ -2,7 +2,6 @@
 id: ze3vfw4y
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-21-seth-manfields-origin-story
 title: Seth Manfield's Origin Story
 published: '2015-08-21'
 column_slug: feature

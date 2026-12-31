@@ -2,7 +2,6 @@
 id: magajp3t
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-4-results-green
 title: Round 4 Results (Green)
 published: null
 column_slug: null

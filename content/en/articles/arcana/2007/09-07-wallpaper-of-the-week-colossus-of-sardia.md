@@ -2,7 +2,6 @@
 id: 9stdp4jw
 kind: article
 lang: en
-path: /en/articles/arcana/2007/09-07-wallpaper-of-the-week-colossus-of-sardia
 title: 'Wallpaper of the Week: Colossus of Sardia'
 published: '2007-09-07'
 column_slug: arcana

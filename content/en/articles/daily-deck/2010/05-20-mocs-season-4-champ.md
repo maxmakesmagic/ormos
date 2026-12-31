@@ -2,7 +2,6 @@
 id: jz8jxqr9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-20-mocs-season-4-champ
 title: MOCS Season 4 Champ
 published: '2010-05-20'
 column_slug: daily-deck

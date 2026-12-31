@@ -2,7 +2,6 @@
 id: 0dtmk5z5
 kind: event
 lang: en
-path: /en/events/2016/mtgochamp15/round-3-results
 title: ROUND 3 RESULTS
 published: '2016-05-13'
 column_slug: null

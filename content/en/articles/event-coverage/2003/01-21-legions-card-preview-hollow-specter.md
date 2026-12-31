@@ -2,7 +2,6 @@
 id: dn3z8tfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-21-legions-card-preview-hollow-specter
 title: 'Legions Card Preview: Hollow Specter'
 published: '2003-01-21'
 column_slug: event-coverage

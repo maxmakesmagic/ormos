@@ -2,7 +2,6 @@
 id: dzr12x6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-13-round-14-florent-jeudon-vs-mats-hogdahl
 title: 'Round 14: Florent Jeudon vs. Mats Högdahl'
 published: '2002-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 48pc06jw
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-12-u-s-regional-championships-2009
 title: U.S. Regional Championships 2009
 published: '2007-04-12'
 column_slug: feature

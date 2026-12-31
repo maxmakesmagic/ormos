@@ -2,7 +2,6 @@
 id: tf1zt84r
 kind: event
 lang: de
-path: /de/events/2016/gpoak16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-01-09'
 column_slug: null

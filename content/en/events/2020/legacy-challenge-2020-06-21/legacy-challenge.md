@@ -2,7 +2,6 @@
 id: 8t473wcz
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2020-06-21/legacy-challenge
 title: Legacy Challenge
 published: '2020-06-21'
 column_slug: null

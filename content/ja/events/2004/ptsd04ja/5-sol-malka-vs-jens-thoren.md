@@ -2,7 +2,6 @@
 id: 0mn6p78f
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/5-sol-malka-vs-jens-thoren
 title: ラウンド 5：Sol Malka vs. Jens Thoren
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2cpjytdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/first-sealed-deck-black-ops-florent-jeudon-antoine-ruel-olivier-ruel
 title: 'First Sealed Deck: Black Ops (Florent Jeudon, Antoine Ruel, Olivier Ruel)'
 published: null
 column_slug: event-coverage

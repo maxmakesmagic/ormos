@@ -2,7 +2,6 @@
 id: gm74j8te
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/semifinal-2
 title: Semifinal
 published: null
 column_slug: null

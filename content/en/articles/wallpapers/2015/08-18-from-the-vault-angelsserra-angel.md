@@ -2,7 +2,6 @@
 id: w4h3jgq2
 kind: article
 lang: en
-path: /en/articles/wallpapers/2015/08-18-from-the-vault-angelsserra-angel
 title: 'From the Vault: Angels—Serra Angel'
 published: '2015-08-18'
 column_slug: wallpapers

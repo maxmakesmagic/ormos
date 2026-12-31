@@ -2,7 +2,6 @@
 id: p3j9t826
 kind: event
 lang: en
-path: /en/events/2012/denver13/grand-prix-denver-2013-trials
 title: Grand Prix Denver 2013 Trials
 published: null
 column_slug: null

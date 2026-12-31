@@ -2,7 +2,6 @@
 id: v5yn93s7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-5-ubermensch-vs-team-guam
 title: 'Round 5: Ubermensch vs. Team Guam'
 published: '2002-09-27'
 column_slug: event-coverage

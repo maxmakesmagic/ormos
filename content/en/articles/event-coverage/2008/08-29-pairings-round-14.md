@@ -2,7 +2,6 @@
 id: bt2cs4qz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-pairings-round-14
 title: Pairings Round 14
 published: '2008-08-29'
 column_slug: event-coverage

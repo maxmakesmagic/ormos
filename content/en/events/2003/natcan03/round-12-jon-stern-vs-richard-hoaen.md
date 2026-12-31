@@ -2,7 +2,6 @@
 id: dqw7bdj6
 kind: event
 lang: en
-path: /en/events/2003/natcan03/round-12-jon-stern-vs-richard-hoaen
 title: 'Round 12: Jon Stern vs. Richard Hoaen'
 published: null
 column_slug: null

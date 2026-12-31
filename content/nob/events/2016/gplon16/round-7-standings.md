@@ -2,7 +2,6 @@
 id: kxrpfc5c
 kind: event
 lang: nob
-path: /nob/events/2016/gplon16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-10-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kk7gf23t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-22-round-8-osamu-fujita-vs-yosiyuki-kawasima
 title: 'Round 8: Osamu Fujita vs. Yosiyuki Kawasima'
 published: '2003-08-22'
 column_slug: event-coverage

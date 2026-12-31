@@ -2,7 +2,6 @@
 id: rkn0xbqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-13-team-standings
 title: Round 13 Team Standings
 published: '2002-08-15'
 column_slug: event-coverage

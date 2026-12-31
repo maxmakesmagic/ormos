@@ -2,7 +2,6 @@
 id: 003ntgkc
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/01-28-shards-of-alara-block-magic-online-release-events
 title: Shards of Alara Block Magic Online Release Events
 published: '2010-01-28'
 column_slug: magiconline

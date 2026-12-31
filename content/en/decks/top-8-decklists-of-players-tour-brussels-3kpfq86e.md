@@ -2,7 +2,6 @@
 id: 3kpfq86e
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-players-tour-brussels-3kpfq86e
 title: Top 8 Decklists of Players Tour Brussels
 published: 2020-02-01
 event_code: null

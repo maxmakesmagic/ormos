@@ -2,7 +2,6 @@
 id: fmyecfft
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/10-16-round-7-results
 title: Round 7 Results
 published: '2005-10-16'
 column_slug: event-coverage

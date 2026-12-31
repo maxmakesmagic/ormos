@@ -2,7 +2,6 @@
 id: 7yrrp01y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-16-a-sliver-of-a-chance
 title: A Sliver of a Chance
 published: '2013-08-16'
 column_slug: daily-deck

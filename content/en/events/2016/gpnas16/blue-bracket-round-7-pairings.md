@@ -2,7 +2,6 @@
 id: y485p281
 kind: event
 lang: en
-path: /en/events/2016/gpnas16/blue-bracket-round-7-pairings
 title: BLUE BRACKET ROUND 7 PAIRINGS
 published: '2010-11-20'
 column_slug: null

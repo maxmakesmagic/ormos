@@ -2,7 +2,6 @@
 id: 7nq9jcms
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-10-neil-reeves-vs-gab-tsang
 title: 'Round 10: Neil Reeves vs. Gab Tsang'
 published: null
 column_slug: null

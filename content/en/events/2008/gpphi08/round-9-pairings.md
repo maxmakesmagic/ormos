@@ -2,7 +2,6 @@
 id: 3nerqzs1
 kind: event
 lang: en
-path: /en/events/2008/gpphi08/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

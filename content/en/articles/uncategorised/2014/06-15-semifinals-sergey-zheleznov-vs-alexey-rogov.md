@@ -2,7 +2,6 @@
 id: bq0fhg4h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/06-15-semifinals-sergey-zheleznov-vs-alexey-rogov
 title: 'SEMIFINALS: SERGEY ZHELEZNOV VS. ALEXEY ROGOV'
 published: '2014-06-15'
 column_slug: uncategorised

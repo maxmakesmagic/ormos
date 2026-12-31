@@ -2,7 +2,6 @@
 id: cpasj3d3
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-07-05'
 column_slug: null

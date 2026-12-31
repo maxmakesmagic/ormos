@@ -2,7 +2,6 @@
 id: v7yavfhd
 kind: article
 lang: en
-path: /en/articles/feature/2020/01-14-theros-beyond-death-prerelease-primer
 title: Theros Beyond Death Prerelease Primer
 published: '2020-01-14'
 column_slug: feature

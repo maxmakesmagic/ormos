@@ -2,7 +2,6 @@
 id: 6t0zsbxr
 kind: event
 lang: nl
-path: /nl/events/2015/gpwis15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-10-10'
 column_slug: null

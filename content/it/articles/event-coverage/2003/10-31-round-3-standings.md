@@ -2,7 +2,6 @@
 id: pe676rpa
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-3-standings
 title: Round 3 Standings
 published: '2003-10-31'
 column_slug: event-coverage

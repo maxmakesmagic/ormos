@@ -2,7 +2,6 @@
 id: g1rxka6w
 kind: event
 lang: en
-path: /en/events/2016/2016wc/top-4-player-profiles
 title: Top 4 Player Profiles
 published: '2016-09-04'
 column_slug: null

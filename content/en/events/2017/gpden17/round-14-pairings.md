@@ -2,7 +2,6 @@
 id: tzgaq676
 kind: event
 lang: en
-path: /en/events/2017/gpden17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-08-20'
 column_slug: null

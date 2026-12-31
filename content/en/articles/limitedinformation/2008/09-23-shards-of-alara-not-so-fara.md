@@ -2,7 +2,6 @@
 id: anptst0n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2008/09-23-shards-of-alara-not-so-fara
 title: Shards of Alara, Not So Fara
 published: '2008-09-23'
 column_slug: limitedinformation

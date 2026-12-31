@@ -2,7 +2,6 @@
 id: 657arpjs
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

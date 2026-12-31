@@ -2,7 +2,6 @@
 id: 9x95xhj8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-19-turbo-flare
 title: Turbo 'Flare
 published: '2010-05-19'
 column_slug: daily-deck

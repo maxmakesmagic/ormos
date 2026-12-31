@@ -2,7 +2,6 @@
 id: 0p04jrgg
 kind: event
 lang: nob
-path: /nob/events/2007/usnat07/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

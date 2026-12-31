@@ -2,7 +2,6 @@
 id: 1r933bre
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/09-08-round-3-pairings
 title: Round 3 Pairings
 published: '2007-09-08'
 column_slug: event-coverage

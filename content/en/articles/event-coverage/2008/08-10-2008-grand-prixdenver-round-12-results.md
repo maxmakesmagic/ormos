@@ -2,7 +2,6 @@
 id: 6qayjpv3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-10-2008-grand-prixdenver-round-12-results
 title: 2008 Grand Prix–Denver Round 12 Results
 published: '2008-08-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9tvhcfpc
 kind: event
 lang: jav
-path: /jav/events/2007/gpsin07/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

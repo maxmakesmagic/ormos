@@ -2,7 +2,6 @@
 id: v2nqn32s
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-worlds-round-round-5-knight-terrors
 title: '2008 Worlds Round Round 5: Knight Terrors'
 published: null
 column_slug: null

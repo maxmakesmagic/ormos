@@ -2,7 +2,6 @@
 id: 115tf878
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-the-top-5-cards-of-grand-prix-salt-lake-city
 title: The Top 5 Cards of Grand Prix Salt Lake City
 published: '2012-04-01'
 column_slug: event-coverage

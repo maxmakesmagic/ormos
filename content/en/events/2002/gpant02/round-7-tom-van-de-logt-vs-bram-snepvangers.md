@@ -2,7 +2,6 @@
 id: dka66gjp
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-7-tom-van-de-logt-vs-bram-snepvangers
 title: 'Round 7: Tom Van de Logt vs. Bram Snepvangers'
 published: null
 column_slug: null

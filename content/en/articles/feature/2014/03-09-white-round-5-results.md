@@ -2,7 +2,6 @@
 id: xprecbb8
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-white-round-5-results
 title: WHITE ROUND 5 RESULTS
 published: '2014-03-09'
 column_slug: feature

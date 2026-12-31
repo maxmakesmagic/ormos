@@ -2,7 +2,6 @@
 id: dv9qfsk8
 kind: event
 lang: en
-path: /en/events/2016/gptai16/two-huangs-make-a-right
 title: Two Huangs Make a Right
 published: '2016-06-26'
 column_slug: null

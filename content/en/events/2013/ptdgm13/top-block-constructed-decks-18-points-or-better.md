@@ -2,7 +2,6 @@
 id: adbxp4z6
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/top-block-constructed-decks-18-points-or-better
 title: Top Block Constructed Decks, 18 Points or Better
 published: '2013-05-19'
 column_slug: null

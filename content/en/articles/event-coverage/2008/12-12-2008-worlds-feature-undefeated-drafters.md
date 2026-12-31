@@ -2,7 +2,6 @@
 id: mg0jj0e2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-12-2008-worlds-feature-undefeated-drafters
 title: '2008 Worlds Feature: Undefeated Drafters'
 published: '2008-12-12'
 column_slug: event-coverage

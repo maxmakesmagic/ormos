@@ -2,7 +2,6 @@
 id: nssca9mz
 kind: event
 lang: ind
-path: /ind/events/2006/gptai05/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

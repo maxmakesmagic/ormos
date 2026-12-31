@@ -2,7 +2,6 @@
 id: zaxp679w
 kind: article
 lang: en
-path: /en/articles/play-design/2017/09-29-four-rules-for-a-balanced-format
 title: Four Rules for a Balanced Format
 published: '2017-09-29'
 column_slug: play-design

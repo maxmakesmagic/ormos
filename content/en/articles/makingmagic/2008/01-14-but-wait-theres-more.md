@@ -2,7 +2,6 @@
 id: jqezcpqk
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/01-14-but-wait-theres-more
 title: But Wait, There's More
 published: '2008-01-14'
 column_slug: makingmagic

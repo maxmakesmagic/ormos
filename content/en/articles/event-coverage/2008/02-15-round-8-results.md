@@ -2,7 +2,6 @@
 id: jpyrfzvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-15-round-8-results
 title: Round 8 Results
 published: '2008-02-15'
 column_slug: event-coverage

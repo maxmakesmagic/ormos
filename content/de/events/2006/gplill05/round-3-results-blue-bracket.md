@@ -2,7 +2,6 @@
 id: 3xrr3ngc
 kind: event
 lang: de
-path: /de/events/2006/gplill05/round-3-results-blue-bracket
 title: Round 3 Results (Blue Bracket)
 published: null
 column_slug: null

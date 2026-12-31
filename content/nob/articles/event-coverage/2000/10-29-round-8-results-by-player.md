@@ -2,7 +2,6 @@
 id: tyy11kpt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/10-29-round-8-results-by-player
 title: Round 8 Results (By Player)
 published: '2000-10-29'
 column_slug: event-coverage

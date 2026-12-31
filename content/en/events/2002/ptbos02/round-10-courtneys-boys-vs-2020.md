@@ -2,7 +2,6 @@
 id: a0xnz62e
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-10-courtneys-boys-vs-2020
 title: 'Round 10: Courtney''s Boys vs. 2020'
 published: null
 column_slug: null

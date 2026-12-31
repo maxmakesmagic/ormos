@@ -2,7 +2,6 @@
 id: 534v46w7
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/02-10-pro-tour-gauntlet-oath-of-the-gatewatch-details
 title: 'Pro Tour Gauntlet: Oath of the Gatewatch Details'
 published: '2016-02-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0qv136dj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-13-grand-prix-taipei-day-2-player-breakdown
 title: Grand Prix Taipei Day 2 Player Breakdown
 published: '2002-07-13'
 column_slug: event-coverage

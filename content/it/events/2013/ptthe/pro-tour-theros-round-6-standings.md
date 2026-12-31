@@ -2,7 +2,6 @@
 id: 31c0nr7x
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-6-standings
 title: Pro Tour Theros Round 6 Standings
 published: '2013-10-11'
 column_slug: null

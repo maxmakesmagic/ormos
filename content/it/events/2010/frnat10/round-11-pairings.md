@@ -2,7 +2,6 @@
 id: 3bwvp1dw
 kind: event
 lang: it
-path: /it/events/2010/frnat10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kn91gjv7
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-10-25'
 column_slug: null

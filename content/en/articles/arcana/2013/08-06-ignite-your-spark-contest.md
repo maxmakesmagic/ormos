@@ -2,7 +2,6 @@
 id: 4pnc31sz
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-06-ignite-your-spark-contest
 title: Ignite Your Spark Contest
 published: '2013-08-06'
 column_slug: arcana

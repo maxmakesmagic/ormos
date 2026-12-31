@@ -2,7 +2,6 @@
 id: nk85g1g7
 kind: event
 lang: en
-path: /en/events/2021/standard-constructed-league-2016-04-02/standard-constructed-league
 title: Standard Constructed League
 published: '2016-04-02'
 column_slug: null

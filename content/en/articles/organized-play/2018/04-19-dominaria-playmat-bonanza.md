@@ -2,7 +2,6 @@
 id: ajqm14jf
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/04-19-dominaria-playmat-bonanza
 title: Dominaria Playmat Bonanza
 published: '2018-04-19'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 15tdd2d8
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-16-2006-champs-promo-cards
 title: 2006 Champs Promo Cards
 published: '2006-02-16'
 column_slug: arcana

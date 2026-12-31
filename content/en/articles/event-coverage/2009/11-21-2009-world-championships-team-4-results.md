@@ -2,7 +2,6 @@
 id: t2rhtj4w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-2009-world-championships-team-4-results
 title: '2009 World Championships: Team 4 Results'
 published: '2009-11-21'
 column_slug: event-coverage

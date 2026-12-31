@@ -2,7 +2,6 @@
 id: txtx3cxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-03-draft-1-dirk-baberowski
 title: 'Draft 1: Dirk Baberowski'
 published: '2002-05-03'
 column_slug: event-coverage

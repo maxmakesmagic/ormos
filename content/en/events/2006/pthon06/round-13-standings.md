@@ -2,7 +2,6 @@
 id: kwj1b5x2
 kind: event
 lang: en
-path: /en/events/2006/pthon06/round-13-standings
 title: 'Round 13: Standings'
 published: null
 column_slug: null

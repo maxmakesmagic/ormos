@@ -2,7 +2,6 @@
 id: f5jckndb
 kind: article
 lang: en
-path: /en/articles/arcana/2006/09-18-more-time-spiral-product-shots-2
 title: More Time Spiral Product Shots
 published: '2006-09-18'
 column_slug: arcana

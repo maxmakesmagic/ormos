@@ -2,7 +2,6 @@
 id: g1042mk6
 kind: event
 lang: de
-path: /de/events/2005/gpdetr05/grand-prix-detroit-05-round-9-pairings
 title: Grand Prix Detroit 05 - Round 9 Pairings
 published: null
 column_slug: null

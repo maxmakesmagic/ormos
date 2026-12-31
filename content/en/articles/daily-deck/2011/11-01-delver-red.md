@@ -2,7 +2,6 @@
 id: wxp9ntp4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/11-01-delver-red
 title: Delver Red
 published: '2011-11-01'
 column_slug: daily-deck

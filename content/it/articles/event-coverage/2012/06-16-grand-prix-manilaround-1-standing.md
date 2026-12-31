@@ -2,7 +2,6 @@
 id: xhfbcwcq
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-1-standing
 title: Grand Prix ManilaRound 1 Standing
 published: '2012-06-16'
 column_slug: event-coverage

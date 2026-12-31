@@ -2,7 +2,6 @@
 id: q36pj7n0
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-22-2011-ireland-national-championship
 title: 2011 Ireland National Championship
 published: '2009-06-22'
 column_slug: feature

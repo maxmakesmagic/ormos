@@ -2,7 +2,6 @@
 id: cdpjejgh
 kind: deck
 lang: en
-path: /en/decks/2018-world-championship-decklists-cdpjejgh
 title: 2018 World Championship Decklists
 published: 2018-09-21
 event_code: null

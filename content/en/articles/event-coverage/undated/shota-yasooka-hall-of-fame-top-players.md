@@ -2,7 +2,6 @@
 id: 7gbz9e4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/shota-yasooka-hall-of-fame-top-players
 title: SHOTA YASOOKA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

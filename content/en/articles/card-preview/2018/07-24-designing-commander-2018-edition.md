@@ -2,7 +2,6 @@
 id: w30eqhbm
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/07-24-designing-commander-2018-edition
 title: Designing Commander (2018 Edition)
 published: '2018-07-24'
 column_slug: card-preview

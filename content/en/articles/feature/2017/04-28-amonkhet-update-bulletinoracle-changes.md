@@ -2,7 +2,6 @@
 id: fg4j40z8
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-28-amonkhet-update-bulletinoracle-changes
 title: Amonkhet Update Bulletin—Oracle Changes
 published: '2017-04-28'
 column_slug: feature

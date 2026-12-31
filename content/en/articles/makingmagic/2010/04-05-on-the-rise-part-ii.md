@@ -2,7 +2,6 @@
 id: 1c0rqnr0
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/04-05-on-the-rise-part-ii
 title: On the Rise, Part II
 published: '2010-04-05'
 column_slug: makingmagic

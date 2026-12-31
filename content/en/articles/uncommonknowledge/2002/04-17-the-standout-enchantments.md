@@ -2,7 +2,6 @@
 id: 45ryw9gr
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/04-17-the-standout-enchantments
 title: The Standout Enchantments
 published: '2002-04-17'
 column_slug: uncommonknowledge

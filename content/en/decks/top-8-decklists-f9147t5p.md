@@ -2,7 +2,6 @@
 id: f9147t5p
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-f9147t5p
 title: Top 8 Decklists
 published: 2019-02-24
 event_code: null

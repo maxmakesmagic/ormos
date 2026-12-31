@@ -2,7 +2,6 @@
 id: rz026xyt
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-19-bloodchief-ascension
 title: Bloodchief Ascension
 published: '2011-05-19'
 column_slug: daily-deck

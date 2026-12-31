@@ -2,7 +2,6 @@
 id: bj4peqsr
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-20-facing-the-tournament-specter-pt-ii
 title: Facing The Tournament Specter, Pt. II
 published: '2003-03-20'
 column_slug: magiconline

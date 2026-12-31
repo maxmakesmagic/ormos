@@ -2,7 +2,6 @@
 id: fvae7vr5
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-17-the-7-power-haste-race
 title: The 7-Power Haste Race
 published: '2005-02-17'
 column_slug: arcana

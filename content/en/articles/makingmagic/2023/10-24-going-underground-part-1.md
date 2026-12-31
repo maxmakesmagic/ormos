@@ -2,7 +2,6 @@
 id: p91zr3e5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/10-24-going-underground-part-1
 title: Going Underground, Part 1
 published: '2023-10-24'
 column_slug: makingmagic

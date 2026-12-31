@@ -2,7 +2,6 @@
 id: 6ccpvbep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-19-grand-prix-denver-round-7-mirran-standings
 title: Grand Prix Denver Round 7 Mirran Standings
 published: '2011-02-19'
 column_slug: event-coverage

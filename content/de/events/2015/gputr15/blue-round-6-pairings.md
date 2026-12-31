@@ -2,7 +2,6 @@
 id: vfvg98jf
 kind: event
 lang: de
-path: /de/events/2015/gputr15/blue-round-6-pairings
 title: BLUE ROUND 6 PAIRINGS
 published: '2015-05-30'
 column_slug: null

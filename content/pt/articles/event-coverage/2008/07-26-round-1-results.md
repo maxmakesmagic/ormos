@@ -2,7 +2,6 @@
 id: cxfghy0b
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2008/07-26-round-1-results
 title: Round 1 Results
 published: '2008-07-26'
 column_slug: event-coverage

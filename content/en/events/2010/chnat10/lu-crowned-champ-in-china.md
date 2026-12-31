@@ -2,7 +2,6 @@
 id: 046fvswt
 kind: event
 lang: en
-path: /en/events/2010/chnat10/lu-crowned-champ-in-china
 title: Lu Crowned Champ in China!
 published: '2010-08-16'
 column_slug: null

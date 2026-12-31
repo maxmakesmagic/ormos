@@ -2,7 +2,6 @@
 id: mj5anncv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/03-09-how-i-got-here-part-1
 title: How I Got Here, Part 1
 published: '2007-03-09'
 column_slug: latestdevelopments

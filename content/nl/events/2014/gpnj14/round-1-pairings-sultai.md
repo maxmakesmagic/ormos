@@ -2,7 +2,6 @@
 id: g3vvm1xz
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-1-pairings-sultai
 title: ROUND 1 PAIRINGS - SULTAI
 published: '2014-11-15'
 column_slug: null

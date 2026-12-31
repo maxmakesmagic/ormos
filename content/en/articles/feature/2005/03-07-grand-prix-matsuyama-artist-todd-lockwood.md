@@ -2,7 +2,6 @@
 id: jve8xv7k
 kind: article
 lang: en
-path: /en/articles/feature/2005/03-07-grand-prix-matsuyama-artist-todd-lockwood
 title: 'Grand Prix - Matsuyama Artist: Todd Lockwood'
 published: '2005-03-07'
 column_slug: feature

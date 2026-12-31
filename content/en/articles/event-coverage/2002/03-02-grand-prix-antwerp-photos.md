@@ -2,7 +2,6 @@
 id: mbmk0m53
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-02-grand-prix-antwerp-photos
 title: Grand Prix Antwerp Photos
 published: '2002-03-02'
 column_slug: event-coverage

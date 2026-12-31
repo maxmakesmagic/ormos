@@ -2,7 +2,6 @@
 id: c8qgev7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/question-mark-returns
 title: Question Mark Returns
 published: null
 column_slug: event-coverage

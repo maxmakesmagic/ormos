@@ -2,7 +2,6 @@
 id: x9re4jph
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2024/11-12-card-list
 title: 'Magic Online Treasure Chests: November 12, 2024'
 column_slug: treasure-chests
 column: Treasure Chests

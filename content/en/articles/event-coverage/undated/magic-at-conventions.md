@@ -2,7 +2,6 @@
 id: bce3x7cg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-at-conventions
 title: Magic at Conventions
 published: null
 column_slug: event-coverage

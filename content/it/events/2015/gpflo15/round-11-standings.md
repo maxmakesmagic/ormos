@@ -2,7 +2,6 @@
 id: dx64xr4c
 kind: event
 lang: it
-path: /it/events/2015/gpflo15/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-17'
 column_slug: null

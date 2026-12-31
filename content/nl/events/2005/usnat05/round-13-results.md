@@ -2,7 +2,6 @@
 id: zjm0qrkt
 kind: event
 lang: nl
-path: /nl/events/2005/usnat05/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

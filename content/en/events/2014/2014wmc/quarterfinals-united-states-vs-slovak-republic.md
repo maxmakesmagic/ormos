@@ -2,7 +2,6 @@
 id: 6hr69w0k
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/quarterfinals-united-states-vs-slovak-republic
 title: 'QUARTERFINALS: UNITED STATES VS. SLOVAK REPUBLIC'
 published: '2014-12-07'
 column_slug: null

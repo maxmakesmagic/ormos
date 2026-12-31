@@ -2,7 +2,6 @@
 id: zyhfw7f6
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/05-11-getting-leveled
 title: Getting Leveled
 published: '2010-05-11'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 6wncksp9
 kind: event
 lang: en
-path: /en/events/2002/gplon02/semifinals-bram-snepvangers-vs-christoph-holzl
 title: 'Semifinals: Bram Snepvangers vs Christoph Hölzl'
 published: null
 column_slug: null

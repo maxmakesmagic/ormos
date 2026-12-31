@@ -2,7 +2,6 @@
 id: 0nw39djq
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-08-riddle-me-this
 title: Riddle Me This
 published: '2013-08-08'
 column_slug: arcana

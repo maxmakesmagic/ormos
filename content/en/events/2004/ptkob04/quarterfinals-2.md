@@ -2,7 +2,6 @@
 id: j37gxgxb
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/quarterfinals-2
 title: 'Quarterfinals:'
 published: null
 column_slug: null

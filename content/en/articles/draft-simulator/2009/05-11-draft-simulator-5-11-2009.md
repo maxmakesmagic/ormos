@@ -2,7 +2,6 @@
 id: ff6fafde
 kind: article
 lang: en
-path: /en/articles/draft-simulator/2009/05-11-draft-simulator-5-11-2009
 title: 'Draft Simulator: 5/11/2009'
 published: '2009-05-11'
 column_slug: draft-simulator

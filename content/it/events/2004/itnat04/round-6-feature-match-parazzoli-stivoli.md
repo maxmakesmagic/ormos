@@ -2,7 +2,6 @@
 id: 78e2c5xm
 kind: event
 lang: it
-path: /it/events/2004/itnat04/round-6-feature-match-parazzoli-stivoli
 title: 'Round 6: Feature Match Parazzoli - Stivoli'
 published: null
 column_slug: null

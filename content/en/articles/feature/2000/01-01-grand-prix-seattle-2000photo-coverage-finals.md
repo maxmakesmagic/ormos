@@ -2,7 +2,6 @@
 id: yk7zrg25
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-seattle-2000photo-coverage-finals
 title: Grand Prix-Seattle 2000Photo Coverage - Finals
 published: '2000-01-01'
 column_slug: feature

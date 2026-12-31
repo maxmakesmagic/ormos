@@ -2,7 +2,6 @@
 id: 883gzqkk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-14-pairings
 title: Round 14 Pairings
 published: '2005-05-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zw3qcqa9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-15-standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2013-02-15'
 column_slug: event-coverage

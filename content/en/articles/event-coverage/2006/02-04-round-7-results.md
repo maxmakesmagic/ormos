@@ -2,7 +2,6 @@
 id: ej5yvbqv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-04-round-7-results
 title: 'Round 7: Results'
 published: '2006-02-04'
 column_slug: event-coverage

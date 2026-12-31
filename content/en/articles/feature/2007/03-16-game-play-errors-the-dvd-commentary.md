@@ -2,7 +2,6 @@
 id: c8psrgke
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-16-game-play-errors-the-dvd-commentary
 title: Game Play Errors - The DVD Commentary
 published: '2007-03-16'
 column_slug: feature

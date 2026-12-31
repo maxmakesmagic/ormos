@@ -2,7 +2,6 @@
 id: 4h41k70x
 kind: event
 lang: tgl
-path: /tgl/events/2013/gpyok13/grand-prix-yokohama-blue-round-5-pairings
 title: Grand Prix Yokohama Blue Round 5 Pairings
 published: '2013-03-02'
 column_slug: null

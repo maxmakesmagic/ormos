@@ -2,7 +2,6 @@
 id: m613tzj5
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-16-site-redesign-follow-up
 title: Site Redesign Follow-Up
 published: '2004-02-16'
 column_slug: feature

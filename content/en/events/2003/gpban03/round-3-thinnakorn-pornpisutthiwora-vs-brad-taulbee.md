@@ -2,7 +2,6 @@
 id: zprf9jdw
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-3-thinnakorn-pornpisutthiwora-vs-brad-taulbee
 title: 'Round 3: Thinnakorn Pornpisutthiwora vs. Brad Taulbee'
 published: null
 column_slug: null

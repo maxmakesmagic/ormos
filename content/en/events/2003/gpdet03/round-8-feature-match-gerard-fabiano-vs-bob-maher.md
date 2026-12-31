@@ -2,7 +2,6 @@
 id: 5bhttshy
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/round-8-feature-match-gerard-fabiano-vs-bob-maher
 title: 'Round 8 Feature Match: Gerard Fabiano vs. Bob Maher'
 published: null
 column_slug: null

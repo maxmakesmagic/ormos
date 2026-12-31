@@ -2,7 +2,6 @@
 id: y545n0nj
 kind: event
 lang: nl
-path: /nl/events/2013/gpsyd13/grand-prix-sydney-round-2-pairings
 title: Grand Prix Sydney Round 2 Pairings
 published: '2013-01-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vx06z1m5
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/08-20-wizards-team-announcement
 title: Wizards Team Announcement
 published: '2013-08-20'
 column_slug: magiconline

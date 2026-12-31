@@ -2,7 +2,6 @@
 id: 8j79agbw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-draft-2-gary-wise-and-mike-turian
 title: 'Draft 2: Gary Wise and Mike Turian'
 published: '2002-10-27'
 column_slug: event-coverage

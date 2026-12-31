@@ -2,7 +2,6 @@
 id: 6v0faztf
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-30-ten-land-green
 title: Ten-Land Green
 published: '2010-07-30'
 column_slug: feature

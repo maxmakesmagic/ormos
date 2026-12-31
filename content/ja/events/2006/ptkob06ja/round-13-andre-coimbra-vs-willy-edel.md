@@ -2,7 +2,6 @@
 id: v4cejy09
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-13-andre-coimbra-vs-willy-edel
 title: 'Round 13: Andre Coimbra(ポルトガル) vs. Willy Edel(ブラジル)'
 published: null
 column_slug: null

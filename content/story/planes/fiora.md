@@ -2,7 +2,6 @@
 id: 0mr1fdeh
 kind: story
 lang: en
-path: /story/planes/fiora
 title: FIORA
 published: null
 authors: []

@@ -2,7 +2,6 @@
 id: e3bhw7mp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-18-oracle
 title: Oracle
 published: '2010-03-18'
 column_slug: daily-deck

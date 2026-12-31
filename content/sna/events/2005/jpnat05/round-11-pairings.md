@@ -2,7 +2,6 @@
 id: yreackwp
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: d9xnsw65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-godinez-estrada-vs-longo-jr
 title: Round 4 Feature Match - Godinez-Estrada vs. Longo, Jr.
 published: '2000-01-01'
 column_slug: event-coverage

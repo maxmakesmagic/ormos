@@ -2,7 +2,6 @@
 id: y7fxjfgr
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-7-jon-finkel-vs-andrea-santin
 title: 'Round 7: Jon Finkel vs. Andrea Santin'
 published: null
 column_slug: null

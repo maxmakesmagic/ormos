@@ -2,7 +2,6 @@
 id: 3w6jbx0y
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-02-standard-super-league-decklists-week-6
 title: 'Standard Super League Decklists: Week 6'
 published: '2015-06-02'
 column_slug: magiconline

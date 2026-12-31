@@ -2,7 +2,6 @@
 id: zvyfq8s3
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-4-pairings
 title: Pro Tour Theros Round 4 Pairings
 published: '2013-10-11'
 column_slug: null

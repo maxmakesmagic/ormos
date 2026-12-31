@@ -2,7 +2,6 @@
 id: wada7wjb
 kind: event
 lang: en
-path: /en/events/2015/gpind15/round-6-standings
 title: Round 6 Standings
 published: '2015-10-31'
 column_slug: null

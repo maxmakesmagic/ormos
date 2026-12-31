@@ -2,7 +2,6 @@
 id: b4aes5wh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-01-sunday-9-00-p-m-final-draft-decklists
 title: Sunday, 9:00 p.m. – Final Draft Decklists
 published: '2014-06-01'
 column_slug: event-coverage

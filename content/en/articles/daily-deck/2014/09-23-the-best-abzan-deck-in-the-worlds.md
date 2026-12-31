@@ -2,7 +2,6 @@
 id: 3bvse5b9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-23-the-best-abzan-deck-in-the-worlds
 title: The Best Abzan Deck in the Worlds
 published: '2014-09-23'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: jf1rvqn6
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/09-29-its-not-a-sprint-winning-the-long-game
 title: 'It''s Not a Sprint: Winning the Long Game'
 published: '2015-09-29'
 column_slug: seriousfun

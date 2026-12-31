@@ -2,7 +2,6 @@
 id: v1tyvh3k
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-06-19/standard-daily
 title: Standard Daily
 published: '2015-06-19'
 column_slug: null

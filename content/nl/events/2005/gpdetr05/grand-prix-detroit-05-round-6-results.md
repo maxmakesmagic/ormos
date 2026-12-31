@@ -2,7 +2,6 @@
 id: 0s3fyna5
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-6-results
 title: Grand Prix Detroit 05 - Round 6 Results
 published: null
 column_slug: null

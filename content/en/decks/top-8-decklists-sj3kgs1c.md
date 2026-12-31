@@ -2,7 +2,6 @@
 id: sj3kgs1c
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-sj3kgs1c
 title: Top 8 Decklists
 published: 2017-01-08
 event_code: null

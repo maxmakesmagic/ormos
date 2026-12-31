@@ -2,7 +2,6 @@
 id: 6j8t586w
 kind: event
 lang: es
-path: /es/events/2005/gpmex05/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

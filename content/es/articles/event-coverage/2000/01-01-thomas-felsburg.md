@@ -2,7 +2,6 @@
 id: tqv0mfjj
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-thomas-felsburg
 title: Thomas Felsburg
 published: '2000-01-01'
 column_slug: event-coverage

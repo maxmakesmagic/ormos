@@ -2,7 +2,6 @@
 id: qbh96d3x
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-23-judge-promos-coming-soon
 title: Judge Promos Coming Soon
 published: '2015-03-23'
 column_slug: arcana

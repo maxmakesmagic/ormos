@@ -2,7 +2,6 @@
 id: c3hntyem
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-05-27'
 column_slug: null

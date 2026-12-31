@@ -2,7 +2,6 @@
 id: j4jxn6mr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-7-vs-2
 title: 'Round 7: 石田 格 VS 森 勝洋'
 published: '2000-01-01'
 column_slug: event-coverage

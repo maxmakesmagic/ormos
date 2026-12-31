@@ -2,7 +2,6 @@
 id: 8nefw3r0
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-01-decembers-fnm-card
 title: December's FNM Card
 published: '2011-12-01'
 column_slug: arcana

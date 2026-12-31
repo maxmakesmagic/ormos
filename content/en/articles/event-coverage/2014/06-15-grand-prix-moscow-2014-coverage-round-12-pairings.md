@@ -2,7 +2,6 @@
 id: ehbe8x8w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-15-grand-prix-moscow-2014-coverage-round-12-pairings
 title: Grand Prix Moscow 2014 Coverage Round 12 Pairings
 published: '2014-06-15'
 column_slug: event-coverage

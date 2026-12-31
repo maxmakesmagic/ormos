@@ -2,7 +2,6 @@
 id: y48fvv6b
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-4-results
 title: Round 4 Results
 published: null
 column_slug: null

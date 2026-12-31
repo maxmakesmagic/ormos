@@ -2,7 +2,6 @@
 id: 8y05yxfr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-3-0-colors
 title: The 3-0 Colors
 published: '2000-01-01'
 column_slug: event-coverage

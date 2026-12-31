@@ -2,7 +2,6 @@
 id: 99ghbhy4
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-25-pikulas-bw-brew
 title: Pikula's BW Brew
 published: '2009-02-25'
 column_slug: feature

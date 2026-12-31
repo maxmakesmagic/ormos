@@ -2,7 +2,6 @@
 id: npc7hv7h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/07-21-grand-prix-columbusround-8-pairings
 title: Grand Prix ColumbusRound 8 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

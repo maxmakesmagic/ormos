@@ -2,7 +2,6 @@
 id: r5qq4r49
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2017/06-18-round-12-standings
 title: ROUND 12 STANDINGS
 published: '2017-06-18'
 column_slug: event-coverage

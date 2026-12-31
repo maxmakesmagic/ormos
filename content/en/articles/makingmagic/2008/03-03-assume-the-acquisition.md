@@ -2,7 +2,6 @@
 id: yq1sr1wh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/03-03-assume-the-acquisition
 title: Assume the Acquisition
 published: '2008-03-03'
 column_slug: makingmagic

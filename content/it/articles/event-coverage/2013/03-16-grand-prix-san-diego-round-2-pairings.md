@@ -2,7 +2,6 @@
 id: m0fz9qjn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/03-16-grand-prix-san-diego-round-2-pairings
 title: Grand Prix San Diego Round 2 Pairings
 published: '2013-03-16'
 column_slug: event-coverage

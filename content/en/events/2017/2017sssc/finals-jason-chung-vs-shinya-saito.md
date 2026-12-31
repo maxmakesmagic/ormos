@@ -2,7 +2,6 @@
 id: 52hcypdt
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/finals-jason-chung-vs-shinya-saito
 title: 'Finals: Jason Chung vs. Shin''ya Saito'
 published: '2017-01-08'
 column_slug: null

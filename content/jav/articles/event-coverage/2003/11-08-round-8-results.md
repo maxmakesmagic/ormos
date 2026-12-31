@@ -2,7 +2,6 @@
 id: 1jawnxzv
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/11-08-round-8-results
 title: Round 8 Results
 published: '2003-11-08'
 column_slug: event-coverage

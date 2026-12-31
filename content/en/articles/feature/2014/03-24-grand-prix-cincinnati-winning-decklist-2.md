@@ -2,7 +2,6 @@
 id: w65sbakm
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-24-grand-prix-cincinnati-winning-decklist-2
 title: Grand Prix Cincinnati Winning Decklist
 published: '2014-03-24'
 column_slug: feature

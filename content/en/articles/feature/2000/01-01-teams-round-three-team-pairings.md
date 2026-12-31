@@ -2,7 +2,6 @@
 id: npm47n88
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-three-team-pairings
 title: Teams Round Three Team Pairings
 published: '2000-01-01'
 column_slug: feature

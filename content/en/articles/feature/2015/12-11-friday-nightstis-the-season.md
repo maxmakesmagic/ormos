@@ -2,7 +2,6 @@
 id: fsgadmv0
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-11-friday-nightstis-the-season
 title: Friday Nights—'Tis the Season
 published: '2015-12-11'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w468yqp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-semifinals-eric-taylor-vs-michael-turian
 title: Semifinals - Eric Taylor vs. Michael Turian
 published: '2002-05-12'
 column_slug: event-coverage

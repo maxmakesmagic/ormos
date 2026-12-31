@@ -2,7 +2,6 @@
 id: t8j9bx7n
 kind: event
 lang: en
-path: /en/events/2012/tpc12/cube-draft-1-packs
 title: 'Cube Draft 1: Packs'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 69x4yyrh
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/03-22-grand-prix-cincinnati-coverage-round-1-pairings
 title: Grand Prix Cincinnati Coverage Round 1 Pairings
 published: '2014-03-22'
 column_slug: event-coverage

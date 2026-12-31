@@ -2,7 +2,6 @@
 id: s1cbnh7v
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/01-03-master-versus-master
 title: Master versus Master
 published: '2008-01-03'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: g12chnwd
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: null
 column_slug: null

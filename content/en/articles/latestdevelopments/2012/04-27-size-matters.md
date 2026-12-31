@@ -2,7 +2,6 @@
 id: 090y92aq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/04-27-size-matters
 title: Size Matters
 published: '2012-04-27'
 column_slug: latestdevelopments

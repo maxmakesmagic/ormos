@@ -2,7 +2,6 @@
 id: jkc9e1z9
 kind: article
 lang: en
-path: /en/articles/feature/2019/02-13-guild-brawlers
 title: Guild Brawlers
 published: '2019-02-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3wkj50n3
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-03-round-14-pairings
 title: Round 14 Pairings
 published: '2005-09-03'
 column_slug: event-coverage

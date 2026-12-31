@@ -2,7 +2,6 @@
 id: 0h6y8s6e
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2016-05-21'
 column_slug: null

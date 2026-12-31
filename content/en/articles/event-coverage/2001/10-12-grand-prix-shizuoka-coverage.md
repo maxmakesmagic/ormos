@@ -2,7 +2,6 @@
 id: gw4b2ggy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-12-grand-prix-shizuoka-coverage
 title: Grand Prix Shizuoka Coverage
 published: '2001-10-12'
 column_slug: event-coverage

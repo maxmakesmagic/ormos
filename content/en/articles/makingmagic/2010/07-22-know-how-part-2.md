@@ -2,7 +2,6 @@
 id: h0gj81de
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/07-22-know-how-part-2
 title: Know How, Part 2
 published: '2010-07-22'
 column_slug: makingmagic

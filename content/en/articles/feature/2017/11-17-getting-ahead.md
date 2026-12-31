@@ -2,7 +2,6 @@
 id: dw6enqh5
 kind: article
 lang: en
-path: /en/articles/feature/2017/11-17-getting-ahead
 title: Getting Ahead
 published: '2017-11-17'
 column_slug: feature

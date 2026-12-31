@@ -2,7 +2,6 @@
 id: 6rmk1rhm
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2011-season-5
 title: Magic Online Championship Series - 2011 Season 5
 published: null
 column_slug: magic-online-results

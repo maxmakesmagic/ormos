@@ -2,7 +2,6 @@
 id: s453gcjg
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/07-14-authority-figures
 title: Authority Figures
 published: '2010-07-14'
 column_slug: from-the-lab

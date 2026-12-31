@@ -2,7 +2,6 @@
 id: 496mnfc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-jay-elarar-vs-zvi-mowshowitz
 title: 'Semifinal Feature Match: Jay Elarar vs. Zvi Mowshowitz'
 published: '2000-01-01'
 column_slug: event-coverage

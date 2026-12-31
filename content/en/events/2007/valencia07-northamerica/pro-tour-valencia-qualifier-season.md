@@ -2,7 +2,6 @@
 id: 3kd73pwq
 kind: event
 lang: en
-path: /en/events/2007/valencia07-northamerica/pro-tour-valencia-qualifier-season
 title: Pro Tour Valencia Qualifier Season
 published: null
 column_slug: null

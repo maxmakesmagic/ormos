@@ -2,7 +2,6 @@
 id: q9aww3jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/11-24-top-8-players
 title: Top 8 Players
 published: '2013-11-24'
 column_slug: event-coverage

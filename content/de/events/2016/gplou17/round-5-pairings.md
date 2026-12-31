@@ -2,7 +2,6 @@
 id: 3g271jsw
 kind: event
 lang: de
-path: /de/events/2016/gplou17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-01-07'
 column_slug: null

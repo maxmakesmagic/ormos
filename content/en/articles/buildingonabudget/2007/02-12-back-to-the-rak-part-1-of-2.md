@@ -2,7 +2,6 @@
 id: 7kjhjzyk
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/02-12-back-to-the-rak-part-1-of-2
 title: Back to the Rak (Part 1 of 2)
 published: '2007-02-12'
 column_slug: buildingonabudget

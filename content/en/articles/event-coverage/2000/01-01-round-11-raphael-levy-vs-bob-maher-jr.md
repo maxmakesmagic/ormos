@@ -2,7 +2,6 @@
 id: 71ehxjfz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-raphael-levy-vs-bob-maher-jr
 title: 'Round 11: Raphael Levy vs. Bob Maher, Jr.'
 published: '2000-01-01'
 column_slug: event-coverage

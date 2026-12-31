@@ -2,7 +2,6 @@
 id: hf4r21fe
 kind: event
 lang: en
-path: /en/events/2012/gpmos12/casadei-crowned-champion-in-moscow
 title: Casadei Crowned Champion in Moscow
 published: '2012-09-16'
 column_slug: null

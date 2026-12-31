@@ -2,7 +2,6 @@
 id: 4d0frm13
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-1-pairings
 title: 'Grand-Prix Sydney: Round 1 Pairings'
 published: '2010-10-09'
 column_slug: null

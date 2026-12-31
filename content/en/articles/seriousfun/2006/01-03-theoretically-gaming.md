@@ -2,7 +2,6 @@
 id: v881pb96
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/01-03-theoretically-gaming
 title: Theoretically Gaming
 published: '2006-01-03'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: gv8brej0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-14-semifinals-gerald-camangon-vs-taufik-indrakesuma
 title: Semifinals - Gerald Camangon vs Taufik Indrakesuma
 published: '2010-07-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: x7q3rgx0
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/02-01-top-8-decklists
 title: Top 8 Decklists
 published: '2015-02-01'
 column_slug: event-coverage

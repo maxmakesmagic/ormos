@@ -2,7 +2,6 @@
 id: 98qdfwcs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-16-turboland-vs-the-world
 title: TurboLand vs. The World
 published: '2002-01-16'
 column_slug: event-coverage

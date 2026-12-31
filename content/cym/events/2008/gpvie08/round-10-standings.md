@@ -2,7 +2,6 @@
 id: y0gvrjkp
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

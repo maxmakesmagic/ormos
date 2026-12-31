@@ -2,7 +2,6 @@
 id: 60h4egxh
 kind: article
 lang: en
-path: /en/articles/arcana/2002/04-05-ld-playtest-cards
 title: '"LD" playtest cards'
 published: '2002-04-05'
 column_slug: arcana

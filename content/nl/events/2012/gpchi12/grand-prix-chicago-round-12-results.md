@@ -2,7 +2,6 @@
 id: j90v38gh
 kind: event
 lang: nl
-path: /nl/events/2012/gpchi12/grand-prix-chicago-round-12-results
 title: Grand Prix Chicago Round 12 Results
 published: '2012-11-11'
 column_slug: null

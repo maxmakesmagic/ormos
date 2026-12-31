@@ -2,7 +2,6 @@
 id: q2d2j5vt
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-30-brewing-in-the-wake-of-pro-tour-amonkhet
 title: Brewing in the Wake of Pro Tour Amonkhet
 published: '2017-05-30'
 column_slug: how-to-build

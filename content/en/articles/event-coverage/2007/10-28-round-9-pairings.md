@@ -2,7 +2,6 @@
 id: ypcgtvnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-28-round-9-pairings
 title: Round 9 Pairings
 published: '2007-10-28'
 column_slug: event-coverage

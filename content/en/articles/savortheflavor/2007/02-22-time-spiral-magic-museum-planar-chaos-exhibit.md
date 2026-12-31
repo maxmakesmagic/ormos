@@ -2,7 +2,6 @@
 id: a1zmysq5
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/02-22-time-spiral-magic-museum-planar-chaos-exhibit
 title: Time Spiral Magic Museum – Planar Chaos Exhibit
 published: '2007-02-22'
 column_slug: savortheflavor

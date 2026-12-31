@@ -2,7 +2,6 @@
 id: aw15hjcp
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-10-results
 title: ROUND 10 RESULTS
 published: '2015-05-03'
 column_slug: null

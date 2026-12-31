@@ -2,7 +2,6 @@
 id: 9a4a07r3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/05-14-leveling-up-2
 title: Leveling Up
 published: '2010-05-14'
 column_slug: latestdevelopments

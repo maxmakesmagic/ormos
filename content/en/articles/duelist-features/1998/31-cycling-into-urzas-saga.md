@@ -2,7 +2,6 @@
 id: 9d436974
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/31-cycling-into-urzas-saga
 title: 'Cycling Into Urza''s Saga: New Cards and a New Mechanic Alter the Landscape'
 published: '1998'
 column_slug: duelist-features

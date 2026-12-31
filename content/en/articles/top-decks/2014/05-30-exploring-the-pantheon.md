@@ -2,7 +2,6 @@
 id: d1rj64t7
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/05-30-exploring-the-pantheon
 title: Exploring the Pantheon
 published: '2014-05-30'
 column_slug: top-decks

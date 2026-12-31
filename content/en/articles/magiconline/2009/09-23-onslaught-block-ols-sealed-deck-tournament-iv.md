@@ -2,7 +2,6 @@
 id: vw51kqms
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/09-23-onslaught-block-ols-sealed-deck-tournament-iv
 title: Onslaught Block (OLS) Sealed Deck Tournament IV
 published: '2009-09-23'
 column_slug: magiconline

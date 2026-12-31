@@ -2,7 +2,6 @@
 id: 7dfzp450
 kind: event
 lang: en
-path: /en/events/2012/vancouver12/grand-prix-vancouver-2012-trials
 title: Grand Prix Vancouver 2012 Trials
 published: null
 column_slug: null

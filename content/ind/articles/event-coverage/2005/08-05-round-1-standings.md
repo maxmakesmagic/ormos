@@ -2,7 +2,6 @@
 id: s1hs81wa
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2005/08-05-round-1-standings
 title: Round 1 Standings
 published: '2005-08-05'
 column_slug: event-coverage

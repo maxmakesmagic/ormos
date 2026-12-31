@@ -2,7 +2,6 @@
 id: 5fvpx63r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/04-16-which-ten-cards
 title: Which Ten Cards?
 published: '2004-04-16'
 column_slug: latestdevelopments

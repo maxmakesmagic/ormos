@@ -2,7 +2,6 @@
 id: vze9hbt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-metagames-vs-les-plus-class-3
 title: 'Round 11: Metagames vs. Les Plus Class'
 published: null
 column_slug: event-coverage

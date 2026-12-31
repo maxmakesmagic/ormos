@@ -2,7 +2,6 @@
 id: tk2cm8ke
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/08-23-ixalan-rptq-decklists-santiago
 title: Ixalan RPTQ Decklists Santiago
 published: '2017-08-23'
 column_slug: rptq-top-8-decklists

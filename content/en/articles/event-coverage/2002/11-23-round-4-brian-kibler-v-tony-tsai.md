@@ -2,7 +2,6 @@
 id: ayyk7vrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-23-round-4-brian-kibler-v-tony-tsai
 title: 'Round 4: Brian Kibler v. Tony Tsai'
 published: '2002-11-23'
 column_slug: event-coverage

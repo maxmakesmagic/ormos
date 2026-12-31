@@ -2,7 +2,6 @@
 id: 71dfvqvj
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-07-2014-world-championship-competitors-reid-duke
 title: '2014 World Championship Competitors: Reid Duke'
 published: '2014-11-07'
 column_slug: feature

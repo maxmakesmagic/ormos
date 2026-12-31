@@ -2,7 +2,6 @@
 id: 9prfy2er
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-9-results
 title: Round 9 Results
 published: '2007-02-10'
 column_slug: event-coverage

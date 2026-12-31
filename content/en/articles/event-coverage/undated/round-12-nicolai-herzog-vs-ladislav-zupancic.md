@@ -2,7 +2,6 @@
 id: 2mn1vfkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-12-nicolai-herzog-vs-ladislav-zupancic
 title: 'Round 12: Nicolai Herzog vs. Ladislav Zupancic'
 published: null
 column_slug: event-coverage

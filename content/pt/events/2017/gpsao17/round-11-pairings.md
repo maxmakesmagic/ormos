@@ -2,7 +2,6 @@
 id: 5xqs840v
 kind: event
 lang: pt
-path: /pt/events/2017/gpsao17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-08-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ktb3xd95
 kind: event
 lang: sna
-path: /sna/events/2009/gpkit09/grand-prix-kitakyushu-2009-round-13-results
 title: 'Grand Prix Kitakyushu 2009: Round 13 Results'
 published: '2009-10-24'
 column_slug: null

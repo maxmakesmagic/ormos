@@ -2,7 +2,6 @@
 id: hsa9jaw4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-28-round-2-joost-vollebregt-vs-frederico-bastos
 title: 'Round 2: Joost Vollebregt vs Frederico Bastos'
 published: '2002-06-28'
 column_slug: event-coverage

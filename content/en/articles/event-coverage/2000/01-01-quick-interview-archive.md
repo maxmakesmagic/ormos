@@ -2,7 +2,6 @@
 id: j4e80z4d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quick-interview-archive
 title: Quick Interview Archive
 published: '2000-01-01'
 column_slug: event-coverage

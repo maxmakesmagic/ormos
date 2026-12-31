@@ -2,7 +2,6 @@
 id: k3rcab7z
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-14-pairings
 title: Grand Prix Orlando Round 14 Pairings
 published: '2012-01-14'
 column_slug: null

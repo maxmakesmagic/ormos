@@ -2,7 +2,6 @@
 id: p314q6sg
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-24-tempest-on-the-horizon
 title: Tempest on the Horizon
 published: '2008-11-24'
 column_slug: feature

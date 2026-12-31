@@ -2,7 +2,6 @@
 id: vy6ndpdf
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-10-pairings
 title: Grand Prix New Jersey Round 10 Pairings
 published: null
 column_slug: null

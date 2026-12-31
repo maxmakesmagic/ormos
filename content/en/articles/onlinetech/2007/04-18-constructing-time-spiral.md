@@ -2,7 +2,6 @@
 id: f763zm21
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/04-18-constructing-time-spiral
 title: Constructing Time Spiral
 published: '2007-04-18'
 column_slug: onlinetech

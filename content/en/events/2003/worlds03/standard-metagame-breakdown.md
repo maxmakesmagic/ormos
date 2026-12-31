@@ -2,7 +2,6 @@
 id: nxjx4j54
 kind: event
 lang: en
-path: /en/events/2003/worlds03/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: null
 column_slug: null

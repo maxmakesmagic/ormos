@@ -2,7 +2,6 @@
 id: m1s1f4g5
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/05-27-honey-i-shrunk-the-blue-cards
 title: Honey, I Shrunk the Blue Cards
 published: '2005-05-27'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: aawc8wmv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-12-takao-higaki-vs-katsuhiro-mori
 title: 'Round 12: Takao Higaki vs. Katsuhiro Mori'
 published: '2003-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4nsd1582
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-01-what-is-magic
 title: What is Magic?
 published: '2014-12-01'
 column_slug: decks

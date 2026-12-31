@@ -2,7 +2,6 @@
 id: keyedk0x
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

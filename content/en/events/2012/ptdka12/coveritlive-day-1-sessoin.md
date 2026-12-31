@@ -2,7 +2,6 @@
 id: pah6hjgv
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/coveritlive-day-1-sessoin
 title: 'CoverItLive: Day 1 Sessoin'
 published: '2012-02-10'
 column_slug: null

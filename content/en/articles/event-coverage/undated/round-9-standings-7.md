@@ -2,7 +2,6 @@
 id: sest64rg
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-9-standings-7
 title: Round 9 Standings
 published: null
 column_slug: event-coverage

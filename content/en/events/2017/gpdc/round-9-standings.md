@@ -2,7 +2,6 @@
 id: 3pbd54s4
 kind: event
 lang: en
-path: /en/events/2017/gpdc/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-08-01'
 column_slug: null

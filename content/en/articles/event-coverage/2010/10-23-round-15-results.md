@@ -2,7 +2,6 @@
 id: z8c8xa7y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-23-round-15-results
 title: Round 15 Results
 published: '2010-10-23'
 column_slug: event-coverage

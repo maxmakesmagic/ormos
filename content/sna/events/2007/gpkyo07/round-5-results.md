@@ -2,7 +2,6 @@
 id: fv5p180v
 kind: event
 lang: sna
-path: /sna/events/2007/gpkyo07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

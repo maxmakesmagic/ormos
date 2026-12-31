@@ -2,7 +2,6 @@
 id: 5vj0vv9a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-amsterdam
 title: Pro Tour Amsterdam
 published: null
 column_slug: event-coverage

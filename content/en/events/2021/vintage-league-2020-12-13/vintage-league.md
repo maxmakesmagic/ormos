@@ -2,7 +2,6 @@
 id: fds2qden
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2020-12-13/vintage-league
 title: Vintage League
 published: '2020-12-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: w9fy006e
 kind: event
 lang: en
-path: /en/events/2004/boston05/grand-prix-boston-byes
 title: Grand Prix Boston Byes
 published: null
 column_slug: null

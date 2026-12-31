@@ -2,7 +2,6 @@
 id: 1qng8zfm
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-30-mtgo-cube-returns
 title: MTGO Cube Returns
 published: '2013-04-30'
 column_slug: arcana

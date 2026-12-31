@@ -2,7 +2,6 @@
 id: p7d9e68d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/03-31-round-5-pairings
 title: Round 5 Pairings
 published: '2007-03-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ajn3pymy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/10-13-pro-tour-valencia-player-list
 title: Pro Tour-Valencia Player List
 published: '2007-10-13'
 column_slug: event-coverage

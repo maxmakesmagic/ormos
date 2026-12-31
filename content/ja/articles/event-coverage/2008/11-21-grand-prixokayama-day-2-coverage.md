@@ -2,7 +2,6 @@
 id: 49e0tpaz
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2008/11-21-grand-prixokayama-day-2-coverage
 title: Grand Prix–Okayama Day 2 Coverage
 published: '2008-11-21'
 column_slug: event-coverage

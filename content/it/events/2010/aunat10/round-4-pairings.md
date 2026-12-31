@@ -2,7 +2,6 @@
 id: d3fak9tv
 kind: event
 lang: it
-path: /it/events/2010/aunat10/round-4-pairings
 title: Round 4 Pairings
 published: '2010-07-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 18s4k998
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/10-14-framing-ravnica
 title: Framing Ravnica
 published: '2005-10-14'
 column_slug: latestdevelopments

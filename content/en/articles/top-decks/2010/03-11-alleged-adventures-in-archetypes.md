@@ -2,7 +2,6 @@
 id: 5a6h3z2h
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/03-11-alleged-adventures-in-archetypes
 title: Alleged Adventures in Archetypes
 published: '2010-03-11'
 column_slug: top-decks

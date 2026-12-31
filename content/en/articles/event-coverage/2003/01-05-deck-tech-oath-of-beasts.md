@@ -2,7 +2,6 @@
 id: x3wefsk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-05-deck-tech-oath-of-beasts
 title: 'Deck Tech: Oath of Beasts'
 published: '2003-01-05'
 column_slug: event-coverage

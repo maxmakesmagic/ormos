@@ -2,7 +2,6 @@
 id: 4zpw8qgf
 kind: event
 lang: sna
-path: /sna/events/2014/gpkob14/round-11-results
 title: ROUND 11 RESULTS
 published: '2014-08-23'
 column_slug: null

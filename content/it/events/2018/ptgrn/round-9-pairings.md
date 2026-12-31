@@ -2,7 +2,6 @@
 id: hs5h9z5c
 kind: event
 lang: it
-path: /it/events/2018/ptgrn/round-9-pairings
 title: Round 9 Pairings
 published: '2018-11-07'
 column_slug: null

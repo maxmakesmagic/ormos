@@ -2,7 +2,6 @@
 id: hnzx2gv6
 kind: event
 lang: it
-path: /it/events/2015/ptfrf/round-16-standings
 title: ROUND 16 STANDINGS
 published: '2015-02-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: g7dpwsmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-pairings-by-team
 title: Round 3 Pairings (by Team)
 published: null
 column_slug: event-coverage

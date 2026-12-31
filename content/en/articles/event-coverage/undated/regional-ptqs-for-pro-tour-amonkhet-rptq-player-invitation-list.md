@@ -2,7 +2,6 @@
 id: pmvf4c32
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/regional-ptqs-for-pro-tour-amonkhet-rptq-player-invitation-list
 title: Regional PTQs for Pro Tour Amonkhet - RPTQ Player Invitation List
 published: null
 column_slug: event-coverage

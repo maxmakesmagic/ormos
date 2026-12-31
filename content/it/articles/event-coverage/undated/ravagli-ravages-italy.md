@@ -2,7 +2,6 @@
 id: 2hx4cykw
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/ravagli-ravages-italy
 title: Ravagli Ravages Italy
 published: null
 column_slug: event-coverage

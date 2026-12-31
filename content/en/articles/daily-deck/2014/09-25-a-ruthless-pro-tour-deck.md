@@ -2,7 +2,6 @@
 id: nbjbw5sd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-25-a-ruthless-pro-tour-deck
 title: A Ruthless Pro Tour deck
 published: '2014-09-25'
 column_slug: daily-deck

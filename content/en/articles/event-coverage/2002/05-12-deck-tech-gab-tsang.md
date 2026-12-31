@@ -2,7 +2,6 @@
 id: bbnaprgs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-12-deck-tech-gab-tsang
 title: 'Deck Tech: Gab Tsang'
 published: '2002-05-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: d2sjwamh
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

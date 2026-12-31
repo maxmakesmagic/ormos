@@ -2,7 +2,6 @@
 id: h1hvyj8m
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-3-pairings-green-bracket
 title: Round 3 Pairings (Green Bracket)
 published: null
 column_slug: null

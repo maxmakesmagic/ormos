@@ -2,7 +2,6 @@
 id: 562v7zgp
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-19-wallpaper-of-the-week-chain-lightning
 title: 'Wallpaper of the Week: Chain Lightning'
 published: '2010-11-19'
 column_slug: arcana

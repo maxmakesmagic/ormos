@@ -2,7 +2,6 @@
 id: 93wth837
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-01-guildpact-style-guide-gruul
 title: 'Guildpact style guide: Gruul'
 published: '2006-02-01'
 column_slug: arcana

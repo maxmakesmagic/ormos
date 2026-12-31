@@ -2,7 +2,6 @@
 id: ahgqg0ka
 kind: article
 lang: en
-path: /en/articles/uncategorised/2021/09-02-innistrad-midnight-hunt-mastery-details
 title: 'Innistrad: Midnight Hunt Mastery Details'
 published: '2021-09-02'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: dc4131tm
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2005/12-18-day-2-player-list
 title: Day 2 Player List
 published: '2005-12-18'
 column_slug: event-coverage

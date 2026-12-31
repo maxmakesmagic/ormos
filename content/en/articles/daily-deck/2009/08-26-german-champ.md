@@ -2,7 +2,6 @@
 id: 5axdjjk0
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-26-german-champ
 title: German Champ
 published: '2009-08-26'
 column_slug: daily-deck

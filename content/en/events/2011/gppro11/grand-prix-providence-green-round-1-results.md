@@ -2,7 +2,6 @@
 id: yf6d3tg9
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-green-round-1-results
 title: Grand Prix Providence Green Round 1 Results
 published: '2011-05-28'
 column_slug: null

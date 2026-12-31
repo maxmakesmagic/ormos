@@ -2,7 +2,6 @@
 id: 9z8gzdsb
 kind: article
 lang: en
-path: /en/articles/organized-play/2014/12-03-worlds-week-in-progress
 title: Worlds Week in Progress
 published: '2014-12-03'
 column_slug: organized-play

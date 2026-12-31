@@ -2,7 +2,6 @@
 id: 5yaxpdxx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/04-21-round-15-levy-reaches-for-a-bluff
 title: 'Round 15: Lévy Reaches for a Bluff'
 published: '2007-04-21'
 column_slug: event-coverage

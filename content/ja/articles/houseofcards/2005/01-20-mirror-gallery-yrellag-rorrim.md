@@ -2,7 +2,6 @@
 id: e0hn647a
 kind: article
 lang: ja
-path: /ja/articles/houseofcards/2005/01-20-mirror-gallery-yrellag-rorrim
 title: 鏡の画廊画の鏡
 published: '2005-01-20'
 column_slug: houseofcards

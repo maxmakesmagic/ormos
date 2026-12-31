@@ -2,7 +2,6 @@
 id: 49tdxq2c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/08-19-australian-wmcq-winning-deck
 title: Australian WMCQ Winning Deck
 published: '2014-08-19'
 column_slug: daily-deck

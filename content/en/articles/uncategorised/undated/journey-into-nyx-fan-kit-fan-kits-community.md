@@ -2,7 +2,6 @@
 id: p7ht4f1b
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/journey-into-nyx-fan-kit-fan-kits-community
 title: JOURNEY INTO NYX FAN KIT - FAN KITS - COMMUNITY
 published: null
 column_slug: uncategorised

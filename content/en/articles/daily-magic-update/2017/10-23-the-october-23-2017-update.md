@@ -2,7 +2,6 @@
 id: 26g683nx
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/10-23-the-october-23-2017-update
 title: The October 23, 2017 Update
 published: '2017-10-23'
 column_slug: daily-magic-update

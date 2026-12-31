@@ -2,7 +2,6 @@
 id: 9w2xsk83
 kind: event
 lang: pt
-path: /pt/events/2017/gppoa17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-03-19'
 column_slug: null

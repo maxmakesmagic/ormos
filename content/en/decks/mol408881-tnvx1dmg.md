@@ -2,7 +2,6 @@
 id: tnvx1dmg
 kind: deck
 lang: en
-path: /en/decks/mol408881-tnvx1dmg
 title: Magic Online Premier Event Top 8 Decklists (mol408881)
 published: null
 event_code: null

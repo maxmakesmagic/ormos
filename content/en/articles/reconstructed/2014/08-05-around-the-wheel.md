@@ -2,7 +2,6 @@
 id: edxzcghe
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/08-05-around-the-wheel
 title: Around the Wheel
 published: '2014-08-05'
 column_slug: reconstructed

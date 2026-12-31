@@ -2,7 +2,6 @@
 id: d825j302
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2008/02-14-round-2-pairings
 title: Round 2 Pairings
 published: '2008-02-14'
 column_slug: event-coverage

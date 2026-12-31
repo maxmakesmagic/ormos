@@ -2,7 +2,6 @@
 id: g27cwayt
 kind: article
 lang: en
-path: /en/articles/feature/2017/10-17-the-artists-of-magic-winona-nelson
 title: 'The Artists of Magic: Winona Nelson'
 published: '2017-10-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 25hqnfvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-14-fantasy-pro-tour-houston-results
 title: Fantasy Pro Tour Houston Results
 published: '2002-11-14'
 column_slug: event-coverage

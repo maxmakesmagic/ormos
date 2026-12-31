@@ -2,7 +2,6 @@
 id: ybfhc1am
 kind: event
 lang: en
-path: /en/events/2002/champs2002decks/2002-champs-decklists-117
 title: 2002 Champs Decklists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8qmfe4gh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-22-rg-beatdown-at-pro-tour-khans-of-tarkir
 title: RG Beatdown at Pro Tour Khans of Tarkir
 published: '2014-10-22'
 column_slug: daily-deck

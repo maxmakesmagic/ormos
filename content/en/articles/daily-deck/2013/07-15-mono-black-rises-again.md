@@ -2,7 +2,6 @@
 id: b2f0t3vn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-15-mono-black-rises-again
 title: Mono-Black Rises Again
 published: '2013-07-15'
 column_slug: daily-deck

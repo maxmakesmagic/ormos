@@ -2,7 +2,6 @@
 id: b3jgxn7k
 kind: event
 lang: nl
-path: /nl/events/2014/gpla14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-10-19'
 column_slug: null

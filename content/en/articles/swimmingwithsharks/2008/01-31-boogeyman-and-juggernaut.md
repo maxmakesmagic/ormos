@@ -2,7 +2,6 @@
 id: 36k0bmv2
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2008/01-31-boogeyman-and-juggernaut
 title: Boogeyman and Juggernaut
 published: '2008-01-31'
 column_slug: swimmingwithsharks

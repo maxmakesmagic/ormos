@@ -2,7 +2,6 @@
 id: qqz8pv5n
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v7b2310k
 kind: event
 lang: en
-path: /en/events/2016/gppro16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-10-22'
 column_slug: null

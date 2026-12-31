@@ -2,7 +2,6 @@
 id: eatqw7yx
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/the-resurgence-of-esper-dragons
 title: The Resurgence of Esper Dragons
 published: '2015-11-15'
 column_slug: null

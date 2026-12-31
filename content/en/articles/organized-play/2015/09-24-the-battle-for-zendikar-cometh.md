@@ -2,7 +2,6 @@
 id: 4g5bftat
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/09-24-the-battle-for-zendikar-cometh
 title: The Battle for Zendikar Cometh
 published: '2015-09-24'
 column_slug: organized-play

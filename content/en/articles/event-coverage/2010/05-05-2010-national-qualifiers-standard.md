@@ -2,7 +2,6 @@
 id: e12mfva9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-05-2010-national-qualifiers-standard
 title: '2010 National Qualifiers: Standard'
 published: '2010-05-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wjant4cj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-photo-coverage
 title: Photo Coverage
 published: '2002-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: m4r9d9q5
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-top-extended-deck-lists
 title: '2010 Magic: The Gathering World Championships: Top Extended Deck Lists'
 published: '2010-12-12'
 column_slug: null

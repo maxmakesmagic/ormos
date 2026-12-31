@@ -2,7 +2,6 @@
 id: qaams7c9
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-florida
 title: '2004 Champs: Florida'
 published: null
 column_slug: null

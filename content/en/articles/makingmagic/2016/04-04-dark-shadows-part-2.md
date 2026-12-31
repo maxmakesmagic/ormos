@@ -2,7 +2,6 @@
 id: c8xfqx6v
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/04-04-dark-shadows-part-2
 title: Dark Shadows, Part 2
 published: '2016-04-04'
 column_slug: makingmagic

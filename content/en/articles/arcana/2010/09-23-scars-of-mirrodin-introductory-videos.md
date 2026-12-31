@@ -2,7 +2,6 @@
 id: 4zkmv420
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-23-scars-of-mirrodin-introductory-videos
 title: Scars of Mirrodin Introductory Videos
 published: '2010-09-23'
 column_slug: arcana

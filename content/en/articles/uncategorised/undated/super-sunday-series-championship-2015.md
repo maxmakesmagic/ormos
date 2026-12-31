@@ -2,7 +2,6 @@
 id: cq8js4kz
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/super-sunday-series-championship-2015
 title: SUPER SUNDAY SERIES CHAMPIONSHIP 2015
 published: null
 column_slug: uncategorised

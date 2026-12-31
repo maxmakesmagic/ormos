@@ -2,7 +2,6 @@
 id: bg5nxf18
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2015-11-30/legacy-daily
 title: Legacy Daily
 published: '2015-11-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3k93hy55
 kind: article
 lang: en
-path: /en/articles/decks/2014/06-12-alan-comer-turbo-dryad-miraclegro
 title: Alan Comer - Turbo Dryad (MiracleGro)
 published: '2014-06-12'
 column_slug: decks

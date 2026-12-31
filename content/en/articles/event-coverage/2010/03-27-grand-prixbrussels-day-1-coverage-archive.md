@@ -2,7 +2,6 @@
 id: 4ztbx09h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-27-grand-prixbrussels-day-1-coverage-archive
 title: 'Grand Prix–Brussels: Day 1 Coverage Archive'
 published: '2010-03-27'
 column_slug: event-coverage

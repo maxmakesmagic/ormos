@@ -2,7 +2,6 @@
 id: vt3cvrby
 kind: article
 lang: en
-path: /en/articles/academy/2007/03-17-your-first-control-deck
 title: Your First Control Deck
 published: '2007-03-17'
 column_slug: academy

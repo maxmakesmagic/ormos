@@ -2,7 +2,6 @@
 id: 671k4k2k
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-25-allusion-fest-black-and-white-savants
 title: 'Allusion-Fest: Black and White Savants'
 published: '2006-10-25'
 column_slug: arcana

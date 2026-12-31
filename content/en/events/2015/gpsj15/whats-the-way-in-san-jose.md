@@ -2,7 +2,6 @@
 id: 8e8s5dj1
 kind: event
 lang: en
-path: /en/events/2015/gpsj15/whats-the-way-in-san-jose
 title: WHAT’S THE WAY IN SAN JOSE?
 published: '2015-01-31'
 column_slug: null

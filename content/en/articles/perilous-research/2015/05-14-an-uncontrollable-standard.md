@@ -2,7 +2,6 @@
 id: 7tk5n8xx
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/05-14-an-uncontrollable-standard
 title: An Uncontrollable Standard
 published: '2015-05-14'
 column_slug: perilous-research

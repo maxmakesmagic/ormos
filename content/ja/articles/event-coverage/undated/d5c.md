@@ -2,7 +2,6 @@
 id: gmbzz0zs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/d5c
 title: スタンダードにおけるD5Cの復活？
 published: null
 column_slug: event-coverage

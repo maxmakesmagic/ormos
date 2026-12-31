@@ -2,7 +2,6 @@
 id: at9wxyhn
 kind: event
 lang: en
-path: /en/events/2002/schedule/2002-2003-magic-the-gathering-pro-tour-season
 title: '2002-2003 Magic: The Gathering Pro Tour Season'
 published: null
 column_slug: null

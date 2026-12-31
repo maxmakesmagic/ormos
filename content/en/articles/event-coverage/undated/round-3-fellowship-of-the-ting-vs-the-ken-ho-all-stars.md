@@ -2,7 +2,6 @@
 id: 5p1ae8ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-3-fellowship-of-the-ting-vs-the-ken-ho-all-stars
 title: 'Round 3: Fellowship of the Ting vs. The Ken Ho All-Stars'
 published: null
 column_slug: event-coverage

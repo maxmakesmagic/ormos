@@ -2,7 +2,6 @@
 id: pzfk9g17
 kind: event
 lang: nob
-path: /nob/events/2013/gpdet13/grand-prix-detroit-round-10-pairings
 title: Grand Prix Detroit Round 10 Pairings
 published: '2013-09-15'
 column_slug: null

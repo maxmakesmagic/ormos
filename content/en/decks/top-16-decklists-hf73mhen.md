@@ -2,7 +2,6 @@
 id: hf73mhen
 kind: deck
 lang: en
-path: /en/decks/top-16-decklists-hf73mhen
 title: Top 16 Decklists
 published: 2015-01-12
 event_code: null

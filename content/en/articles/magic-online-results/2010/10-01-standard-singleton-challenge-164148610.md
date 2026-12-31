@@ -2,7 +2,6 @@
 id: afbnsv16
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-01-standard-singleton-challenge-164148610
 title: 'Standard Singleton Challenge #164148610'
 published: '2010-10-01'
 column_slug: magic-online-results

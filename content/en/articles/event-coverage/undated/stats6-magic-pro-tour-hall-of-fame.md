@@ -2,7 +2,6 @@
 id: pjchafg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/stats6-magic-pro-tour-hall-of-fame
 title: 'Stats6 : Magic Pro Tour Hall of Fame'
 published: null
 column_slug: event-coverage

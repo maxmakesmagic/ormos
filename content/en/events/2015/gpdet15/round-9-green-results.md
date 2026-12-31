@@ -2,7 +2,6 @@
 id: gb3dbck1
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-9-green-results
 title: ROUND 9 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

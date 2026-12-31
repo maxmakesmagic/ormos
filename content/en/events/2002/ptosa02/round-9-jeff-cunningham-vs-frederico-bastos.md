@@ -2,7 +2,6 @@
 id: yjqstg7t
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-9-jeff-cunningham-vs-frederico-bastos
 title: 'Round 9: Jeff Cunningham vs. Frederico Bastos'
 published: null
 column_slug: null

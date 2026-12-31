@@ -2,7 +2,6 @@
 id: r55zdqqc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-23-grand-prix-vancouverround-6-pairings
 title: Grand Prix VancouverRound 6 Pairings
 published: '2012-06-23'
 column_slug: event-coverage

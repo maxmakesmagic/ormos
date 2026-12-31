@@ -2,7 +2,6 @@
 id: d54ef2sh
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/12-17-round-8-pairings-blue-bracket
 title: Round 8 Pairings (Blue Bracket)
 published: '2005-12-17'
 column_slug: event-coverage

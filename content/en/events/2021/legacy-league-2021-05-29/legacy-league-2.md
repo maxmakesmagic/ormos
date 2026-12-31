@@ -2,7 +2,6 @@
 id: ezgya795
 kind: event
 lang: en
-path: /en/events/2021/legacy-league-2021-05-29/legacy-league-2
 title: Legacy League
 published: '2021-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: teecqc4m
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-11-bad-news-for-the-heroes
 title: Bad News for the Heroes
 published: '2019-04-11'
 column_slug: card-preview

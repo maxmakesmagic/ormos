@@ -2,7 +2,6 @@
 id: jcrkbqbp
 kind: event
 lang: en
-path: /en/events/2018/modern-challenge-2018-03-04/modern-challenge
 title: Modern Challenge
 published: '2018-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tt04kz76
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-21-round-6-pairings
 title: Round 6 Pairings
 published: '2008-06-21'
 column_slug: event-coverage

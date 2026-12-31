@@ -2,7 +2,6 @@
 id: y0qe96zk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/04-09-wallpaper-of-the-week-ajani-mentor-of-heroes
 title: 'Wallpaper of the Week: Ajani, Mentor of Heroes'
 published: '2014-04-09'
 column_slug: wallpapers

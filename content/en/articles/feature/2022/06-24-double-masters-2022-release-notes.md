@@ -2,7 +2,6 @@
 id: mqmcdfj7
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-24-double-masters-2022-release-notes
 title: Double Masters 2022 Release Notes
 published: '2022-06-24'
 column_slug: feature

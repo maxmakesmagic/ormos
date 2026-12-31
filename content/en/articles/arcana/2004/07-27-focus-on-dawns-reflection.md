@@ -2,7 +2,6 @@
 id: b5wtwm4z
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-27-focus-on-dawns-reflection
 title: 'Focus on: Dawn''s Reflection'
 published: '2004-07-27'
 column_slug: arcana

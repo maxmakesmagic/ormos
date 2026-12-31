@@ -2,7 +2,6 @@
 id: f2ava60n
 kind: event
 lang: en
-path: /en/events/2012/gatecrash13ptq/pro-tour-gatecrash-qualifier-season-top-8-standard-decklists-22
 title: 'Pro Tour Gatecrash Qualifier Season: Top 8 Standard Decklists'
 published: null
 column_slug: null

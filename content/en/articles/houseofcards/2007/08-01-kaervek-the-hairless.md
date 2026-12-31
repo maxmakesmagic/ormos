@@ -2,7 +2,6 @@
 id: 1z23p8et
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/08-01-kaervek-the-hairless
 title: Kaervek the Hairless
 published: '2007-08-01'
 column_slug: houseofcards

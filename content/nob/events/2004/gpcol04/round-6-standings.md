@@ -2,7 +2,6 @@
 id: kx8hkq31
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

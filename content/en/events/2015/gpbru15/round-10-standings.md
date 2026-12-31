@@ -2,7 +2,6 @@
 id: 2mjrz69w
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-11-15'
 column_slug: null

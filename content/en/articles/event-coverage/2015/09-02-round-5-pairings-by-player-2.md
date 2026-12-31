@@ -2,7 +2,6 @@
 id: hb69af4t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-5-pairings-by-player-2
 title: Round 5 Pairings by Player
 published: '2015-09-02'
 column_slug: event-coverage

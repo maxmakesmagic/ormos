@@ -2,7 +2,6 @@
 id: 87s66p7t
 kind: event
 lang: nob
-path: /nob/events/2012/gporl12/grand-prix-orlando-round-7-pairings
 title: Grand Prix Orlando Round 7 Pairings
 published: '2012-01-14'
 column_slug: null

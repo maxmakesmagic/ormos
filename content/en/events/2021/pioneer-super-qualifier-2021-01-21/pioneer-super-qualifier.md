@@ -2,7 +2,6 @@
 id: kxfcy5f6
 kind: event
 lang: en
-path: /en/events/2021/pioneer-super-qualifier-2021-01-21/pioneer-super-qualifier
 title: Pioneer Super Qualifier
 published: '2021-01-21'
 column_slug: null

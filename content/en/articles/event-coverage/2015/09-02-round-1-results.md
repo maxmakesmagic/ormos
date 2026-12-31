@@ -2,7 +2,6 @@
 id: kw7w4bc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-1-results
 title: Round 1 Results
 published: '2015-09-02'
 column_slug: event-coverage

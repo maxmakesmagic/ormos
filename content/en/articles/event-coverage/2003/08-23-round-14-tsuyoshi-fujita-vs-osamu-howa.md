@@ -2,7 +2,6 @@
 id: a2c4j4md
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-23-round-14-tsuyoshi-fujita-vs-osamu-howa
 title: 'Round 14: Tsuyoshi Fujita vs. Osamu Howa'
 published: '2003-08-23'
 column_slug: event-coverage

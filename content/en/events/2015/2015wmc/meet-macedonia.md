@@ -2,7 +2,6 @@
 id: 0shgzsmq
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/meet-macedonia
 title: Meet Macedonia!
 published: '2015-12-12'
 column_slug: null

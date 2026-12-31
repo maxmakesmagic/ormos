@@ -2,7 +2,6 @@
 id: 175negkd
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/11-04-building-around-your-legend
 title: Building Around Your Legend
 published: '2016-11-04'
 column_slug: how-to-build

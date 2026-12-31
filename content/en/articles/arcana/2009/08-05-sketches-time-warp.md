@@ -2,7 +2,6 @@
 id: zp4ka1mz
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-05-sketches-time-warp
 title: 'Sketches: Time Warp'
 published: '2009-08-05'
 column_slug: arcana

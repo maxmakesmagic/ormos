@@ -2,7 +2,6 @@
 id: 3q0z8934
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/04-18-the-tokens-of-war-of-the-spark
 title: The Tokens of War of the Spark
 published: '2019-04-18'
 column_slug: card-preview

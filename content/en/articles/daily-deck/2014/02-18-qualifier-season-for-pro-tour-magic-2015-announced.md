@@ -2,7 +2,6 @@
 id: 8nqy0epe
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-18-qualifier-season-for-pro-tour-magic-2015-announced
 title: Qualifier Season for Pro Tour Magic 2015 Announced
 published: '2014-02-18'
 column_slug: daily-deck

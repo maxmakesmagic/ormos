@@ -2,7 +2,6 @@
 id: gte87198
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-18-grand-prix-chicago-event-information
 title: Grand Prix Chicago Event Information
 published: '2012-09-18'
 column_slug: feature

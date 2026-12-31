@@ -2,7 +2,6 @@
 id: djxvyrk2
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-04-time-spiral-is-on-my-side
 title: Time (Spiral) Is On My Side
 published: '2006-09-04'
 column_slug: feature

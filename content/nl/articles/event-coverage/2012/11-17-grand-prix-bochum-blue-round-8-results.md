@@ -2,7 +2,6 @@
 id: 2my8dtew
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/11-17-grand-prix-bochum-blue-round-8-results
 title: Grand Prix Bochum Blue Round 8 Results
 published: '2012-11-17'
 column_slug: event-coverage

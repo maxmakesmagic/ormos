@@ -2,7 +2,6 @@
 id: 8048zkwb
 kind: event
 lang: en
-path: /en/events/2017/gpsa17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-04-01'
 column_slug: null

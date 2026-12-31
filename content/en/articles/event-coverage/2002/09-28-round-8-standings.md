@@ -2,7 +2,6 @@
 id: xfe4r1k2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-round-8-standings
 title: Round 8 Standings
 published: '2002-09-28'
 column_slug: event-coverage

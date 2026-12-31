@@ -2,7 +2,6 @@
 id: vr6rac8e
 kind: article
 lang: en
-path: /en/articles/top-decks/2018/01-30-modern-at-pro-tour-rivals-of-ixalan
 title: Modern at Pro Tour Rivals of Ixalan
 published: '2018-01-30'
 column_slug: top-decks

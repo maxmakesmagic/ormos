@@ -2,7 +2,6 @@
 id: dj4wpbe2
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2022-09-21/legacy-preliminary
 title: Legacy Preliminary
 published: '2022-09-21'
 column_slug: null

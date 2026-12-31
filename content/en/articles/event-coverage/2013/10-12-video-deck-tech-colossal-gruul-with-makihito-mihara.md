@@ -2,7 +2,6 @@
 id: a351hz40
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-12-video-deck-tech-colossal-gruul-with-makihito-mihara
 title: 'Video Deck Tech: Colossal Gruul with Makihito Mihara'
 published: '2013-10-12'
 column_slug: event-coverage

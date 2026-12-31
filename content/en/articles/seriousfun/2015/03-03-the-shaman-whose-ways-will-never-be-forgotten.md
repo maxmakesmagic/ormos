@@ -2,7 +2,6 @@
 id: qktgvm9r
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/03-03-the-shaman-whose-ways-will-never-be-forgotten
 title: The Shaman Whose Ways Will Never be Forgotten
 published: '2015-03-03'
 column_slug: seriousfun

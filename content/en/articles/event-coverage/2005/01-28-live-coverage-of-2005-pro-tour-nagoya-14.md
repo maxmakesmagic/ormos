@@ -2,7 +2,6 @@
 id: ksk526v1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/01-28-live-coverage-of-2005-pro-tour-nagoya-14
 title: Live Coverage of 2005 Pro Tour Nagoya
 published: '2005-01-28'
 column_slug: event-coverage

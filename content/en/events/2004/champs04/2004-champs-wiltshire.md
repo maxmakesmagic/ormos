@@ -2,7 +2,6 @@
 id: 0js72fjx
 kind: event
 lang: en
-path: /en/events/2004/champs04/2004-champs-wiltshire
 title: '2004 Champs: Wiltshire'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 564e494a
 kind: article
 lang: es
-path: /es/articles/feature/2002/09-18-onslaught-character-information
 title: Los personajes
 published: '2002-09-18'
 column_slug: feature

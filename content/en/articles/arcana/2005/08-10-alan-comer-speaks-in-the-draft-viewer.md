@@ -2,7 +2,6 @@
 id: ff5pbvxr
 kind: article
 lang: en
-path: /en/articles/arcana/2005/08-10-alan-comer-speaks-in-the-draft-viewer
 title: Alan Comer speaks in the Draft Viewer!
 published: '2005-08-10'
 column_slug: arcana

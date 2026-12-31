@@ -2,7 +2,6 @@
 id: dtjt33vw
 kind: event
 lang: ja
-path: /ja/events/2004/gpyok04ja/2-vs
 title: 'ラウンド 2: 橋本 怜 vs. 福田 和弘'
 published: null
 column_slug: null

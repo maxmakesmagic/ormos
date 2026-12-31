@@ -2,7 +2,6 @@
 id: kcw565kt
 kind: event
 lang: nl
-path: /nl/events/2004/gpnj04/day-2-deck-archtype-and-standings-breakdown
 title: Day 2 Deck Archtype and Standings Breakdown
 published: null
 column_slug: null

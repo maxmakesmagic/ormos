@@ -2,7 +2,6 @@
 id: bmqdrqa7
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/introduction
 title: Introduction
 published: null
 column_slug: null

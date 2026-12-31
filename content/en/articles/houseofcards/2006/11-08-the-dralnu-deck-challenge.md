@@ -2,7 +2,6 @@
 id: vaymjfvg
 kind: article
 lang: en
-path: /en/articles/houseofcards/2006/11-08-the-dralnu-deck-challenge
 title: The Dralnu Deck Challenge
 published: '2006-11-08'
 column_slug: houseofcards

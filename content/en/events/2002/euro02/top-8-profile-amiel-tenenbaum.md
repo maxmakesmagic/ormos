@@ -2,7 +2,6 @@
 id: t9hqnb21
 kind: event
 lang: en
-path: /en/events/2002/euro02/top-8-profile-amiel-tenenbaum
 title: 'Top 8 Profile: Amiel Tenenbaum'
 published: null
 column_slug: null

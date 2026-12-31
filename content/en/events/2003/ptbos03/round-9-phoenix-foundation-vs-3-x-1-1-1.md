@@ -2,7 +2,6 @@
 id: 88002t79
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/round-9-phoenix-foundation-vs-3-x-1-1-1
 title: 'Round 9: Phoenix Foundation vs. (3 x 1) -1 + 1'
 published: null
 column_slug: null

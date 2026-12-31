@@ -2,7 +2,6 @@
 id: rdsx99hs
 kind: event
 lang: nob
-path: /nob/events/2010/gptor10/round-13-pairings
 title: Round 13 Pairings
 published: '2010-10-23'
 column_slug: null

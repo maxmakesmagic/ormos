@@ -2,7 +2,6 @@
 id: xr8mcp84
 kind: deck
 lang: en
-path: /en/decks/decklists-place-9-to-90-xr8mcp84
 title: 'Decklists: Place 9 to 90'
 published: 2015-02-15
 event_code: null

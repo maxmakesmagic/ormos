@@ -2,7 +2,6 @@
 id: 5zzkyd0z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-sundary-11-50-a-m-throne-crown-scepter
 title: Sundary, 11:50 a.m. – Throne, Crown, & Scepter
 published: '2011-07-17'
 column_slug: event-coverage

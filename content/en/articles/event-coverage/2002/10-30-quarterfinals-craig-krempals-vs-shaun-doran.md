@@ -2,7 +2,6 @@
 id: gf5vv11g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-30-quarterfinals-craig-krempals-vs-shaun-doran
 title: 'Quarterfinals: Craig Krempals vs. Shaun Doran'
 published: '2002-10-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tshd434d
 kind: article
 lang: en
-path: /en/articles/arcana/2015/09-21-eldrazi-quiz
 title: Eldrazi Quiz
 published: '2015-09-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 540schjm
 kind: event
 lang: nl
-path: /nl/events/2007/gpams07/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

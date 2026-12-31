@@ -2,7 +2,6 @@
 id: abdp9ja7
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-top-5-dragons-maze-cards-to-watch-for-this-weekend
 title: Top 5 Dragon's Maze Cards to Watch for This Weekend
 published: '2013-05-17'
 column_slug: feature

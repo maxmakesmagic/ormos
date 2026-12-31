@@ -2,7 +2,6 @@
 id: s4j85krs
 kind: article
 lang: en
-path: /en/articles/feature/2018/06-06-the-world-of-battlebond
 title: The World of Battlebond
 published: '2018-06-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 933aa8rb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-round-9-eric-edt-taylor-vs-antonino-de-rosa
 title: 'Round 9: Eric "edt" Taylor vs. Antonino De Rosa'
 published: '2004-07-25'
 column_slug: event-coverage

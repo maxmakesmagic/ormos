@@ -2,7 +2,6 @@
 id: fj7b5q2b
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/06-22-round-13-standings
 title: Round 13 Standings
 published: '2008-06-22'
 column_slug: event-coverage

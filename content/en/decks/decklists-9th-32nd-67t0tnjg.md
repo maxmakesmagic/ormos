@@ -2,7 +2,6 @@
 id: 67t0tnjg
 kind: deck
 lang: en
-path: /en/decks/decklists-9th-32nd-67t0tnjg
 title: 'Decklists: 9th-32nd'
 published: 2017-08-13
 event_code: null

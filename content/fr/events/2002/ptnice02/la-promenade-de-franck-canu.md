@@ -2,7 +2,6 @@
 id: tbk9tew3
 kind: event
 lang: fr
-path: /fr/events/2002/ptnice02/la-promenade-de-franck-canu
 title: La promenade de Franck Canu
 published: null
 column_slug: null

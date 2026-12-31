@@ -2,7 +2,6 @@
 id: j5vty3zm
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-j5vty3zm
 title: Top 8 Decklists
 published: 2016-12-04
 event_code: null

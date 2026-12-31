@@ -2,7 +2,6 @@
 id: 1sxwngp7
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

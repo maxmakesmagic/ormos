@@ -2,7 +2,6 @@
 id: 9rn270gg
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/02-26-nights-of-the-round-table-arabian-nights
 title: Nights of the Round Table
 display_title: <i>Nights</i> of the Round Table
 published: '2007-02-26'

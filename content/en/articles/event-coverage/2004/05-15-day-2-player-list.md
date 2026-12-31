@@ -2,7 +2,6 @@
 id: w3qn6dt8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-15-day-2-player-list
 title: Day 2 Player List
 published: '2004-05-15'
 column_slug: event-coverage

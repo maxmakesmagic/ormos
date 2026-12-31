@@ -2,7 +2,6 @@
 id: 3jwcdfgw
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/06-02-modern-horizons-2-card-image-gallery
 title: Modern Horizons 2 Card Image Gallery
 published: '2021-06-02'
 column_slug: card-image-gallery

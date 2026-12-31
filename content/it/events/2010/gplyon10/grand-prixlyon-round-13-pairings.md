@@ -2,7 +2,6 @@
 id: te2rzjpt
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-13-pairings
 title: 'Grand Prix–Lyon: Round 13 Pairings'
 published: '2010-05-09'
 column_slug: null

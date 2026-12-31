@@ -2,7 +2,6 @@
 id: fy34zn26
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-11-qualifiers-for-pro-tour-in-portland
 title: Qualifiers for Pro Tour in Portland
 published: '2014-02-11'
 column_slug: feature

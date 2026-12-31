@@ -2,7 +2,6 @@
 id: mm8cjyf3
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2015-08-09'
 column_slug: null

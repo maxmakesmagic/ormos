@@ -2,7 +2,6 @@
 id: x03qwq2x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-19-video-deck-tech-jund
 title: 'Video Deck Tech: Jund'
 published: '2009-11-19'
 column_slug: event-coverage

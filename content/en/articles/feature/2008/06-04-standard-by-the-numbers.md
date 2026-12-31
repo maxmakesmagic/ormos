@@ -2,7 +2,6 @@
 id: tsp7n3mv
 kind: article
 lang: en
-path: /en/articles/feature/2008/06-04-standard-by-the-numbers
 title: Standard By The Numbers
 published: '2008-06-04'
 column_slug: feature

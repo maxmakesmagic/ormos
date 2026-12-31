@@ -2,7 +2,6 @@
 id: xed3gaj6
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2007/11-11-round-14-standings
 title: Round 14 Standings
 published: '2007-11-11'
 column_slug: event-coverage

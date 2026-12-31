@@ -2,7 +2,6 @@
 id: 9t5prad6
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2011/09-18-2011-brazil-national-championship-pairings-results-and-standings
 title: 2011 Brazil National Championship - Pairings, Results, and Standings
 published: '2011-09-18'
 column_slug: event-coverage

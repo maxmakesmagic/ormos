@@ -2,7 +2,6 @@
 id: 94rgdcnf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/06-04-wise-words
 title: 'Wise Words: 日本の話'
 published: '2003-06-04'
 column_slug: event-coverage

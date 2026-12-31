@@ -2,7 +2,6 @@
 id: qh2qyt7x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-grand-prix-naples-top-8-profiles
 title: Grand Prix Naples Top 8 Profiles
 published: '2002-04-07'
 column_slug: event-coverage

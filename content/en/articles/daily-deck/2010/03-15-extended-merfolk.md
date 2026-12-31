@@ -2,7 +2,6 @@
 id: 5pbr2a04
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-15-extended-merfolk
 title: Extended Merfolk
 published: '2010-03-15'
 column_slug: daily-deck

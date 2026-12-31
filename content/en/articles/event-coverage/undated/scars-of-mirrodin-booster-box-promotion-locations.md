@@ -2,7 +2,6 @@
 id: j3r4jrmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/scars-of-mirrodin-booster-box-promotion-locations
 title: Scars of Mirrodin Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

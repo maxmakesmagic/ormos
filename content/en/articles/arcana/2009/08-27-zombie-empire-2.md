@@ -2,7 +2,6 @@
 id: vb4hhf85
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-27-zombie-empire-2
 title: Zombie Empire
 published: '2009-08-27'
 column_slug: arcana

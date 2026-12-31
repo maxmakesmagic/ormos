@@ -2,7 +2,6 @@
 id: 26zh7bk3
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

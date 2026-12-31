@@ -2,7 +2,6 @@
 id: wtac4fyq
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-02-a-conversation-with-vorthos
 title: A Conversation with Vorthos
 published: '2015-09-02'
 column_slug: feature

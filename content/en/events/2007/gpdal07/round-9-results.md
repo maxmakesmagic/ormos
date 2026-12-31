@@ -2,7 +2,6 @@
 id: cheb34sq
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

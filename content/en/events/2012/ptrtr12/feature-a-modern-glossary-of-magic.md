@@ -2,7 +2,6 @@
 id: wm7eccc9
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-a-modern-glossary-of-magic
 title: 'Feature: A Modern Glossary of Magic'
 published: '2012-10-19'
 column_slug: null

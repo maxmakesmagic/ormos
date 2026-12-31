@@ -2,7 +2,6 @@
 id: nbt4rbsg
 kind: event
 lang: it
-path: /it/events/2002/pthou02/round-4-pairings-3
 title: Round 4 Pairings
 published: null
 column_slug: null

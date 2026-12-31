@@ -2,7 +2,6 @@
 id: rsz4sd6j
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/04-10-spiteful-finishes
 title: Spiteful Finishes
 published: '2014-04-10'
 column_slug: perilous-research

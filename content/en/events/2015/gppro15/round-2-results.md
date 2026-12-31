@@ -2,7 +2,6 @@
 id: km0nrjxy
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-06-20'
 column_slug: null

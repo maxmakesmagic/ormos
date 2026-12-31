@@ -2,7 +2,6 @@
 id: p2fqqtt1
 kind: article
 lang: en
-path: /en/articles/arcana/2015/03-02-dragons-of-tarkir-packaging
 title: Dragons of Tarkir Packaging
 published: '2015-03-02'
 column_slug: arcana

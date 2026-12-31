@@ -2,7 +2,6 @@
 id: nc3r9zs0
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-2-black-standings
 title: ROUND 2 BLACK STANDINGS
 published: '2015-01-10'
 column_slug: null

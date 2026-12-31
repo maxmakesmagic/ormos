@@ -2,7 +2,6 @@
 id: 6dd9kk87
 kind: event
 lang: en
-path: /en/events/2008/ptkl08/round-11-champions-of-evasion
 title: 'Round 11: Champions of Evasion'
 published: null
 column_slug: null

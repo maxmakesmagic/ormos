@@ -2,7 +2,6 @@
 id: ssg64drb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-12-2002-grand-prix-taipei-coverage
 title: 2002 Grand Prix Taipei Coverage
 published: '2002-07-12'
 column_slug: event-coverage

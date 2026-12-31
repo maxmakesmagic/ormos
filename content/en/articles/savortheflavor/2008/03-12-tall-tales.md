@@ -2,7 +2,6 @@
 id: h7yb0nfx
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/03-12-tall-tales
 title: Tall Tales
 published: '2008-03-12'
 column_slug: savortheflavor

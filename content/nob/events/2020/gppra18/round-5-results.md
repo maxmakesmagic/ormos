@@ -2,7 +2,6 @@
 id: 19m3r1np
 kind: event
 lang: nob
-path: /nob/events/2020/gppra18/round-5-results
 title: Round 5 Results
 published: '2018-08-24'
 column_slug: null

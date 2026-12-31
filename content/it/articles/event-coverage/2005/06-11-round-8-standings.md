@@ -2,7 +2,6 @@
 id: gr06y31g
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/06-11-round-8-standings
 title: Round 8 Standings
 published: '2005-06-11'
 column_slug: event-coverage

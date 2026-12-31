@@ -2,7 +2,6 @@
 id: 2jznt562
 kind: event
 lang: nob
-path: /nob/events/2020/gpsto18/round-7-standings
 title: Round 7 Standings
 published: '2018-09-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4svk1kvy
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-6-results
 title: BLUE BRACKET ROUND 6 RESULTS
 published: '2010-11-21'
 column_slug: null

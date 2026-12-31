@@ -2,7 +2,6 @@
 id: 58bsnrws
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-06-delicious-cake
 title: Delicious Cake!
 published: '2010-04-06'
 column_slug: arcana

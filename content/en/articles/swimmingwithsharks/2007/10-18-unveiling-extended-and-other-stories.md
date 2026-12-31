@@ -2,7 +2,6 @@
 id: 2b29h4vy
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/10-18-unveiling-extended-and-other-stories
 title: Unveiling Extended and Other Stories
 published: '2007-10-18'
 column_slug: swimmingwithsharks

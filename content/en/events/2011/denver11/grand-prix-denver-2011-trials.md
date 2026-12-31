@@ -2,7 +2,6 @@
 id: j50fbghq
 kind: event
 lang: en
-path: /en/events/2011/denver11/grand-prix-denver-2011-trials
 title: Grand Prix Denver 2011 Trials
 published: null
 column_slug: null

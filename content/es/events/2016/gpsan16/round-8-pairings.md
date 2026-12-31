@@ -2,7 +2,6 @@
 id: wkzyzc1k
 kind: event
 lang: es
-path: /es/events/2016/gpsan16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3rj305bg
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2004/09-30-champions-roundtable
 title: Champions Roundtable
 published: '2004-09-30'
 column_slug: theweekthatwas

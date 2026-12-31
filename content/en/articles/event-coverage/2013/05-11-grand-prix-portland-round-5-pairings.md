@@ -2,7 +2,6 @@
 id: g2vkmerc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-11-grand-prix-portland-round-5-pairings
 title: Grand Prix Portland Round 5 Pairings
 published: '2013-05-11'
 column_slug: event-coverage

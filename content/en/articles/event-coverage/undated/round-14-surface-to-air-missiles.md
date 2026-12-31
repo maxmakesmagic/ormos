@@ -2,7 +2,6 @@
 id: 5eajdpdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-surface-to-air-missiles
 title: 'Round 14: Surface to Air Missiles'
 published: null
 column_slug: event-coverage

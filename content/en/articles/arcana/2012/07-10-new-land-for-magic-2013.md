@@ -2,7 +2,6 @@
 id: keajr950
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-10-new-land-for-magic-2013
 title: New Land for Magic 2013
 published: '2012-07-10'
 column_slug: arcana

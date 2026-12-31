@@ -2,7 +2,6 @@
 id: z256ehd4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/12-02-everything-is-better-with-a-team
 title: Everything Is Better with a Team
 published: '2015-12-02'
 column_slug: limitedinformation

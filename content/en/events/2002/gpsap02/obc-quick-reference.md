@@ -2,7 +2,6 @@
 id: zexw2es0
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/obc-quick-reference
 title: OBC Quick Reference
 published: null
 column_slug: null

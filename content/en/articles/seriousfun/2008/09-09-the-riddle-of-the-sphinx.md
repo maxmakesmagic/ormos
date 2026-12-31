@@ -2,7 +2,6 @@
 id: z9a0pkyr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2008/09-09-the-riddle-of-the-sphinx
 title: The Riddle of the Sphinx
 published: '2008-09-09'
 column_slug: seriousfun

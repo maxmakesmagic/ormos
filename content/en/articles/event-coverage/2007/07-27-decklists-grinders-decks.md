@@ -2,7 +2,6 @@
 id: a4p8wpgr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-decklists-grinders-decks
 title: 'Decklists: Grinders Decks'
 published: '2007-07-27'
 column_slug: event-coverage

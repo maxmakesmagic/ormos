@@ -2,7 +2,6 @@
 id: mg3dy5q0
 kind: event
 lang: it
-path: /it/events/2003/gpgen03/round-1-results-5
 title: Round 1 Results
 published: null
 column_slug: null

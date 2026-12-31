@@ -2,7 +2,6 @@
 id: sqbfjgjg
 kind: article
 lang: en
-path: /en/articles/event-coverage/2003/05-29-day-2-metagame
 title: Day 2 Metagame
 published: '2003-05-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: exs11ark
 kind: article
 lang: en
-path: /en/articles/arcana/2005/03-22-third-eye-of-the-oni
 title: Third Eye of the Oni
 published: '2005-03-22'
 column_slug: arcana

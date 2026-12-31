@@ -2,7 +2,6 @@
 id: ff6x3hpv
 kind: article
 lang: en
-path: /en/articles/announcements/2023/08-28-this-unique-promo-for-the-lord-of-the-rings-tales-of-middle-earthtm-arrives-soon
 title: 'This Unique Promo for The Lord of the Rings: Tales of Middle-earth™ Arrives
   Soon'
 published: '2023-08-28'

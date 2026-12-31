@@ -2,7 +2,6 @@
 id: wxqx6sf7
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/grand-prix-atlanta-day-1-highlights
 title: Grand Prix Atlanta Day 1 Highlights
 published: '2017-11-12'
 column_slug: null

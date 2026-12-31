@@ -2,7 +2,6 @@
 id: whp24wmh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/02-24-what-doesnt-kill-you-makes-you-stronger
 title: What Doesn't Kill You Makes You Stronger
 published: '2015-02-24'
 column_slug: makingmagic

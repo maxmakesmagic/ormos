@@ -2,7 +2,6 @@
 id: azh3ckw4
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/06-25-format-considerations
 title: Format Considerations
 published: '2010-06-25'
 column_slug: latestdevelopments

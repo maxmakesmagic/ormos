@@ -2,7 +2,6 @@
 id: qnd7txsn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-round-12-feature-match-christophe-haim-fra-versus-gerard-garcia-fra
 title: 'Round 12 Feature Match: Christophe Haim (FRA) versus Gerard Garcia (FRA)'
 published: '2002-09-01'
 column_slug: event-coverage

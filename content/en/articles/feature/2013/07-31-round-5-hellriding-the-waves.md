@@ -2,7 +2,6 @@
 id: s84dkdyt
 kind: article
 lang: en
-path: /en/articles/feature/2013/07-31-round-5-hellriding-the-waves
 title: 'Round 5: Hellriding the Waves'
 published: '2013-07-31'
 column_slug: feature

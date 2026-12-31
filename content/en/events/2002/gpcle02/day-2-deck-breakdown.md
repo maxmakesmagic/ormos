@@ -2,7 +2,6 @@
 id: zca71sej
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/day-2-deck-breakdown
 title: Day 2 Deck Breakdown
 published: null
 column_slug: null

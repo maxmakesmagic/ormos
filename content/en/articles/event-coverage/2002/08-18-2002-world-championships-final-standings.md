@@ -2,7 +2,6 @@
 id: ms8r4a1t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-2002-world-championships-final-standings
 title: 2002 World Championships Final Standings
 published: '2002-08-18'
 column_slug: event-coverage

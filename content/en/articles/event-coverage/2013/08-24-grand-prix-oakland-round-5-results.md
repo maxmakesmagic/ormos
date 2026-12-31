@@ -2,7 +2,6 @@
 id: rhtztaz2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-5-results
 title: Grand Prix Oakland Round 5 Results
 published: '2013-08-24'
 column_slug: event-coverage

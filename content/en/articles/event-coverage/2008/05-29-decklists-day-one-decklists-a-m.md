@@ -2,7 +2,6 @@
 id: t4s4rzne
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-29-decklists-day-one-decklists-a-m
 title: 'Decklists: Day One Decklists, A-M'
 published: '2008-05-29'
 column_slug: event-coverage

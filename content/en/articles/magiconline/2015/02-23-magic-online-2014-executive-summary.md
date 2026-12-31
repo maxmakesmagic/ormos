@@ -2,7 +2,6 @@
 id: a8m95h9r
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-23-magic-online-2014-executive-summary
 title: Magic Online 2014 Executive Summary
 published: '2015-02-23'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: nnamva93
 kind: event
 lang: pt
-path: /pt/events/2008/gpmad08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

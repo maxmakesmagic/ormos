@@ -2,7 +2,6 @@
 id: t0jrmx0v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-5-pasquale-ruggiero-vs-guillaume-cardin
 title: 'Round 5: Pasquale Ruggiero vs. Guillaume Cardin'
 published: '2003-06-20'
 column_slug: event-coverage

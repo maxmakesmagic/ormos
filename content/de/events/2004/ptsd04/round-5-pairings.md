@@ -2,7 +2,6 @@
 id: bpt6yheq
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

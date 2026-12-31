@@ -2,7 +2,6 @@
 id: rhfmgq2b
 kind: event
 lang: it
-path: /it/events/2009/gpbar09/grand-prix-barcelona-round-13-standings
 title: 'Grand-Prix Barcelona: Round 13 Standings'
 published: '2009-05-23'
 column_slug: null

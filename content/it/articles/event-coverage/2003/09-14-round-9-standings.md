@@ -2,7 +2,6 @@
 id: x4wk50ta
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/09-14-round-9-standings
 title: Round 9 Standings
 published: '2003-09-14'
 column_slug: event-coverage

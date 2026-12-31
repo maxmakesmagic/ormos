@@ -2,7 +2,6 @@
 id: bnc3trdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-12-finals-martin-juza-vs-thomas-kiene
 title: Finals - Martin Juza vs Thomas Kiene
 published: '2010-09-12'
 column_slug: event-coverage

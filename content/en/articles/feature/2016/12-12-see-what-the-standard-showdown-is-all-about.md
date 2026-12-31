@@ -2,7 +2,6 @@
 id: rjt66wrm
 kind: article
 lang: en
-path: /en/articles/feature/2016/12-12-see-what-the-standard-showdown-is-all-about
 title: See What the Standard Showdown Is All About
 published: '2016-12-12'
 column_slug: feature

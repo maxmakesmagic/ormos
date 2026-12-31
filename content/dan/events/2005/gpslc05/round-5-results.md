@@ -2,7 +2,6 @@
 id: p2x39e5j
 kind: event
 lang: dan
-path: /dan/events/2005/gpslc05/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

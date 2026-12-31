@@ -2,7 +2,6 @@
 id: 7fkj3jg1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-11-grand-prix-warsaw-2014-coverage-round-12-results
 title: Grand Prix Warsaw 2014 Coverage Round 12 Results
 published: '2014-05-11'
 column_slug: event-coverage

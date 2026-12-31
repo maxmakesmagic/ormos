@@ -2,7 +2,6 @@
 id: krph3psf
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2015-01-25'
 column_slug: null

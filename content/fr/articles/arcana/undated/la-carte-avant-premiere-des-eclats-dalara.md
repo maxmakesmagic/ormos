@@ -2,7 +2,6 @@
 id: 39yx9ch2
 kind: article
 lang: fr
-path: /fr/articles/arcana/undated/la-carte-avant-premiere-des-eclats-dalara
 title: La carte avant-première des Eclats d'Alara
 published: null
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 04rjxctk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/final-draft-analysis-alpha-beta-unlimited-vs-panzer-hunters
 title: Final Draft Analysis - Alpha Beta Unlimited vs. Panzer Hunters
 published: null
 column_slug: event-coverage

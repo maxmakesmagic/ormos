@@ -2,7 +2,6 @@
 id: cvtfgh0d
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/02-01-open-events-february-2007
 title: Open Events – February 2007
 published: '2007-02-01'
 column_slug: magiconline

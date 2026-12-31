@@ -2,7 +2,6 @@
 id: ze4qpwfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-2-laura-mills-vs-sol-malka
 title: 'Round 2: Laura Mills vs. Sol Malka'
 published: '2002-05-31'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aagjfc2p
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2007/04-19-round-4-standings
 title: Round 4 Standings
 published: '2007-04-19'
 column_slug: event-coverage

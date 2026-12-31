@@ -2,7 +2,6 @@
 id: v4cf1243
 kind: event
 lang: sna
-path: /sna/events/2008/gpkob08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

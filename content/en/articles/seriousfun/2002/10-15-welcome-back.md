@@ -2,7 +2,6 @@
 id: yf81kb73
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/10-15-welcome-back
 title: Welcome Back!
 published: '2002-10-15'
 column_slug: seriousfun

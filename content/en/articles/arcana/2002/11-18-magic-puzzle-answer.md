@@ -2,7 +2,6 @@
 id: 21a75rvg
 kind: article
 lang: en
-path: /en/articles/arcana/2002/11-18-magic-puzzle-answer
 title: Magic Puzzle answer
 published: '2002-11-18'
 column_slug: arcana

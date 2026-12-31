@@ -2,7 +2,6 @@
 id: g02vs9ne
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-13-born-of-the-gods-trailer
 title: Born of the Gods Trailer
 published: '2014-01-13'
 column_slug: daily-deck

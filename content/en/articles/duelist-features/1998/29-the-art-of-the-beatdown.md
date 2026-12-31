@@ -2,7 +2,6 @@
 id: ab38fd96
 kind: article
 lang: en
-path: /en/articles/duelist-features/1998/29-the-art-of-the-beatdown
 title: The Art of the Beatdown
 published: '1998'
 column_slug: duelist-features

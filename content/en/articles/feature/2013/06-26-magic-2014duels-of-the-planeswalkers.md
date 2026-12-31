@@ -2,7 +2,6 @@
 id: 047ghrbv
 kind: article
 lang: en
-path: /en/articles/feature/2013/06-26-magic-2014duels-of-the-planeswalkers
 title: Magic 2014—Duels of the Planeswalkers
 published: '2013-06-26'
 column_slug: feature

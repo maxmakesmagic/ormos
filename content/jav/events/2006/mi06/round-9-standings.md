@@ -2,7 +2,6 @@
 id: xxa795pw
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

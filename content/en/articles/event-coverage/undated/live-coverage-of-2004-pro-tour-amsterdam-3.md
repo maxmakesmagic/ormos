@@ -2,7 +2,6 @@
 id: zkyb5g3x
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam-3
 title: Live Coverage of 2004 Pro Tour Amsterdam
 published: null
 column_slug: event-coverage

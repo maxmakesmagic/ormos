@@ -2,7 +2,6 @@
 id: yptcbn62
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/04-15-the-call
 title: The Call
 published: '2015-04-15'
 column_slug: magic-story

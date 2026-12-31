@@ -2,7 +2,6 @@
 id: m6atnama
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-10-team-finals-tomi-walamies-vs-joshua-wagener
 title: 'Team Finals: Tomi Walamies vs. Joshua Wagener'
 published: '2003-08-10'
 column_slug: event-coverage

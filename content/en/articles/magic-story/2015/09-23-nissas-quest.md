@@ -2,7 +2,6 @@
 id: gmddrv6y
 kind: article
 lang: en
-path: /en/articles/magic-story/2015/09-23-nissas-quest
 title: Nissa's Quest
 published: '2015-09-23'
 column_slug: magic-story

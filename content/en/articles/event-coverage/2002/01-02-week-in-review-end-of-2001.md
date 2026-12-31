@@ -2,7 +2,6 @@
 id: yebdg0ry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-02-week-in-review-end-of-2001
 title: 'Week In Review: End of 2001'
 published: '2002-01-02'
 column_slug: event-coverage

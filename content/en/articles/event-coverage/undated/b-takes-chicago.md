@@ -2,7 +2,6 @@
 id: s7ber72j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/b-takes-chicago
 title: :B Takes Chicago!
 published: null
 column_slug: event-coverage

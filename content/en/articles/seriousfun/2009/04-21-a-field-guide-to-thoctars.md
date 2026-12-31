@@ -2,7 +2,6 @@
 id: az8hyfg8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/04-21-a-field-guide-to-thoctars
 title: A Field Guide to Thoctars
 published: '2009-04-21'
 column_slug: seriousfun

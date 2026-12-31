@@ -2,7 +2,6 @@
 id: fbbs0d80
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-19-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2012-08-19'
 column_slug: event-coverage

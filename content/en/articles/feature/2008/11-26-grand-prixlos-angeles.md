@@ -2,7 +2,6 @@
 id: jtnp7yjs
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-26-grand-prixlos-angeles
 title: Grand Prix–Los Angeles
 published: '2008-11-26'
 column_slug: feature

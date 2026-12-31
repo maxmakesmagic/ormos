@@ -2,7 +2,6 @@
 id: zqmt12p0
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-03-standard-premier-191035611
 title: 'Standard Premier #191035611'
 published: '2011-01-03'
 column_slug: magic-online-results

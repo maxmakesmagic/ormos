@@ -2,7 +2,6 @@
 id: anva9kgh
 kind: event
 lang: en
-path: /en/events/2017/pthou/round-2-results
 title: ROUND 2 RESULTS
 published: '2017-07-28'
 column_slug: null

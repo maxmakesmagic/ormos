@@ -2,7 +2,6 @@
 id: zwm2spst
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/06-23-a-bit-of-this-a-bit-of-that
 title: A Bit of This, a Bit of That
 published: '2006-06-23'
 column_slug: latestdevelopments

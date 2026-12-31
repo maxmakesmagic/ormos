@@ -2,7 +2,6 @@
 id: sjzjjqh7
 kind: article
 lang: en
-path: /en/articles/feature/2013/03-18-you-make-the-card-4-run-off
 title: You Make the Card 4 - Run Off
 published: '2013-03-18'
 column_slug: feature

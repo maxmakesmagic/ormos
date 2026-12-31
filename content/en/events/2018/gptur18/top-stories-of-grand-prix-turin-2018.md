@@ -2,7 +2,6 @@
 id: m1jjvgct
 kind: event
 lang: en
-path: /en/events/2018/gptur18/top-stories-of-grand-prix-turin-2018
 title: Top Stories of Grand Prix Turin 2018
 published: '2018-07-29'
 column_slug: null

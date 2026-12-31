@@ -2,7 +2,6 @@
 id: m2a53wdc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-26-round-6-feature-match-tomoharu-saito-naya-vs-arif-kamaruddin-g-w
 title: Round 6 Feature Match – Tomoharu Saito (Naya) vs Arif Kamaruddin (G/W)
 published: '2014-01-26'
 column_slug: event-coverage

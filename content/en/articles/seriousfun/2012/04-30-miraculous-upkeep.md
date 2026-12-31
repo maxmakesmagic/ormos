@@ -2,7 +2,6 @@
 id: 2g1rkr3x
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/04-30-miraculous-upkeep
 title: Miraculous Upkeep
 published: '2012-04-30'
 column_slug: seriousfun

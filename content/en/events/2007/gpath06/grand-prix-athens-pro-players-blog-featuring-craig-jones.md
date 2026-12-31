@@ -2,7 +2,6 @@
 id: 1nw5zmva
 kind: event
 lang: en
-path: /en/events/2007/gpath06/grand-prix-athens-pro-players-blog-featuring-craig-jones
 title: Grand Prix Athens Pro Player's Blog featuring Craig Jones!
 published: null
 column_slug: null

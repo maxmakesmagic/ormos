@@ -2,7 +2,6 @@
 id: 2tsz4g6w
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-of-grand-prix-lyon-2tsz4g6w
 title: Top 8 Decklists of Grand Prix Lyon
 published: 2018-02-18
 event_code: null

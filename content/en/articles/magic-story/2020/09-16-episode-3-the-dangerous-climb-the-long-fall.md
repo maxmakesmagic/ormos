@@ -2,7 +2,6 @@
 id: jrythxeb
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-16-episode-3-the-dangerous-climb-the-long-fall
 title: 'Episode 3: The Dangerous Climb, the Long Fall'
 published: '2020-09-16'
 column_slug: magic-story

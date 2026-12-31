@@ -2,7 +2,6 @@
 id: 9rd50rpd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-29-your-states-gauntlet
 title: Your States Gauntlet
 published: '2002-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: v3r5v41d
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-8-results
 title: 'France Nationals: Round 8 Results'
 published: '2011-07-23'
 column_slug: null

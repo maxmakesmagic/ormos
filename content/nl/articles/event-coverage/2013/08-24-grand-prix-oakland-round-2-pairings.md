@@ -2,7 +2,6 @@
 id: 15yc9k6k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-24-grand-prix-oakland-round-2-pairings
 title: Grand Prix Oakland Round 2 Pairings
 published: '2013-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 603g2n6b
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/vs-uri-peleg
 title: '準決勝: 大塚 高太郎（神奈川） vs. Uri Peleg(イスラエル)'
 published: null
 column_slug: event-coverage

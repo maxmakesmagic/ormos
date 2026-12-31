@@ -2,7 +2,6 @@
 id: wk8xvn0y
 kind: event
 lang: en
-path: /en/events/2022/pioneer-league-2020-03-12/pioneer-league
 title: Pioneer League
 published: '2020-03-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t4est60f
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-02-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: kwkmw5b4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/09-14-grand-prix-detroit-round-3-pairings
 title: Grand Prix Detroit Round 3 Pairings
 published: '2013-09-14'
 column_slug: event-coverage

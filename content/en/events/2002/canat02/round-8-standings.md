@@ -2,7 +2,6 @@
 id: w6j6az03
 kind: event
 lang: en
-path: /en/events/2002/canat02/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

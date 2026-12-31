@@ -2,7 +2,6 @@
 id: 16gwpx1x
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-14-2011-luxembourg-national-championship
 title: 2011 Luxembourg National Championship
 published: '2009-05-14'
 column_slug: feature

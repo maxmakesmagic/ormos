@@ -2,7 +2,6 @@
 id: j6n4ct00
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-chicago-1997-results
 title: Pro Tour Chicago 1997 Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2b3694b1
 kind: event
 lang: nl
-path: /nl/events/2014/gpstr14/round-7-white-results
 title: ROUND 7 WHITE RESULTS
 published: '2014-11-29'
 column_slug: null

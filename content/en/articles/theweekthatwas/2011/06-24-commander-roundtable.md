@@ -2,7 +2,6 @@
 id: eq3a34xh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/06-24-commander-roundtable
 title: Commander Roundtable
 published: '2011-06-24'
 column_slug: theweekthatwas

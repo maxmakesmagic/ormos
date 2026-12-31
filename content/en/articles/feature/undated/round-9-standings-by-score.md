@@ -2,7 +2,6 @@
 id: bjb3nszp
 kind: article
 lang: en
-path: /en/articles/feature/undated/round-9-standings-by-score
 title: Round 9 Standings (by Score)
 published: null
 column_slug: feature

@@ -2,7 +2,6 @@
 id: f6735527
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-3-vs-mark-herberholz
 title: 'Round 3: 石田 格(東京) vs. Mark Herberholz(アメリカ)'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r722dxpp
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/08-08-cube-spotlight-series-pro-tour-cube
 title: Cube Spotlight Series – Pro Tour Cube
 published: '2018-08-08'
 column_slug: magiconline

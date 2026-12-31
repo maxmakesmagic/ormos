@@ -2,7 +2,6 @@
 id: 1krmzvb2
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/01-13-shopping-for-pants
 title: Shopping for Pants
 published: '2005-01-13'
 column_slug: houseofcards

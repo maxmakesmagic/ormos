@@ -2,7 +2,6 @@
 id: ta0bwj3a
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-18-vintage-and-legacy-forums
 title: Vintage and Legacy Forums
 published: '2010-06-18'
 column_slug: feature

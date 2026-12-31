@@ -2,7 +2,6 @@
 id: drdbz28q
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/08-05-chandras-traps-tryouts-and-trumps
 title: Chandra's Traps, Tryouts, and Trumps
 published: '2015-08-05'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 23jjgaaj
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/11-02-saturday-school-2
 title: 'Saturday School #2'
 published: '2002-11-02'
 column_slug: saturdayschool

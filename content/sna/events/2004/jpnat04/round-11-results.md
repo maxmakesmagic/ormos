@@ -2,7 +2,6 @@
 id: 9sp7rnh5
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

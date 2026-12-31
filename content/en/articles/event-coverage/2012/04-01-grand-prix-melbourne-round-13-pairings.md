@@ -2,7 +2,6 @@
 id: 96exh0vz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-grand-prix-melbourne-round-13-pairings
 title: Grand Prix Melbourne Round 13 Pairings
 published: '2012-04-01'
 column_slug: event-coverage

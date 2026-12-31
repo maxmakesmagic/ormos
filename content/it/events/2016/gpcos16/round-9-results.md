@@ -2,7 +2,6 @@
 id: g4790nee
 kind: event
 lang: it
-path: /it/events/2016/gpcos16/round-9-results
 title: ROUND 9 RESULTS
 published: '2016-06-04'
 column_slug: null

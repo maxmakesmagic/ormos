@@ -2,7 +2,6 @@
 id: k5k6t8d5
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-09-pink-round-8-standings
 title: PINK ROUND 8 STANDINGS
 published: '2014-03-09'
 column_slug: feature

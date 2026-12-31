@@ -2,7 +2,6 @@
 id: m0793yk9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-battlezone-games-hiawatha-iowa
 title: 'Zendikar Game Day: Battlezone Games, Hiawatha, Iowa'
 published: '2009-11-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: efb8n3ns
 kind: event
 lang: en
-path: /en/events/2011/worlds11/feature-diverse-approaches-to-a-diverse-metagame
 title: 'Feature: Diverse Approaches to a Diverse Metagame'
 published: '2011-11-17'
 column_slug: null

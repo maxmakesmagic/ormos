@@ -2,7 +2,6 @@
 id: r3e6cq7m
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/03-17-on-the-mtg-arena-economy-in-2022
 title: On the MTG Arena Economy in 2022
 published: '2022-03-17'
 column_slug: mtg-arena

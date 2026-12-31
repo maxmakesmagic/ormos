@@ -2,7 +2,6 @@
 id: 59yvwvpy
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2014/09-12-khans-of-tarkir
 title: Khans of Tarkir
 published: '2014-09-12'
 column_slug: card-image-gallery

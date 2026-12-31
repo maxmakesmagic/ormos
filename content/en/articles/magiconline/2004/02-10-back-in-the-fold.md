@@ -2,7 +2,6 @@
 id: dwr0crns
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/02-10-back-in-the-fold
 title: Back In The Fold
 published: '2004-02-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: th47syz4
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/09-04-going-wide
 title: Going Wide
 published: '2012-09-04'
 column_slug: magiconline

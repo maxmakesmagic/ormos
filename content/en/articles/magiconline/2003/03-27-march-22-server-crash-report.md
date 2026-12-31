@@ -2,7 +2,6 @@
 id: fw23hb0s
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-27-march-22-server-crash-report
 title: March 22 Server Crash Report
 published: '2003-03-27'
 column_slug: magiconline

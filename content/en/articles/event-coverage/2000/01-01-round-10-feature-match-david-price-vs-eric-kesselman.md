@@ -2,7 +2,6 @@
 id: y3cytg2t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-feature-match-david-price-vs-eric-kesselman
 title: 'Round 10 Feature Match: David Price vs. Eric Kesselman'
 published: '2000-01-01'
 column_slug: event-coverage

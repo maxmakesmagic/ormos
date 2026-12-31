@@ -2,7 +2,6 @@
 id: 2cnmhq66
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-round-4-brazil-vs-finland
 title: 'Team Round 4: Brazil vs. Finland'
 published: null
 column_slug: null

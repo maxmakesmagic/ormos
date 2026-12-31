@@ -2,7 +2,6 @@
 id: 1fmtn09m
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-2-analysis-pod-1
 title: Draft 2 Analysis - Pod 1
 published: '2000-01-01'
 column_slug: event-coverage

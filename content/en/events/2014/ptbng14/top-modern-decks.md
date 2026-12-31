@@ -2,7 +2,6 @@
 id: yt908e67
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/top-modern-decks
 title: Top Modern Decks
 published: '2014-02-22'
 column_slug: null

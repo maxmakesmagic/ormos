@@ -2,7 +2,6 @@
 id: s0kxgvq5
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-30-mtgcom-prerelease-coldsnap-japan
 title: mtgcom_prerelease_coldsnap-japan
 published: '2006-06-30'
 column_slug: feature

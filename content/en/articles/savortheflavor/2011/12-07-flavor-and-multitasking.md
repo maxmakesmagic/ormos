@@ -2,7 +2,6 @@
 id: 26anh0rk
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/12-07-flavor-and-multitasking
 title: Flavor and Multitasking
 published: '2011-12-07'
 column_slug: savortheflavor

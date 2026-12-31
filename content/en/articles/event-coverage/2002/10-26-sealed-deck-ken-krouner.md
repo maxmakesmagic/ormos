@@ -2,7 +2,6 @@
 id: cts4mhtd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-26-sealed-deck-ken-krouner
 title: 'Sealed Deck: Ken Krouner'
 published: '2002-10-26'
 column_slug: event-coverage

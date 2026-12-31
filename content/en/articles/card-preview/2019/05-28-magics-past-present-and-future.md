@@ -2,7 +2,6 @@
 id: eympn2bg
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/05-28-magics-past-present-and-future
 title: Magic's Past, Present, and Future
 published: '2019-05-28'
 column_slug: card-preview

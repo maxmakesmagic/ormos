@@ -2,7 +2,6 @@
 id: cper4gr0
 kind: article
 lang: en
-path: /en/articles/arcana/2012/12-17-wallpaper-of-the-day-black-lotus
 title: 'Wallpaper of the Day: Black Lotus'
 published: '2012-12-17'
 column_slug: arcana

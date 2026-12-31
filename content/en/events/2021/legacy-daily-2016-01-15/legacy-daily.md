@@ -2,7 +2,6 @@
 id: mbk8mbce
 kind: event
 lang: en
-path: /en/events/2021/legacy-daily-2016-01-15/legacy-daily
 title: Legacy Daily
 published: '2016-01-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wgvm99r8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/01-10-anything-you-can-do
 title: Anything You Can Do…
 published: '2006-01-10'
 column_slug: seriousfun

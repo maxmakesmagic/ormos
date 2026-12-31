@@ -2,7 +2,6 @@
 id: 6pvdxmq0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-mr-almost-from-sweden
 title: Mr. Almost from Sweden
 published: '2015-12-18'
 column_slug: event-coverage

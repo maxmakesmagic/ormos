@@ -2,7 +2,6 @@
 id: 8wp8y6rc
 kind: event
 lang: ja
-path: /ja/events/2007/gpkit07/day-2-blog-archive
 title: Day 2 Blog Archive
 published: null
 column_slug: null

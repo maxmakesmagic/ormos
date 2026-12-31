@@ -2,7 +2,6 @@
 id: nv2z7m0w
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/top-8-players
 title: TOP 8 PLAYERS
 published: '2015-05-31'
 column_slug: null

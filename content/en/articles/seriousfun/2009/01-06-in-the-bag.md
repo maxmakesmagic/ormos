@@ -2,7 +2,6 @@
 id: 8swpcjt4
 kind: article
 lang: en
-path: /en/articles/seriousfun/2009/01-06-in-the-bag
 title: In The Bag
 published: '2009-01-06'
 column_slug: seriousfun

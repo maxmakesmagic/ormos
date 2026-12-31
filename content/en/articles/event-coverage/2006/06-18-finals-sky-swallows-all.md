@@ -2,7 +2,6 @@
 id: gkpzw6xj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-18-finals-sky-swallows-all
 title: 'Finals: Sky Swallows All'
 published: '2006-06-18'
 column_slug: event-coverage

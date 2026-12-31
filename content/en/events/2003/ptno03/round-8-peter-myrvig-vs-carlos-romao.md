@@ -2,7 +2,6 @@
 id: fe73zfqs
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-8-peter-myrvig-vs-carlos-romao
 title: 'Round 8: Peter Myrvig vs. Carlos Romao'
 published: null
 column_slug: null

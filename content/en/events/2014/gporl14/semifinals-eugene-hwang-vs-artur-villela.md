@@ -2,7 +2,6 @@
 id: 8nstmycd
 kind: event
 lang: en
-path: /en/events/2014/gporl14/semifinals-eugene-hwang-vs-artur-villela
 title: 'SEMIFINALS: EUGENE HWANG VS. ARTUR VILLELA'
 published: '2014-10-06'
 column_slug: null

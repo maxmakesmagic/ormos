@@ -2,7 +2,6 @@
 id: p17q8dw4
 kind: event
 lang: fr
-path: /fr/events/2010/frnat10/day-1-blog
 title: Day 1 Blog
 published: '2010-07-23'
 column_slug: null

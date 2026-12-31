@@ -2,7 +2,6 @@
 id: 0g18mq2s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-round-eleven-feature-match
 title: 'Round Eleven Feature Match:'
 published: '2004-02-22'
 column_slug: event-coverage

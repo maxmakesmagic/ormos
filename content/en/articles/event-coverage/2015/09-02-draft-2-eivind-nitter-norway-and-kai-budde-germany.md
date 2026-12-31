@@ -2,7 +2,6 @@
 id: 4ry0s41f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-draft-2-eivind-nitter-norway-and-kai-budde-germany
 title: 'Draft 2: Eivind Nitter (Norway) and Kai Budde (Germany)'
 published: '2015-09-02'
 column_slug: event-coverage

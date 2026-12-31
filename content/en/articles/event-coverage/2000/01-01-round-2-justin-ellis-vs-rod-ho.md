@@ -2,7 +2,6 @@
 id: 106htp25
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-justin-ellis-vs-rod-ho
 title: 'Round 2: Justin Ellis vs. Rod Ho'
 published: '2000-01-01'
 column_slug: event-coverage

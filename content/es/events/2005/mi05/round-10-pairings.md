@@ -2,7 +2,6 @@
 id: 65xwgsn4
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

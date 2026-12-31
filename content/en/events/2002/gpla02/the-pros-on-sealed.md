@@ -2,7 +2,6 @@
 id: hypg9xvn
 kind: event
 lang: en
-path: /en/events/2002/gpla02/the-pros-on-sealed
 title: The Pros on Sealed
 published: null
 column_slug: null

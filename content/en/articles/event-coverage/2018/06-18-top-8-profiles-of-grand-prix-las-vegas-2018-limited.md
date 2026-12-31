@@ -2,7 +2,6 @@
 id: k7qrgsqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-18-top-8-profiles-of-grand-prix-las-vegas-2018-limited
 title: Top 8 Profiles of Grand Prix Las Vegas 2018 (Limited)
 published: '2018-06-18'
 column_slug: event-coverage

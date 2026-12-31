@@ -2,7 +2,6 @@
 id: 4fps24f3
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-30-december-through-february-fnm-promo-update
 title: December Through February FNM Promo Update
 published: '2016-11-30'
 column_slug: feature

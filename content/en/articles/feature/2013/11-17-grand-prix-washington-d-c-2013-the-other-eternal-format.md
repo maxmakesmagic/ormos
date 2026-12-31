@@ -2,7 +2,6 @@
 id: 880pgp6x
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-the-other-eternal-format
 title: Grand Prix Washington D.C. 2013 - The Other Eternal Format
 published: '2013-11-17'
 column_slug: feature

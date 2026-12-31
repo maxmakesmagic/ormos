@@ -2,7 +2,6 @@
 id: 20ym006p
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/2002-grand-prix-sao-paulo-photo-coverage
 title: 2002 Grand Prix São Paulo Photo Coverage
 published: null
 column_slug: null

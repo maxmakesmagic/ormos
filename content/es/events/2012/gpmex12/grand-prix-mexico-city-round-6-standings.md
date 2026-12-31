@@ -2,7 +2,6 @@
 id: 6hq18ayj
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-6-standings
 title: Grand Prix Mexico City Round 6 Standings
 published: '2012-03-24'
 column_slug: null

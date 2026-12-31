@@ -2,7 +2,6 @@
 id: 5az3e47x
 kind: event
 lang: pt
-path: /pt/events/2005/webcastarchive/webcast-video-archive
 title: Webcast Video Archive
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ppds8jxe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2012/11-11-grand-prix-chicago-round-14-results
 title: Grand Prix Chicago Round 14 Results
 published: '2012-11-11'
 column_slug: event-coverage

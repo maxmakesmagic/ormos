@@ -2,7 +2,6 @@
 id: wq01fx0w
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/video-deck-tech-blue-white-control-with-patrick-chapin
 title: 'Video Deck Tech: Blue-white Control with Patrick Chapin'
 published: '2010-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j9f2gy5a
 kind: article
 lang: en
-path: /en/articles/nationals-top-8-decklists/2017/10-18-2017-nationals-weekend-chile
 title: 2017 Nationals Weekend Chile
 published: '2017-10-18'
 column_slug: nationals-top-8-decklists

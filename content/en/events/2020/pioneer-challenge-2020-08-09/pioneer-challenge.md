@@ -2,7 +2,6 @@
 id: m89mg3fc
 kind: event
 lang: en
-path: /en/events/2020/pioneer-challenge-2020-08-09/pioneer-challenge
 title: Pioneer Challenge
 published: '2020-08-09'
 column_slug: null

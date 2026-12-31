@@ -2,7 +2,6 @@
 id: 0kehcmaw
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/07-05-saturday-school-35
 title: 'Saturday School #35'
 published: '2003-07-05'
 column_slug: saturdayschool

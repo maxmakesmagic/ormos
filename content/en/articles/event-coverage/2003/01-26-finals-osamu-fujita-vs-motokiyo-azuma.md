@@ -2,7 +2,6 @@
 id: r713pdna
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-26-finals-osamu-fujita-vs-motokiyo-azuma
 title: 'Finals: Osamu Fujita vs. Motokiyo Azuma'
 published: '2003-01-26'
 column_slug: event-coverage

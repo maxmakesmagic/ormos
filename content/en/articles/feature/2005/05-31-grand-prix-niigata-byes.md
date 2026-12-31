@@ -2,7 +2,6 @@
 id: qpz4d7pm
 kind: article
 lang: en
-path: /en/articles/feature/2005/05-31-grand-prix-niigata-byes
 title: Grand Prix Niigata Byes
 published: '2005-05-31'
 column_slug: feature

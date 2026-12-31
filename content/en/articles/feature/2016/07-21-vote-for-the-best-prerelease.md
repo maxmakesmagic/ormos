@@ -2,7 +2,6 @@
 id: 999n22mt
 kind: article
 lang: en
-path: /en/articles/feature/2016/07-21-vote-for-the-best-prerelease
 title: Vote for the Best Prerelease
 published: '2016-07-21'
 column_slug: feature

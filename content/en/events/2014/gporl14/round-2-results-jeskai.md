@@ -2,7 +2,6 @@
 id: j8qz29cp
 kind: event
 lang: en
-path: /en/events/2014/gporl14/round-2-results-jeskai
 title: ROUND 2 RESULTS - JESKAI
 published: '2014-10-04'
 column_slug: null

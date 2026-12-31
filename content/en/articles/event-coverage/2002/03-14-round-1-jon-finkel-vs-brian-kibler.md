@@ -2,7 +2,6 @@
 id: q5tha7b9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-14-round-1-jon-finkel-vs-brian-kibler
 title: 'Round 1: Jon Finkel vs. Brian Kibler'
 published: '2002-03-14'
 column_slug: event-coverage

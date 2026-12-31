@@ -2,7 +2,6 @@
 id: rw38ah6r
 kind: event
 lang: nl
-path: /nl/events/2005/gpdetr05/grand-prix-detroit-05-round-4-standings
 title: Grand Prix Detroit 05 - Round 4 Standings
 published: null
 column_slug: null

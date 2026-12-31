@@ -2,7 +2,6 @@
 id: w2m99408
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2025/02-10-card-list
 title: 'Magic Online Treasure Chests: February 10, 2025'
 column_slug: treasure-chests
 column: Treasure Chests

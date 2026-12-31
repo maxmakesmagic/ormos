@@ -2,7 +2,6 @@
 id: dc7qp4ys
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-finals-christoph-holzl-vs-jakub-slemr
 title: 'Finals: Christoph Hölzl vs Jakub Slemr'
 published: '2002-09-01'
 column_slug: event-coverage

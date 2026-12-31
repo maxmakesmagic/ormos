@@ -2,7 +2,6 @@
 id: jwqecs4x
 kind: event
 lang: en
-path: /en/events/2010/roegameday/rise-of-the-eldrazi-game-day-hobby-sg-singapore
 title: 'Rise of the Eldrazi Game Day: Hobby SG, Singapore'
 published: null
 column_slug: null

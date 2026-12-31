@@ -2,7 +2,6 @@
 id: kf5zmn8t
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-11-15'
 column_slug: null

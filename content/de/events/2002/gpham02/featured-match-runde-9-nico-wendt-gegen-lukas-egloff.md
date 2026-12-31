@@ -2,7 +2,6 @@
 id: 2jycv7x1
 kind: event
 lang: de
-path: /de/events/2002/gpham02/featured-match-runde-9-nico-wendt-gegen-lukas-egloff
 title: 'Featured Match Runde 9: Nico Wendt gegen Lukas Egloff'
 published: null
 column_slug: null

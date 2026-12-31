@@ -2,7 +2,6 @@
 id: a55a0dmg
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2020/11-18-card-list
 title: 'Magic Online Treasure Chests: November 18, 2020'
 column_slug: treasure-chests
 column: Treasure Chests

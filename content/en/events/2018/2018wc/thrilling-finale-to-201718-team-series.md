@@ -2,7 +2,6 @@
 id: 9kvpqz9h
 kind: event
 lang: en
-path: /en/events/2018/2018wc/thrilling-finale-to-201718-team-series
 title: Thrilling Finale to 2017–18 Team Series
 published: '2018-09-23'
 column_slug: null

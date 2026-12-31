@@ -2,7 +2,6 @@
 id: 60ztp2vj
 kind: event
 lang: it
-path: /it/events/2008/gpba08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

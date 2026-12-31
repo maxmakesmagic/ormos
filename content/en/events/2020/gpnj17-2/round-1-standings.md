@@ -2,7 +2,6 @@
 id: 1d0pbsxt
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-12-16'
 column_slug: null

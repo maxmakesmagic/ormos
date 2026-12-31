@@ -2,7 +2,6 @@
 id: w13fpahe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-pairings-by-team
 title: Round 7 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

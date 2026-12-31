@@ -2,7 +2,6 @@
 id: 3yw0xnby
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-01-saturday-11-30-a-m-whats-cooking
 title: Saturday, 11:30 a.m. - What's Cooking?
 published: '2011-07-01'
 column_slug: event-coverage

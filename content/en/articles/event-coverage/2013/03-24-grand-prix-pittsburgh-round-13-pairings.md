@@ -2,7 +2,6 @@
 id: ynaw1xde
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/03-24-grand-prix-pittsburgh-round-13-pairings
 title: Grand Prix Pittsburgh Round 13 Pairings
 published: '2013-03-24'
 column_slug: event-coverage

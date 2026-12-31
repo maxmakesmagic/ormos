@@ -2,7 +2,6 @@
 id: 6ey95kbb
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/final-standings
 title: Final Standings
 published: '2018-11-05'
 column_slug: null

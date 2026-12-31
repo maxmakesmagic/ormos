@@ -2,7 +2,6 @@
 id: n68zjrag
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-third-sealed-deck-decklists
 title: 'Third Sealed Deck: Decklists'
 published: '2000-01-01'
 column_slug: event-coverage

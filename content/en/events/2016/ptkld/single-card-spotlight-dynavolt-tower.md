@@ -2,7 +2,6 @@
 id: fw7rd289
 kind: event
 lang: en
-path: /en/events/2016/ptkld/single-card-spotlight-dynavolt-tower
 title: 'Single Card Spotlight: Dynavolt Tower'
 published: '2016-10-14'
 column_slug: null

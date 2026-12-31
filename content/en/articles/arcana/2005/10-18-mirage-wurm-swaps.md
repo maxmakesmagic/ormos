@@ -2,7 +2,6 @@
 id: 474hf8c4
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-18-mirage-wurm-swaps
 title: Mirage Wurm Swaps!
 published: '2005-10-18'
 column_slug: arcana

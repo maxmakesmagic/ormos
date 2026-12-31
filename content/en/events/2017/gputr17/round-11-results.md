@@ -2,7 +2,6 @@
 id: nnj1k5sn
 kind: event
 lang: en
-path: /en/events/2017/gputr17/round-11-results
 title: ROUND 11 RESULTS
 published: '2017-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q60zyg20
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/the-2017-world-magic-cup-spirit-awards
 title: The 2017 World Magic Cup Spirit Awards
 published: '2017-12-01'
 column_slug: null

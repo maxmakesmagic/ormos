@@ -2,7 +2,6 @@
 id: 1v4vjzam
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/11-20-look-out-r-d-its-a-trap
 title: Look Out, R&D! It's a Trap!
 published: '2009-11-20'
 column_slug: latestdevelopments

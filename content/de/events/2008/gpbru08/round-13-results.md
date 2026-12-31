@@ -2,7 +2,6 @@
 id: 7mga0w9c
 kind: event
 lang: de
-path: /de/events/2008/gpbru08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

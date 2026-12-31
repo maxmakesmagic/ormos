@@ -2,7 +2,6 @@
 id: wa3gy77v
 kind: event
 lang: nl
-path: /nl/events/2015/gplon15/round-7-green-results
 title: ROUND 7 GREEN RESULTS
 published: '2015-08-15'
 column_slug: null

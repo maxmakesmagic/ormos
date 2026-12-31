@@ -2,7 +2,6 @@
 id: 06wzz5cy
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/05-26-standard-now-and-then
 title: 'Standard: Now and Then'
 published: '2006-05-26'
 column_slug: latestdevelopments

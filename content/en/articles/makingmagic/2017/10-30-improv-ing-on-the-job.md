@@ -2,7 +2,6 @@
 id: 08zh6sk5
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/10-30-improv-ing-on-the-job
 title: Improv-ing on the Job
 published: '2017-10-30'
 column_slug: makingmagic

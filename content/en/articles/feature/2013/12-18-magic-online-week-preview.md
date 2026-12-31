@@ -2,7 +2,6 @@
 id: 88twzb2p
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-18-magic-online-week-preview
 title: Magic Online Week Preview
 published: '2013-12-18'
 column_slug: feature

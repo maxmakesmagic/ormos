@@ -2,7 +2,6 @@
 id: 0gny5bha
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-8-william-jensen-vs-ben-rubin
 title: 'Round 8: William Jensen vs. Ben Rubin'
 published: null
 column_slug: null

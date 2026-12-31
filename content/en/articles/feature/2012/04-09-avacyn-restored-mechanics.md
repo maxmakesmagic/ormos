@@ -2,7 +2,6 @@
 id: vzhyrps7
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-09-avacyn-restored-mechanics
 title: Avacyn Restored Mechanics
 published: '2012-04-09'
 column_slug: feature

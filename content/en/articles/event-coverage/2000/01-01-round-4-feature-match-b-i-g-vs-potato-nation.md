@@ -2,7 +2,6 @@
 id: dcp6x9da
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-feature-match-b-i-g-vs-potato-nation
 title: 'Round 4 Feature Match: B.I.G. vs. Potato Nation'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7h7gf3s2
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-15-khans-of-tarkir-prerelease-and-release-events
 title: Khans of Tarkir Prerelease and Release Events
 published: '2014-09-15'
 column_slug: magiconline

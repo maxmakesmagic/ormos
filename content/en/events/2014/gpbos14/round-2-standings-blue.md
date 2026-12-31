@@ -2,7 +2,6 @@
 id: kagxazqt
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-2-standings-blue
 title: ROUND 2 STANDINGS - BLUE
 published: '2014-07-26'
 column_slug: null

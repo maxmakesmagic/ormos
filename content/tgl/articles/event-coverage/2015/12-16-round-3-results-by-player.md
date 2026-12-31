@@ -2,7 +2,6 @@
 id: pgq4a5mw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-3-results-by-player
 title: Round 3 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

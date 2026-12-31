@@ -2,7 +2,6 @@
 id: 2t82y3pa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-30-magic-2010-booster-box-promotion
 title: Magic 2010 Booster Box Promotion
 published: '2009-06-30'
 column_slug: event-coverage

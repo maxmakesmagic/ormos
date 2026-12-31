@@ -2,7 +2,6 @@
 id: 0p887q3d
 kind: event
 lang: en
-path: /en/events/2017/gpric17/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2017-05-07'
 column_slug: null

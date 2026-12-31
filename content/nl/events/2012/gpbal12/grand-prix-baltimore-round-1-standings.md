@@ -2,7 +2,6 @@
 id: yd4pktap
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-1-standings
 title: Grand Prix Baltimore Round 1 Standings
 published: '2012-02-25'
 column_slug: null

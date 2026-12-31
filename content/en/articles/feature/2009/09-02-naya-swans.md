@@ -2,7 +2,6 @@
 id: 65tc8j8s
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-02-naya-swans
 title: Naya Swans
 published: '2009-09-02'
 column_slug: feature

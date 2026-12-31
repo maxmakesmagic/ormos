@@ -2,7 +2,6 @@
 id: h9v5ssf4
 kind: event
 lang: ja
-path: /ja/events/2002/mastershou02/gateway-vs-william-jensen
 title: 'Gateway 決勝: 石田格 vs. William Jensen'
 published: null
 column_slug: null

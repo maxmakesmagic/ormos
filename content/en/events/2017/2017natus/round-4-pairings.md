@@ -2,7 +2,6 @@
 id: ba81bjg6
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2017-10-14'
 column_slug: null

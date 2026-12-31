@@ -2,7 +2,6 @@
 id: n86w2jpn
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-02-challenger-decks-2022
 title: Challenger Decks 2022
 published: '2022-08-02'
 column_slug: feature

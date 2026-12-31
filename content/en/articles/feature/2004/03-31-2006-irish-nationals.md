@@ -2,7 +2,6 @@
 id: ye60gmj6
 kind: article
 lang: en
-path: /en/articles/feature/2004/03-31-2006-irish-nationals
 title: 2006 Irish Nationals
 published: '2004-03-31'
 column_slug: feature

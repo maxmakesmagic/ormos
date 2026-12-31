@@ -2,7 +2,6 @@
 id: mh4j0s6z
 kind: event
 lang: it
-path: /it/events/2003/euro03/player-list
 title: Player List
 published: null
 column_slug: null

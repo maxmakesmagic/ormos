@@ -2,7 +2,6 @@
 id: m14pt4bh
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/08-23-easy-being-green
 title: Easy Being Green
 published: '2013-08-23'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: 3vaeqp8b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-29-isperia-then-and-now
 title: Isperia Then and Now
 published: '2012-10-29'
 column_slug: arcana

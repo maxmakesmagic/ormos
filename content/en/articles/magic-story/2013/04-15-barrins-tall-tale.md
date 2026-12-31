@@ -2,7 +2,6 @@
 id: p7a3pmnw
 kind: article
 lang: en
-path: /en/articles/magic-story/2013/04-15-barrins-tall-tale
 title: Barrin's Tall Tale
 published: '2013-04-15'
 column_slug: magic-story

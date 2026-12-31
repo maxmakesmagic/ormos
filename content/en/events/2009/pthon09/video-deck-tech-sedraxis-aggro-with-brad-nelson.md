@@ -2,7 +2,6 @@
 id: xgvpjxxa
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-deck-tech-sedraxis-aggro-with-brad-nelson
 title: 'Video Deck Tech: Sedraxis Aggro with Brad Nelson'
 published: '2009-06-06'
 column_slug: null

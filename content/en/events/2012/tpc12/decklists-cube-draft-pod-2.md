@@ -2,7 +2,6 @@
 id: 789f140d
 kind: event
 lang: en
-path: /en/events/2012/tpc12/decklists-cube-draft-pod-2
 title: 'Decklists: Cube Draft, Pod 2'
 published: '2012-08-29'
 column_slug: null

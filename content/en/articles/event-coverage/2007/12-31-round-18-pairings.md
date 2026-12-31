@@ -2,7 +2,6 @@
 id: 9xdnqa9s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-31-round-18-pairings
 title: Round 18 Pairings
 published: '2007-12-31'
 column_slug: event-coverage

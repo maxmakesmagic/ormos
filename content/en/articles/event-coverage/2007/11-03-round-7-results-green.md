@@ -2,7 +2,6 @@
 id: s9jpjx1v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-7-results-green
 title: Round 7 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

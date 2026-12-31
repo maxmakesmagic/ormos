@@ -2,7 +2,6 @@
 id: zrkqja2a
 kind: event
 lang: nl
-path: /nl/events/2010/gpboch10/grand-prix-bochum-round-15-results
 title: 'Grand-Prix Bochum: Round 15 Results'
 published: '2010-10-31'
 column_slug: null

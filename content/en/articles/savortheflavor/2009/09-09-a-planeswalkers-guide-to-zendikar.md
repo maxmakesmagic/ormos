@@ -2,7 +2,6 @@
 id: 5nww62f4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/09-09-a-planeswalkers-guide-to-zendikar
 title: A Planeswalker's Guide to Zendikar
 published: '2009-09-09'
 column_slug: savortheflavor

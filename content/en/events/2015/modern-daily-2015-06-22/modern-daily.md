@@ -2,7 +2,6 @@
 id: hfc2457z
 kind: event
 lang: en
-path: /en/events/2015/modern-daily-2015-06-22/modern-daily
 title: Modern Daily
 published: '2015-06-22'
 column_slug: null

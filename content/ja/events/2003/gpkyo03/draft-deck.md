@@ -2,7 +2,6 @@
 id: 1d6nbx2h
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/draft-deck
 title: Draft Deck構築：大磯 正嗣
 published: null
 column_slug: null

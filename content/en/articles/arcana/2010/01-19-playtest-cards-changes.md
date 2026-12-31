@@ -2,7 +2,6 @@
 id: 7h0y87d7
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-19-playtest-cards-changes
 title: 'Playtest Cards: Changes'
 published: '2010-01-19'
 column_slug: arcana

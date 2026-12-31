@@ -2,7 +2,6 @@
 id: c69gp5qs
 kind: article
 lang: en
-path: /en/articles/magiconline/2007/07-20-masters-edition
 title: Masters Edition
 published: '2007-07-20'
 column_slug: magiconline

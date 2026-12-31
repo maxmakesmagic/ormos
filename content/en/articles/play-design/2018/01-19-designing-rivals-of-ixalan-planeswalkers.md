@@ -2,7 +2,6 @@
 id: vc1b849a
 kind: article
 lang: en
-path: /en/articles/play-design/2018/01-19-designing-rivals-of-ixalan-planeswalkers
 title: Designing Rivals of Ixalan Planeswalkers
 published: '2018-01-19'
 column_slug: play-design

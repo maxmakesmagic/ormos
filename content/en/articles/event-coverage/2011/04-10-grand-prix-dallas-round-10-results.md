@@ -2,7 +2,6 @@
 id: nssvm9nq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/04-10-grand-prix-dallas-round-10-results
 title: Grand Prix Dallas Round 10 Results
 published: '2011-04-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fsr9sccn
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/06-21-gp-kc-champ
 title: GP KC Champ
 published: '2011-06-21'
 column_slug: daily-deck

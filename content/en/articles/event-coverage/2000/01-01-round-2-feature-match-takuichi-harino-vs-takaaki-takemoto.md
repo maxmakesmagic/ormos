@@ -2,7 +2,6 @@
 id: 1rzns5se
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-takuichi-harino-vs-takaaki-takemoto
 title: 'Round 2 Feature Match: Takuichi Harino vs. Takaaki Takemoto'
 published: '2000-01-01'
 column_slug: event-coverage

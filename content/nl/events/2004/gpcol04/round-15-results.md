@@ -2,7 +2,6 @@
 id: qn7svn3d
 kind: event
 lang: nl
-path: /nl/events/2004/gpcol04/round-15-results
 title: Round 15 Results
 published: null
 column_slug: null

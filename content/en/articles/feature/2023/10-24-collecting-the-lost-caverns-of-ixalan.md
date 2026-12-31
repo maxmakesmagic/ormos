@@ -2,7 +2,6 @@
 id: 7nmxjz44
 kind: article
 lang: en
-path: /en/articles/feature/2023/10-24-collecting-the-lost-caverns-of-ixalan
 title: Collecting The Lost Caverns of Ixalan
 published: '2023-10-24'
 column_slug: feature

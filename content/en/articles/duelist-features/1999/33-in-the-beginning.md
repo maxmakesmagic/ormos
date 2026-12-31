@@ -2,7 +2,6 @@
 id: 8189d1f3
 kind: article
 lang: en
-path: /en/articles/duelist-features/1999/33-in-the-beginning
 title: In the Beginning
 published: '1999'
 column_slug: duelist-features

@@ -2,7 +2,6 @@
 id: yyk0xpnw
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-23-magic-in-korean-2
 title: Magic in Korean
 published: '2011-08-23'
 column_slug: arcana

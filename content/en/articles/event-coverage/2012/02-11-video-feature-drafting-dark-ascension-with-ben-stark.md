@@ -2,7 +2,6 @@
 id: a82q6wbj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-11-video-feature-drafting-dark-ascension-with-ben-stark
 title: 'Video Feature: Drafting Dark Ascension with Ben Stark'
 published: '2012-02-11'
 column_slug: event-coverage

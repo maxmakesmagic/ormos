@@ -2,7 +2,6 @@
 id: raptrq85
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/10-20-lands-that-time-forgot
 title: Lands That Time Forgot
 published: '2015-10-20'
 column_slug: seriousfun

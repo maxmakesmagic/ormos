@@ -2,7 +2,6 @@
 id: k28f9cw6
 kind: event
 lang: en
-path: /en/events/2003/ptven03/2003-pro-tour-venice-photo-coverage-2
 title: 2003 Pro Tour Venice Photo Coverage
 published: null
 column_slug: null

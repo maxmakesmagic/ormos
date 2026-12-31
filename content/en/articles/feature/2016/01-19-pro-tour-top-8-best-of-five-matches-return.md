@@ -2,7 +2,6 @@
 id: 03jtr36j
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-19-pro-tour-top-8-best-of-five-matches-return
 title: Pro Tour Top 8 Best-of-Five Matches Return
 published: '2016-01-19'
 column_slug: feature

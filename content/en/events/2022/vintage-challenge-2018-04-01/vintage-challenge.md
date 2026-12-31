@@ -2,7 +2,6 @@
 id: s34b6vhx
 kind: event
 lang: en
-path: /en/events/2022/vintage-challenge-2018-04-01/vintage-challenge
 title: Vintage Challenge
 published: '2018-04-01'
 column_slug: null

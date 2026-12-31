@@ -2,7 +2,6 @@
 id: q84vrvq5
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-29-ravnica-preview-trailer
 title: Ravnica Preview Trailer
 published: '2005-12-29'
 column_slug: feature

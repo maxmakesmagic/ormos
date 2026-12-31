@@ -2,7 +2,6 @@
 id: eysvnxs4
 kind: event
 lang: en
-path: /en/events/2022/vintage-preliminary-2022-08-27/vintage-preliminary
 title: Vintage Preliminary
 published: '2022-08-27'
 column_slug: null

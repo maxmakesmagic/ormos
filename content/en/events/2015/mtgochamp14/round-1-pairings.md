@@ -2,7 +2,6 @@
 id: 48tdyhk3
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2015-05-15'
 column_slug: null

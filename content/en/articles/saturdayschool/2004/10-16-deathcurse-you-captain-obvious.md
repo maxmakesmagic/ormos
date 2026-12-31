@@ -2,7 +2,6 @@
 id: td47gaej
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2004/10-16-deathcurse-you-captain-obvious
 title: Deathcurse you, Captain Obvious!
 published: '2004-10-16'
 column_slug: saturdayschool

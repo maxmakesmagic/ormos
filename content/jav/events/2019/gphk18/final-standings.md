@@ -2,7 +2,6 @@
 id: pjsbhcer
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/final-standings
 title: Final Standings
 published: '2018-09-17'
 column_slug: null

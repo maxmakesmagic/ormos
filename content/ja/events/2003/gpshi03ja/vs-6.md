@@ -2,7 +2,6 @@
 id: gmy50hy5
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-6
 title: '準決勝: 真木 孝一郎 vs. 原田 聡'
 published: null
 column_slug: null

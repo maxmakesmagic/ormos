@@ -2,7 +2,6 @@
 id: 8fzj1kjt
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/feature-match-round-six-steve-omahoney-schwartz-usa-vs-florent-jeudon-fra
 title: 'Feature Match Round Six: Steve O''Mahoney-Schwartz (USA) vs. Florent Jeudon
   (FRA)'
 published: null

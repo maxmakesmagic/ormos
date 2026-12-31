@@ -2,7 +2,6 @@
 id: x18ybqws
 kind: event
 lang: dan
-path: /dan/events/2017/gplv17/final-standings
 title: Final Standings
 published: '2017-06-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vt3cv97y
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-5-results
 title: Round 5 Results
 published: '2018-03-30'
 column_slug: null

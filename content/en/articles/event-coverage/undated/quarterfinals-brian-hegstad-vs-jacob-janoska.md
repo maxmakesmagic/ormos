@@ -2,7 +2,6 @@
 id: ycygq8f8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-brian-hegstad-vs-jacob-janoska
 title: Quarterfinals - Brian Hegstad vs Jacob Janoska
 published: null
 column_slug: event-coverage

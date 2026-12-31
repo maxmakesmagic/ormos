@@ -2,7 +2,6 @@
 id: pa4ra4sg
 kind: event
 lang: en
-path: /en/events/2002/reims02/grand-prix-reims-byes
 title: Grand Prix Reims Byes
 published: null
 column_slug: null

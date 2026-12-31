@@ -2,7 +2,6 @@
 id: gkm13k1n
 kind: event
 lang: en
-path: /en/events/2007/gpstu07/top-8-profiles
 title: Top 8 Profiles
 published: null
 column_slug: null

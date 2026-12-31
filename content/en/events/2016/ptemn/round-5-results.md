@@ -2,7 +2,6 @@
 id: 5k07b3zx
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-08-05'
 column_slug: null

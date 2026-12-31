@@ -2,7 +2,6 @@
 id: ywep6a66
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-nice-masters-photo-coverage
 title: Nice Masters Photo Coverage
 published: '2002-05-02'
 column_slug: event-coverage

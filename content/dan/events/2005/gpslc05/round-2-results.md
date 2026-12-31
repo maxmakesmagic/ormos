@@ -2,7 +2,6 @@
 id: vpbb7tc3
 kind: event
 lang: dan
-path: /dan/events/2005/gpslc05/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

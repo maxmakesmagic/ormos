@@ -2,7 +2,6 @@
 id: 5kxbw9xn
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/04-03-a-vault-unleashed
 title: A Vault Unleashed
 published: '2012-04-03'
 column_slug: seriousfun

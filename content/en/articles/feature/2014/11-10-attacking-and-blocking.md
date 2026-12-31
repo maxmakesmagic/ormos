@@ -2,7 +2,6 @@
 id: nnhnpbgj
 kind: article
 lang: en
-path: /en/articles/feature/2014/11-10-attacking-and-blocking
 title: Attacking and Blocking
 published: '2014-11-10'
 column_slug: feature

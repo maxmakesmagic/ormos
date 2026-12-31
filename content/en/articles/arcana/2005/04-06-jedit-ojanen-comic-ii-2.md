@@ -2,7 +2,6 @@
 id: n8rtqcmb
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-06-jedit-ojanen-comic-ii-2
 title: Jedit Ojanen Comic II
 published: '2005-04-06'
 column_slug: arcana

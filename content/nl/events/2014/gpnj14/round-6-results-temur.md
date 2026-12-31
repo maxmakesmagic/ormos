@@ -2,7 +2,6 @@
 id: qa65a81m
 kind: event
 lang: nl
-path: /nl/events/2014/gpnj14/round-6-results-temur
 title: ROUND 6 RESULTS - TEMUR
 published: '2014-11-15'
 column_slug: null

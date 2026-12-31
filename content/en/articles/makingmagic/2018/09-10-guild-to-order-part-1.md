@@ -2,7 +2,6 @@
 id: 5xyj9nqz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2018/09-10-guild-to-order-part-1
 title: Guild to Order, Part 1
 published: '2018-09-10'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 5a7rat88
 kind: article
 lang: en
-path: /en/articles/feature/2023/08-15-collecting-wilds-of-eldraine
 title: Collecting Wilds of Eldraine
 published: '2023-08-15'
 column_slug: feature

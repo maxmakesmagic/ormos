@@ -2,7 +2,6 @@
 id: 9b42baqb
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/01-30-win-lose-or-draw
 title: Win, Lose, or Draw
 published: '2002-01-30'
 column_slug: uncommonknowledge

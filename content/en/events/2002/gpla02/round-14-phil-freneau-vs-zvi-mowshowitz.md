@@ -2,7 +2,6 @@
 id: ccgv77kw
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-14-phil-freneau-vs-zvi-mowshowitz
 title: 'Round 14: Phil Freneau vs. Zvi Mowshowitz'
 published: null
 column_slug: null

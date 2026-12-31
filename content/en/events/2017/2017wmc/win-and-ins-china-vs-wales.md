@@ -2,7 +2,6 @@
 id: gawfaeht
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/win-and-ins-china-vs-wales
 title: 'Win-And-Ins: China vs. Wales'
 published: '2017-12-02'
 column_slug: null

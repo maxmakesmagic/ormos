@@ -2,7 +2,6 @@
 id: 11xt6sxj
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-deck-tech-azorius-with-josh-utter-leyton
 title: 'Video Deck Tech: Azorius with Josh Utter-Leyton'
 published: '2012-10-19'
 column_slug: feature

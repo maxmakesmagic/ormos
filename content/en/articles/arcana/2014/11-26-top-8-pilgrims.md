@@ -2,7 +2,6 @@
 id: h4e0h7jz
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-26-top-8-pilgrims
 title: Top 8 Pilgrims
 published: '2014-11-26'
 column_slug: arcana

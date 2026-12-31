@@ -2,7 +2,6 @@
 id: xg7qwk93
 kind: event
 lang: ja
-path: /ja/events/2003/jpfin02/standard-metagame
 title: Standard Metagame
 published: null
 column_slug: null

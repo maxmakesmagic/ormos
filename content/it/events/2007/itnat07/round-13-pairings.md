@@ -2,7 +2,6 @@
 id: hmwn5kdp
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 495v571m
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-20-2009-grand-prix-schedule-announced
 title: 2009 Grand Prix Schedule Announced
 published: '2008-11-20'
 column_slug: feature

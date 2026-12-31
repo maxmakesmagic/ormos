@@ -2,7 +2,6 @@
 id: 946h6jb2
 kind: event
 lang: de
-path: /de/events/2014/gpphx14/grand-prix-phoenix-2014-coverage-round-4-standings
 title: Grand Prix Phoenix 2014 Coverage Round 4 Standings
 published: '2014-04-05'
 column_slug: null

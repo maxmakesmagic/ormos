@@ -2,7 +2,6 @@
 id: c38hqctk
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/12-18-seeing-red-again
 title: Seeing Red Again
 published: '2014-12-18'
 column_slug: command-tower

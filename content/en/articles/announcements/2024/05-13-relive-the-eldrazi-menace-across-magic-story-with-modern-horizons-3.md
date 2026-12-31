@@ -2,7 +2,6 @@
 id: f7eyajbb
 kind: article
 lang: en
-path: /en/articles/announcements/2024/05-13-relive-the-eldrazi-menace-across-magic-story-with-modern-horizons-3
 title: Relive the Eldrazi Menace Across Magic Story with Modern Horizons 3
 published: '2024-05-13'
 column_slug: announcements

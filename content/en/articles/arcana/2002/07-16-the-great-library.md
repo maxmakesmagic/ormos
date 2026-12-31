@@ -2,7 +2,6 @@
 id: dp8k035e
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-16-the-great-library
 title: The Great Library
 published: '2002-07-16'
 column_slug: arcana

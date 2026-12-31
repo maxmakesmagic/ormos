@@ -2,7 +2,6 @@
 id: hcb07b1k
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/10-12-round-6-pairings
 title: Round 6 Pairings
 published: '2002-10-12'
 column_slug: event-coverage

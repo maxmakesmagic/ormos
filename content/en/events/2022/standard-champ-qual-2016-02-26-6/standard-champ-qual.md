@@ -2,7 +2,6 @@
 id: cm536xmj
 kind: event
 lang: en
-path: /en/events/2022/standard-champ-qual-2016-02-26-6/standard-champ-qual
 title: Standard Champ Qual
 published: '2016-02-26'
 column_slug: null

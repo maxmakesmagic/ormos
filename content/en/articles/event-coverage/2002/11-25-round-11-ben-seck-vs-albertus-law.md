@@ -2,7 +2,6 @@
 id: tv29489j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-25-round-11-ben-seck-vs-albertus-law
 title: 'Round 11: Ben Seck vs. Albertus Law'
 published: '2002-11-25'
 column_slug: event-coverage

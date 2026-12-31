@@ -2,7 +2,6 @@
 id: epxfwzyd
 kind: event
 lang: en
-path: /en/events/2009/worlds09/2009-world-championships-team-2-results
 title: '2009 World Championships: Team 2 Results'
 published: '2009-11-14'
 column_slug: null

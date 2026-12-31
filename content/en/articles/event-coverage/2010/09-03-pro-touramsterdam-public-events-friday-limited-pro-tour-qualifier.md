@@ -2,7 +2,6 @@
 id: 8vtjgm4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-pro-touramsterdam-public-events-friday-limited-pro-tour-qualifier
 title: 'Pro Tour–Amsterdam Public Events: Friday Limited Pro Tour Qualifier'
 published: '2010-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wwrrzn8t
 kind: event
 lang: de
-path: /de/events/2016/gplou16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-09-11'
 column_slug: null

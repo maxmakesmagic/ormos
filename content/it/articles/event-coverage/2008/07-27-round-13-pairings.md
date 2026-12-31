@@ -2,7 +2,6 @@
 id: k8j5wsa9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-27-round-13-pairings
 title: Round 13 Pairings
 published: '2008-07-27'
 column_slug: event-coverage

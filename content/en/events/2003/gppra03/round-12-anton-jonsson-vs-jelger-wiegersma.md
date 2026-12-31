@@ -2,7 +2,6 @@
 id: hbayv2hf
 kind: event
 lang: en
-path: /en/events/2003/gppra03/round-12-anton-jonsson-vs-jelger-wiegersma
 title: 'Round 12: Anton Jonsson vs. Jelger Wiegersma'
 published: null
 column_slug: null

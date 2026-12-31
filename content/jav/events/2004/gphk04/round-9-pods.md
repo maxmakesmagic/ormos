@@ -2,7 +2,6 @@
 id: 5g15rm5d
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-9-pods
 title: Round 9 Pods
 published: null
 column_slug: null

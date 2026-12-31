@@ -2,7 +2,6 @@
 id: tx7qb8rq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-18-team-standings
 title: Round 18 Team Standings
 published: null
 column_slug: event-coverage

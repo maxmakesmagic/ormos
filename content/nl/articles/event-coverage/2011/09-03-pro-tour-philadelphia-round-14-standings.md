@@ -2,7 +2,6 @@
 id: hb65h56w
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-03-pro-tour-philadelphia-round-14-standings
 title: Pro Tour Philadelphia Round 14 Standings
 published: '2011-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bm083wsq
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-26-magic-2014-celebration
 title: Magic 2014 Celebration
 published: '2013-08-26'
 column_slug: arcana

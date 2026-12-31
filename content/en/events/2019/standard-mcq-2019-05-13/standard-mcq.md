@@ -2,7 +2,6 @@
 id: a3a5w33j
 kind: event
 lang: en
-path: /en/events/2019/standard-mcq-2019-05-13/standard-mcq
 title: Standard MCQ
 published: '2019-05-13'
 column_slug: null

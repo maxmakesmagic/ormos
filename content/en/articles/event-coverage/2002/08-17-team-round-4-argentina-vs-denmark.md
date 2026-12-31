@@ -2,7 +2,6 @@
 id: rfn0htmt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-4-argentina-vs-denmark
 title: 'Team Round 4: Argentina vs. Denmark'
 published: '2002-08-17'
 column_slug: event-coverage

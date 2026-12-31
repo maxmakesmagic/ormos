@@ -2,7 +2,6 @@
 id: m2gkrfgj
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/m2gkrfgj
 title: シールドデッキ構築：横須賀智裕
 published: null
 column_slug: null

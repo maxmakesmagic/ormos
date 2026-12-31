@@ -2,7 +2,6 @@
 id: f6an1hb9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-2nd-draft-analysis
 title: 2nd Draft Analysis：池田剛
 published: '2003-05-09'
 column_slug: event-coverage

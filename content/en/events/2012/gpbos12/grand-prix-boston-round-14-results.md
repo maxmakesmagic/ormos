@@ -2,7 +2,6 @@
 id: w8zj6dx1
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-14-results
 title: Grand Prix Boston Round 14 Results
 published: '2012-08-26'
 column_slug: null

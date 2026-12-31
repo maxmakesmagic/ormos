@@ -2,7 +2,6 @@
 id: wtzge0cj
 kind: event
 lang: nob
-path: /nob/events/2007/gpnj06/round-8-pairings
 title: Round 8 Pairings
 published: null
 column_slug: null

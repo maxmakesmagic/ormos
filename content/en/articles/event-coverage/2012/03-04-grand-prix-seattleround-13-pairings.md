@@ -2,7 +2,6 @@
 id: qt06mcbd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-04-grand-prix-seattleround-13-pairings
 title: Grand Prix SeattleRound 13 Pairings
 published: '2012-03-04'
 column_slug: event-coverage

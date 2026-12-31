@@ -2,7 +2,6 @@
 id: jw7834m0
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/01-20-the-tokens-of-kaldheim
 title: The Tokens of Kaldheim
 published: '2021-01-20'
 column_slug: card-preview

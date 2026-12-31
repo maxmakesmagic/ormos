@@ -2,7 +2,6 @@
 id: 69nj5hkd
 kind: event
 lang: en
-path: /en/events/2004/ptams04/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

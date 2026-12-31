@@ -2,7 +2,6 @@
 id: kh2qefv6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-feature-match-joseph-crosby-vs-david-humphreys
 title: 'Round 6 Feature Match: Joseph Crosby vs. David Humphreys'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bvtmk32j
 kind: event
 lang: en
-path: /en/events/2002/gpant02/round-14-johan-kennes-vs-farid-meraghni
 title: 'Round 14: Johan Kennes vs. Farid Meraghni'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b8458464
 kind: article
 lang: en
-path: /en/articles/duelist-the-drafting-table/1998/28-crunch-time
 title: 'Crunch Time: Six Ways to Choose Your Last Five Cards'
 published: '1998'
 column_slug: duelist-the-drafting-table

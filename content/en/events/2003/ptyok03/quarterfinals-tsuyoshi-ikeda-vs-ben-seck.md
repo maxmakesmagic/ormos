@@ -2,7 +2,6 @@
 id: 15mg6rz0
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/quarterfinals-tsuyoshi-ikeda-vs-ben-seck
 title: 'Quarterfinals: Tsuyoshi Ikeda vs. Ben Seck'
 published: null
 column_slug: null

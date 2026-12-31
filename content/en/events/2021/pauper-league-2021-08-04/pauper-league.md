@@ -2,7 +2,6 @@
 id: ass4xn2h
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-08-04/pauper-league
 title: Pauper League
 published: '2021-08-04'
 column_slug: null

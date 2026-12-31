@@ -2,7 +2,6 @@
 id: 5fphzepf
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2000/01-01-round-10-carlos-mao-vs-eduardo-simao-teixeira
 title: 'Round 10: Carlos Mao vs. Eduardo Simao Teixeira'
 published: '2000-01-01'
 column_slug: event-coverage

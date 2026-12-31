@@ -2,7 +2,6 @@
 id: f17286pp
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/hanging-out-with-steve-argyle
 title: Hanging Out With Steve Argyle
 published: '2015-03-13'
 column_slug: null

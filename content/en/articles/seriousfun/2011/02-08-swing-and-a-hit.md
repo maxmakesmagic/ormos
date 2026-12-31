@@ -2,7 +2,6 @@
 id: 9afp5en7
 kind: article
 lang: en
-path: /en/articles/seriousfun/2011/02-08-swing-and-a-hit
 title: Swing and a Hit
 published: '2011-02-08'
 column_slug: seriousfun

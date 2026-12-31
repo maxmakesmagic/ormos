@@ -2,7 +2,6 @@
 id: 1ndxyb51
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/06-03-four-formats-in-four-weekends
 title: Four Formats in Four Weekends
 published: '2011-06-03'
 column_slug: theweekthatwas

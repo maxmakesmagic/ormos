@@ -2,7 +2,6 @@
 id: t62mtdr7
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-magic-online-live-series
 title: Pro Tour–San Diego Magic Online Live Series
 published: '2010-02-21'
 column_slug: null

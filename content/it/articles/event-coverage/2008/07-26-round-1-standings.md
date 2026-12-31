@@ -2,7 +2,6 @@
 id: k46mmawy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/07-26-round-1-standings
 title: Round 1 Standings
 published: '2008-07-26'
 column_slug: event-coverage

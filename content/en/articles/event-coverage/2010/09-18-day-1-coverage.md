@@ -2,7 +2,6 @@
 id: 47vet0s5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-18-day-1-coverage
 title: Day 1 Coverage
 published: '2010-09-18'
 column_slug: event-coverage

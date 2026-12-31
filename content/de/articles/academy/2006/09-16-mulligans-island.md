@@ -2,7 +2,6 @@
 id: h36j3hxg
 kind: article
 lang: de
-path: /de/articles/academy/2006/09-16-mulligans-island
 title: Mulligan’s Insel
 published: '2006-09-16'
 column_slug: academy

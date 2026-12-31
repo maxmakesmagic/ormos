@@ -2,7 +2,6 @@
 id: j2a1fbng
 kind: event
 lang: nl
-path: /nl/events/2011/gpams11/grand-prix-amsterdam-2011-round-15-results
 title: Grand Prix Amsterdam 2011 Round 15 Results
 published: '2011-10-22'
 column_slug: null

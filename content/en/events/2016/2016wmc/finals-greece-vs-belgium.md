@@ -2,7 +2,6 @@
 id: 3ndek15q
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/finals-greece-vs-belgium
 title: 'Finals: Greece vs. Belgium'
 published: '2016-11-20'
 column_slug: null

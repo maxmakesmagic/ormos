@@ -2,7 +2,6 @@
 id: 75bb577d
 kind: article
 lang: en
-path: /en/articles/duelist-house-rules/1998/29-type-b-format
 title: Type B Format
 published: '1998'
 column_slug: duelist-house-rules

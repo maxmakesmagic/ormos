@@ -2,7 +2,6 @@
 id: 1dax8xvw
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/04-05-gatecrashing-the-multiverse
 title: Gatecrashing the Multiverse
 published: '2013-04-05'
 column_slug: latestdevelopments

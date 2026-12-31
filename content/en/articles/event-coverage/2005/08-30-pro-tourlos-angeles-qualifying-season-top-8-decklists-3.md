@@ -2,7 +2,6 @@
 id: bj9ez812
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-30-pro-tourlos-angeles-qualifying-season-top-8-decklists-3
 title: 'Pro Tour–Los Angeles Qualifying Season: Top 8 Decklists'
 published: '2005-08-30'
 column_slug: event-coverage

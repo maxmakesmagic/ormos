@@ -2,7 +2,6 @@
 id: rd4hn9ba
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-28-wallpaper-of-the-week-thrun-the-last-troll
 title: 'Wallpaper of the Week: Thrun, the Last Troll'
 published: '2011-01-28'
 column_slug: arcana

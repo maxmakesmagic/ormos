@@ -2,7 +2,6 @@
 id: 1mt615pv
 kind: event
 lang: pt
-path: /pt/events/2010/gpmad10/grand-prixmadrid-round-8-blue-standings
 title: 'Grand Prix–Madrid: Round 8 Blue Standings'
 published: '2010-02-27'
 column_slug: null

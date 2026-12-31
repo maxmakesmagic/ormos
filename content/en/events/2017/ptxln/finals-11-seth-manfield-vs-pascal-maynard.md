@@ -2,7 +2,6 @@
 id: q0vxw67h
 kind: event
 lang: en
-path: /en/events/2017/ptxln/finals-11-seth-manfield-vs-pascal-maynard
 title: 'Finals: (11) Seth Manfield vs. Pascal Maynard'
 published: '2017-11-05'
 column_slug: null

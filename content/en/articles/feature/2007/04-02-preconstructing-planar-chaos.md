@@ -2,7 +2,6 @@
 id: ce77g9pj
 kind: article
 lang: en
-path: /en/articles/feature/2007/04-02-preconstructing-planar-chaos
 title: Preconstructing Planar Chaos
 published: '2007-04-02'
 column_slug: feature

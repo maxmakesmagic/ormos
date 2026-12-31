@@ -2,7 +2,6 @@
 id: 42mh5aba
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2009/12-18-player-of-the-month-club-2009-edition
 title: 'Player of the Month Club: 2009 Edition'
 published: '2009-12-18'
 column_slug: theweekthatwas

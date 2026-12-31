@@ -2,7 +2,6 @@
 id: r27zf6kk
 kind: event
 lang: en
-path: /en/events/2010/worlds10/magic-online-world-championship-day-one-2
 title: Magic Online World Championship Day One
 published: '2010-12-09'
 column_slug: null

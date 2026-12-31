@@ -2,7 +2,6 @@
 id: 200sbhzv
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-20-dissension-release-tournament-fact-sheet
 title: Dissension Release Tournament Fact Sheet
 published: '2006-04-20'
 column_slug: feature

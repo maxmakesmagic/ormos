@@ -2,7 +2,6 @@
 id: cmf2t50w
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/06-02-the-most-important-question-in-magic
 title: The Most Important Question in Magic
 published: '2016-06-02'
 column_slug: beyond-the-basics

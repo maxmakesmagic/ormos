@@ -2,7 +2,6 @@
 id: 3n7ex5fn
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2005/11-23-mulligans-part-2
 title: Mulligans, Part 2
 published: '2005-11-23'
 column_slug: theplaysthething

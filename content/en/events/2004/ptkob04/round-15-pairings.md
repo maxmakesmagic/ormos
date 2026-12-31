@@ -2,7 +2,6 @@
 id: 4jycpd1p
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

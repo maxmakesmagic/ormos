@@ -2,7 +2,6 @@
 id: 00pxarrt
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-28-round-8-standings
 title: Round 8 Standings
 published: '2005-08-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3gn9zsfb
 kind: article
 lang: en
-path: /en/articles/feature/2003/10-27-the-october-31
 title: The October 31
 published: '2003-10-27'
 column_slug: feature

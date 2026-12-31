@@ -2,7 +2,6 @@
 id: dhyjmt93
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-20-kaladesh-build-arounds
 title: Kaladesh Build-Arounds
 published: '2016-12-20'
 column_slug: top-decks

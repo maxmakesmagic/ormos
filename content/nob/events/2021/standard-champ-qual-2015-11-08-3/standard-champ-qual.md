@@ -2,7 +2,6 @@
 id: q30vagnw
 kind: event
 lang: nob
-path: /nob/events/2021/standard-champ-qual-2015-11-08-3/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-11-08'
 column_slug: null

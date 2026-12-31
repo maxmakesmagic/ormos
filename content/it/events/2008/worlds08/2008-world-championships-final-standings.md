@@ -2,7 +2,6 @@
 id: f2a11a96
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-final-standings
 title: '2008 World Championships: Final Standings'
 published: null
 column_slug: null

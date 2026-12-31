@@ -2,7 +2,6 @@
 id: c0tjan1x
 kind: deck
 lang: en
-path: /en/decks/mol408914-c0tjan1x
 title: Magic Online Premier Event Top 8 Decklists (mol408914)
 published: null
 event_code: null

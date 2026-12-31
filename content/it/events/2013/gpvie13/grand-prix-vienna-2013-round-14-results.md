@@ -2,7 +2,6 @@
 id: rfpe3fkj
 kind: event
 lang: it
-path: /it/events/2013/gpvie13/grand-prix-vienna-2013-round-14-results
 title: Grand Prix Vienna 2013 Round 14 Results
 published: '2013-12-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: esxqbj6h
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/02-03-strategies
 title: Strategies
 published: '2014-02-03'
 column_slug: uncategorised

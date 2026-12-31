@@ -2,7 +2,6 @@
 id: 8hqxesf6
 kind: event
 lang: en
-path: /en/events/2016/ptemn/round-14-jacob-wilson-black-green-delirium-vs-15-reid-duke-red-green-delirium
 title: 'Round 14: Jacob Wilson (Black-Green Delirium) vs. (15) Reid Duke (Red-Green
   Delirium Ramp)'
 published: '2016-08-06'

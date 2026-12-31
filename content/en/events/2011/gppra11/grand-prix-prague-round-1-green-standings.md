@@ -2,7 +2,6 @@
 id: sdvpr8h9
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-1-green-standings
 title: Grand Prix Prague Round 1 Green Standings
 published: '2011-05-21'
 column_slug: null

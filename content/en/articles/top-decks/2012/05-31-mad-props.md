@@ -2,7 +2,6 @@
 id: 2s1pmv3j
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/05-31-mad-props
 title: Mad Props
 published: '2012-05-31'
 column_slug: top-decks

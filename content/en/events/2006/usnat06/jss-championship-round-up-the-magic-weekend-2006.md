@@ -2,7 +2,6 @@
 id: 7ha6g679
 kind: event
 lang: en
-path: /en/events/2006/usnat06/jss-championship-round-up-the-magic-weekend-2006
 title: 'JSS Championship Round-up: The Magic Weekend 2006'
 published: null
 column_slug: null

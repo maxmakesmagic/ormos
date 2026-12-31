@@ -2,7 +2,6 @@
 id: 5hpjc3m7
 kind: article
 lang: en
-path: /en/articles/arcana/2007/06-15-wallpaper-of-the-week-sliver-legion
 title: 'Wallpaper of the Week: Sliver Legion'
 published: '2007-06-15'
 column_slug: arcana

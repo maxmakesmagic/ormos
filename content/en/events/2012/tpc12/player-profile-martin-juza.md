@@ -2,7 +2,6 @@
 id: 0mztx545
 kind: event
 lang: en
-path: /en/events/2012/tpc12/player-profile-martin-juza
 title: 'Player Profile: Martin Juza'
 published: null
 column_slug: null

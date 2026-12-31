@@ -2,7 +2,6 @@
 id: a4w46mdq
 kind: article
 lang: en
-path: /en/articles/youmakethecard2/2003/07-17-you-make-the-card-2-step-7
 title: You Make The Card 2 - Step 7
 published: '2003-07-17'
 column_slug: youmakethecard2

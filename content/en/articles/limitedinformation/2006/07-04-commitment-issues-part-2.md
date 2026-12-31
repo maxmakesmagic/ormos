@@ -2,7 +2,6 @@
 id: jpvp1m7f
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/07-04-commitment-issues-part-2
 title: Commitment Issues, Part 2
 published: '2006-07-04'
 column_slug: limitedinformation

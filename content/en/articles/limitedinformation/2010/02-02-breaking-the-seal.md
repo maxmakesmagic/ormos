@@ -2,7 +2,6 @@
 id: cb0sj67n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/02-02-breaking-the-seal
 title: Breaking the Seal
 published: '2010-02-02'
 column_slug: limitedinformation

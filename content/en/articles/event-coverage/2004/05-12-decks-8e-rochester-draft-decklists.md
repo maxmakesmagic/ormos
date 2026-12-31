@@ -2,7 +2,6 @@
 id: nthvesk1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-12-decks-8e-rochester-draft-decklists
 title: 'Decks: 8E Rochester Draft Decklists'
 published: '2004-05-12'
 column_slug: event-coverage

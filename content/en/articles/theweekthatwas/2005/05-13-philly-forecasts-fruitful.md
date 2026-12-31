@@ -2,7 +2,6 @@
 id: 528hf1nn
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/05-13-philly-forecasts-fruitful
 title: Philly Forecasts Fruitful
 published: '2005-05-13'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: v5422mn4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-pang-ming-wee-vs-stephen-wood
 title: 'Round 7: Pang Ming Wee vs. Stephen Wood'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bgaenssx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-22-izzet-genius
 title: Izzet? Genius!
 published: '2012-11-22'
 column_slug: daily-deck

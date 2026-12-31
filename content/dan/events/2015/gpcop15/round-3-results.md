@@ -2,7 +2,6 @@
 id: 763n55b2
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-06-20'
 column_slug: null

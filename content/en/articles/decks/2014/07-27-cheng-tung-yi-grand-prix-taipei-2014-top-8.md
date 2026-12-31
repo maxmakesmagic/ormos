@@ -2,7 +2,6 @@
 id: q835ckc2
 kind: article
 lang: en
-path: /en/articles/decks/2014/07-27-cheng-tung-yi-grand-prix-taipei-2014-top-8
 title: CHENG TUNG-YI - GRAND PRIX TAIPEI 2014 TOP 8
 published: '2014-07-27'
 column_slug: decks

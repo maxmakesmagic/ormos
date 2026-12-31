@@ -2,7 +2,6 @@
 id: djx7axxs
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2016-12-11'
 column_slug: null

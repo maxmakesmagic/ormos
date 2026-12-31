@@ -2,7 +2,6 @@
 id: apmgbpw8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-15-results
 title: Round 15 Results
 published: '2005-12-01'
 column_slug: event-coverage

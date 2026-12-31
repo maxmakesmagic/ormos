@@ -2,7 +2,6 @@
 id: twmtmtnc
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/03-23-back-in-blue
 title: Back in Blue
 published: '2015-03-23'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: pvtrez1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-19-2002-2003-magic-invitational
 title: 2002/2003 Magic Invitational
 published: '2003-09-19'
 column_slug: event-coverage

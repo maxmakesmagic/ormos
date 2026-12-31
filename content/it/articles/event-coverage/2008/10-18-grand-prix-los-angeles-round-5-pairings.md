@@ -2,7 +2,6 @@
 id: 63dd0wmw
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/10-18-grand-prix-los-angeles-round-5-pairings
 title: 'Grand-Prix Los Angeles: Round 5 Pairings'
 published: '2008-10-18'
 column_slug: event-coverage

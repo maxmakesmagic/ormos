@@ -2,7 +2,6 @@
 id: jb61qgb8
 kind: event
 lang: en
-path: /en/events/2003/gplon03/feature-match-round-7-sam-gomersall-vs-ed-fear
 title: 'Feature Match Round 7: Sam Gomersall vs. Ed Fear'
 published: null
 column_slug: null

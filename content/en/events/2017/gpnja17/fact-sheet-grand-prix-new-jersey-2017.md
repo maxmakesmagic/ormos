@@ -2,7 +2,6 @@
 id: z82yczq9
 kind: event
 lang: en
-path: /en/events/2017/gpnja17/fact-sheet-grand-prix-new-jersey-2017
 title: FACT SHEET GRAND PRIX NEW JERSEY 2017
 published: null
 column_slug: null

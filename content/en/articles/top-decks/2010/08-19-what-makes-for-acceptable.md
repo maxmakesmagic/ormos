@@ -2,7 +2,6 @@
 id: gmrdpae0
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/08-19-what-makes-for-acceptable
 title: What Makes for "Acceptable?"
 published: '2010-08-19'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: zj8vfyqk
 kind: article
 lang: en
-path: /en/articles/arcana/2013/04-02-announcing-duel-decks-heroes-vs-monsters-2
 title: 'Announcing Duel Decks: Heroes vs. Monsters'
 published: '2013-04-02'
 column_slug: arcana

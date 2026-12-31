@@ -2,7 +2,6 @@
 id: p080b9h7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-12-grand-prix-paris-round-9-black-pairings
 title: Grand Prix Paris Round 9 Black Pairings
 published: '2011-02-12'
 column_slug: event-coverage

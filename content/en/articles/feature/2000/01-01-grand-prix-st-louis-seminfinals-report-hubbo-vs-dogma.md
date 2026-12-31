@@ -2,7 +2,6 @@
 id: 66s1tsqv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-st-louis-seminfinals-report-hubbo-vs-dogma
 title: Grand Prix St. Louis Seminfinals Report (Hubbo vs. Dogma)
 published: '2000-01-01'
 column_slug: feature

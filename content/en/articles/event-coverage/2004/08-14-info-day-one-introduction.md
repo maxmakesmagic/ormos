@@ -2,7 +2,6 @@
 id: sg972fm0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-info-day-one-introduction
 title: 'Info: Day One Introduction'
 published: '2004-08-14'
 column_slug: event-coverage

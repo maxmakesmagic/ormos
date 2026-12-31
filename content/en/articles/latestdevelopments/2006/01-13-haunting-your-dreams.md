@@ -2,7 +2,6 @@
 id: mefq7a9v
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/01-13-haunting-your-dreams
 title: Haunting Your Dreams
 published: '2006-01-13'
 column_slug: latestdevelopments

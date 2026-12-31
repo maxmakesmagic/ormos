@@ -2,7 +2,6 @@
 id: jjqg60c7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-6-results
 title: Round 6 Results
 published: '2008-08-16'
 column_slug: event-coverage

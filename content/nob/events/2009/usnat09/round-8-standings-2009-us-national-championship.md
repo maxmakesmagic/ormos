@@ -2,7 +2,6 @@
 id: tc54s0z8
 kind: event
 lang: nob
-path: /nob/events/2009/usnat09/round-8-standings-2009-us-national-championship
 title: 'Round 8 Standings: 2009 US National Championship'
 published: '2009-07-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4edv8k5a
 kind: event
 lang: en
-path: /en/events/2020/gpcol18/round-9-results
 title: Round 9 Results
 published: '2018-04-24'
 column_slug: null

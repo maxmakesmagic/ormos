@@ -2,7 +2,6 @@
 id: cac2f83x
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/list-of-gp-lyon-matches-shown-on-twitch
 title: List of GP Lyon Matches Shown on Twitch
 published: '2018-02-18'
 column_slug: null

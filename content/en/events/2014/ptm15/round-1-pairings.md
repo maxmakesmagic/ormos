@@ -2,7 +2,6 @@
 id: ybsm7vc0
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2014-08-01'
 column_slug: null

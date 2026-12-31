@@ -2,7 +2,6 @@
 id: wgjneq0h
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-8-results
 title: Round 8 Results
 published: '2018-09-11'
 column_slug: null

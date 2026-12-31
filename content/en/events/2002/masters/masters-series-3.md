@@ -2,7 +2,6 @@
 id: b2g67ne0
 kind: event
 lang: en
-path: /en/events/2002/masters/masters-series-3
 title: Masters Series
 published: null
 column_slug: null

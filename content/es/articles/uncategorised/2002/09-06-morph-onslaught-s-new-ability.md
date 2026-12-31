@@ -2,7 +2,6 @@
 id: 3z63bjn5
 kind: article
 lang: es
-path: /es/articles/uncategorised/2002/09-06-morph-onslaught-s-new-ability
 title: 'Metamorfosis: La nueva habilidad de Embestida'
 published: '2002-09-06'
 column_slug: uncategorised

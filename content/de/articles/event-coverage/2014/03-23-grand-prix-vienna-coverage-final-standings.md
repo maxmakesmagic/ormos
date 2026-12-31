@@ -2,7 +2,6 @@
 id: hk4spry1
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-23-grand-prix-vienna-coverage-final-standings
 title: Grand Prix Vienna Coverage Final Standings
 published: '2014-03-23'
 column_slug: event-coverage

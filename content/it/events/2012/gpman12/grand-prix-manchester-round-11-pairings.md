@@ -2,7 +2,6 @@
 id: 68p1wkdn
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-11-pairings
 title: Grand Prix Manchester Round 11 Pairings
 published: '2012-04-22'
 column_slug: null

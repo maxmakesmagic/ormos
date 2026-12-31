@@ -2,7 +2,6 @@
 id: ts8wfw66
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-13-decklist-for-modern-event-deck-2
 title: Decklist for Modern Event Deck
 published: '2014-05-13'
 column_slug: feature

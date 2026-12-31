@@ -2,7 +2,6 @@
 id: eh31aw5t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/live-coverage-of-2002-grand-prix-melbourne
 title: Live Coverage of 2002 Grand Prix Melbourne
 published: null
 column_slug: event-coverage

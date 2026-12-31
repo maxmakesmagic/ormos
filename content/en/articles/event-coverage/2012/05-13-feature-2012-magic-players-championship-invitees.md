@@ -2,7 +2,6 @@
 id: nfbrqkdm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-13-feature-2012-magic-players-championship-invitees
 title: 'Feature: 2012 Magic Players Championship Invitees'
 published: '2012-05-13'
 column_slug: event-coverage

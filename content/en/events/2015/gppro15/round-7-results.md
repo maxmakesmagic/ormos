@@ -2,7 +2,6 @@
 id: ty1ag3vw
 kind: event
 lang: en
-path: /en/events/2015/gppro15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-06-20'
 column_slug: null

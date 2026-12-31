@@ -2,7 +2,6 @@
 id: sk11k48e
 kind: event
 lang: it
-path: /it/events/2009/gppar09/grand-prix-paris-2009-round-7-standings-green
 title: 'Grand Prix Paris 2009: Round 7 Standings Green'
 published: '2009-11-07'
 column_slug: null

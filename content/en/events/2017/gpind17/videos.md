@@ -2,7 +2,6 @@
 id: s0aa1ysz
 kind: event
 lang: en
-path: /en/events/2017/gpind17/videos
 title: Videos
 published: null
 column_slug: null

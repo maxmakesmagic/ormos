@@ -2,7 +2,6 @@
 id: jgff0ys9
 kind: article
 lang: en
-path: /en/articles/feature/2021/06-21-mystery-booster-convention-edition-returns-with-in-store-events
 title: 'Mystery Booster: Convention Edition Returns with In-Store Events'
 published: '2021-06-21'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 9dap9bn6
 kind: event
 lang: en
-path: /en/events/2002/gptam02/round-6-dan-clegg-vs-terry-tsang
 title: 'Round 6: Dan Clegg vs. Terry Tsang'
 published: null
 column_slug: null

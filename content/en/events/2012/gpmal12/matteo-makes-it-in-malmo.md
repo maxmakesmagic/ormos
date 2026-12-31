@@ -2,7 +2,6 @@
 id: 6stnss2k
 kind: event
 lang: en
-path: /en/events/2012/gpmal12/matteo-makes-it-in-malmo
 title: Matteo Makes It in Malmo
 published: '2012-05-20'
 column_slug: null

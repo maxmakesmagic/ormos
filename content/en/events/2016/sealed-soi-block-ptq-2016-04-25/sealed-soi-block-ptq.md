@@ -2,7 +2,6 @@
 id: wdt09nwk
 kind: event
 lang: en
-path: /en/events/2016/sealed-soi-block-ptq-2016-04-25/sealed-soi-block-ptq
 title: Sealed SOI Block PTQ
 published: '2016-04-25'
 column_slug: null

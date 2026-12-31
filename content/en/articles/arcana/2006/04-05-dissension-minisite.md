@@ -2,7 +2,6 @@
 id: 46qr1y9c
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-05-dissension-minisite
 title: Dissension Minisite
 published: '2006-04-05'
 column_slug: arcana

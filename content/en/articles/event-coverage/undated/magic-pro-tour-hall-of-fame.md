@@ -2,7 +2,6 @@
 id: qed5f4a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-pro-tour-hall-of-fame
 title: Magic Pro Tour Hall of Fame
 published: null
 column_slug: event-coverage

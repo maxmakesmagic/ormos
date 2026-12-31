@@ -2,7 +2,6 @@
 id: 4ja4cs5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-sam-lau-v-david-kwan
 title: 'Round 8 Feature Match: Sam Lau v. David Kwan'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zng62541
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fate-reforged-launch-weekend
 title: Fate Reforged Launch Weekend
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fx71kx76
 kind: event
 lang: en
-path: /en/events/2015/gpflo15/quick-questions-2
 title: 'Quick Questions #2'
 published: '2015-05-16'
 column_slug: null

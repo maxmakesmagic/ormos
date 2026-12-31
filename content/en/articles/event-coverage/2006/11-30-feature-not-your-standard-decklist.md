@@ -2,7 +2,6 @@
 id: 6f88de9x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-30-feature-not-your-standard-decklist
 title: 'Feature: Not Your Standard Decklist'
 published: '2006-11-30'
 column_slug: event-coverage

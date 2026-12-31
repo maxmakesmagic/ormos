@@ -2,7 +2,6 @@
 id: kese57f9
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-07-duel-decks-jace-vs-vraska
 title: 'Duel Decks: Jace vs. Vraska'
 published: '2014-02-07'
 column_slug: feature

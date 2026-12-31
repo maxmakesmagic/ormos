@@ -2,7 +2,6 @@
 id: k9hbzr3b
 kind: article
 lang: en
-path: /en/articles/feature/2017/08-30-magic-story-podcast-ixalan
 title: 'Magic Story Podcast: Ixalan'
 published: '2017-08-30'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: w8a8696c
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-03-playing-benzo-in-the-extended-ptqs
 title: Playing Benzo in the Extended PTQ's
 published: '2015-09-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: wfvadgh8
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-19-video-deck-tech-zombie-station-with-raphael-levy
 title: 'Video Deck Tech: Zombie Station with Raphael Levy'
 published: '2012-10-19'
 column_slug: feature

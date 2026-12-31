@@ -2,7 +2,6 @@
 id: 1y2phxp4
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/final-standings
 title: FINAL STANDINGS
 published: '2016-09-12'
 column_slug: null

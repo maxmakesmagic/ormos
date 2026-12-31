@@ -2,7 +2,6 @@
 id: 6nz3dd5x
 kind: event
 lang: nl
-path: /nl/events/2002/jss02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

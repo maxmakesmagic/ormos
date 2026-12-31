@@ -2,7 +2,6 @@
 id: d2ybamk7
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-03-card-of-the-day-august-2009
 title: Card of the Day - August, 2009
 published: '2009-08-03'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: aeh155cw
 kind: article
 lang: en
-path: /en/articles/arcana/2010/07-12-the-sorcerers-apprentice
 title: The Sorcerer's Apprentice
 published: '2010-07-12'
 column_slug: arcana

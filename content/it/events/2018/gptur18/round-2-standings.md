@@ -2,7 +2,6 @@
 id: a9xgjyf7
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-2-standings
 title: Round 2 Standings
 published: '2018-07-26'
 column_slug: null

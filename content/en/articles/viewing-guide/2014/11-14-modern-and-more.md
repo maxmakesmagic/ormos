@@ -2,7 +2,6 @@
 id: 1hdepyzx
 kind: article
 lang: en
-path: /en/articles/viewing-guide/2014/11-14-modern-and-more
 title: Modern and More
 published: '2014-11-14'
 column_slug: viewing-guide

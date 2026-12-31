@@ -2,7 +2,6 @@
 id: eaf0zkw2
 kind: article
 lang: fr
-path: /fr/articles/academy/2007/06-30-jouer-une-partie
 title: Jouer une partie
 published: '2007-06-30'
 column_slug: academy

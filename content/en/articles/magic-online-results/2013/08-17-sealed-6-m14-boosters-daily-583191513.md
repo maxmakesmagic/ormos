@@ -2,7 +2,6 @@
 id: 3n2jsyjj
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-17-sealed-6-m14-boosters-daily-583191513
 title: 'Sealed 6 M14 boosters Daily #583191513'
 published: '2013-08-17'
 column_slug: magic-online-results

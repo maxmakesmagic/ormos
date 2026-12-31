@@ -2,7 +2,6 @@
 id: 1ff7j7ng
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-05-turn-4-emrakul-go
 title: Turn 4 Emrakul, Go
 published: '2015-05-05'
 column_slug: daily-deck

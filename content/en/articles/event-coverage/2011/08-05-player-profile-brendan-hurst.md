@@ -2,7 +2,6 @@
 id: 5j4fyhrd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-player-profile-brendan-hurst
 title: Player Profile – Brendan Hurst
 published: '2011-08-05'
 column_slug: event-coverage

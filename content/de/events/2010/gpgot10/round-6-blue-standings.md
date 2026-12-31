@@ -2,7 +2,6 @@
 id: 3egkr63r
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-6-blue-standings
 title: Round 6 Blue Standings
 published: '2010-08-28'
 column_slug: null

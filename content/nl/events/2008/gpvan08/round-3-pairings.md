@@ -2,7 +2,6 @@
 id: 6fcskb1w
 kind: event
 lang: nl
-path: /nl/events/2008/gpvan08/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

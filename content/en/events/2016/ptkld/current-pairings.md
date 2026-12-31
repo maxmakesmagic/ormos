@@ -2,7 +2,6 @@
 id: rm4e01be
 kind: event
 lang: en
-path: /en/events/2016/ptkld/current-pairings
 title: CURRENT PAIRINGS
 published: '2016-10-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: thasb1wa
 kind: event
 lang: de
-path: /de/events/2004/ptams04/final-standings
 title: Final Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: sez58sf8
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2021-03-07/vintage-league
 title: Vintage League
 published: '2021-03-07'
 column_slug: null

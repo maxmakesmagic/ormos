@@ -2,7 +2,6 @@
 id: s0asprg5
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-5-results
 title: Round 5 Results
 published: null
 column_slug: event-coverage

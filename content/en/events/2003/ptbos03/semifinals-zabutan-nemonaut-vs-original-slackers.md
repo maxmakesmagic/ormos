@@ -2,7 +2,6 @@
 id: 3cbppd2q
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/semifinals-zabutan-nemonaut-vs-original-slackers
 title: 'Semifinals: Zabutan Nemonaut vs. Original Slackers'
 published: null
 column_slug: null

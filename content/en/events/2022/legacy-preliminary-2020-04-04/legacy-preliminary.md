@@ -2,7 +2,6 @@
 id: 5621ybnq
 kind: event
 lang: en
-path: /en/events/2022/legacy-preliminary-2020-04-04/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-04-04'
 column_slug: null

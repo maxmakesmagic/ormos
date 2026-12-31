@@ -2,7 +2,6 @@
 id: jt949s2x
 kind: event
 lang: en
-path: /en/events/2022/modern-showcase-challenge-2022-10-16/modern-showcase-challenge
 title: Modern Showcase Challenge
 published: '2022-10-16'
 column_slug: null

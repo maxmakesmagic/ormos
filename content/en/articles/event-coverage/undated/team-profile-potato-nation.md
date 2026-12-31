@@ -2,7 +2,6 @@
 id: admwa5cv
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/team-profile-potato-nation
 title: Team Profile - Potato Nation
 published: null
 column_slug: event-coverage

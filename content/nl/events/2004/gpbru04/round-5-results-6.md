@@ -2,7 +2,6 @@
 id: bh56dd17
 kind: event
 lang: nl
-path: /nl/events/2004/gpbru04/round-5-results-6
 title: Round 5 Results
 published: null
 column_slug: null

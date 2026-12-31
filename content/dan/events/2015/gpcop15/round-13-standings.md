@@ -2,7 +2,6 @@
 id: e7s68y3q
 kind: event
 lang: dan
-path: /dan/events/2015/gpcop15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-06-21'
 column_slug: null

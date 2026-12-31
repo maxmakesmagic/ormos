@@ -2,7 +2,6 @@
 id: 609ea75b
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/04-24-first-step-into-the-maze
 title: First Step into the Maze
 published: '2013-04-24'
 column_slug: limitedinformation

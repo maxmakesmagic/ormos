@@ -2,7 +2,6 @@
 id: rde0meq6
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/final-standings
 title: Final Standings
 published: null
 column_slug: event-coverage

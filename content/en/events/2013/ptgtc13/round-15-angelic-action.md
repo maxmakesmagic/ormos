@@ -2,7 +2,6 @@
 id: yf2jqqc5
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/round-15-angelic-action
 title: 'Round 15: Angelic Action'
 published: '2013-02-16'
 column_slug: null

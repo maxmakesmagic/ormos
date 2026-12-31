@@ -2,7 +2,6 @@
 id: rrg6dtey
 kind: event
 lang: it
-path: /it/events/2008/release-eu-south/shards-of-alara-launch-party-schedule
 title: Shards of Alara Launch Party Schedule
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9wxp569q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-06-feature-day-1-archetype-breakdown
 title: 'Feature: Day 1 Archetype Breakdown'
 published: '2005-05-06'
 column_slug: event-coverage

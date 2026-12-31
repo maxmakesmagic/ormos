@@ -2,7 +2,6 @@
 id: smw7esrn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information
 title: Magic Weekend San Francisco and 2011 Worlds Event Information
 published: '2011-10-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r2tbdkq4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-06-round-12-results
 title: Round 12 Results
 published: '2005-11-06'
 column_slug: event-coverage

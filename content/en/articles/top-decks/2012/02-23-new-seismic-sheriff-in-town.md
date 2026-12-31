@@ -2,7 +2,6 @@
 id: a267yegb
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/02-23-new-seismic-sheriff-in-town
 title: New (Seismic) Sheriff in Town
 published: '2012-02-23'
 column_slug: top-decks

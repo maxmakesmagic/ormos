@@ -2,7 +2,6 @@
 id: 6jghgxdp
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-29-smallpox
 title: Smallpox
 published: '2011-08-29'
 column_slug: feature

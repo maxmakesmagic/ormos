@@ -2,7 +2,6 @@
 id: s5f9xfyn
 kind: article
 lang: en
-path: /en/articles/arcana/2010/03-15-learn-to-play-2
 title: Learn to Play!
 published: '2010-03-15'
 column_slug: arcana

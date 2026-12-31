@@ -2,7 +2,6 @@
 id: vz70atn1
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-26-sketches-kagemaro-first-to-suffer
 title: 'Sketches: Kagemaro, First to Suffer'
 published: '2005-12-26'
 column_slug: feature

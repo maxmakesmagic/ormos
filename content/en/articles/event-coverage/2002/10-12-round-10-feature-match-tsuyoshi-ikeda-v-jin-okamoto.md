@@ -2,7 +2,6 @@
 id: 0djje4q5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-10-feature-match-tsuyoshi-ikeda-v-jin-okamoto
 title: 'Round 10 Feature Match: Tsuyoshi Ikeda v. Jin Okamoto'
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: r8024fr3
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/03-22-the-magic-online-cube-preview-weekend
 title: The Magic Online Cube Preview Weekend
 published: '2012-03-22'
 column_slug: magiconline

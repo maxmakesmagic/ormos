@@ -2,7 +2,6 @@
 id: ja8syrpz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-round-12-white-weenie-nipping-at-tooths-coattails-morgan-douglass-vs-john-pelcak
 title: 'Round 12: White Weenie Nipping at Tooth''s Coattails: Morgan Douglass vs.
   John Pelcak'
 published: '2005-08-13'

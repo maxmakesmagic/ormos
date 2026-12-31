@@ -2,7 +2,6 @@
 id: hg963m0x
 kind: event
 lang: en
-path: /en/events/2017/gpoma17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-06-03'
 column_slug: null

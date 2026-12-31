@@ -2,7 +2,6 @@
 id: vydvs1st
 kind: article
 lang: en
-path: /en/articles/feature/2005/09-21-the-10-ten-reasons-you-should-attend-the-ravnica-prerelease
 title: The 10 Ten Reasons You Should Attend the Ravnica Prerelease
 published: '2005-09-21'
 column_slug: feature

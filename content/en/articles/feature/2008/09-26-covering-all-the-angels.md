@@ -2,7 +2,6 @@
 id: 116tx69n
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-26-covering-all-the-angels
 title: Covering All the Angels
 published: '2008-09-26'
 column_slug: feature

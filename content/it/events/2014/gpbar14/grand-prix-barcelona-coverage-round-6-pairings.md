@@ -2,7 +2,6 @@
 id: p46xen73
 kind: event
 lang: it
-path: /it/events/2014/gpbar14/grand-prix-barcelona-coverage-round-6-pairings
 title: Grand Prix Barcelona Coverage Round 6 Pairings
 published: '2014-03-01'
 column_slug: null

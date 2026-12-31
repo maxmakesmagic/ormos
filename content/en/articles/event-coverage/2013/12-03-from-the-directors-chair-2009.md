@@ -2,7 +2,6 @@
 id: 175ha1j2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-03-from-the-directors-chair-2009
 title: 'From the Director''s Chair: 2009'
 published: '2013-12-03'
 column_slug: event-coverage

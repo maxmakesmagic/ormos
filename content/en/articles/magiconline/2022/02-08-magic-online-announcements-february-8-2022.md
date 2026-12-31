@@ -2,7 +2,6 @@
 id: egjnrht6
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/02-08-magic-online-announcements-february-8-2022
 title: Magic Online Announcements, February 8, 2022
 published: '2022-02-08'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: gdqmzhcb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/anderson-reigns-in-the-great-white-north
 title: Anderson Reigns in the Great White North!
 published: null
 column_slug: event-coverage

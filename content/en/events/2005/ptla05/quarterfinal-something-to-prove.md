@@ -2,7 +2,6 @@
 id: av9p3z7q
 kind: event
 lang: en
-path: /en/events/2005/ptla05/quarterfinal-something-to-prove
 title: 'Quarterfinal: Something to Prove'
 published: null
 column_slug: null

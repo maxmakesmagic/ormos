@@ -2,7 +2,6 @@
 id: ewbkyprr
 kind: article
 lang: en
-path: /en/articles/announcements/2022/10-20-starter-commander-decks-decklists
 title: Starter Commander Decks Decklists
 published: '2022-10-20'
 column_slug: announcements

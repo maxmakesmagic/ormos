@@ -2,7 +2,6 @@
 id: 6ay7txfy
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/vs
 title: '準々決勝 : 鈴木 貴大（東京） vs. 山本 昇平（広島）'
 published: null
 column_slug: null

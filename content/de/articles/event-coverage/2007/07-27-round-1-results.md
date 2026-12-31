@@ -2,7 +2,6 @@
 id: 5x2vw3x3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/07-27-round-1-results
 title: Round 1 Results
 published: '2007-07-27'
 column_slug: event-coverage

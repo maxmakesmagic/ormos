@@ -2,7 +2,6 @@
 id: n9fmy5qg
 kind: event
 lang: en
-path: /en/events/2015/ptori/comeback-cards-find-their-place
 title: Comeback Cards Find their Place
 published: '2015-08-01'
 column_slug: null

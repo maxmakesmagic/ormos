@@ -2,7 +2,6 @@
 id: e9yanvp5
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-08-13'
 column_slug: null

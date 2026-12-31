@@ -2,7 +2,6 @@
 id: 5h8yexd4
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mce2ey57
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-video-feature-draft-tech-with-alexander-hayne
 title: 'Video Feature: Draft Tech with Alexander Hayne'
 published: '2012-08-17'
 column_slug: event-coverage

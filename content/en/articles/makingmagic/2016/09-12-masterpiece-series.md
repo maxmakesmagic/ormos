@@ -2,7 +2,6 @@
 id: 2gz98gyf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2016/09-12-masterpiece-series
 title: Masterpiece Series
 published: '2016-09-12'
 column_slug: makingmagic

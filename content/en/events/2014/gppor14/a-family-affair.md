@@ -2,7 +2,6 @@
 id: 9myhzd6p
 kind: event
 lang: en
-path: /en/events/2014/gppor14/a-family-affair
 title: A FAMILY AFFAIR
 published: '2014-08-09'
 column_slug: null

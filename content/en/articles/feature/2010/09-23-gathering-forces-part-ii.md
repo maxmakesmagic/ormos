@@ -2,7 +2,6 @@
 id: av80sknx
 kind: article
 lang: en
-path: /en/articles/feature/2010/09-23-gathering-forces-part-ii
 title: Gathering Forces, Part II
 published: '2010-09-23'
 column_slug: feature

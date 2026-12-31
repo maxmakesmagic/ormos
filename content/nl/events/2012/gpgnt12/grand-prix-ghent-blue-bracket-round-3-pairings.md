@@ -2,7 +2,6 @@
 id: da15fx27
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-blue-bracket-round-3-pairings
 title: Grand Prix Ghent Blue Bracket Round 3 Pairings
 published: '2012-07-21'
 column_slug: null

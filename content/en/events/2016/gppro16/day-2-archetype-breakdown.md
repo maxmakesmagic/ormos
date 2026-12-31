@@ -2,7 +2,6 @@
 id: h5x4rgte
 kind: event
 lang: en
-path: /en/events/2016/gppro16/day-2-archetype-breakdown
 title: Day 2 Archetype Breakdown
 published: '2016-10-23'
 column_slug: null

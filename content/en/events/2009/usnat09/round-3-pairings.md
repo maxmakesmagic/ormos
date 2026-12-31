@@ -2,7 +2,6 @@
 id: es1hdty2
 kind: event
 lang: en
-path: /en/events/2009/usnat09/round-3-pairings
 title: Round 3 Pairings
 published: '2009-07-17'
 column_slug: null

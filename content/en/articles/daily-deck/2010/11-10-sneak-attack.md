@@ -2,7 +2,6 @@
 id: 35fdymz2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/11-10-sneak-attack
 title: Sneak Attack
 published: '2010-11-10'
 column_slug: daily-deck

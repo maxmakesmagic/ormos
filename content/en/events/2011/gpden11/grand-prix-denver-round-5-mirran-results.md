@@ -2,7 +2,6 @@
 id: 4pgczse0
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-5-mirran-results
 title: Grand Prix Denver Round 5 Mirran Results
 published: '2011-02-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0t384eng
 kind: event
 lang: nl
-path: /nl/events/2014/gpmel14/grand-prix-melbourne-coverage-round-4-pairings
 title: Grand Prix Melbourne Coverage Round 4 Pairings
 published: '2014-03-01'
 column_slug: null

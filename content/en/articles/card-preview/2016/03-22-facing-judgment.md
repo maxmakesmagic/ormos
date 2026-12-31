@@ -2,7 +2,6 @@
 id: 0qzyr6rt
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-22-facing-judgment
 title: Facing Judgment
 published: '2016-03-22'
 column_slug: card-preview

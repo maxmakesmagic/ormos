@@ -2,7 +2,6 @@
 id: m8gzbwv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/chilean-navas-shows-off-madcap-skills
 title: Chilean Navas shows off (Madcap) Skills
 published: null
 column_slug: event-coverage

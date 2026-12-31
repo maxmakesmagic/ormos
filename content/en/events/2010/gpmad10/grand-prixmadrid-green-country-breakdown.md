@@ -2,7 +2,6 @@
 id: y79wbas1
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-green-country-breakdown
 title: 'Grand Prix–Madrid: Green Country Breakdown'
 published: '2010-02-28'
 column_slug: null

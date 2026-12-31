@@ -2,7 +2,6 @@
 id: femdzgg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-pairings
 title: Grand Prix Oakland Round 4 Pairings
 published: '2013-08-24'
 column_slug: event-coverage

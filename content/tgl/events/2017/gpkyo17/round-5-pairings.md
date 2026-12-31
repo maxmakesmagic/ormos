@@ -2,7 +2,6 @@
 id: cn6yh8vf
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkyo17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-07-22'
 column_slug: null

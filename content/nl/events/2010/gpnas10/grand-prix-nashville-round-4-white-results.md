@@ -2,7 +2,6 @@
 id: xcf5r8tj
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-4-white-results
 title: Grand Prix-Nashville Round 4 White Results
 published: '2010-11-20'
 column_slug: null

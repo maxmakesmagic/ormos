@@ -2,7 +2,6 @@
 id: qhgat4a0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/06-01-where-to-start
 title: Where to Start?
 published: '2010-06-01'
 column_slug: limitedinformation

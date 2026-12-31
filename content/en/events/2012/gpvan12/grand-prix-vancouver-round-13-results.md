@@ -2,7 +2,6 @@
 id: 67502q0r
 kind: event
 lang: en
-path: /en/events/2012/gpvan12/grand-prix-vancouver-round-13-results
 title: Grand Prix Vancouver Round 13 Results
 published: '2012-06-24'
 column_slug: null

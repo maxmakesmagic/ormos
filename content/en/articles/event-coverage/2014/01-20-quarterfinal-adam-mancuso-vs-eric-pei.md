@@ -2,7 +2,6 @@
 id: xp1fknhc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-20-quarterfinal-adam-mancuso-vs-eric-pei
 title: Quarterfinal – Adam Mancuso vs. Eric Pei
 published: '2014-01-20'
 column_slug: event-coverage

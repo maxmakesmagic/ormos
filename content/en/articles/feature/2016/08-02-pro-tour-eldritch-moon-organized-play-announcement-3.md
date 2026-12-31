@@ -2,7 +2,6 @@
 id: hxzztxfh
 kind: article
 lang: en
-path: /en/articles/feature/2016/08-02-pro-tour-eldritch-moon-organized-play-announcement-3
 title: Pro Tour Eldritch Moon Organized Play Announcement
 published: '2016-08-02'
 column_slug: feature

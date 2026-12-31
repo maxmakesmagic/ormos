@@ -2,7 +2,6 @@
 id: zatw35pq
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-29-grand-prix-amsterdam
 title: Grand Prix – Amsterdam
 published: '2003-04-29'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 37yw6zk2
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-01-wallpaper-of-the-week-look-at-me-im-the-dci
 title: 'Wallpaper of the Week: Look at Me, I''m the DCI'
 published: '2011-04-01'
 column_slug: arcana

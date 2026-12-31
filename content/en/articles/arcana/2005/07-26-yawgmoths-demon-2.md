@@ -2,7 +2,6 @@
 id: ymf9k6sx
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-26-yawgmoths-demon-2
 title: Yawgmoth's Demon
 published: '2005-07-26'
 column_slug: arcana

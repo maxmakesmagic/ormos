@@ -2,7 +2,6 @@
 id: axcrqg98
 kind: article
 lang: en
-path: /en/articles/academy/2007/03-31-your-first-combo-deck
 title: Your First Combo Deck
 published: '2007-03-31'
 column_slug: academy

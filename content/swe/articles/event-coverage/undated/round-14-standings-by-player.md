@@ -2,7 +2,6 @@
 id: rr4q0w9h
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/undated/round-14-standings-by-player
 title: Round 14 Standings (by Player)
 published: null
 column_slug: event-coverage

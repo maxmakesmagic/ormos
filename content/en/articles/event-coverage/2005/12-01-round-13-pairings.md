@@ -2,7 +2,6 @@
 id: 2mf0gc3c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-01-round-13-pairings
 title: Round 13 Pairings
 published: '2005-12-01'
 column_slug: event-coverage

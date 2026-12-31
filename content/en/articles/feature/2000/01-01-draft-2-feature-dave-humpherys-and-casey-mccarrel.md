@@ -2,7 +2,6 @@
 id: mac5wmw9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-draft-2-feature-dave-humpherys-and-casey-mccarrel
 title: Draft 2 Feature - Dave Humpherys and Casey McCarrel
 published: '2000-01-01'
 column_slug: feature

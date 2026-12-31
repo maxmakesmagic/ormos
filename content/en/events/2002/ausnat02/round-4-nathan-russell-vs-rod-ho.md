@@ -2,7 +2,6 @@
 id: j6986nfg
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-4-nathan-russell-vs-rod-ho
 title: 'Round 4: Nathan Russell vs. Rod Ho'
 published: null
 column_slug: null

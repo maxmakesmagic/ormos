@@ -2,7 +2,6 @@
 id: 6gtnvd52
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/07-21-going-full-spike
 title: Going Full Spike
 published: '2020-07-21'
 column_slug: card-preview

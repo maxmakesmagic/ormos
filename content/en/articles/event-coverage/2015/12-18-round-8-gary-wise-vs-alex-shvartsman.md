@@ -2,7 +2,6 @@
 id: 4hs3zdg7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-8-gary-wise-vs-alex-shvartsman
 title: 'Round 8: Gary Wise vs. Alex Shvartsman'
 published: '2015-12-18'
 column_slug: event-coverage

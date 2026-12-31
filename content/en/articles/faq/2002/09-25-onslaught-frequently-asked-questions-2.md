@@ -2,7 +2,6 @@
 id: ecknkf2y
 kind: article
 lang: en
-path: /en/articles/faq/2002/09-25-onslaught-frequently-asked-questions-2
 title: Onslaught Frequently Asked Questions
 published: '2002-09-25'
 column_slug: faq

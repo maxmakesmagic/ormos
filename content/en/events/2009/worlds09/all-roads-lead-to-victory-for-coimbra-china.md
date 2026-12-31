@@ -2,7 +2,6 @@
 id: grj3gydp
 kind: event
 lang: en
-path: /en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china
 title: All Roads Lead to Victory for Coimbra, China
 published: '2009-11-22'
 column_slug: null

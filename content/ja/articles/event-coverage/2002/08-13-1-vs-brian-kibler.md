@@ -2,7 +2,6 @@
 id: 4e8zc5jk
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-13-1-vs-brian-kibler
 title: 'ラウンド 1: 森勝洋 vs. Brian Kibler'
 published: '2002-08-13'
 column_slug: event-coverage

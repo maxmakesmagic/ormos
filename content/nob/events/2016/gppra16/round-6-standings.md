@@ -2,7 +2,6 @@
 id: 2htx1cnn
 kind: event
 lang: nob
-path: /nob/events/2016/gppra16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-06-11'
 column_slug: null

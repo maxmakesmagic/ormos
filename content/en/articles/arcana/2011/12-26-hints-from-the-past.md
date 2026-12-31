@@ -2,7 +2,6 @@
 id: mfvj6mhg
 kind: article
 lang: en
-path: /en/articles/arcana/2011/12-26-hints-from-the-past
 title: Hints from the Past
 published: '2011-12-26'
 column_slug: arcana

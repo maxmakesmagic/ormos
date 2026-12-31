@@ -2,7 +2,6 @@
 id: 01bnrhdz
 kind: event
 lang: en
-path: /en/events/2017/gpbei17/modern-and-legacy-gp-richmond-trial-winners
 title: Modern and Legacy GP Richmond Trial Winners
 published: '2017-05-06'
 column_slug: null

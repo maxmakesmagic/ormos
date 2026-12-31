@@ -2,7 +2,6 @@
 id: 4e3xmvrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-22-round-ten-feature-match-2
 title: 'Round Ten Feature Match:'
 published: '2004-02-22'
 column_slug: event-coverage

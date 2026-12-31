@@ -2,7 +2,6 @@
 id: sbq4dcpa
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/01-09-standard-premier-84788210
 title: 'Standard Premier #84788210'
 published: '2010-01-09'
 column_slug: magic-online-results

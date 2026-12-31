@@ -2,7 +2,6 @@
 id: sdfj63q4
 kind: article
 lang: en
-path: /en/articles/announcements/2024/01-04-murders-at-karlov-manor-special-guests-localization-issue
 title: Murders at Karlov Manor Special Guests Localization Issue
 published: '2024-01-04'
 column_slug: announcements

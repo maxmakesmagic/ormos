@@ -2,7 +2,6 @@
 id: pbg45qr4
 kind: event
 lang: ja
-path: /ja/events/2002/jpnews/extended-2
 title: Extendedフォーマットの変更について
 published: '2002-05-18'
 column_slug: null

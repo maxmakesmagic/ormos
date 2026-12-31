@@ -2,7 +2,6 @@
 id: k5fkkrzb
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/09-01-magic-2015-cube-update
 title: Magic 2015 Cube Update
 published: '2014-09-01'
 column_slug: magiconline

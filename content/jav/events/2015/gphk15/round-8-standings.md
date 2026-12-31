@@ -2,7 +2,6 @@
 id: 3e651a6m
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-08-08'
 column_slug: null

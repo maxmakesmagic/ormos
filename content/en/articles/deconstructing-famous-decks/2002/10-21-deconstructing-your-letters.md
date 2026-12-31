@@ -2,7 +2,6 @@
 id: 6y4sh952
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/10-21-deconstructing-your-letters
 title: Deconstructing Your Letters
 published: '2002-10-21'
 column_slug: deconstructing-famous-decks

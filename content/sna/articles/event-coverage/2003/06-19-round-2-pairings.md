@@ -2,7 +2,6 @@
 id: 6wajp1kv
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2003/06-19-round-2-pairings
 title: Round 2 Pairings
 published: '2003-06-19'
 column_slug: event-coverage

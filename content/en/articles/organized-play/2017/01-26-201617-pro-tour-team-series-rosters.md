@@ -2,7 +2,6 @@
 id: 3bftk9bd
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/01-26-201617-pro-tour-team-series-rosters
 title: 2016–17 Pro Tour Team Series Rosters
 published: '2017-01-26'
 column_slug: organized-play

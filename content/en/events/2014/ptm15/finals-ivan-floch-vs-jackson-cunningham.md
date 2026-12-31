@@ -2,7 +2,6 @@
 id: m67kyppe
 kind: event
 lang: en
-path: /en/events/2014/ptm15/finals-ivan-floch-vs-jackson-cunningham
 title: 'FINALS: IVAN FLOCH VS. JACKSON CUNNINGHAM'
 published: '2014-08-03'
 column_slug: null

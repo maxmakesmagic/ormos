@@ -2,7 +2,6 @@
 id: 31m36vmj
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-30-draft-simulator-9-30-2013
 title: 'Draft Simulator: 9/30/2013'
 published: '2013-09-30'
 column_slug: feature

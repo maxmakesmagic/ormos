@@ -2,7 +2,6 @@
 id: pjzh24pr
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-round-6-pairings
 title: US Open Round 6 Pairings
 published: '2000-01-01'
 column_slug: feature

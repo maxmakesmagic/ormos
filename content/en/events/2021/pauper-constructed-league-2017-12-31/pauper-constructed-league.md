@@ -2,7 +2,6 @@
 id: 4geanjeq
 kind: event
 lang: en
-path: /en/events/2021/pauper-constructed-league-2017-12-31/pauper-constructed-league
 title: Pauper Constructed League
 published: '2017-12-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: t9xcpdnd
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: h5kvhg6v
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-round-17-faerie-fire-jamie-parke-usa-vs-vitor-damo-da-rosa-bra
 title: '2008 WORLDS ROUND 17: FAERIE FIRE - JAMIE PARKE (USA) VS VITOR DAMO DA ROSA
   (BRA)'
 published: '2008-12-14'

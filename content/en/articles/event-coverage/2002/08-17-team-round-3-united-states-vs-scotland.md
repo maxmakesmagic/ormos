@@ -2,7 +2,6 @@
 id: z5p5a8ht
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-17-team-round-3-united-states-vs-scotland
 title: 'Team Round 3: United States vs. Scotland'
 published: '2002-08-17'
 column_slug: event-coverage

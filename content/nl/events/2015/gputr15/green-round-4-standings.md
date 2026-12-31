@@ -2,7 +2,6 @@
 id: 8m3kt2gy
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-4-standings
 title: GREEN ROUND 4 STANDINGS
 published: '2015-05-30'
 column_slug: null

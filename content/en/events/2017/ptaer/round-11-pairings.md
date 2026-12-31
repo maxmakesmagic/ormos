@@ -2,7 +2,6 @@
 id: tz9b454c
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-02-04'
 column_slug: null

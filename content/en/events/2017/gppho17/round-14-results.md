@@ -2,7 +2,6 @@
 id: ft0n5a6s
 kind: event
 lang: en
-path: /en/events/2017/gppho17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-10-29'
 column_slug: null

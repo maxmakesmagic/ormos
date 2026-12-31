@@ -2,7 +2,6 @@
 id: 2qvc0cvx
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-17-video-feature-day-1-draft-with-luis-scott-vargas
 title: 'Video Feature: Day 1 Draft with Luis Scott-Vargas'
 published: '2013-05-17'
 column_slug: feature

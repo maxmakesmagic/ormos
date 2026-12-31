@@ -2,7 +2,6 @@
 id: 6gbrn6jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-quarterfinals-christoph-lippert-vs-raphael-levy
 title: 'Quarterfinals: Christoph Lippert vs. Raphaël Lévy'
 published: '2002-03-24'
 column_slug: event-coverage

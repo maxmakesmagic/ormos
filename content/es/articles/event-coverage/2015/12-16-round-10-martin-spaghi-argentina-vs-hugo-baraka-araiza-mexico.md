@@ -2,7 +2,6 @@
 id: x1xsdp9q
 kind: event
 lang: es
-path: /es/articles/event-coverage/2015/12-16-round-10-martin-spaghi-argentina-vs-hugo-baraka-araiza-mexico
 title: 'Round 10: Martin Spaghi (Argentina) vs Hugo "Baraka" Araiza (Mexico)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rydbed92
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/05-21-saviors-of-saturday-school
 title: Saviors of Saturday School
 published: '2005-05-21'
 column_slug: saturdayschool

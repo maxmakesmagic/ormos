@@ -2,7 +2,6 @@
 id: ad4qz374
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2005/12-02-feature
 title: 'Feature: 日本勢、三日目総括 ～そして伝説へ～'
 published: '2005-12-02'
 column_slug: event-coverage

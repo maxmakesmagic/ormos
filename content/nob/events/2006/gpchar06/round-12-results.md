@@ -2,7 +2,6 @@
 id: wax7ht6h
 kind: event
 lang: nob
-path: /nob/events/2006/gpchar06/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

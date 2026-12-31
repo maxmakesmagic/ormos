@@ -2,7 +2,6 @@
 id: h6y5jcgs
 kind: event
 lang: ja
-path: /ja/events/2003/gpkyo03/draft-deck-2
 title: Draft Deck構築：黒田 正城
 published: null
 column_slug: null

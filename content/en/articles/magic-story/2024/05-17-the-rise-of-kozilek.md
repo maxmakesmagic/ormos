@@ -2,7 +2,6 @@
 id: n6srz2pk
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/05-17-the-rise-of-kozilek
 title: The Rise of Kozilek
 published: '2024-05-17'
 column_slug: magic-story

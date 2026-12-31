@@ -2,7 +2,6 @@
 id: 8ar7y25p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-semifinals-svend-geertsen-vs-eivind-nitter
 title: 'Semifinals: Svend Geertsen vs. Eivind Nitter'
 published: '2002-05-05'
 column_slug: event-coverage

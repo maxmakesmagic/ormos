@@ -2,7 +2,6 @@
 id: whzmxxsb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-29-round-4-feature-match-pierre-malherbaud-vs-david-brucker
 title: 'Round 4 Feature Match: Pierre Malherbaud vs. David Brucker'
 published: '2004-05-29'
 column_slug: event-coverage

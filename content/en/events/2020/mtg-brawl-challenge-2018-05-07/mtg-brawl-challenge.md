@@ -2,7 +2,6 @@
 id: 2ndz2fpk
 kind: event
 lang: en
-path: /en/events/2020/mtg-brawl-challenge-2018-05-07/mtg-brawl-challenge
 title: MTG Brawl Challenge
 published: '2018-05-07'
 column_slug: null

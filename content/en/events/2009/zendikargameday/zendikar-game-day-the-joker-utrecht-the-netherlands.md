@@ -2,7 +2,6 @@
 id: s6hzrbf0
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day-the-joker-utrecht-the-netherlands
 title: 'Zendikar Game Day: The Joker, Utrecht, The Netherlands'
 published: null
 column_slug: null

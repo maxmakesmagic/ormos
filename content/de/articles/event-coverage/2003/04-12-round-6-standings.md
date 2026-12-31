@@ -2,7 +2,6 @@
 id: s3mvg59f
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/04-12-round-6-standings
 title: Round 6 Standings
 published: '2003-04-12'
 column_slug: event-coverage

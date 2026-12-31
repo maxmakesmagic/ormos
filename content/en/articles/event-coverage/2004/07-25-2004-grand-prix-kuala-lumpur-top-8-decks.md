@@ -2,7 +2,6 @@
 id: ne1xmfz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/07-25-2004-grand-prix-kuala-lumpur-top-8-decks
 title: 2004 Grand Prix Kuala Lumpur Top 8 Decks
 published: '2004-07-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3h7cgqjh
 kind: event
 lang: en
-path: /en/events/2014/pauper-daily-2014-11-25/player-profile-yuuya-watanabe
 title: 'Player Profile: Yuuya Watanabe'
 published: '2012-08-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c168swb5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/day-two-decklists
 title: Day Two Decklists
 published: null
 column_slug: event-coverage

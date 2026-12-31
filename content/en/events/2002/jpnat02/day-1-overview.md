@@ -2,7 +2,6 @@
 id: 47ga2nc9
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/day-1-overview
 title: Day 1 Overview
 published: '2002-06-01'
 column_slug: null

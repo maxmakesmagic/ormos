@@ -2,7 +2,6 @@
 id: t83hrd03
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-8-mirran-pairings
 title: Grand Prix Denver Round 8 Mirran Pairings
 published: '2011-02-19'
 column_slug: null

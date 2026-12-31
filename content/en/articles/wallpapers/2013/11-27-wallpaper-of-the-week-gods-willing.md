@@ -2,7 +2,6 @@
 id: 50ysv0pa
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/11-27-wallpaper-of-the-week-gods-willing
 title: 'Wallpaper of the Week: Gods Willing'
 published: '2013-11-27'
 column_slug: wallpapers

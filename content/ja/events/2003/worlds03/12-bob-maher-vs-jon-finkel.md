@@ -2,7 +2,6 @@
 id: fwvky8zt
 kind: event
 lang: ja
-path: /ja/events/2003/worlds03/12-bob-maher-vs-jon-finkel
 title: 'ラウンド 12: Bob Maher vs. Jon Finkel'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: pssdcejq
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-30-standard-premier-202271711
 title: 'Standard Premier #202271711'
 published: '2011-01-30'
 column_slug: magic-online-results

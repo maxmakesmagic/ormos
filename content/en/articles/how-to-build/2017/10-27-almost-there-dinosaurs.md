@@ -2,7 +2,6 @@
 id: cskftt7e
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/10-27-almost-there-dinosaurs
 title: 'Almost There: Dinosaurs'
 published: '2017-10-27'
 column_slug: how-to-build

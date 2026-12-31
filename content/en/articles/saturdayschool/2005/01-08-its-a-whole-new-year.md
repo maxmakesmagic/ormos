@@ -2,7 +2,6 @@
 id: mgkvqcnm
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/01-08-its-a-whole-new-year
 title: It’s a Whole New Year
 published: '2005-01-08'
 column_slug: saturdayschool

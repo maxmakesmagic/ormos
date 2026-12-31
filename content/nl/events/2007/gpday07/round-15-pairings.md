@@ -2,7 +2,6 @@
 id: 3rx851ng
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

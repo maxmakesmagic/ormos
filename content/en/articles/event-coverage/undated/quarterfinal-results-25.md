@@ -2,7 +2,6 @@
 id: q2f2swyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-results-25
 title: Quarterfinal Results
 published: null
 column_slug: event-coverage

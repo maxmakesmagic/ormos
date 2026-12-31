@@ -2,7 +2,6 @@
 id: v9ndjcp2
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/video-deck-tech-blue-white-control-with-alexander-hayne
 title: 'Video Deck Tech: Blue-white Control with Alexander Hayne'
 published: '2012-05-12'
 column_slug: null

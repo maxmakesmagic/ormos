@@ -2,7 +2,6 @@
 id: s0rgysck
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-29-2008-germany-nationals-day-2-blog
 title: 2008 Germany Nationals Day 2 Blog
 published: '2008-08-29'
 column_slug: event-coverage

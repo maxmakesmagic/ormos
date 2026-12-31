@@ -2,7 +2,6 @@
 id: fc1wxw6g
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/01-31-betrayers-hits-and-misses
 title: Betrayers Hits and Misses
 published: '2005-01-31'
 column_slug: limitedinformation

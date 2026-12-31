@@ -2,7 +2,6 @@
 id: hg9gwe70
 kind: article
 lang: en
-path: /en/articles/arcana/2008/06-02-magic-dossier-mark-purvis
 title: 'Magic Dossier: Mark Purvis'
 published: '2008-06-02'
 column_slug: arcana

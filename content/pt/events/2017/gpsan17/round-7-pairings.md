@@ -2,7 +2,6 @@
 id: qa5x6xxw
 kind: event
 lang: pt
-path: /pt/events/2017/gpsan17/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2017-05-20'
 column_slug: null

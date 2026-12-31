@@ -2,7 +2,6 @@
 id: fncdmm3h
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-11-the-good-stuff
 title: The Good Stuff
 published: '2008-09-11'
 column_slug: feature

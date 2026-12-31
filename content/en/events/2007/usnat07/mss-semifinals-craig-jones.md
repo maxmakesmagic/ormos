@@ -2,7 +2,6 @@
 id: wn92qt9j
 kind: event
 lang: en
-path: /en/events/2007/usnat07/mss-semifinals-craig-jones
 title: 'MSS Semifinals: "CRAIG JONES!"'
 published: null
 column_slug: null

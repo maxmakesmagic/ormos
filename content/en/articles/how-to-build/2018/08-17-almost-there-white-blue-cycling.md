@@ -2,7 +2,6 @@
 id: 4a11jdww
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/08-17-almost-there-white-blue-cycling
 title: 'Almost There: White-Blue Cycling'
 published: '2018-08-17'
 column_slug: how-to-build

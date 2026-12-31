@@ -2,7 +2,6 @@
 id: csjhsrmt
 kind: event
 lang: de
-path: /de/events/2017/gpden17/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-08-19'
 column_slug: null

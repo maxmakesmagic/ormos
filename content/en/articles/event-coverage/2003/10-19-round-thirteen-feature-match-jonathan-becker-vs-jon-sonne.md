@@ -2,7 +2,6 @@
 id: 639tbq1b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-19-round-thirteen-feature-match-jonathan-becker-vs-jon-sonne
 title: 'Round Thirteen Feature Match: Jonathan Becker vs. Jon Sonne'
 published: '2003-10-19'
 column_slug: event-coverage

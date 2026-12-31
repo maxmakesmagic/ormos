@@ -2,7 +2,6 @@
 id: 8d0hyt89
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/05-27-modern-life
 title: Modern Life
 published: '2019-05-27'
 column_slug: makingmagic

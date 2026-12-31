@@ -2,7 +2,6 @@
 id: 55nv3yxt
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/04-25-going-big-and-going-home
 title: Going Big and Going Home
 published: '2013-04-25'
 column_slug: command-tower

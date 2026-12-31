@@ -2,7 +2,6 @@
 id: enrje0yh
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/03-24-the-march-24-2017-update
 title: The March 24, 2017 Update
 published: '2017-03-24'
 column_slug: daily-magic-update

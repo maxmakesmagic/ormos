@@ -2,7 +2,6 @@
 id: caene4b3
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/top-8-profile-franck-canu
 title: 'Top 8 Profile: Franck Canu'
 published: null
 column_slug: null

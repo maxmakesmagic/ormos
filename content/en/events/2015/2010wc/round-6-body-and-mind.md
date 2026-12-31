@@ -2,7 +2,6 @@
 id: 1y2jjpxs
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-6-body-and-mind
 title: 'Round 6: Body and Mind'
 published: '2010-12-09'
 column_slug: null

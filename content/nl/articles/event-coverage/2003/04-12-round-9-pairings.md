@@ -2,7 +2,6 @@
 id: qt8egrsn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/04-12-round-9-pairings
 title: Round 9 Pairings
 published: '2003-04-12'
 column_slug: event-coverage

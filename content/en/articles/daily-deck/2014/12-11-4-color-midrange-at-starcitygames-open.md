@@ -2,7 +2,6 @@
 id: j7w5xszx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-11-4-color-midrange-at-starcitygames-open
 title: 4-Color Midrange at StarCityGames Open
 published: '2014-12-11'
 column_slug: daily-deck

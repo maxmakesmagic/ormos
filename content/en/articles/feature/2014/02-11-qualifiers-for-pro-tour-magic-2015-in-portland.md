@@ -2,7 +2,6 @@
 id: 0p30recn
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-11-qualifiers-for-pro-tour-magic-2015-in-portland
 title: Qualifiers for Pro Tour Magic 2015 in Portland
 published: '2014-02-11'
 column_slug: feature

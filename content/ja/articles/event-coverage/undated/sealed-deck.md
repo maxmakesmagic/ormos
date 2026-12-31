@@ -2,7 +2,6 @@
 id: yyf1f3pr
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/sealed-deck
 title: 'Sealed Deck: 藤田憲一'
 published: null
 column_slug: event-coverage

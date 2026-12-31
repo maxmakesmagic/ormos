@@ -2,7 +2,6 @@
 id: d4f8ayaj
 kind: article
 lang: en
-path: /en/articles/decks/2014/12-11-louis-ballivet
 title: Louis Ballivet
 published: '2014-12-11'
 column_slug: decks

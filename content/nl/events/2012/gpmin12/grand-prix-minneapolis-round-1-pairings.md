@@ -2,7 +2,6 @@
 id: ncda2t85
 kind: event
 lang: nl
-path: /nl/events/2012/gpmin12/grand-prix-minneapolis-round-1-pairings
 title: Grand Prix Minneapolis Round 1 Pairings
 published: '2012-05-19'
 column_slug: null

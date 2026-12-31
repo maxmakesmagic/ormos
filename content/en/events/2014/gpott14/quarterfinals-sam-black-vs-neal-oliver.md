@@ -2,7 +2,6 @@
 id: 23t5eb9p
 kind: event
 lang: en
-path: /en/events/2014/gpott14/quarterfinals-sam-black-vs-neal-oliver
 title: 'QUARTERFINALS: SAM BLACK VS. NEAL OLIVER'
 published: '2014-11-23'
 column_slug: null

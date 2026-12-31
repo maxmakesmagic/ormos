@@ -2,7 +2,6 @@
 id: spyqdk64
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-08-30'
 column_slug: null

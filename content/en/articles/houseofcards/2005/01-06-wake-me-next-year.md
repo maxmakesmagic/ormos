@@ -2,7 +2,6 @@
 id: zr04x08t
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/01-06-wake-me-next-year
 title: Wake Me Next Year
 published: '2005-01-06'
 column_slug: houseofcards

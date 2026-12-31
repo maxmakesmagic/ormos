@@ -2,7 +2,6 @@
 id: ak876z29
 kind: event
 lang: en
-path: /en/events/2008/worlds08/2008-magic-world-championships-feature-photo-essay-worlds-kickoff
 title: '2008 Magic World Championships Feature: Photo Essay - Worlds Kickoff'
 published: null
 column_slug: null

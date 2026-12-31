@@ -2,7 +2,6 @@
 id: n2t2hzzy
 kind: event
 lang: en
-path: /en/events/2021/modern-premier-2014-07-21/modern-premier
 title: Modern Premier
 published: '2014-07-21'
 column_slug: null

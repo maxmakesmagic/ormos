@@ -2,7 +2,6 @@
 id: 2ay08da8
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-12-shard-preview-bant
 title: 'Shard Preview: Bant'
 published: '2008-08-12'
 column_slug: arcana

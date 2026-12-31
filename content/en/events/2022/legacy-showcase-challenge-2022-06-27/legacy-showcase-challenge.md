@@ -2,7 +2,6 @@
 id: 71r2xh24
 kind: event
 lang: en
-path: /en/events/2022/legacy-showcase-challenge-2022-06-27/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2022-06-27'
 column_slug: null

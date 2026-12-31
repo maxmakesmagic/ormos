@@ -2,7 +2,6 @@
 id: vb7d4xaq
 kind: deck
 lang: en
-path: /en/decks/mol176872-vb7d4xaq
 title: Magic Online Premier Event Top 8 Decklists (mol176872)
 published: null
 event_code: null

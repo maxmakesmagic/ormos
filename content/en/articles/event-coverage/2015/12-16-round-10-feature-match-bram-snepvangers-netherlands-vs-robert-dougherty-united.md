@@ -2,7 +2,6 @@
 id: 0159z8b3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-bram-snepvangers-netherlands-vs-robert-dougherty-united
 title: 'Round 10 Feature Match: Bram Snepvangers (Netherlands) vs. Robert Dougherty
   (United States)'
 published: '2015-12-16'

@@ -2,7 +2,6 @@
 id: q51jnw0r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/11-08-round-2-zvi-mowshowitz-vs-gerardo-godinez-estrada
 title: 'Round 2: Zvi Mowshowitz vs. Gerardo Godinez-Estrada'
 published: '2002-11-08'
 column_slug: event-coverage

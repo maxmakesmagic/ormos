@@ -2,7 +2,6 @@
 id: f4nc20x7
 kind: event
 lang: en
-path: /en/events/2012/gpcol12/grand-prix-columbus-round-12-pairings
 title: Grand Prix Columbus Round 12 Pairings
 published: '2012-07-22'
 column_slug: null

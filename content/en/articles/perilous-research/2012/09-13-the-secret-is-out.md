@@ -2,7 +2,6 @@
 id: akn4wp28
 kind: article
 lang: en
-path: /en/articles/perilous-research/2012/09-13-the-secret-is-out
 title: The Secret is Out
 published: '2012-09-13'
 column_slug: perilous-research

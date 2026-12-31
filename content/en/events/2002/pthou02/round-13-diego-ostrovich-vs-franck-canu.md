@@ -2,7 +2,6 @@
 id: 0bhb95zk
 kind: event
 lang: en
-path: /en/events/2002/pthou02/round-13-diego-ostrovich-vs-franck-canu
 title: 'Round 13: Diego Ostrovich vs. Franck Canu'
 published: null
 column_slug: null

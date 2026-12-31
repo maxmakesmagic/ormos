@@ -2,7 +2,6 @@
 id: 1w8xdsqp
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-16-wallpaper-of-the-week-creepy-doll
 title: 'Wallpaper of the Week: Creepy Doll'
 published: '2011-09-16'
 column_slug: arcana

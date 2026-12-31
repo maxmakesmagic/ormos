@@ -2,7 +2,6 @@
 id: adf1wjn5
 kind: event
 lang: it
-path: /it/events/2017/gpbar17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-03-11'
 column_slug: null

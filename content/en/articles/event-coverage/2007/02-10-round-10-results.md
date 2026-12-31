@@ -2,7 +2,6 @@
 id: 89mbc6gy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-10-results
 title: Round 10 Results
 published: '2007-02-10'
 column_slug: event-coverage

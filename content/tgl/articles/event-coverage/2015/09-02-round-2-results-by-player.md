@@ -2,7 +2,6 @@
 id: w0vh5s5h
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-2-results-by-player
 title: Round 2 Results (by Player)
 published: '2015-09-02'
 column_slug: event-coverage

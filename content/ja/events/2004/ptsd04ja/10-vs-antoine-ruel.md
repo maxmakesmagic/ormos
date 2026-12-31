@@ -2,7 +2,6 @@
 id: bbwztrct
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/10-vs-antoine-ruel
 title: ラウンド 10：大礒 正嗣 vs. Antoine Ruel
 published: null
 column_slug: null

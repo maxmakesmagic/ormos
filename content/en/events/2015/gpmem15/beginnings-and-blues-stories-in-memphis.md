@@ -2,7 +2,6 @@
 id: kfkg4fjf
 kind: event
 lang: en
-path: /en/events/2015/gpmem15/beginnings-and-blues-stories-in-memphis
 title: 'Beginnings and Blues: Stories in Memphis'
 published: '2015-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0crxctfm
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/08-11-diving-into-a-shallow-pool
 title: Diving into a Shallow Pool
 published: '2009-08-11'
 column_slug: limitedinformation

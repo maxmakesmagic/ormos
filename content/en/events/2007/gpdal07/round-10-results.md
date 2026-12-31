@@ -2,7 +2,6 @@
 id: mg14hevq
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

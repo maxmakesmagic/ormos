@@ -2,7 +2,6 @@
 id: rnyh5mec
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-trials
 title: Grand Prix Trials
 published: null
 column_slug: event-coverage

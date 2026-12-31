@@ -2,7 +2,6 @@
 id: rbn7rhaq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/04-01-announcing-remix-draft-artifacts-on-mtg-arena
 title: 'Announcing Remix Draft: Artifacts on MTG Arena'
 published: '2024-04-01'
 column_slug: mtg-arena

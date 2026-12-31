@@ -2,7 +2,6 @@
 id: zm19gvmy
 kind: event
 lang: en
-path: /en/events/2006/gpmadi06/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

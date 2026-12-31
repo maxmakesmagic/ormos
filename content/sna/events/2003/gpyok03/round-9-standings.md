@@ -2,7 +2,6 @@
 id: 789tt00s
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

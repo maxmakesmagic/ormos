@@ -2,7 +2,6 @@
 id: 2qfs8cd7
 kind: event
 lang: ind
-path: /ind/events/2003/gpsin03/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

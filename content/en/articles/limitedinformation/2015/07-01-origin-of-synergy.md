@@ -2,7 +2,6 @@
 id: vfvy9ntc
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/07-01-origin-of-synergy
 title: Origin of Synergy
 published: '2015-07-01'
 column_slug: limitedinformation

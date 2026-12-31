@@ -2,7 +2,6 @@
 id: 97bvxp5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-30-grand-prix-new-jersey-round-11-results
 title: Grand Prix New Jersey Round 11 Results
 published: '2002-06-30'
 column_slug: event-coverage

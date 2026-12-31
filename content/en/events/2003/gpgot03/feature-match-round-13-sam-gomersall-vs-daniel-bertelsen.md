@@ -2,7 +2,6 @@
 id: mp7n24mj
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/feature-match-round-13-sam-gomersall-vs-daniel-bertelsen
 title: 'Feature Match Round 13: Sam Gomersall vs. Daniel Bertelsen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: k6e1xx7a
 kind: event
 lang: it
-path: /it/articles/event-coverage/2004/06-12-round-4-pods
 title: Round 4 Pods
 published: '2004-06-12'
 column_slug: event-coverage

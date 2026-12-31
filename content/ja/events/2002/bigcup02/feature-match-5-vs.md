@@ -2,7 +2,6 @@
 id: hkk8en5h
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-5-vs
 title: 'Feature Match ラウンド 5: 石田格 vs 主税功一'
 published: null
 column_slug: null

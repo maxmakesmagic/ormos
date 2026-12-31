@@ -2,7 +2,6 @@
 id: p2qargd9
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/11-30-round-9-results
 title: Round 9 Results
 published: '2006-11-30'
 column_slug: event-coverage

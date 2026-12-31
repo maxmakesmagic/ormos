@@ -2,7 +2,6 @@
 id: hnzvn8av
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 93j3vck2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/01-22-grand-prix-atlanta-2011-white-round-4-results
 title: Grand Prix Atlanta 2011 White Round 4 Results
 published: '2011-01-22'
 column_slug: event-coverage

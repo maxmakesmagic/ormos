@@ -2,7 +2,6 @@
 id: 03045des
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/02-03-havengul-lich
 title: Havengul Lich
 published: '2012-02-03'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 1grx73hg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-20-top-4-teams-of-grand-prix-toronto-2018
 title: Top 4 Teams of Grand Prix Toronto 2018
 published: '2018-05-20'
 column_slug: event-coverage

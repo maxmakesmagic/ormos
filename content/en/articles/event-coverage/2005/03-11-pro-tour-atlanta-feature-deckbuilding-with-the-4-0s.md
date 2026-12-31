@@ -2,7 +2,6 @@
 id: 4k0ybwqx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-pro-tour-atlanta-feature-deckbuilding-with-the-4-0s
 title: 'Pro Tour Atlanta Feature: Deckbuilding with the 4-0s'
 published: '2005-03-11'
 column_slug: event-coverage

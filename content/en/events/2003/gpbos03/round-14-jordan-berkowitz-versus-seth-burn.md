@@ -2,7 +2,6 @@
 id: xe5y8vyp
 kind: event
 lang: en
-path: /en/events/2003/gpbos03/round-14-jordan-berkowitz-versus-seth-burn
 title: 'Round 14: Jordan Berkowitz versus Seth Burn'
 published: null
 column_slug: null

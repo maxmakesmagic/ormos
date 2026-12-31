@@ -2,7 +2,6 @@
 id: p36gqewf
 kind: article
 lang: en
-path: /en/articles/feature/2007/06-11-countdown-to
 title: Countdown to
 published: '2007-06-11'
 column_slug: feature

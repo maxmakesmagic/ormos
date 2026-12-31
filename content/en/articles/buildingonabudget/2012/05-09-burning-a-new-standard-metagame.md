@@ -2,7 +2,6 @@
 id: 1eeh6n1g
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2012/05-09-burning-a-new-standard-metagame
 title: Burning a New Standard Metagame
 published: '2012-05-09'
 column_slug: buildingonabudget

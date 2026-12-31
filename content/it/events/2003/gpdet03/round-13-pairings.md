@@ -2,7 +2,6 @@
 id: g64582bs
 kind: event
 lang: it
-path: /it/events/2003/gpdet03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

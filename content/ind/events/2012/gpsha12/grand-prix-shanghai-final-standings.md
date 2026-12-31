@@ -2,7 +2,6 @@
 id: 7svgje5w
 kind: event
 lang: ind
-path: /ind/events/2012/gpsha12/grand-prix-shanghai-final-standings
 title: Grand Prix Shanghai Final Standings
 published: '2012-07-29'
 column_slug: null

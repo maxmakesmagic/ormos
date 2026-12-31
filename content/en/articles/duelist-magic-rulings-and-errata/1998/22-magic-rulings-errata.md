@@ -2,7 +2,6 @@
 id: 8f5a1566
 kind: article
 lang: en
-path: /en/articles/duelist-magic-rulings-and-errata/1998/22-magic-rulings-errata
 title: Magic Rulings & Errata
 published: '1998'
 column_slug: duelist-magic-rulings-and-errata

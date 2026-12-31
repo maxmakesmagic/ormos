@@ -2,7 +2,6 @@
 id: 313b5pv2
 kind: article
 lang: en
-path: /en/articles/arcana/2004/08-04-ice-age-factoids-and-statistics
 title: Ice Age Factoids and Statistics
 published: '2004-08-04'
 column_slug: arcana

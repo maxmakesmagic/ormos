@@ -2,7 +2,6 @@
 id: 75dtnyn5
 kind: event
 lang: en
-path: /en/events/2015/gpvan16/fact-sheet-grand-prix-vancouver-2016
 title: FACT SHEET GRAND PRIX VANCOUVER 2016
 published: null
 column_slug: null

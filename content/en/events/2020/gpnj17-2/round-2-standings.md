@@ -2,7 +2,6 @@
 id: ekrjy1pb
 kind: event
 lang: en
-path: /en/events/2020/gpnj17-2/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-12-16'
 column_slug: null

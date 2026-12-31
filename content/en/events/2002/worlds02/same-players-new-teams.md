@@ -2,7 +2,6 @@
 id: q6nbdnvz
 kind: event
 lang: en
-path: /en/events/2002/worlds02/same-players-new-teams
 title: Same Players, New Teams
 published: null
 column_slug: null

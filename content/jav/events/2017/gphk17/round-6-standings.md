@@ -2,7 +2,6 @@
 id: 89srw34w
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-10-28'
 column_slug: null

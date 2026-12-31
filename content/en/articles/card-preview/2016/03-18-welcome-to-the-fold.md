@@ -2,7 +2,6 @@
 id: 1mzzys5w
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-18-welcome-to-the-fold
 title: Welcome to the Fold
 published: '2016-03-18'
 column_slug: card-preview

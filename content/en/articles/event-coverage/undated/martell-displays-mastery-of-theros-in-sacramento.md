@@ -2,7 +2,6 @@
 id: kx2k7927
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/martell-displays-mastery-of-theros-in-sacramento
 title: Martell Displays Mastery of Theros in Sacramento
 published: null
 column_slug: event-coverage

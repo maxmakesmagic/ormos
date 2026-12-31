@@ -2,7 +2,6 @@
 id: vegs7ywa
 kind: event
 lang: en
-path: /en/events/2003/singapore03/grand-prix-singapore
 title: Grand Prix - Singapore
 published: null
 column_slug: null

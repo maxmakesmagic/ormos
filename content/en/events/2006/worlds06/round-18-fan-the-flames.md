@@ -2,7 +2,6 @@
 id: jtv6ze7r
 kind: event
 lang: en
-path: /en/events/2006/worlds06/round-18-fan-the-flames
 title: 'Round 18: Fan the Flames'
 published: null
 column_slug: null

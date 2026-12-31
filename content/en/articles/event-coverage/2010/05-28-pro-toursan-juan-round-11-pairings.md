@@ -2,7 +2,6 @@
 id: 93cjdyjy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-28-pro-toursan-juan-round-11-pairings
 title: Pro Tour–San Juan Round 11 Pairings
 published: '2010-05-28'
 column_slug: event-coverage

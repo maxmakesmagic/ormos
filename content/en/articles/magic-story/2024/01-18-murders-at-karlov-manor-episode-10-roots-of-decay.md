@@ -2,7 +2,6 @@
 id: 8eryx8qa
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/01-18-murders-at-karlov-manor-episode-10-roots-of-decay
 title: 'Murders at Karlov Manor | Episode 10: Roots of Decay'
 published: '2024-01-18'
 column_slug: magic-story

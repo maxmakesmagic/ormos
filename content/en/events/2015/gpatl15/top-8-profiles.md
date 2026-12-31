@@ -2,7 +2,6 @@
 id: dxy5x05w
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/top-8-profiles
 title: Top 8 Profiles
 published: '2015-11-16'
 column_slug: null

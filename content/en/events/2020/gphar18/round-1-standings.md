@@ -2,7 +2,6 @@
 id: mgkmd1ty
 kind: event
 lang: en
-path: /en/events/2020/gphar18/round-1-standings
 title: Round 1 Standings
 published: '2018-04-13'
 column_slug: null

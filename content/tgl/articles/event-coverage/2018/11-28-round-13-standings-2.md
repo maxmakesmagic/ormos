@@ -2,7 +2,6 @@
 id: 6fwyt2c0
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2018/11-28-round-13-standings-2
 title: Round 13 Standings
 published: '2018-11-28'
 column_slug: event-coverage

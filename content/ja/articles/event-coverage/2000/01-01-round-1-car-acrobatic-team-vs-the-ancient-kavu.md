@@ -2,7 +2,6 @@
 id: gvbda2rs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-car-acrobatic-team-vs-the-ancient-kavu
 title: 'Round 1: Car Acrobatic Team vs. The Ancient Kavu'
 published: '2000-01-01'
 column_slug: event-coverage

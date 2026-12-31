@@ -2,7 +2,6 @@
 id: wskc6s0r
 kind: event
 lang: nob
-path: /nob/events/2019/gppor18/round-5-pairings
 title: Round 5 Pairings
 published: '2018-12-06'
 column_slug: null

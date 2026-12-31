@@ -2,7 +2,6 @@
 id: z3y3bm6a
 kind: event
 lang: en
-path: /en/events/2022/modern-constructed-league-2015-12-04/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-04'
 column_slug: null

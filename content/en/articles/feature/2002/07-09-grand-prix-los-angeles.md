@@ -2,7 +2,6 @@
 id: vbq9bv3v
 kind: article
 lang: en
-path: /en/articles/feature/2002/07-09-grand-prix-los-angeles
 title: Grand Prix - Los Angeles
 published: '2002-07-09'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: b31c1dz0
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/what-is-the-super-sunday-series
 title: WHAT IS THE SUPER SUNDAY SERIES?
 published: '2015-01-24'
 column_slug: null

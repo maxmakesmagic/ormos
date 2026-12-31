@@ -2,7 +2,6 @@
 id: 22d4znsm
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/06-04-virtual-top-8-in-san-juan
 title: Virtual Top 8 in San Juan
 published: '2010-06-04'
 column_slug: theweekthatwas

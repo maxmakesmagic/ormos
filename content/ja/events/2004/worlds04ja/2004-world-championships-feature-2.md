@@ -2,7 +2,6 @@
 id: gd51cq72
 kind: event
 lang: ja
-path: /ja/events/2004/worlds04ja/2004-world-championships-feature-2
 title: 2004 World Championships Feature
 published: null
 column_slug: null

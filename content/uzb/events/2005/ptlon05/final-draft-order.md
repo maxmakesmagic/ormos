@@ -2,7 +2,6 @@
 id: 2tt55njw
 kind: event
 lang: uzb
-path: /uzb/events/2005/ptlon05/final-draft-order
 title: Final Draft Order
 published: null
 column_slug: null

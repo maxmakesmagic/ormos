@@ -2,7 +2,6 @@
 id: v8jgp2tg
 kind: event
 lang: sna
-path: /sna/events/2020/gpsha17/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2017-11-11'
 column_slug: null

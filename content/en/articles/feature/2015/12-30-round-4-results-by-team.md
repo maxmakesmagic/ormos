@@ -2,7 +2,6 @@
 id: q0r7q0kz
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-30-round-4-results-by-team
 title: Round 4 Results (by Team)
 published: '2015-12-30'
 column_slug: feature

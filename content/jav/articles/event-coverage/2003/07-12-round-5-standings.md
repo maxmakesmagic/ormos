@@ -2,7 +2,6 @@
 id: 2v9rfhvh
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-5-standings
 title: Round 5 Standings
 published: '2003-07-12'
 column_slug: event-coverage

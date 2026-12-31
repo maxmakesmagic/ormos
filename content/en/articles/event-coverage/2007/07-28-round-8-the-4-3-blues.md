@@ -2,7 +2,6 @@
 id: t333jb0g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-28-round-8-the-4-3-blues
 title: 'Round 8: The 4-3 Blues'
 published: '2007-07-28'
 column_slug: event-coverage

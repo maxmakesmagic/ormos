@@ -2,7 +2,6 @@
 id: 66jk1e7w
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-pro-tour-qualifiers-for-pro-tour-oath-of-the-gatewatch
 title: Magic Online Pro Tour Qualifiers for Pro Tour Oath of the Gatewatch
 published: null
 column_slug: magiconline

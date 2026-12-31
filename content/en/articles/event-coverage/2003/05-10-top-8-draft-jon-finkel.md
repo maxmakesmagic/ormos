@@ -2,7 +2,6 @@
 id: e55yhas0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-10-top-8-draft-jon-finkel
 title: 'Top 8 Draft: Jon Finkel'
 published: '2003-05-10'
 column_slug: event-coverage

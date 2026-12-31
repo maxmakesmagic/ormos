@@ -2,7 +2,6 @@
 id: vketx0vg
 kind: article
 lang: en
-path: /en/articles/feature/2023/04-07-march-of-the-machine-release-notes
 title: March of the Machine Release Notes
 published: '2023-04-07'
 column_slug: feature

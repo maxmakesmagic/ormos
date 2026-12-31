@@ -2,7 +2,6 @@
 id: 3hxtwwqg
 kind: article
 lang: en
-path: /en/articles/feature/undated/team-list
 title: Team List
 published: null
 column_slug: feature

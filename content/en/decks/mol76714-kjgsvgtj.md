@@ -2,7 +2,6 @@
 id: kjgsvgtj
 kind: deck
 lang: en
-path: /en/decks/mol76714-kjgsvgtj
 title: Magic Online Premiere Event Top 8 Decklists (mol76714)
 published: null
 event_code: null

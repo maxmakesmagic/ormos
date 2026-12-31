@@ -2,7 +2,6 @@
 id: nwyp5q19
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/10-29-thing-of-many-decks
 title: Thing of Many Decks
 published: '2010-10-29'
 column_slug: latestdevelopments

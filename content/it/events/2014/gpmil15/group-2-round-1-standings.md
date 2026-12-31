@@ -2,7 +2,6 @@
 id: dt8vgtdy
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-1-standings
 title: GROUP 2, ROUND 1 STANDINGS
 published: '2014-12-13'
 column_slug: null

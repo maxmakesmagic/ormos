@@ -2,7 +2,6 @@
 id: s550jts5
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-08-the-great-designer-search-2-essay-questions
 title: 'The Great Designer Search 2: Essay Questions'
 published: '2010-10-08'
 column_slug: greatdesignersearch2

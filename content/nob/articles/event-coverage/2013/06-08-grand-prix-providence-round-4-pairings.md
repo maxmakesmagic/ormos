@@ -2,7 +2,6 @@
 id: 4jh4kcx3
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-4-pairings
 title: Grand Prix Providence Round 4 Pairings
 published: '2013-06-08'
 column_slug: event-coverage

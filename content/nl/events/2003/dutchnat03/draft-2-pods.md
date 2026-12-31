@@ -2,7 +2,6 @@
 id: nkznf2s6
 kind: event
 lang: nl
-path: /nl/events/2003/dutchnat03/draft-2-pods
 title: Draft 2 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m8ks30ts
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-nine-feature-match-joshua-wagener-vs-nate-heiss
 title: 'Round Nine Feature Match: Joshua Wagener vs. Nate Heiss'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: f8dyps5g
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-15-standings
 title: Round 15 Standings
 published: null
 column_slug: null

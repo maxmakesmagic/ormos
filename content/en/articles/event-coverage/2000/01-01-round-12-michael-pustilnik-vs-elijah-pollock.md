@@ -2,7 +2,6 @@
 id: 1pqn735q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-12-michael-pustilnik-vs-elijah-pollock
 title: 'Round 12: Michael Pustilnik vs. Elijah Pollock'
 published: '2000-01-01'
 column_slug: event-coverage

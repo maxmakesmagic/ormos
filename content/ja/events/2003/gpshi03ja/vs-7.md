@@ -2,7 +2,6 @@
 id: n565hzv3
 kind: event
 lang: ja
-path: /ja/events/2003/gpshi03ja/vs-7
 title: '準々決勝: 真木 孝一郎 vs. 佐々木 裕介'
 published: null
 column_slug: null

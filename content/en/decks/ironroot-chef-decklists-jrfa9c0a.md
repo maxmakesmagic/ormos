@@ -2,7 +2,6 @@
 id: jrfa9c0a
 kind: deck
 lang: en
-path: /en/decks/ironroot-chef-decklists-jrfa9c0a
 title: IRONROOT CHEF DECKLISTS
 published: 2014-09-13
 event_code: null

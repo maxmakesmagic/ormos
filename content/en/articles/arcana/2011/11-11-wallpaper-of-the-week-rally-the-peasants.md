@@ -2,7 +2,6 @@
 id: 42ye7y53
 kind: article
 lang: en
-path: /en/articles/arcana/2011/11-11-wallpaper-of-the-week-rally-the-peasants
 title: 'Wallpaper of the Week: Rally the Peasants'
 published: '2011-11-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: s5zs9d3z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/07-29-2007-uk-nationals-announcement
 title: 2007 UK Nationals Announcement
 published: '2006-07-29'
 column_slug: event-coverage

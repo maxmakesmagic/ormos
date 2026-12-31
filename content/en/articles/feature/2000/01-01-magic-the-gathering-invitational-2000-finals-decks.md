@@ -2,7 +2,6 @@
 id: wn4m5wmv
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-magic-the-gathering-invitational-2000-finals-decks
 title: 'Magic: The Gathering Invitational 2000 Finals Decks'
 published: '2000-01-01'
 column_slug: feature

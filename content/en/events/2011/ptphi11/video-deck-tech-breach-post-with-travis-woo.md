@@ -2,7 +2,6 @@
 id: pnp3gs2w
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/video-deck-tech-breach-post-with-travis-woo
 title: 'Video Deck Tech: Breach-Post with Travis Woo'
 published: '2011-09-02'
 column_slug: null

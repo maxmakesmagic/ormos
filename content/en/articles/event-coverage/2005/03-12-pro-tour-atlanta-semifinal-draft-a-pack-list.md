@@ -2,7 +2,6 @@
 id: qnra3c30
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-semifinal-draft-a-pack-list
 title: 'Pro Tour Atlanta: Semifinal Draft A Pack List'
 published: '2005-03-12'
 column_slug: event-coverage

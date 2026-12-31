@@ -2,7 +2,6 @@
 id: h40csenz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-20-round-15-jon-finkel-vs-gary-wise
 title: 'Round 15: Jon Finkel vs. Gary Wise'
 published: '2002-10-20'
 column_slug: event-coverage

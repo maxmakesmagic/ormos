@@ -2,7 +2,6 @@
 id: jtjtwn0f
 kind: event
 lang: en
-path: /en/events/2017/gptur17/top-8-players-of-grand-prix-turin-2017
 title: Top 8 Players of Grand Prix Turin 2017
 published: '2017-09-03'
 column_slug: null

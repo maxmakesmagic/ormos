@@ -2,7 +2,6 @@
 id: cq1w7pav
 kind: event
 lang: de
-path: /de/events/2013/gpoak13/grand-prix-oakland-round-8-pairings
 title: Grand Prix Oakland Round 8 Pairings
 published: '2013-08-24'
 column_slug: null

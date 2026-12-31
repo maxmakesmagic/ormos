@@ -2,7 +2,6 @@
 id: rfnwm669
 kind: article
 lang: en
-path: /en/articles/feature/2006/09-28-gateway-locations
 title: Gateway Locations
 published: '2006-09-28'
 column_slug: feature

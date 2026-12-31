@@ -2,7 +2,6 @@
 id: tbthg03p
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/the-undefeated
 title: The Undefeated
 published: '2016-11-05'
 column_slug: null

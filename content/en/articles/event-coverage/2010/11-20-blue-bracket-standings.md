@@ -2,7 +2,6 @@
 id: 6rrtt27t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-blue-bracket-standings
 title: Blue Bracket - Standings
 published: '2010-11-20'
 column_slug: event-coverage

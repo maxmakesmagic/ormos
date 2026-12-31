@@ -2,7 +2,6 @@
 id: xvmshryq
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-photo-essay
 title: Pro Tour–San Diego Photo Essay
 published: '2010-02-20'
 column_slug: null

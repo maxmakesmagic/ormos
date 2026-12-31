@@ -2,7 +2,6 @@
 id: 2a24qk0j
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-24-wallpaper-of-the-week-fencers-magemark
 title: 'Wallpaper of the Week: Fencer''s Magemark'
 published: '2006-02-24'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3ew1q24p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-6-results
 title: Round 6 Results
 published: '2006-06-16'
 column_slug: event-coverage

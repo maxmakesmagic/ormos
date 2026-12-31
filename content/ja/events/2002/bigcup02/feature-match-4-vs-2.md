@@ -2,7 +2,6 @@
 id: kpb1ca09
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-4-vs-2
 title: 'Feature Match ラウンド 4: 小倉陵 vs 日高歩'
 published: null
 column_slug: null

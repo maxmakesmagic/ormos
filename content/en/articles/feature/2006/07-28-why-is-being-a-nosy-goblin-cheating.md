@@ -2,7 +2,6 @@
 id: 6twgb5kf
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-28-why-is-being-a-nosy-goblin-cheating
 title: Why is being a “Nosy Goblin” cheating?
 published: '2006-07-28'
 column_slug: feature

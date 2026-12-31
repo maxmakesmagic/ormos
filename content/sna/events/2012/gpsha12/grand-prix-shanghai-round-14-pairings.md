@@ -2,7 +2,6 @@
 id: ye51adjf
 kind: event
 lang: sna
-path: /sna/events/2012/gpsha12/grand-prix-shanghai-round-14-pairings
 title: Grand Prix Shanghai Round 14 Pairings
 published: '2012-07-29'
 column_slug: null

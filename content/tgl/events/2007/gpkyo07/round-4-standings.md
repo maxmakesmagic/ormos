@@ -2,7 +2,6 @@
 id: yjb4argp
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkyo07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

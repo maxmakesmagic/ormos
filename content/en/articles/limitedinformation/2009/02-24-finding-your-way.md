@@ -2,7 +2,6 @@
 id: q44wjg2n
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/02-24-finding-your-way
 title: Finding Your Way
 published: '2009-02-24'
 column_slug: limitedinformation

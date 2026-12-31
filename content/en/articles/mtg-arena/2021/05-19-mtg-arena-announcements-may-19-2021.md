@@ -2,7 +2,6 @@
 id: e8m9d0fs
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/05-19-mtg-arena-announcements-may-19-2021
 title: MTG Arena Announcements May 19, 2021
 published: '2021-05-19'
 column_slug: mtg-arena

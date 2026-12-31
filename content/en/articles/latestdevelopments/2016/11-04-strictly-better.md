@@ -2,7 +2,6 @@
 id: wqrw0nmn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/11-04-strictly-better
 title: Strictly Better
 published: '2016-11-04'
 column_slug: latestdevelopments

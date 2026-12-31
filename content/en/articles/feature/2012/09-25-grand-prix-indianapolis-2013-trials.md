@@ -2,7 +2,6 @@
 id: zsdfsrf5
 kind: article
 lang: en
-path: /en/articles/feature/2012/09-25-grand-prix-indianapolis-2013-trials
 title: Grand Prix Indianapolis 2013 Trials
 published: '2012-09-25'
 column_slug: feature

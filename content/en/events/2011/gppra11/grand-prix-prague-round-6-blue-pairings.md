@@ -2,7 +2,6 @@
 id: 6q7gyfxq
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-6-blue-pairings
 title: Grand Prix Prague Round 6 Blue Pairings
 published: '2011-05-21'
 column_slug: null

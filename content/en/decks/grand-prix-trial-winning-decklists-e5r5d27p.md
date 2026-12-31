@@ -2,7 +2,6 @@
 id: e5r5d27p
 kind: deck
 lang: en
-path: /en/decks/grand-prix-trial-winning-decklists-e5r5d27p
 title: Grand Prix Trial Winning Decklists
 published: 2015-10-31
 event_code: null

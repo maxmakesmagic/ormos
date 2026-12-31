@@ -2,7 +2,6 @@
 id: ngdmt22y
 kind: article
 lang: en
-path: /en/articles/top-decks/2010/06-02-all-over-the-place
 title: All Over the Place
 published: '2010-06-02'
 column_slug: top-decks

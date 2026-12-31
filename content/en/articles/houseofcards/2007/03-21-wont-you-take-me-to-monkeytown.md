@@ -2,7 +2,6 @@
 id: j6hn8dy0
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/03-21-wont-you-take-me-to-monkeytown
 title: Won't You Take Me To Monkeytown?
 published: '2007-03-21'
 column_slug: houseofcards

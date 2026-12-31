@@ -2,7 +2,6 @@
 id: g42gj0yv
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2010/12-03-chiba-by-the-dozen
 title: Chiba By The Dozen
 published: '2010-12-03'
 column_slug: theweekthatwas

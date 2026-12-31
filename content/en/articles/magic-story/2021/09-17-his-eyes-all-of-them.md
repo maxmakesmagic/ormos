@@ -2,7 +2,6 @@
 id: b96ghaa8
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/09-17-his-eyes-all-of-them
 title: His Eyes, All of Them
 published: '2021-09-17'
 column_slug: magic-story

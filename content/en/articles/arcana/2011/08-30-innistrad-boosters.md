@@ -2,7 +2,6 @@
 id: b9wwqj4b
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-30-innistrad-boosters
 title: Innistrad Boosters
 published: '2011-08-30'
 column_slug: arcana

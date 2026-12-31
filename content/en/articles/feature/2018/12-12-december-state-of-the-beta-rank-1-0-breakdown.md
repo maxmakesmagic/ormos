@@ -2,7 +2,6 @@
 id: bmjn0fy3
 kind: article
 lang: en
-path: /en/articles/feature/2018/12-12-december-state-of-the-beta-rank-1-0-breakdown
 title: 'December State of the Beta: Rank 1.0 Breakdown'
 published: '2018-12-12'
 column_slug: feature

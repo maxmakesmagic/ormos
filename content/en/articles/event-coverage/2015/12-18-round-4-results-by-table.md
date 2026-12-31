@@ -2,7 +2,6 @@
 id: 3kjacr1c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-4-results-by-table
 title: Round 4 Results by Table
 published: '2015-12-18'
 column_slug: event-coverage

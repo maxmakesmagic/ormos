@@ -2,7 +2,6 @@
 id: 9phsv17g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-02-pro-tourberlin-quarterfinals-not-a-good-sign
 title: 'Pro Tour–Berlin Quarterfinals: Not a Good Sign'
 published: '2008-11-02'
 column_slug: event-coverage

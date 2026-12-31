@@ -2,7 +2,6 @@
 id: 4n7sewd5
 kind: event
 lang: en
-path: /en/events/2018/2018wc/top-4-profiles
 title: Top 4 Profiles
 published: '2018-09-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: n08w7w0v
 kind: event
 lang: it
-path: /it/events/2012/gplyo12/grand-prix-lyon-round-5-green-standings
 title: Grand Prix Lyon Round 5 Green Standings
 published: '2012-11-03'
 column_slug: null

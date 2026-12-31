@@ -2,7 +2,6 @@
 id: 8f6msgk1
 kind: event
 lang: en
-path: /en/events/2014/ptm15/top-5-cards
 title: TOP 5 CARDS
 published: '2014-08-03'
 column_slug: null

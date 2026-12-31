@@ -2,7 +2,6 @@
 id: h1604emx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2012/06-24-grand-prix-yokohamaround-12-results
 title: Grand Prix YokohamaRound 12 Results
 published: '2012-06-24'
 column_slug: event-coverage

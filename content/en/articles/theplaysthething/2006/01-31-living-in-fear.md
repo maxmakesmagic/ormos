@@ -2,7 +2,6 @@
 id: sta39heb
 kind: article
 lang: en
-path: /en/articles/theplaysthething/2006/01-31-living-in-fear
 title: Living in Fear
 published: '2006-01-31'
 column_slug: theplaysthething

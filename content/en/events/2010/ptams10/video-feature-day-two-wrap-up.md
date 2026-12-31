@@ -2,7 +2,6 @@
 id: yt4zmtjy
 kind: event
 lang: en
-path: /en/events/2010/ptams10/video-feature-day-two-wrap-up
 title: 'Video Feature: Day Two Wrap-up'
 published: '2010-09-04'
 column_slug: null

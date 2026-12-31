@@ -2,7 +2,6 @@
 id: vezq8nfr
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/06-21-invasion-block-sealed-deck-tournament-vi
 title: Invasion Block Sealed Deck Tournament VI
 published: '2006-06-21'
 column_slug: magiconline

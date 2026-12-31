@@ -2,7 +2,6 @@
 id: vztjv6hw
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-25-prepare-for-fright-and-delight-with-secret-lairs-spookydrop
 title: Prepare for Fright and Delight with Secret Lair's Spookydrop!
 published: '2023-09-25'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: xrbm7kyb
 kind: event
 lang: en
-path: /en/events/2016/gplon16/sealed-deck-recap-with-neil-rigby-and-pascal-maynard
 title: Sealed Deck Recap with Neil Rigby and Pascal Maynard
 published: '2016-10-09'
 column_slug: null

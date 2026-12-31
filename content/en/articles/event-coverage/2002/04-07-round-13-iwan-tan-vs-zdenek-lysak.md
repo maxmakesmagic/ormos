@@ -2,7 +2,6 @@
 id: nvxg9mr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-round-13-iwan-tan-vs-zdenek-lysak
 title: 'Round 13: Iwan Tan vs. Zdenek Lysák'
 published: '2002-04-07'
 column_slug: event-coverage

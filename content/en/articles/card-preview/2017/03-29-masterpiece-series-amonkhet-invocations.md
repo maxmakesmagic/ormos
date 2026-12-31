@@ -2,7 +2,6 @@
 id: hbye77rs
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/03-29-masterpiece-series-amonkhet-invocations
 title: 'Masterpiece Series: Amonkhet Invocations'
 published: '2017-03-29'
 column_slug: card-preview

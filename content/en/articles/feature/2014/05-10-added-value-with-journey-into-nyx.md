@@ -2,7 +2,6 @@
 id: f021q3s7
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-added-value-with-journey-into-nyx
 title: ADDED VALUE WITH JOURNEY INTO NYX
 published: '2014-05-10'
 column_slug: feature

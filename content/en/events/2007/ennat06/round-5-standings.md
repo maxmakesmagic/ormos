@@ -2,7 +2,6 @@
 id: tpenwr8v
 kind: event
 lang: en
-path: /en/events/2007/ennat06/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

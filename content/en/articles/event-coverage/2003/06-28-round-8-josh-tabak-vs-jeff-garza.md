@@ -2,7 +2,6 @@
 id: bcc7w51j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-8-josh-tabak-vs-jeff-garza
 title: 'Round 8: Josh Tabak vs. Jeff Garza'
 published: '2003-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: eszzmnfy
 kind: deck
 lang: en
-path: /en/decks/mol261264-eszzmnfy
 title: Magic Online Premier Event Top 8 Decklists (mol261264)
 published: null
 event_code: null

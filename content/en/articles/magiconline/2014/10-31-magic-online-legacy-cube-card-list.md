@@ -2,7 +2,6 @@
 id: kbp0kznn
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-31-magic-online-legacy-cube-card-list
 title: Magic Online Legacy Cube Card List
 published: '2014-10-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 9nj77ncm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-24-finals-jonathan-smithers-vs-brad-nelson
 title: Finals - Jonathan Smithers vs. Brad Nelson
 published: '2010-10-24'
 column_slug: event-coverage

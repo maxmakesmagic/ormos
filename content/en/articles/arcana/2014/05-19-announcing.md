@@ -2,7 +2,6 @@
 id: 9167cp4n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-19-announcing
 title: Announcing
 published: '2014-05-19'
 column_slug: arcana

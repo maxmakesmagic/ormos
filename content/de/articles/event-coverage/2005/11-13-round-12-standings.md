@@ -2,7 +2,6 @@
 id: a375qrnq
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/11-13-round-12-standings
 title: Round 12 Standings
 published: '2005-11-13'
 column_slug: event-coverage

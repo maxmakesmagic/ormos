@@ -2,7 +2,6 @@
 id: ynh0xs3p
 kind: deck
 lang: en
-path: /en/decks/mol496237-ynh0xs3p
 title: Magic Online Premier Event Top 8 Decklists (mol496237)
 published: null
 event_code: null

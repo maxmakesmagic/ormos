@@ -2,7 +2,6 @@
 id: qyb24wa3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-23-grand-prix-vancouverround-9-standings
 title: Grand Prix VancouverRound 9 Standings
 published: '2012-06-23'
 column_slug: event-coverage

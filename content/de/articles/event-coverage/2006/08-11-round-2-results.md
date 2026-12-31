@@ -2,7 +2,6 @@
 id: kgk9rra9
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-2-results
 title: Round 2 Results
 published: '2006-08-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 3ww8b5j7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-08-miraris-wake
 title: Mirari's Wake
 published: '2008-09-08'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: kz0q28rp
 kind: event
 lang: en
-path: /en/events/2015/2010wc/public-events-thursday-ptq-scars-of-mirrodin-booster-draft-top-8
 title: 'Public Events: Thursday PTQ, Scars of Mirrodin Booster Draft Top 8'
 published: '2010-12-11'
 column_slug: null

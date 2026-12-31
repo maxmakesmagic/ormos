@@ -2,7 +2,6 @@
 id: d41jxqfm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1819-point-pioneer-decks-from-players-tour-brussels-2020
 title: 18–19 Point Pioneer Decks from Players Tour Brussels 2020
 published: null
 column_slug: event-coverage

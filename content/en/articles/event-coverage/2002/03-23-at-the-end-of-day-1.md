@@ -2,7 +2,6 @@
 id: 25d2jdh3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-23-at-the-end-of-day-1
 title: At the End of Day 1
 published: '2002-03-23'
 column_slug: event-coverage

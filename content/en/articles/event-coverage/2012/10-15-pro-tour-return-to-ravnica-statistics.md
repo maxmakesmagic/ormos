@@ -2,7 +2,6 @@
 id: y18qbhf0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-15-pro-tour-return-to-ravnica-statistics
 title: Pro Tour Return to Ravnica Statistics
 published: '2012-10-15'
 column_slug: event-coverage

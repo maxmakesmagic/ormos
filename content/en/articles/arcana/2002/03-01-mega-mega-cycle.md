@@ -2,7 +2,6 @@
 id: tb2p9rm5
 kind: article
 lang: en
-path: /en/articles/arcana/2002/03-01-mega-mega-cycle
 title: Mega-Mega-Cycle
 published: '2002-03-01'
 column_slug: arcana

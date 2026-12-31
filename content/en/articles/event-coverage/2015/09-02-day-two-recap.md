@@ -2,7 +2,6 @@
 id: bzeyv6kk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-day-two-recap
 title: Day Two Recap
 published: '2015-09-02'
 column_slug: event-coverage

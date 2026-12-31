@@ -2,7 +2,6 @@
 id: 0xcm4kxw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-23-the-judges
 title: The Judges
 published: '2004-03-23'
 column_slug: event-coverage

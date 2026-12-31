@@ -2,7 +2,6 @@
 id: ghwdn1w1
 kind: deck
 lang: en
-path: /en/decks/mol248682-ghwdn1w1
 title: Magic Online Premier Event Top 8 Decklists (mol248682)
 published: null
 event_code: null

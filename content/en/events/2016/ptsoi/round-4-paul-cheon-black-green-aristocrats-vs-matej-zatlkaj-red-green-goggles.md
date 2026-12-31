@@ -2,7 +2,6 @@
 id: wsje0rsx
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/round-4-paul-cheon-black-green-aristocrats-vs-matej-zatlkaj-red-green-goggles
 title: 'Round 4: Paul Cheon (Black-Green Aristocrats) vs. Matej Zatlkaj (Red-Green
   Goggles Ramp)'
 published: '2016-04-22'

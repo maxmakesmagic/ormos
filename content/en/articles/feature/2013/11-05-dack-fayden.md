@@ -2,7 +2,6 @@
 id: 28x2bjmn
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-05-dack-fayden
 title: DACK FAYDEN
 published: '2013-11-05'
 column_slug: feature

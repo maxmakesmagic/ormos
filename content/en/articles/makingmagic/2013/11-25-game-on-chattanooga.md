@@ -2,7 +2,6 @@
 id: hrr08swp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-25-game-on-chattanooga
 title: Game On Chattanooga
 published: '2013-11-25'
 column_slug: makingmagic

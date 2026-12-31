@@ -2,7 +2,6 @@
 id: az9ctseg
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-10-16'
 column_slug: null

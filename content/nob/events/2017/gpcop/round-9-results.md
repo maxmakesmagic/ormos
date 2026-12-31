@@ -2,7 +2,6 @@
 id: rfp0g5n6
 kind: event
 lang: nob
-path: /nob/events/2017/gpcop/round-9-results
 title: ROUND 9 RESULTS
 published: '2017-05-27'
 column_slug: null

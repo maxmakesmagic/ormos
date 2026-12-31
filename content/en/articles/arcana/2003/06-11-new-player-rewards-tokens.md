@@ -2,7 +2,6 @@
 id: bp03910c
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-11-new-player-rewards-tokens
 title: New Player Rewards tokens
 published: '2003-06-11'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 7axpn6z4
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-13-pairings
 title: Round 13 Pairings
 published: null
 column_slug: null

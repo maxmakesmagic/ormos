@@ -2,7 +2,6 @@
 id: 8k8rhf6s
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/01-25-2018-nationals-and-world-magic-cup-dates-and-formats
 title: 2018 Nationals and World Magic Cup Dates and Formats
 published: '2018-01-25'
 column_slug: organized-play

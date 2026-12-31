@@ -2,7 +2,6 @@
 id: gjh25dv7
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/03-06-full-circle-6
 title: Full Circle
 published: '2007-03-06'
 column_slug: limitedinformation

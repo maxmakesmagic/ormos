@@ -2,7 +2,6 @@
 id: r9f7z574
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-standings-round-1
 title: Standings Round 1
 published: '2012-02-10'
 column_slug: event-coverage

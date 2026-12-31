@@ -2,7 +2,6 @@
 id: h7q1rbw9
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-01-shirei-shizos-caretaker-2
 title: Shirei, Shizo's Caretaker
 published: '2005-02-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ffs68qzg
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/round-7-les-plus-nas-vs-unusual-suspects
 title: 'Round 7: Les Plus Nas vs. Unusual Suspects'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0b0r7e97
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/round-13-a-handful-of-gas
 title: 'Round 13: A Handful of Gas'
 published: '2011-02-11'
 column_slug: null

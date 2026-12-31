@@ -2,7 +2,6 @@
 id: 1jj162zk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/channel-fireball-ice-2016-17-team-series
 title: Channel Fireball Ice | 2016-17 Team Series
 published: null
 column_slug: event-coverage

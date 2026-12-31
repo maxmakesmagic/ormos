@@ -2,7 +2,6 @@
 id: pthw614r
 kind: event
 lang: it
-path: /it/events/2016/gppra16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-06-12'
 column_slug: null

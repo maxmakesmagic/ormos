@@ -2,7 +2,6 @@
 id: 0w9kq3rn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-26-round-14-feature-match
 title: 'Round 14 Feature Match:'
 published: '2003-10-26'
 column_slug: event-coverage

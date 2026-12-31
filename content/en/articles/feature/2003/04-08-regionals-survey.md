@@ -2,7 +2,6 @@
 id: 4c7zm1ga
 kind: article
 lang: en
-path: /en/articles/feature/2003/04-08-regionals-survey
 title: Regionals Survey
 published: '2003-04-08'
 column_slug: feature

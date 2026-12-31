@@ -2,7 +2,6 @@
 id: y4x2abpa
 kind: event
 lang: en
-path: /en/events/2022/pauper-league-2020-02-12/pauper-league
 title: Pauper League
 published: '2020-02-12'
 column_slug: null

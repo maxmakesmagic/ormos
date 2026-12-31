@@ -2,7 +2,6 @@
 id: amzaqzhm
 kind: event
 lang: en
-path: /en/events/2002/fpt/fantasy-pro-tour-results
 title: Fantasy Pro Tour Results
 published: '2002-03-19'
 column_slug: null

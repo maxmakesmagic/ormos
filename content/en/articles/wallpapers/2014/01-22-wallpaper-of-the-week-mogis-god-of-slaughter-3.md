@@ -2,7 +2,6 @@
 id: z3d56kpk
 kind: article
 lang: en
-path: /en/articles/wallpapers/2014/01-22-wallpaper-of-the-week-mogis-god-of-slaughter-3
 title: 'Wallpaper of the Week: Mogis, God of Slaughter'
 published: '2014-01-22'
 column_slug: wallpapers

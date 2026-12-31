@@ -2,7 +2,6 @@
 id: 1beb860h
 kind: article
 lang: en
-path: /en/articles/decks/2014/02-03-ben-stark-valakut
 title: Ben Stark - Valakut
 published: '2014-02-03'
 column_slug: decks

@@ -2,7 +2,6 @@
 id: tjfvtpv1
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-01-som-block-constructed-daily-202274611
 title: 'SOM Block Constructed Daily #202274611'
 published: '2011-02-01'
 column_slug: magic-online-results

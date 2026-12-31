@@ -2,7 +2,6 @@
 id: bpnznb2p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-16-battle-pod
 title: Battle Pod
 published: '2012-08-16'
 column_slug: daily-deck

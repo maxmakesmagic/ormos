@@ -2,7 +2,6 @@
 id: gg2qxyt7
 kind: article
 lang: en
-path: /en/articles/how-to-build/2016/03-25-new-standard-synergies
 title: New Standard Synergies
 published: '2016-03-25'
 column_slug: how-to-build

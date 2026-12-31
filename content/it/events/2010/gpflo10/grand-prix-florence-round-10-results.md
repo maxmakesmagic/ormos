@@ -2,7 +2,6 @@
 id: hp8ymkfj
 kind: event
 lang: it
-path: /it/events/2010/gpflo10/grand-prix-florence-round-10-results
 title: Grand Prix-Florence Round 10 Results
 published: '2010-11-28'
 column_slug: null

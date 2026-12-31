@@ -2,7 +2,6 @@
 id: f9es58r4
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/05-25-qualify-for-pro-tour-battle-for-zendikar
 title: Qualify For Pro Tour Battle For Zendikar
 published: '2015-05-25'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: xkrgqmak
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-01-grand-prixflorence-champion
 title: Grand Prix–Florence Champion
 published: '2010-12-01'
 column_slug: feature

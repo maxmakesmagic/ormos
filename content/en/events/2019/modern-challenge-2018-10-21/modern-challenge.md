@@ -2,7 +2,6 @@
 id: ebchecc7
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-10-21/modern-challenge
 title: Modern Challenge
 published: '2018-10-21'
 column_slug: null

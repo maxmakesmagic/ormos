@@ -2,7 +2,6 @@
 id: 8fxwzg7a
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-8-pairings
 title: Pro Tour Nagoya Round 8 Pairings
 published: '2011-06-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdeq2yws
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/06-17-behind-the-scenes-of-designing-jumpstart
 title: Behind the Scenes of Designing Jumpstart
 published: '2020-06-17'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: mry7fa0v
 kind: event
 lang: de
-path: /de/events/2007/07summerofmagic-eu/summer-of-magic-europe
 title: Der europäische Magische Sommer
 published: null
 column_slug: null

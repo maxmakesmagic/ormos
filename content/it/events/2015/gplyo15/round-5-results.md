@@ -2,7 +2,6 @@
 id: cb3m1mff
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-5-results
 title: Round 5 Results
 published: '2015-10-31'
 column_slug: null

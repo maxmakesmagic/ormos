@@ -2,7 +2,6 @@
 id: a99sgmnn
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-06-the-hero-of-iroas
 title: The Hero of Iroas
 published: '2014-03-06'
 column_slug: feature

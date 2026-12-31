@@ -2,7 +2,6 @@
 id: hv8sfpat
 kind: event
 lang: en
-path: /en/events/2016/gpatl16/round-1-pairings
 title: ROUND 1 PAIRINGS
 published: '2016-10-08'
 column_slug: null

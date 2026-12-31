@@ -2,7 +2,6 @@
 id: 4fb9sgaz
 kind: event
 lang: it
-path: /it/events/2016/gpwar16/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-10-29'
 column_slug: null

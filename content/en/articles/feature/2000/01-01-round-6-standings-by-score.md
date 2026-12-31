@@ -2,7 +2,6 @@
 id: p96vcamg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-6-standings-by-score
 title: Round 6 Standings (by Score)
 published: '2000-01-01'
 column_slug: feature

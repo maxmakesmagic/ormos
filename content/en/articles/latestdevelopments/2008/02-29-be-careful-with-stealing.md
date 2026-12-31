@@ -2,7 +2,6 @@
 id: 6nbh03rn
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/02-29-be-careful-with-stealing
 title: Be Careful with Stealing
 published: '2008-02-29'
 column_slug: latestdevelopments

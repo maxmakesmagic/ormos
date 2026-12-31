@@ -2,7 +2,6 @@
 id: qkc0w2qc
 kind: event
 lang: en
-path: /en/events/2015/gpkyo15/grand-prix-kyoto-2015-photo-journal
 title: Grand Prix Kyōto 2015 Photo Journal
 published: '2015-04-18'
 column_slug: null

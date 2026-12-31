@@ -2,7 +2,6 @@
 id: bf12cw5k
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-bob-maher-jr-vs-chris-benafel
 title: 'Round 4: Bob Maher, Jr. vs. Chris Benafel'
 published: null
 column_slug: event-coverage

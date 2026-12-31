@@ -2,7 +2,6 @@
 id: e2sndtja
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpshi08/round-16-results
 title: Round 16 Results
 published: null
 column_slug: null

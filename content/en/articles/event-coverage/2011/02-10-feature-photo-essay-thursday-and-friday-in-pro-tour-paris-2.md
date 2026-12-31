@@ -2,7 +2,6 @@
 id: rv9g0pen
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/02-10-feature-photo-essay-thursday-and-friday-in-pro-tour-paris-2
 title: 'Feature: Photo Essay - Thursday and Friday in Pro Tour Paris'
 published: '2011-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2pgdf4y7
 kind: article
 lang: en
-path: /en/articles/arcana/2002/01-02-torment-product-images
 title: Torment Product Images
 published: '2002-01-02'
 column_slug: arcana

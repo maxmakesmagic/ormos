@@ -2,7 +2,6 @@
 id: jkaadvk5
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-12-why-judging-at-the-pro-tour-is-worthwhile
 title: Why judging at the Pro Tour is worthwhile
 published: '2005-01-12'
 column_slug: feature

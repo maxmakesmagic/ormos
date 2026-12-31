@@ -2,7 +2,6 @@
 id: sp0z9vp1
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-7-results
 title: ROUND 7 RESULTS
 published: '2015-05-02'
 column_slug: null

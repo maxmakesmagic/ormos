@@ -2,7 +2,6 @@
 id: a2zjjybh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-quarterfinal-rich-kraupa-vs-seth-manfield
 title: Quarterfinal - Rich Kraupa vs. Seth Manfield
 published: '2013-12-01'
 column_slug: event-coverage

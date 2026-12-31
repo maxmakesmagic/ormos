@@ -2,7 +2,6 @@
 id: 3bvtydhy
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/11-14-magic-online-announcements-november-14-2017
 title: Magic Online Announcements November 14, 2017
 published: '2017-11-14'
 column_slug: magiconline

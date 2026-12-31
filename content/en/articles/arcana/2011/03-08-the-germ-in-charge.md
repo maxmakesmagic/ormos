@@ -2,7 +2,6 @@
 id: b8cjs88c
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-08-the-germ-in-charge
 title: The Germ in Charge
 published: '2011-03-08'
 column_slug: arcana

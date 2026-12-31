@@ -2,7 +2,6 @@
 id: x459npng
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-25-round-4-standings
 title: Round 4 Standings
 published: '2003-10-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7pcqfwse
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-03-14'
 column_slug: null

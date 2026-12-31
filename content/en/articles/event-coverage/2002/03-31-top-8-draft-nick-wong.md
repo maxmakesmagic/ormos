@@ -2,7 +2,6 @@
 id: ykqr1a2k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-31-top-8-draft-nick-wong
 title: 'Top 8 Draft: Nick Wong'
 published: '2002-03-31'
 column_slug: event-coverage

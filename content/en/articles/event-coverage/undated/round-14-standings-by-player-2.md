@@ -2,7 +2,6 @@
 id: ke44779s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-standings-by-player-2
 title: Round 14 Standings (by Player)
 published: null
 column_slug: event-coverage

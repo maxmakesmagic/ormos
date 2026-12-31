@@ -2,7 +2,6 @@
 id: pe7qsbwr
 kind: event
 lang: en
-path: /en/events/2015/modern-constructed-league-2015-12-09/modern-constructed-league
 title: Modern Constructed League
 published: '2015-12-09'
 column_slug: null

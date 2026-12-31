@@ -2,7 +2,6 @@
 id: dm95xj8w
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/06-15-core-set-2019-planeswalker-deck-lists
 title: Core Set 2019 Planeswalker Deck Lists
 published: '2018-06-15'
 column_slug: card-preview

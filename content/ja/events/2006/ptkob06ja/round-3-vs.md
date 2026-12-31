@@ -2,7 +2,6 @@
 id: g8t6dteh
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-3-vs
 title: 'Round 3: 逢坂 有祐(東京) vs. 岡本 尋(愛知)'
 published: null
 column_slug: null

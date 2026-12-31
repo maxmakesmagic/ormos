@@ -2,7 +2,6 @@
 id: 14h3ntx9
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-06-28'
 column_slug: null

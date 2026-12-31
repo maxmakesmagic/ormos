@@ -2,7 +2,6 @@
 id: 2f3gznmc
 kind: event
 lang: it
-path: /it/events/2007/itnat07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

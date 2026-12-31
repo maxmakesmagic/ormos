@@ -2,7 +2,6 @@
 id: kfgk874e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-grand-prix-lisbon-introduction
 title: Grand Prix Lisbon Introduction
 published: '2000-01-01'
 column_slug: event-coverage

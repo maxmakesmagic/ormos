@@ -2,7 +2,6 @@
 id: 6sgkj0z1
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-13-grand-prix-minneapolis-2014-trials
 title: Grand Prix Minneapolis 2014 Trials
 published: '2013-11-13'
 column_slug: feature

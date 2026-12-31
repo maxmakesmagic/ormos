@@ -2,7 +2,6 @@
 id: 50cynh8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-26-regionals-tech-noir
 title: 'Regionals Tech: Noir'
 published: '2002-03-26'
 column_slug: event-coverage

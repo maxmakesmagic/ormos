@@ -2,7 +2,6 @@
 id: qjc984v0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-16-round-3-standings
 title: Round 3 Standings
 published: '2006-06-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nndpzvce
 kind: article
 lang: en
-path: /en/articles/feature/2010/12-06-draft-simulator-12-06-2010
 title: 'Draft Simulator: 12/06/2010'
 published: '2010-12-06'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: hzafxwt1
 kind: article
 lang: en
-path: /en/articles/play-design/2017/07-28-ffl-101-how-we-build-decks
 title: 'FFL 101: How We Build Decks'
 published: '2017-07-28'
 column_slug: play-design

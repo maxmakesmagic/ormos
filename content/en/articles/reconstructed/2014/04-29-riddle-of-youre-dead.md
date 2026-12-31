@@ -2,7 +2,6 @@
 id: 260d47e6
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/04-29-riddle-of-youre-dead
 title: Riddle of… You're Dead!
 published: '2014-04-29'
 column_slug: reconstructed

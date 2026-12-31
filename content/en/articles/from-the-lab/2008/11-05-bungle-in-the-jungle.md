@@ -2,7 +2,6 @@
 id: 9wz3s6r3
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/11-05-bungle-in-the-jungle
 title: Bungle in the Jungle
 published: '2008-11-05'
 column_slug: from-the-lab

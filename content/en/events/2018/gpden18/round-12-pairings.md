@@ -2,7 +2,6 @@
 id: j627ayf7
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-12-pairings
 title: Round 12 Pairings
 published: '2018-10-11'
 column_slug: null

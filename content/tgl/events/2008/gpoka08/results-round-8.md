@@ -2,7 +2,6 @@
 id: 23bsnrzq
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/results-round-8
 title: Results Round 8
 published: '2008-11-21'
 column_slug: null

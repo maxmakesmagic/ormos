@@ -2,7 +2,6 @@
 id: mgafy9xz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-01-grand-prix-melbourne-round-10-pairings
 title: Grand Prix Melbourne Round 10 Pairings
 published: '2012-04-01'
 column_slug: event-coverage

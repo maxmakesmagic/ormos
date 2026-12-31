@@ -2,7 +2,6 @@
 id: 6dybkzqp
 kind: event
 lang: en
-path: /en/events/2015/gpsha15/semifinals-hu-jin-red-green-devotion-vs-devsharan-singh-green-red-dragons
 title: 'Semifinals: Hu Jin (Red Green Devotion) vs. Devsharan Singh (Green Red Dragons)'
 published: '2015-05-17'
 column_slug: null

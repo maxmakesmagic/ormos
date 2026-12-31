@@ -2,7 +2,6 @@
 id: 9wfmfjcc
 kind: article
 lang: en
-path: /en/articles/arcana/2004/03-29-lexicon-darksteel-edition
 title: 'Lexicon: Darksteel Edition'
 published: '2004-03-29'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2qjnzj2a
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/martin-juza-hall-of-fame-top-players
 title: MARTIN JŮZA - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

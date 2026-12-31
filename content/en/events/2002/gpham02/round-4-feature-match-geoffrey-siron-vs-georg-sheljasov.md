@@ -2,7 +2,6 @@
 id: rtw54vex
 kind: event
 lang: en
-path: /en/events/2002/gpham02/round-4-feature-match-geoffrey-siron-vs-georg-sheljasov
 title: 'Round 4 Feature Match: Geoffrey Siron vs Georg Sheljasov'
 published: null
 column_slug: null

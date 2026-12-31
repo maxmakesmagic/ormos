@@ -2,7 +2,6 @@
 id: 1p5chxh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/01-10-torment-card-preview-cabal-coffers
 title: 'Torment Card Preview: Cabal Coffers'
 published: '2002-01-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: csr6ay44
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-csr6ay44
 title: TOP 8 DECKLISTS
 published: 2014-10-12
 event_code: null

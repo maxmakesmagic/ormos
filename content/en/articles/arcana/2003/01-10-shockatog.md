@@ -2,7 +2,6 @@
 id: g0cjckar
 kind: article
 lang: en
-path: /en/articles/arcana/2003/01-10-shockatog
 title: Shockatog
 published: '2003-01-10'
 column_slug: arcana

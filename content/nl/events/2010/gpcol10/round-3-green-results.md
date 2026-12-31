@@ -2,7 +2,6 @@
 id: a6h6v3s3
 kind: event
 lang: nl
-path: /nl/events/2010/gpcol10/round-3-green-results
 title: Round 3 Green Results
 published: '2010-07-31'
 column_slug: null

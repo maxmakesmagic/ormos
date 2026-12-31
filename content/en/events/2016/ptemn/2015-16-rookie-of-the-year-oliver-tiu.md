@@ -2,7 +2,6 @@
 id: ffqcpjmj
 kind: event
 lang: en
-path: /en/events/2016/ptemn/2015-16-rookie-of-the-year-oliver-tiu
 title: '2015-16 Rookie of the Year: Oliver Tiu'
 published: '2016-08-07'
 column_slug: null

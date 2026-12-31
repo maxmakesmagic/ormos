@@ -2,7 +2,6 @@
 id: qjb1gemf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-25-grand-prix-kuala-lumpur-round-14-results
 title: Grand Prix Kuala Lumpur Round 14 Results
 published: '2012-03-25'
 column_slug: event-coverage

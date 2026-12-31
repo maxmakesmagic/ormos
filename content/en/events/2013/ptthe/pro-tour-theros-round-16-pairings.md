@@ -2,7 +2,6 @@
 id: 6bta0wxw
 kind: event
 lang: en
-path: /en/events/2013/ptthe/pro-tour-theros-round-16-pairings
 title: Pro Tour Theros Round 16 Pairings
 published: '2013-10-12'
 column_slug: null

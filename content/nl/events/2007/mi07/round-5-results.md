@@ -2,7 +2,6 @@
 id: 7pf9rcw6
 kind: event
 lang: nl
-path: /nl/events/2007/mi07/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

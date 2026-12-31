@@ -2,7 +2,6 @@
 id: jn7aehxf
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2016-10-15'
 column_slug: null

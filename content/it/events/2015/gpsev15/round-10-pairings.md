@@ -2,7 +2,6 @@
 id: 3gkbbpv7
 kind: event
 lang: it
-path: /it/events/2015/gpsev15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-02-15'
 column_slug: null

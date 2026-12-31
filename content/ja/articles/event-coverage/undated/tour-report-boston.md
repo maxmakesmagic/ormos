@@ -2,7 +2,6 @@
 id: zbw4sz44
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/tour-report-boston
 title: Tour Report:Boston
 published: null
 column_slug: event-coverage

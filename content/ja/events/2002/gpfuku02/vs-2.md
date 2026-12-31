@@ -2,7 +2,6 @@
 id: f4ber8sp
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/vs-2
 title: 準々決勝：森田雅彦 vs 佐々木佑介
 published: null
 column_slug: null

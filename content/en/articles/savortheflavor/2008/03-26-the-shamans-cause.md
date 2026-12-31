@@ -2,7 +2,6 @@
 id: e50d0ad2
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/03-26-the-shamans-cause
 title: The Shaman's Cause
 published: '2008-03-26'
 column_slug: savortheflavor

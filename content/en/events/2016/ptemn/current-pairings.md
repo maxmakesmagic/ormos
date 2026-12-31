@@ -2,7 +2,6 @@
 id: yt2v03ck
 kind: event
 lang: en
-path: /en/events/2016/ptemn/current-pairings
 title: Current Pairings
 published: '2016-08-06'
 column_slug: null

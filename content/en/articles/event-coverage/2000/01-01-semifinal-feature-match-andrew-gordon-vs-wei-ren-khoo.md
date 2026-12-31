@@ -2,7 +2,6 @@
 id: q6yfnhgw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-semifinal-feature-match-andrew-gordon-vs-wei-ren-khoo
 title: 'Semifinal Feature Match: Andrew Gordon vs. Wei Ren Khoo'
 published: '2000-01-01'
 column_slug: event-coverage

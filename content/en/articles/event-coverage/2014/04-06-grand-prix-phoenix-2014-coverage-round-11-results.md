@@ -2,7 +2,6 @@
 id: 8fbe638b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-06-grand-prix-phoenix-2014-coverage-round-11-results
 title: Grand Prix Phoenix 2014 Coverage Round 11 Results
 published: '2014-04-06'
 column_slug: event-coverage

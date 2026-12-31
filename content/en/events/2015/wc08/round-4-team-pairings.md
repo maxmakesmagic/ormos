@@ -2,7 +2,6 @@
 id: 9m6ncwqf
 kind: event
 lang: en
-path: /en/events/2015/wc08/round-4-team-pairings
 title: Round 4 Team Pairings
 published: '2008-12-13'
 column_slug: null

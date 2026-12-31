@@ -2,7 +2,6 @@
 id: fh3zm01k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-18-round-8-pods
 title: Round 8 Pods
 published: '2006-03-18'
 column_slug: event-coverage

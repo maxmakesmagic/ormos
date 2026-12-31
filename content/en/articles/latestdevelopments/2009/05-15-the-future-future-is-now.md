@@ -2,7 +2,6 @@
 id: jrv3f182
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2009/05-15-the-future-future-is-now
 title: The Future Future is Now
 published: '2009-05-15'
 column_slug: latestdevelopments

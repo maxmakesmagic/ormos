@@ -2,7 +2,6 @@
 id: k3w7sx6p
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/setting-the-scene-draft-archetypes
 title: Setting the Scene – Draft Archetypes
 published: '2016-07-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yfj53gq5
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/10-14-wallpaper-of-the-week-maro
 title: 'Wallpaper of the Week: Maro'
 published: '2005-10-14'
 column_slug: wallpapers

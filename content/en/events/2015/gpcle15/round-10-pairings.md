@@ -2,7 +2,6 @@
 id: pkg6zx1h
 kind: event
 lang: en
-path: /en/events/2015/gpcle15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-03-15'
 column_slug: null

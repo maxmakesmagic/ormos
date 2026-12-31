@@ -2,7 +2,6 @@
 id: 41dgatmh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/1999-magic-the-gathering-world-championshipsteam-finals-standard-decks
 title: '1999 Magic: The Gathering World ChampionshipsTeam Finals Standard Decks'
 published: null
 column_slug: event-coverage

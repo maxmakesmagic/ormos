@@ -2,7 +2,6 @@
 id: 1kyhhyak
 kind: event
 lang: en
-path: /en/events/2004/orlando04/grand-prix-orlando-byes
 title: Grand Prix Orlando Byes
 published: null
 column_slug: null

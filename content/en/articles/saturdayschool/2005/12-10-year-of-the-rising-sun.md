@@ -2,7 +2,6 @@
 id: n8rh362e
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/12-10-year-of-the-rising-sun
 title: Year of the Rising Sun
 published: '2005-12-10'
 column_slug: saturdayschool

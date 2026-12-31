@@ -2,7 +2,6 @@
 id: em2a4n7a
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-4-pairings
 title: Team Round 4 Pairings
 published: null
 column_slug: null

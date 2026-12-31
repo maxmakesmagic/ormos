@@ -2,7 +2,6 @@
 id: krj5ct88
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/09-28-bottled-up
 title: Bottled Up
 published: '2016-09-28'
 column_slug: magic-story

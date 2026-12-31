@@ -2,7 +2,6 @@
 id: 26m5ejkb
 kind: event
 lang: it
-path: /it/events/2016/gpbol16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-03-06'
 column_slug: null

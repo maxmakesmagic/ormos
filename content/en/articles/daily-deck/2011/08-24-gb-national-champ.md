@@ -2,7 +2,6 @@
 id: yarjqk11
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/08-24-gb-national-champ
 title: GB National Champ
 published: '2011-08-24'
 column_slug: daily-deck

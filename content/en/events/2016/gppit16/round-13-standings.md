@@ -2,7 +2,6 @@
 id: rhxdd0p8
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-06-26'
 column_slug: null

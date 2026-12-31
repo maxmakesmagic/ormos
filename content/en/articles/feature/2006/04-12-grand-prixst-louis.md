@@ -2,7 +2,6 @@
 id: vf31t3y7
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-12-grand-prixst-louis
 title: Grand Prix–St. Louis
 published: '2006-04-12'
 column_slug: feature

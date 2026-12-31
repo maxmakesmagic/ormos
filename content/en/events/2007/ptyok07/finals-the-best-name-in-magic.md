@@ -2,7 +2,6 @@
 id: k0fx5ds9
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/finals-the-best-name-in-magic
 title: 'Finals: The Best Name in Magic'
 published: null
 column_slug: null

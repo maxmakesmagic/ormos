@@ -2,7 +2,6 @@
 id: j283sypb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/03-11-where-its-at
 title: Where It's At
 published: '2019-03-11'
 column_slug: makingmagic

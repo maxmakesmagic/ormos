@@ -2,7 +2,6 @@
 id: 7et2ce5b
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-10-new-in-jace-vs-vraska
 title: New in Jace vs. Vraska
 published: '2014-03-10'
 column_slug: arcana

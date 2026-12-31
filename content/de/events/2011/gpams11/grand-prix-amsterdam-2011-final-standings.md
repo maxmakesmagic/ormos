@@ -2,7 +2,6 @@
 id: yca8xy8q
 kind: event
 lang: de
-path: /de/events/2011/gpams11/grand-prix-amsterdam-2011-final-standings
 title: Grand Prix Amsterdam 2011 Final Standings
 published: '2011-10-23'
 column_slug: null

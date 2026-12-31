@@ -2,7 +2,6 @@
 id: qp39n0mp
 kind: event
 lang: dan
-path: /dan/events/2022/pauper-daily-2015-05-18/pauper-daily
 title: Pauper Daily
 published: '2015-05-18'
 column_slug: null

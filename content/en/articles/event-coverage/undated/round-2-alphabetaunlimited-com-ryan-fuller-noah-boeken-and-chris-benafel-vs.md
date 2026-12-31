@@ -2,7 +2,6 @@
 id: rkc9yyqt
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-alphabetaunlimited-com-ryan-fuller-noah-boeken-and-chris-benafel-vs
 title: 'Round 2: AlphaBetaUnlimited.com (Ryan Fuller, Noah Boeken and Chris Benafel)
   vs. Black Ops (Olivier Ruel, Antoine Ruel and Florent Jeudon)'
 published: null

@@ -2,7 +2,6 @@
 id: enxm8j7c
 kind: event
 lang: en
-path: /en/events/2007/usnat07/feature-standard-metagame-breakdown
 title: 'Feature: Standard Metagame Breakdown'
 published: null
 column_slug: null

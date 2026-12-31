@@ -2,7 +2,6 @@
 id: 670sgkrb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/670sgkrb
 title: Untitled document
 published: null
 column_slug: event-coverage

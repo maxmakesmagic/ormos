@@ -2,7 +2,6 @@
 id: eyc50tt8
 kind: event
 lang: en
-path: /en/events/2017/gpsan17/top-stories-of-gp-santiago
 title: Top Stories of GP Santiago
 published: '2017-05-21'
 column_slug: null

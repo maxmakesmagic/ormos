@@ -2,7 +2,6 @@
 id: heyqm8yq
 kind: event
 lang: en
-path: /en/events/2018/ptrix/quarterfinals-19-javier-dominguez-vs-gerry-thompson
 title: 'Quarterfinals: (19) Javier Dominguez vs. Gerry Thompson'
 published: '2018-02-04'
 column_slug: null

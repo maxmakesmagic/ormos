@@ -2,7 +2,6 @@
 id: g9t9h5dz
 kind: event
 lang: nl
-path: /nl/events/2011/gpdal11/grand-prix-dallas-round-1-results
 title: Grand Prix Dallas Round 1 Results
 published: '2011-04-09'
 column_slug: null

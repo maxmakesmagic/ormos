@@ -2,7 +2,6 @@
 id: j12kk8gt
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/01-24-under-besiege-part-2
 title: Under Besiege, Part 2
 published: '2011-01-24'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: dqsx60f3
 kind: event
 lang: en
-path: /en/events/2017/gptor17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-07-22'
 column_slug: null

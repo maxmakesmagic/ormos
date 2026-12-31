@@ -2,7 +2,6 @@
 id: r7xg8cre
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-16-wallpaper-of-the-week-lilianas-caress
 title: 'Wallpaper of the Week: Liliana''s Caress'
 published: '2010-07-16'
 column_slug: feature

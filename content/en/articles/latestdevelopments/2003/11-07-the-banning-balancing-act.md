@@ -2,7 +2,6 @@
 id: c4ar9eje
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/11-07-the-banning-balancing-act
 title: The Banning Balancing Act
 published: '2003-11-07'
 column_slug: latestdevelopments

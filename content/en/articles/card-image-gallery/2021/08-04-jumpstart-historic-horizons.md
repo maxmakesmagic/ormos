@@ -2,7 +2,6 @@
 id: z78sxp1x
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/08-04-jumpstart-historic-horizons
 title: 'Jumpstart: Historic Horizons'
 published: '2021-08-04'
 column_slug: card-image-gallery

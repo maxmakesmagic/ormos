@@ -2,7 +2,6 @@
 id: zez4gwb7
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-16-semifinals-paulo-vitor-damo-da-rosa-vs-philippe-monlevade
 title: 'SEMIFINALS: PAULO VITOR DAMO DA ROSA VS. PHILIPPE MONLEVADE'
 published: '2014-03-16'
 column_slug: feature

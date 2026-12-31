@@ -2,7 +2,6 @@
 id: ppctp5x8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/09-24-round-9-results
 title: Round 9 Results
 published: '2005-09-24'
 column_slug: event-coverage

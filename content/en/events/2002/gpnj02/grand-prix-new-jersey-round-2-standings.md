@@ -2,7 +2,6 @@
 id: hnkabecz
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-2-standings
 title: Grand Prix New Jersey Round 2 Standings
 published: null
 column_slug: null

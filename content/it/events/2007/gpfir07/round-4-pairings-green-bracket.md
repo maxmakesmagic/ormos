@@ -2,7 +2,6 @@
 id: 8m2h8ny2
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-4-pairings-green-bracket
 title: Round 4 Pairings (Green Bracket)
 published: null
 column_slug: null

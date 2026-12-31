@@ -2,7 +2,6 @@
 id: 6d6exn41
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/feature-brad-nelson-one-year-on
 title: 'Feature: Brad Nelson, One Year On'
 published: '2010-05-29'
 column_slug: null

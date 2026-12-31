@@ -2,7 +2,6 @@
 id: macpb93e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-3-pods
 title: Draft 3 Pods
 published: '2002-05-04'
 column_slug: event-coverage

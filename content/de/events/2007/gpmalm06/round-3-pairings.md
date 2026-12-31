@@ -2,7 +2,6 @@
 id: rx18sw4g
 kind: event
 lang: de
-path: /de/events/2007/gpmalm06/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

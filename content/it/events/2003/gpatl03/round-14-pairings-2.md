@@ -2,7 +2,6 @@
 id: xs8kv55r
 kind: event
 lang: it
-path: /it/events/2003/gpatl03/round-14-pairings-2
 title: Round 14 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: djx92xtc
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-25-round-10-results
 title: Round 10 Results
 published: '2006-08-25'
 column_slug: event-coverage

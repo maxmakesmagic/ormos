@@ -2,7 +2,6 @@
 id: xff7ykn6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/06-17-grand-prix-manilaround-10-results
 title: Grand Prix ManilaRound 10 Results
 published: '2012-06-17'
 column_slug: event-coverage

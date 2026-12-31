@@ -2,7 +2,6 @@
 id: rjrayhyw
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-super-fnm
 title: 'Feature: Super FNM!'
 published: null
 column_slug: null

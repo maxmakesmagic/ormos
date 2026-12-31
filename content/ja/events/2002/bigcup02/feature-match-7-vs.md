@@ -2,7 +2,6 @@
 id: 49b4x83s
 kind: event
 lang: ja
-path: /ja/events/2002/bigcup02/feature-match-7-vs
 title: 'Feature Match ラウンド 7: 村上祐樹 vs. 林眞右'
 published: null
 column_slug: null

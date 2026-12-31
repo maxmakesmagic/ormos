@@ -2,7 +2,6 @@
 id: q689qqr5
 kind: event
 lang: en
-path: /en/events/2016/gpman16/metagame-of-the-three-bye-players
 title: Metagame of the Three-Bye Players
 published: '2016-05-28'
 column_slug: null

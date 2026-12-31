@@ -2,7 +2,6 @@
 id: mdf6ht7h
 kind: event
 lang: es
-path: /es/events/2011/spnat11/2011-spain-national-championship-round-2-results
 title: 2011 Spain National Championship - Round 2 Results
 published: '2011-08-13'
 column_slug: null

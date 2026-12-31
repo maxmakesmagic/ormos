@@ -2,7 +2,6 @@
 id: 7ak4apgs
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-13-results
 title: Round 13 Results
 published: null
 column_slug: null

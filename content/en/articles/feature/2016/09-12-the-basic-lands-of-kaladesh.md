@@ -2,7 +2,6 @@
 id: s5yk4v2p
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-12-the-basic-lands-of-kaladesh
 title: The Basic Lands of Kaladesh
 published: '2016-09-12'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 58yfccmz
 kind: article
 lang: en
-path: /en/articles/greatdesignersearch2/2010/10-06-essay-questions-for-great-designer-search-2
 title: Essay Questions for Great Designer Search 2
 published: '2010-10-06'
 column_slug: greatdesignersearch2

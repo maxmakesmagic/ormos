@@ -2,7 +2,6 @@
 id: 2wfm83zj
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/11-01-round-13-pairings
 title: Round 13 Pairings
 published: '2015-11-01'
 column_slug: event-coverage

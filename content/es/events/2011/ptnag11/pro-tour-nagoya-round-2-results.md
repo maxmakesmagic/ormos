@@ -2,7 +2,6 @@
 id: yb7bq7v1
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-2-results
 title: Pro Tour Nagoya Round 2 Results
 published: '2011-06-10'
 column_slug: null

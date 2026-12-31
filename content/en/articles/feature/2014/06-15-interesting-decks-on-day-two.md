@@ -2,7 +2,6 @@
 id: n29k07y5
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-15-interesting-decks-on-day-two
 title: INTERESTING DECKS ON DAY TWO
 published: '2014-06-15'
 column_slug: feature

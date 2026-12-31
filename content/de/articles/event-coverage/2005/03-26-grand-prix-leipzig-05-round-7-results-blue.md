@@ -2,7 +2,6 @@
 id: epgdkcbe
 kind: event
 lang: de
-path: /de/articles/event-coverage/2005/03-26-grand-prix-leipzig-05-round-7-results-blue
 title: Grand Prix Leipzig 05 - Round 7 Results (Blue)
 published: '2005-03-26'
 column_slug: event-coverage

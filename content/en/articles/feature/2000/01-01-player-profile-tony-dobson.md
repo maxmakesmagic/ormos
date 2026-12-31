@@ -2,7 +2,6 @@
 id: cca0gvtk
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-player-profile-tony-dobson
 title: 'Player Profile: Tony Dobson'
 published: '2000-01-01'
 column_slug: feature

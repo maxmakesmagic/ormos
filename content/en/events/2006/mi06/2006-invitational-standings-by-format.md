@@ -2,7 +2,6 @@
 id: ax22ndh7
 kind: event
 lang: en
-path: /en/events/2006/mi06/2006-invitational-standings-by-format
 title: 2006 Invitational Standings by Format
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dvdk85xv
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/07-05-favor
 title: Favor
 published: '2017-07-05'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 5xvz229r
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-01-29'
 column_slug: null

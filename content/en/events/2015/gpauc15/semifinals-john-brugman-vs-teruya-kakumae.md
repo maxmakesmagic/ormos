@@ -2,7 +2,6 @@
 id: 9sdqftwk
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/semifinals-john-brugman-vs-teruya-kakumae
 title: 'Semifinals: John Brugman vs. Teruya Kakumae'
 published: '2015-03-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1vv9v0rp
 kind: event
 lang: en
-path: /en/events/2006/ptcha06/round-14-its-all-about-timing
 title: 'Round 14: It''s All About Timing'
 published: null
 column_slug: null

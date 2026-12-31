@@ -2,7 +2,6 @@
 id: 02cv9mrh
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-13-wallpaper-of-the-week-whiplash-trap
 title: 'Wallpaper of the Week: Whiplash Trap'
 published: '2009-11-13'
 column_slug: arcana

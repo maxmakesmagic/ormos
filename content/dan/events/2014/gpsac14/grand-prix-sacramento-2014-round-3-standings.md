@@ -2,7 +2,6 @@
 id: m5yhxzst
 kind: event
 lang: dan
-path: /dan/events/2014/gpsac14/grand-prix-sacramento-2014-round-3-standings
 title: Grand Prix Sacramento 2014 Round 3 Standings
 published: '2014-01-18'
 column_slug: null

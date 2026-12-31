@@ -2,7 +2,6 @@
 id: jrz26njk
 kind: event
 lang: en
-path: /en/events/2017/gpbir17/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-08-13'
 column_slug: null

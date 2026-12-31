@@ -2,7 +2,6 @@
 id: 111p5e3r
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/12-12-getting-standard-under-control
 title: Getting Standard under Control
 published: '2014-12-12'
 column_slug: top-decks

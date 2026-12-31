@@ -2,7 +2,6 @@
 id: srqt3wf5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-draft-3-courtneys-boys-vs-stalking-tiger-hidden-gibbon
 title: 'Draft 3: Courtney''s Boys vs. Stalking Tiger Hidden Gibbon'
 published: '2002-09-28'
 column_slug: event-coverage

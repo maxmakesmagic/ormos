@@ -2,7 +2,6 @@
 id: ph7nna5y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2006/10-27-putting-on-the-moritz
 title: Putting on the Moritz
 published: '2006-10-27'
 column_slug: theweekthatwas

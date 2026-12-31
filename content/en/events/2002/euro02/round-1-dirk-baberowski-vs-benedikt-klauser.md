@@ -2,7 +2,6 @@
 id: 9383wn8f
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-1-dirk-baberowski-vs-benedikt-klauser
 title: 'Round 1: Dirk Baberowski vs. Benedikt Klauser'
 published: null
 column_slug: null

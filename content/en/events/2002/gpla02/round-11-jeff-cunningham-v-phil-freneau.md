@@ -2,7 +2,6 @@
 id: wdx5wy9y
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-11-jeff-cunningham-v-phil-freneau
 title: 'Round 11: Jeff Cunningham v. Phil Freneau'
 published: null
 column_slug: null

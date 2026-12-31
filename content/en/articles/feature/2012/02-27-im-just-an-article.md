@@ -2,7 +2,6 @@
 id: ehrgkqnp
 kind: article
 lang: en
-path: /en/articles/feature/2012/02-27-im-just-an-article
 title: I'm Just an Article
 published: '2012-02-27'
 column_slug: feature

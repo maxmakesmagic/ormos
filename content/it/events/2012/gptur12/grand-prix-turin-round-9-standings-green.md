@@ -2,7 +2,6 @@
 id: 4nh9r695
 kind: event
 lang: it
-path: /it/events/2012/gptur12/grand-prix-turin-round-9-standings-green
 title: Grand Prix Turin Round 9 Standings (Green)
 published: '2012-03-31'
 column_slug: null

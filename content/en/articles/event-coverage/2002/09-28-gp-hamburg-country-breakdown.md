@@ -2,7 +2,6 @@
 id: 2xms0q5z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-gp-hamburg-country-breakdown
 title: 'GP Hamburg: Country Breakdown'
 published: '2002-09-28'
 column_slug: event-coverage

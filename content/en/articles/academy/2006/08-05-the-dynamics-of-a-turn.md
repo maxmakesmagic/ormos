@@ -2,7 +2,6 @@
 id: gk3vt99v
 kind: article
 lang: en
-path: /en/articles/academy/2006/08-05-the-dynamics-of-a-turn
 title: The Dynamics of a Turn
 published: '2006-08-05'
 column_slug: academy

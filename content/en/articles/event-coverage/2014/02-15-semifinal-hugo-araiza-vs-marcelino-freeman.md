@@ -2,7 +2,6 @@
 id: pr0tc8h9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/02-15-semifinal-hugo-araiza-vs-marcelino-freeman
 title: Semifinal – Hugo Araiza vs. Marcelino Freeman
 published: '2014-02-15'
 column_slug: event-coverage

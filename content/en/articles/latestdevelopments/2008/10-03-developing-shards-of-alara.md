@@ -2,7 +2,6 @@
 id: jw591we9
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/10-03-developing-shards-of-alara
 title: Developing Shards of Alara
 published: '2008-10-03'
 column_slug: latestdevelopments

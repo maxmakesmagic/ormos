@@ -2,7 +2,6 @@
 id: hbpg8hfs
 kind: event
 lang: swe
-path: /swe/events/2010/ptsd10/pro-toursan-diego-round-6-standings
 title: Pro Tour–San Diego Round 6 Standings
 published: '2010-02-19'
 column_slug: null

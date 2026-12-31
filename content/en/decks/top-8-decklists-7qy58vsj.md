@@ -2,7 +2,6 @@
 id: 7qy58vsj
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-7qy58vsj
 title: TOP 8 DECKLISTS
 published: 2016-07-31
 event_code: null

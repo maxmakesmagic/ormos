@@ -2,7 +2,6 @@
 id: 62rsmskx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/04-22-grand-prix-manchester-round-13-results
 title: Grand Prix Manchester Round 13 Results
 published: '2012-04-22'
 column_slug: event-coverage

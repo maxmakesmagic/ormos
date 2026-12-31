@@ -2,7 +2,6 @@
 id: fjshq4eb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-15-draft-1-jeff-cunningham
 title: 'Draft 1: Jeff Cunningham'
 published: '2002-06-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hf33gp40
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-06-friday-nights-rotation
 title: Friday Nights – "Rotation"
 published: '2013-09-06'
 column_slug: makingmagic

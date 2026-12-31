@@ -2,7 +2,6 @@
 id: z5ewt7rw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-16-video-deck-tech-dark-depths-with-luis-scott-vargas
 title: 'Video Deck Tech: Dark Depths with Luis Scott-Vargas'
 published: '2009-10-16'
 column_slug: event-coverage

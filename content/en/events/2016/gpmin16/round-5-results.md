@@ -2,7 +2,6 @@
 id: gah15nbh
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/round-5-results
 title: ROUND 5 RESULTS
 published: '2016-05-29'
 column_slug: null

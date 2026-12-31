@@ -2,7 +2,6 @@
 id: ejhe9az5
 kind: event
 lang: en
-path: /en/events/2022/pauper-challenge-2022-09-18/pauper-challenge
 title: Pauper Challenge
 published: '2022-09-18'
 column_slug: null

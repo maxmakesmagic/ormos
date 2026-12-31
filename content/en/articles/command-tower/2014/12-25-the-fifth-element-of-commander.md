@@ -2,7 +2,6 @@
 id: xvdan82g
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/12-25-the-fifth-element-of-commander
 title: The Fifth Element (of Commander)
 published: '2014-12-25'
 column_slug: command-tower

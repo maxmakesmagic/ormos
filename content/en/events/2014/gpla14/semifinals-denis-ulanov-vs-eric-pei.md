@@ -2,7 +2,6 @@
 id: e57q1tc3
 kind: event
 lang: en
-path: /en/events/2014/gpla14/semifinals-denis-ulanov-vs-eric-pei
 title: 'SEMIFINALS: DENIS ULANOV VS. ERIC PEI'
 published: '2014-10-19'
 column_slug: null

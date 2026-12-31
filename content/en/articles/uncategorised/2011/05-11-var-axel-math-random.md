@@ -2,7 +2,6 @@
 id: jxxsap7a
 kind: article
 lang: en
-path: /en/articles/uncategorised/2011/05-11-var-axel-math-random
 title: var axel = Math.random() + ""
 published: '2011-05-11'
 column_slug: uncategorised

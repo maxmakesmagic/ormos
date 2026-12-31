@@ -2,7 +2,6 @@
 id: 8ryymnfy
 kind: event
 lang: nl
-path: /nl/events/2015/gpcha15/round-5-dromoka-results
 title: ROUND 5 DROMOKA RESULTS
 published: '2015-06-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ze20weka
 kind: event
 lang: de
-path: /de/events/2012/gpmel12/grand-prix-melbourne-round-2-standings
 title: Grand Prix Melbourne Round 2 Standings
 published: '2012-03-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: tpdbh2h4
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/07-12-d-d-adventures-in-the-forgotten-realms-commander
 title: 'D&D: Adventures in the Forgotten Realms Commander'
 published: '2021-07-12'
 column_slug: card-image-gallery

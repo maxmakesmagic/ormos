@@ -2,7 +2,6 @@
 id: gdjc3mc9
 kind: event
 lang: en
-path: /en/events/2015/standard-ptq-2015-02-22/standard-ptq
 title: Standard PTQ
 published: '2015-02-22'
 column_slug: null

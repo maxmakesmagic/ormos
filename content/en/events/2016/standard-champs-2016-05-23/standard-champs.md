@@ -2,7 +2,6 @@
 id: 9a53kd5t
 kind: event
 lang: en
-path: /en/events/2016/standard-champs-2016-05-23/standard-champs
 title: Standard Champs
 published: '2016-05-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjmvy6fm
 kind: event
 lang: en
-path: /en/events/2022/sealed-dtk-block-mocs-2015-04-20-0/sealed-dtk-block-mocs
 title: Sealed DTK Block MOCS
 published: '2015-04-20'
 column_slug: null

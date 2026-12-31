@@ -2,7 +2,6 @@
 id: v38xe0vw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-wise-hegstad-rose
 title: 'Draft 1: Wise, Hegstad, Rose'
 published: '2000-01-01'
 column_slug: event-coverage

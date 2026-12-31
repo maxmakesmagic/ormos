@@ -2,7 +2,6 @@
 id: vwey2vxs
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-5-results-blue-bracket
 title: Round 5 Results (Blue Bracket)
 published: null
 column_slug: null

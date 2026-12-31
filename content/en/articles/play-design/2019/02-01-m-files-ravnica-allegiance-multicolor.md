@@ -2,7 +2,6 @@
 id: f46xzrez
 kind: article
 lang: en
-path: /en/articles/play-design/2019/02-01-m-files-ravnica-allegiance-multicolor
 title: 'M-Files: Ravnica Allegiance – Multicolor'
 published: '2019-02-01'
 column_slug: play-design

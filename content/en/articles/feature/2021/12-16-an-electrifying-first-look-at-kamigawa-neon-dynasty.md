@@ -2,7 +2,6 @@
 id: p1jf4f7k
 kind: article
 lang: en
-path: /en/articles/feature/2021/12-16-an-electrifying-first-look-at-kamigawa-neon-dynasty
 title: 'An Electrifying First Look at Kamigawa: Neon Dynasty'
 published: '2021-12-16'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: eq43rqje
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-gateway-round-1-matt-linde-vs-jeff-cunningham
 title: 'Gateway Round 1: Matt Linde vs. Jeff Cunningham'
 published: '2000-01-01'
 column_slug: event-coverage

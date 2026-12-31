@@ -2,7 +2,6 @@
 id: 6288f064
 kind: story
 lang: en
-path: /story/planeswalkers/calix
 title: Calix
 published: null
 authors: []

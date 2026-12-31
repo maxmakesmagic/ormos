@@ -2,7 +2,6 @@
 id: 7qxcfpbz
 kind: article
 lang: en
-path: /en/articles/feature/2005/01-24-grand-prix-eindhoven
 title: Grand Prix - Eindhoven
 published: '2005-01-24'
 column_slug: feature

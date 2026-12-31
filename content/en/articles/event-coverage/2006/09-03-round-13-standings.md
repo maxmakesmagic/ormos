@@ -2,7 +2,6 @@
 id: 17pe1w3v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-13-standings
 title: Round 13 Standings
 published: '2006-09-03'
 column_slug: event-coverage

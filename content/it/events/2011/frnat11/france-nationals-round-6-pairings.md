@@ -2,7 +2,6 @@
 id: pm25r235
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-6-pairings
 title: 'France Nationals: Round 6 Pairings'
 published: '2011-07-22'
 column_slug: null

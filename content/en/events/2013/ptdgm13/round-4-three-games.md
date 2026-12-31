@@ -2,7 +2,6 @@
 id: f9yz96z2
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/round-4-three-games
 title: 'Round 4: Three "Games"'
 published: '2013-05-17'
 column_slug: null

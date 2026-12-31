@@ -2,7 +2,6 @@
 id: 1gf89yvv
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-09-03/legacy-league
 title: Legacy League
 published: '2022-09-03'
 column_slug: null

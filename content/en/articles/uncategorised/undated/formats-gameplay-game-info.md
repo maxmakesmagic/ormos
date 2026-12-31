@@ -2,7 +2,6 @@
 id: 0j5pgwhc
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/formats-gameplay-game-info
 title: FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

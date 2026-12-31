@@ -2,7 +2,6 @@
 id: z47ste24
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-20-grand-prix-new-orleans-trial-schedule
 title: Grand Prix - New Orleans Trial Schedule
 published: '2002-11-20'
 column_slug: feature

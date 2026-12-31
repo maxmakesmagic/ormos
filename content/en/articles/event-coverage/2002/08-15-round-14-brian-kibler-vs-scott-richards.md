@@ -2,7 +2,6 @@
 id: w283rtn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-brian-kibler-vs-scott-richards
 title: 'Round 14: Brian Kibler vs. Scott Richards'
 published: '2002-08-15'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5efx9e01
 kind: article
 lang: es
-path: /es/articles/feature/2008/06-18-changes-in-the-world-of-prereleases
 title: Cambios en el mundo de los torneos presentación
 published: '2008-06-18'
 column_slug: feature

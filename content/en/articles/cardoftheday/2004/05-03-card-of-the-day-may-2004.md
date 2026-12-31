@@ -2,7 +2,6 @@
 id: bxkhyczq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2004/05-03-card-of-the-day-may-2004
 title: Card of the Day - May, 2004
 published: '2004-05-03'
 column_slug: cardoftheday

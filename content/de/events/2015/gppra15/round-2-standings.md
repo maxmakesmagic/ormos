@@ -2,7 +2,6 @@
 id: 9d9vmw75
 kind: event
 lang: de
-path: /de/events/2015/gppra15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-08-29'
 column_slug: null

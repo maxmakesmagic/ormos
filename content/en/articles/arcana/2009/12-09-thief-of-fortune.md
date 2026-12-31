@@ -2,7 +2,6 @@
 id: 0m5p6rtc
 kind: article
 lang: en
-path: /en/articles/arcana/2009/12-09-thief-of-fortune
 title: Thief of Fortune
 published: '2009-12-09'
 column_slug: arcana

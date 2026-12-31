@@ -2,7 +2,6 @@
 id: 172gzgtc
 kind: article
 lang: en
-path: /en/articles/feature/2010/07-23-crashing-nationals
 title: Crashing Nationals
 published: '2010-07-23'
 column_slug: feature

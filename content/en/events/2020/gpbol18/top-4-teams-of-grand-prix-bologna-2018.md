@@ -2,7 +2,6 @@
 id: kencm6ca
 kind: event
 lang: en
-path: /en/events/2020/gpbol18/top-4-teams-of-grand-prix-bologna-2018
 title: Top 4 Teams of Grand Prix Bologna 2018
 published: '2018-04-29'
 column_slug: null

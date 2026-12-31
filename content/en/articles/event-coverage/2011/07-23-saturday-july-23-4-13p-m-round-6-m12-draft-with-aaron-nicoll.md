@@ -2,7 +2,6 @@
 id: pqwnavmr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-23-saturday-july-23-4-13p-m-round-6-m12-draft-with-aaron-nicoll
 title: 'Saturday, July 23: 4:13p.m. – Round 6: M12 Draft with Aaron Nicoll'
 published: '2011-07-23'
 column_slug: event-coverage

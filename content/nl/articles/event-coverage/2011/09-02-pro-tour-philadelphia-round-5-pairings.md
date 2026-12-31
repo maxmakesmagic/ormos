@@ -2,7 +2,6 @@
 id: 1sjazdny
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-5-pairings
 title: Pro Tour Philadelphia Round 5 Pairings
 published: '2011-09-02'
 column_slug: event-coverage

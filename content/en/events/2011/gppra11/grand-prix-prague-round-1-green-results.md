@@ -2,7 +2,6 @@
 id: tpyps075
 kind: event
 lang: en
-path: /en/events/2011/gppra11/grand-prix-prague-round-1-green-results
 title: Grand Prix Prague Round 1 Green Results
 published: '2011-05-21'
 column_slug: null

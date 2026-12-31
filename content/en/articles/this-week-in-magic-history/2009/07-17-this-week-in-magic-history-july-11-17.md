@@ -2,7 +2,6 @@
 id: py45x7g9
 kind: article
 lang: en
-path: /en/articles/this-week-in-magic-history/2009/07-17-this-week-in-magic-history-july-11-17
 title: 'This Week in Magic History: July 11-17'
 published: '2009-07-17'
 column_slug: this-week-in-magic-history

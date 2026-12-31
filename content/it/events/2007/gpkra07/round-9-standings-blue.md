@@ -2,7 +2,6 @@
 id: j6qs891b
 kind: event
 lang: it
-path: /it/events/2007/gpkra07/round-9-standings-blue
 title: Round 9 Standings (Blue)
 published: null
 column_slug: null

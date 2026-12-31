@@ -2,7 +2,6 @@
 id: 777gcc4c
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/10-07-gunslinger-matt-place
 title: 'Gunslinger: Matt Place'
 published: '2009-10-07'
 column_slug: daily-deck

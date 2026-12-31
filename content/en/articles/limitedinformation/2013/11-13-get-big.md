@@ -2,7 +2,6 @@
 id: 0nk6h3b2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/11-13-get-big
 title: Get Big
 published: '2013-11-13'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: ypb4rcp5
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-04-phyrexia-vs-the-coalition-theme-decks
 title: Phyrexia vs. the Coalition Theme Decks
 published: '2010-03-04'
 column_slug: feature

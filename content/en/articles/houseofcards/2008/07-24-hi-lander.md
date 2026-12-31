@@ -2,7 +2,6 @@
 id: smxn1tce
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/07-24-hi-lander
 title: Hi, Lander!
 published: '2008-07-24'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: qvra0e20
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/how-the-heck-do-you-team-draft
 title: How the Heck Do You Team Draft?
 published: '2016-03-13'
 column_slug: null

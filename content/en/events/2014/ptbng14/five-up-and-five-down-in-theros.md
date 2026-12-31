@@ -2,7 +2,6 @@
 id: x5r3shvy
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/five-up-and-five-down-in-theros
 title: Five up and Five down in Theros
 published: '2014-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z49t7gaf
 kind: event
 lang: nl
-path: /nl/events/2007/gpcol07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

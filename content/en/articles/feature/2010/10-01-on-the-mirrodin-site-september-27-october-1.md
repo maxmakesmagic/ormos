@@ -2,7 +2,6 @@
 id: yz1db3q8
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-01-on-the-mirrodin-site-september-27-october-1
 title: 'On the Mirrodin Site: September 27-October 1'
 published: '2010-10-01'
 column_slug: feature

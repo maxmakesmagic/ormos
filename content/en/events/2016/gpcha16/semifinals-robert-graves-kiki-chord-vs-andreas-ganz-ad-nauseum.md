@@ -2,7 +2,6 @@
 id: 5sngs2ye
 kind: event
 lang: en
-path: /en/events/2016/gpcha16/semifinals-robert-graves-kiki-chord-vs-andreas-ganz-ad-nauseum
 title: 'Semifinals: Robert Graves (Kiki Chord) vs. Andreas Ganz (Ad Nauseum)'
 published: '2016-05-23'
 column_slug: null

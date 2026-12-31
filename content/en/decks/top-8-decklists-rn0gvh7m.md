@@ -2,7 +2,6 @@
 id: rn0gvh7m
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-rn0gvh7m
 title: Top 8 Decklists
 published: 2016-05-08
 event_code: null

@@ -2,7 +2,6 @@
 id: va1q3jjs
 kind: event
 lang: en
-path: /en/events/2014/gpmad14/round-11-feature-match
 title: ROUND 11 FEATURE MATCH
 published: '2014-11-16'
 column_slug: null

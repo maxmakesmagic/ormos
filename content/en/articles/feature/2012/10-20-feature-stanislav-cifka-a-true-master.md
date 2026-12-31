@@ -2,7 +2,6 @@
 id: mw6j0edm
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-20-feature-stanislav-cifka-a-true-master
 title: 'Feature: Stanislav Cifka, A True Master'
 published: '2012-10-20'
 column_slug: feature

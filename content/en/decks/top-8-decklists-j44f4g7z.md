@@ -2,7 +2,6 @@
 id: j44f4g7z
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-j44f4g7z
 title: TOP 8 DECKLISTS
 published: 2016-03-06
 event_code: null

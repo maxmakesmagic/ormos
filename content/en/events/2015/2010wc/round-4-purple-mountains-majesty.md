@@ -2,7 +2,6 @@
 id: bab581b4
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-4-purple-mountains-majesty
 title: 'Round 4: Purple Mountains'' Majesty'
 published: '2010-12-09'
 column_slug: null

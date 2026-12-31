@@ -2,7 +2,6 @@
 id: ncb3ryyr
 kind: event
 lang: en
-path: /en/events/2014/gptai14/playing-magic-and-seeing-the-world
 title: Playing Magic and Seeing the World
 published: '2014-07-26'
 column_slug: null

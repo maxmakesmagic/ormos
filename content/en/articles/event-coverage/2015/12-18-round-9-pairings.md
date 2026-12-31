@@ -2,7 +2,6 @@
 id: 3kge95tn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-9-pairings
 title: Round 9 Pairings
 published: '2015-12-18'
 column_slug: event-coverage

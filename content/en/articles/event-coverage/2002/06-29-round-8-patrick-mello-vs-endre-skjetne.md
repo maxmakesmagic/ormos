@@ -2,7 +2,6 @@
 id: 7d8k32v5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-8-patrick-mello-vs-endre-skjetne
 title: 'Round 8: Patrick Mello vs. Endre Skjetne'
 published: '2002-06-29'
 column_slug: event-coverage

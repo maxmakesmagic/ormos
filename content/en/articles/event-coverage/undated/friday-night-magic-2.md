@@ -2,7 +2,6 @@
 id: 6mb7xvfk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/friday-night-magic-2
 title: Friday Night Magic
 published: null
 column_slug: event-coverage

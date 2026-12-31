@@ -2,7 +2,6 @@
 id: abekh4kh
 kind: article
 lang: en
-path: /en/articles/arcana/2008/03-20-shadowmoor-fat-pack-2
 title: Shadowmoor Fat Pack
 published: '2008-03-20'
 column_slug: arcana

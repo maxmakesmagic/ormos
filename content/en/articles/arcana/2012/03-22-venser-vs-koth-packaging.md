@@ -2,7 +2,6 @@
 id: dj460jqf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/03-22-venser-vs-koth-packaging
 title: Venser vs. Koth Packaging
 published: '2012-03-22'
 column_slug: arcana

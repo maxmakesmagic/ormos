@@ -2,7 +2,6 @@
 id: 2zm0e1zd
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/02-07-return-of-the-king
 title: Return of the King
 published: '2014-02-07'
 column_slug: top-decks

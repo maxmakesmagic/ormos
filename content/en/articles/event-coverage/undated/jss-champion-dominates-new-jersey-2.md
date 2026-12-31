@@ -2,7 +2,6 @@
 id: qtd03sps
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jss-champion-dominates-new-jersey-2
 title: JSS Champion Dominates New Jersey
 published: null
 column_slug: event-coverage

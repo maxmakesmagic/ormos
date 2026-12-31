@@ -2,7 +2,6 @@
 id: at4h5dsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/11-04-grand-prix-dallas
 title: Grand Prix Dallas
 published: '2016-11-04'
 column_slug: event-coverage

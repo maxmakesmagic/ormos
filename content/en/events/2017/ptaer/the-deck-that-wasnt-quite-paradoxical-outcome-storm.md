@@ -2,7 +2,6 @@
 id: 5ghsn6v2
 kind: event
 lang: en
-path: /en/events/2017/ptaer/the-deck-that-wasnt-quite-paradoxical-outcome-storm
 title: 'The Deck That Wasn''t Quite: Paradoxical Outcome Storm'
 published: '2017-02-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rc35nsz0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/02-23-round-5-jeff-cunningham-vs-ed-fear
 title: 'Round 5: Jeff Cunningham vs. Ed Fear'
 published: '2002-02-23'
 column_slug: event-coverage

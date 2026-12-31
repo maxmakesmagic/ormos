@@ -2,7 +2,6 @@
 id: mcpamddk
 kind: article
 lang: en
-path: /en/articles/feature/2016/11-21-magic-holiday-gift-guide-and-holiday-buy-a-box-promotion
 title: Magic Holiday Gift Guide and Holiday Buy-a-Box Promotion
 published: '2016-11-21'
 column_slug: feature

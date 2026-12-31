@@ -2,7 +2,6 @@
 id: 2afshf7v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-06-legacy-championship-semifinals-round-up
 title: Legacy Championship – Semifinals Round-Up
 published: '2011-08-06'
 column_slug: event-coverage

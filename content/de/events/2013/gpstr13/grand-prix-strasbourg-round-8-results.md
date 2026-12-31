@@ -2,7 +2,6 @@
 id: hsmc9kqe
 kind: event
 lang: de
-path: /de/events/2013/gpstr13/grand-prix-strasbourg-round-8-results
 title: Grand Prix Strasbourg Round 8 Results
 published: '2013-04-13'
 column_slug: null

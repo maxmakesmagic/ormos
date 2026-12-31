@@ -2,7 +2,6 @@
 id: akwqn841
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-15-pro-tour-return-to-ravnica-statistics-limited
 title: 'Pro Tour Return to Ravnica Statistics: Limited'
 published: '2012-10-15'
 column_slug: event-coverage

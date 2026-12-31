@@ -2,7 +2,6 @@
 id: 610wjbsk
 kind: event
 lang: en
-path: /en/events/2012/wmc12/world-magic-cup-2012-semifinals
 title: World Magic Cup 2012 Semifinals
 published: '2012-08-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3j74eyyy
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-14-exploring-ixalan-shadowed-caravel
 title: Exploring Ixalan – Shadowed Caravel
 published: '2017-09-14'
 column_slug: feature

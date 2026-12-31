@@ -2,7 +2,6 @@
 id: vccw7djh
 kind: event
 lang: jav
-path: /jav/events/2011/ptnag11/pro-tour-nagoya-round-11-results
 title: Pro Tour Nagoya Round 11 Results
 published: '2011-06-11'
 column_slug: null

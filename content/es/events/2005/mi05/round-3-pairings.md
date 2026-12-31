@@ -2,7 +2,6 @@
 id: c1z5ynmw
 kind: event
 lang: es
-path: /es/events/2005/mi05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5trncpv3
 kind: article
 lang: en
-path: /en/articles/feature/2012/11-02-walking-the-planes-episode-8
 title: 'Walking the Planes: Episode 8'
 published: '2012-11-02'
 column_slug: feature

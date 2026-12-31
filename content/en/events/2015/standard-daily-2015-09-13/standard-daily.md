@@ -2,7 +2,6 @@
 id: a7nct19g
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-09-13/standard-daily
 title: Standard Daily
 published: '2015-09-13'
 column_slug: null

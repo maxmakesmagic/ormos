@@ -2,7 +2,6 @@
 id: 66exb88e
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-10-magic-online-world-tour-part-one
 title: 'Magic Online World Tour: Part One'
 published: '2003-07-10'
 column_slug: magiconline

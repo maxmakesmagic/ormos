@@ -2,7 +2,6 @@
 id: q0kbe59g
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/03-02-the-geist-of-magic-future
 title: The Geist of Magic Future?
 published: '2012-03-02'
 column_slug: theweekthatwas

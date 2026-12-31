@@ -2,7 +2,6 @@
 id: 1x8rnhet
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/03-16-white-blue-allies
 title: White-Blue Allies
 published: '2010-03-16'
 column_slug: daily-deck

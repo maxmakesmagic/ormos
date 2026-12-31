@@ -2,7 +2,6 @@
 id: m0a8y8qq
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-20-march-of-the-machine-mastery-details
 title: March of the Machine Mastery Details
 published: '2023-03-20'
 column_slug: mtg-arena

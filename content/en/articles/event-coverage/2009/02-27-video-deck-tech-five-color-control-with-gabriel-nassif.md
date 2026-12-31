@@ -2,7 +2,6 @@
 id: p28xdnxd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-27-video-deck-tech-five-color-control-with-gabriel-nassif
 title: 'Video Deck Tech: Five-Color Control with Gabriel Nassif'
 published: '2009-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: k9rngde6
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/03-23-home-is-where-you-hang-your-hat
 title: Home is Where You Hang Your Hat
 published: '2006-03-23'
 column_slug: swimmingwithsharks

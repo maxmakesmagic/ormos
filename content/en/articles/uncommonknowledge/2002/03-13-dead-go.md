@@ -2,7 +2,6 @@
 id: w02addc2
 kind: article
 lang: en
-path: /en/articles/uncommonknowledge/2002/03-13-dead-go
 title: Dead-Go
 published: '2002-03-13'
 column_slug: uncommonknowledge

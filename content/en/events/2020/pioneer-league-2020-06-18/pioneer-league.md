@@ -2,7 +2,6 @@
 id: gnpckk7v
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2020-06-18/pioneer-league
 title: Pioneer League
 published: '2020-06-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ww15cs42
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/01-08-grand-prix-oakland
 title: Grand Prix Oakland
 published: '2016-01-08'
 column_slug: event-coverage

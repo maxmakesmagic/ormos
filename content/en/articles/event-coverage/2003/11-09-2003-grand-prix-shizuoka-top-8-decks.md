@@ -2,7 +2,6 @@
 id: 51adnsdh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-2003-grand-prix-shizuoka-top-8-decks
 title: 2003 Grand Prix Shizuoka Top 8 Decks
 published: '2003-11-09'
 column_slug: event-coverage

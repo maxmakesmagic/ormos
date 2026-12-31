@@ -2,7 +2,6 @@
 id: vc1vmzde
 kind: event
 lang: dan
-path: /dan/events/2020/standard-league-2019-07-25/standard-league
 title: Standard League
 published: '2019-07-25'
 column_slug: null

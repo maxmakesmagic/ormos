@@ -2,7 +2,6 @@
 id: agca83ss
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/round-1-getting-a-grip
 title: 'Round 1: Getting a Grip'
 published: '2014-02-21'
 column_slug: null

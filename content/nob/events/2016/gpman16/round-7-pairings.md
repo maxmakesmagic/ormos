@@ -2,7 +2,6 @@
 id: ndqxvnc2
 kind: event
 lang: nob
-path: /nob/events/2016/gpman16/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2016-05-28'
 column_slug: null

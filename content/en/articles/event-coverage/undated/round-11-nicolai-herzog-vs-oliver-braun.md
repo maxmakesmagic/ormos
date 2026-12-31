@@ -2,7 +2,6 @@
 id: 3z7kk8xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-nicolai-herzog-vs-oliver-braun
 title: 'Round 11: Nicolaï Herzog vs. Oliver Braun'
 published: null
 column_slug: event-coverage

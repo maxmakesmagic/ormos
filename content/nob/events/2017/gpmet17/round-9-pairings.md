@@ -2,7 +2,6 @@
 id: spcymc1w
 kind: event
 lang: nob
-path: /nob/events/2017/gpmet17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-08-26'
 column_slug: null

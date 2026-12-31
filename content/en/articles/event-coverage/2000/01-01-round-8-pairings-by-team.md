@@ -2,7 +2,6 @@
 id: 1pyqkrwf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-pairings-by-team
 title: Round 8 Pairings (by Team)
 published: '2000-01-01'
 column_slug: event-coverage

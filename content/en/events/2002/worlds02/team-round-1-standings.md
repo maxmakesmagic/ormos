@@ -2,7 +2,6 @@
 id: ycy794sw
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-1-standings
 title: Team Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: xxcpa8wx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-12-feature-match-2
 title: 'Round 12 Feature Match:'
 published: '2006-01-29'
 column_slug: event-coverage

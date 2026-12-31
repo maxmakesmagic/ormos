@@ -2,7 +2,6 @@
 id: asvg24q3
 kind: event
 lang: en
-path: /en/events/2015/gpatc15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-05-10'
 column_slug: null

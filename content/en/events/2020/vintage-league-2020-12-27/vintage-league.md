@@ -2,7 +2,6 @@
 id: hqkmg6e6
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-12-27/vintage-league
 title: Vintage League
 published: '2020-12-27'
 column_slug: null

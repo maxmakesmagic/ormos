@@ -2,7 +2,6 @@
 id: b1dnpfs7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/11-26-angel-pod-at-gp-madrid
 title: Angel Pod at GP Madrid
 published: '2014-11-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: rahda52m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-hong-kong-2015
 title: GRAND PRIX HONG KONG 2015
 published: null
 column_slug: event-coverage

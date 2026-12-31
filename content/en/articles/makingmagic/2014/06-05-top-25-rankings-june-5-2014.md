@@ -2,7 +2,6 @@
 id: ea6gx77h
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/06-05-top-25-rankings-june-5-2014
 title: 'Top 25 Rankings: June 5, 2014'
 published: '2014-06-05'
 column_slug: makingmagic

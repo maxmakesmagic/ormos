@@ -2,7 +2,6 @@
 id: 2fwynngy
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/06-06-in-honor-of-dragons
 title: In Honor Of Dragons
 published: '2006-06-06'
 column_slug: seriousfun

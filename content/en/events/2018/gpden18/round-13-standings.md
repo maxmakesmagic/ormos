@@ -2,7 +2,6 @@
 id: 9fftnyxq
 kind: event
 lang: en
-path: /en/events/2018/gpden18/round-13-standings
 title: Round 13 Standings
 published: '2018-10-11'
 column_slug: null

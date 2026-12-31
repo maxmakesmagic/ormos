@@ -2,7 +2,6 @@
 id: a6xht619
 kind: event
 lang: en
-path: /en/events/2012/tpc12/watanabe-wins-magic-players-championship
 title: Watanabe Wins Magic Players Championship
 published: '2012-08-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ptwy8xnb
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2018/01-17-developing-the-mtg-arena-economy
 title: Developing the MTG Arena Economy
 published: '2018-01-17'
 column_slug: mtg-arena

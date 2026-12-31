@@ -2,7 +2,6 @@
 id: 9b67h0qc
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-11-standings
 title: Grand Prix Rimini Round 11 Standings
 published: '2013-07-28'
 column_slug: event-coverage

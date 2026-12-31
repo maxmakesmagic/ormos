@@ -2,7 +2,6 @@
 id: 3tjav2bm
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-5-results
 title: ROUND 5 RESULTS
 published: '2014-11-15'
 column_slug: null

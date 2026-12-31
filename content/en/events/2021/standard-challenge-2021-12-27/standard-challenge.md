@@ -2,7 +2,6 @@
 id: eh1tt9ww
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-12-27/standard-challenge
 title: Standard Challenge
 published: '2021-12-27'
 column_slug: null

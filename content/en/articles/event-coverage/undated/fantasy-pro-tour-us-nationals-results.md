@@ -2,7 +2,6 @@
 id: zvrbq5bf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-us-nationals-results
 title: Fantasy Pro Tour US Nationals Results
 published: null
 column_slug: event-coverage

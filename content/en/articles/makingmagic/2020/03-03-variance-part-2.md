@@ -2,7 +2,6 @@
 id: kcsszbs3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/03-03-variance-part-2
 title: Variance, Part 2
 published: '2020-03-03'
 column_slug: makingmagic

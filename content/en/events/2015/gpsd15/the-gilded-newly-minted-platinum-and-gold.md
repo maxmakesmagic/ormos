@@ -2,7 +2,6 @@
 id: pxjpts0h
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/the-gilded-newly-minted-platinum-and-gold
 title: 'The Gilded: Newly Minted Platinum and Gold'
 published: '2015-08-08'
 column_slug: null

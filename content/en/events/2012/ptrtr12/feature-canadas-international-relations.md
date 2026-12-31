@@ -2,7 +2,6 @@
 id: ha2cd05b
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/feature-canadas-international-relations
 title: 'Feature: Canada''s International Relations'
 published: '2012-10-19'
 column_slug: null

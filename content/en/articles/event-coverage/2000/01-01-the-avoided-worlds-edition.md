@@ -2,7 +2,6 @@
 id: 6yxmp98q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-avoided-worlds-edition
 title: The Avoided (Worlds Edition)
 published: '2000-01-01'
 column_slug: event-coverage

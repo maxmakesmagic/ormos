@@ -2,7 +2,6 @@
 id: 4bsa3ehk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-24-round-11-pairings
 title: Round 11 Pairings
 published: '2003-08-24'
 column_slug: event-coverage

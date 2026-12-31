@@ -2,7 +2,6 @@
 id: 1e52bm6w
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/06-12-round-12-pairings
 title: Round 12 Pairings
 published: '2004-06-12'
 column_slug: event-coverage

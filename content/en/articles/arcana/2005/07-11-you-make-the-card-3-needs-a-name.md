@@ -2,7 +2,6 @@
 id: fjrrpm3q
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-11-you-make-the-card-3-needs-a-name
 title: You Make the Card 3 Needs a Name!
 published: '2005-07-11'
 column_slug: arcana

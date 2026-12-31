@@ -2,7 +2,6 @@
 id: wr356jre
 kind: event
 lang: en
-path: /en/events/2020/gpmad17/top-4-teams-of-grand-prix-madrid-2017
 title: Top 4 Teams of Grand Prix Madrid 2017
 published: '2017-12-10'
 column_slug: null

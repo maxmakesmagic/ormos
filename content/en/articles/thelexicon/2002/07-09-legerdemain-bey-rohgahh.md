@@ -2,7 +2,6 @@
 id: 288me02a
 kind: article
 lang: en
-path: /en/articles/thelexicon/2002/07-09-legerdemain-bey-rohgahh
 title: leg·er·de·main, bey, Roh·gahh
 published: '2002-07-09'
 column_slug: thelexicon

@@ -2,7 +2,6 @@
 id: q1scggbt
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-q1scggbt
 title: Top 8 Decklists
 published: 2014-07-27
 event_code: null

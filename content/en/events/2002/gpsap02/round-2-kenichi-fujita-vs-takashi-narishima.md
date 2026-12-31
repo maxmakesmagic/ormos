@@ -2,7 +2,6 @@
 id: mp6rh5k0
 kind: event
 lang: en
-path: /en/events/2002/gpsap02/round-2-kenichi-fujita-vs-takashi-narishima
 title: 'Round 2: Ken''ichi Fujita vs. Takashi Narishima'
 published: null
 column_slug: null

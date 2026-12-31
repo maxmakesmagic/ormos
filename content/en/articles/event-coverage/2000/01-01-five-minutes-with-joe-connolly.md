@@ -2,7 +2,6 @@
 id: ydt8wqtr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-five-minutes-with-joe-connolly
 title: Five Minutes with Joe Connolly
 published: '2000-01-01'
 column_slug: event-coverage

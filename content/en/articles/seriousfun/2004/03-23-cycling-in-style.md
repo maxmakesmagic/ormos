@@ -2,7 +2,6 @@
 id: e7vy1pgh
 kind: article
 lang: en
-path: /en/articles/seriousfun/2004/03-23-cycling-in-style
 title: Cycling In Style
 published: '2004-03-23'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: p9624gpc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-2
 title: Quarterfinals
 published: null
 column_slug: event-coverage

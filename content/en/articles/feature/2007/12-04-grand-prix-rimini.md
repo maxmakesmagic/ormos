@@ -2,7 +2,6 @@
 id: f8kg3ry8
 kind: article
 lang: en
-path: /en/articles/feature/2007/12-04-grand-prix-rimini
 title: Grand Prix-Rimini
 published: '2007-12-04'
 column_slug: feature

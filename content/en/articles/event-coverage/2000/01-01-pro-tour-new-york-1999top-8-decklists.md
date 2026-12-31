@@ -2,7 +2,6 @@
 id: 36p9gyga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-new-york-1999top-8-decklists
 title: Pro Tour-New York 1999Top 8 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

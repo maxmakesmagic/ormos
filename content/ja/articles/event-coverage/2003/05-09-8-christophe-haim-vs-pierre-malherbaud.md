@@ -2,7 +2,6 @@
 id: kzszhkjs
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-8-christophe-haim-vs-pierre-malherbaud
 title: 'ラウンド 8: Christophe Haim vs. Pierre Malherbaud'
 published: '2003-05-09'
 column_slug: event-coverage

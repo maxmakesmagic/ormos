@@ -2,7 +2,6 @@
 id: zybewmqv
 kind: deck
 lang: en
-path: /en/decks/mol225316-zybewmqv
 title: Magic Online Premier Event Top 8 Decklists (mol225316)
 published: null
 event_code: null

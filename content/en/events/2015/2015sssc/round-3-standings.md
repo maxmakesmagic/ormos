@@ -2,7 +2,6 @@
 id: ykgqh6qx
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-01-24'
 column_slug: null

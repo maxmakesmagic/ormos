@@ -2,7 +2,6 @@
 id: 12gjspqs
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-4-blue-pairings
 title: ROUND 4 BLUE PAIRINGS
 published: '2015-01-10'
 column_slug: null

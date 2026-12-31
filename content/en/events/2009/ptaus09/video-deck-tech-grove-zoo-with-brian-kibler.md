@@ -2,7 +2,6 @@
 id: m3mkj0ps
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/video-deck-tech-grove-zoo-with-brian-kibler
 title: 'Video Deck Tech: Grove Zoo with Brian Kibler'
 published: '2009-10-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: r8gh7jrm
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/day-two-archetypes
 title: Day Two Archetypes
 published: '2015-02-22'
 column_slug: null

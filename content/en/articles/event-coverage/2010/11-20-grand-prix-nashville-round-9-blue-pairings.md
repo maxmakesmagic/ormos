@@ -2,7 +2,6 @@
 id: e87wc50f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-grand-prix-nashville-round-9-blue-pairings
 title: Grand Prix-Nashville Round 9 Blue Pairings
 published: '2010-11-20'
 column_slug: event-coverage

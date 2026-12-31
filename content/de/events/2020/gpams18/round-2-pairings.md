@@ -2,7 +2,6 @@
 id: 2sjzk2xn
 kind: event
 lang: de
-path: /de/events/2020/gpams18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-03-30'
 column_slug: null

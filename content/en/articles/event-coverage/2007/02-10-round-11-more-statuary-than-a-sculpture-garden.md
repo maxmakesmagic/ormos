@@ -2,7 +2,6 @@
 id: 1x9s2d65
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-11-more-statuary-than-a-sculpture-garden
 title: 'Round 11: More Statuary than a Sculpture Garden'
 published: '2007-02-10'
 column_slug: event-coverage

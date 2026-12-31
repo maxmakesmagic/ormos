@@ -2,7 +2,6 @@
 id: gxc7kwg7
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-08-24'
 column_slug: null

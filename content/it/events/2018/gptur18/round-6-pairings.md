@@ -2,7 +2,6 @@
 id: eb2ggfd8
 kind: event
 lang: it
-path: /it/events/2018/gptur18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-07-26'
 column_slug: null

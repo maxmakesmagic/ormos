@@ -2,7 +2,6 @@
 id: s8xfet9m
 kind: article
 lang: en
-path: /en/articles/magic-story/2019/01-31-rage-of-the-unsung
 title: Rage of the Unsung
 published: '2019-01-31'
 column_slug: magic-story

@@ -2,7 +2,6 @@
 id: 2t7cp565
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/05-13-roe-grixis
 title: ROE Grixis
 published: '2010-05-13'
 column_slug: daily-deck

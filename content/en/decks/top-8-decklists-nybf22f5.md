@@ -2,7 +2,6 @@
 id: nybf22f5
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-nybf22f5
 title: TOP 8 DECKLISTS
 published: 2014-12-06
 event_code: null

@@ -2,7 +2,6 @@
 id: 55tb63kd
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/05-12-promising-newcomer
 title: Promising Newcomer
 published: '2005-05-12'
 column_slug: swimmingwithsharks

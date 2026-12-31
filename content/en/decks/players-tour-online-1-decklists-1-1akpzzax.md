@@ -2,7 +2,6 @@
 id: 1akpzzax
 kind: deck
 lang: en
-path: /en/decks/players-tour-online-1-decklists-1-1akpzzax
 title: Players Tour Online 1 Decklists 1
 published: null
 event_code: null

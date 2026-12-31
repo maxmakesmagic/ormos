@@ -2,7 +2,6 @@
 id: ygr43f65
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/06-21-round-7-results
 title: Round 7 Results
 published: '2008-06-21'
 column_slug: event-coverage

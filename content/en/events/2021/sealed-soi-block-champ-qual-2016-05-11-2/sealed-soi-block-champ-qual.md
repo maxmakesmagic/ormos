@@ -2,7 +2,6 @@
 id: wwpkk34a
 kind: event
 lang: en
-path: /en/events/2021/sealed-soi-block-champ-qual-2016-05-11-2/sealed-soi-block-champ-qual
 title: Sealed SOI Block Champ Qual
 published: '2016-05-11'
 column_slug: null

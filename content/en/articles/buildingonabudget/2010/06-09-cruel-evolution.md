@@ -2,7 +2,6 @@
 id: 020v576d
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/06-09-cruel-evolution
 title: Cruel Evolution
 published: '2010-06-09'
 column_slug: buildingonabudget

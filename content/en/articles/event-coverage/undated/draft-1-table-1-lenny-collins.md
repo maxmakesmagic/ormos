@@ -2,7 +2,6 @@
 id: nsaz8sge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/draft-1-table-1-lenny-collins
 title: 'Draft 1, Table 1: Lenny Collins'
 published: null
 column_slug: event-coverage

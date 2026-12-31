@@ -2,7 +2,6 @@
 id: rskrznh7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-29-the-chicago-masters-metagame
 title: The Chicago Masters Metagame
 published: '2003-01-29'
 column_slug: event-coverage

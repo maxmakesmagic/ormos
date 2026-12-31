@@ -2,7 +2,6 @@
 id: ek4212jy
 kind: event
 lang: nl
-path: /nl/events/2011/gppro11/grand-prix-providence-blue-round-1-standings
 title: Grand Prix Providence Blue Round 1 Standings
 published: '2011-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hrhrygz9
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-1-pods
 title: Draft 1 Pods
 published: null
 column_slug: null

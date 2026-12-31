@@ -2,7 +2,6 @@
 id: v6mkznc6
 kind: event
 lang: ja
-path: /ja/events/2007/jpnat06ja/round-4-vs-2
 title: 'Round 4: 三津家 和彦（大阪） vs. 斎藤 友晴（東京）'
 published: null
 column_slug: null

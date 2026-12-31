@@ -2,7 +2,6 @@
 id: kag5xm46
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-2-pairings-by-player
 title: Round 2 Pairings (by Player)
 published: null
 column_slug: event-coverage

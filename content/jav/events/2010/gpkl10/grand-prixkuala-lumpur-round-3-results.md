@@ -2,7 +2,6 @@
 id: rfmkg5z8
 kind: event
 lang: jav
-path: /jav/events/2010/gpkl10/grand-prixkuala-lumpur-round-3-results
 title: 'Grand Prix–Kuala Lumpur: Round 3 Results'
 published: '2010-03-13'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0v0tsjpc
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-16-7-paulo-vitor-damo-da-rosa-vs-ben-rubin
 title: 'Round 16: (7) Paulo Vitor Damo da Rosa vs. Ben Rubin'
 published: '2017-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 08fqg54r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-10-top-4-jeremy-neeman-vs-jacky-zhang
 title: 'Top 4: Jeremy Neeman vs Jacky Zhang'
 published: '2010-10-10'
 column_slug: event-coverage

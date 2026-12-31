@@ -2,7 +2,6 @@
 id: 46kfg0z8
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-1-noah-barnett-vs-steven-gutierrez
 title: 'Round 1: Noah Barnett vs. Steven Gutierrez'
 published: null
 column_slug: null

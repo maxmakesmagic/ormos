@@ -2,7 +2,6 @@
 id: ehgzy56h
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-slovak-republic-national-championship
 title: 2011 Slovak Republic National Championship
 published: null
 column_slug: event-coverage

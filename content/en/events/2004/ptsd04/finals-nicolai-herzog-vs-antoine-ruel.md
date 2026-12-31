@@ -2,7 +2,6 @@
 id: g9am9hak
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/finals-nicolai-herzog-vs-antoine-ruel
 title: 'Finals: Nicolai Herzog vs. Antoine Ruel'
 published: null
 column_slug: null

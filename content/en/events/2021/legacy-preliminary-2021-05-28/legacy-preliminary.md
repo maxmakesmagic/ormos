@@ -2,7 +2,6 @@
 id: 1x2drgj2
 kind: event
 lang: en
-path: /en/events/2021/legacy-preliminary-2021-05-28/legacy-preliminary
 title: Legacy Preliminary
 published: '2021-05-28'
 column_slug: null

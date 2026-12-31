@@ -2,7 +2,6 @@
 id: dps6dm2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-11-2007-regionals
 title: 2007 Regionals
 published: '2007-06-11'
 column_slug: event-coverage

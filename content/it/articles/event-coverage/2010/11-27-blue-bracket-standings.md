@@ -2,7 +2,6 @@
 id: gzkg958x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/11-27-blue-bracket-standings
 title: Blue Bracket - Standings
 published: '2010-11-27'
 column_slug: event-coverage

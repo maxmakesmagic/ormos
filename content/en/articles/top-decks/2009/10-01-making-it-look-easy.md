@@ -2,7 +2,6 @@
 id: 0c9zp8wk
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/10-01-making-it-look-easy
 title: Making it Look Easy
 published: '2009-10-01'
 column_slug: top-decks

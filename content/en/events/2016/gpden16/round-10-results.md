@@ -2,7 +2,6 @@
 id: 3d68nrbn
 kind: event
 lang: en
-path: /en/events/2016/gpden16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-12-04'
 column_slug: null

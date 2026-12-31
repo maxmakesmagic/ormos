@@ -2,7 +2,6 @@
 id: 3908k3xe
 kind: article
 lang: en
-path: /en/articles/feature/undated/pro-tour-chicago-1999round-11-feature-match
 title: Pro Tour-Chicago 1999Round 11 Feature Match
 published: null
 column_slug: feature

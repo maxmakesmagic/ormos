@@ -2,7 +2,6 @@
 id: x56wdqfj
 kind: article
 lang: en
-path: /en/articles/treasure-chests/2016/10-03-card-list
 title: 'Magic Online Treasure Chests: October 3, 2016 (1)'
 column_slug: treasure-chests
 column: Treasure Chests

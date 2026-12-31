@@ -2,7 +2,6 @@
 id: 35690ar0
 kind: article
 lang: en
-path: /en/articles/feature/2018/08-10-personalizing-commander-2018-subjective-reality
 title: 'Personalizing Commander 2018: Subjective Reality'
 published: '2018-08-10'
 column_slug: feature

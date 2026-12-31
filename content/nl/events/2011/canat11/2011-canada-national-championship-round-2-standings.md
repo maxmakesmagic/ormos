@@ -2,7 +2,6 @@
 id: m1kkjqxe
 kind: event
 lang: nl
-path: /nl/events/2011/canat11/2011-canada-national-championship-round-2-standings
 title: 2011 Canada National Championship - Round 2 Standings
 published: '2011-08-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yqt0d516
 kind: event
 lang: en
-path: /en/events/2003/ptno03/round-7-dave-williams-vs-rob-dougherty
 title: 'Round 7: Dave Williams vs. Rob Dougherty'
 published: null
 column_slug: null

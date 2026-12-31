@@ -2,7 +2,6 @@
 id: hvvg8x3b
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-11-ping-long-lee-vs-albertus-law
 title: 'Round 11: Ping Long Lee vs. Albertus Law'
 published: null
 column_slug: null

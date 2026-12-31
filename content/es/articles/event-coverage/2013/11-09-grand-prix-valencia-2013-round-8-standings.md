@@ -2,7 +2,6 @@
 id: 0wy3dha7
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/11-09-grand-prix-valencia-2013-round-8-standings
 title: Grand Prix Valencia 2013 Round 8 Standings
 published: '2013-11-09'
 column_slug: event-coverage

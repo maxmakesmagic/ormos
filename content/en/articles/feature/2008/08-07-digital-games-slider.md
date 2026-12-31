@@ -2,7 +2,6 @@
 id: rh1rn5fe
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-digital-games-slider
 title: Digital Games Slider
 published: '2008-08-07'
 column_slug: feature

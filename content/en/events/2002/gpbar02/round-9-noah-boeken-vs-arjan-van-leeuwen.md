@@ -2,7 +2,6 @@
 id: 3e1cjbzq
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-9-noah-boeken-vs-arjan-van-leeuwen
 title: 'Round 9: Noah Boeken vs. Arjan Van Leeuwen'
 published: null
 column_slug: null

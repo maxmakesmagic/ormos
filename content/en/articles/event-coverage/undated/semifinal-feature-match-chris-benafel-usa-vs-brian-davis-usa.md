@@ -2,7 +2,6 @@
 id: w7t5ev7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinal-feature-match-chris-benafel-usa-vs-brian-davis-usa
 title: 'Semifinal Feature Match: Chris Benafel (USA) vs. Brian Davis (USA)'
 published: null
 column_slug: event-coverage

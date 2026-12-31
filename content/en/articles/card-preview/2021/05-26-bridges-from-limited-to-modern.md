@@ -2,7 +2,6 @@
 id: 9c2antb1
 kind: article
 lang: en
-path: /en/articles/card-preview/2021/05-26-bridges-from-limited-to-modern
 title: Bridges from Limited to Modern
 published: '2021-05-26'
 column_slug: card-preview

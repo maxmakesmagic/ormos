@@ -2,7 +2,6 @@
 id: s9zsgyjr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-26-round-4-results
 title: Round 4 Results
 published: '2008-07-26'
 column_slug: event-coverage

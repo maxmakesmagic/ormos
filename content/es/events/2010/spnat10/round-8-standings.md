@@ -2,7 +2,6 @@
 id: m34dm8gg
 kind: event
 lang: es
-path: /es/events/2010/spnat10/round-8-standings
 title: Round 8 Standings
 published: '2010-08-07'
 column_slug: null

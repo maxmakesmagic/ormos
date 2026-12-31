@@ -2,7 +2,6 @@
 id: fx51m8ht
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/01-13-pro-players-club-guidelines-and-procedures
 title: Pro Players Club Guidelines and Procedures
 published: '2014-01-13'
 column_slug: uncategorised

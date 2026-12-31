@@ -2,7 +2,6 @@
 id: ejtmsvp4
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/los-top-5-momentos
 title: Los Top 5 Momentos
 published: '2016-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: atbqnmqz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2004/02-16-deep-packs-make-tough-picks
 title: Deep Packs Make Tough Picks
 published: '2004-02-16'
 column_slug: limitedinformation

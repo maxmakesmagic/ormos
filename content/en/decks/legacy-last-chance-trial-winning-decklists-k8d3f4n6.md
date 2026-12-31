@@ -2,7 +2,6 @@
 id: k8d3f4n6
 kind: deck
 lang: en
-path: /en/decks/legacy-last-chance-trial-winning-decklists-k8d3f4n6
 title: Legacy Last Chance Trial Winning Decklists
 published: 2018-04-06
 event_code: null

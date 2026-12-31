@@ -2,7 +2,6 @@
 id: 3ns20tyj
 kind: event
 lang: en
-path: /en/events/2014/eternalweekend14/cruising-for-a-bruising
 title: CRUISING FOR A BRUISING
 published: '2014-10-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mp61e664
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/10-17-testing-the-dark-waters
 title: Testing the Dark Waters
 published: '2018-10-17'
 column_slug: magic-story

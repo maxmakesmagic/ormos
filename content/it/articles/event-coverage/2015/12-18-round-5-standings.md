@@ -2,7 +2,6 @@
 id: 1yrdyn08
 kind: event
 lang: it
-path: /it/articles/event-coverage/2015/12-18-round-5-standings
 title: Round 5 Standings
 published: '2015-12-18'
 column_slug: event-coverage

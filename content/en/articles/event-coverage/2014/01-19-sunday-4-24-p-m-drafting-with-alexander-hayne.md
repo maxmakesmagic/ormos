@@ -2,7 +2,6 @@
 id: ewebhqff
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-19-sunday-4-24-p-m-drafting-with-alexander-hayne
 title: Sunday, 4:24 p.m. - Drafting with Alexander Hayne
 published: '2014-01-19'
 column_slug: event-coverage

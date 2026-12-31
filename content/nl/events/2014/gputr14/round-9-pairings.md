@@ -2,7 +2,6 @@
 id: k421hjk2
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2014-08-09'
 column_slug: null

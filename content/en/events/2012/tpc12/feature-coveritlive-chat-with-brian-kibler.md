@@ -2,7 +2,6 @@
 id: 1vwd2mjm
 kind: event
 lang: en
-path: /en/events/2012/tpc12/feature-coveritlive-chat-with-brian-kibler
 title: 'Feature: CoverItLive Chat with Brian Kibler'
 published: '2012-08-31'
 column_slug: null

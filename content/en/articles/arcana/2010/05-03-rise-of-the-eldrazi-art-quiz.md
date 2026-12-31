@@ -2,7 +2,6 @@
 id: 837m8hyg
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-03-rise-of-the-eldrazi-art-quiz
 title: Rise of the Eldrazi Art Quiz
 published: '2010-05-03'
 column_slug: arcana

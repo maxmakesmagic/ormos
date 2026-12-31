@@ -2,7 +2,6 @@
 id: 4sndns41
 kind: event
 lang: en
-path: /en/events/2015/gpsan15/top-5-cards
 title: TOP 5 CARDS
 published: '2015-08-30'
 column_slug: null

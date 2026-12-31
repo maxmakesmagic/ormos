@@ -2,7 +2,6 @@
 id: 440eqr0j
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-player-of-the-year-race
 title: 2006 Player of the Year Race
 published: null
 column_slug: event-coverage

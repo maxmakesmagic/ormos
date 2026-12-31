@@ -2,7 +2,6 @@
 id: p5615t3f
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/draft-1-william-jensen
 title: 'Draft 1: William Jensen'
 published: null
 column_slug: null

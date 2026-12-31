@@ -2,7 +2,6 @@
 id: fd75rep2
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/semifinals-david-foster-vs-harry-bradford
 title: 'SEMIFINALS: DAVID FOSTER VS. HARRY BRADFORD'
 published: '2014-12-15'
 column_slug: null

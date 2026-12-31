@@ -2,7 +2,6 @@
 id: 31pbs6ej
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-16-video-deck-tech-joel-larsson-with-rg-elspeth
 title: 'VIDEO DECK TECH: JOEL LARSSON WITH RG ELSPETH'
 published: '2014-05-16'
 column_slug: feature

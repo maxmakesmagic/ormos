@@ -2,7 +2,6 @@
 id: g4zcytr7
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/round-10-jelger-wiegersma-vs-patrick-mello
 title: 'Round 10: Jelger Wiegersma vs. Patrick Mello'
 published: null
 column_slug: null

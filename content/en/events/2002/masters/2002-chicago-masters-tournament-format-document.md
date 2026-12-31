@@ -2,7 +2,6 @@
 id: reknx6m4
 kind: event
 lang: en
-path: /en/events/2002/masters/2002-chicago-masters-tournament-format-document
 title: 2002 Chicago Masters Tournament Format Document
 published: null
 column_slug: null

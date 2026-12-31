@@ -2,7 +2,6 @@
 id: vkkqhp5n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-9-pairings
 title: Round 9 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

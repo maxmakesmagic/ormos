@@ -2,7 +2,6 @@
 id: c34ynvv3
 kind: event
 lang: sna
-path: /sna/events/2003/gpshi03/round-5-results
 title: Round 5 Results
 published: null
 column_slug: null

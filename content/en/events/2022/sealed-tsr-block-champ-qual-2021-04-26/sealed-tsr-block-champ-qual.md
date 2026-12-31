@@ -2,7 +2,6 @@
 id: jjb6va9a
 kind: event
 lang: en
-path: /en/events/2022/sealed-tsr-block-champ-qual-2021-04-26/sealed-tsr-block-champ-qual
 title: Sealed TSR Block Champ Qual
 published: '2021-04-26'
 column_slug: null

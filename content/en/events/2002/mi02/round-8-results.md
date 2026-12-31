@@ -2,7 +2,6 @@
 id: 7ah65cb0
 kind: event
 lang: en
-path: /en/events/2002/mi02/round-8-results
 title: Round 8 Results
 published: null
 column_slug: null

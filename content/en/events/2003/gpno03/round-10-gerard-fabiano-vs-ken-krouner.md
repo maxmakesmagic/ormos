@@ -2,7 +2,6 @@
 id: vawefrkt
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-10-gerard-fabiano-vs-ken-krouner
 title: 'Round 10: Gerard Fabiano vs. Ken Krouner'
 published: null
 column_slug: null

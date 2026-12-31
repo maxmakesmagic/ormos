@@ -2,7 +2,6 @@
 id: wwjrjmh1
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/06-03-masterful-memories
 title: Masterful Memories
 published: '2016-06-03'
 column_slug: the-inkwell

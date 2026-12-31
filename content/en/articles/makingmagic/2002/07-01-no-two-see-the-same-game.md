@@ -2,7 +2,6 @@
 id: ds224gep
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/07-01-no-two-see-the-same-game
 title: No Two See the Same Game
 published: '2002-07-01'
 column_slug: makingmagic

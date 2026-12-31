@@ -2,7 +2,6 @@
 id: ht9ac2vw
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-12-sealed-deck-exercise-8-yuuya-watanabes-build
 title: 'SEALED DECK EXERCISE: (8) YUUYA WATANABE''S BUILD'
 published: '2014-04-12'
 column_slug: feature

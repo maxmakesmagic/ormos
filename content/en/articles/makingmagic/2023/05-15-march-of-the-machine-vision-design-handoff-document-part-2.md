@@ -2,7 +2,6 @@
 id: b87rqxmw
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/05-15-march-of-the-machine-vision-design-handoff-document-part-2
 title: March of the Machine Vision Design Handoff Document, Part 2
 published: '2023-05-15'
 column_slug: makingmagic

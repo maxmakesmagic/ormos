@@ -2,7 +2,6 @@
 id: 75t2p8r3
 kind: article
 lang: en
-path: /en/articles/arcana/2009/02-19-packing-for-the-cruise
 title: Packing for the Cruise
 published: '2009-02-19'
 column_slug: arcana

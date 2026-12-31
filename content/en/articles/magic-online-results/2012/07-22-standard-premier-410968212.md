@@ -2,7 +2,6 @@
 id: 7fadcg7p
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/07-22-standard-premier-410968212
 title: 'Standard Premier #410968212'
 published: '2012-07-22'
 column_slug: magic-online-results

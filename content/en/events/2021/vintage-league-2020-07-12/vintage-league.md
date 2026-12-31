@@ -2,7 +2,6 @@
 id: dk7b79ne
 kind: event
 lang: en
-path: /en/events/2021/vintage-league-2020-07-12/vintage-league
 title: Vintage League
 published: '2020-07-12'
 column_slug: null

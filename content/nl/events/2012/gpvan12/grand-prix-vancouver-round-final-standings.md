@@ -2,7 +2,6 @@
 id: kncnpmbj
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-final-standings
 title: Grand Prix Vancouver Round Final Standings
 published: '2012-06-24'
 column_slug: null

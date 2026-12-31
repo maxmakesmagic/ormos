@@ -2,7 +2,6 @@
 id: 3zq0nbwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/week-in-review-october-12-october-24-2001
 title: Week in Review October 12 - October 24, 2001
 published: null
 column_slug: event-coverage

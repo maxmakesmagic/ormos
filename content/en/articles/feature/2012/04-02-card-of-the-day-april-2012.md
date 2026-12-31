@@ -2,7 +2,6 @@
 id: z597yqsz
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-02-card-of-the-day-april-2012
 title: Card of the Day - April, 2012
 published: '2012-04-02'
 column_slug: feature

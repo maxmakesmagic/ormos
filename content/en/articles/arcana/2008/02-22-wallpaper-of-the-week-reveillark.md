@@ -2,7 +2,6 @@
 id: zh67rxt2
 kind: article
 lang: en
-path: /en/articles/arcana/2008/02-22-wallpaper-of-the-week-reveillark
 title: 'Wallpaper of the Week: Reveillark'
 published: '2008-02-22'
 column_slug: arcana

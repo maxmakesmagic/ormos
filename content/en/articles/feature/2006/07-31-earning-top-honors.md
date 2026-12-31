@@ -2,7 +2,6 @@
 id: px086zt6
 kind: article
 lang: en
-path: /en/articles/feature/2006/07-31-earning-top-honors
 title: Earning Top Honors
 published: '2006-07-31'
 column_slug: feature

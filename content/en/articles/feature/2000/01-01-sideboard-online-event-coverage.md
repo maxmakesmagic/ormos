@@ -2,7 +2,6 @@
 id: 1wkf8sq5
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-sideboard-online-event-coverage
 title: Sideboard Online Event Coverage
 published: '2000-01-01'
 column_slug: feature

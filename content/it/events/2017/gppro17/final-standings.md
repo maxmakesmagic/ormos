@@ -2,7 +2,6 @@
 id: bz1nsm76
 kind: event
 lang: it
-path: /it/events/2017/gppro17/final-standings
 title: Final Standings
 published: '2017-10-01'
 column_slug: null

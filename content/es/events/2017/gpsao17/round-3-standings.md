@@ -2,7 +2,6 @@
 id: jh4gxh5w
 kind: event
 lang: es
-path: /es/events/2017/gpsao17/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2017-08-12'
 column_slug: null

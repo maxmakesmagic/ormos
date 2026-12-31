@@ -2,7 +2,6 @@
 id: fm6jbnp1
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/10-04-saturday-school-46
 title: 'Saturday School #46'
 published: '2003-10-04'
 column_slug: saturdayschool

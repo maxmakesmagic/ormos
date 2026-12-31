@@ -2,7 +2,6 @@
 id: bjsqp38g
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-10-grand-prix-melbourne-2014-round-11-standings
 title: GRAND PRIX MELBOURNE 2014 ROUND 11 STANDINGS
 published: '2014-04-10'
 column_slug: feature

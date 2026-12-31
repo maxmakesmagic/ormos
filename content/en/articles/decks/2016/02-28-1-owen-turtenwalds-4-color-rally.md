@@ -2,7 +2,6 @@
 id: gekhmz7p
 kind: article
 lang: en
-path: /en/articles/decks/2016/02-28-1-owen-turtenwalds-4-color-rally
 title: (1) Owen Turtenwald's 4-Color Rally
 published: '2016-02-28'
 column_slug: decks

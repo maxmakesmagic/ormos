@@ -2,7 +2,6 @@
 id: qp3s9a9f
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-7-pairings
 title: Round 7 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 44nq2hct
 kind: event
 lang: en
-path: /en/events/2010/gpmad10/grand-prixmadrid-day-2-coverage
 title: 'Grand Prix–Madrid: Day 2 Coverage'
 published: '2010-02-28'
 column_slug: null

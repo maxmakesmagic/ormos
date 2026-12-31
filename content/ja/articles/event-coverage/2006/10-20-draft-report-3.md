@@ -2,7 +2,6 @@
 id: xezk3544
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2006/10-20-draft-report-3
 title: 'Draft Report : 第3ドラフト―斉藤 友晴'
 published: '2006-10-20'
 column_slug: event-coverage

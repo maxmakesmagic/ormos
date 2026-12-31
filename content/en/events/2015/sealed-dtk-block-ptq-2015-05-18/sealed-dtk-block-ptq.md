@@ -2,7 +2,6 @@
 id: 6v6358xh
 kind: event
 lang: en
-path: /en/events/2015/sealed-dtk-block-ptq-2015-05-18/sealed-dtk-block-ptq
 title: Sealed DTK Block PTQ
 published: '2015-05-18'
 column_slug: null

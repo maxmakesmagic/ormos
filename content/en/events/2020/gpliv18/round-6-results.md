@@ -2,7 +2,6 @@
 id: 4tvrf5e3
 kind: event
 lang: en
-path: /en/events/2020/gpliv18/round-6-results
 title: Round 6 Results
 published: '2018-12-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6rs9ernw
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpkob/round-10-results
 title: ROUND 10 RESULTS
 published: '2017-05-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3erndhj3
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-1-pairings-green-bracket
 title: Round 1 Pairings (Green Bracket)
 published: null
 column_slug: null

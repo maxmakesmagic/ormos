@@ -2,7 +2,6 @@
 id: v0a967xw
 kind: event
 lang: en
-path: /en/events/2002/gpmel02/quarterfinals-ben-seck-vs-jake-hart
 title: 'Quarterfinals: Ben Seck vs. Jake Hart'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n64jwb8v
 kind: event
 lang: en
-path: /en/events/2006/pthon06/event-coverage-daily-mtg-magic-the-gathering-2
 title: 'Event Coverage : Daily MTG : Magic: The Gathering'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cw2nt9q3
 kind: article
 lang: en
-path: /en/articles/feature/2004/08-23-world-championships-artist-seishirou-ookubo
 title: 'World Championships Artist: Seishirou Ookubo'
 published: '2004-08-23'
 column_slug: feature

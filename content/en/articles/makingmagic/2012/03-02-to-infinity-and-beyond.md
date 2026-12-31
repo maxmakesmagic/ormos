@@ -2,7 +2,6 @@
 id: 3qmmv82d
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-02-to-infinity-and-beyond
 title: To Infinity and Beyond
 published: '2012-03-02'
 column_slug: makingmagic

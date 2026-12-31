@@ -2,7 +2,6 @@
 id: n9znrj32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-tokyo-deck-breakdown
 title: Pro Tour Tokyo Deck Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

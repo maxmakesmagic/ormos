@@ -2,7 +2,6 @@
 id: nhh9346f
 kind: event
 lang: de
-path: /de/events/2002/gpant02/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

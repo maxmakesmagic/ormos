@@ -2,7 +2,6 @@
 id: evd3emqg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/03-30-a-whole-new-world
 title: A Whole New World
 published: '2010-03-30'
 column_slug: limitedinformation

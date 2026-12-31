@@ -2,7 +2,6 @@
 id: rq40hf6r
 kind: event
 lang: it
-path: /it/events/2014/gpla14/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2014-10-18'
 column_slug: null

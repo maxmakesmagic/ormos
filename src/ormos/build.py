@@ -109,9 +109,11 @@ def _init_render_worker(
     _worker_sealed_pools = sealed_pools
 
 
-def _render_archive_document(job: tuple[Path, Path]) -> tuple[Document, FileDigest]:
+def _render_archive_document(
+    job: tuple[Path, Path, Path],
+) -> tuple[Document, FileDigest]:
     return render_document(
-        job,
+        *job,
         flash=_worker_flash,
         media_links=_worker_media_links,
         card_links=_worker_card_links,
@@ -354,13 +356,14 @@ class ArchiveBuilder:
         card_links: CardLinks,
         sealed_pools: dict[str, dict],
     ) -> None:
+        content = self.source.resolve() / "content"
         results: dict[Path, tuple[Document, FileDigest]] = {}
         cache = None
         if self.html_cache is not None:
             start = perf_counter()
             cache = HtmlCache(
                 self.html_cache.resolve(),
-                self.source.resolve() / "content",
+                content,
                 flash,
                 media_links,
                 card_links,
@@ -379,7 +382,7 @@ class ArchiveBuilder:
         missing = [file for file in files if file not in results]
         if missing:
             start = perf_counter()
-            jobs = ((file, site.output) for file in missing)
+            jobs = ((file, content, site.output) for file in missing)
             # Recycle processes because the Markdown converter retains native memory.
             with get_context("spawn").Pool(
                 self.jobs,

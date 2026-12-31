@@ -2,7 +2,6 @@
 id: ge24cj94
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-02-27'
 column_slug: null

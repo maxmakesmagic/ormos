@@ -2,7 +2,6 @@
 id: fbzsjpz1
 kind: event
 lang: dan
-path: /dan/events/2020/legacy-format-playoff-2019-10-14/legacy-format-playoff
 title: Legacy Format Playoff
 published: '2019-10-14'
 column_slug: null

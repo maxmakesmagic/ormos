@@ -2,7 +2,6 @@
 id: g88zaw92
 kind: article
 lang: en
-path: /en/articles/arcana/2010/09-30-scars-of-mirrodin-launch-party-card-2
 title: Scars of Mirrodin Launch Party Card
 published: '2010-09-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: pbcwwd1x
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-01-31'
 column_slug: null

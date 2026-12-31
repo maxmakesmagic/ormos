@@ -2,7 +2,6 @@
 id: 28t8teta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-16-round-5-results
 title: Round 5 Results
 published: '2018-05-16'
 column_slug: event-coverage

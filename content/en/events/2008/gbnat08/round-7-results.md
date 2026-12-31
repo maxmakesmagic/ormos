@@ -2,7 +2,6 @@
 id: y48b5jps
 kind: event
 lang: en
-path: /en/events/2008/gbnat08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

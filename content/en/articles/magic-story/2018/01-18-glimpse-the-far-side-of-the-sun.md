@@ -2,7 +2,6 @@
 id: 1gvtfh3g
 kind: article
 lang: en
-path: /en/articles/magic-story/2018/01-18-glimpse-the-far-side-of-the-sun
 title: Glimpse the Far Side of the Sun
 published: '2018-01-18'
 column_slug: magic-story

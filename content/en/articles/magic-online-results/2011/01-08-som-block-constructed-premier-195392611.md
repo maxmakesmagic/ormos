@@ -2,7 +2,6 @@
 id: hztsxmmv
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/01-08-som-block-constructed-premier-195392611
 title: 'SOM Block Constructed Premier #195392611'
 published: '2011-01-08'
 column_slug: magic-online-results

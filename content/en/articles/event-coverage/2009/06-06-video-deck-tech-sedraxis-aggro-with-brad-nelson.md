@@ -2,7 +2,6 @@
 id: 9pkneqpe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-video-deck-tech-sedraxis-aggro-with-brad-nelson
 title: 'Video Deck Tech: Sedraxis Aggro with Brad Nelson'
 published: '2009-06-06'
 column_slug: event-coverage

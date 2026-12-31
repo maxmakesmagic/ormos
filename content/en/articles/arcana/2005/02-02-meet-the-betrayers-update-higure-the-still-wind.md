@@ -2,7 +2,6 @@
 id: 4cnszd8q
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-02-meet-the-betrayers-update-higure-the-still-wind
 title: 'Meet the Betrayers Update: Higure, the Still Wind'
 published: '2005-02-02'
 column_slug: arcana

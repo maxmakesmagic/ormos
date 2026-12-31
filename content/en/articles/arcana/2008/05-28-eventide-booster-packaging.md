@@ -2,7 +2,6 @@
 id: k1d8mmrj
 kind: article
 lang: en
-path: /en/articles/arcana/2008/05-28-eventide-booster-packaging
 title: Eventide Booster Packaging
 published: '2008-05-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 8aeecbac
 kind: article
 lang: en
-path: /en/articles/wallpapers/2005/12-16-wallpaper-of-the-week-grozoth
 title: 'Wallpaper of the Week: Grozoth'
 published: '2005-12-16'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: 7ra8bvrc
 kind: deck
 lang: en
-path: /en/decks/mol99009-7ra8bvrc
 title: Magic Online Premiere Event Top 8 Decklists (mol99009)
 published: null
 event_code: null

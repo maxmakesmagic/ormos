@@ -2,7 +2,6 @@
 id: x5s4a6xp
 kind: event
 lang: ja
-path: /ja/events/2004/ptams04ja/4th-rochester-analysis
 title: '4th Rochester Analysis:'
 published: null
 column_slug: null

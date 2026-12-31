@@ -2,7 +2,6 @@
 id: yvy788h6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-results-by-table-17
 title: Round 13 Results (by Table)
 published: null
 column_slug: event-coverage

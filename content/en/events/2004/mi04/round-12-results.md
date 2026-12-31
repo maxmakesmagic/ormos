@@ -2,7 +2,6 @@
 id: kse9dr8y
 kind: event
 lang: en
-path: /en/events/2004/mi04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

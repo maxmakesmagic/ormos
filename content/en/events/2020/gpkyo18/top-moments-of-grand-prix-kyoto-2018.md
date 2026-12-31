@@ -2,7 +2,6 @@
 id: te48hm7d
 kind: event
 lang: en
-path: /en/events/2020/gpkyo18/top-moments-of-grand-prix-kyoto-2018
 title: Top Moments of Grand Prix Kyoto 2018
 published: '2018-03-25'
 column_slug: null

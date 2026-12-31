@@ -2,7 +2,6 @@
 id: wmazapbs
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/deck-tech-b-r-land-destruction
 title: 'Deck Tech: B/R Land Destruction'
 published: null
 column_slug: null

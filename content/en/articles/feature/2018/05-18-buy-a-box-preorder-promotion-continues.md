@@ -2,7 +2,6 @@
 id: qbxvrea6
 kind: article
 lang: en
-path: /en/articles/feature/2018/05-18-buy-a-box-preorder-promotion-continues
 title: Buy-A-Box Preorder Promotion Continues!
 published: '2018-05-18'
 column_slug: feature

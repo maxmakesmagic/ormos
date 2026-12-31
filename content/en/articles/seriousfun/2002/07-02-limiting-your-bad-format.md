@@ -2,7 +2,6 @@
 id: kt0wfhyd
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/07-02-limiting-your-bad-format
 title: Limiting Your Bad Format
 published: '2002-07-02'
 column_slug: seriousfun

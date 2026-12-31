@@ -2,7 +2,6 @@
 id: sqqzgvry
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-ryan-fuller-vs-mike-gurney
 title: 'Round 11: Ryan Fuller vs. Mike Gurney'
 published: '2015-09-02'
 column_slug: event-coverage

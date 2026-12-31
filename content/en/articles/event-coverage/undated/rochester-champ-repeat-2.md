@@ -2,7 +2,6 @@
 id: edba7xcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/rochester-champ-repeat-2
 title: Rochester Champ Repeat
 published: null
 column_slug: event-coverage

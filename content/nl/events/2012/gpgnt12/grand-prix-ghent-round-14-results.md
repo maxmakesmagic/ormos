@@ -2,7 +2,6 @@
 id: 928vg828
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-14-results
 title: Grand Prix Ghent Round 14 Results
 published: '2012-07-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ja4pzekp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-07-quarterfinals-that-harsh-mistress-mana
 title: 'Quarterfinals: That Harsh Mistress Mana'
 published: '2006-05-07'
 column_slug: event-coverage

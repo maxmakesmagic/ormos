@@ -2,7 +2,6 @@
 id: 7jpvff8y
 kind: event
 lang: en
-path: /en/events/2013/mocs12/winning-big-on-magic-online
 title: Winning Big on Magic Online
 published: '2013-03-22'
 column_slug: null

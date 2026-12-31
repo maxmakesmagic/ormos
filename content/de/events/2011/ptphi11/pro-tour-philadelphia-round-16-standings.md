@@ -2,7 +2,6 @@
 id: 57w431qy
 kind: event
 lang: de
-path: /de/events/2011/ptphi11/pro-tour-philadelphia-round-16-standings
 title: Pro Tour Philadelphia Round 16 Standings
 published: '2011-09-03'
 column_slug: null

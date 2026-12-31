@@ -2,7 +2,6 @@
 id: zc9p52mz
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/02-13-interview-with-some-vampires
 title: Interview With Some Vampires
 published: '2006-02-13'
 column_slug: makingmagic

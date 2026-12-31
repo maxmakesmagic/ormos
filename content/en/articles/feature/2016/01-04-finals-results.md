@@ -2,7 +2,6 @@
 id: n04f1vec
 kind: article
 lang: en
-path: /en/articles/feature/2016/01-04-finals-results
 title: Finals Results
 published: '2016-01-04'
 column_slug: feature

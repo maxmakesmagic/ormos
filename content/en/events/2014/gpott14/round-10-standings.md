@@ -2,7 +2,6 @@
 id: 9wj4k333
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2014-11-24'
 column_slug: null

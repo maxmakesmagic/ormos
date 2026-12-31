@@ -2,7 +2,6 @@
 id: 8ea1nqsb
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-20
 title: "Free Association: Clichés"
 published: '2004-02-05'
 column_slug: makingmagic

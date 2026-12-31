@@ -2,7 +2,6 @@
 id: 6c5fhg2k
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/day-1-recap
 title: Day 1 Recap
 published: null
 column_slug: null

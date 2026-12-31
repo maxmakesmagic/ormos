@@ -2,7 +2,6 @@
 id: kvqnh06f
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/05-15-wallpaper-of-the-week-mirko-vosk-mind-drinker
 title: 'Wallpaper of the Week: Mirko Vosk, Mind Drinker'
 published: '2013-05-15'
 column_slug: wallpapers

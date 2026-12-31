@@ -2,7 +2,6 @@
 id: x1bv61rc
 kind: event
 lang: en
-path: /en/events/2004/itnat04/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

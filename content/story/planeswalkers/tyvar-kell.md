@@ -2,7 +2,6 @@
 id: e6241856
 kind: story
 lang: en
-path: /story/planeswalkers/tyvar-kell
 title: Tyvar Kell
 published: null
 authors: []

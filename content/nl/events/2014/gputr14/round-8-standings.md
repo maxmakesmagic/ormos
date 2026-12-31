@@ -2,7 +2,6 @@
 id: yhe1wv1c
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-09'
 column_slug: null

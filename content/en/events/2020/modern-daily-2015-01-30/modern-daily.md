@@ -2,7 +2,6 @@
 id: xezjgq01
 kind: event
 lang: en
-path: /en/events/2020/modern-daily-2015-01-30/modern-daily
 title: Modern Daily
 published: '2015-01-30'
 column_slug: null

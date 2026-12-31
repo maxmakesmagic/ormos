@@ -2,7 +2,6 @@
 id: 9a02b7xa
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/10-23-pay-no-attention-to-the-man-behind-the-curtain
 title: Pay No Attention to the Man Behind the Curtain
 published: '2014-10-23'
 column_slug: command-tower

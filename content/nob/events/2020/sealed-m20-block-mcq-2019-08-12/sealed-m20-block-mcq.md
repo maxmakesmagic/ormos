@@ -2,7 +2,6 @@
 id: 0gddq9vd
 kind: event
 lang: nob
-path: /nob/events/2020/sealed-m20-block-mcq-2019-08-12/sealed-m20-block-mcq
 title: Sealed M20 Block MCQ
 published: '2019-08-12'
 column_slug: null

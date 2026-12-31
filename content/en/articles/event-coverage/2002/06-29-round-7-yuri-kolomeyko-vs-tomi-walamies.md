@@ -2,7 +2,6 @@
 id: 8nv5b00y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-7-yuri-kolomeyko-vs-tomi-walamies
 title: 'Round 7: Yuri Kolomeyko vs. Tomi Walamies'
 published: '2002-06-29'
 column_slug: event-coverage

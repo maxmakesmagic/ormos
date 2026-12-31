@@ -2,7 +2,6 @@
 id: hps34a4a
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-25-dissension-fact-sheet-2
 title: Dissension Fact Sheet
 published: '2005-10-25'
 column_slug: arcana

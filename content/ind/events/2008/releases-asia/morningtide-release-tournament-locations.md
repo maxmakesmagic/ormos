@@ -2,7 +2,6 @@
 id: d0cyktfe
 kind: event
 lang: ind
-path: /ind/events/2008/releases-asia/morningtide-release-tournament-locations
 title: Morningtide Release Tournament Locations
 published: null
 column_slug: null

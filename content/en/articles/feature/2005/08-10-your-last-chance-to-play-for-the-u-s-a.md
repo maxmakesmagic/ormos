@@ -2,7 +2,6 @@
 id: paac5gya
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-10-your-last-chance-to-play-for-the-u-s-a
 title: Your Last Chance to Play for the U.S.A
 published: '2005-08-10'
 column_slug: feature

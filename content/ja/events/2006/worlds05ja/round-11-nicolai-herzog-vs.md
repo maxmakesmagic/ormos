@@ -2,7 +2,6 @@
 id: hs1y4xgr
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-11-nicolai-herzog-vs
 title: 'Round 11: Nicolai Herzog(ノルウェー) vs. 中村 修平(大阪)'
 published: null
 column_slug: null

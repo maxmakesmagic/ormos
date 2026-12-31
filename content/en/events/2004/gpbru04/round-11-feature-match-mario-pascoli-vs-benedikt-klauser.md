@@ -2,7 +2,6 @@
 id: m3wjqmmm
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/round-11-feature-match-mario-pascoli-vs-benedikt-klauser
 title: 'Round 11 Feature Match: Mario Pascoli vs. Benedikt Klauser'
 published: null
 column_slug: null

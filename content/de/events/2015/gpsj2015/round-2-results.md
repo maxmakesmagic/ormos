@@ -2,7 +2,6 @@
 id: 2wj0sz68
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-01-31'
 column_slug: null

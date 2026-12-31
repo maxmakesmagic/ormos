@@ -2,7 +2,6 @@
 id: rzem2zxk
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-01-10'
 column_slug: null

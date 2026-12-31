@@ -2,7 +2,6 @@
 id: btn5nbjz
 kind: event
 lang: es
-path: /es/articles/event-coverage/2013/05-25-grand-prix-guadalajara-round-6-pairings
 title: Grand Prix Guadalajara Round 6 Pairings
 published: '2013-05-25'
 column_slug: event-coverage

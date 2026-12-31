@@ -2,7 +2,6 @@
 id: m7n7zzte
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/08-22-equipment-to-be
 title: Equipment To Be
 published: '2005-08-22'
 column_slug: makingmagic

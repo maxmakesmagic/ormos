@@ -2,7 +2,6 @@
 id: xe6jsc7b
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/odyssey-rochester-review-draft-4
 title: 'Odyssey Rochester Review: Draft 4'
 published: null
 column_slug: event-coverage

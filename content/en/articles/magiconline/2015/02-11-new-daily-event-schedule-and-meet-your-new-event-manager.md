@@ -2,7 +2,6 @@
 id: asjbdag9
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/02-11-new-daily-event-schedule-and-meet-your-new-event-manager
 title: New Daily Event Schedule and Meet Your New Event Manager
 published: '2015-02-11'
 column_slug: magiconline

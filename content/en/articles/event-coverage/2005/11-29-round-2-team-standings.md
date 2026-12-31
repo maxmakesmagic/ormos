@@ -2,7 +2,6 @@
 id: p8zrgvpy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-29-round-2-team-standings
 title: Round 2 Team Standings
 published: '2005-11-29'
 column_slug: event-coverage

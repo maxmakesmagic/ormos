@@ -2,7 +2,6 @@
 id: xgc8d30b
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-24-april-24-2017-banned-and-restricted-announcement
 title: April 24, 2017 Banned and Restricted Announcement
 published: '2017-04-24'
 column_slug: feature

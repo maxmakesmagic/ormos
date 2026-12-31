@@ -2,7 +2,6 @@
 id: hp4cbf0z
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/vidugiris-wins-third-grand-prix-title
 title: Vidugiris Wins Third Grand Prix Title!
 published: '2012-07-01'
 column_slug: null

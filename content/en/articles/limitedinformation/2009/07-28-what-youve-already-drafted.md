@@ -2,7 +2,6 @@
 id: hkttjbqz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2009/07-28-what-youve-already-drafted
 title: What You've Already Drafted ...
 published: '2009-07-28'
 column_slug: limitedinformation

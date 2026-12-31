@@ -2,7 +2,6 @@
 id: k4b29cp9
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/04-07-bounty-of-the-luxa
 title: Bounty of the Luxa
 published: '2017-04-07'
 column_slug: card-preview

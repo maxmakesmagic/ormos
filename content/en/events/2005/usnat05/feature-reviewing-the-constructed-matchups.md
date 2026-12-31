@@ -2,7 +2,6 @@
 id: 9sw41nnv
 kind: event
 lang: en
-path: /en/events/2005/usnat05/feature-reviewing-the-constructed-matchups
 title: 'Feature: Reviewing the Constructed Matchups'
 published: null
 column_slug: null

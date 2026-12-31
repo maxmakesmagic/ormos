@@ -2,7 +2,6 @@
 id: nvs4wft7
 kind: article
 lang: en
-path: /en/articles/uncategorised/2017/02-07-cool-combos-and-delicious-decks-pro-tour-aether-revolt
 title: 'Cool Combos and Delicious Decks: Pro Tour Aether Revolt'
 published: '2017-02-07'
 column_slug: uncategorised

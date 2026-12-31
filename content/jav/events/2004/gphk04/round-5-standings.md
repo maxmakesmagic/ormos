@@ -2,7 +2,6 @@
 id: bhv0h8x8
 kind: event
 lang: jav
-path: /jav/events/2004/gphk04/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

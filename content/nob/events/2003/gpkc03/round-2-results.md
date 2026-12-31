@@ -2,7 +2,6 @@
 id: e6zy629w
 kind: event
 lang: nob
-path: /nob/events/2003/gpkc03/round-2-results
 title: Round 2 Results
 published: null
 column_slug: null

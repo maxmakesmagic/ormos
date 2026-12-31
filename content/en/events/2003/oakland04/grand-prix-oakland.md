@@ -2,7 +2,6 @@
 id: 8nds07jx
 kind: event
 lang: en
-path: /en/events/2003/oakland04/grand-prix-oakland
 title: Grand Prix - Oakland
 published: null
 column_slug: null

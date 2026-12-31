@@ -2,7 +2,6 @@
 id: njdg6k86
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-02-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 466kpe5r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-day-1-recap
 title: Day 1 Recap
 published: '2003-06-07'
 column_slug: event-coverage

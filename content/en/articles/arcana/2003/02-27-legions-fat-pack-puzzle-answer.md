@@ -2,7 +2,6 @@
 id: c9yzmxve
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-27-legions-fat-pack-puzzle-answer
 title: Legions Fat Pack puzzle answer
 published: '2003-02-27'
 column_slug: arcana

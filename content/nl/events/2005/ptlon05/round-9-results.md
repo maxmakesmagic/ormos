@@ -2,7 +2,6 @@
 id: wv2d4qr7
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

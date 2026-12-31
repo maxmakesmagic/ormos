@@ -2,7 +2,6 @@
 id: 799cmqj0
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/05-30-the-lord-of-the-rings-tales-of-middle-earthtm-commander-card-image-gallery
 title: 'The Lord of the Rings: Tales of Middle-earth™ Commander Card Image Gallery'
 published: '2023-05-30'
 column_slug: card-image-gallery

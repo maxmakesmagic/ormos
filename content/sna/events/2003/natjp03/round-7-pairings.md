@@ -2,7 +2,6 @@
 id: wgk67w33
 kind: event
 lang: sna
-path: /sna/events/2003/natjp03/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

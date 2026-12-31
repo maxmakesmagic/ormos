@@ -2,7 +2,6 @@
 id: gfrcaevt
 kind: event
 lang: nob
-path: /nob/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-3-standings
 title: Grand Prix Minneapolis 2014 Coverage Round 3 Standings
 published: '2014-05-10'
 column_slug: null

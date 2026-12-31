@@ -2,7 +2,6 @@
 id: 5r4nzm6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-13-feature-match-nick-cher-v-kelvin-hoon
 title: 'Round 13 Feature Match: Nick Cher v. Kelvin Hoon'
 published: '2000-01-01'
 column_slug: event-coverage

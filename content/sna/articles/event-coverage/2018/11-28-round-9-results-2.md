@@ -2,7 +2,6 @@
 id: fbqk2g0s
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2018/11-28-round-9-results-2
 title: Round 9 Results
 published: '2018-11-28'
 column_slug: event-coverage

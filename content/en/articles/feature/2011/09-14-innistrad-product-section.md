@@ -2,7 +2,6 @@
 id: fe4jbqrf
 kind: article
 lang: en
-path: /en/articles/feature/2011/09-14-innistrad-product-section
 title: Innistrad Product Section
 published: '2011-09-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 4akm1jv2
 kind: event
 lang: de
-path: /de/articles/event-coverage/2018/06-14-round-5-results
 title: Round 5 Results
 published: '2018-06-14'
 column_slug: event-coverage

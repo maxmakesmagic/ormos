@@ -2,7 +2,6 @@
 id: dcz51k18
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2017-08-26'
 column_slug: null

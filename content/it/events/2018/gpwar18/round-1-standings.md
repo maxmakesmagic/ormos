@@ -2,7 +2,6 @@
 id: 38s4m2gt
 kind: event
 lang: it
-path: /it/events/2018/gpwar18/round-1-standings
 title: Round 1 Standings
 published: '2018-11-21'
 column_slug: null

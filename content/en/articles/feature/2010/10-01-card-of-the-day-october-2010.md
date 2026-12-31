@@ -2,7 +2,6 @@
 id: aw7kcaa6
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-01-card-of-the-day-october-2010
 title: Card of the Day - October, 2010
 published: '2010-10-01'
 column_slug: feature

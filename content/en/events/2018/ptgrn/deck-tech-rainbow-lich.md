@@ -2,7 +2,6 @@
 id: adcxw3v1
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/deck-tech-rainbow-lich
 title: 'Deck Tech: Rainbow Lich'
 published: '2018-11-10'
 column_slug: null

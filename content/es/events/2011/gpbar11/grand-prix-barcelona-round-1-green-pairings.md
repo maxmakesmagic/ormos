@@ -2,7 +2,6 @@
 id: gx80h2v4
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-1-green-pairings
 title: Grand Prix Barcelona Round 1 Green Pairings
 published: '2011-03-26'
 column_slug: null

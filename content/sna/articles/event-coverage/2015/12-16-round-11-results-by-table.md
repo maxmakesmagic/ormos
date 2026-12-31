@@ -2,7 +2,6 @@
 id: 0qn2rq22
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2015/12-16-round-11-results-by-table
 title: Round 11 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

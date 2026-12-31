@@ -2,7 +2,6 @@
 id: nd6tqr0j
 kind: event
 lang: en
-path: /en/events/2003/worlds03/final-team-standings
 title: Final Team Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 463v8atd
 kind: event
 lang: en
-path: /en/events/2003/gppra03/semifinals-raphael-levy-vs-david-jensen
 title: 'Semifinals: Raphael Levy vs. David Jensen'
 published: null
 column_slug: null

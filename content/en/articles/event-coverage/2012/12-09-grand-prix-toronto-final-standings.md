@@ -2,7 +2,6 @@
 id: 1f1jwmv4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/12-09-grand-prix-toronto-final-standings
 title: Grand Prix Toronto Final Standings
 published: '2012-12-09'
 column_slug: event-coverage

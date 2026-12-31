@@ -2,7 +2,6 @@
 id: hcdqmz94
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/03-08-27-things-you-might-not-have-known-about-time-spiral-block
 title: 27 Things You Might Not Have Known About Time Spiral Block
 published: '2021-03-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: ygdx6q35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-friends-grecians-countrymen
 title: Friends, Grecians, Countrymen
 published: '2013-02-16'
 column_slug: event-coverage

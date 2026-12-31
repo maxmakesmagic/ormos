@@ -2,7 +2,6 @@
 id: xxwm7rk4
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/06-18-choose-your-own-shadowmoor-adventure-5
 title: Choose Your Own Shadowmoor Adventure
 published: '2008-06-18'
 column_slug: savortheflavor

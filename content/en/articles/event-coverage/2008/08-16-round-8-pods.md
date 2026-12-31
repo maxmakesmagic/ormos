@@ -2,7 +2,6 @@
 id: k9cj9r1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/08-16-round-8-pods
 title: Round 8 Pods
 published: '2008-08-16'
 column_slug: event-coverage

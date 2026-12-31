@@ -2,7 +2,6 @@
 id: ecst11ec
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-03-standard-daily-98273510
 title: 'Standard Daily #98273510'
 published: '2010-03-03'
 column_slug: magic-online-results

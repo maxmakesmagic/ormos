@@ -2,7 +2,6 @@
 id: 6hejaqeb
 kind: article
 lang: ja
-path: /ja/articles/feature/undated/semifinal-draft-3-poor-shark-vs-2-voice-of-soul
 title: 'Semifinal Draft: (3) Poor Shark vs. (2) Voice of Soul'
 published: null
 column_slug: feature

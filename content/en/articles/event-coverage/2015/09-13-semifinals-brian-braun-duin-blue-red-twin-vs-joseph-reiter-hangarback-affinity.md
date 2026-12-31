@@ -2,7 +2,6 @@
 id: 4b7be701
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-13-semifinals-brian-braun-duin-blue-red-twin-vs-joseph-reiter-hangarback-affinity
 title: 'Semifinals: Brian Braun-Duin (Blue-Red Twin) vs. Joseph Reiter (Hangarback
   Affinity)'
 published: '2015-09-13'

@@ -2,7 +2,6 @@
 id: vfp90q5c
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/02-25-standard-daily-98271310
 title: 'Standard Daily #98271310'
 published: '2010-02-25'
 column_slug: magic-online-results

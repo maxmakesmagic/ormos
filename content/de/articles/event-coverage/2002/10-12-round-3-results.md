@@ -2,7 +2,6 @@
 id: rt19ch06
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/10-12-round-3-results
 title: Round 3 Results
 published: '2002-10-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: kdbz6wx5
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-11-nicolai-herzog-vs-olle-rade
 title: 'Round 11: Nicolai Herzog vs. Olle Råde'
 published: null
 column_slug: null

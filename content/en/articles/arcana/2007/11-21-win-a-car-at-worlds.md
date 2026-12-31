@@ -2,7 +2,6 @@
 id: 5ezfj3t8
 kind: article
 lang: en
-path: /en/articles/arcana/2007/11-21-win-a-car-at-worlds
 title: Win a Car at Worlds!
 published: '2007-11-21'
 column_slug: arcana

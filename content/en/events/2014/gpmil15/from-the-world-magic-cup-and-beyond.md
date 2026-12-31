@@ -2,7 +2,6 @@
 id: xkhx7yf2
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/from-the-world-magic-cup-and-beyond
 title: FROM THE WORLD MAGIC CUP AND BEYOND
 published: '2014-12-13'
 column_slug: null

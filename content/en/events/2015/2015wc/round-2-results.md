@@ -2,7 +2,6 @@
 id: r1kkgtbf
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-08-27'
 column_slug: null

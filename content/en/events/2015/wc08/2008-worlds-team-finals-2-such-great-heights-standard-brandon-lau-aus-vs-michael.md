@@ -2,7 +2,6 @@
 id: rcr1ty8p
 kind: event
 lang: en
-path: /en/events/2015/wc08/2008-worlds-team-finals-2-such-great-heights-standard-brandon-lau-aus-vs-michael
 title: '2008 WORLDS TEAM FINALS 2: SUCH GREAT HEIGHTS - STANDARD BRANDON LAU (AUS)
   VS MICHAEL JACOB (USA)'
 published: '2008-12-15'

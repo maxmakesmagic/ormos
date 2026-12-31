@@ -2,7 +2,6 @@
 id: 09vcv8fw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-03-card-of-the-day-march-2014
 title: Card of the Day - March, 2014
 published: '2014-03-03'
 column_slug: daily-deck

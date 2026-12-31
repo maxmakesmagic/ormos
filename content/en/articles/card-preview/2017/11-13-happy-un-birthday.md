@@ -2,7 +2,6 @@
 id: zb9dh86a
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-13-happy-un-birthday
 title: Happy Un-Birthday!
 published: '2017-11-13'
 column_slug: card-preview

@@ -2,7 +2,6 @@
 id: pf9qwgmc
 kind: article
 lang: en
-path: /en/articles/arcana/2014/05-20-your-arts-conspire
 title: Your Arts Conspire
 published: '2014-05-20'
 column_slug: arcana

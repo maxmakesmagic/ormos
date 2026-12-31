@@ -2,7 +2,6 @@
 id: ttvmnbn9
 kind: event
 lang: jav
-path: /jav/events/2020/gpbei18/round-7-results
 title: Round 7 Results
 published: '2018-05-04'
 column_slug: null

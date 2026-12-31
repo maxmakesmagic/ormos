@@ -2,7 +2,6 @@
 id: k5s0kw5e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-extended-get-the-gob-vantage
 title: 'Extended: Get the Gob-Vantage!'
 published: '2003-08-08'
 column_slug: event-coverage

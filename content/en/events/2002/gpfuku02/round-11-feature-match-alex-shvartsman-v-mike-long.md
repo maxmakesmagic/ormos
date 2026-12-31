@@ -2,7 +2,6 @@
 id: ksy8tz2t
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/round-11-feature-match-alex-shvartsman-v-mike-long
 title: 'Round 11 Feature Match: Alex Shvartsman v. Mike Long'
 published: null
 column_slug: null

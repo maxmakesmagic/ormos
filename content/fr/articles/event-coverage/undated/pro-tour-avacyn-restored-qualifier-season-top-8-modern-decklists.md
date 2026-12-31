@@ -2,7 +2,6 @@
 id: wh1xspwt
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/pro-tour-avacyn-restored-qualifier-season-top-8-modern-decklists
 title: 'Pro Tour Avacyn Restored Qualifier Season: Top 8 Modern Decklists'
 published: null
 column_slug: event-coverage

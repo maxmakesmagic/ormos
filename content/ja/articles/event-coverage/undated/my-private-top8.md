@@ -2,7 +2,6 @@
 id: 395csyhd
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/my-private-top8
 title: My Private TOP8
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rbbnay60
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/the-measures-and-milestones-of-pro-tour-players
 title: The Measures and Milestones of Pro Tour Players
 published: '2015-02-07'
 column_slug: null

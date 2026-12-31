@@ -2,7 +2,6 @@
 id: 2we099zy
 kind: article
 lang: ja
-path: /ja/articles/feature/2004/09-08-shortfang-the-odious
 title: 憎まれ者の短牙
 published: '2004-09-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ef28shcn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-9-standings-3
 title: Round 9 Standings
 published: null
 column_slug: event-coverage

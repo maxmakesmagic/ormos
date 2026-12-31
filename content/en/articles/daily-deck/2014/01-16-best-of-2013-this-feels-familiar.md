@@ -2,7 +2,6 @@
 id: 61bqbg1t
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-16-best-of-2013-this-feels-familiar
 title: 'Best of 2013: This Feels Familiar…'
 published: '2014-01-16'
 column_slug: daily-deck

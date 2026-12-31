@@ -2,7 +2,6 @@
 id: 39xtyg4r
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-10-standings-by-score
 title: Round 10 Standings (by Score)
 published: null
 column_slug: event-coverage

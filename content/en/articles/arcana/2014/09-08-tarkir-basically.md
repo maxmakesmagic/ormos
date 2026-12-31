@@ -2,7 +2,6 @@
 id: dd6d18k7
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-08-tarkir-basically
 title: Tarkir, Basically
 published: '2014-09-08'
 column_slug: arcana

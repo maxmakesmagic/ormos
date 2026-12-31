@@ -2,7 +2,6 @@
 id: axmts2ck
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-feature-magic-online-december-dozen
 title: 'Video Feature: Magic Online December Dozen'
 published: '2010-12-11'
 column_slug: null

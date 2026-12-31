@@ -2,7 +2,6 @@
 id: 1sd0nt7e
 kind: article
 lang: en
-path: /en/articles/arcana/2011/03-31-sketches-titan-forge
 title: 'Sketches: Titan Forge'
 published: '2011-03-31'
 column_slug: arcana

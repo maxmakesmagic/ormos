@@ -2,7 +2,6 @@
 id: fqpj2f9k
 kind: event
 lang: en
-path: /en/events/2007/ptval07/round-6-if-you-could-play-just-one-spell-this-match
 title: 'Round 6: If You Could Play Just One Spell This Match...'
 published: null
 column_slug: null

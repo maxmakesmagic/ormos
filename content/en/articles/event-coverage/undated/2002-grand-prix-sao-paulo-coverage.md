@@ -2,7 +2,6 @@
 id: nr3zwvrr
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2002-grand-prix-sao-paulo-coverage
 title: 2002 Grand Prix Sao Paulo Coverage
 published: null
 column_slug: event-coverage

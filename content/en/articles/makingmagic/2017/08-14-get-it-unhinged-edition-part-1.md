@@ -2,7 +2,6 @@
 id: 7a75at4r
 kind: article
 lang: en
-path: /en/articles/makingmagic/2017/08-14-get-it-unhinged-edition-part-1
 title: Get It? Unhinged Edition, Part 1
 published: '2017-08-14'
 column_slug: makingmagic

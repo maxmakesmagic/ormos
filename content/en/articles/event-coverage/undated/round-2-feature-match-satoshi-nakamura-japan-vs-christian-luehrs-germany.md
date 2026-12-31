@@ -2,7 +2,6 @@
 id: kkn2swsm
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-2-feature-match-satoshi-nakamura-japan-vs-christian-luehrs-germany
 title: 'Round 2 Feature Match: Satoshi Nakamura (Japan) vs. Christian Luehrs (Germany)'
 published: null
 column_slug: event-coverage

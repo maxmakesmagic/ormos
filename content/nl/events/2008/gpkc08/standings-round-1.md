@@ -2,7 +2,6 @@
 id: rdnxfx64
 kind: event
 lang: nl
-path: /nl/events/2008/gpkc08/standings-round-1
 title: Standings Round 1
 published: '2008-10-18'
 column_slug: null

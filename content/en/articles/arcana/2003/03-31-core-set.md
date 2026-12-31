@@ -2,7 +2,6 @@
 id: 4cd5ap2b
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-31-core-set
 title: Core Set
 published: '2003-03-31'
 column_slug: arcana

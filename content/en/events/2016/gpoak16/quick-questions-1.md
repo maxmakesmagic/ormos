@@ -2,7 +2,6 @@
 id: f2vwmbxw
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/quick-questions-1
 title: 'Quick Questions #1'
 published: '2016-01-09'
 column_slug: null

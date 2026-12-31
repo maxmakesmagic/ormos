@@ -2,7 +2,6 @@
 id: fcf2p14q
 kind: event
 lang: it
-path: /it/events/2013/gplon13/grand-prix-london-round-13-results
 title: Grand Prix London Round 13 Results
 published: '2013-02-10'
 column_slug: null

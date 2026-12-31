@@ -2,7 +2,6 @@
 id: kr5zb5xy
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-9-standings
 title: Round 9 Standings
 published: '2002-06-29'
 column_slug: event-coverage

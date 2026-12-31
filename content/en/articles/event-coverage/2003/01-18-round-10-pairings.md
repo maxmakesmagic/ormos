@@ -2,7 +2,6 @@
 id: jxca7m4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-10-pairings
 title: Round 10 Pairings
 published: '2003-01-18'
 column_slug: event-coverage

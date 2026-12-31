@@ -2,7 +2,6 @@
 id: 1kws6jts
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/12-05-changes-to-country-specific-card-sleeves-on-mtg-arena
 title: Changes to Country-Specific Card Sleeves on MTG Arena
 published: '2022-12-05'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 4y7qt68b
 kind: article
 lang: en
-path: /en/articles/feature/2017/07-06-lets-talk-about-rares
 title: Let's Talk about Rares
 published: '2017-07-06'
 column_slug: feature

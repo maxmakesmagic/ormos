@@ -2,7 +2,6 @@
 id: pqmjedng
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/07-17-magic-online-announcements-july-17-2018
 title: Magic Online Announcements, July 17, 2018
 published: '2018-07-17'
 column_slug: magiconline

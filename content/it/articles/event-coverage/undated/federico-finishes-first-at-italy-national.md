@@ -2,7 +2,6 @@
 id: j1hfdtt0
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/federico-finishes-first-at-italy-national
 title: Federico Finishes First at Italy National!
 published: null
 column_slug: event-coverage

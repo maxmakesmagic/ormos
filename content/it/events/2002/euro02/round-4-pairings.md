@@ -2,7 +2,6 @@
 id: mr7fr511
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-4-pairings
 title: Round 4 Pairings
 published: null
 column_slug: null

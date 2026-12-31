@@ -2,7 +2,6 @@
 id: kezvccwq
 kind: article
 lang: en
-path: /en/articles/feature/2008/01-23-2008-magic-the-gathering-world-championships
 title: '2008 Magic: The Gathering World Championships'
 published: '2008-01-23'
 column_slug: feature

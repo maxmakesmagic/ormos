@@ -2,7 +2,6 @@
 id: cqmssqv9
 kind: event
 lang: en
-path: /en/events/2017/gppit17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-02-11'
 column_slug: null

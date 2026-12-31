@@ -2,7 +2,6 @@
 id: 1pctgbaj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-05-round-8-tommi-hovi-vs-raffaele-lo-moro
 title: 'Round 8: Tommi Hovi vs. Raffaele Lo Moro'
 published: '2003-07-05'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jss5pwhe
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-8-white-results
 title: Round 8 White Results
 published: '2010-10-23'
 column_slug: null

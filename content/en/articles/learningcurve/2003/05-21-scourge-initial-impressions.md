@@ -2,7 +2,6 @@
 id: c8q43pst
 kind: article
 lang: en
-path: /en/articles/learningcurve/2003/05-21-scourge-initial-impressions
 title: Scourge Initial Impressions
 published: '2003-05-21'
 column_slug: learningcurve

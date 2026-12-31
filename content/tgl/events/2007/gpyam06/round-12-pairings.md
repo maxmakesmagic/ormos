@@ -2,7 +2,6 @@
 id: j9kerb3t
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpyam06/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

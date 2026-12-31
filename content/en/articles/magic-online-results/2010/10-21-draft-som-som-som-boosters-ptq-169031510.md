@@ -2,7 +2,6 @@
 id: kbw9watb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-21-draft-som-som-som-boosters-ptq-169031510
 title: 'Draft SOM SOM SOM Boosters PTQ #169031510'
 published: '2010-10-21'
 column_slug: magic-online-results

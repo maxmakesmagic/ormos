@@ -2,7 +2,6 @@
 id: kt6rh1vr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-14-grand-prix-orlando-day-1-blog
 title: Grand Prix Orlando Day 1 Blog
 published: '2012-01-14'
 column_slug: event-coverage

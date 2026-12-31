@@ -2,7 +2,6 @@
 id: g953cz5w
 kind: article
 lang: en
-path: /en/articles/arcana/2005/07-19-the-power-of-the-force
 title: The Power of the Force
 published: '2005-07-19'
 column_slug: arcana

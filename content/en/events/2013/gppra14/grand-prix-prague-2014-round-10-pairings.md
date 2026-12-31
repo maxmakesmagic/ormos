@@ -2,7 +2,6 @@
 id: fwg2wth0
 kind: event
 lang: en
-path: /en/events/2013/gppra14/grand-prix-prague-2014-round-10-pairings
 title: Grand Prix Prague 2014 Round 10 Pairings
 published: '2014-01-12'
 column_slug: null

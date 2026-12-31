@@ -2,7 +2,6 @@
 id: 3w2v9kng
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/05-01-cooking-with-gas-electricity
 title: Cooking With Gas / Electricity
 published: '2008-05-01'
 column_slug: houseofcards

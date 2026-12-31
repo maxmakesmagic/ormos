@@ -2,7 +2,6 @@
 id: y8y0k0x4
 kind: event
 lang: en
-path: /en/events/2002/worlds02/team-round-4-standings
 title: Team Round 4 Standings
 published: null
 column_slug: null

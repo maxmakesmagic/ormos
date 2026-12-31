@@ -2,7 +2,6 @@
 id: vpvyxpn9
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-01-pioneer-challenger-decks-2022-release-date-update
 title: Pioneer Challenger Decks 2022 Release Date Update
 published: '2022-08-01'
 column_slug: feature

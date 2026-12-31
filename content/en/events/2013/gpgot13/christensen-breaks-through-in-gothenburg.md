@@ -2,7 +2,6 @@
 id: pv0j5fg3
 kind: event
 lang: en
-path: /en/events/2013/gpgot13/christensen-breaks-through-in-gothenburg
 title: Christensen Breaks Through in Gothenburg
 published: '2013-06-09'
 column_slug: null

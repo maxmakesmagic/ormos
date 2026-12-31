@@ -2,7 +2,6 @@
 id: ffdwjfn1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-2004-magic-invitational-decklists
 title: 2004 Magic Invitational Decklists
 published: '2004-05-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hpya9dvm
 kind: event
 lang: nl
-path: /nl/events/2010/gpnas10/grand-prix-nashville-round-8-blue-results
 title: Grand Prix-Nashville Round 8 Blue Results
 published: '2010-11-20'
 column_slug: null

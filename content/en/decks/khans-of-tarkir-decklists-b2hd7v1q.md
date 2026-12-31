@@ -2,7 +2,6 @@
 id: b2hd7v1q
 kind: deck
 lang: en
-path: /en/decks/khans-of-tarkir-decklists-b2hd7v1q
 title: KHANS OF TARKIR DECKLISTS
 published: 2014-09-14
 event_code: null

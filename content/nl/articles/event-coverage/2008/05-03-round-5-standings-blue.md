@@ -2,7 +2,6 @@
 id: 5syn2ydb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-03-round-5-standings-blue
 title: Round 5 Standings (Blue)
 published: '2008-05-03'
 column_slug: event-coverage

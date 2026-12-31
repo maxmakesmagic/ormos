@@ -2,7 +2,6 @@
 id: ahxqmghp
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-10-pauper-madness
 title: Pauper Madness
 published: '2010-02-10'
 column_slug: feature

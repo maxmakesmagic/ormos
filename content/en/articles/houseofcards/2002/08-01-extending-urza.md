@@ -2,7 +2,6 @@
 id: yfw92yn8
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/08-01-extending-urza
 title: Extending Urza
 published: '2002-08-01'
 column_slug: houseofcards

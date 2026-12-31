@@ -2,7 +2,6 @@
 id: bqzgp0hq
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2007/06-01-card-of-the-day-june-2007
 title: Card of the Day - June, 2007
 published: '2007-06-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: 9mbn7m1a
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/04-21-five-more-avatars
 title: Five More Avatars
 published: '2005-04-21'
 column_slug: intotheaether

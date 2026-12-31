@@ -2,7 +2,6 @@
 id: a83da0e6
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/06-the-elements-of-deck-building
 title: The Elements of Deck Building
 published: '1995'
 column_slug: duelist-features

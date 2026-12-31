@@ -2,7 +2,6 @@
 id: bh69e2ay
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-5-yellow-pairings
 title: ROUND 5 YELLOW PAIRINGS
 published: '2014-11-29'
 column_slug: null

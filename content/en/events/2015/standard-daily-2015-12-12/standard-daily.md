@@ -2,7 +2,6 @@
 id: 5p9nat7c
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-12-12/standard-daily
 title: Standard Daily
 published: '2015-12-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cbjb8q52
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-25-friday-return-to-ravnica-sealed-recap
 title: 'Friday: Return to Ravnica Sealed Recap'
 published: '2012-10-25'
 column_slug: event-coverage

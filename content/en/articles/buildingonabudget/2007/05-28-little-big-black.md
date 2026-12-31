@@ -2,7 +2,6 @@
 id: hj90ya22
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/05-28-little-big-black
 title: Little Big Black
 published: '2007-05-28'
 column_slug: buildingonabudget

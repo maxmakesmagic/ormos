@@ -2,7 +2,6 @@
 id: 1spt412w
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-7-vs-frank-karsten
 title: 'Round 7: 鍛冶 友浩(埼玉) vs. Frank Karsten(オランダ)'
 published: null
 column_slug: null

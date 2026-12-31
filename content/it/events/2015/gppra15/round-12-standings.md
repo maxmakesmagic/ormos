@@ -2,7 +2,6 @@
 id: 3me3c70k
 kind: event
 lang: it
-path: /it/events/2015/gppra15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-08-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: pyvvvttj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-ryan-fuller-vs-olivier-ruel
 title: 'Round 11 Feature Match: Ryan Fuller vs. Olivier Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

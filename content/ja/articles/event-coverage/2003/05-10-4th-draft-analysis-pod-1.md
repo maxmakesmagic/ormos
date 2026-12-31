@@ -2,7 +2,6 @@
 id: 6nc3b2at
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-10-4th-draft-analysis-pod-1
 title: 4th Draft Analysis：Pod 1
 published: '2003-05-10'
 column_slug: event-coverage

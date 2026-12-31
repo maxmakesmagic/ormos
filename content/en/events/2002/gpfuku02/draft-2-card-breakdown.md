@@ -2,7 +2,6 @@
 id: a5xkra6r
 kind: event
 lang: en
-path: /en/events/2002/gpfuku02/draft-2-card-breakdown
 title: Draft 2 Card Breakdown
 published: null
 column_slug: null

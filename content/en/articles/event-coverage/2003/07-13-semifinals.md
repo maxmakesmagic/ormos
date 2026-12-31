@@ -2,7 +2,6 @@
 id: 45smvkt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-semifinals
 title: 'Semifinals:'
 published: '2003-07-13'
 column_slug: event-coverage

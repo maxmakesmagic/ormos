@@ -2,7 +2,6 @@
 id: 0s2x9kze
 kind: article
 lang: en
-path: /en/articles/arcana/2011/06-30-julys-fnm-card
 title: July's FNM Card
 published: '2011-06-30'
 column_slug: arcana

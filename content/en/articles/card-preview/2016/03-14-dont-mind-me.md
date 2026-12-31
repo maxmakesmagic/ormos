@@ -2,7 +2,6 @@
 id: k3m77wvf
 kind: article
 lang: en
-path: /en/articles/card-preview/2016/03-14-dont-mind-me
 title: Don't Mind Me
 published: '2016-03-14'
 column_slug: card-preview

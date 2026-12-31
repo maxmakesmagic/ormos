@@ -2,7 +2,6 @@
 id: 1fp55q61
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2015/09-02-round-12-vs
 title: 'Round 12: 能西圭一郎 vs. 信下淳'
 published: '2015-09-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: fxx5bcka
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-06-01'
 column_slug: null

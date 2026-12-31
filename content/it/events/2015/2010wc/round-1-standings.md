@@ -2,7 +2,6 @@
 id: ma68zt7h
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-1-standings
 title: Round 1 Standings
 published: '2010-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zz1qr0b9
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/09-25-wise-words
 title: 'Wise Words: 戻ってきたぜ！'
 published: '2003-09-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sn8zm19y
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

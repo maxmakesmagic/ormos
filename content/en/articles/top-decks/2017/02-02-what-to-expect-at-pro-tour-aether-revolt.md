@@ -2,7 +2,6 @@
 id: ksrxy0f7
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/02-02-what-to-expect-at-pro-tour-aether-revolt
 title: What to Expect at Pro Tour Aether Revolt
 published: '2017-02-02'
 column_slug: top-decks

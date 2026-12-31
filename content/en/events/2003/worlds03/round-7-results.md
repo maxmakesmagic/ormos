@@ -2,7 +2,6 @@
 id: mf3x1eya
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

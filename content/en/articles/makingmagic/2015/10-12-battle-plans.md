@@ -2,7 +2,6 @@
 id: xhg3f0tq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/10-12-battle-plans
 title: Battle Plans
 published: '2015-10-12'
 column_slug: makingmagic

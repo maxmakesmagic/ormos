@@ -2,7 +2,6 @@
 id: tmv3wfqv
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-11-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z1g78n5r
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/07-21-modern-infestation
 title: Modern Infestation
 published: '2014-07-21'
 column_slug: daily-deck

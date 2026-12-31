@@ -2,7 +2,6 @@
 id: y8w1v7wz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-11-feature-match-konstantin-firsov-russia-vs-alexander-strakhov-russia
 title: 'Round 11 Feature Match: Konstantin Firsov (Russia) vs. Alexander Strakhov
   (Russia)'
 published: '2015-12-16'

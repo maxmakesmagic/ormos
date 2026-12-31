@@ -2,7 +2,6 @@
 id: 3z3wkves
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-29-the-guilds-are-complete
 title: The Guilds are Complete
 published: '2006-04-29'
 column_slug: feature

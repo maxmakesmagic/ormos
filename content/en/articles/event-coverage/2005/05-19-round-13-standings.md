@@ -2,7 +2,6 @@
 id: wkyppzqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-13-standings
 title: Round 13 Standings
 published: '2005-05-19'
 column_slug: event-coverage

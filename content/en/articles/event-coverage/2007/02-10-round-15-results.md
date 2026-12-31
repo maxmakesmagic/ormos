@@ -2,7 +2,6 @@
 id: 3jpg9x6n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/02-10-round-15-results
 title: Round 15 Results
 published: '2007-02-10'
 column_slug: event-coverage

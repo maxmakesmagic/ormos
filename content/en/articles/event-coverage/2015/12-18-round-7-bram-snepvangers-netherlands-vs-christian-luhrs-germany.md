@@ -2,7 +2,6 @@
 id: w284kte7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-7-bram-snepvangers-netherlands-vs-christian-luhrs-germany
 title: 'Round 7: Bram Snepvangers (Netherlands) vs. Christian Luhrs (Germany)'
 published: '2015-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: aag5bh3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-03-feature-a-good-year-with-vincent-lemoine
 title: 'Feature: A Good Year with Vincent Lemoine'
 published: '2011-09-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xvt07x72
 kind: event
 lang: en
-path: /en/events/2015/gppit15/round-10-feature-match-shuhei-nakamura-vs-teruya-kakumae
 title: 'Round 10 Feature Match: Shuhei Nakamura vs. Teruya Kakumae'
 published: '2015-11-21'
 column_slug: null

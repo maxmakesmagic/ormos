@@ -2,7 +2,6 @@
 id: k9wtrw1w
 kind: event
 lang: fr
-path: /fr/events/2002/euro02/oui-jai-enfin-acces-a-un-ordinateur-mais-vraiment
 title: Oui, j’ai enfin accès à un ordinateur ! (mais vraiment)
 published: null
 column_slug: null

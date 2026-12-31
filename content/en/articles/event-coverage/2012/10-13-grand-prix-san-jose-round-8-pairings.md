@@ -2,7 +2,6 @@
 id: g8s4h0j6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-8-pairings
 title: Grand Prix San Jose Round 8 Pairings
 published: '2012-10-13'
 column_slug: event-coverage

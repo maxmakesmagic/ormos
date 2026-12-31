@@ -2,7 +2,6 @@
 id: 78j8nw4n
 kind: event
 lang: tgl
-path: /tgl/events/2002/gpsap02/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

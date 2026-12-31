@@ -2,7 +2,6 @@
 id: s0mjmnb2
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/a-horse-of-a-different-color
 title: A Horse Of A Different Color
 published: '2015-03-07'
 column_slug: null

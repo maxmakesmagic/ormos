@@ -2,7 +2,6 @@
 id: f6srywth
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-9-zev-gurwitz-vs-michael-pustilnik
 title: 'Round 9: Zev Gurwitz vs. Michael Pustilnik'
 published: '2002-06-01'
 column_slug: event-coverage

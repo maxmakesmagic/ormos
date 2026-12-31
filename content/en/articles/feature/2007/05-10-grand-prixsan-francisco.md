@@ -2,7 +2,6 @@
 id: r4016a4b
 kind: article
 lang: en
-path: /en/articles/feature/2007/05-10-grand-prixsan-francisco
 title: Grand Prix–San Francisco
 published: '2007-05-10'
 column_slug: feature

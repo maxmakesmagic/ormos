@@ -2,7 +2,6 @@
 id: 49s4dh35
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/08-23-signalling-in-practice
 title: Signalling in Practice
 published: '2005-08-23'
 column_slug: limitedinformation

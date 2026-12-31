@@ -2,7 +2,6 @@
 id: n3eh5qx7
 kind: event
 lang: de
-path: /de/events/2002/worlds02/round-18-results
 title: Round 18 Results
 published: null
 column_slug: null

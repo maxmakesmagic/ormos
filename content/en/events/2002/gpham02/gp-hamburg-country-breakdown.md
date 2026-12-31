@@ -2,7 +2,6 @@
 id: 227g7zcx
 kind: event
 lang: en
-path: /en/events/2002/gpham02/gp-hamburg-country-breakdown
 title: 'GP Hamburg: Country Breakdown'
 published: null
 column_slug: null

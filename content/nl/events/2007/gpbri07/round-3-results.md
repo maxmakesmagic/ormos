@@ -2,7 +2,6 @@
 id: vdcp6z2s
 kind: event
 lang: nl
-path: /nl/events/2007/gpbri07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4mqwyn3j
 kind: event
 lang: ind
-path: /ind/events/2017/gpbei17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-05-07'
 column_slug: null

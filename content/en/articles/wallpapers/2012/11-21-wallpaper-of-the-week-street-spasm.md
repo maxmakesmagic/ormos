@@ -2,7 +2,6 @@
 id: nee0dc0d
 kind: article
 lang: en
-path: /en/articles/wallpapers/2012/11-21-wallpaper-of-the-week-street-spasm
 title: 'Wallpaper of the Week: Street Spasm'
 published: '2012-11-21'
 column_slug: wallpapers

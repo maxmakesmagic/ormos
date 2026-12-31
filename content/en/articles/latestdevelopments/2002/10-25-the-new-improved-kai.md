@@ -2,7 +2,6 @@
 id: 6samcy45
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/10-25-the-new-improved-kai
 title: The New, Improved Kai
 published: '2002-10-25'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 87hntdfk
 kind: event
 lang: en
-path: /en/events/2002/gpsp02/feature-match-round-ten-julian-brown-santirso-nz-vs-jose-barbero-arg
 title: 'Feature Match Round Ten: Julian Brown-Santirso (NZ) vs. Jose Barbero (ARG)'
 published: null
 column_slug: null

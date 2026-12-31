@@ -2,7 +2,6 @@
 id: f5vcjca1
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-22-tokens
 title: Tokens
 published: '2014-04-22'
 column_slug: arcana

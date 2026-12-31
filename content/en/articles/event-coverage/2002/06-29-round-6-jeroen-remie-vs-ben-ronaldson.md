@@ -2,7 +2,6 @@
 id: 0df21vg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-6-jeroen-remie-vs-ben-ronaldson
 title: 'Round 6: Jeroen Remie vs. Ben Ronaldson'
 published: '2002-06-29'
 column_slug: event-coverage

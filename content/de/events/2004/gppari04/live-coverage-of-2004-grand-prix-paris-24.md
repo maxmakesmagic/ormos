@@ -2,7 +2,6 @@
 id: n7z981t2
 kind: event
 lang: de
-path: /de/events/2004/gppari04/live-coverage-of-2004-grand-prix-paris-24
 title: Live Coverage of 2004 Grand Prix Paris
 published: null
 column_slug: null

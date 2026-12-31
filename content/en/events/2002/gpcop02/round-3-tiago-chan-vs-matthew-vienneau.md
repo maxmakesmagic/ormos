@@ -2,7 +2,6 @@
 id: ra4ck4kw
 kind: event
 lang: en
-path: /en/events/2002/gpcop02/round-3-tiago-chan-vs-matthew-vienneau
 title: 'Round 3: Tiago Chan vs. Matthew Vienneau'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8ay6stqq
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2007/11-23-your-wish-is-my-command
 title: Your Wish Is My Command
 published: '2007-11-23'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: 5atdke9b
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-29-pro-tour-new-orleans-preview
 title: Pro Tour-New Orleans Preview
 published: '2001-10-29'
 column_slug: event-coverage

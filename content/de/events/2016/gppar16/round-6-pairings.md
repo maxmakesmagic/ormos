@@ -2,7 +2,6 @@
 id: 9tpr2p6x
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2016-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: eg89fr7w
 kind: event
 lang: it
-path: /it/events/2010/ptsj10/pro-toursan-juan-round-5-results
 title: Pro Tour–San Juan Round 5 Results
 published: '2010-05-28'
 column_slug: null

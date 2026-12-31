@@ -2,7 +2,6 @@
 id: nxarvtj3
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2002/09-13-gotcha
 title: Gotcha!
 published: '2002-09-13'
 column_slug: latestdevelopments

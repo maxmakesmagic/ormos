@@ -2,7 +2,6 @@
 id: v66j0z94
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pierluigi-poisons-them-all
 title: Pierluigi Poisons Them All!
 published: null
 column_slug: event-coverage

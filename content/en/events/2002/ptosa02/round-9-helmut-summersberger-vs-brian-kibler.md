@@ -2,7 +2,6 @@
 id: w2tc2bbn
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/round-9-helmut-summersberger-vs-brian-kibler
 title: 'Round 9: Helmut Summersberger vs. Brian Kibler'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 68kdm7mr
 kind: article
 lang: en
-path: /en/articles/feature/2004/12-10-grand-prix-osaka-artist-nottsuo
 title: Grand Prix Osaka Artist - Nottsuo
 published: '2004-12-10'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: rwj4nd4w
 kind: article
 lang: en
-path: /en/articles/announcements/2023/10-20-play-booster-discord-q-a
 title: Play Booster Discord Q&A
 published: '2023-10-20'
 column_slug: announcements

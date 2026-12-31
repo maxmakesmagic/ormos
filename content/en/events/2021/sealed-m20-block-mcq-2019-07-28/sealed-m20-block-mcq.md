@@ -2,7 +2,6 @@
 id: zk1229pz
 kind: event
 lang: en
-path: /en/events/2021/sealed-m20-block-mcq-2019-07-28/sealed-m20-block-mcq
 title: Sealed M20 Block MCQ
 published: '2019-07-28'
 column_slug: null

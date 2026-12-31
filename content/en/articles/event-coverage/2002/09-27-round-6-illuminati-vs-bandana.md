@@ -2,7 +2,6 @@
 id: d1dw9ywz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-round-6-illuminati-vs-bandana
 title: 'Round 6: Illuminati vs. Bandana'
 published: '2002-09-27'
 column_slug: event-coverage

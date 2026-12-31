@@ -2,7 +2,6 @@
 id: rwn5kfc1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-pro-tour-25th-anniversary-event-information
 title: Pro Tour Pro Tour 25th Anniversary Event Information
 published: null
 column_slug: event-coverage

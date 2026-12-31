@@ -2,7 +2,6 @@
 id: dt3rrq9e
 kind: event
 lang: en
-path: /en/events/2014/gpsyd14/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2014-08-24'
 column_slug: null

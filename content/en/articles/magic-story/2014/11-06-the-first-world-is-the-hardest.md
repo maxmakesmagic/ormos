@@ -2,7 +2,6 @@
 id: h1r73rz5
 kind: article
 lang: en
-path: /en/articles/magic-story/2014/11-06-the-first-world-is-the-hardest
 title: The First World Is the Hardest
 published: '2014-11-06'
 column_slug: magic-story

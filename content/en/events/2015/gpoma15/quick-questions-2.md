@@ -2,7 +2,6 @@
 id: yg6mz3y9
 kind: event
 lang: en
-path: /en/events/2015/gpoma15/quick-questions-2
 title: 'QUICK QUESTIONS #2'
 published: '2015-01-10'
 column_slug: null

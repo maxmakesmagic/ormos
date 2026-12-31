@@ -2,7 +2,6 @@
 id: ws5gyfk0
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/07-10-into-the-pool
 title: Into the Pool
 published: '2007-07-10'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 4gd4ny5j
 kind: event
 lang: tgl
-path: /tgl/events/2003/natjp03/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

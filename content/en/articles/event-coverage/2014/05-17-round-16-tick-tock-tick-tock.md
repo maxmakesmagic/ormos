@@ -2,7 +2,6 @@
 id: gzgmxqsf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/05-17-round-16-tick-tock-tick-tock
 title: 'Round 16: Tick, Tock, Tick, Tock'
 published: '2014-05-17'
 column_slug: event-coverage

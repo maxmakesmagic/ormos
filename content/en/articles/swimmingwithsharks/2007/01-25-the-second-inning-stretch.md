@@ -2,7 +2,6 @@
 id: 5tgkd0cs
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/01-25-the-second-inning-stretch
 title: The Second Inning Stretch
 published: '2007-01-25'
 column_slug: swimmingwithsharks

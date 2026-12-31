@@ -2,7 +2,6 @@
 id: scb3k8aj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-25-grand-prix-baltimore-round-3-standings
 title: Grand Prix Baltimore Round 3 Standings
 published: '2012-02-25'
 column_slug: event-coverage

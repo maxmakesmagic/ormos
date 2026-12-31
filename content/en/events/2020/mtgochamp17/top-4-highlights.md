@@ -2,7 +2,6 @@
 id: sbwwv2sx
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/top-4-highlights
 title: Top 4 Highlights
 published: '2018-03-04'
 column_slug: null

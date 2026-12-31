@@ -2,7 +2,6 @@
 id: fqzrqfeq
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-5-mike-turian-vs-matt-linde
 title: 'Round 5: Mike Turian vs. Matt Linde'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: wvaq8gcw
 kind: article
 lang: en
-path: /en/articles/organized-play/2018/02-15-magic-online-championship-soon
 title: Magic Online Championship Soon!
 published: '2018-02-15'
 column_slug: organized-play

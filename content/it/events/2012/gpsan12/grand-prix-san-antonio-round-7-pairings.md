@@ -2,7 +2,6 @@
 id: hwe180qx
 kind: event
 lang: it
-path: /it/events/2012/gpsan12/grand-prix-san-antonio-round-7-pairings
 title: Grand Prix San Antonio Round 7 Pairings
 published: '2012-11-24'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wt0j5h5j
 kind: event
 lang: es
-path: /es/events/2012/gpsp12/grand-prix-sao-paulo-round-3-standings
 title: Grand Prix São Paulo Round 3 Standings
 published: '2012-07-21'
 column_slug: null

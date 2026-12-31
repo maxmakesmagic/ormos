@@ -2,7 +2,6 @@
 id: myj54fnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-01-2003-european-championship-photo-coverage
 title: 2003 European Championship Photo Coverage
 published: '2003-07-01'
 column_slug: event-coverage

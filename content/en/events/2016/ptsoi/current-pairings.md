@@ -2,7 +2,6 @@
 id: sy2z10fm
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/current-pairings
 title: Current Pairings
 published: '2016-04-19'
 column_slug: null

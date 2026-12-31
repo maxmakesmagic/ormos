@@ -2,7 +2,6 @@
 id: v7vg4y2x
 kind: event
 lang: nl
-path: /nl/events/2002/gptam02/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

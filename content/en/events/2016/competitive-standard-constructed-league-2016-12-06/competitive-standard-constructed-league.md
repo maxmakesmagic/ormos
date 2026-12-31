@@ -2,7 +2,6 @@
 id: 1hetfpgm
 kind: event
 lang: en
-path: /en/events/2016/competitive-standard-constructed-league-2016-12-06/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2016-12-06'
 column_slug: null

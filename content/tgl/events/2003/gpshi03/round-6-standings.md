@@ -2,7 +2,6 @@
 id: n9q3agr7
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpshi03/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

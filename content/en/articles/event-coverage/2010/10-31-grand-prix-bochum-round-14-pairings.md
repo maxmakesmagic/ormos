@@ -2,7 +2,6 @@
 id: a53dmx4n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/10-31-grand-prix-bochum-round-14-pairings
 title: 'Grand-Prix Bochum: Round 14 Pairings'
 published: '2010-10-31'
 column_slug: event-coverage

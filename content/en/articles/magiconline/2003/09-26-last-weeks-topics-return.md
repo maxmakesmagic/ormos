@@ -2,7 +2,6 @@
 id: 9etb3dsv
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/09-26-last-weeks-topics-return
 title: Last Week's Topics Return...
 published: '2003-09-26'
 column_slug: magiconline

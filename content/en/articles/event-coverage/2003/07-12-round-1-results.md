@@ -2,7 +2,6 @@
 id: p4qj5cw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-12-round-1-results
 title: Round 1 Results
 published: '2003-07-12'
 column_slug: event-coverage

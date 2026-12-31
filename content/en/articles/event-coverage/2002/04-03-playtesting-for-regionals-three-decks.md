@@ -2,7 +2,6 @@
 id: vr2m9vwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-03-playtesting-for-regionals-three-decks
 title: 'Playtesting for Regionals: Three Decks'
 published: '2002-04-03'
 column_slug: event-coverage

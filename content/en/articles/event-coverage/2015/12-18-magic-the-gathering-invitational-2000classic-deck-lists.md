@@ -2,7 +2,6 @@
 id: 2j23p940
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-magic-the-gathering-invitational-2000classic-deck-lists
 title: 'Magic: The Gathering Invitational 2000Classic Deck Lists'
 published: '2015-12-18'
 column_slug: event-coverage

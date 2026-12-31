@@ -2,7 +2,6 @@
 id: c1dtpz35
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-pairings-by-player-4
 title: Round 14 Pairings (by Player)
 published: null
 column_slug: event-coverage

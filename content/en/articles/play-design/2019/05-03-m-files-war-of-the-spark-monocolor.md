@@ -2,7 +2,6 @@
 id: cje90wyc
 kind: article
 lang: en
-path: /en/articles/play-design/2019/05-03-m-files-war-of-the-spark-monocolor
 title: 'M-files: War of the Spark – Monocolor'
 published: '2019-05-03'
 column_slug: play-design

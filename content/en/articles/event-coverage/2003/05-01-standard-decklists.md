@@ -2,7 +2,6 @@
 id: 9avbkwfg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-01-standard-decklists
 title: Standard Decklists
 published: '2003-05-01'
 column_slug: event-coverage

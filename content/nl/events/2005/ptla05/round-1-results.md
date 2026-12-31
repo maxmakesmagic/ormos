@@ -2,7 +2,6 @@
 id: krb9bwb7
 kind: event
 lang: nl
-path: /nl/events/2005/ptla05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

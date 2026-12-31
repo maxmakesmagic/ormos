@@ -2,7 +2,6 @@
 id: 3vpnswa8
 kind: article
 lang: en
-path: /en/articles/arcana/2011/09-12-the-innistrad-fat-pack
 title: The Innistrad Fat Pack
 published: '2011-09-12'
 column_slug: arcana

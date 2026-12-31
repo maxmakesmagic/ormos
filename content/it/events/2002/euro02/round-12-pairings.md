@@ -2,7 +2,6 @@
 id: 64n6erqa
 kind: event
 lang: it
-path: /it/events/2002/euro02/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: n2mtjfq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-27-round-10-nick-eisel-vs-joel-frank
 title: 'Round 10: Nick Eisel vs. Joel Frank'
 published: '2002-10-27'
 column_slug: event-coverage

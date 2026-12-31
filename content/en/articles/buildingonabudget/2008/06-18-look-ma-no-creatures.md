@@ -2,7 +2,6 @@
 id: 0x88ssqt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2008/06-18-look-ma-no-creatures
 title: Look Ma, No Creatures!
 published: '2008-06-18'
 column_slug: buildingonabudget

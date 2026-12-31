@@ -2,7 +2,6 @@
 id: hvzpq5y1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-10-hideaway
 title: Hideaway
 published: '2011-01-10'
 column_slug: daily-deck

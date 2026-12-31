@@ -2,7 +2,6 @@
 id: f7r7d4ep
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-29-draft-1-pods
 title: Draft 1 Pods
 published: '2003-05-29'
 column_slug: event-coverage

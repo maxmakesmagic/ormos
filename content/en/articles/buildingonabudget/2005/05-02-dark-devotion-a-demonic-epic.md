@@ -2,7 +2,6 @@
 id: 2p4raxvc
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/05-02-dark-devotion-a-demonic-epic
 title: 'Dark Devotion: A Demonic Epic'
 published: '2005-05-02'
 column_slug: buildingonabudget

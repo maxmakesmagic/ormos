@@ -2,7 +2,6 @@
 id: drstwt04
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/08-18-magic-online-announcements-august-18-2015
 title: Magic Online Announcements August 18, 2015
 published: '2015-08-18'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 0a19p8d1
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/11-14-the-new-divide
 title: The New Divide
 published: '2013-11-14'
 column_slug: command-tower

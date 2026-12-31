@@ -2,7 +2,6 @@
 id: jk131yyd
 kind: event
 lang: en
-path: /en/events/2016/gpgua16/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2016-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nhqhp34b
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-draft-3-usa-vs-japan
 title: 'Team Draft 3: USA vs. Japan'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4d1dyj15
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-08-the-instances-for-instants
 title: The Instances for Instants
 published: '2017-06-08'
 column_slug: feature

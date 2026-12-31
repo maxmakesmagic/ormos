@@ -2,7 +2,6 @@
 id: ganypc2w
 kind: event
 lang: nl
-path: /nl/events/2015/gpcle15/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-03-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1de7kgnq
 kind: event
 lang: it
-path: /it/events/2007/gpath06/final-standings
 title: Final Standings
 published: null
 column_slug: null

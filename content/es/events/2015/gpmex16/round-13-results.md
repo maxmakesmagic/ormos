@@ -2,7 +2,6 @@
 id: w5avvb2m
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-13-results
 title: ROUND 13 RESULTS
 published: '2016-02-01'
 column_slug: null

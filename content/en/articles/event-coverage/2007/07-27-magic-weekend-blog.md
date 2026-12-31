@@ -2,7 +2,6 @@
 id: hyjnzq85
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-magic-weekend-blog
 title: Magic Weekend Blog
 published: '2007-07-27'
 column_slug: event-coverage

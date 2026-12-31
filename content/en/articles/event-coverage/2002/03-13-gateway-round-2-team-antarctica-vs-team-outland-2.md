@@ -2,7 +2,6 @@
 id: 5zqb48pf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-gateway-round-2-team-antarctica-vs-team-outland-2
 title: 'Gateway Round 2: Team Antarctica vs. Team Outland 2'
 published: '2002-03-13'
 column_slug: event-coverage

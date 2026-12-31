@@ -2,7 +2,6 @@
 id: v3qe1wyk
 kind: event
 lang: en
-path: /en/events/2010/madrid10/grand-prix-madrid-2010-trials
 title: Grand Prix-Madrid 2010 Trials
 published: null
 column_slug: null

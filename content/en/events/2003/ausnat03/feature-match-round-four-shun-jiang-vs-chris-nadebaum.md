@@ -2,7 +2,6 @@
 id: ggp19ffj
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/feature-match-round-four-shun-jiang-vs-chris-nadebaum
 title: 'Feature Match Round Four: Shun Jiang vs Chris Nadebaum'
 published: null
 column_slug: null

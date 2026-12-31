@@ -2,7 +2,6 @@
 id: br74wr06
 kind: event
 lang: en
-path: /en/events/2002/ausnat02/round-8-kim-brebach-vs-merlyn-evans
 title: 'Round 8: Kim Brebach vs. Merlyn Evans'
 published: null
 column_slug: null

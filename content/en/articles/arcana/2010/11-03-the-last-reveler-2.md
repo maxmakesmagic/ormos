@@ -2,7 +2,6 @@
 id: mz0nts2t
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-03-the-last-reveler-2
 title: The Last Reveler
 published: '2010-11-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 4v348nnf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/05-09-8-david-rood-vs-brian-kibler
 title: 'ラウンド 8: David Rood vs. Brian Kibler'
 published: '2003-05-09'
 column_slug: event-coverage

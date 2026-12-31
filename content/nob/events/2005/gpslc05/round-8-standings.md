@@ -2,7 +2,6 @@
 id: 68yq0gpt
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

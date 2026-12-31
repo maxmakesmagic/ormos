@@ -2,7 +2,6 @@
 id: jwgtdkkq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-pro-touramsterdam-extended-decks-s-z
 title: Pro Tour–Amsterdam Extended Decks S-Z
 published: '2010-09-05'
 column_slug: event-coverage

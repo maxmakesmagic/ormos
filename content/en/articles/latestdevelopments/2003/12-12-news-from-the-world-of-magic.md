@@ -2,7 +2,6 @@
 id: 4j3h5547
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/12-12-news-from-the-world-of-magic
 title: News from the World of Magic
 published: '2003-12-12'
 column_slug: latestdevelopments

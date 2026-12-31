@@ -2,7 +2,6 @@
 id: tngs93cd
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/final-niccolo-bellini-vs-magnus-lantto
 title: 'FINAL: NICCOLÒ BELLINI VS MAGNUS LANTTO'
 published: '2014-12-14'
 column_slug: null

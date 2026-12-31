@@ -2,7 +2,6 @@
 id: 5362114f
 kind: article
 lang: en
-path: /en/articles/duelist-features/1995/05-a-chat-with-liz-danforth-ruthless-and-ember-too
 title: A Chat with Liz Danforth (Ruthless and Ember, too)
 published: '1995'
 column_slug: duelist-features

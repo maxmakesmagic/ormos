@@ -2,7 +2,6 @@
 id: 9edzxjx5
 kind: event
 lang: es
-path: /es/events/2013/gpsnt13/grand-prix-santiago-2013-round-4-pairings
 title: Grand Prix Santiago 2013 Round 4 Pairings
 published: '2013-11-02'
 column_slug: null

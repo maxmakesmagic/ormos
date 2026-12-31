@@ -2,7 +2,6 @@
 id: 4p53hk0m
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-01-every-fire-begins-with-a-spark
 title: Every Fire Begins with a Spark
 published: '2013-07-01'
 column_slug: makingmagic

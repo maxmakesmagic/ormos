@@ -2,7 +2,6 @@
 id: 7vxxjehb
 kind: event
 lang: de
-path: /de/events/2008/gpind08/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

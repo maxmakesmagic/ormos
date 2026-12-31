@@ -2,7 +2,6 @@
 id: f0yvrxh2
 kind: article
 lang: en
-path: /en/articles/arcana/2009/05-04-alara-reborn-art-quiz
 title: Alara Reborn Art Quiz
 published: '2009-05-04'
 column_slug: arcana

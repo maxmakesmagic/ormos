@@ -2,7 +2,6 @@
 id: 3yxxztex
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-3yxxztex
 title: TOP 8 DECKLISTS
 published: 2016-06-26
 event_code: null

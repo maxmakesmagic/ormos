@@ -2,7 +2,6 @@
 id: epc867hd
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-round-1-standings
 title: Grand Prix Seattle Round 1 Standings
 published: '2012-03-03'
 column_slug: null

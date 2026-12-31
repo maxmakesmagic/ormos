@@ -2,7 +2,6 @@
 id: 5g6dhc6s
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-8-results
 title: ROUND 8 RESULTS
 published: '2017-05-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y7fhj5s2
 kind: event
 lang: it
-path: /it/events/2005/gpbolo05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

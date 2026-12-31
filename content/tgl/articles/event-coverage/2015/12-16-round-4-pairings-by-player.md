@@ -2,7 +2,6 @@
 id: 8fzqm9k3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-4-pairings-by-player
 title: Round 4 Pairings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

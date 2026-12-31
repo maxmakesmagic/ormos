@@ -2,7 +2,6 @@
 id: gxb2ec44
 kind: article
 lang: en
-path: /en/articles/arcana/2006/10-13-wallpaper-of-the-week-bogardan-hellkiite
 title: 'Wallpaper of the Week: Bogardan Hellkiite'
 published: '2006-10-13'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: ze0v87vc
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/pro-tour-nice-top-8-decks
 title: Pro Tour Nice Top 8 Decks
 published: null
 column_slug: null

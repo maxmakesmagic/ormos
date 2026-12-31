@@ -2,7 +2,6 @@
 id: 004vwav0
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/06-09-grand-prix-gothenburg-final-standings
 title: Grand Prix Gothenburg Final Standings
 published: '2013-06-09'
 column_slug: event-coverage

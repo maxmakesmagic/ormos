@@ -2,7 +2,6 @@
 id: pq2bcjzn
 kind: event
 lang: en
-path: /en/events/2009/austin09-format/pro-touraustin-2009-format-schedule-and-prizes
 title: Pro Tour–Austin 2009 Format, Schedule, and Prizes
 published: null
 column_slug: null

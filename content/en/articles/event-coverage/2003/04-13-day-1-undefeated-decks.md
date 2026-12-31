@@ -2,7 +2,6 @@
 id: vjpr3q32
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-day-1-undefeated-decks
 title: Day 1 Undefeated Decks
 published: '2003-04-13'
 column_slug: event-coverage

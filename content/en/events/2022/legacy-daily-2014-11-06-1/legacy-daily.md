@@ -2,7 +2,6 @@
 id: bx784f8m
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2014-11-06-1/legacy-daily
 title: Legacy Daily
 published: '2014-11-06'
 column_slug: null

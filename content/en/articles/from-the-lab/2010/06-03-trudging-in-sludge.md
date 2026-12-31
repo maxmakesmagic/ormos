@@ -2,7 +2,6 @@
 id: 80rycqzq
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/06-03-trudging-in-sludge
 title: Trudging in Sludge
 published: '2010-06-03'
 column_slug: from-the-lab

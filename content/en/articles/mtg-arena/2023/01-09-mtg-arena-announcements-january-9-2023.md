@@ -2,7 +2,6 @@
 id: tnax2xkr
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-09-mtg-arena-announcements-january-9-2023
 title: MTG Arena Announcements, January 9, 2023
 published: '2023-01-09'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: x15gc5pm
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/12-14-2011-magic-online-championship-series
 title: 2011 Magic Online Championship Series
 published: '2010-12-14'
 column_slug: magiconline

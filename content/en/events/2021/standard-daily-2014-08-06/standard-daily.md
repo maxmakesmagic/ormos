@@ -2,7 +2,6 @@
 id: hdxjew44
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2014-08-06/standard-daily
 title: Standard Daily
 published: '2014-08-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: hpsje9s9
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/10-28-elves
 title: Elves
 published: '2010-10-28'
 column_slug: daily-deck

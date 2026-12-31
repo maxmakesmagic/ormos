@@ -2,7 +2,6 @@
 id: r4btjszz
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-1-results-white
 title: ROUND 1 RESULTS - WHITE
 published: '2014-07-26'
 column_slug: null

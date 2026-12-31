@@ -2,7 +2,6 @@
 id: rnray0af
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-pairings-round-5
 title: Pairings Round 5
 published: '2008-11-21'
 column_slug: event-coverage

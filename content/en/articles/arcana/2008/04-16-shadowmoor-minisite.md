@@ -2,7 +2,6 @@
 id: wv9ada4d
 kind: article
 lang: en
-path: /en/articles/arcana/2008/04-16-shadowmoor-minisite
 title: Shadowmoor Minisite
 published: '2008-04-16'
 column_slug: arcana

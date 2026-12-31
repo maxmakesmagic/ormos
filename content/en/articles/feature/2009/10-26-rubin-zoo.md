@@ -2,7 +2,6 @@
 id: 9t8m7m56
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-26-rubin-zoo
 title: Rubin Zoo
 published: '2009-10-26'
 column_slug: feature

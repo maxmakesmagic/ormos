@@ -2,7 +2,6 @@
 id: rcynta1p
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-11-worlds-of-flavor
 title: Worlds of Flavor
 published: '2005-04-11'
 column_slug: feature

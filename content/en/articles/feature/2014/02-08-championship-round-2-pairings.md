@@ -2,7 +2,6 @@
 id: rrh25jgp
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-2-pairings
 title: Championship Round 2 Pairings
 published: '2014-02-08'
 column_slug: feature

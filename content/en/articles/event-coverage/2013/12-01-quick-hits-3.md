@@ -2,7 +2,6 @@
 id: 7z96tcz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-quick-hits-3
 title: 'Quick Hits #3'
 published: '2013-12-01'
 column_slug: event-coverage

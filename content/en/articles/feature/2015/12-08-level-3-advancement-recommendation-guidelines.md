@@ -2,7 +2,6 @@
 id: grk7jsc9
 kind: article
 lang: en
-path: /en/articles/feature/2015/12-08-level-3-advancement-recommendation-guidelines
 title: Level 3 Advancement Recommendation Guidelines
 published: '2015-12-08'
 column_slug: feature

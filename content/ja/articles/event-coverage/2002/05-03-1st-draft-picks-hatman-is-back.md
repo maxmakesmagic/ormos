@@ -2,7 +2,6 @@
 id: y4z85v0y
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/05-03-1st-draft-picks-hatman-is-back
 title: 1st Draft Picks:Hatman is Back !
 published: '2002-05-03'
 column_slug: event-coverage

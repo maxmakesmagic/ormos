@@ -2,7 +2,6 @@
 id: 53arsaxd
 kind: event
 lang: en
-path: /en/events/2017/ptakh/top-stories-of-pro-tour-amonkhet
 title: Top Stories of Pro Tour Amonkhet
 published: '2017-05-14'
 column_slug: null

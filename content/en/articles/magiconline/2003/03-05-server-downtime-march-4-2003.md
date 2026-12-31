@@ -2,7 +2,6 @@
 id: 77qrjem7
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/03-05-server-downtime-march-4-2003
 title: Server Downtime - March 4, 2003
 published: '2003-03-05'
 column_slug: magiconline

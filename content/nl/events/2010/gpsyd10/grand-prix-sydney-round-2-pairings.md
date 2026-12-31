@@ -2,7 +2,6 @@
 id: q698g4bc
 kind: event
 lang: nl
-path: /nl/events/2010/gpsyd10/grand-prix-sydney-round-2-pairings
 title: 'Grand-Prix Sydney: Round 2 Pairings'
 published: '2010-10-09'
 column_slug: null

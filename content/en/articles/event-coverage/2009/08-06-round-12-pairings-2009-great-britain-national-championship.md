@@ -2,7 +2,6 @@
 id: 48kx2e4g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/08-06-round-12-pairings-2009-great-britain-national-championship
 title: 'Round 12 Pairings: 2009 Great Britain National Championship'
 published: '2009-08-06'
 column_slug: event-coverage

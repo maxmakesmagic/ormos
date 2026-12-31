@@ -2,7 +2,6 @@
 id: rjmcs7sv
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-26-sketches-decree-of-annihilation
 title: 'Sketches: Decree of Annihilation'
 published: '2003-06-26'
 column_slug: arcana

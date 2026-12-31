@@ -2,7 +2,6 @@
 id: d54cc5pd
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/05-26-having-serious-fun-in-two-headed-giant
 title: Having Serious Fun in Two-Headed Giant
 published: '2005-05-26'
 column_slug: intotheaether

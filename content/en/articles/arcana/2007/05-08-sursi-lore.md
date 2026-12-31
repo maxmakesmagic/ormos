@@ -2,7 +2,6 @@
 id: hv5590ek
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-08-sursi-lore
 title: Sursi Lore
 published: '2007-05-08'
 column_slug: arcana

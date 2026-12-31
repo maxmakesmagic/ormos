@@ -2,7 +2,6 @@
 id: 03nedkfp
 kind: event
 lang: en
-path: /en/events/2014/gpsto14/a-standard-world-tour
 title: A STANDARD WORLD TOUR
 published: '2014-10-26'
 column_slug: null

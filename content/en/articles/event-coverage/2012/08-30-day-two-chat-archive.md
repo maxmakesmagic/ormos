@@ -2,7 +2,6 @@
 id: 3psq4wzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-day-two-chat-archive
 title: Day Two Chat Archive
 published: '2012-08-30'
 column_slug: event-coverage

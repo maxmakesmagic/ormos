@@ -2,7 +2,6 @@
 id: m7mrsq79
 kind: event
 lang: en
-path: /en/events/2002/pthou02/semifinals-john-larkin-vs-justin-gary
 title: 'Semifinals: John Larkin vs. Justin Gary'
 published: null
 column_slug: null

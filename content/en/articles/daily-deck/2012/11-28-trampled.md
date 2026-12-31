@@ -2,7 +2,6 @@
 id: e6dvncrc
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-28-trampled
 title: Trampled
 published: '2012-11-28'
 column_slug: daily-deck

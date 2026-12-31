@@ -2,7 +2,6 @@
 id: bs3sw731
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/round-3
 title: 'Round 3:'
 published: null
 column_slug: null

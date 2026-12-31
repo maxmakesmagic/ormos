@@ -2,7 +2,6 @@
 id: dpvfrey4
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2006-vintage-championship-c-c-combos-acomin
 title: '2006 Vintage Championship: C-c-combo''s a''comin''!'
 published: null
 column_slug: event-coverage

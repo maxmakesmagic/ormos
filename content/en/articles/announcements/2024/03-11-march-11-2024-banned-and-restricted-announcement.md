@@ -2,7 +2,6 @@
 id: tpcrbvfq
 kind: article
 lang: en
-path: /en/articles/announcements/2024/03-11-march-11-2024-banned-and-restricted-announcement
 title: March 11, 2024, Banned and Restricted Announcement
 published: '2024-03-11'
 column_slug: announcements

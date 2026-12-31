@@ -2,7 +2,6 @@
 id: 1bmcpcve
 kind: event
 lang: es
-path: /es/articles/event-coverage/2011/08-14-cuartos-de-final-lucas-mercader-splinter-twin-vs-alejandro-dupuy-ug-milling
 title: 'Cuartos de Final: Lucas Mercader (Splinter Twin) vs. Alejandro Dupuy (UG Milling)'
 published: '2011-08-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jp8w0hkt
 kind: deck
 lang: en
-path: /en/decks/mol636541-jp8w0hkt
 title: Magic Online Premier Event Top 8 Decklists (mol636541)
 published: null
 event_code: null

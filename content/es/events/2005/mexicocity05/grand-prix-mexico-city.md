@@ -2,7 +2,6 @@
 id: p5j8txqk
 kind: event
 lang: es
-path: /es/events/2005/mexicocity05/grand-prix-mexico-city
 title: Grand Prix–Ciudad de Mexico
 published: null
 column_slug: null

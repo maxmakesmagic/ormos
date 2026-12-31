@@ -2,7 +2,6 @@
 id: q7f830xy
 kind: event
 lang: ja
-path: /ja/events/2004/ptsd04ja/nicolai-herzog-vs-antoine-ruel
 title: 決勝：Nicolai Herzog vs Antoine Ruel
 published: null
 column_slug: null

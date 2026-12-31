@@ -2,7 +2,6 @@
 id: spy5e8r8
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-10-results
 title: 'Grand-Prix Rotterdam: Round 10 Results'
 published: '2009-02-21'
 column_slug: null

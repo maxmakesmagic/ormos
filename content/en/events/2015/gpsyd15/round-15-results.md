@@ -2,7 +2,6 @@
 id: t35wnpte
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/round-15-results
 title: ROUND 15 RESULTS
 published: '2015-10-11'
 column_slug: null

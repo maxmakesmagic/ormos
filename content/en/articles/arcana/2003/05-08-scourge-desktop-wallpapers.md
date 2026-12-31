@@ -2,7 +2,6 @@
 id: y5sd6zs6
 kind: article
 lang: en
-path: /en/articles/arcana/2003/05-08-scourge-desktop-wallpapers
 title: Scourge desktop wallpapers
 published: '2003-05-08'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 49w2h0bq
 kind: event
 lang: es
-path: /es/events/2011/gpbar11/grand-prix-barcelona-round-3-green-pairings
 title: Grand Prix Barcelona Round 3 Green Pairings
 published: '2011-03-26'
 column_slug: null

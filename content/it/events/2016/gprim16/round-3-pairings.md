@@ -2,7 +2,6 @@
 id: vmvae7yv
 kind: event
 lang: it
-path: /it/events/2016/gprim16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-08-13'
 column_slug: null

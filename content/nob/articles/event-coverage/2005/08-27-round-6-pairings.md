@@ -2,7 +2,6 @@
 id: 6x5byxms
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-27-round-6-pairings
 title: Round 6 Pairings
 published: '2005-08-27'
 column_slug: event-coverage

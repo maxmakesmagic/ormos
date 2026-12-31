@@ -2,7 +2,6 @@
 id: z1hq6e2s
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-08-4300-opponents
 title: 4300 OPPONENTS
 published: '2014-03-08'
 column_slug: feature

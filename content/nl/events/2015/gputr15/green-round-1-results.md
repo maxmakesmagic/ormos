@@ -2,7 +2,6 @@
 id: spnagfkn
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-1-results
 title: GREEN ROUND 1 RESULTS
 published: '2015-05-30'
 column_slug: null

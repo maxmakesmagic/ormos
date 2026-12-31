@@ -2,7 +2,6 @@
 id: rhh7myqn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-10-licence-to-ill-vs-dm-fanclub
 title: 'Round 10: Licence to Ill vs. DM Fanclub'
 published: '2000-01-01'
 column_slug: event-coverage

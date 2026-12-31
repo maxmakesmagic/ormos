@@ -2,7 +2,6 @@
 id: 58e63rw8
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/07-20-magic-online-announcements-july-20-2021
 title: Magic Online Announcements, July 20, 2021
 published: '2021-07-20'
 column_slug: magiconline

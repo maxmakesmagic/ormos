@@ -2,7 +2,6 @@
 id: cb6wsfc2
 kind: event
 lang: en
-path: /en/events/2012/tpc12/video-feature-cube-draft-tech-with-reid-duke
 title: 'Video Feature: Cube Draft Tech with Reid Duke'
 published: '2012-08-29'
 column_slug: null

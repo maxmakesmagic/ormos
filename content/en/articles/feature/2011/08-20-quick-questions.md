@@ -2,7 +2,6 @@
 id: fx7388bf
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-20-quick-questions
 title: Quick Questions
 published: '2011-08-20'
 column_slug: feature

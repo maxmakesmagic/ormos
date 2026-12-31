@@ -2,7 +2,6 @@
 id: tdyj1vg8
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-round-13-standings
 title: 'Grand Prix–Kuala Lumpur: Round 13 Standings'
 published: '2010-03-13'
 column_slug: null

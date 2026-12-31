@@ -2,7 +2,6 @@
 id: 514j6x2d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-08-round-3-brian-kibler-vs-darwin-kastle
 title: 'Round 3: Brian Kibler vs. Darwin Kastle'
 published: '2003-05-08'
 column_slug: event-coverage

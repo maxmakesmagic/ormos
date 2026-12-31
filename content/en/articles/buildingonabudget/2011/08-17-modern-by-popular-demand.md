@@ -2,7 +2,6 @@
 id: knfex7ch
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/08-17-modern-by-popular-demand
 title: Modern, by Popular Demand
 published: '2011-08-17'
 column_slug: buildingonabudget

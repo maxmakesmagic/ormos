@@ -2,7 +2,6 @@
 id: ga09mmky
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/12-24-doom-blade-days
 title: Doom Blade Days
 published: '2014-12-24'
 column_slug: limitedinformation

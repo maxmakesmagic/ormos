@@ -2,7 +2,6 @@
 id: chemjznx
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-11-12'
 column_slug: null

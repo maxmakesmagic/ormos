@@ -2,7 +2,6 @@
 id: 1ks8gdc1
 kind: article
 lang: en
-path: /en/articles/arcana/2009/09-11-wallpaper-of-the-week-emeria-the-sky-ruin
 title: 'Wallpaper of the Week: Emeria, the Sky Ruin'
 published: '2009-09-11'
 column_slug: arcana

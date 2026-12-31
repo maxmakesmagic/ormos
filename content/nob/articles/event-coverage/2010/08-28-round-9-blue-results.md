@@ -2,7 +2,6 @@
 id: e221ez8z
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2010/08-28-round-9-blue-results
 title: Round 9 Blue Results
 published: '2010-08-28'
 column_slug: event-coverage

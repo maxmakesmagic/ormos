@@ -2,7 +2,6 @@
 id: 2cet70y8
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2010/02-19-looking-at-limited-pointing-part-ii
 title: Looking at Limited Pointing, Part II
 published: '2010-02-19'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: ms17wqfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-8
 title: Round 11 Results
 published: null
 column_slug: event-coverage

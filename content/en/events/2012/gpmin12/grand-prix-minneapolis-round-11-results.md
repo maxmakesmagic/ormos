@@ -2,7 +2,6 @@
 id: 161byrsn
 kind: event
 lang: en
-path: /en/events/2012/gpmin12/grand-prix-minneapolis-round-11-results
 title: Grand Prix Minneapolis Round 11 Results
 published: '2012-05-20'
 column_slug: null

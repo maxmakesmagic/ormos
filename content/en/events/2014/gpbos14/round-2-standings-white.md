@@ -2,7 +2,6 @@
 id: 93dkhas2
 kind: event
 lang: en
-path: /en/events/2014/gpbos14/round-2-standings-white
 title: ROUND 2 STANDINGS - WHITE
 published: '2014-07-26'
 column_slug: null

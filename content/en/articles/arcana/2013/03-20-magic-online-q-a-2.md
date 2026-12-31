@@ -2,7 +2,6 @@
 id: nqhjy2gf
 kind: article
 lang: en
-path: /en/articles/arcana/2013/03-20-magic-online-q-a-2
 title: 'Magic Online Q&A #2'
 published: '2013-03-20'
 column_slug: arcana

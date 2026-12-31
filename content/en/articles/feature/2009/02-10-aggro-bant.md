@@ -2,7 +2,6 @@
 id: f0dyay9s
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-10-aggro-bant
 title: Aggro Bant
 published: '2009-02-10'
 column_slug: feature

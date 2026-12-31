@@ -2,7 +2,6 @@
 id: 9ey6dzvy
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-19-grand-prix-singapore-05-round-9-standings
 title: Grand Prix Singapore 05 - Round 9 Standings
 published: '2005-03-19'
 column_slug: event-coverage

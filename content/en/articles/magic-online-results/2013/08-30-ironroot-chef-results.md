@@ -2,7 +2,6 @@
 id: n2rqqq9k
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2013/08-30-ironroot-chef-results
 title: '"Ironroot" Chef Results'
 published: '2013-08-30'
 column_slug: magic-online-results

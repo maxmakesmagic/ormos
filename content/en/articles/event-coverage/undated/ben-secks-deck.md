@@ -2,7 +2,6 @@
 id: 81vp78y6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/ben-secks-deck
 title: Ben Seck's Deck
 published: null
 column_slug: event-coverage

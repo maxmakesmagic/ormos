@@ -2,7 +2,6 @@
 id: cda29az0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2003/10-31-round-1-standings
 title: Round 1 Standings
 published: '2003-10-31'
 column_slug: event-coverage

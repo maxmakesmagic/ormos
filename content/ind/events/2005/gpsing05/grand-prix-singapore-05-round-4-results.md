@@ -2,7 +2,6 @@
 id: 4tg79stb
 kind: event
 lang: ind
-path: /ind/events/2005/gpsing05/grand-prix-singapore-05-round-4-results
 title: Grand Prix Singapore 05 - Round 4 Results
 published: null
 column_slug: null

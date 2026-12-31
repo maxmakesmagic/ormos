@@ -2,7 +2,6 @@
 id: 8bwf82dp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/10-13-quarterfinal-match-chai-royce-vs-law-albertus-hui-chin
 title: 'Quarterfinal Match: Chai, Royce vs. Law, Albertus Hui Chin'
 published: '2015-10-13'
 column_slug: event-coverage

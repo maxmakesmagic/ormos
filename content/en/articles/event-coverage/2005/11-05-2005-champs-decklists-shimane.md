@@ -2,7 +2,6 @@
 id: 7h0wcd95
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-05-2005-champs-decklists-shimane
 title: '2005 Champs Decklists: Shimane'
 published: '2005-11-05'
 column_slug: event-coverage

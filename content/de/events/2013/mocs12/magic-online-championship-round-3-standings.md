@@ -2,7 +2,6 @@
 id: 2e3g2z0p
 kind: event
 lang: de
-path: /de/events/2013/mocs12/magic-online-championship-round-3-standings
 title: Magic Online Championship Round 3 Standings
 published: '2013-02-22'
 column_slug: null

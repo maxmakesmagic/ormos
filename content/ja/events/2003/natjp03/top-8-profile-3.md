@@ -2,7 +2,6 @@
 id: fayb30wq
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/top-8-profile-3
 title: Top 8 Profile：山本遥平
 published: null
 column_slug: null

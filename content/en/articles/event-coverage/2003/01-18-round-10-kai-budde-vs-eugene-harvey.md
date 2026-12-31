@@ -2,7 +2,6 @@
 id: czcn6zx6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-18-round-10-kai-budde-vs-eugene-harvey
 title: 'Round 10: Kai Budde vs. Eugene Harvey'
 published: '2003-01-18'
 column_slug: event-coverage

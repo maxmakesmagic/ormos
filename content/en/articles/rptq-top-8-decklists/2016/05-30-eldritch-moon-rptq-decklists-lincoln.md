@@ -2,7 +2,6 @@
 id: 5j3nksbw
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2016/05-30-eldritch-moon-rptq-decklists-lincoln
 title: Eldritch Moon RPTQ Decklists Lincoln
 published: '2016-05-30'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: pd1ay7sa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2001/10-17-jamie-was-right-about-everything-part-1
 title: 'Jamie Was Right About Everything: Part 1'
 published: '2001-10-17'
 column_slug: event-coverage

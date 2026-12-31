@@ -2,7 +2,6 @@
 id: c2g1c6t3
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/03-24-dan-paskinss-worst-nightmare
 title: Dan Paskins’s Worst Nightmare
 published: '2005-03-24'
 column_slug: swimmingwithsharks

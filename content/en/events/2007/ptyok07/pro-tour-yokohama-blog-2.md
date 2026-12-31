@@ -2,7 +2,6 @@
 id: p8rh1r10
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/pro-tour-yokohama-blog-2
 title: Pro Tour Yokohama Blog
 published: null
 column_slug: null

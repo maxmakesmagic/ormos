@@ -2,7 +2,6 @@
 id: 82bsn781
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-masahiko-morita-vs-takamasa-fukata
 title: 'Quarterfinals: Masahiko Morita vs. Takamasa Fukata'
 published: '2000-01-01'
 column_slug: event-coverage

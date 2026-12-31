@@ -2,7 +2,6 @@
 id: q6d0zt1v
 kind: event
 lang: en
-path: /en/events/2011/gpsan11/ghoulcallers-chants-of-victory-in-chile-for-pinto
 title: Ghoulcaller's Chants of Victory in Chile for Pinto
 published: '2011-10-23'
 column_slug: null

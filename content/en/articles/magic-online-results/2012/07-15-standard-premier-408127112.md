@@ -2,7 +2,6 @@
 id: dvmq3dah
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2012/07-15-standard-premier-408127112
 title: 'Standard Premier #408127112'
 published: '2012-07-15'
 column_slug: magic-online-results

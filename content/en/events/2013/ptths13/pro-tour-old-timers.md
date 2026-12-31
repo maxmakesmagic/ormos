@@ -2,7 +2,6 @@
 id: yhgp4s6q
 kind: event
 lang: en
-path: /en/events/2013/ptths13/pro-tour-old-timers
 title: Pro Tour Old-Timers
 published: '2013-10-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v0nd5nhp
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/11-22-enter-the-battlefield-santiago
 title: 'Enter the Battlefield: Santiago'
 published: '2016-11-22'
 column_slug: organized-play

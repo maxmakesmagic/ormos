@@ -2,7 +2,6 @@
 id: 96wwmztc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-19-2011-world-championships-round-17-team-standings
 title: 2011 World Championships Round 17 Team Standings
 published: '2011-11-19'
 column_slug: event-coverage

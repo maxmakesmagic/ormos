@@ -2,7 +2,6 @@
 id: hkgghwnz
 kind: article
 lang: en
-path: /en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-4
 title: Magic Online Championship Series - 2009 Season 4
 published: null
 column_slug: magic-online-results

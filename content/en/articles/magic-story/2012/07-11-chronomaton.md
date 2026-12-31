@@ -2,7 +2,6 @@
 id: mdghz80q
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/07-11-chronomaton
 title: Chronomaton
 published: '2012-07-11'
 column_slug: magic-story

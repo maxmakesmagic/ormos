@@ -2,7 +2,6 @@
 id: k2hq24xx
 kind: event
 lang: pt
-path: /pt/events/2015/gppoa15/round-14-standings
 title: Round 14 Standings
 published: '2015-11-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6jq3rmvp
 kind: event
 lang: de
-path: /de/events/2007/usnat07/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8sx1p96c
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rtpq-mexico-city
 title: Magic Origins RTPQ Mexico City
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

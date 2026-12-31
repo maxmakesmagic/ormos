@@ -2,7 +2,6 @@
 id: h4smybtg
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-3-elspeth-pairings
 title: Grand Prix Montreal Round 3 "Elspeth" Pairings
 published: '2011-09-17'
 column_slug: null

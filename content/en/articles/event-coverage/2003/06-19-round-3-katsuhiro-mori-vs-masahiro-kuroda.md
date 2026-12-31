@@ -2,7 +2,6 @@
 id: e9shmfeg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-19-round-3-katsuhiro-mori-vs-masahiro-kuroda
 title: 'Round 3: Katsuhiro Mori vs. Masahiro Kuroda'
 published: '2003-06-19'
 column_slug: event-coverage

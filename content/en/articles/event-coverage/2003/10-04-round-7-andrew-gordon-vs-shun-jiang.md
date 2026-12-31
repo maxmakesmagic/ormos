@@ -2,7 +2,6 @@
 id: gp4r9468
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-04-round-7-andrew-gordon-vs-shun-jiang
 title: 'Round 7: Andrew Gordon vs Shun Jiang'
 published: '2003-10-04'
 column_slug: event-coverage

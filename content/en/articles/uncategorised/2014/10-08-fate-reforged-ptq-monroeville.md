@@ -2,7 +2,6 @@
 id: 49n25rqn
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/10-08-fate-reforged-ptq-monroeville
 title: Fate Reforged PTQ Monroeville
 published: '2014-10-08'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: 9x968t23
 kind: article
 lang: en
-path: /en/articles/top-25/2014/10-16-top-25-rankings-october-16-2014
 title: 'Top 25 Rankings: October 16, 2014'
 published: '2014-10-16'
 column_slug: top-25

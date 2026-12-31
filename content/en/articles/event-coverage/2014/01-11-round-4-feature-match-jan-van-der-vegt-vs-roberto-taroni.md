@@ -2,7 +2,6 @@
 id: 9hb7f9ma
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-11-round-4-feature-match-jan-van-der-vegt-vs-roberto-taroni
 title: Round 4 Feature Match - Jan van der Vegt vs. Roberto Taroni
 published: '2014-01-11'
 column_slug: event-coverage

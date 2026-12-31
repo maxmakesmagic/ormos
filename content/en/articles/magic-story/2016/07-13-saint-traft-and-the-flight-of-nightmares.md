@@ -2,7 +2,6 @@
 id: a4kdm3mz
 kind: article
 lang: en
-path: /en/articles/magic-story/2016/07-13-saint-traft-and-the-flight-of-nightmares
 title: Saint Traft and the Flight of Nightmares
 published: '2016-07-13'
 column_slug: magic-story

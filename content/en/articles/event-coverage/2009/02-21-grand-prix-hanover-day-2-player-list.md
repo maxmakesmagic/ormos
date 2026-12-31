@@ -2,7 +2,6 @@
 id: xmf0hm4y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-21-grand-prix-hanover-day-2-player-list
 title: 'Grand-Prix Hanover: Day 2 Player List'
 published: '2009-02-21'
 column_slug: event-coverage

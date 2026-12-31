@@ -2,7 +2,6 @@
 id: abnpv0av
 kind: event
 lang: en
-path: /en/events/2013/bangkok13/grand-prix-bangkok-2013-trials
 title: Grand Prix Bangkok 2013 Trials
 published: null
 column_slug: null

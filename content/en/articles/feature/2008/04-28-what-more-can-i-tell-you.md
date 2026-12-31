@@ -2,7 +2,6 @@
 id: 29rtsb36
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-28-what-more-can-i-tell-you
 title: What More Can I Tell You?
 published: '2008-04-28'
 column_slug: feature

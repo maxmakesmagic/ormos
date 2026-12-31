@@ -2,7 +2,6 @@
 id: 5zvy6w59
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/guildpact-card-set-archive-products-game-info
 title: GUILDPACT - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

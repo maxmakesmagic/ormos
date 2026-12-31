@@ -2,7 +2,6 @@
 id: 56xb9nps
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-blog-day-2
 title: 'Pro Tour–Honolulu Blog: Day 2'
 published: '2009-06-06'
 column_slug: event-coverage

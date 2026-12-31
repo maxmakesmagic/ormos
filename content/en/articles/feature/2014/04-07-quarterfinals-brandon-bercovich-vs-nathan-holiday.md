@@ -2,7 +2,6 @@
 id: wtzf2m97
 kind: article
 lang: en
-path: /en/articles/feature/2014/04-07-quarterfinals-brandon-bercovich-vs-nathan-holiday
 title: 'QUARTERFINALS: BRANDON BERCOVICH VS. NATHAN HOLIDAY'
 published: '2014-04-07'
 column_slug: feature

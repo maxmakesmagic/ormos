@@ -2,7 +2,6 @@
 id: 2h3n1k2c
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/05-12-vintage-masters-product-information
 title: Vintage Masters Product Information
 published: '2014-05-12'
 column_slug: magiconline

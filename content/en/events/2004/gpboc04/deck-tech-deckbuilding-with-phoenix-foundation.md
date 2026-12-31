@@ -2,7 +2,6 @@
 id: pekqj2nk
 kind: event
 lang: en
-path: /en/events/2004/gpboc04/deck-tech-deckbuilding-with-phoenix-foundation
 title: 'Deck Tech: Deckbuilding With Phoenix Foundation'
 published: null
 column_slug: null

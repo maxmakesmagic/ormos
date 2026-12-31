@@ -2,7 +2,6 @@
 id: gt51t3kf
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-14-arena-open-arena-cube-draft-august-2627
 title: 'Arena Open: Arena Cube Draft August 26–27'
 published: '2023-08-14'
 column_slug: mtg-arena

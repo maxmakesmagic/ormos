@@ -2,7 +2,6 @@
 id: 09wh1kfc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/10-14-team-building
 title: Team Building
 published: '2014-10-14'
 column_slug: makingmagic

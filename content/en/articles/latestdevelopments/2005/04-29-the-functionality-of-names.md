@@ -2,7 +2,6 @@
 id: cs3ey3f6
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/04-29-the-functionality-of-names
 title: The Functionality of Names
 published: '2005-04-29'
 column_slug: latestdevelopments

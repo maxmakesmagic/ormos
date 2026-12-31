@@ -2,7 +2,6 @@
 id: 67kd8kf8
 kind: event
 lang: it
-path: /it/events/2013/ptgtc13/pro-tour-gatecrash-round-11-pairings
 title: Pro Tour Gatecrash Round 11 Pairings
 published: '2013-02-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ve6ggn2g
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-02-the-planeswalkers
 title: The Planeswalkers
 published: '2010-03-02'
 column_slug: feature

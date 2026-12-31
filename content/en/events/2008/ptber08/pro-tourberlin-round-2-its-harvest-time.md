@@ -2,7 +2,6 @@
 id: v1b87btn
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-round-2-its-harvest-time
 title: 'Pro Tour–Berlin Round 2: It''s Harvest Time'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: av3snydh
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/round-12-results
 title: Round 12 Results
 published: '2010-08-29'
 column_slug: null

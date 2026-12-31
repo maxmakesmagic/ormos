@@ -2,7 +2,6 @@
 id: 6cf73hdd
 kind: event
 lang: en
-path: /en/events/2010/gpnas10/blue-bracket-round-1-results
 title: BLUE BRACKET ROUND 1 RESULTS
 published: '2010-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6nkpx51h
 kind: event
 lang: en
-path: /en/events/2016/standard-constructed-league-2016-02-25/standard-constructed-league
 title: Standard Constructed League
 published: '2016-02-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fc9jcanz
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/2017/06-17-round-10-standings
 title: ROUND 10 STANDINGS
 published: '2017-06-17'
 column_slug: event-coverage

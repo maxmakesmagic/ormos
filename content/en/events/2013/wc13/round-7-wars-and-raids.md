@@ -2,7 +2,6 @@
 id: 4zmvxvm0
 kind: event
 lang: en
-path: /en/events/2013/wc13/round-7-wars-and-raids
 title: 'Round 7: Wars and Raids'
 published: '2013-08-01'
 column_slug: null

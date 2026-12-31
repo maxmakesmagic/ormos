@@ -2,7 +2,6 @@
 id: q5bmxzg6
 kind: event
 lang: de
-path: /de/events/2016/gpmon16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-07-31'
 column_slug: null

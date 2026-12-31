@@ -2,7 +2,6 @@
 id: cm2t77rp
 kind: article
 lang: en
-path: /en/articles/perilous-research/2014/03-13-4304-a-richmond-retrospective
 title: 4304, A Richmond Retrospective
 published: '2014-03-13'
 column_slug: perilous-research

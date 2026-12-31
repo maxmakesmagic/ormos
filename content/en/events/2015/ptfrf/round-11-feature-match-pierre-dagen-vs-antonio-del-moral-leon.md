@@ -2,7 +2,6 @@
 id: nz3e9wz5
 kind: event
 lang: en
-path: /en/events/2015/ptfrf/round-11-feature-match-pierre-dagen-vs-antonio-del-moral-leon
 title: 'Round 11 Feature Match: Pierre Dagen vs. Antonio Del Moral León'
 published: '2015-02-07'
 column_slug: null

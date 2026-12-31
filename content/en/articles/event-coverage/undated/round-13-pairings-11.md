@@ -2,7 +2,6 @@
 id: s34fjsz1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-13-pairings-11
 title: Round 13 Pairings
 published: null
 column_slug: event-coverage

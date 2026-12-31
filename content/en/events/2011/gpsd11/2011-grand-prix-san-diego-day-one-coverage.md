@@ -2,7 +2,6 @@
 id: whyffbhr
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-day-one-coverage
 title: 2011 Grand Prix San Diego Day One Coverage
 published: '2011-11-12'
 column_slug: null

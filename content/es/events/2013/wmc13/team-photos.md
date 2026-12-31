@@ -2,7 +2,6 @@
 id: vxvf8dtc
 kind: event
 lang: es
-path: /es/events/2013/wmc13/team-photos
 title: Team Photos
 published: '2013-08-02'
 column_slug: null

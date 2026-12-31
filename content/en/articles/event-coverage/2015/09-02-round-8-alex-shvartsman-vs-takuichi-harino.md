@@ -2,7 +2,6 @@
 id: 76pwbpnz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-8-alex-shvartsman-vs-takuichi-harino
 title: 'Round 8: Alex Shvartsman vs. Takuichi Harino'
 published: '2015-09-02'
 column_slug: event-coverage

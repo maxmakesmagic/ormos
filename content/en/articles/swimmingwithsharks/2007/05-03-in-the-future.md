@@ -2,7 +2,6 @@
 id: x42tqes1
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2007/05-03-in-the-future
 title: In the Future
 published: '2007-05-03'
 column_slug: swimmingwithsharks

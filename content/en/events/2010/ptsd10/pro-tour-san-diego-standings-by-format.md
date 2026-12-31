@@ -2,7 +2,6 @@
 id: zhnzft55
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-tour-san-diego-standings-by-format
 title: Pro Tour San Diego Standings by Format
 published: '2010-02-21'
 column_slug: null

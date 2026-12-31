@@ -2,7 +2,6 @@
 id: vmhn5jxv
 kind: article
 lang: en
-path: /en/articles/announcements/2023/05-29-may-29-2023-banned-and-restricted-announcement
 title: May 29, 2023 Banned and Restricted Announcement
 published: '2023-05-29'
 column_slug: announcements

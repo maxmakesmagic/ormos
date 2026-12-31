@@ -2,7 +2,6 @@
 id: hz4bqr6t
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/02-16-magic-online-conflux-release-events
 title: Magic Online Conflux Release Events
 published: '2009-02-16'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: g3v089ch
 kind: event
 lang: it
-path: /it/events/2007/gpath06/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ap4wh6fb
 kind: event
 lang: en
-path: /en/events/2009/ptkyo09/round-14-five-for-fighting
 title: 'Round 14: Five for Fighting'
 published: '2009-02-28'
 column_slug: null

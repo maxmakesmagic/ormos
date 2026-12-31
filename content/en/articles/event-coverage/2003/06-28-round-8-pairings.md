@@ -2,7 +2,6 @@
 id: jyj10zh1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-round-8-pairings
 title: Round 8 Pairings
 published: '2003-06-28'
 column_slug: event-coverage

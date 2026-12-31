@@ -2,7 +2,6 @@
 id: phm5p3sd
 kind: event
 lang: en
-path: /en/events/2017/modern-mocs-2017-03-27/modern-mocs
 title: Modern MOCS
 published: '2017-03-27'
 column_slug: null

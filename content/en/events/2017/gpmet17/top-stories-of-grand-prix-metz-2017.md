@@ -2,7 +2,6 @@
 id: t8jvkrbn
 kind: event
 lang: en
-path: /en/events/2017/gpmet17/top-stories-of-grand-prix-metz-2017
 title: Top Stories of Grand Prix Metz 2017
 published: '2017-08-27'
 column_slug: null

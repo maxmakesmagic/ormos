@@ -2,7 +2,6 @@
 id: 7j1ymesg
 kind: event
 lang: en
-path: /en/events/2014/gporl14/man-vs-land
 title: MAN VS LAND
 published: '2014-10-05'
 column_slug: null

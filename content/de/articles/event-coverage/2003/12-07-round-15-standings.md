@@ -2,7 +2,6 @@
 id: gb12p4d4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/12-07-round-15-standings
 title: Round 15 Standings
 published: '2003-12-07'
 column_slug: event-coverage

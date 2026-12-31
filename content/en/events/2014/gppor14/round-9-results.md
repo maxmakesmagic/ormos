@@ -2,7 +2,6 @@
 id: rzs6sehh
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-9-results
 title: ROUND 9 RESULTS
 published: '2014-08-09'
 column_slug: null

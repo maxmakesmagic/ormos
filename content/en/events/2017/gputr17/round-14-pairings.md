@@ -2,7 +2,6 @@
 id: 8f21h0sq
 kind: event
 lang: en
-path: /en/events/2017/gputr17/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2017-02-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rexmbykd
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/04-20-greater-good
 title: Greater Good
 published: '2005-04-20'
 column_slug: singlecardstrategies

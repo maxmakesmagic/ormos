@@ -2,7 +2,6 @@
 id: q8rwhygh
 kind: event
 lang: tgl
-path: /tgl/events/2002/jpnat02/round-8-standings
 title: Round 8 Standings
 published: '2002-06-01'
 column_slug: null

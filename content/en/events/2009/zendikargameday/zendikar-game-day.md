@@ -2,7 +2,6 @@
 id: p65pqfjm
 kind: event
 lang: en
-path: /en/events/2009/zendikargameday/zendikar-game-day
 title: Zendikar Game Day
 published: null
 column_slug: null

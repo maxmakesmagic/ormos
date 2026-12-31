@@ -2,7 +2,6 @@
 id: zd81pwax
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/11-11-a-planeswalkers-guide-to-zendikar-ondu
 title: 'A Planeswalker’s Guide to Zendikar: Ondu'
 published: '2009-11-11'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: c4qegtrm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/02-05-free-association-30
 title: "Free Association: History"
 published: '2004-02-05'
 column_slug: makingmagic

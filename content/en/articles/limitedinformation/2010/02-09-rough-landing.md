@@ -2,7 +2,6 @@
 id: f03j0247
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/02-09-rough-landing
 title: Rough Landing
 published: '2010-02-09'
 column_slug: limitedinformation

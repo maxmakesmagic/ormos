@@ -2,7 +2,6 @@
 id: h973mw0v
 kind: article
 lang: en
-path: /en/articles/feature/2003/06-24-grand-prix-london-byes
 title: Grand Prix London Byes
 published: '2003-06-24'
 column_slug: feature

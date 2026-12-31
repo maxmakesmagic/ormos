@@ -2,7 +2,6 @@
 id: rttw55fm
 kind: article
 lang: en
-path: /en/articles/how-to-play-limited/2016/07-26-limited-lessons-so-far
 title: Limited Lessons So Far
 published: '2016-07-26'
 column_slug: how-to-play-limited

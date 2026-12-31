@@ -2,7 +2,6 @@
 id: 541ch69j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-05-round-4-defending-the-home-turf
 title: 'Round 4: Defending the Home Turf'
 published: '2006-05-05'
 column_slug: event-coverage

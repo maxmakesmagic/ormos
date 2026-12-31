@@ -2,7 +2,6 @@
 id: frcyae3f
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/10-20-threes-a-craft
 title: Three's a Craft
 published: '2010-10-20'
 column_slug: savortheflavor

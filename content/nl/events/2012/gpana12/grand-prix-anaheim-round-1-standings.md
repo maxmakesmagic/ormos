@@ -2,7 +2,6 @@
 id: gac6br63
 kind: event
 lang: nl
-path: /nl/events/2012/gpana12/grand-prix-anaheim-round-1-standings
 title: Grand Prix Anaheim Round 1 Standings
 published: '2012-05-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yrv29fqp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-live-coverage-of-2003-canada-national-championship
 title: Live Coverage of 2003 Canada National Championship
 published: '2003-06-20'
 column_slug: event-coverage

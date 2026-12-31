@@ -2,7 +2,6 @@
 id: 1pg1813v
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2005/07-23-round-7-results
 title: Round 7 Results
 published: '2005-07-23'
 column_slug: event-coverage

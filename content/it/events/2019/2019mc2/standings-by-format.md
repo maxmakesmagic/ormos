@@ -2,7 +2,6 @@
 id: kwdd8ynw
 kind: event
 lang: it
-path: /it/events/2019/2019mc2/standings-by-format
 title: Standings by Format
 published: '2019-04-27'
 column_slug: null

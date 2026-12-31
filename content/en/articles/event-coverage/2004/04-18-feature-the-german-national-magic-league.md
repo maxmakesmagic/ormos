@@ -2,7 +2,6 @@
 id: kdyzccdx
 kind: article
 lang: en
-path: /en/articles/event-coverage/2004/04-18-feature-the-german-national-magic-league
 title: 'Feature: The German National Magic-League'
 published: '2004-04-18'
 column_slug: event-coverage

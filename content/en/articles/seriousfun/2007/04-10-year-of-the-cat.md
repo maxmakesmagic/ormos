@@ -2,7 +2,6 @@
 id: 7yh42n3a
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/04-10-year-of-the-cat
 title: Year of the Cat
 published: '2007-04-10'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: hr17pzky
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-semifinals-kai-budde-vs-pierre-malherbaud
 title: 'Semifinals: Kai Budde vs. Pierre Malherbaud'
 published: '2002-04-07'
 column_slug: event-coverage

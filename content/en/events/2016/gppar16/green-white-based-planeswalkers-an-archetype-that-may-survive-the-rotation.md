@@ -2,7 +2,6 @@
 id: x4zrrpm5
 kind: event
 lang: en
-path: /en/events/2016/gppar16/green-white-based-planeswalkers-an-archetype-that-may-survive-the-rotation
 title: 'Green-White-based Planeswalkers: An Archetype That May Survive the Rotation'
 published: '2016-03-20'
 column_slug: null

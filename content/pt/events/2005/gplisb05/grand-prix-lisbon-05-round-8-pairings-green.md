@@ -2,7 +2,6 @@
 id: sxzk3m5v
 kind: event
 lang: pt
-path: /pt/events/2005/gplisb05/grand-prix-lisbon-05-round-8-pairings-green
 title: Grand Prix Lisbon 05 - Round 8 Pairings (Green)
 published: null
 column_slug: null

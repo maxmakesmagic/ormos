@@ -2,7 +2,6 @@
 id: b4xa7dhm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/07-04-more-life-lessons
 title: More Life Lessons
 published: '2022-07-04'
 column_slug: makingmagic

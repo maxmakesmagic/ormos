@@ -2,7 +2,6 @@
 id: cvq058vn
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-29-blue-red-dragons
 title: Blue-Red Dragons
 published: '2010-03-29'
 column_slug: feature

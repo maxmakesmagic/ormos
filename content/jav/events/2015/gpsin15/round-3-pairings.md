@@ -2,7 +2,6 @@
 id: spnf4mc8
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-06-27'
 column_slug: null

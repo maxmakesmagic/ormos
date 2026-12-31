@@ -2,7 +2,6 @@
 id: khran3kx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-kai-budde-vs-nicolai-herzog
 title: 'Round 7: Kai Budde vs. Nicolai Herzog'
 published: '2015-12-16'
 column_slug: event-coverage

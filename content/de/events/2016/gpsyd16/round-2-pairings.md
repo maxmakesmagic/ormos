@@ -2,7 +2,6 @@
 id: e0rs6w2k
 kind: event
 lang: de
-path: /de/events/2016/gpsyd16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-07-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1krzta75
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-05-more-cake
 title: More Cake!
 published: '2011-01-05'
 column_slug: arcana

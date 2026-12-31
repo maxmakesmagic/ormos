@@ -2,7 +2,6 @@
 id: a4fkydb0
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2004/04-09-factory-downsizing
 title: Factory Downsizing
 published: '2004-04-09'
 column_slug: latestdevelopments

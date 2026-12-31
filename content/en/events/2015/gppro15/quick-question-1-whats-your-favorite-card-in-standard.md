@@ -2,7 +2,6 @@
 id: g7w1gsbr
 kind: event
 lang: en
-path: /en/events/2015/gppro15/quick-question-1-whats-your-favorite-card-in-standard
 title: 'Quick Question 1: What''s Your Favorite Card In Standard?'
 published: '2015-06-20'
 column_slug: null

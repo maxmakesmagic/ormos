@@ -2,7 +2,6 @@
 id: spj8f8hn
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-28-you-make-the-card-4-name-top-4
 title: You Make the Card 4 – Name Top 4
 published: '2013-08-28'
 column_slug: feature

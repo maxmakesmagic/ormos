@@ -2,7 +2,6 @@
 id: yjrp9aez
 kind: event
 lang: fr
-path: /fr/events/2002/gprei02/14-de-finale-emmanuel-vernay-regis-lavoisier
 title: '¼ de finale : Emmanuel Vernay-Régis Lavoisier'
 published: null
 column_slug: null

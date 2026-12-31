@@ -2,7 +2,6 @@
 id: wmgbhny3
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/around-the-world-with-brian-braun-duin
 title: Around the World with Brian Braun-Duin
 published: '2015-11-14'
 column_slug: null

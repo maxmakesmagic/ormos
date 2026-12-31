@@ -2,7 +2,6 @@
 id: e7e5mw4j
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-15-carvalho-paulo-vs
 title: 'Round 15 : Carvalho Paulo（ポルトガル） vs. 森田 雅彦（大阪）'
 published: null
 column_slug: null

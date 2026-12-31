@@ -2,7 +2,6 @@
 id: 3jd008sk
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2016/05-27-learning-from-the-masters
 title: Learning from the Masters
 published: '2016-05-27'
 column_slug: latestdevelopments

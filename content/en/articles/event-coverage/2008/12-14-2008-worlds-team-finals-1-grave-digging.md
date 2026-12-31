@@ -2,7 +2,6 @@
 id: hf74z3g9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-team-finals-1-grave-digging
 title: '2008 Worlds Team Finals 1: Grave Digging'
 published: '2008-12-14'
 column_slug: event-coverage

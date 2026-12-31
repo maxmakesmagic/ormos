@@ -2,7 +2,6 @@
 id: 93mj5raj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2010/10-19-full-metal-deck-list
 title: Full Metal Deck List
 published: '2010-10-19'
 column_slug: seriousfun

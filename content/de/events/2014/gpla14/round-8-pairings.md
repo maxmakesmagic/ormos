@@ -2,7 +2,6 @@
 id: 7cppgpra
 kind: event
 lang: de
-path: /de/events/2014/gpla14/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2014-10-19'
 column_slug: null

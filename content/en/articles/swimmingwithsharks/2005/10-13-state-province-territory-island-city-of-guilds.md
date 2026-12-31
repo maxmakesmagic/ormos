@@ -2,7 +2,6 @@
 id: mxtf88mx
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/10-13-state-province-territory-island-city-of-guilds
 title: State, Province, Territory, Island... City of Guilds
 published: '2005-10-13'
 column_slug: swimmingwithsharks

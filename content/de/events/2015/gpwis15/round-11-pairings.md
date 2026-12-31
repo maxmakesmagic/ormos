@@ -2,7 +2,6 @@
 id: 1fn5cx0b
 kind: event
 lang: de
-path: /de/events/2015/gpwis15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-10-11'
 column_slug: null

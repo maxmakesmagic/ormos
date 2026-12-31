@@ -2,7 +2,6 @@
 id: d1fbs235
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-27-round-6-standings-2
 title: Round 6 Standings
 published: '2007-07-27'
 column_slug: event-coverage

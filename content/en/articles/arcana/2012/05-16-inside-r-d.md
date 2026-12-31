@@ -2,7 +2,6 @@
 id: 7dcy6vgf
 kind: article
 lang: en
-path: /en/articles/arcana/2012/05-16-inside-r-d
 title: Inside R&D
 published: '2012-05-16'
 column_slug: arcana

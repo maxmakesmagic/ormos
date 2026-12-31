@@ -2,7 +2,6 @@
 id: bd2ndtn6
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2021/04-10-strixhaven-school-of-mages-variants
 title: 'Strixhaven: School of Mages Variants'
 published: '2021-04-10'
 column_slug: card-image-gallery

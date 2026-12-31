@@ -2,7 +2,6 @@
 id: 79jvhp0v
 kind: event
 lang: en
-path: /en/events/2003/gpsyd03/round-5-standings-2
 title: Round 5 Standings
 published: null
 column_slug: null

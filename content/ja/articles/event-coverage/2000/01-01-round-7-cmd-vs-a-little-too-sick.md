@@ -2,7 +2,6 @@
 id: tam9q3tq
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-7-cmd-vs-a-little-too-sick
 title: 'Round 7: CMD vs. A Little Too Sick'
 published: '2000-01-01'
 column_slug: event-coverage

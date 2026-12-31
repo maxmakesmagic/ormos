@@ -2,7 +2,6 @@
 id: arsm2306
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-08-24'
 column_slug: null

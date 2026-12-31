@@ -2,7 +2,6 @@
 id: fgh5rrxm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2006/08-19-round-5-standings
 title: Round 5 Standings
 published: '2006-08-19'
 column_slug: event-coverage

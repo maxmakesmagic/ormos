@@ -2,7 +2,6 @@
 id: byp4ytgf
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/03-15-thick-headed-mage
 title: Thick-Headed Mage
 published: '2007-03-15'
 column_slug: savortheflavor

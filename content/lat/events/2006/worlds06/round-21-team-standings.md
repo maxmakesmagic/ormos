@@ -2,7 +2,6 @@
 id: 70a3mwy6
 kind: event
 lang: lat
-path: /lat/events/2006/worlds06/round-21-team-standings
 title: Round 21 Team Standings
 published: null
 column_slug: null

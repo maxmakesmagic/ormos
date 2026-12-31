@@ -2,7 +2,6 @@
 id: 9s6qhnha
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/the-6-0-drafters-of-pro-tour-battle-for-zendikar
 title: The 6-0 Drafters of Pro Tour Battle for Zendikar
 published: '2015-10-17'
 column_slug: null

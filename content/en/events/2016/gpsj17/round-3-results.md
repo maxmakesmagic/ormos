@@ -2,7 +2,6 @@
 id: cy8nm8wm
 kind: event
 lang: en
-path: /en/events/2016/gpsj17/round-3-results
 title: ROUND 3 RESULTS
 published: '2017-01-28'
 column_slug: null

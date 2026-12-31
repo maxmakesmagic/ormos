@@ -2,7 +2,6 @@
 id: kg2j0w3x
 kind: event
 lang: en
-path: /en/events/2004/gpdc04/2004-grand-prix-washington-d-c-team-player-list
 title: 2004 Grand Prix Washington D.C. Team/Player List
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: dscsn0c2
 kind: article
 lang: fr
-path: /fr/articles/arcana/2005/10-24-announcement-coldsnap
 title: 'Annonce: Coldsnap'
 published: '2005-10-25'
 column_slug: arcana

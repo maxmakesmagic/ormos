@@ -2,7 +2,6 @@
 id: 6psq5c35
 kind: event
 lang: jav
-path: /jav/events/2018/gppor17/videos
 title: Videos
 published: null
 column_slug: null

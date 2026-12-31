@@ -2,7 +2,6 @@
 id: fpck6h7x
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-11-18'
 column_slug: null

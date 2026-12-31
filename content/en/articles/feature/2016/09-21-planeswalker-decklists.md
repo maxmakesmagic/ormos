@@ -2,7 +2,6 @@
 id: da4y66zm
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-21-planeswalker-decklists
 title: Planeswalker Decklists
 published: '2016-09-21'
 column_slug: feature

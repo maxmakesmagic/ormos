@@ -2,7 +2,6 @@
 id: ha047aw9
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/02-15-round-7-standings
 title: Round 7 Standings
 published: '2014-02-15'
 column_slug: event-coverage

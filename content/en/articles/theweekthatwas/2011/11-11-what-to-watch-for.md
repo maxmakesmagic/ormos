@@ -2,7 +2,6 @@
 id: ep9pkye2
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/11-11-what-to-watch-for
 title: What to Watch For
 published: '2011-11-11'
 column_slug: theweekthatwas

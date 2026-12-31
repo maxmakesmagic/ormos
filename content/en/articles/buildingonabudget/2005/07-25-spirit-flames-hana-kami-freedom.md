@@ -2,7 +2,6 @@
 id: 8njsfe4n
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/07-25-spirit-flames-hana-kami-freedom
 title: 'Spirit Flames: Hana Kami Freedom'
 published: '2005-07-25'
 column_slug: buildingonabudget

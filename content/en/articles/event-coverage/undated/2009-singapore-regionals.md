@@ -2,7 +2,6 @@
 id: aaz4k3dq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-singapore-regionals
 title: 2009 Singapore Regionals
 published: null
 column_slug: event-coverage

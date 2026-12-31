@@ -2,7 +2,6 @@
 id: c5fz1sqf
 kind: article
 lang: en
-path: /en/articles/makingmagic/2010/05-03-the-ten-principles-for-good-design-part-1
 title: The Ten Principles for Good Design, Part 1
 published: '2010-05-03'
 column_slug: makingmagic

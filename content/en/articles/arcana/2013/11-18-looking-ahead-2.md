@@ -2,7 +2,6 @@
 id: nrdebent
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-18-looking-ahead-2
 title: Looking Ahead
 published: '2013-11-18'
 column_slug: arcana

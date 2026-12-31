@@ -2,7 +2,6 @@
 id: hvpmrfaw
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-round-11-results
 title: Grand Prix Quebec City Round 11 Results
 published: '2013-02-23'
 column_slug: null

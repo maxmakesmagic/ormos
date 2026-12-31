@@ -2,7 +2,6 @@
 id: 26s8s8ph
 kind: event
 lang: en
-path: /en/events/2014/sss14/super-sunday-series-championship-round-8-results
 title: Super Sunday Series Championship Round 8 Results
 published: '2014-02-09'
 column_slug: null

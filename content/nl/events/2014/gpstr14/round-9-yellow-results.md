@@ -2,7 +2,6 @@
 id: rrhaat6z
 kind: event
 lang: nl
-path: /nl/events/2014/gpstr14/round-9-yellow-results
 title: ROUND 9 YELLOW RESULTS
 published: '2014-11-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: ev088pe0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-13-pro-tour-osaka-masters-photos
 title: Pro Tour Osaka Masters Photos
 published: '2002-03-13'
 column_slug: event-coverage

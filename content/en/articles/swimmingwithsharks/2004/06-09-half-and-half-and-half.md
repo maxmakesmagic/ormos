@@ -2,7 +2,6 @@
 id: a8mnh086
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/06-09-half-and-half-and-half
 title: Half and Half (and Half)
 published: '2004-06-09'
 column_slug: swimmingwithsharks

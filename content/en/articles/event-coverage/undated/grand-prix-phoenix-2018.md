@@ -2,7 +2,6 @@
 id: h9yw5xve
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-phoenix-2018
 title: Grand Prix Phoenix 2018
 published: null
 column_slug: event-coverage

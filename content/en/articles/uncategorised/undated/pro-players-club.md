@@ -2,7 +2,6 @@
 id: 63y3mydq
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/pro-players-club
 title: Pro Players Club
 published: null
 column_slug: uncategorised

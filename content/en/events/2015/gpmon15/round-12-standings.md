@@ -2,7 +2,6 @@
 id: wstzv51g
 kind: event
 lang: en
-path: /en/events/2015/gpmon15/round-12-standings
 title: ROUND 12 STANDINGS
 published: '2015-07-05'
 column_slug: null

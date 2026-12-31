@@ -2,7 +2,6 @@
 id: qdj1f71h
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/12-31-round-12-pairings
 title: Round 12 Pairings
 published: '2007-12-31'
 column_slug: event-coverage

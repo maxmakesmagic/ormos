@@ -2,7 +2,6 @@
 id: jyjr2ws0
 kind: event
 lang: en
-path: /en/events/2002/euro02/quarterfinal-anton-jonsson-vs-david-brucker
 title: 'Quarterfinal: Anton Jonsson vs. David Brucker'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1j8bkr5x
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-11-dark-ascension-trailer
 title: Dark Ascension Trailer
 published: '2012-01-11'
 column_slug: arcana

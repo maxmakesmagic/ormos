@@ -2,7 +2,6 @@
 id: hgxb40z0
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-03-11/legacy-challenge
 title: Legacy Challenge
 published: '2019-03-11'
 column_slug: null

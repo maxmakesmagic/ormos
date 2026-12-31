@@ -2,7 +2,6 @@
 id: 625vy2xq
 kind: event
 lang: de
-path: /de/events/2015/legacychamp15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5nmahqa3
 kind: event
 lang: de
-path: /de/events/2002/jss02/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

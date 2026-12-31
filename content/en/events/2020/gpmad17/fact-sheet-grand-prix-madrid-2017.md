@@ -2,7 +2,6 @@
 id: jfjy3y5f
 kind: event
 lang: en
-path: /en/events/2020/gpmad17/fact-sheet-grand-prix-madrid-2017
 title: FACT SHEET GRAND PRIX MADRID 2017
 published: null
 column_slug: null

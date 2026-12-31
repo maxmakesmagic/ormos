@@ -2,7 +2,6 @@
 id: t69c4wg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/10-31-pro-tourberlin-round-6-for-want-of-a-counter
 title: 'Pro Tour–Berlin Round 6: For Want of a Counter'
 published: '2008-10-31'
 column_slug: event-coverage

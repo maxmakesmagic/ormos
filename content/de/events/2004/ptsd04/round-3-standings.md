@@ -2,7 +2,6 @@
 id: e7e79gth
 kind: event
 lang: de
-path: /de/events/2004/ptsd04/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

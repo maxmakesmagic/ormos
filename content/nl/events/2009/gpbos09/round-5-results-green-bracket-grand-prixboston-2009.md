@@ -2,7 +2,6 @@
 id: 00fnjqxh
 kind: event
 lang: nl
-path: /nl/events/2009/gpbos09/round-5-results-green-bracket-grand-prixboston-2009
 title: Round 5 Results - Green Bracket - Grand Prix–Boston 2009
 published: '2009-08-01'
 column_slug: null

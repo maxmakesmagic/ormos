@@ -2,7 +2,6 @@
 id: k38mrssk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-15-round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2017-06-15'
 column_slug: event-coverage

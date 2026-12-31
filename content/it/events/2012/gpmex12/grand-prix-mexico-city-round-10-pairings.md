@@ -2,7 +2,6 @@
 id: pgb6y15r
 kind: event
 lang: it
-path: /it/events/2012/gpmex12/grand-prix-mexico-city-round-10-pairings
 title: Grand Prix Mexico City Round 10 Pairings
 published: '2012-03-25'
 column_slug: null

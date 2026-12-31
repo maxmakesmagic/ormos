@@ -2,7 +2,6 @@
 id: pect13q0
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-11-04/modern-challenge
 title: Modern Challenge
 published: '2018-11-04'
 column_slug: null

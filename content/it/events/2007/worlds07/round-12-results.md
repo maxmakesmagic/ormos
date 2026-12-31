@@ -2,7 +2,6 @@
 id: gydqeh3h
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

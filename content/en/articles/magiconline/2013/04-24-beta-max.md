@@ -2,7 +2,6 @@
 id: mgyh572c
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/04-24-beta-max
 title: Beta Max
 published: '2013-04-24'
 column_slug: magiconline

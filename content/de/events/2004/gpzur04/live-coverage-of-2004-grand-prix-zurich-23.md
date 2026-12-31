@@ -2,7 +2,6 @@
 id: tjjt3rav
 kind: event
 lang: de
-path: /de/events/2004/gpzur04/live-coverage-of-2004-grand-prix-zurich-23
 title: Live Coverage of 2004 Grand Prix Zurich
 published: null
 column_slug: null

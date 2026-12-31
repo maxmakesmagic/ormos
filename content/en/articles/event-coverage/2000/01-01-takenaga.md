@@ -2,7 +2,6 @@
 id: f2ccpjac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-takenaga
 title: Takenaga
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7whzccxb
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-01-15-5/standard-daily
 title: Standard Daily
 published: '2015-01-15'
 column_slug: null

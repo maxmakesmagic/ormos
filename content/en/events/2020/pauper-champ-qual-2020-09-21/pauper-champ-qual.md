@@ -2,7 +2,6 @@
 id: xe6vcf20
 kind: event
 lang: en
-path: /en/events/2020/pauper-champ-qual-2020-09-21/pauper-champ-qual
 title: Pauper Champ Qual
 published: '2020-09-21'
 column_slug: null

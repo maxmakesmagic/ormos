@@ -2,7 +2,6 @@
 id: 28mjy3g5
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-18-merry-wubrg-and-happy-new-cube
 title: Merry WUBRG and Happy New Cube
 published: '2013-12-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 87nsnrdd
 kind: article
 lang: en
-path: /en/articles/top-decks/2015/05-01-regionals-roundup
 title: Regionals Roundup
 published: '2015-05-01'
 column_slug: top-decks

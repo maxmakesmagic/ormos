@@ -2,7 +2,6 @@
 id: 2r00wxwr
 kind: article
 lang: en
-path: /en/articles/arcana/2006/02-07-magemark-art-quiz
 title: Magemark Art Quiz
 published: '2006-02-07'
 column_slug: arcana

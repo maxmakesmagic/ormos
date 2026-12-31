@@ -2,7 +2,6 @@
 id: f96b3324
 kind: article
 lang: ja
-path: /ja/articles/savortheflavor/2006/01-11-niv-mizzet-the-fountainhead
 title: 水源、ニヴ＝ミゼット
 published: '2006-01-11'
 column_slug: savortheflavor

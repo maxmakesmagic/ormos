@@ -2,7 +2,6 @@
 id: 23kxtnst
 kind: event
 lang: en
-path: /en/events/2016/gpsto16/the-6-0-drafters-of-grand-prix-stockholm-2016
 title: The 6-0 Drafters of Grand Prix Stockholm 2016
 published: '2016-07-31'
 column_slug: null

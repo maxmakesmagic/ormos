@@ -2,7 +2,6 @@
 id: d8vmd1yg
 kind: article
 lang: en
-path: /en/articles/feature/2014/09-08-developing-khans
 title: Developing Khans
 published: '2014-09-08'
 column_slug: feature

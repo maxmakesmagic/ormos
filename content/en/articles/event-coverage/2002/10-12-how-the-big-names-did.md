@@ -2,7 +2,6 @@
 id: 2xt7ymdz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-how-the-big-names-did
 title: How the Big Names Did
 published: '2002-10-12'
 column_slug: event-coverage

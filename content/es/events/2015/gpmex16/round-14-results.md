@@ -2,7 +2,6 @@
 id: 3dvfqvb6
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-14-results
 title: ROUND 14 RESULTS
 published: '2016-02-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b2z1rcg3
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/round-16-pairings
 title: ROUND 16 PAIRINGS
 published: '2014-12-14'
 column_slug: null

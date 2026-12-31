@@ -2,7 +2,6 @@
 id: w5f1s7x1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/06-07-dragons-maze-multiverse
 title: Dragon's Maze Multiverse
 published: '2013-06-07'
 column_slug: latestdevelopments

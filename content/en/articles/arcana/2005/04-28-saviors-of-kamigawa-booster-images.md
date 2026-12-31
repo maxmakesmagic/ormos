@@ -2,7 +2,6 @@
 id: zdckdzsd
 kind: article
 lang: en
-path: /en/articles/arcana/2005/04-28-saviors-of-kamigawa-booster-images
 title: Saviors of Kamigawa Booster Images
 published: '2005-04-28'
 column_slug: arcana

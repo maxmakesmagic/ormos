@@ -2,7 +2,6 @@
 id: 4dfczhaz
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-judge-staff
 title: Pro Tour - Washington D.C.Judge Staff
 published: '2000-01-01'
 column_slug: feature

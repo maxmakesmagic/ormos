@@ -2,7 +2,6 @@
 id: zb65x2c6
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-22-outside-notes
 title: Outside Notes
 published: '2007-03-22'
 column_slug: feature

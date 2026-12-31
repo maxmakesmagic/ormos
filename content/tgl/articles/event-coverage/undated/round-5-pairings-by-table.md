@@ -2,7 +2,6 @@
 id: 7py2ane4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-5-pairings-by-table
 title: Round 5 Pairings (by Table)
 published: null
 column_slug: event-coverage

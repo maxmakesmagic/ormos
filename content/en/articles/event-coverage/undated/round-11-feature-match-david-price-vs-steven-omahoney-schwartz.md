@@ -2,7 +2,6 @@
 id: 7zxyqfx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-feature-match-david-price-vs-steven-omahoney-schwartz
 title: 'Round 11 Feature Match: David Price vs. Steven O''Mahoney-Schwartz'
 published: null
 column_slug: event-coverage

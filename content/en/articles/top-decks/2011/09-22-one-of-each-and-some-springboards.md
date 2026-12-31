@@ -2,7 +2,6 @@
 id: egmz0g9q
 kind: article
 lang: en
-path: /en/articles/top-decks/2011/09-22-one-of-each-and-some-springboards
 title: One of Each, and Some Springboards
 published: '2011-09-22'
 column_slug: top-decks

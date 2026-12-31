@@ -2,7 +2,6 @@
 id: vkfcnk5c
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/the-2014-magic-online-championship-at-a-glance
 title: The 2014 Magic Online Championship at a Glance
 published: '2015-05-17'
 column_slug: null

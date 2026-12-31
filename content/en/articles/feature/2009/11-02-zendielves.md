@@ -2,7 +2,6 @@
 id: dcf64n9p
 kind: article
 lang: en
-path: /en/articles/feature/2009/11-02-zendielves
 title: ZendiElves
 published: '2009-11-02'
 column_slug: feature

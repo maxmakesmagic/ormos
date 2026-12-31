@@ -2,7 +2,6 @@
 id: eb97tb7e
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/round-6-results
 title: ROUND 6 RESULTS
 published: '2016-11-18'
 column_slug: null

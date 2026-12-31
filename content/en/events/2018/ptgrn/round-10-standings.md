@@ -2,7 +2,6 @@
 id: ymt1rrg6
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-10-standings
 title: Round 10 Standings
 published: '2018-11-07'
 column_slug: null

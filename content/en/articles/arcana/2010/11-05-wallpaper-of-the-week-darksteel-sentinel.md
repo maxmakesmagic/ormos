@@ -2,7 +2,6 @@
 id: 1a25y1rz
 kind: article
 lang: en
-path: /en/articles/arcana/2010/11-05-wallpaper-of-the-week-darksteel-sentinel
 title: 'Wallpaper of the Week: Darksteel Sentinel'
 published: '2010-11-05'
 column_slug: arcana

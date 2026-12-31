@@ -2,7 +2,6 @@
 id: 6056kgnc
 kind: event
 lang: en
-path: /en/events/2014/gpnj14/round-1-standings-temur
 title: ROUND 1 STANDINGS - TEMUR
 published: '2014-11-15'
 column_slug: null

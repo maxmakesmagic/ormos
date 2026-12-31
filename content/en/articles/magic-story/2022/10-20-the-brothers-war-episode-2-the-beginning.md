@@ -2,7 +2,6 @@
 id: qg7j4w6e
 kind: article
 lang: en
-path: /en/articles/magic-story/2022/10-20-the-brothers-war-episode-2-the-beginning
 title: 'The Brothers'' War | Episode 2: The Beginning'
 published: '2022-10-20'
 column_slug: magic-story

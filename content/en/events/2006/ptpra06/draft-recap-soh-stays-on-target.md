@@ -2,7 +2,6 @@
 id: 51d98gg4
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-soh-stays-on-target
 title: 'Draft Recap: Soh Stays on Target'
 published: null
 column_slug: null

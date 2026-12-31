@@ -2,7 +2,6 @@
 id: 23q9ky2f
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

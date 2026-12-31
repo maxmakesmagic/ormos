@@ -2,7 +2,6 @@
 id: dqc7px16
 kind: article
 lang: en
-path: /en/articles/feature/2008/10-01-side-ad
 title: Side Ad
 published: '2008-10-01'
 column_slug: feature

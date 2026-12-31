@@ -2,7 +2,6 @@
 id: z127x825
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2000/01-01-round-9-results-by-player
 title: Round 9 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nedash5a
 kind: event
 lang: de
-path: /de/events/2015/gpbru15/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2015-11-16'
 column_slug: null

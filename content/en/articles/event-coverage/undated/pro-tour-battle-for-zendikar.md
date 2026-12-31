@@ -2,7 +2,6 @@
 id: 8rxecvej
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-battle-for-zendikar
 title: PRO TOUR BATTLE FOR ZENDIKAR
 published: null
 column_slug: event-coverage

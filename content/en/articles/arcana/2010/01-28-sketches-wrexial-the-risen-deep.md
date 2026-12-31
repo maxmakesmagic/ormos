@@ -2,7 +2,6 @@
 id: 7nw7b4zb
 kind: article
 lang: en
-path: /en/articles/arcana/2010/01-28-sketches-wrexial-the-risen-deep
 title: 'Sketches: Wrexial, the Risen Deep'
 published: '2010-01-28'
 column_slug: arcana

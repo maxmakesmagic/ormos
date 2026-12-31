@@ -2,7 +2,6 @@
 id: nessvvab
 kind: article
 lang: en
-path: /en/articles/2015-wmcq-top-8-decklists/2015/09-19-london-england
 title: London, England
 published: '2015-09-19'
 column_slug: 2015-wmcq-top-8-decklists

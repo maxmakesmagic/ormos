@@ -2,7 +2,6 @@
 id: k2s1w7jb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-cyprus-national-championship
 title: 2011 Cyprus National Championship
 published: null
 column_slug: event-coverage

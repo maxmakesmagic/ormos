@@ -2,7 +2,6 @@
 id: gtr0rjax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-1-feature-match-car-acrobatic-team-vs-egghead-games
 title: Round 1 Feature Match - Car Acrobatic Team vs. Egghead Games
 published: '2015-12-18'
 column_slug: event-coverage

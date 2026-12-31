@@ -2,7 +2,6 @@
 id: 0qnenvjx
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-14-pairings
 title: Round 14 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

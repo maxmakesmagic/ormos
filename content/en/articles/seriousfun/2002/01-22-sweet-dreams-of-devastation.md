@@ -2,7 +2,6 @@
 id: 4459y874
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/01-22-sweet-dreams-of-devastation
 title: Sweet Dreams of Devastation
 published: '2002-01-22'
 column_slug: seriousfun

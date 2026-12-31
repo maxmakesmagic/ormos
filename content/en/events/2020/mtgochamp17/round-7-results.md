@@ -2,7 +2,6 @@
 id: 7dwh475s
 kind: event
 lang: en
-path: /en/events/2020/mtgochamp17/round-7-results
 title: ROUND 7 RESULTS
 published: '2018-02-28'
 column_slug: null

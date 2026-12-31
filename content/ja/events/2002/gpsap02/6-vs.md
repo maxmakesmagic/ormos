@@ -2,7 +2,6 @@
 id: 0qkhme9r
 kind: event
 lang: ja
-path: /ja/events/2002/gpsap02/6-vs
 title: 'ラウンド 6: 藤田憲一 vs. 平林和哉'
 published: null
 column_slug: null

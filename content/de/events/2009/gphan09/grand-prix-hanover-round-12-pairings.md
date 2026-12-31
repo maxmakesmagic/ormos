@@ -2,7 +2,6 @@
 id: 4ptmyat6
 kind: event
 lang: de
-path: /de/events/2009/gphan09/grand-prix-hanover-round-12-pairings
 title: 'Grand-Prix Hanover: Round 12 Pairings'
 published: '2009-02-21'
 column_slug: null

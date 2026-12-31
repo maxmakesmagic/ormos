@@ -2,7 +2,6 @@
 id: 8vkpps1e
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2005/10-29-round-10-pairings
 title: Round 10 Pairings
 published: '2005-10-29'
 column_slug: event-coverage

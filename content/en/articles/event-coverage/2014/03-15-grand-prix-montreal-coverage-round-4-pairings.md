@@ -2,7 +2,6 @@
 id: kc0a03tm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-15-grand-prix-montreal-coverage-round-4-pairings
 title: Grand Prix Montreal Coverage Round 4 Pairings
 published: '2014-03-15'
 column_slug: event-coverage

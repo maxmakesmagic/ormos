@@ -2,7 +2,6 @@
 id: a7dp4304
 kind: event
 lang: en
-path: /en/events/2013/gppro13/old-friends-new-champions-in-providence
 title: Old Friends, New Champions in Providence!
 published: '2013-06-09'
 column_slug: null

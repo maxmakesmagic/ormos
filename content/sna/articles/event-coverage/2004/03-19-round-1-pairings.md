@@ -2,7 +2,6 @@
 id: m953e41b
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/03-19-round-1-pairings
 title: Round 1 Pairings
 published: '2004-03-19'
 column_slug: event-coverage

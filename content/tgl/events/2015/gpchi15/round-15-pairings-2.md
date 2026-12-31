@@ -2,7 +2,6 @@
 id: xv4xqr1c
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpchi15/round-15-pairings-2
 title: ROUND 15 PAIRINGS
 published: '2015-05-31'
 column_slug: null

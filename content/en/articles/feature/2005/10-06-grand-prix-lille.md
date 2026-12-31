@@ -2,7 +2,6 @@
 id: kn8a377z
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-06-grand-prix-lille
 title: Grand Prix - Lille
 published: '2005-10-06'
 column_slug: feature

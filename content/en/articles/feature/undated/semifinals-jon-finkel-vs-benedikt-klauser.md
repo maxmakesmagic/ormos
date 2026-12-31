@@ -2,7 +2,6 @@
 id: exqptw76
 kind: article
 lang: en
-path: /en/articles/feature/undated/semifinals-jon-finkel-vs-benedikt-klauser
 title: Semifinals Jon Finkel vs. Benedikt Klauser
 published: null
 column_slug: feature

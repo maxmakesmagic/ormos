@@ -2,7 +2,6 @@
 id: rk0qhrrt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-08-semifinal-draft-rankko-bongo-wheshiwheshi-vs-boston-tea-party
 title: 'Semifinal Draft: Rankko Bongo Wheshiwheshi vs. Boston Tea Party'
 published: '2003-06-08'
 column_slug: event-coverage

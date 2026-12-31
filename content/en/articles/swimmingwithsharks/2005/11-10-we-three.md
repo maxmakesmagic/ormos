@@ -2,7 +2,6 @@
 id: 73kr4wsf
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/11-10-we-three
 title: We Three...
 published: '2005-11-10'
 column_slug: swimmingwithsharks

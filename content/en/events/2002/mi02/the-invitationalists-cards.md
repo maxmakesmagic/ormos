@@ -2,7 +2,6 @@
 id: ss5f7z7q
 kind: event
 lang: en
-path: /en/events/2002/mi02/the-invitationalists-cards
 title: The Invitationalists' Cards
 published: null
 column_slug: null

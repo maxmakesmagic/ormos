@@ -2,7 +2,6 @@
 id: n8nd82ka
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-grinder-2-finals-david-chung-vs-paul-rietzl
 title: 'Grinder 2 Finals: David Chung vs. Paul Rietzl'
 published: '2003-06-27'
 column_slug: event-coverage

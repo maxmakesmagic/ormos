@@ -2,7 +2,6 @@
 id: hzf32gj8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-13-onslaught-preview-naturalize
 title: 'Onslaught Preview: Naturalize'
 published: '2002-09-13'
 column_slug: event-coverage

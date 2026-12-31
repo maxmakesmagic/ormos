@@ -2,7 +2,6 @@
 id: 4a5g8nwt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-pro-touramsterdam-last-chance-qualifier-top-8-decks
 title: Pro Tour–Amsterdam Last Chance Qualifier Top 8 Decks
 published: '2010-09-03'
 column_slug: event-coverage

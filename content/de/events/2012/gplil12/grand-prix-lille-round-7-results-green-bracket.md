@@ -2,7 +2,6 @@
 id: 19v16f2r
 kind: event
 lang: de
-path: /de/events/2012/gplil12/grand-prix-lille-round-7-results-green-bracket
 title: Grand Prix Lille Round 7 Results Green Bracket
 published: '2012-03-03'
 column_slug: null

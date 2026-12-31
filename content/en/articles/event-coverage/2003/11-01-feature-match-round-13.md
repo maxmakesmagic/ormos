@@ -2,7 +2,6 @@
 id: 396cw0nt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-feature-match-round-13
 title: 'Feature Match - Round 13:'
 published: '2003-11-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 98ty41z8
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-08-01'
 column_slug: null

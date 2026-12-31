@@ -2,7 +2,6 @@
 id: sgkj09bz
 kind: deck
 lang: en
-path: /en/decks/grand-prix-sacramento-2018-standard-trial-winning-decklists-sgkj09bz
 title: Grand Prix Sacramento 2018 Standard Trial Winning Decklists
 published: 2018-07-21
 event_code: null

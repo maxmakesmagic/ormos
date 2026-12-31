@@ -2,7 +2,6 @@
 id: qjyv2dd4
 kind: article
 lang: en
-path: /en/articles/feature/2021/02-25-magics-voyages-to-universes-beyond
 title: Magic's Voyages to Universes Beyond
 published: '2021-02-25'
 column_slug: feature

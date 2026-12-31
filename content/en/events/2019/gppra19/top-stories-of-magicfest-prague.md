@@ -2,7 +2,6 @@
 id: wdn7cy17
 kind: event
 lang: en
-path: /en/events/2019/gppra19/top-stories-of-magicfest-prague
 title: Top Stories of MagicFest Prague
 published: '2019-01-13'
 column_slug: null

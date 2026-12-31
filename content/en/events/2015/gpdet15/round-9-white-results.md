@@ -2,7 +2,6 @@
 id: vdsn05g5
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-9-white-results
 title: ROUND 9 WHITE RESULTS
 published: '2015-08-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a0dtsx5w
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2008/09-17-time-for-esper
 title: Time for Esper
 published: '2008-09-17'
 column_slug: savortheflavor

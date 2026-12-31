@@ -2,7 +2,6 @@
 id: wze3aq6t
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-11-worldbuilding-eldraine
 title: Worldbuilding Eldraine
 published: '2019-09-11'
 column_slug: card-preview

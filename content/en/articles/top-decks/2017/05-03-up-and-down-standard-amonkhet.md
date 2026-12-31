@@ -2,7 +2,6 @@
 id: 0ysqyfkc
 kind: article
 lang: en
-path: /en/articles/top-decks/2017/05-03-up-and-down-standard-amonkhet
 title: 'Up and Down Standard: Amonkhet'
 published: '2017-05-03'
 column_slug: top-decks

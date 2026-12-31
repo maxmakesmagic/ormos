@@ -2,7 +2,6 @@
 id: tbf2g5e2
 kind: event
 lang: en
-path: /en/events/2015/2010wc/teams-round-1-the-blue-and-the-green
 title: 'Teams Round 1: The Blue and the ... Green?'
 published: '2010-12-09'
 column_slug: null

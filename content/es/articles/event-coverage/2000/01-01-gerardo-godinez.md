@@ -2,7 +2,6 @@
 id: js3gxqg3
 kind: event
 lang: es
-path: /es/articles/event-coverage/2000/01-01-gerardo-godinez
 title: Gerardo Godinez
 published: '2000-01-01'
 column_slug: event-coverage

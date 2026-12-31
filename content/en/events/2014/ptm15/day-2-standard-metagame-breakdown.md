@@ -2,7 +2,6 @@
 id: 99yby9xm
 kind: event
 lang: en
-path: /en/events/2014/ptm15/day-2-standard-metagame-breakdown
 title: DAY 2 STANDARD METAGAME BREAKDOWN
 published: '2014-08-02'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a934pr82
 kind: event
 lang: jav
-path: /jav/events/2004/ptkob04/round-10-standings
 title: Round 10 Standings
 published: null
 column_slug: null

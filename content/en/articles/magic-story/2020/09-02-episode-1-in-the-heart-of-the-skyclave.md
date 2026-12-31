@@ -2,7 +2,6 @@
 id: x5y9tx88
 kind: article
 lang: en
-path: /en/articles/magic-story/2020/09-02-episode-1-in-the-heart-of-the-skyclave
 title: 'Episode 1: In the Heart of the Skyclave'
 published: '2020-09-02'
 column_slug: magic-story

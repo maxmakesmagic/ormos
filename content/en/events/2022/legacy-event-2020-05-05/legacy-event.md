@@ -2,7 +2,6 @@
 id: m9mdw331
 kind: event
 lang: en
-path: /en/events/2022/legacy-event-2020-05-05/legacy-event
 title: Legacy Event
 published: '2020-05-05'
 column_slug: null

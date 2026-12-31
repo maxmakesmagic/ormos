@@ -2,7 +2,6 @@
 id: 0bv5tavq
 kind: article
 lang: en
-path: /en/articles/arcana/2007/05-15-memnarch-and-the-panopticon
 title: Memnarch and the Panopticon
 published: '2007-05-15'
 column_slug: arcana

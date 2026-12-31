@@ -2,7 +2,6 @@
 id: bawaeca2
 kind: deck
 lang: en
-path: /en/decks/mol261278-bawaeca2
 title: Magic Online Premier Event Top 8 Decklists (mol261278)
 published: null
 event_code: null

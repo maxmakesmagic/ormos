@@ -2,7 +2,6 @@
 id: 5f4qjern
 kind: event
 lang: en
-path: /en/events/2019/gppor18/round-10-pairings
 title: Round 10 Pairings
 published: '2018-12-06'
 column_slug: null

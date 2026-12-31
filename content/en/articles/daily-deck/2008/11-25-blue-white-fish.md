@@ -2,7 +2,6 @@
 id: 0ytj9wav
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/11-25-blue-white-fish
 title: Blue-White Fish
 published: '2008-11-25'
 column_slug: daily-deck

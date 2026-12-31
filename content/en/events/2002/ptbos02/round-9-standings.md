@@ -2,7 +2,6 @@
 id: e76jsw03
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

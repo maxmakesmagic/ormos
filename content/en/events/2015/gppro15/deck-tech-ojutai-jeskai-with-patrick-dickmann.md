@@ -2,7 +2,6 @@
 id: m10ek1pb
 kind: event
 lang: en
-path: /en/events/2015/gppro15/deck-tech-ojutai-jeskai-with-patrick-dickmann
 title: 'Deck Tech: Ojutai Jeskai With Patrick Dickmann'
 published: '2015-06-21'
 column_slug: null

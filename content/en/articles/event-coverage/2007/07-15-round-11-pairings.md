@@ -2,7 +2,6 @@
 id: 7ymg4ex7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-15-round-11-pairings
 title: Round 11 Pairings
 published: '2007-07-15'
 column_slug: event-coverage

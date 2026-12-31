@@ -2,7 +2,6 @@
 id: 4m40p77p
 kind: event
 lang: en
-path: /en/events/2002/worlds02/national-teams
 title: National Teams
 published: null
 column_slug: null

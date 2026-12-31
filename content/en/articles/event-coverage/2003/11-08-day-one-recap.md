@@ -2,7 +2,6 @@
 id: cp9z81tr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-day-one-recap
 title: Day One Recap
 published: '2003-11-08'
 column_slug: event-coverage

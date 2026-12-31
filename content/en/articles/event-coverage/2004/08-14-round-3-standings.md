@@ -2,7 +2,6 @@
 id: 0a29fy5a
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/08-14-round-3-standings
 title: Round 3 Standings
 published: '2004-08-14'
 column_slug: event-coverage

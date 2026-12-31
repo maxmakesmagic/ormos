@@ -2,7 +2,6 @@
 id: 15x7710g
 kind: event
 lang: en
-path: /en/events/2010/canat10/round-8-pairings
 title: Round 8 Pairings
 published: '2010-07-24'
 column_slug: null

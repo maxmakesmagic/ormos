@@ -2,7 +2,6 @@
 id: d4ftertc
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-9-pairings
 title: 'Grand-Prix Kobe: Round 9 Pairings'
 published: null
 column_slug: event-coverage

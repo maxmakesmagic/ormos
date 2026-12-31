@@ -2,7 +2,6 @@
 id: j4b7cddz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-05-grand-prix-brisbane-2013-round-1-standings
 title: Grand Prix Brisbane 2013 Round 1 Standings
 published: '2013-10-05'
 column_slug: event-coverage

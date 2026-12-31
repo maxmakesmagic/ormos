@@ -2,7 +2,6 @@
 id: 79ga53n8
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/juza-the-hero-in-hiro
 title: Juza, the Hero in Hiro
 published: null
 column_slug: event-coverage

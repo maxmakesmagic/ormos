@@ -2,7 +2,6 @@
 id: cx75kfzt
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/grandprix-bangkok-deck-analysis-japanese-uprising
 title: GrandPrix Bangkok Deck Analysis - Japanese Uprising!
 published: null
 column_slug: event-coverage

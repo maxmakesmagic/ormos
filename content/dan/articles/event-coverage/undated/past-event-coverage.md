@@ -2,7 +2,6 @@
 id: mxt2625z
 kind: event
 lang: dan
-path: /dan/articles/event-coverage/undated/past-event-coverage
 title: Past Event Coverage
 published: null
 column_slug: event-coverage

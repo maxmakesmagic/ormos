@@ -2,7 +2,6 @@
 id: pvaxh2b1
 kind: event
 lang: en
-path: /en/events/2015/wc08/national-team-round-3-its-all-about-the-math-malaysia-vs-south-korea
 title: 'NATIONAL TEAM ROUND 3: IT''S ALL ABOUT THE MATH - MALAYSIA VS SOUTH KOREA'
 published: '2008-12-13'
 column_slug: null

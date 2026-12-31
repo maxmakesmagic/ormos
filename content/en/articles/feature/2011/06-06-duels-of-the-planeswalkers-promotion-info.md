@@ -2,7 +2,6 @@
 id: 7h17pdwf
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-06-duels-of-the-planeswalkers-promotion-info
 title: Duels of the Planeswalkers Promotion Info
 published: '2011-06-06'
 column_slug: feature

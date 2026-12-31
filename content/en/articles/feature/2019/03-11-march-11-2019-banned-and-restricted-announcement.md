@@ -2,7 +2,6 @@
 id: 1tckkjcg
 kind: article
 lang: en
-path: /en/articles/feature/2019/03-11-march-11-2019-banned-and-restricted-announcement
 title: March 11, 2019 Banned and Restricted Announcement
 published: '2019-03-11'
 column_slug: feature

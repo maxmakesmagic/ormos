@@ -2,7 +2,6 @@
 id: hkpywdya
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-19-grand-prix-charlotte
 title: Grand Prix - Charlotte
 published: '2005-08-19'
 column_slug: feature

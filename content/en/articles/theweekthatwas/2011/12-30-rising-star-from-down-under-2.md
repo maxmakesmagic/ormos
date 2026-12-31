@@ -2,7 +2,6 @@
 id: ft3ymcve
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2011/12-30-rising-star-from-down-under-2
 title: Rising Star from Down Under
 published: '2011-12-30'
 column_slug: theweekthatwas

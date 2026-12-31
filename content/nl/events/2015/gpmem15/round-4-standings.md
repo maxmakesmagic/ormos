@@ -2,7 +2,6 @@
 id: 08t15f1x
 kind: event
 lang: nl
-path: /nl/events/2015/gpmem15/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2015-02-21'
 column_slug: null

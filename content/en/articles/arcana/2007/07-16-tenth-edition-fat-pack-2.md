@@ -2,7 +2,6 @@
 id: fkt4e3tb
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-16-tenth-edition-fat-pack-2
 title: Tenth Edition Fat Pack
 published: '2007-07-16'
 column_slug: arcana

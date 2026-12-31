@@ -2,7 +2,6 @@
 id: evppgsg4
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-7-amiel-tenenbaum-vs-chris-ripple
 title: 'Round 7: Amiel Tenenbaum(フランス) vs. Chris Ripple(アメリカ)'
 published: null
 column_slug: null

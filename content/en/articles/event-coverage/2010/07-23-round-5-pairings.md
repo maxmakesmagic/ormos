@@ -2,7 +2,6 @@
 id: ednt3sf2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-5-pairings
 title: Round 5 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hfxrywj2
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-15-angels-and-taxes
 title: Angels and Taxes
 published: '2014-04-15'
 column_slug: daily-deck

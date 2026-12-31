@@ -2,7 +2,6 @@
 id: np5jrj7d
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-6-pairings-blue-bracket
 title: Round 6 Pairings (Blue Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

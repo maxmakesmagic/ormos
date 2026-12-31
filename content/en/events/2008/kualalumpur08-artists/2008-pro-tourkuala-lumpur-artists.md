@@ -2,7 +2,6 @@
 id: skshr4e2
 kind: event
 lang: en
-path: /en/events/2008/kualalumpur08-artists/2008-pro-tourkuala-lumpur-artists
 title: 2008 Pro Tour–Kuala Lumpur Artists
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 30m1pwzt
 kind: event
 lang: en
-path: /en/events/2021/modern-challenge-2021-12-26/modern-challenge
 title: Modern Challenge
 published: '2021-12-26'
 column_slug: null

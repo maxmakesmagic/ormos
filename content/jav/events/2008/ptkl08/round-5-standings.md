@@ -2,7 +2,6 @@
 id: gcyex6c7
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

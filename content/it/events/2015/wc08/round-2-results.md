@@ -2,7 +2,6 @@
 id: pd47hjvt
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-2-results
 title: ROUND 2 RESULTS
 published: '2008-12-13'
 column_slug: null

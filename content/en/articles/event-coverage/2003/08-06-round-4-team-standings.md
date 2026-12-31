@@ -2,7 +2,6 @@
 id: 4b7dzc37
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-06-round-4-team-standings
 title: Round 4 Team Standings
 published: '2003-08-06'
 column_slug: event-coverage

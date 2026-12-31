@@ -2,7 +2,6 @@
 id: nbdkrd4n
 kind: event
 lang: en
-path: /en/events/2016/gpman16/semifinals-jonas-friberg-vs-julien-henry
 title: 'Semifinals: Jonas Friberg vs. Julien Henry'
 published: '2016-05-29'
 column_slug: null

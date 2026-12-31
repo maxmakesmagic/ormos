@@ -2,7 +2,6 @@
 id: tk4c8vxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-20-semifinals-dinnosaauurrss-ari-lax-vs-gerard-fabiano
 title: 'Semifinals: DINNOSAAUURRSS!! – Ari Lax vs Gerard Fabiano'
 published: '2010-11-20'
 column_slug: event-coverage

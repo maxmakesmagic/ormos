@@ -2,7 +2,6 @@
 id: jjc75g7v
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/limited-time-to-analyze
 title: Limited Time to Analyze
 published: '2012-02-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9haavayg
 kind: event
 lang: en
-path: /en/events/2020/legacy-showcase-challenge-2020-10-05/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-10-05'
 column_slug: null

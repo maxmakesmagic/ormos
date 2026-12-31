@@ -2,7 +2,6 @@
 id: zcz0hxb2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinal-lenny-collins-vs-richard-johnston
 title: 'Quarterfinal: Lenny Collins vs. Richard Johnston'
 published: null
 column_slug: event-coverage

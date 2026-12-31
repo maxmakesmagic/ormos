@@ -2,7 +2,6 @@
 id: 7z8b3fwn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-19-brian-hegstad-vs-jeroen-remie
 title: 'Round 19: Brian Hegstad vs. Jeroen Remie'
 published: '2000-01-01'
 column_slug: event-coverage

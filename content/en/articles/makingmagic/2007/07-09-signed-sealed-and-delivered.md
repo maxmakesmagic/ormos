@@ -2,7 +2,6 @@
 id: e1gmd7y8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2007/07-09-signed-sealed-and-delivered
 title: Signed, Sealed, and Delivered
 published: '2007-07-09'
 column_slug: makingmagic

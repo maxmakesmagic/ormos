@@ -2,7 +2,6 @@
 id: terkgxjr
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-12-standings
 title: Grand Prix Manchester Round 12 Standings
 published: '2012-04-22'
 column_slug: null

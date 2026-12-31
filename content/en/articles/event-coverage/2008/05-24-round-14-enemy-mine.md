@@ -2,7 +2,6 @@
 id: eqzsesnh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-24-round-14-enemy-mine
 title: 'Round 14: Enemy Mine'
 published: '2008-05-24'
 column_slug: event-coverage

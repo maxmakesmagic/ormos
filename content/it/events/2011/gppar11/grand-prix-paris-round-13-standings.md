@@ -2,7 +2,6 @@
 id: 5n6b5zam
 kind: event
 lang: it
-path: /it/events/2011/gppar11/grand-prix-paris-round-13-standings
 title: Grand Prix Paris Round 13 Standings
 published: '2011-02-13'
 column_slug: null

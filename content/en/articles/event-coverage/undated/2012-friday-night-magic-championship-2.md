@@ -2,7 +2,6 @@
 id: vswb8ppy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2012-friday-night-magic-championship-2
 title: 2012 Friday Night Magic Championship
 published: null
 column_slug: event-coverage

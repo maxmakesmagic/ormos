@@ -2,7 +2,6 @@
 id: bcq304ap
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-10-14'
 column_slug: null

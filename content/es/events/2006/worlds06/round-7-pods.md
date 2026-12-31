@@ -2,7 +2,6 @@
 id: pt6vvmtc
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: ab3xma4f
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-17-semifinals-spiraling-out-of-control
 title: 'Semifinals: Spiraling Out of Control'
 published: '2013-02-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8kr65mkb
 kind: article
 lang: en
-path: /en/articles/magiconline/2021/09-28-spotlight-cube-series-alpha-core-set-cube
 title: Spotlight Cube Series – Alpha Core Set Cube
 published: '2021-09-28'
 column_slug: magiconline

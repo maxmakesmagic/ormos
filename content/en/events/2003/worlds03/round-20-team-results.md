@@ -2,7 +2,6 @@
 id: r1qhd1ns
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-20-team-results
 title: Round 20 Team Results
 published: null
 column_slug: null

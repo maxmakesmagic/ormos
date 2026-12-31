@@ -2,7 +2,6 @@
 id: np7v19p6
 kind: event
 lang: en
-path: /en/events/2007/regionals06/2006-regionals-24
 title: 2006 Regionals
 published: null
 column_slug: null

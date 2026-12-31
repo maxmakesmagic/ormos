@@ -2,7 +2,6 @@
 id: vpspp56e
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/01-06-advanced-planning
 title: Advanced Planning
 published: '2014-01-06'
 column_slug: makingmagic

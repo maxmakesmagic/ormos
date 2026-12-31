@@ -2,7 +2,6 @@
 id: jnqhz4en
 kind: event
 lang: en
-path: /en/events/2016/gpoak16/world-premiere-oath-of-the-gatewatch-two-headed-giant-sealed
 title: World Premiere Oath of the Gatewatch Two-Headed Giant Sealed
 published: '2016-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: c4s2h3hw
 kind: event
 lang: nl
-path: /nl/events/2007/gpday07/final-standings
 title: Final Standings
 published: null
 column_slug: null

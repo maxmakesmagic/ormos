@@ -2,7 +2,6 @@
 id: k8ktc0tz
 kind: article
 lang: en
-path: /en/articles/feature/1999/08-15-a-level-3s-guide-to-mentoring-judges
 title: A Level 3's Guide to Mentoring Judges
 published: '1999-08-15'
 column_slug: feature

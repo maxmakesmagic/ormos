@@ -2,7 +2,6 @@
 id: tvxbjpfq
 kind: event
 lang: en
-path: /en/events/2016/gppit16/3-steve-rubin-spins-a-green-white-yarn
 title: (3) Steve Rubin Spins a Green-White Yarn
 published: '2016-06-26'
 column_slug: null

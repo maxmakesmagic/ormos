@@ -2,7 +2,6 @@
 id: ntczgapn
 kind: article
 lang: fr
-path: /fr/articles/arcana/2007/11-16-wallpaper-of-the-week-wanderwine-prophets
 title: 'Fond d''écran : Prophètes de Vinerrance'
 published: '2007-11-09'
 column_slug: arcana

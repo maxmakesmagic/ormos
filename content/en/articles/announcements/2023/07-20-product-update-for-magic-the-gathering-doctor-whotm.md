@@ -2,7 +2,6 @@
 id: pvw9repg
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-20-product-update-for-magic-the-gathering-doctor-whotm
 title: 'Product Update for Magic: The Gathering® – Doctor Who™'
 published: '2023-07-20'
 column_slug: announcements

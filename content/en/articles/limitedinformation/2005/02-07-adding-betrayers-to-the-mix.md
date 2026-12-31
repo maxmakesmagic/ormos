@@ -2,7 +2,6 @@
 id: aj6bh6ne
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/02-07-adding-betrayers-to-the-mix
 title: Adding Betrayers to the Mix
 published: '2005-02-07'
 column_slug: limitedinformation

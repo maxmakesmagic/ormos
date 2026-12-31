@@ -2,7 +2,6 @@
 id: wn5ph1fy
 kind: event
 lang: it
-path: /it/events/2007/worlds07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

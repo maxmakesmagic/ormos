@@ -2,7 +2,6 @@
 id: 34811zxw
 kind: event
 lang: es
-path: /es/events/2007/07summerofmagic-eu/summer-of-magic-europe
 title: 'Verano de Magic: España'
 published: null
 column_slug: null

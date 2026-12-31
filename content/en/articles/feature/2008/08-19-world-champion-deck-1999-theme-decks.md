@@ -2,7 +2,6 @@
 id: qjmbyt5y
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-19-world-champion-deck-1999-theme-decks
 title: World Champion Deck 1999 Theme Decks
 published: '2008-08-19'
 column_slug: feature

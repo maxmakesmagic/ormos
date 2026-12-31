@@ -2,7 +2,6 @@
 id: mkrsz06h
 kind: event
 lang: ind
-path: /ind/articles/event-coverage/2014/03-30-grand-prix-beijing-2014-coverage-round-10-standings
 title: Grand Prix Beijing 2014 Coverage Round 10 Standings
 published: '2014-03-30'
 column_slug: event-coverage

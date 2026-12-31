@@ -2,7 +2,6 @@
 id: acvejvpm
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-25-wraths-of-god
 title: Wraths of God
 published: '2014-03-25'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: gh6h8jdg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/04-17-essential-qualities
 title: Essential Qualities
 published: '2007-04-17'
 column_slug: limitedinformation

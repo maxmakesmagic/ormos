@@ -2,7 +2,6 @@
 id: m1npdz63
 kind: article
 lang: en
-path: /en/articles/feature/undated/sideboard-staff
 title: Sideboard Staff
 published: null
 column_slug: feature

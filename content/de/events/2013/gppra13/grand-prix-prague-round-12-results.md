@@ -2,7 +2,6 @@
 id: edk9fq07
 kind: event
 lang: de
-path: /de/events/2013/gppra13/grand-prix-prague-round-12-results
 title: Grand Prix Prague Round 12 Results
 published: '2013-09-01'
 column_slug: null

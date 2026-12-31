@@ -2,7 +2,6 @@
 id: 3a1vb80f
 kind: article
 lang: en
-path: /en/articles/feature/2017/01-25-february-through-june-fnm-promo-update
 title: February through June FNM Promo Update
 published: '2017-01-25'
 column_slug: feature

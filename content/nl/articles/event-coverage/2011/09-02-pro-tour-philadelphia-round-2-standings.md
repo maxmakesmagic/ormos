@@ -2,7 +2,6 @@
 id: ksm9evda
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-02-pro-tour-philadelphia-round-2-standings
 title: Pro Tour Philadelphia Round 2 Standings
 published: '2011-09-02'
 column_slug: event-coverage

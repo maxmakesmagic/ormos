@@ -2,7 +2,6 @@
 id: pysfre1e
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2008/08-08-read-the-clues-guess-the-card
 title: Read the Clues, Guess the Card
 published: '2008-08-08'
 column_slug: latestdevelopments

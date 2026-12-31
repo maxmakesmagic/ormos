@@ -2,7 +2,6 @@
 id: 8sshhgfa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-eivind-nitter-vs-holger-meinecke
 title: 'Quarterfinals: Eivind Nitter vs. Holger Meinecke'
 published: '2000-01-01'
 column_slug: event-coverage

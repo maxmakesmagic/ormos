@@ -2,7 +2,6 @@
 id: 984wxmwy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2017/06-17-round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-06-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9y27hkdr
 kind: event
 lang: en
-path: /en/events/2010/columbus10/grand-prixcolumbus-event-information
 title: Grand Prix–Columbus Event Information
 published: '2010-04-13'
 column_slug: null

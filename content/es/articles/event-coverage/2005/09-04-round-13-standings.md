@@ -2,7 +2,6 @@
 id: dtb9mwkr
 kind: event
 lang: es
-path: /es/articles/event-coverage/2005/09-04-round-13-standings
 title: Round 13 Standings
 published: '2005-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g4fcajca
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/05-30-theros-block-beatdown
 title: Theros Block Beatdown
 published: '2014-05-30'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 21crnshz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/08-02-thune-we-shall-see
 title: Thune We Shall See
 published: '2013-08-02'
 column_slug: daily-deck

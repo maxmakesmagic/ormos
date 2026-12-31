@@ -2,7 +2,6 @@
 id: 1s1vap0c
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/07-20-mtg-arena-announcements-july-20-2022
 title: MTG Arena Announcements, July 20, 2022
 published: '2022-07-20'
 column_slug: mtg-arena

@@ -2,7 +2,6 @@
 id: 792e724z
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-13-results
 title: ROUND 13 RESULTS
 published: '2015-01-11'
 column_slug: null

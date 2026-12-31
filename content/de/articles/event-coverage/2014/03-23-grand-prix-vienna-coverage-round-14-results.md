@@ -2,7 +2,6 @@
 id: yd4b7and
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/03-23-grand-prix-vienna-coverage-round-14-results
 title: Grand Prix Vienna Coverage Round 14 Results
 published: '2014-03-23'
 column_slug: event-coverage

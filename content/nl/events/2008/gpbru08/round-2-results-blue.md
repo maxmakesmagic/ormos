@@ -2,7 +2,6 @@
 id: gyc1709f
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-2-results-blue
 title: Round 2 Results (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6fygp08f
 kind: event
 lang: jav
-path: /jav/events/2017/gphk17/round-12-results
 title: ROUND 12 RESULTS
 published: '2017-10-29'
 column_slug: null

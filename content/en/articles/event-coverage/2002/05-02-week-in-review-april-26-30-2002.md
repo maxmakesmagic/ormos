@@ -2,7 +2,6 @@
 id: 7dbdrxjs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-week-in-review-april-26-30-2002
 title: 'Week in Review: April 26-30, 2002'
 published: '2002-05-02'
 column_slug: event-coverage

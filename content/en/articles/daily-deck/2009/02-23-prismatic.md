@@ -2,7 +2,6 @@
 id: wq5c92xf
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/02-23-prismatic
 title: Prismatic
 published: '2009-02-23'
 column_slug: daily-deck

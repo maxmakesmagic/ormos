@@ -2,7 +2,6 @@
 id: bbpatpfc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/10-13-pro-tour-valencia-country-breakdown
 title: Pro Tour-Valencia Country Breakdown
 published: '2007-10-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 44wjkm39
 kind: event
 lang: en
-path: /en/events/2016/gpden16/setting-the-standard-scene
 title: Setting the Standard Scene
 published: '2016-12-03'
 column_slug: null

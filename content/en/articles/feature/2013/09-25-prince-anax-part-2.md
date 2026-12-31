@@ -2,7 +2,6 @@
 id: m8y9h1e6
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-25-prince-anax-part-2
 title: Prince Anax, Part 2
 published: '2013-09-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fk9nqebp
 kind: event
 lang: en
-path: /en/events/2002/ptbos02/draft-2-magic-mushrooms-vs-plan-9-from-outland
 title: 'Draft 2: Magic Mushrooms vs. Plan 9 from Outland'
 published: null
 column_slug: null

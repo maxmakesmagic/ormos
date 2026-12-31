@@ -2,7 +2,6 @@
 id: fy1676ah
 kind: event
 lang: tgl
-path: /tgl/events/2002/gputs02/draft-2-pods-6
 title: Draft 2 Pods
 published: null
 column_slug: null

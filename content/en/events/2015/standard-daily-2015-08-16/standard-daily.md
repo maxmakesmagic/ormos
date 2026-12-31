@@ -2,7 +2,6 @@
 id: 88vb99rx
 kind: event
 lang: en
-path: /en/events/2015/standard-daily-2015-08-16/standard-daily
 title: Standard Daily
 published: '2015-08-16'
 column_slug: null

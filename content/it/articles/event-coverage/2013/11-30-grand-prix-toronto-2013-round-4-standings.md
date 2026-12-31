@@ -2,7 +2,6 @@
 id: mq7742ac
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-30-grand-prix-toronto-2013-round-4-standings
 title: Grand Prix Toronto 2013 Round 4 Standings
 published: '2013-11-30'
 column_slug: event-coverage

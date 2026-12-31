@@ -2,7 +2,6 @@
 id: 845wxthk
 kind: event
 lang: en
-path: /en/events/2015/ptori/quarterfinals-20-mike-sigrist-vs-kentaro-yamamoto
 title: 'Quarterfinals: (20) Mike Sigrist vs. Kentaro Yamamoto'
 published: '2015-08-02'
 column_slug: null

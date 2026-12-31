@@ -2,7 +2,6 @@
 id: p4haznxt
 kind: event
 lang: jav
-path: /jav/events/2015/gphk15/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2015-08-08'
 column_slug: null

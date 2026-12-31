@@ -2,7 +2,6 @@
 id: 494mzbwx
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-3-standings
 title: Round 3 Standings
 published: null
 column_slug: null

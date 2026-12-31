@@ -2,7 +2,6 @@
 id: kpt1jwby
 kind: event
 lang: de
-path: /de/events/2008/gpden08/2008-grand-prixdenver-round-10-results
 title: 2008 Grand Prix–Denver Round 10 Results
 published: null
 column_slug: null

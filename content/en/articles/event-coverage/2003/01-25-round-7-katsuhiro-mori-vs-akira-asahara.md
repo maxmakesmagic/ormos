@@ -2,7 +2,6 @@
 id: 95tqvndp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-25-round-7-katsuhiro-mori-vs-akira-asahara
 title: 'Round 7: Katsuhiro Mori vs. Akira Asahara'
 published: '2003-01-25'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: nhcsd5yy
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2005/12-18-final-standings
 title: Final Standings
 published: '2005-12-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hv0ndpz0
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2016/02-03-the-february-3-2016-update
 title: The February 3, 2016 Update
 published: '2016-02-03'
 column_slug: daily-magic-update

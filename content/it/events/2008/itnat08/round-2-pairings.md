@@ -2,7 +2,6 @@
 id: 6pep1mze
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

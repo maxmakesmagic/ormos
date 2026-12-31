@@ -2,7 +2,6 @@
 id: 1q4r7zda
 kind: event
 lang: en
-path: /en/events/2015/gpdet15/round-9-white-pairings
 title: ROUND 9 WHITE PAIRINGS
 published: '2015-08-15'
 column_slug: null

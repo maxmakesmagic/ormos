@@ -2,7 +2,6 @@
 id: rjm91njt
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/resources-magic-online-products-game-info
 title: RESOURCES - MAGIC ONLINE - PRODUCTS - GAME INFO
 published: null
 column_slug: magiconline

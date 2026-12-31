@@ -2,7 +2,6 @@
 id: 11qavcsx
 kind: event
 lang: nl
-path: /nl/events/2013/gpque13/grand-prix-quebec-city-final-standings
 title: Grand Prix Quebec City Final Standings
 published: '2013-02-24'
 column_slug: null

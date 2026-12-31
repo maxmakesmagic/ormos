@@ -2,7 +2,6 @@
 id: 73stprxq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-04-final-standings
 title: Final Standings
 published: '2005-12-04'
 column_slug: event-coverage

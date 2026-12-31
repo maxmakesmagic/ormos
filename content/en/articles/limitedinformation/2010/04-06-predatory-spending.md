@@ -2,7 +2,6 @@
 id: qkccq6hg
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/04-06-predatory-spending
 title: Predatory Spending
 published: '2010-04-06'
 column_slug: limitedinformation

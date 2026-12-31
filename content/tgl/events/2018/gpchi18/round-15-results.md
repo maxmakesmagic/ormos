@@ -2,7 +2,6 @@
 id: 8n0f8vsp
 kind: event
 lang: tgl
-path: /tgl/events/2018/gpchi18/round-15-results
 title: Round 15 Results
 published: '2018-07-18'
 column_slug: null

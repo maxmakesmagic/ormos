@@ -2,7 +2,6 @@
 id: 1c1bfdfm
 kind: event
 lang: en
-path: /en/events/2011/pittsburgh11/grand-prix-pittsburgh-event-information
 title: Grand Prix Pittsburgh Event Information
 published: '2011-05-25'
 column_slug: null

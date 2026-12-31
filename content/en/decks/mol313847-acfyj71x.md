@@ -2,7 +2,6 @@
 id: acfyj71x
 kind: deck
 lang: en
-path: /en/decks/mol313847-acfyj71x
 title: Magic Online Premier Event Top 8 Decklists (mol313847)
 published: null
 event_code: null

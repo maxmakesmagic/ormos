@@ -2,7 +2,6 @@
 id: pwynj0qc
 kind: event
 lang: en
-path: /en/events/2011/worlds11/video-feature-cards-to-watch
 title: 'Video Feature: Cards to Watch'
 published: '2011-11-17'
 column_slug: null

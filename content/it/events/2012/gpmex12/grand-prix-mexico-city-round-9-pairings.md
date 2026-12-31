@@ -2,7 +2,6 @@
 id: 39nx8g8g
 kind: event
 lang: it
-path: /it/events/2012/gpmex12/grand-prix-mexico-city-round-9-pairings
 title: Grand Prix Mexico City Round 9 Pairings
 published: '2012-03-25'
 column_slug: null

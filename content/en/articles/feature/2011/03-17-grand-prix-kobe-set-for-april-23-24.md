@@ -2,7 +2,6 @@
 id: 8dzx3knq
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-17-grand-prix-kobe-set-for-april-23-24
 title: Grand Prix Kobe Set for April 23-24
 published: '2011-03-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: c48a6gwt
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-team-sealed-deck-netherlands-first-deckbuild
 title: 'Team Sealed Deck: Netherlands First Deckbuild'
 published: '2000-01-01'
 column_slug: feature

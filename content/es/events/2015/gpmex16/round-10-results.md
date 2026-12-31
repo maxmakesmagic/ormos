@@ -2,7 +2,6 @@
 id: je5t4chj
 kind: event
 lang: es
-path: /es/events/2015/gpmex16/round-10-results
 title: ROUND 10 RESULTS
 published: '2016-02-01'
 column_slug: null

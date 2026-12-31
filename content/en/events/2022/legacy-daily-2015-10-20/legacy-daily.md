@@ -2,7 +2,6 @@
 id: a9jgvtwr
 kind: event
 lang: en
-path: /en/events/2022/legacy-daily-2015-10-20/legacy-daily
 title: Legacy Daily
 published: '2015-10-20'
 column_slug: null

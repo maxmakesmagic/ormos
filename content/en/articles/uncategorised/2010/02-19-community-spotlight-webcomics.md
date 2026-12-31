@@ -2,7 +2,6 @@
 id: q1g0n37g
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/02-19-community-spotlight-webcomics
 title: 'Community Spotlight: Webcomics'
 published: '2010-02-19'
 column_slug: uncategorised

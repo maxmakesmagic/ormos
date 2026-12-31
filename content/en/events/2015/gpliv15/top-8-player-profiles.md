@@ -2,7 +2,6 @@
 id: qtdn4cs9
 kind: event
 lang: en
-path: /en/events/2015/gpliv15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-03-08'
 column_slug: null

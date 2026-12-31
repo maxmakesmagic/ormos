@@ -2,7 +2,6 @@
 id: j5mjk2wy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-gary-wise-vs-masayuki-higashino
 title: 'Round 2: Gary Wise vs. Masayuki Higashino'
 published: '2000-01-01'
 column_slug: event-coverage

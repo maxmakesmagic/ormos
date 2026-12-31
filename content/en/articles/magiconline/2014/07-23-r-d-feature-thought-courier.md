@@ -2,7 +2,6 @@
 id: tv93434c
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/07-23-r-d-feature-thought-courier
 title: 'R&D Feature: Thought Courier'
 published: '2014-07-23'
 column_slug: magiconline

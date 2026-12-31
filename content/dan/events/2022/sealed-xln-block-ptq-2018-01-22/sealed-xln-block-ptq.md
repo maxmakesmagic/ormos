@@ -2,7 +2,6 @@
 id: vfm91ftm
 kind: event
 lang: dan
-path: /dan/events/2022/sealed-xln-block-ptq-2018-01-22/sealed-xln-block-ptq
 title: Sealed XLN Block PTQ
 published: '2018-01-22'
 column_slug: null

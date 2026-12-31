@@ -2,7 +2,6 @@
 id: skkg4x07
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/01-20-lions-and-tigers-and-bears
 title: Lions and Tigers and Bears
 published: '2003-01-20'
 column_slug: makingmagic

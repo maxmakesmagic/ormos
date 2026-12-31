@@ -2,7 +2,6 @@
 id: 70a3pmt1
 kind: event
 lang: jav
-path: /jav/events/2010/ptams10/round-11-pairings
 title: Round 11 Pairings
 published: '2010-09-04'
 column_slug: null

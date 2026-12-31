@@ -2,7 +2,6 @@
 id: 90ws4tgw
 kind: event
 lang: en
-path: /en/events/2008/gpcop08/round-7-pairings
 title: Round 7 Pairings
 published: null
 column_slug: null

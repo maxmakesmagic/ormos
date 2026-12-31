@@ -2,7 +2,6 @@
 id: tw2gasp8
 kind: event
 lang: es
-path: /es/events/2002/gpsp02/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

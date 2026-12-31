@@ -2,7 +2,6 @@
 id: 58p34z80
 kind: article
 lang: en
-path: /en/articles/makingmagic/2020/12-01-odds-ends-commander-legends
 title: 'Odds & Ends: Commander Legends'
 published: '2020-12-01'
 column_slug: makingmagic

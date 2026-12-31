@@ -2,7 +2,6 @@
 id: debvx508
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-06-round-7-patrick-mello-vs-kai-budde
 title: 'Round 7: Patrick Mello vs. Kai Budde'
 published: '2002-04-06'
 column_slug: event-coverage

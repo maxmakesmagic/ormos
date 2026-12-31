@@ -2,7 +2,6 @@
 id: 54rvqc7z
 kind: event
 lang: en
-path: /en/events/2015/gpmex15/quarterfinals-axel-martinez-vs-pascal-maynard
 title: 'Quarterfinals: Axel Martinez vs. Pascal Maynard'
 published: '2015-02-01'
 column_slug: null

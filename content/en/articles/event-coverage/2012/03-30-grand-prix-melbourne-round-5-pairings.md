@@ -2,7 +2,6 @@
 id: v6grnp1n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-5-pairings
 title: Grand Prix Melbourne Round 5 Pairings
 published: '2012-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xan4t0jz
 kind: event
 lang: dan
-path: /dan/events/2017/gpden17/round-1-results
 title: ROUND 1 RESULTS
 published: '2017-08-19'
 column_slug: null

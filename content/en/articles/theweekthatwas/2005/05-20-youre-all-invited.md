@@ -2,7 +2,6 @@
 id: mkzpwm0s
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2005/05-20-youre-all-invited
 title: You’re All Invited
 published: '2005-05-20'
 column_slug: theweekthatwas

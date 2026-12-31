@@ -2,7 +2,6 @@
 id: np4961bh
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-11-standings
 title: Grand Prix Kobe Round 11 Standings
 published: '2012-02-19'
 column_slug: null

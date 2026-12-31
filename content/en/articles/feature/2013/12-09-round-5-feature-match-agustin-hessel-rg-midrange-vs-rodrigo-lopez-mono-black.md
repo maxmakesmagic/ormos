@@ -2,7 +2,6 @@
 id: dr376m5m
 kind: article
 lang: en
-path: /en/articles/feature/2013/12-09-round-5-feature-match-agustin-hessel-rg-midrange-vs-rodrigo-lopez-mono-black
 title: ROUND 5 FEATURE MATCH - AGUSTIN HESSEL (RG MIDRANGE) VS. RODRIGO LOPEZ (MONO-BLACK
   DEVOTION)
 published: '2013-12-09'

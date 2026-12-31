@@ -2,7 +2,6 @@
 id: jtxekh7e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-2-feature-match-jon-finkel-usa-vs-joe-weber-usa
 title: 'Round 2 Feature Match: Jon Finkel (USA) vs. Joe Weber (USA)'
 published: '2000-01-01'
 column_slug: event-coverage

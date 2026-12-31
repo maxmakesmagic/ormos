@@ -2,7 +2,6 @@
 id: 332krfhc
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/04-22-triple-helix
 title: Triple Helix
 published: '2004-04-22'
 column_slug: houseofcards

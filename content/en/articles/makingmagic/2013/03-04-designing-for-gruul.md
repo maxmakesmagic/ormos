@@ -2,7 +2,6 @@
 id: hxaj22m8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/03-04-designing-for-gruul
 title: Designing for Gruul
 published: '2013-03-04'
 column_slug: makingmagic

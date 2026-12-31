@@ -2,7 +2,6 @@
 id: z8dxmd6y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/09-11-one-attack-step-beyond
 title: One (Attack) Step Beyond!
 published: '2015-09-11'
 column_slug: theweekthatwas

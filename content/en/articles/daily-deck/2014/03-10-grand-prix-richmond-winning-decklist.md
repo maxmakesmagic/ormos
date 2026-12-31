@@ -2,7 +2,6 @@
 id: 2486xgye
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/03-10-grand-prix-richmond-winning-decklist
 title: Grand Prix Richmond Winning Decklist
 published: '2014-03-10'
 column_slug: daily-deck

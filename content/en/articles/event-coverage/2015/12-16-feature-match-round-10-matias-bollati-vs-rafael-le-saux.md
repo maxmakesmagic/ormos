@@ -2,7 +2,6 @@
 id: rn3rwkxt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-feature-match-round-10-matias-bollati-vs-rafael-le-saux
 title: 'Feature Match Round 10: Matias Bollati vs. Rafael Le Saux'
 published: '2015-12-16'
 column_slug: event-coverage

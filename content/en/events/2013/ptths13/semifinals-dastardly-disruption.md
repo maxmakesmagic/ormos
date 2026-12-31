@@ -2,7 +2,6 @@
 id: ky0yeh2j
 kind: event
 lang: en
-path: /en/events/2013/ptths13/semifinals-dastardly-disruption
 title: 'Semifinals: Dastardly Disruption'
 published: '2013-10-13'
 column_slug: null

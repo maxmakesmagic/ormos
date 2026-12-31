@@ -2,7 +2,6 @@
 id: nq42cp2q
 kind: article
 lang: en
-path: /en/articles/feature/2011/12-05-draft-simulator-12-05-2011
 title: 'Draft Simulator: 12/05/2011'
 published: '2011-12-05'
 column_slug: feature

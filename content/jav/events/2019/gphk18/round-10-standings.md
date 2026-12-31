@@ -2,7 +2,6 @@
 id: 304ekff6
 kind: event
 lang: jav
-path: /jav/events/2019/gphk18/round-10-standings
 title: Round 10 Standings
 published: '2018-09-11'
 column_slug: null

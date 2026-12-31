@@ -2,7 +2,6 @@
 id: p7xvnmvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-06-round-7-feature-match
 title: 'Round 7 Feature Match:'
 published: '2003-12-06'
 column_slug: event-coverage

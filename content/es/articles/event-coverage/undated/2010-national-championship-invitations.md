@@ -2,7 +2,6 @@
 id: zmdn5kpe
 kind: event
 lang: es
-path: /es/articles/event-coverage/undated/2010-national-championship-invitations
 title: 2010 National Championship Invitations
 published: null
 column_slug: event-coverage

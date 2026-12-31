@@ -2,7 +2,6 @@
 id: 40nfx9gb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-1-standings
 title: Round 1 Standings
 published: null
 column_slug: event-coverage

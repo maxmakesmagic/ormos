@@ -2,7 +2,6 @@
 id: 24k0yyzm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-04-8th-edition-draft-primer
 title: 8th Edition Draft Primer
 published: '2003-09-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pzw8t5yc
 kind: event
 lang: en
-path: /en/events/2004/gpsen04/feature-2
 title: 'Feature:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: r69hqbzr
 kind: event
 lang: en
-path: /en/events/2003/natus03/quarterfinals-neil-reeves-vs-jordan-berkowitz
 title: 'Quarterfinals: Neil Reeves vs. Jordan Berkowitz'
 published: null
 column_slug: null

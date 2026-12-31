@@ -2,7 +2,6 @@
 id: qz213bg4
 kind: event
 lang: en
-path: /en/events/2004/nac04/history-of-the-2004-north-american-challenge
 title: History of The 2004 North American Challenge
 published: null
 column_slug: null

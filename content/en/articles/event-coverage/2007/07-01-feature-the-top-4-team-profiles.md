@@ -2,7 +2,6 @@
 id: bjke59a2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/07-01-feature-the-top-4-team-profiles
 title: 'Feature: The Top 4 Team Profiles'
 published: '2007-07-01'
 column_slug: event-coverage

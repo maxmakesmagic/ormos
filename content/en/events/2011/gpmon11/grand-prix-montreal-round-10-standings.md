@@ -2,7 +2,6 @@
 id: 3wc3vz2p
 kind: event
 lang: en
-path: /en/events/2011/gpmon11/grand-prix-montreal-round-10-standings
 title: Grand Prix Montreal Round 10 Standings
 published: '2011-09-18'
 column_slug: null

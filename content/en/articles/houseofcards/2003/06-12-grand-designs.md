@@ -2,7 +2,6 @@
 id: ept7qkyc
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/06-12-grand-designs
 title: Grand Designs
 published: '2003-06-12'
 column_slug: houseofcards

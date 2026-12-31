@@ -2,7 +2,6 @@
 id: nyvd57kq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/06-12-baleful-tezzeret
 title: Baleful Tezzeret
 published: '2012-06-12'
 column_slug: daily-deck

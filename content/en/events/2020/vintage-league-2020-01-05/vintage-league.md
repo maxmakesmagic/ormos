@@ -2,7 +2,6 @@
 id: taw03820
 kind: event
 lang: en
-path: /en/events/2020/vintage-league-2020-01-05/vintage-league
 title: Vintage League
 published: '2020-01-05'
 column_slug: null

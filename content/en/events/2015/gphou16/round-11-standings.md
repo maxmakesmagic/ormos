@@ -2,7 +2,6 @@
 id: bz7w4qqh
 kind: event
 lang: en
-path: /en/events/2015/gphou16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-02-28'
 column_slug: null

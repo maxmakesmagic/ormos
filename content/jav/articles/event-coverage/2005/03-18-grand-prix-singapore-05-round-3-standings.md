@@ -2,7 +2,6 @@
 id: v2w7ec35
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2005/03-18-grand-prix-singapore-05-round-3-standings
 title: Grand Prix Singapore 05 - Round 3 Standings
 published: '2005-03-18'
 column_slug: event-coverage

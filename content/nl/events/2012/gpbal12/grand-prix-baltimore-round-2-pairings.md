@@ -2,7 +2,6 @@
 id: 0q826sdx
 kind: event
 lang: nl
-path: /nl/events/2012/gpbal12/grand-prix-baltimore-round-2-pairings
 title: Grand Prix Baltimore Round 2 Pairings
 published: '2012-02-25'
 column_slug: null

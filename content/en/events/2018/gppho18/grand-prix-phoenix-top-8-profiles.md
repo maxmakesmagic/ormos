@@ -2,7 +2,6 @@
 id: swym8ba0
 kind: event
 lang: en
-path: /en/events/2018/gppho18/grand-prix-phoenix-top-8-profiles
 title: Grand Prix Phoenix Top 8 Profiles
 published: '2018-03-19'
 column_slug: null

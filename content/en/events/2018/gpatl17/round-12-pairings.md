@@ -2,7 +2,6 @@
 id: 3j1ehdrx
 kind: event
 lang: en
-path: /en/events/2018/gpatl17/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-11-13'
 column_slug: null

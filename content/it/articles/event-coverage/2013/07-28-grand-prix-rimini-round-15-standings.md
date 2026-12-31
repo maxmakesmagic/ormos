@@ -2,7 +2,6 @@
 id: s6ecnmmh
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-28-grand-prix-rimini-round-15-standings
 title: Grand Prix Rimini Round 15 Standings
 published: '2013-07-28'
 column_slug: event-coverage

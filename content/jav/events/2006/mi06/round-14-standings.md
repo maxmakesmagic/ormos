@@ -2,7 +2,6 @@
 id: yx802z6x
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

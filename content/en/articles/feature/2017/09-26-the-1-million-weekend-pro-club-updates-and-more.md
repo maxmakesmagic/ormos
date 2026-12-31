@@ -2,7 +2,6 @@
 id: jk9026bm
 kind: article
 lang: en
-path: /en/articles/feature/2017/09-26-the-1-million-weekend-pro-club-updates-and-more
 title: The $1 Million Weekend, Pro Club Updates, and More
 published: '2017-09-26'
 column_slug: feature

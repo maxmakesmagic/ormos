@@ -2,7 +2,6 @@
 id: qhcvkfnc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-day-2-player-breakdown
 title: Day 2 Player Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

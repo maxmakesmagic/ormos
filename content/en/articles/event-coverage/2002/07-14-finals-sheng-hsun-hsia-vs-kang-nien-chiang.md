@@ -2,7 +2,6 @@
 id: j99ce8ax
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-finals-sheng-hsun-hsia-vs-kang-nien-chiang
 title: 'Finals: Sheng Hsun Hsia vs. Kang Nien Chiang'
 published: '2002-07-14'
 column_slug: event-coverage

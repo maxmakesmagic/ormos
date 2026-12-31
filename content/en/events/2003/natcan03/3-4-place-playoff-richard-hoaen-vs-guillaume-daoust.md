@@ -2,7 +2,6 @@
 id: eev2spzh
 kind: event
 lang: en
-path: /en/events/2003/natcan03/3-4-place-playoff-richard-hoaen-vs-guillaume-daoust
 title: '3/4-Place Playoff: Richard Hoaen vs. Guillaume Daoust'
 published: null
 column_slug: null

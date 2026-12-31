@@ -2,7 +2,6 @@
 id: x35dg93s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/kaneko-dominates-in-florence
 title: Kaneko Dominates in Florence!
 published: null
 column_slug: event-coverage

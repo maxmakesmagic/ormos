@@ -2,7 +2,6 @@
 id: f4vmsb7h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-twelve-john-lagges-vs-nicholas-vacek
 title: Feature Match Round Twelve - John Lagges vs Nicholas Vacek
 published: '2000-01-01'
 column_slug: event-coverage

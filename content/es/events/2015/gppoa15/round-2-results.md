@@ -2,7 +2,6 @@
 id: edvw4gfr
 kind: event
 lang: es
-path: /es/events/2015/gppoa15/round-2-results
 title: Round 2 Results
 published: '2015-11-01'
 column_slug: null

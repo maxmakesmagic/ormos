@@ -2,7 +2,6 @@
 id: j3d98wp3
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-7-pairings
 title: Grand Prix Kobe Round 7 Pairings
 published: '2012-02-18'
 column_slug: null

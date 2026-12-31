@@ -2,7 +2,6 @@
 id: nra7vq1z
 kind: event
 lang: en
-path: /en/events/2003/ptyok03/round-11-craig-krempels-vs-rich-hoaen
 title: 'Round 11: Craig Krempels vs. Rich Hoaen'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: jsdn5mzy
 kind: event
 lang: nob
-path: /nob/events/2004/gpcol04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

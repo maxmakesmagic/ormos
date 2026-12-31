@@ -2,7 +2,6 @@
 id: aemnqxsq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-10-standings-round-2
 title: Standings Round 2
 published: '2012-02-10'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: b97skmpq
 kind: event
 lang: en
-path: /en/events/2011/ptpar11/feature-day-two-standard-metagame-breakdown
 title: 'Feature: Day Two Standard Metagame Breakdown'
 published: '2011-02-11'
 column_slug: null

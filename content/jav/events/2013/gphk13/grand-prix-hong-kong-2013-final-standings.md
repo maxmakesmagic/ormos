@@ -2,7 +2,6 @@
 id: wctz8was
 kind: event
 lang: jav
-path: /jav/events/2013/gphk13/grand-prix-hong-kong-2013-final-standings
 title: Grand Prix Hong Kong 2013 Final Standings
 published: '2013-10-20'
 column_slug: null

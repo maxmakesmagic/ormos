@@ -2,7 +2,6 @@
 id: vwzfmw6v
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2002/12-14-saturday-school-8
 title: 'Saturday School #8'
 published: '2002-12-14'
 column_slug: saturdayschool

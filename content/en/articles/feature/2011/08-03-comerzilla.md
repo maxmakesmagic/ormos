@@ -2,7 +2,6 @@
 id: 3fyey6q5
 kind: article
 lang: en
-path: /en/articles/feature/2011/08-03-comerzilla
 title: Comerzilla
 published: '2011-08-03'
 column_slug: feature

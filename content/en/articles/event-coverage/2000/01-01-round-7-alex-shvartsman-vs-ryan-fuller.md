@@ -2,7 +2,6 @@
 id: 982jps2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-7-alex-shvartsman-vs-ryan-fuller
 title: 'Round 7: Alex Shvartsman vs. Ryan Fuller'
 published: '2000-01-01'
 column_slug: event-coverage

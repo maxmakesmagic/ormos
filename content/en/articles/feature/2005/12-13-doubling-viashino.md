@@ -2,7 +2,6 @@
 id: 5zdjcasn
 kind: article
 lang: en
-path: /en/articles/feature/2005/12-13-doubling-viashino
 title: Doubling Viashino
 published: '2005-12-13'
 column_slug: feature

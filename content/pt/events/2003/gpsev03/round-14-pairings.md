@@ -2,7 +2,6 @@
 id: yhjd7yrf
 kind: event
 lang: pt
-path: /pt/events/2003/gpsev03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

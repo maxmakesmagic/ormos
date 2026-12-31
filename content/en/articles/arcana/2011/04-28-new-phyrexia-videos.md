@@ -2,7 +2,6 @@
 id: 828xkjck
 kind: article
 lang: en
-path: /en/articles/arcana/2011/04-28-new-phyrexia-videos
 title: New Phyrexia Videos
 published: '2011-04-28'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: y2g6vaa2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2009/08-23-state-of-design-2009
 title: State of Design 2009
 published: '2009-08-23'
 column_slug: makingmagic

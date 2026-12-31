@@ -2,7 +2,6 @@
 id: 95ehj1em
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-28-round-5-results
 title: Round 5 Results
 published: '2008-06-28'
 column_slug: event-coverage

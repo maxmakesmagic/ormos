@@ -2,7 +2,6 @@
 id: ttdnr2cq
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/06-11-magic-online-deck-builders-essentials
 title: 'Magic Online: Deck Builders Essentials'
 published: '2014-06-11'
 column_slug: magiconline

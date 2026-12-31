@@ -2,7 +2,6 @@
 id: cdnycbv9
 kind: article
 lang: en
-path: /en/articles/feature/2008/04-18-a-planeswalkers-primer-for-shadowmoor-3
 title: A Planeswalker's Primer for Shadowmoor
 published: '2008-04-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 116gqa50
 kind: event
 lang: es
-path: /es/articles/event-coverage/2010/08-08-round-12-pairings
 title: Round 12 Pairings
 published: '2010-08-08'
 column_slug: event-coverage

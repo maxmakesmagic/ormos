@@ -2,7 +2,6 @@
 id: fjy9qgyx
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/04-06-branding-play
 title: Branding Play
 published: '2012-04-06'
 column_slug: latestdevelopments

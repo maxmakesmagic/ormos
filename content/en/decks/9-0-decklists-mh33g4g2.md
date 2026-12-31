@@ -2,7 +2,6 @@
 id: mh33g4g2
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-mh33g4g2
 title: 9-0 Decklists
 published: 2017-06-05
 event_code: null

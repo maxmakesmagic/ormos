@@ -2,7 +2,6 @@
 id: qv6f65w6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2000/01-01-round-10-results-by-player
 title: Round 10 Results (by Player)
 published: '2000-01-01'
 column_slug: event-coverage

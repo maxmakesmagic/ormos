@@ -2,7 +2,6 @@
 id: 1ska7nmp
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/08-29-wilds-of-eldraine-story-decks
 title: Wilds of Eldraine Story Decks
 published: '2023-08-29'
 column_slug: mtg-arena

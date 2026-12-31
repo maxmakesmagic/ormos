@@ -2,7 +2,6 @@
 id: bjet7csk
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/10-19-day-1-player-list
 title: Day 1 Player List
 published: '2006-10-19'
 column_slug: event-coverage

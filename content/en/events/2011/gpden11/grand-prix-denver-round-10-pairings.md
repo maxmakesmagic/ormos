@@ -2,7 +2,6 @@
 id: vs8zwpf7
 kind: event
 lang: en
-path: /en/events/2011/gpden11/grand-prix-denver-round-10-pairings
 title: Grand Prix Denver Round 10 Pairings
 published: '2011-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: aphsw3ed
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2024/01-12-the-arena-cube-draft-january-23february-5
 title: The Arena Cube Draft, January 23–February 5
 published: '2024-01-12'
 column_slug: mtg-arena

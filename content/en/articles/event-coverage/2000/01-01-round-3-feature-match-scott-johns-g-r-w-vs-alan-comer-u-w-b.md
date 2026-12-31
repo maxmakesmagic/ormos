@@ -2,7 +2,6 @@
 id: 328gyn8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-3-feature-match-scott-johns-g-r-w-vs-alan-comer-u-w-b
 title: 'Round 3 Feature Match: Scott Johns (G/R/w) vs. Alan Comer (U/W/b)'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ate8f88v
 kind: event
 lang: en
-path: /en/events/2019/gpatl18/round-6-pairings
 title: Round 6 Pairings
 published: '2018-10-31'
 column_slug: null

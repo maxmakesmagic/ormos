@@ -2,7 +2,6 @@
 id: 7ehahtws
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2012/06-23-round-7-vs
 title: 'Round 7: 尹 壽漢(東京) vs. 原野 誉大(神奈川)'
 published: '2012-06-23'
 column_slug: event-coverage

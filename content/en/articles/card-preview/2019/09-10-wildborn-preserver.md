@@ -2,7 +2,6 @@
 id: swnv33th
 kind: article
 lang: en
-path: /en/articles/card-preview/2019/09-10-wildborn-preserver
 title: Wildborn Preserver
 published: '2019-09-10'
 column_slug: card-preview

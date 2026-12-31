@@ -2,7 +2,6 @@
 id: kkgfd2sr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-17-gateway-player-list
 title: Gateway Player List
 published: '2003-01-17'
 column_slug: event-coverage

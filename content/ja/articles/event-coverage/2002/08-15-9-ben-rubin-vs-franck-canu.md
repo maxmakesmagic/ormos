@@ -2,7 +2,6 @@
 id: 52y8vbhw
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-15-9-ben-rubin-vs-franck-canu
 title: 'ラウンド 9: Ben Rubin vs Franck Canu'
 published: '2002-08-15'
 column_slug: event-coverage

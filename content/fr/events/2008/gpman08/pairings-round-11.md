@@ -2,7 +2,6 @@
 id: jg9rhf1c
 kind: event
 lang: fr
-path: /fr/events/2008/gpman08/pairings-round-11
 title: Pairings Round 11
 published: '2008-08-29'
 column_slug: null

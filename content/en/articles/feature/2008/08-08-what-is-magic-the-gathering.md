@@ -2,7 +2,6 @@
 id: 32a2nxjg
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-what-is-magic-the-gathering
 title: 'What is Magic: The Gathering?'
 published: '2008-08-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: g9re2c8n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/the-3-0-colors
 title: The 3-0 Colors
 published: null
 column_slug: event-coverage

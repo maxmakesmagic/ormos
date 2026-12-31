@@ -2,7 +2,6 @@
 id: 4dw485my
 kind: event
 lang: en
-path: /en/events/2016/gpdc16/the-kids-are-all-right
 title: The Kids are All Right
 published: '2016-03-13'
 column_slug: null

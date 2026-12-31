@@ -2,7 +2,6 @@
 id: 1nfvh4nf
 kind: article
 lang: en
-path: /en/articles/magiconline/2019/09-17-magic-online-announcements-september-17-2019
 title: Magic Online Announcements, September 17, 2019
 published: '2019-09-17'
 column_slug: magiconline

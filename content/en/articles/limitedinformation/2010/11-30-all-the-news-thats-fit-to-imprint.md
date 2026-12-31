@@ -2,7 +2,6 @@
 id: 2nrbccg1
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/11-30-all-the-news-thats-fit-to-imprint
 title: All the News that's Fit to Imprint
 published: '2010-11-30'
 column_slug: limitedinformation

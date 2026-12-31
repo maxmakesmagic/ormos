@@ -2,7 +2,6 @@
 id: kze11y38
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-manila-2015
 title: GRAND PRIX MANILA 2015
 published: null
 column_slug: event-coverage

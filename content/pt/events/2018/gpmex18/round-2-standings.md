@@ -2,7 +2,6 @@
 id: bw9xh8rb
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-2-standings
 title: Round 2 Standings
 published: '2018-10-04'
 column_slug: null

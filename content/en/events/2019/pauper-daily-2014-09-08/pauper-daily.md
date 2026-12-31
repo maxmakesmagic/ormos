@@ -2,7 +2,6 @@
 id: rmjyqmt2
 kind: event
 lang: en
-path: /en/events/2019/pauper-daily-2014-09-08/pauper-daily
 title: Pauper Daily
 published: '2014-09-08'
 column_slug: null

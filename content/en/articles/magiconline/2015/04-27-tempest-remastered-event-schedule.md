@@ -2,7 +2,6 @@
 id: s8zvkmty
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/04-27-tempest-remastered-event-schedule
 title: Tempest Remastered Event Schedule
 published: '2015-04-27'
 column_slug: magiconline

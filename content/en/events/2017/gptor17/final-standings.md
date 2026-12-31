@@ -2,7 +2,6 @@
 id: qhsb5d0r
 kind: event
 lang: en
-path: /en/events/2017/gptor17/final-standings
 title: Final Standings
 published: '2017-07-24'
 column_slug: null

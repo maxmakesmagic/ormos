@@ -2,7 +2,6 @@
 id: dhn02zer
 kind: event
 lang: en
-path: /en/events/2010/gpsen10/grand-prix-sendai-day-1
 title: Grand Prix-Sendai Day 1
 published: '2010-06-04'
 column_slug: null

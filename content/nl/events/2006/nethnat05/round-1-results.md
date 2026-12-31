@@ -2,7 +2,6 @@
 id: 2tzk5jqa
 kind: event
 lang: nl
-path: /nl/events/2006/nethnat05/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

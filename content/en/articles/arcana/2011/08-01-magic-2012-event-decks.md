@@ -2,7 +2,6 @@
 id: dqxvfct4
 kind: article
 lang: en
-path: /en/articles/arcana/2011/08-01-magic-2012-event-decks
 title: Magic 2012 Event Decks
 published: '2011-08-01'
 column_slug: arcana

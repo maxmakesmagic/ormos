@@ -2,7 +2,6 @@
 id: j2mdfj23
 kind: event
 lang: en
-path: /en/events/2021/pioneer-challenge-2021-04-26/pioneer-challenge
 title: Pioneer Challenge
 published: '2021-04-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: wqffzz4g
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/grand-prix-new-jersey-round-3-standings
 title: Grand Prix New Jersey Round 3 Standings
 published: null
 column_slug: null

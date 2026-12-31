@@ -2,7 +2,6 @@
 id: wnvx8j1p
 kind: event
 lang: swe
-path: /swe/events/2011/aunat11/australia-nationals-round-8-pairings
 title: 'Australia Nationals: Round 8 Pairings'
 published: '2011-07-22'
 column_slug: null

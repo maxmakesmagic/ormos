@@ -2,7 +2,6 @@
 id: dzrsby7r
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-steve-omahoney-schwartz-vs-scott-mccord
 title: 'Round 1 Feature Match: Steve O''Mahoney-Schwartz vs. Scott McCord'
 published: null
 column_slug: event-coverage

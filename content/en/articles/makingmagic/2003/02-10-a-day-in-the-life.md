@@ -2,7 +2,6 @@
 id: kgrgnshr
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/02-10-a-day-in-the-life
 title: A Day in the Life
 published: '2003-02-10'
 column_slug: makingmagic

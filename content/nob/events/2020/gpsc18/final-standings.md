@@ -2,7 +2,6 @@
 id: 5dgzy5j2
 kind: event
 lang: nob
-path: /nob/events/2020/gpsc18/final-standings
 title: Final Standings
 published: '2018-01-08'
 column_slug: null

@@ -2,7 +2,6 @@
 id: yttfz8bv
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/12-09-december-events-changes
 title: December Events Changes
 published: '2002-12-09'
 column_slug: magiconline

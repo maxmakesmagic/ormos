@@ -2,7 +2,6 @@
 id: gm67ne7g
 kind: event
 lang: en
-path: /en/events/2021/standard-daily-2015-01-28/standard-daily
 title: Standard Daily
 published: '2015-01-28'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q9nm0f70
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/05-05-round-2-pairings
 title: Round 2 Pairings
 published: '2006-05-05'
 column_slug: event-coverage

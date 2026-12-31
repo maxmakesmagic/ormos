@@ -2,7 +2,6 @@
 id: ngwtnfvd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/04-30-1-000-ways-to-suffer
 title: 1,000 Ways to Suffer
 published: '2014-04-30'
 column_slug: daily-deck

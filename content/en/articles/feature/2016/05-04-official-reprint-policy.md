@@ -2,7 +2,6 @@
 id: 5rgvbtbs
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-04-official-reprint-policy
 title: Official Reprint Policy
 published: '2016-05-04'
 column_slug: feature

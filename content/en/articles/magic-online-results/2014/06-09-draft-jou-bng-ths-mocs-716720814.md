@@ -2,7 +2,6 @@
 id: byj67qn2
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2014/06-09-draft-jou-bng-ths-mocs-716720814
 title: 'Draft JOU BNG THS MOCS #716720814'
 published: '2014-06-09'
 column_slug: magic-online-results

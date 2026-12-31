@@ -2,7 +2,6 @@
 id: fyn3v3rw
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/01-26-the-january-26-2017-update
 title: The January 26, 2017 Update
 published: '2017-01-26'
 column_slug: daily-magic-update

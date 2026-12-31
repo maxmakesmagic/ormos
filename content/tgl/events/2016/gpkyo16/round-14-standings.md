@@ -2,7 +2,6 @@
 id: k4k6jpbc
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpkyo16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0pdykkt8
 kind: event
 lang: en
-path: /en/events/2012/ptdka12/round-8-feature-match-showing-some-spirit-s
 title: 'Round 8 Feature Match: Showing Some Spirit(s)'
 published: '2012-02-10'
 column_slug: null

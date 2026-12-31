@@ -2,7 +2,6 @@
 id: 9jndw1e9
 kind: event
 lang: en
-path: /en/events/2018/gplon18/round-10-standings
 title: Round 10 Standings
 published: '2018-01-25'
 column_slug: null

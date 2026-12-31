@@ -2,7 +2,6 @@
 id: w6rk0zsa
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/11-27-its-grime-time
 title: It's Grime Time!
 published: '2012-11-27'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: h5ybn75q
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events
 title: Betrayers of Kamigawa Release Events
 published: '2005-02-04'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: fy9d5dh2
 kind: article
 lang: en
-path: /en/articles/feature/2019/09-14-renewal-rewards
 title: Renewal Rewards
 published: '2019-09-14'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: chpc4728
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-24-round-6-standings
 title: Round 6 Standings
 published: '2002-08-24'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6vaz9mc4
 kind: event
 lang: en
-path: /en/events/2015/gpsea15/deck-tech-dragon-prison-with-jacob-kory
 title: 'Deck Tech: Dragon Prison with Jacob Kory'
 published: '2015-11-08'
 column_slug: null

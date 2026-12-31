@@ -2,7 +2,6 @@
 id: sqa02vcv
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/04-16-innistrad-block-beatdown
 title: Innistrad Block Beatdown
 published: '2012-04-16'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: p8cdd7ng
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-1-standings
 title: ROUND 1 STANDINGS
 published: '2015-11-15'
 column_slug: null

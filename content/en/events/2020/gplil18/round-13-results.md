@@ -2,7 +2,6 @@
 id: hj0wpz5t
 kind: event
 lang: en
-path: /en/events/2020/gplil18/round-13-results
 title: Round 13 Results
 published: '2018-10-25'
 column_slug: null

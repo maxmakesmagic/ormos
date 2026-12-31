@@ -2,7 +2,6 @@
 id: x7kf1y07
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/02-08-firsthand-history
 title: Firsthand History
 published: '2013-02-08'
 column_slug: latestdevelopments

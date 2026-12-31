@@ -2,7 +2,6 @@
 id: hrq9zyg8
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/09-28-round-4-results
 title: Round 4 Results
 published: '2002-09-28'
 column_slug: event-coverage

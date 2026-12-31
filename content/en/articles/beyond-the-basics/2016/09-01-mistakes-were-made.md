@@ -2,7 +2,6 @@
 id: ras4swet
 kind: article
 lang: en
-path: /en/articles/beyond-the-basics/2016/09-01-mistakes-were-made
 title: Mistakes Were Made
 published: '2016-09-01'
 column_slug: beyond-the-basics

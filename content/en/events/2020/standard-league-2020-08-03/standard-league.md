@@ -2,7 +2,6 @@
 id: 42kwxj46
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-08-03/standard-league
 title: Standard League
 published: '2020-08-03'
 column_slug: null

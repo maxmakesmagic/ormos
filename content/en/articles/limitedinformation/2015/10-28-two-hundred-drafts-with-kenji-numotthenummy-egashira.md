@@ -2,7 +2,6 @@
 id: dva2vw2z
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2015/10-28-two-hundred-drafts-with-kenji-numotthenummy-egashira
 title: Two Hundred Drafts with Kenji "Numotthenummy" Egashira
 published: '2015-10-28'
 column_slug: limitedinformation

@@ -2,7 +2,6 @@
 id: 8sw1egkj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-1-results
 title: Round 1 Results
 published: '2003-11-22'
 column_slug: event-coverage

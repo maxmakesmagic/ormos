@@ -2,7 +2,6 @@
 id: mk47ebme
 kind: event
 lang: ind
-path: /ind/events/2015/gpsha15/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2015-05-18'
 column_slug: null

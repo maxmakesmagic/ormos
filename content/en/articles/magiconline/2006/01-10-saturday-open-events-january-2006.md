@@ -2,7 +2,6 @@
 id: gkka6tqs
 kind: article
 lang: en
-path: /en/articles/magiconline/2006/01-10-saturday-open-events-january-2006
 title: Saturday Open Events – January 2006
 published: '2006-01-10'
 column_slug: magiconline

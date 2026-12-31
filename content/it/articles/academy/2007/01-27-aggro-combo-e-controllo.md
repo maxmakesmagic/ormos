@@ -2,7 +2,6 @@
 id: 857khtpt
 kind: article
 lang: it
-path: /it/articles/academy/2007/01-27-aggro-combo-e-controllo
 title: Aggro, Combo e Controllo
 published: '2007-01-27'
 column_slug: academy

@@ -2,7 +2,6 @@
 id: xv6ga5gz
 kind: event
 lang: it
-path: /it/events/2008/gppar08/blue-bracket-results-round-8
 title: 'Blue Bracket: Results Round 8'
 published: '2008-10-18'
 column_slug: null

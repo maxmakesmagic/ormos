@@ -2,7 +2,6 @@
 id: 6fjg8cwh
 kind: event
 lang: en
-path: /en/events/2002/jpnat02/quick-interviews
 title: Quick Interviews
 published: '2002-05-31'
 column_slug: null

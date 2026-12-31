@@ -2,7 +2,6 @@
 id: rzd37nra
 kind: event
 lang: en
-path: /en/events/2016/2016wmc/stage-1-round-3-colombia-vs-sweden
 title: 'Stage 1, Round 3: Colombia vs. Sweden'
 published: '2016-11-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: p4s9mkqx
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/03-12-my-gp-verona-deck
 title: My GP Verona Deck
 published: '2013-03-12'
 column_slug: daily-deck

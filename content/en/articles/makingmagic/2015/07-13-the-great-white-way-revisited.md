@@ -2,7 +2,6 @@
 id: wac4g47g
 kind: article
 lang: en
-path: /en/articles/makingmagic/2015/07-13-the-great-white-way-revisited
 title: The Great White Way Revisited
 published: '2015-07-13'
 column_slug: makingmagic

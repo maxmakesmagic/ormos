@@ -2,7 +2,6 @@
 id: 51kqctd0
 kind: event
 lang: en
-path: /en/events/2022/pauper-preliminary-2020-01-15/pauper-preliminary
 title: Pauper Preliminary
 published: '2020-01-15'
 column_slug: null

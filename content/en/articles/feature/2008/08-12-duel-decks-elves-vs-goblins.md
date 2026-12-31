@@ -2,7 +2,6 @@
 id: w6tsx50r
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-12-duel-decks-elves-vs-goblins
 title: 'Duel Decks: Elves vs. Goblins'
 published: '2008-08-12'
 column_slug: feature

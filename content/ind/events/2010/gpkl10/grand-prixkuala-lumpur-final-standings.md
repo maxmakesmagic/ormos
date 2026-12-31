@@ -2,7 +2,6 @@
 id: va2csmt4
 kind: event
 lang: ind
-path: /ind/events/2010/gpkl10/grand-prixkuala-lumpur-final-standings
 title: 'Grand Prix–Kuala Lumpur: Final Standings'
 published: '2010-03-13'
 column_slug: null

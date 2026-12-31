@@ -2,7 +2,6 @@
 id: mvetv110
 kind: event
 lang: en
-path: /en/events/2013/ptgtc13/video-feature-draft-deck-tech-with-gaudenis-vidugiris
 title: 'Video Feature: Draft Deck Tech with Gaudenis Vidugiris'
 published: '2013-02-15'
 column_slug: null

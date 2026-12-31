@@ -2,7 +2,6 @@
 id: zys2g0xp
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-06-07/standard-challenge
 title: Standard Challenge
 published: '2021-06-07'
 column_slug: null

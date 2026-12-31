@@ -2,7 +2,6 @@
 id: 5v7afcxg
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/08-16-round-9-results
 title: Round 9 Results
 published: '2008-08-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 9xx16acb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-welcome-to-2001-grand-prix-valencia
 title: Welcome to 2001 Grand Prix Valencia
 published: '2000-01-01'
 column_slug: event-coverage

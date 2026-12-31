@@ -2,7 +2,6 @@
 id: gbvyq7kd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-5-east-side
 title: 'Round 5: EAST SIDE!'
 published: '2008-05-23'
 column_slug: event-coverage

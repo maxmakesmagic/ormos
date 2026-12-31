@@ -2,7 +2,6 @@
 id: 1xd83c11
 kind: event
 lang: en
-path: /en/events/2003/gpno03/quick-interview-archive
 title: Quick Interview Archive
 published: null
 column_slug: null

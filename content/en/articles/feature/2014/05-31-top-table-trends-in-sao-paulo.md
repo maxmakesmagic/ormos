@@ -2,7 +2,6 @@
 id: e49vr0es
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-31-top-table-trends-in-sao-paulo
 title: TOP TABLE TRENDS IN SÃO PAULO
 published: '2014-05-31'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: qqj9by7w
 kind: event
 lang: en
-path: /en/events/2019/mtgochamp18/round-6-results
 title: Round 6 Results
 published: '2019-05-17'
 column_slug: null

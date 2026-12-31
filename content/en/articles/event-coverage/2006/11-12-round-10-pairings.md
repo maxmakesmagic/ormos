@@ -2,7 +2,6 @@
 id: 465gn6ww
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/11-12-round-10-pairings
 title: Round 10 Pairings
 published: '2006-11-12'
 column_slug: event-coverage

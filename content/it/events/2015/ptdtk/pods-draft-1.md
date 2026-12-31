@@ -2,7 +2,6 @@
 id: 9x8x3g60
 kind: event
 lang: it
-path: /it/events/2015/ptdtk/pods-draft-1
 title: 'Pods: Draft 1'
 published: '2015-04-10'
 column_slug: null

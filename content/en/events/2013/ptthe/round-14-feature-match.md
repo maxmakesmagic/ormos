@@ -2,7 +2,6 @@
 id: v4eje2nm
 kind: event
 lang: en
-path: /en/events/2013/ptthe/round-14-feature-match
 title: Round 14 Feature Match
 published: '2013-10-11'
 column_slug: null

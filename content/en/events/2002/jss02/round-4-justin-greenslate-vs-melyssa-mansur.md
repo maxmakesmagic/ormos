@@ -2,7 +2,6 @@
 id: tktz20w5
 kind: event
 lang: en
-path: /en/events/2002/jss02/round-4-justin-greenslate-vs-melyssa-mansur
 title: 'Round 4: Justin Greenslate vs. Melyssa Mansur'
 published: null
 column_slug: null

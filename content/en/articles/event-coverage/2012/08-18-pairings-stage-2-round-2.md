@@ -2,7 +2,6 @@
 id: d59sb5bc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-18-pairings-stage-2-round-2
 title: Pairings Stage 2 Round 2
 published: '2012-08-18'
 column_slug: event-coverage

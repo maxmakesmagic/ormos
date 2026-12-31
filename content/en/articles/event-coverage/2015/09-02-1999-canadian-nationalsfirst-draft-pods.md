@@ -2,7 +2,6 @@
 id: kzq49e4j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-1999-canadian-nationalsfirst-draft-pods
 title: 1999 Canadian NationalsFirst Draft Pods
 published: '2015-09-02'
 column_slug: event-coverage

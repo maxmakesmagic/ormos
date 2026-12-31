@@ -2,7 +2,6 @@
 id: 1m7t1dx6
 kind: event
 lang: it
-path: /it/articles/event-coverage/2006/11-29-round-5-results
 title: Round 5 Results
 published: '2006-11-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 59ggcs2s
 kind: event
 lang: en
-path: /en/events/2020/modern-challenge-2020-02-09/modern-challenge
 title: Modern Challenge
 published: '2020-02-09'
 column_slug: null

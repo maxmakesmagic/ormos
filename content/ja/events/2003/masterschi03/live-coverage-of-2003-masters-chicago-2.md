@@ -2,7 +2,6 @@
 id: 1pptzxs4
 kind: event
 lang: ja
-path: /ja/events/2003/masterschi03/live-coverage-of-2003-masters-chicago-2
 title: Live Coverage of 2003 Masters Chicago
 published: null
 column_slug: null

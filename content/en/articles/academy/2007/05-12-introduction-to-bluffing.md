@@ -2,7 +2,6 @@
 id: cvwnnfxd
 kind: article
 lang: en
-path: /en/articles/academy/2007/05-12-introduction-to-bluffing
 title: Introduction to Bluffing
 published: '2007-05-12'
 column_slug: academy

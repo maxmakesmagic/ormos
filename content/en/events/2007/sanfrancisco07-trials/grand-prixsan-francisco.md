@@ -2,7 +2,6 @@
 id: yqa2qd95
 kind: event
 lang: en
-path: /en/events/2007/sanfrancisco07-trials/grand-prixsan-francisco
 title: Grand Prix–San Francisco
 published: null
 column_slug: null

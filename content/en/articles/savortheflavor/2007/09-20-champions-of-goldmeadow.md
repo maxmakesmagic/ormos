@@ -2,7 +2,6 @@
 id: 6gcj2kdj
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/09-20-champions-of-goldmeadow
 title: Champions of Goldmeadow
 published: '2007-09-20'
 column_slug: savortheflavor

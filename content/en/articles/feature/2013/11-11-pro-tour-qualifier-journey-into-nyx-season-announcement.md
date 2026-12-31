@@ -2,7 +2,6 @@
 id: qht7m8ap
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-11-pro-tour-qualifier-journey-into-nyx-season-announcement
 title: Pro Tour Qualifier Journey into Nyx Season Announcement
 published: '2013-11-11'
 column_slug: feature

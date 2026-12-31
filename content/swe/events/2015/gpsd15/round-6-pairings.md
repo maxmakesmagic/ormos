@@ -2,7 +2,6 @@
 id: 202s2by7
 kind: event
 lang: swe
-path: /swe/events/2015/gpsd15/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2015-08-08'
 column_slug: null

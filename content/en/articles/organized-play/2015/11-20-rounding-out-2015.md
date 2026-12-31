@@ -2,7 +2,6 @@
 id: dw3m7b6w
 kind: article
 lang: en
-path: /en/articles/organized-play/2015/11-20-rounding-out-2015
 title: Rounding Out 2015
 published: '2015-11-20'
 column_slug: organized-play

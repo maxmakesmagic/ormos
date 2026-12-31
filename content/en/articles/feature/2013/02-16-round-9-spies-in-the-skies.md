@@ -2,7 +2,6 @@
 id: w2hmtp6z
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-16-round-9-spies-in-the-skies
 title: 'Round 9: Spies in the Skies'
 published: '2013-02-16'
 column_slug: feature

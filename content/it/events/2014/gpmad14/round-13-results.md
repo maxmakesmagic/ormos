@@ -2,7 +2,6 @@
 id: jts51h8k
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-11-16'
 column_slug: null

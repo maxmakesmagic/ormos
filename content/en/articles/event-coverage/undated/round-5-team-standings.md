@@ -2,7 +2,6 @@
 id: gy8erc3n
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-5-team-standings
 title: Round 5 Team Standings
 published: null
 column_slug: event-coverage

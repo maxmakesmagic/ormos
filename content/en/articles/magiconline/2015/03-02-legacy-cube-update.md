@@ -2,7 +2,6 @@
 id: zfhj59sr
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/03-02-legacy-cube-update
 title: Legacy Cube Update
 published: '2015-03-02'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: k2adfe5h
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-top-8-team-profiles
 title: Top 8 Team Profiles
 published: '2012-08-17'
 column_slug: organized-play

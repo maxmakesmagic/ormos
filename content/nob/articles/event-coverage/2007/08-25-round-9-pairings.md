@@ -2,7 +2,6 @@
 id: 68q7dttc
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/08-25-round-9-pairings
 title: Round 9 Pairings
 published: '2007-08-25'
 column_slug: event-coverage

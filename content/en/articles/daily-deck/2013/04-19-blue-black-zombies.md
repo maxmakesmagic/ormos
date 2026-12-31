@@ -2,7 +2,6 @@
 id: 3213gg35
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-19-blue-black-zombies
 title: Blue-Black Zombies
 published: '2013-04-19'
 column_slug: daily-deck

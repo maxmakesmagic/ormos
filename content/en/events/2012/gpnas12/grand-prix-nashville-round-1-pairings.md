@@ -2,7 +2,6 @@
 id: ej762cdx
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-1-pairings
 title: Grand Prix Nashville Round 1 Pairings
 published: '2012-03-17'
 column_slug: null

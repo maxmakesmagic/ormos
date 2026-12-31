@@ -2,7 +2,6 @@
 id: cftw1kxb
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-7-results-3
 title: Round 7 Results
 published: null
 column_slug: null

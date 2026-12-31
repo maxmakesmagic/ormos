@@ -2,7 +2,6 @@
 id: 9r10djp8
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/09-19-threshers-and-blades
 title: Threshers and Blades
 published: '2007-09-19'
 column_slug: onlinetech

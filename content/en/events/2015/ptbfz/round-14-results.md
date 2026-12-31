@@ -2,7 +2,6 @@
 id: 936tj2zw
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-14-results
 title: ROUND 14 RESULTS
 published: '2015-10-17'
 column_slug: null

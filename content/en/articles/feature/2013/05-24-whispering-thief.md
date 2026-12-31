@@ -2,7 +2,6 @@
 id: enz4ehxc
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-24-whispering-thief
 title: Whispering Thief
 published: '2013-05-24'
 column_slug: feature

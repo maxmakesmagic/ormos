@@ -2,7 +2,6 @@
 id: 0z6k72f1
 kind: event
 lang: en
-path: /en/events/2012/gpatl12/grand-prix-atlanta-round-10-pairings
 title: Grand Prix Atlanta Round 10 Pairings
 published: '2012-07-01'
 column_slug: null

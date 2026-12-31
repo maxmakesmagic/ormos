@@ -2,7 +2,6 @@
 id: 73349ga8
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/02-04-pro-tour-oath-of-the-gatewatch-faq-and-teams-roster
 title: Pro Tour Oath of the Gatewatch FAQ and Teams Roster
 published: '2016-02-04'
 column_slug: organized-play

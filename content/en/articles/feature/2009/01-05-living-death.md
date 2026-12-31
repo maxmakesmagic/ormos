@@ -2,7 +2,6 @@
 id: w23k1een
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-05-living-death
 title: Living Death
 published: '2009-01-05'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 8f5hhnj1
 kind: article
 lang: en
-path: /en/articles/houseofcards/2008/06-19-a-series-of-rarely-good-events
 title: A Series of Rarely Good Events
 published: '2008-06-19'
 column_slug: houseofcards

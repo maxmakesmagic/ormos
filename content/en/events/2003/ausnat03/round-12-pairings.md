@@ -2,7 +2,6 @@
 id: 6g2e9fn1
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

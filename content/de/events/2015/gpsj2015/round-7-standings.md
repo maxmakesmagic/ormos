@@ -2,7 +2,6 @@
 id: 5j3ct037
 kind: event
 lang: de
-path: /de/events/2015/gpsj2015/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-01-31'
 column_slug: null

@@ -2,7 +2,6 @@
 id: axp4xb7b
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/03-03-sundering-titan
 title: Sundering Titan
 published: '2004-03-03'
 column_slug: singlecardstrategies

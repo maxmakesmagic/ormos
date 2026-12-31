@@ -2,7 +2,6 @@
 id: w7a0m687
 kind: event
 lang: en
-path: /en/events/2012/gpbos12/grand-prix-boston-round-11-pairings
 title: Grand Prix Boston Round 11 Pairings
 published: '2012-08-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mbjt8ajn
 kind: event
 lang: ja
-path: /ja/events/2002/ptbos02/7-www-shop-fireball-com-vs-team-outland-2002
 title: 'ラウンド 7: www.shop-fireball.com vs. Team Outland 2002'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mjxz370r
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/06-14-days-of-future-future
 title: Days of Future Future
 published: '2013-06-14'
 column_slug: latestdevelopments

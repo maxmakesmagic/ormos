@@ -2,7 +2,6 @@
 id: b8g6854v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-12-pro-tour-atlanta-round-7-boat-vs-les-baltringues-de-ludipia
 title: 'Pro Tour Atlanta Round 7: Boat vs. Les Baltringues de Ludipia'
 published: '2005-03-12'
 column_slug: event-coverage

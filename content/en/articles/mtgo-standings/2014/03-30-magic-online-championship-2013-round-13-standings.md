@@ -2,7 +2,6 @@
 id: hzwvm0n1
 kind: article
 lang: en
-path: /en/articles/mtgo-standings/2014/03-30-magic-online-championship-2013-round-13-standings
 title: MAGIC ONLINE CHAMPIONSHIP 2013 ROUND 13 STANDINGS
 published: '2014-03-30'
 column_slug: mtgo-standings

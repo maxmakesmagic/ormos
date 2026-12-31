@@ -2,7 +2,6 @@
 id: xb51p4wd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-27-round-6-neil-reeves-vs-alex-shvartsman
 title: 'Round 6: Neil Reeves vs. Alex Shvartsman'
 published: '2003-06-27'
 column_slug: event-coverage

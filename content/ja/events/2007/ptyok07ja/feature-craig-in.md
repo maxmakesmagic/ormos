@@ -2,7 +2,6 @@
 id: cjw9kj7y
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/feature-craig-in
 title: 'Feature: 天才 Craig 写真館 in 横浜'
 published: null
 column_slug: null

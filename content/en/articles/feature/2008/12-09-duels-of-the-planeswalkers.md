@@ -2,7 +2,6 @@
 id: 0km1e4jd
 kind: article
 lang: en
-path: /en/articles/feature/2008/12-09-duels-of-the-planeswalkers
 title: Duels of the Planeswalkers
 published: '2008-12-09'
 column_slug: feature

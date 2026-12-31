@@ -2,7 +2,6 @@
 id: bc5a2sfr
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-10-22/legacy-challenge
 title: Legacy Challenge
 published: '2018-10-22'
 column_slug: null

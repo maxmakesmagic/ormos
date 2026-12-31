@@ -2,7 +2,6 @@
 id: e5en8bqp
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/06-24-core-than-meets-the-eye
 title: Core Than Meets the Eye
 published: '2019-06-24'
 column_slug: makingmagic

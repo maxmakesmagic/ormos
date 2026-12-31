@@ -2,7 +2,6 @@
 id: 5g813de1
 kind: event
 lang: nob
-path: /nob/events/2009/gpsea09/grand-prix-seatle-tacoma-round-6-standings
 title: 'Grand-Prix Seatle-Tacoma: Round 6 Standings'
 published: '2009-05-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: shpnnxcy
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/09-26-covering-all-the-angels
 title: Covering All the Angels
 published: '2008-09-26'
 column_slug: daily-deck

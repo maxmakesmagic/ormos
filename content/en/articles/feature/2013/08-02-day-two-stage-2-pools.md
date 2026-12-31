@@ -2,7 +2,6 @@
 id: 916qte7m
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-02-day-two-stage-2-pools
 title: Day Two Stage 2 Pools
 published: '2013-08-02'
 column_slug: feature

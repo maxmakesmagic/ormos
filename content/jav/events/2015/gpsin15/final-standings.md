@@ -2,7 +2,6 @@
 id: 3f37q12d
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/final-standings
 title: Final Standings
 published: '2015-06-29'
 column_slug: null

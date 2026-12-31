@@ -2,7 +2,6 @@
 id: 7rkz90t3
 kind: article
 lang: en
-path: /en/articles/feature/2021/01-25-kaldheim-product-overview
 title: Kaldheim Product Overview
 published: '2021-01-25'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cn8av1gm
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-26-daily-poll-results
 title: Daily Poll Results
 published: '2008-08-26'
 column_slug: feature

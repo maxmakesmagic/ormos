@@ -2,7 +2,6 @@
 id: peyzw8mw
 kind: article
 lang: en
-path: /en/articles/feature/2021/09-09-innistrad-midnight-hunt-prerelease-primer
 title: 'Innistrad: Midnight Hunt Prerelease Primer'
 published: '2021-09-09'
 column_slug: feature

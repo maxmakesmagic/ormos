@@ -2,7 +2,6 @@
 id: 0tkf0a59
 kind: event
 lang: en
-path: /en/events/2015/2010wc/question-mark
 title: Question Mark
 published: '2010-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xe22wm7t
 kind: event
 lang: ja
-path: /ja/events/2003/gpyok03ja/pt
 title: PTニューオリンズ予選横浜大会予選ラウンド総括
 published: null
 column_slug: null

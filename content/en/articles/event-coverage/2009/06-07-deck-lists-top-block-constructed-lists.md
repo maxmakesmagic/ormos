@@ -2,7 +2,6 @@
 id: ddmqka6t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-07-deck-lists-top-block-constructed-lists
 title: 'Deck Lists: Top Block Constructed Lists'
 published: '2009-06-07'
 column_slug: event-coverage

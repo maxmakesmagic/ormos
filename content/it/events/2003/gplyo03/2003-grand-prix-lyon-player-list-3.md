@@ -2,7 +2,6 @@
 id: fzd058vv
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/2003-grand-prix-lyon-player-list-3
 title: 2003 Grand Prix Lyon Player List
 published: null
 column_slug: null

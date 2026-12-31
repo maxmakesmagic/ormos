@@ -2,7 +2,6 @@
 id: 1aqf479x
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/05-17-future-sight-design-handoff-document
 title: Future Sight Design Handoff Document
 published: '2021-05-17'
 column_slug: makingmagic

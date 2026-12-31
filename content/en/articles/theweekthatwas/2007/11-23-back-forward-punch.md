@@ -2,7 +2,6 @@
 id: 765tqq61
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2007/11-23-back-forward-punch
 title: Back, Forward, Punch...
 published: '2007-11-23'
 column_slug: theweekthatwas

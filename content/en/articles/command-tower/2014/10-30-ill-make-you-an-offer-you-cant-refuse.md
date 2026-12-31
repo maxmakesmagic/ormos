@@ -2,7 +2,6 @@
 id: sv8sk382
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/10-30-ill-make-you-an-offer-you-cant-refuse
 title: I'll Make You an Offer You Can't Refuse
 published: '2014-10-30'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: jxms2sqd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/09-30-fort-abzan
 title: Fort Abzan
 published: '2014-09-30'
 column_slug: arcana

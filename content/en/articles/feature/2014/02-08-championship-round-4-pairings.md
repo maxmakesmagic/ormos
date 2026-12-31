@@ -2,7 +2,6 @@
 id: zn3vn09x
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-08-championship-round-4-pairings
 title: Championship Round 4 Pairings
 published: '2014-02-08'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 30n6y0ga
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-round-16-red-dawn
 title: 'Round 16: Red Dawn'
 published: '2011-06-11'
 column_slug: event-coverage

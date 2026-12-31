@@ -2,7 +2,6 @@
 id: 19ee6hnn
 kind: event
 lang: en
-path: /en/events/2015/gptor15/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2015-05-02'
 column_slug: null

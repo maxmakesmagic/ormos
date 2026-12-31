@@ -2,7 +2,6 @@
 id: tcmxr3mt
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2003/05-03-saturday-school-26
 title: 'Saturday School #26'
 published: '2003-05-03'
 column_slug: saturdayschool

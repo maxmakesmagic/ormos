@@ -2,7 +2,6 @@
 id: zw99886p
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpnag16/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-01-30'
 column_slug: null

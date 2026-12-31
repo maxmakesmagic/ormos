@@ -2,7 +2,6 @@
 id: n5rdmnm8
 kind: event
 lang: de
-path: /de/events/2014/gpstr14/round-7-yellow-standings
 title: ROUND 7 YELLOW STANDINGS
 published: '2014-11-29'
 column_slug: null

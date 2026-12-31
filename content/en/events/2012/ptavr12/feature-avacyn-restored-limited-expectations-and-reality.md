@@ -2,7 +2,6 @@
 id: fn2m7edq
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-avacyn-restored-limited-expectations-and-reality
 title: 'Feature: Avacyn Restored Limited- Expectations and Reality'
 published: '2012-05-11'
 column_slug: null

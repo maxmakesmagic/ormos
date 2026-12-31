@@ -2,7 +2,6 @@
 id: bbgfkexn
 kind: article
 lang: en
-path: /en/articles/arcana/2003/04-15-original-mtenda-lion
 title: Original Mtenda Lion
 published: '2003-04-15'
 column_slug: arcana

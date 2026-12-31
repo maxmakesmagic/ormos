@@ -2,7 +2,6 @@
 id: ydfa53fn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-rob-nadebaum-vs-oliver-oks
 title: 'Round 11 Feature Match: Rob Nadebaum vs. Oliver Oks'
 published: '2000-01-01'
 column_slug: event-coverage

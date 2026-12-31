@@ -2,7 +2,6 @@
 id: c38hcc9z
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2008/07-18-getting-to-know-gavin-verhey
 title: Getting to Know Gavin Verhey
 published: '2008-07-18'
 column_slug: theweekthatwas

@@ -2,7 +2,6 @@
 id: m9npw6b0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-16-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists
 title: 'Pro Tour Magic 2015 Qualifier Season: Top 8 Standard Decklists'
 published: '2014-04-16'
 column_slug: event-coverage

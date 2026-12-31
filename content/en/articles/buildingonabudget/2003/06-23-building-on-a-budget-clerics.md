@@ -2,7 +2,6 @@
 id: pv9k652v
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2003/06-23-building-on-a-budget-clerics
 title: Building On A Budget - Clerics
 published: '2003-06-23'
 column_slug: buildingonabudget

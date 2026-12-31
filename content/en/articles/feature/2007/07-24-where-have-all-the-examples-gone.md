@@ -2,7 +2,6 @@
 id: mpfb4pck
 kind: article
 lang: en
-path: /en/articles/feature/2007/07-24-where-have-all-the-examples-gone
 title: Where have all the examples gone?
 published: '2007-07-24'
 column_slug: feature

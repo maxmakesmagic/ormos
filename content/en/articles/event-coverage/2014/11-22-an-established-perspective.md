@@ -2,7 +2,6 @@
 id: 4q6y90g4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/11-22-an-established-perspective
 title: AN ESTABLISHED PERSPECTIVE
 published: '2014-11-22'
 column_slug: event-coverage

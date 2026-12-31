@@ -2,7 +2,6 @@
 id: qygnwk5h
 kind: deck
 lang: en
-path: /en/decks/mol132792-qygnwk5h
 title: Magic Online Premier Event Top 8 Decklists (mol132792)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: shzp4jr1
 kind: event
 lang: nl
-path: /nl/events/2012/gpvan12/grand-prix-vancouver-round-6-pairings
 title: Grand Prix Vancouver Round 6 Pairings
 published: '2012-06-23'
 column_slug: null

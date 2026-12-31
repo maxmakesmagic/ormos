@@ -2,7 +2,6 @@
 id: hs5jyabk
 kind: deck
 lang: en
-path: /en/decks/mol375607-hs5jyabk
 title: Magic Online Premier Event Top 8 Decklists (mol375607)
 published: null
 event_code: null

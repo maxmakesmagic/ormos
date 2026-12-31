@@ -2,7 +2,6 @@
 id: azn45dh1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2008/05-19-the-evil-that-designers-do-2
 title: The Evil That Designers Do
 published: '2008-05-19'
 column_slug: makingmagic

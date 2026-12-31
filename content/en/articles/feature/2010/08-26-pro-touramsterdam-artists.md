@@ -2,7 +2,6 @@
 id: veg391ed
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-26-pro-touramsterdam-artists
 title: Pro Tour–Amsterdam Artists
 published: '2010-08-26'
 column_slug: feature

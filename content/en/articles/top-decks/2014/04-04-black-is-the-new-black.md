@@ -2,7 +2,6 @@
 id: nw2vg7wa
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/04-04-black-is-the-new-black
 title: Black is the New Black
 published: '2014-04-04'
 column_slug: top-decks

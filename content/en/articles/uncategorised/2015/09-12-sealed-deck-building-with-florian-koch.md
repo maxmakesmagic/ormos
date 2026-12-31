@@ -2,7 +2,6 @@
 id: mc83phs6
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/09-12-sealed-deck-building-with-florian-koch
 title: Sealed Deck Building with Florian Koch
 published: '2015-09-12'
 column_slug: uncategorised

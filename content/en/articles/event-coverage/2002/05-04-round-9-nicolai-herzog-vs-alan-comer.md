@@ -2,7 +2,6 @@
 id: qtwdn354
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-9-nicolai-herzog-vs-alan-comer
 title: 'Round 9: Nicolai Herzog vs. Alan Comer'
 published: '2002-05-04'
 column_slug: event-coverage

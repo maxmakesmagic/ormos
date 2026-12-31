@@ -2,7 +2,6 @@
 id: 6m18knye
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-feature-match-jakub-slemr-czech-republic-vs-kai-budde-germany
 title: 'Round 8 Feature Match: Jakub Slemr (Czech Republic) vs. Kai Budde (Germany)'
 published: null
 column_slug: event-coverage

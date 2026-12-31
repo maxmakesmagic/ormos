@@ -2,7 +2,6 @@
 id: wnyta4r6
 kind: deck
 lang: en
-path: /en/decks/9-0-decklists-on-day-1-of-grand-prix-brussels-wnyta4r6
 title: 9-0 Decklists on Day 1 of Grand Prix Brussels
 published: 2015-11-15
 event_code: null

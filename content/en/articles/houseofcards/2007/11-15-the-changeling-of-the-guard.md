@@ -2,7 +2,6 @@
 id: kjzj04j2
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/11-15-the-changeling-of-the-guard
 title: The Changeling of the Guard
 published: '2007-11-15'
 column_slug: houseofcards

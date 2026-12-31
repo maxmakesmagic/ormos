@@ -2,7 +2,6 @@
 id: 4ybwg2cr
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/01-13-team-leading
 title: Team Leading
 published: '2010-01-13'
 column_slug: uncategorised

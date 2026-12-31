@@ -2,7 +2,6 @@
 id: psfsgnfq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-6-standings-green
 title: Round 6 Standings (Green)
 published: '2007-11-03'
 column_slug: event-coverage

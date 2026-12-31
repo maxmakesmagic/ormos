@@ -2,7 +2,6 @@
 id: gcv3zzd8
 kind: article
 lang: en
-path: /en/articles/card-checklists/2005/01-22-betrayers-of-kamigawa
 title: Betrayers of Kamigawa
 published: '2005-01-22'
 column_slug: card-checklists

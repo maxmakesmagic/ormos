@@ -2,7 +2,6 @@
 id: 11af898y
 kind: article
 lang: en
-path: /en/articles/eighthedition/2003/06-18-eighth-edition-rollout-urzas-saga
 title: Eighth Edition Rollout - Urza's Saga
 published: '2003-06-18'
 column_slug: eighthedition

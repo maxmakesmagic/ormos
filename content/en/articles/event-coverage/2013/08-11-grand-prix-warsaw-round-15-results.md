@@ -2,7 +2,6 @@
 id: k49d2qz3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-15-results
 title: Grand Prix Warsaw Round 15 Results
 published: '2013-08-11'
 column_slug: event-coverage

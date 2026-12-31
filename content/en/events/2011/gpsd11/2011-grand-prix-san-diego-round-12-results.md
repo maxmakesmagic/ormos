@@ -2,7 +2,6 @@
 id: 5vj2jvkj
 kind: event
 lang: en
-path: /en/events/2011/gpsd11/2011-grand-prix-san-diego-round-12-results
 title: 2011 Grand Prix San Diego Round 12 Results
 published: '2011-11-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 62hxhq3p
 kind: event
 lang: en
-path: /en/events/2006/pthon06/photo-essay-gamers-paradise
 title: 'Photo Essay: Gamer''s Paradise'
 published: null
 column_slug: null

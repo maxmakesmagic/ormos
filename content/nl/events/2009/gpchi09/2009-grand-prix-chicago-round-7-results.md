@@ -2,7 +2,6 @@
 id: 9mq34qqp
 kind: event
 lang: nl
-path: /nl/events/2009/gpchi09/2009-grand-prix-chicago-round-7-results
 title: '2009 Grand Prix Chicago: Round 7 Results'
 published: '2009-03-07'
 column_slug: null

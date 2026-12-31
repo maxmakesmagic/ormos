@@ -2,7 +2,6 @@
 id: bd5v42q6
 kind: event
 lang: en
-path: /en/events/2016/competitive-legacy-constructed-league-2016-12-07/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-12-07'
 column_slug: null

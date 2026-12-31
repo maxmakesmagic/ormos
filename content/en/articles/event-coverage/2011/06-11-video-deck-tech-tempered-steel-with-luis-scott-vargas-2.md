@@ -2,7 +2,6 @@
 id: mz8ptfx8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-video-deck-tech-tempered-steel-with-luis-scott-vargas-2
 title: 'Video Deck Tech: Tempered Steel with Luis Scott-Vargas'
 published: '2011-06-11'
 column_slug: event-coverage

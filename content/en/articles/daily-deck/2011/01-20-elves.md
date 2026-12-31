@@ -2,7 +2,6 @@
 id: h7kq5zbj
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/01-20-elves
 title: Elves!
 published: '2011-01-20'
 column_slug: daily-deck

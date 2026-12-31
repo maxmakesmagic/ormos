@@ -2,7 +2,6 @@
 id: qbh4vm2b
 kind: event
 lang: cat
-path: /cat/articles/event-coverage/2004/05-16-2004-pro-tour-san-diego-top-8-decklists
 title: 2004 Pro Tour San Diego Top 8 Decklists
 published: '2004-05-16'
 column_slug: event-coverage

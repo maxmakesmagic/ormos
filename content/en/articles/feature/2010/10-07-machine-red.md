@@ -2,7 +2,6 @@
 id: x0sahj29
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-07-machine-red
 title: Machine Red
 published: '2010-10-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: cr1anzbg
 kind: event
 lang: en
-path: /en/events/2015/gpbru15/the-evolution-of-standard-3
 title: The Evolution of Standard
 published: '2015-11-14'
 column_slug: null

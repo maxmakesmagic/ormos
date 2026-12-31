@@ -2,7 +2,6 @@
 id: 4084xnnx
 kind: article
 lang: en
-path: /en/articles/feature/2008/05-28-through-the-twinning-glass
 title: Through the Twinning Glass
 published: '2008-05-28'
 column_slug: feature

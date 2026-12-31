@@ -2,7 +2,6 @@
 id: zgp9adza
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-06-the-first-dci-tournament
 title: The First DCI Tournament
 published: '2009-08-06'
 column_slug: arcana

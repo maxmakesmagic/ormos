@@ -2,7 +2,6 @@
 id: zmnmraw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-draft-1-kai-budde-and-patrick-mello
 title: 'Draft 1: Kai Budde and Patrick Mello'
 published: '2002-04-07'
 column_slug: event-coverage

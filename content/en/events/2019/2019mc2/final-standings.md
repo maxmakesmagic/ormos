@@ -2,7 +2,6 @@
 id: 8mbawd7v
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/final-standings
 title: Final Standings
 published: '2019-04-28'
 column_slug: null

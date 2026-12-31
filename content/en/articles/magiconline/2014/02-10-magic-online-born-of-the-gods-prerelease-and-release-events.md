@@ -2,7 +2,6 @@
 id: vp9d8stf
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/02-10-magic-online-born-of-the-gods-prerelease-and-release-events
 title: Magic Online Born of the Gods Prerelease and Release Events
 published: '2014-02-10'
 column_slug: magiconline

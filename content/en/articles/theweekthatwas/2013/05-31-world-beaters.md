@@ -2,7 +2,6 @@
 id: v02gqsjb
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/05-31-world-beaters
 title: World Beaters
 published: '2013-05-31'
 column_slug: theweekthatwas

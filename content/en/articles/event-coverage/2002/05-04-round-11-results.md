@@ -2,7 +2,6 @@
 id: dve7xf24
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-round-11-results
 title: Round 11 Results
 published: '2002-05-04'
 column_slug: event-coverage

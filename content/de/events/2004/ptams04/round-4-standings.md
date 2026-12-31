@@ -2,7 +2,6 @@
 id: 2399vrtt
 kind: event
 lang: de
-path: /de/events/2004/ptams04/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

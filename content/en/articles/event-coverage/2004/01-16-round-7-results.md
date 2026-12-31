@@ -2,7 +2,6 @@
 id: akwhkw8s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-round-7-results
 title: Round 7 Results
 published: '2004-01-16'
 column_slug: event-coverage

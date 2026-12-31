@@ -2,7 +2,6 @@
 id: gnp3ky4c
 kind: event
 lang: en
-path: /en/events/2010/gpbru10/grand-prixbrussels-day-1-blue-country-breakdown
 title: 'Grand Prix–Brussels: Day 1 Blue Country Breakdown'
 published: '2010-03-27'
 column_slug: null

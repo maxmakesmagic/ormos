@@ -2,7 +2,6 @@
 id: ar0m4ddk
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/12-14-2008-world-championships-final-standings
 title: '2008 World Championships: Final Standings'
 published: '2008-12-14'
 column_slug: event-coverage

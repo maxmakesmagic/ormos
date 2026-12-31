@@ -2,7 +2,6 @@
 id: 8g8wqnvq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/10-05-grand-prix-brisbane-2013-round-7-pairings
 title: Grand Prix Brisbane 2013 Round 7 Pairings
 published: '2013-10-05'
 column_slug: event-coverage

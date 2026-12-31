@@ -2,7 +2,6 @@
 id: mypvd024
 kind: article
 lang: en
-path: /en/articles/arcana/2012/01-23-a-signed-beta-set
 title: A Signed Beta Set
 published: '2012-01-23'
 column_slug: arcana

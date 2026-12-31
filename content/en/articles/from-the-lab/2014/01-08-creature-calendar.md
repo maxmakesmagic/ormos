@@ -2,7 +2,6 @@
 id: pxmc4s9b
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/01-08-creature-calendar
 title: Creature Calendar
 published: '2014-01-08'
 column_slug: from-the-lab

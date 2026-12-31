@@ -2,7 +2,6 @@
 id: 7sh68sa4
 kind: event
 lang: en
-path: /en/events/2004/columbus04/grand-prix-columbus-byes
 title: Grand Prix Columbus Byes
 published: null
 column_slug: null

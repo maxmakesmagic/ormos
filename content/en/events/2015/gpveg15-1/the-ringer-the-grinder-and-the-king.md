@@ -2,7 +2,6 @@
 id: pc2ve70x
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-1/the-ringer-the-grinder-and-the-king
 title: The Ringer, The Grinder, and The King
 published: '2015-05-31'
 column_slug: null

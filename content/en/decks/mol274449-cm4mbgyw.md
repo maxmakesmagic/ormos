@@ -2,7 +2,6 @@
 id: cm4mbgyw
 kind: deck
 lang: en
-path: /en/decks/mol274449-cm4mbgyw
 title: Magic Online Premier Event Top 8 Decklists (mol274449)
 published: null
 event_code: null

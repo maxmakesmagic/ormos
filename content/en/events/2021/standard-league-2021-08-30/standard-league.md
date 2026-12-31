@@ -2,7 +2,6 @@
 id: 9st0ey78
 kind: event
 lang: en
-path: /en/events/2021/standard-league-2021-08-30/standard-league
 title: Standard League
 published: '2021-08-30'
 column_slug: null

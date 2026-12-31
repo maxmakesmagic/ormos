@@ -2,7 +2,6 @@
 id: w0pf2xdw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/06-14-round-14-pairings-2
 title: Round 14 Pairings
 published: '2018-06-14'
 column_slug: event-coverage

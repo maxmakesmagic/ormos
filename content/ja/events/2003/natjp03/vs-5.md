@@ -2,7 +2,6 @@
 id: v6kgmf50
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-5
 title: 準々決勝：三原 槙仁 vs. 藤田 修
 published: null
 column_slug: null

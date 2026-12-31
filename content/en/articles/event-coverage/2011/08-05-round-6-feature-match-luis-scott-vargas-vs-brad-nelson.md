@@ -2,7 +2,6 @@
 id: n7ghppbn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-05-round-6-feature-match-luis-scott-vargas-vs-brad-nelson
 title: 'Round 6: Feature Match – Luis Scott-Vargas vs. Brad Nelson'
 published: '2011-08-05'
 column_slug: event-coverage

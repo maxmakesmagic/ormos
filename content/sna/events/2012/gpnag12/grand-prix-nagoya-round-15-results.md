@@ -2,7 +2,6 @@
 id: cfyw34tr
 kind: event
 lang: sna
-path: /sna/events/2012/gpnag12/grand-prix-nagoya-round-15-results
 title: Grand Prix Nagoya Round 15 Results
 published: '2012-12-09'
 column_slug: null

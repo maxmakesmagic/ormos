@@ -2,7 +2,6 @@
 id: 5hq8psxb
 kind: article
 lang: en
-path: /en/articles/arcana/2008/01-10-morningtide-on-the-tv
 title: Morningtide on the TV!
 published: '2008-01-10'
 column_slug: arcana

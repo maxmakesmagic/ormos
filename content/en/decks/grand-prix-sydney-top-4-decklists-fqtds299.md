@@ -2,7 +2,6 @@
 id: fqtds299
 kind: deck
 lang: en
-path: /en/decks/grand-prix-sydney-top-4-decklists-fqtds299
 title: Grand Prix Sydney Top 4 Decklists
 published: 2018-04-15
 event_code: null

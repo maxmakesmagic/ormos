@@ -2,7 +2,6 @@
 id: rwy3qs4e
 kind: event
 lang: en
-path: /en/events/2018/ptgrn/round-16-standings
 title: Round 16 Standings
 published: '2018-11-07'
 column_slug: null

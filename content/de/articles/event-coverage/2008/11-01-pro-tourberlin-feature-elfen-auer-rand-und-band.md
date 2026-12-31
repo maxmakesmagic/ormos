@@ -2,7 +2,6 @@
 id: kg00csex
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/11-01-pro-tourberlin-feature-elfen-auer-rand-und-band
 title: 'Pro Tour–Berlin Feature: Elfen außer Rand und Band'
 published: '2008-11-01'
 column_slug: event-coverage

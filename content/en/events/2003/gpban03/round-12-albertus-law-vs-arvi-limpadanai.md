@@ -2,7 +2,6 @@
 id: 93y7fmt3
 kind: event
 lang: en
-path: /en/events/2003/gpban03/round-12-albertus-law-vs-arvi-limpadanai
 title: 'Round 12: Albertus Law vs. Arvi Limpadanai'
 published: null
 column_slug: null

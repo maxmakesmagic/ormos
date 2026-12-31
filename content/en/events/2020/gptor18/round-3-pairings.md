@@ -2,7 +2,6 @@
 id: zpf4y201
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-3-pairings
 title: Round 3 Pairings
 published: '2018-02-07'
 column_slug: null

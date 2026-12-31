@@ -2,7 +2,6 @@
 id: qep9xf4g
 kind: event
 lang: en
-path: /en/events/2016/gpdfw16/final-standings
 title: FINAL STANDINGS
 published: '2016-11-06'
 column_slug: null

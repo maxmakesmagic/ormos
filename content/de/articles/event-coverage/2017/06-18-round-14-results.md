@@ -2,7 +2,6 @@
 id: zv6zz128
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-18-round-14-results
 title: ROUND 14 RESULTS
 published: '2017-06-18'
 column_slug: event-coverage

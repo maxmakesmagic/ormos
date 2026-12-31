@@ -2,7 +2,6 @@
 id: 0kw5x7xt
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/01-22-decks-of-the-week-01-22-2009
 title: 'Decks of the Week: 01/22/2009'
 published: '2009-01-22'
 column_slug: decks-of-the-week

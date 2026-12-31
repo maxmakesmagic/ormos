@@ -2,7 +2,6 @@
 id: tceb4fk4
 kind: event
 lang: it
-path: /it/events/2003/gpana03/2003-grand-prix-anaheim-player-list
 title: 2003 Grand Prix Anaheim Player List
 published: null
 column_slug: null

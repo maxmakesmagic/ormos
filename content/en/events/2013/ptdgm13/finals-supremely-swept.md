@@ -2,7 +2,6 @@
 id: 7h8xycy2
 kind: event
 lang: en
-path: /en/events/2013/ptdgm13/finals-supremely-swept
 title: 'Finals: Supremely Swept'
 published: '2013-05-19'
 column_slug: null

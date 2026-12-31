@@ -2,7 +2,6 @@
 id: 76vb8csm
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/round-8-vs-mark-herberholz
 title: 'Round 8 : 斎藤 友晴(東京) vs. Mark Herberholz(アメリカ)'
 published: null
 column_slug: null

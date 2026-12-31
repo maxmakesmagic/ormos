@@ -2,7 +2,6 @@
 id: 950h28dd
 kind: article
 lang: en
-path: /en/articles/daily-magic-update/2017/08-16-the-august-16-2017-update
 title: The August 16, 2017 Update
 published: '2017-08-16'
 column_slug: daily-magic-update

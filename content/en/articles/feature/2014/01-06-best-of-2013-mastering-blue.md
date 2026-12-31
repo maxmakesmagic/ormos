@@ -2,7 +2,6 @@
 id: y6v6xy99
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-06-best-of-2013-mastering-blue
 title: 'Best of 2013: Mastering Blue'
 published: '2014-01-06'
 column_slug: feature

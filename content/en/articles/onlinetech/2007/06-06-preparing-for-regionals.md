@@ -2,7 +2,6 @@
 id: 4rgds4hx
 kind: article
 lang: en
-path: /en/articles/onlinetech/2007/06-06-preparing-for-regionals
 title: Preparing for Regionals
 published: '2007-06-06'
 column_slug: onlinetech

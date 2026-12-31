@@ -2,7 +2,6 @@
 id: k4awsgsq
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/03-19-10-decks-in-10-weeks-aeon-in-flux-u-r
 title: '10 Decks in 10 Weeks: Aeon in Flux (U/R)'
 published: '2007-03-19'
 column_slug: buildingonabudget

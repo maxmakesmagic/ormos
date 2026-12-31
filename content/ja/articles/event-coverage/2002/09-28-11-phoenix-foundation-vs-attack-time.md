@@ -2,7 +2,6 @@
 id: rg905ykh
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/09-28-11-phoenix-foundation-vs-attack-time
 title: 'ラウンド 11: Phoenix Foundation vs. Attack Time'
 published: '2002-09-28'
 column_slug: event-coverage

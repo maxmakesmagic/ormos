@@ -2,7 +2,6 @@
 id: hcvgsa0p
 kind: event
 lang: en
-path: /en/events/2017/team-draft-super-league-2017-06-20-0/team-draft-super-league
 title: Team Draft Super League
 published: '2017-06-20'
 column_slug: null

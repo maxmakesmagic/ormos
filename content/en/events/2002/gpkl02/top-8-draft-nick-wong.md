@@ -2,7 +2,6 @@
 id: mwd52wr0
 kind: event
 lang: en
-path: /en/events/2002/gpkl02/top-8-draft-nick-wong
 title: 'Top 8 Draft: Nick Wong'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zhswsez
 kind: event
 lang: en
-path: /en/events/2018/gpdc18/round-9-results
 title: Round 9 Results
 published: '2018-05-24'
 column_slug: null

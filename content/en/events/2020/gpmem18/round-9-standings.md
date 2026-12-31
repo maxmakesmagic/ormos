@@ -2,7 +2,6 @@
 id: 9bm1ra9p
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-9-standings
 title: Round 9 Standings
 published: '2018-02-21'
 column_slug: null

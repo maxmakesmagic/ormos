@@ -2,7 +2,6 @@
 id: 5hn7gqn1
 kind: article
 lang: en
-path: /en/articles/top-decks/2012/12-06-the-wild-wild-mid-west
 title: The Wild Wild (Mid)West
 published: '2012-12-06'
 column_slug: top-decks

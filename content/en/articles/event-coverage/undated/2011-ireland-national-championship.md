@@ -2,7 +2,6 @@
 id: rg51xs0m
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-ireland-national-championship
 title: 2011 Ireland National Championship
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g0pcm5pc
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/12-20-the-unfairest-of-them-all
 title: The Unfairest of Them All
 published: '2013-12-20'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: 7v84gsd4
 kind: article
 lang: en
-path: /en/articles/houseofcards/2004/08-05-i-sage
 title: I, Sage
 published: '2004-08-05'
 column_slug: houseofcards

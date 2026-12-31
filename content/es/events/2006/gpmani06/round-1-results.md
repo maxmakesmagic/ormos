@@ -2,7 +2,6 @@
 id: pr3hp5b3
 kind: event
 lang: es
-path: /es/events/2006/gpmani06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

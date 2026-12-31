@@ -2,7 +2,6 @@
 id: rgctwwj5
 kind: event
 lang: en
-path: /en/events/2020/standard-preliminary-2020-08-12/standard-preliminary
 title: Standard Preliminary
 published: '2020-08-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0a77vzkx
 kind: event
 lang: es
-path: /es/articles/event-coverage/2012/07-22-grand-prix-sao-paulo-round-12-pairings
 title: Grand Prix São Paulo Round 12 Pairings
 published: '2012-07-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ts3d5bm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/germany-defeats-france
 title: Germany Defeats France!
 published: null
 column_slug: event-coverage

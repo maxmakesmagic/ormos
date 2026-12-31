@@ -2,7 +2,6 @@
 id: 8bcsscb9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-20-pro-tourhonolulu-qualifying-season-top-8-decklists-2
 title: 'Pro Tour–Honolulu Qualifying Season: Top 8 Decklists'
 published: '2005-12-20'
 column_slug: event-coverage

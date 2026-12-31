@@ -2,7 +2,6 @@
 id: af0twszs
 kind: article
 lang: en
-path: /en/articles/makingmagic/2004/03-15-loose-ends
 title: Loose Ends
 published: '2004-03-15'
 column_slug: makingmagic

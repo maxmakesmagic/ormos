@@ -2,7 +2,6 @@
 id: s3ba5h6c
 kind: event
 lang: en
-path: /en/events/2005/eindhoven05/grand-prix-eindhoven-byes
 title: Grand Prix Eindhoven Byes
 published: null
 column_slug: null

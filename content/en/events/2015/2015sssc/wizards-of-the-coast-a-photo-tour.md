@@ -2,7 +2,6 @@
 id: 0p0rqjf8
 kind: event
 lang: en
-path: /en/events/2015/2015sssc/wizards-of-the-coast-a-photo-tour
 title: 'WIZARDS OF THE COAST: A PHOTO TOUR'
 published: '2015-01-24'
 column_slug: null

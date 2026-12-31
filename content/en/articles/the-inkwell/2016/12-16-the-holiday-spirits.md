@@ -2,7 +2,6 @@
 id: rxqwrqvh
 kind: article
 lang: en
-path: /en/articles/the-inkwell/2016/12-16-the-holiday-spirits
 title: The Holiday Spirits
 published: '2016-12-16'
 column_slug: the-inkwell

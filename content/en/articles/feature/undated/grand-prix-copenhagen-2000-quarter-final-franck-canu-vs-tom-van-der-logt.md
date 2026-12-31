@@ -2,7 +2,6 @@
 id: s3wvz26w
 kind: article
 lang: en
-path: /en/articles/feature/undated/grand-prix-copenhagen-2000-quarter-final-franck-canu-vs-tom-van-der-logt
 title: Grand Prix Copenhagen 2000 - Quarter-Final Franck Canu vs Tom Van der Logt
 published: null
 column_slug: feature

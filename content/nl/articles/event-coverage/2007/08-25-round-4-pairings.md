@@ -2,7 +2,6 @@
 id: hc61mkq2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-4-pairings
 title: Round 4 Pairings
 published: '2007-08-25'
 column_slug: event-coverage

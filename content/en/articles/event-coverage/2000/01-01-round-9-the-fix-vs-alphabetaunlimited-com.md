@@ -2,7 +2,6 @@
 id: vbjm6cfy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-the-fix-vs-alphabetaunlimited-com
 title: Round 9 The Fix vs. AlphaBetaUnlimited.com
 published: '2000-01-01'
 column_slug: event-coverage

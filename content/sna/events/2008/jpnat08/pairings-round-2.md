@@ -2,7 +2,6 @@
 id: bsxcx5fq
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-2
 title: Pairings Round 2
 published: '2008-09-13'
 column_slug: null

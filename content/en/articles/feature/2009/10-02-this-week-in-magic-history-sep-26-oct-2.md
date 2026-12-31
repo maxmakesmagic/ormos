@@ -2,7 +2,6 @@
 id: f436qnte
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-02-this-week-in-magic-history-sep-26-oct-2
 title: 'This Week in Magic History: Sep 26-Oct 2'
 published: '2009-10-02'
 column_slug: feature

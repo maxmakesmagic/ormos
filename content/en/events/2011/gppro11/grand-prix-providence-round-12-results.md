@@ -2,7 +2,6 @@
 id: h939t8aw
 kind: event
 lang: en
-path: /en/events/2011/gppro11/grand-prix-providence-round-12-results
 title: Grand Prix Providence Round 12 Results
 published: '2011-05-29'
 column_slug: null

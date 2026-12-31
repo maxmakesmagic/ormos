@@ -2,7 +2,6 @@
 id: 3q4smjy7
 kind: article
 lang: en
-path: /en/articles/arcana/2013/12-04-februarys-fnm-promo
 title: February's FNM Promo
 published: '2013-12-04'
 column_slug: arcana

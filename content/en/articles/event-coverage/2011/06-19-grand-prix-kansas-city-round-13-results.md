@@ -2,7 +2,6 @@
 id: dwdp0dw9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-19-grand-prix-kansas-city-round-13-results
 title: Grand Prix Kansas City Round 13 Results
 published: '2011-06-19'
 column_slug: event-coverage

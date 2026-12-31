@@ -2,7 +2,6 @@
 id: mzs13ytk
 kind: event
 lang: es
-path: /es/events/2017/gpsan17/round-7-results
 title: ROUND 7 RESULTS
 published: '2017-05-20'
 column_slug: null

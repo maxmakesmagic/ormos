@@ -2,7 +2,6 @@
 id: eka9v5da
 kind: event
 lang: de
-path: /de/events/2020/gpokc17/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-12-09'
 column_slug: null

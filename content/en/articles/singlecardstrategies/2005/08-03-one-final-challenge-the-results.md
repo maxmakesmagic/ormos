@@ -2,7 +2,6 @@
 id: jxsw7c5c
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/08-03-one-final-challenge-the-results
 title: One Final Challenge – The Results
 published: '2005-08-03'
 column_slug: singlecardstrategies

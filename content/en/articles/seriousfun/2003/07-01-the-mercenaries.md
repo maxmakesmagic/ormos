@@ -2,7 +2,6 @@
 id: 8tpdad3d
 kind: article
 lang: en
-path: /en/articles/seriousfun/2003/07-01-the-mercenaries
 title: The Mercenaries
 published: '2003-07-01'
 column_slug: seriousfun

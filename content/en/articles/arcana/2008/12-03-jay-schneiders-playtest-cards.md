@@ -2,7 +2,6 @@
 id: c5fe3pct
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-03-jay-schneiders-playtest-cards
 title: Jay Schneider's Playtest Cards
 published: '2008-12-03'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: jsgabm68
 kind: deck
 lang: en
-path: /en/decks/mol336755-jsgabm68
 title: Magic Online Premier Event Top 8 Decklists (mol336755)
 published: null
 event_code: null

@@ -2,7 +2,6 @@
 id: 42jx4y05
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/11-18-throne-of-eldraine-vision-design-handoff-part-2
 title: Throne of Eldraine Vision Design Handoff, Part 2
 published: '2019-11-18'
 column_slug: makingmagic

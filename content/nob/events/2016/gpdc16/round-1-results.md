@@ -2,7 +2,6 @@
 id: 596a7kby
 kind: event
 lang: nob
-path: /nob/events/2016/gpdc16/round-1-results
 title: ROUND 1 RESULTS
 published: '2016-03-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nq0sersb
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/06-17-grand-prix-manilaround-14-results
 title: Grand Prix ManilaRound 14 Results
 published: '2012-06-17'
 column_slug: event-coverage

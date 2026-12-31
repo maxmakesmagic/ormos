@@ -2,7 +2,6 @@
 id: fx9gejsj
 kind: event
 lang: en
-path: /en/events/2010/worlds10/video-feature-magic-online-world-championship-day-one-feature-match
 title: 'Video Feature: Magic Online World Championship Day One Feature Match'
 published: '2010-12-09'
 column_slug: null

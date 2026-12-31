@@ -2,7 +2,6 @@
 id: 1ppwh87f
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2017-08-27'
 column_slug: null

@@ -2,7 +2,6 @@
 id: cdq5jymd
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/pro-tour-return-to-ravnica-round-10-pairings
 title: Pro Tour Return to Ravnica Round 10 Pairings
 published: '2012-10-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7w19jqdd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-10-pro-tour-nagoya-top-8-draft-packs
 title: 'Pro Tour Nagoya: Top 8 Draft Packs'
 published: '2011-06-10'
 column_slug: event-coverage

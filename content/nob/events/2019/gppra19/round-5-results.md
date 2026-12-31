@@ -2,7 +2,6 @@
 id: 8b656hfm
 kind: event
 lang: nob
-path: /nob/events/2019/gppra19/round-5-results
 title: Round 5 Results
 published: '2019-01-09'
 column_slug: null

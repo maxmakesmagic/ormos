@@ -2,7 +2,6 @@
 id: vrgd5bm3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2002/05-11-round-7-results
 title: Round 7 Results
 published: '2002-05-11'
 column_slug: event-coverage

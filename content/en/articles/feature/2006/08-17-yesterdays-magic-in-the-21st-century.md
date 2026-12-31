@@ -2,7 +2,6 @@
 id: 861kb385
 kind: article
 lang: en
-path: /en/articles/feature/2006/08-17-yesterdays-magic-in-the-21st-century
 title: Yesterday’s Magic in the 21st Century
 published: '2006-08-17'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: q05jqwsd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/08-12-my-first-days
 title: My First Days
 published: '2005-08-12'
 column_slug: latestdevelopments

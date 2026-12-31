@@ -2,7 +2,6 @@
 id: xyyrhve7
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2000/01-01-finals-eivind-nitter-contre-dave-montreuil
 title: 'Finals: Eivind Nitter contre Dave Montreuil'
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: gq042sea
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-draft-1-pod-3
 title: 'Draft 1: Pod 3'
 published: '2000-01-01'
 column_slug: event-coverage

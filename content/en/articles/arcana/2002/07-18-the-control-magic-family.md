@@ -2,7 +2,6 @@
 id: 8kt5bq1w
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-18-the-control-magic-family
 title: The Control Magic family
 published: '2002-07-18'
 column_slug: arcana

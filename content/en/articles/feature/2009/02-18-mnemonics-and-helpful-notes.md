@@ -2,7 +2,6 @@
 id: c25tsye5
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-18-mnemonics-and-helpful-notes
 title: Mnemonics and Helpful Notes
 published: '2009-02-18'
 column_slug: feature

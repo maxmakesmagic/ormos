@@ -2,7 +2,6 @@
 id: ez1jeh4r
 kind: event
 lang: en
-path: /en/events/2015/2010wc/round-1-results
 title: Round 1 Results
 published: '2010-12-09'
 column_slug: null

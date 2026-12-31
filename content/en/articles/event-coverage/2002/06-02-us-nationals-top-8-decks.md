@@ -2,7 +2,6 @@
 id: 7eydp4f8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-02-us-nationals-top-8-decks
 title: US Nationals Top 8 Decks
 published: '2002-06-02'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: q2rcj2kt
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/10-26-deathtrap
 title: Deathtrap
 published: '2011-10-26'
 column_slug: savortheflavor

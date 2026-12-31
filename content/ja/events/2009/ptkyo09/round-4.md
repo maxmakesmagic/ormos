@@ -2,7 +2,6 @@
 id: pbesf5b3
 kind: event
 lang: ja
-path: /ja/events/2009/ptkyo09/round-4
 title: Round 4
 published: '2009-02-27'
 column_slug: null

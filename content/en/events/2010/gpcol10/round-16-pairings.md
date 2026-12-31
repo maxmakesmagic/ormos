@@ -2,7 +2,6 @@
 id: 7ftn0x23
 kind: event
 lang: en
-path: /en/events/2010/gpcol10/round-16-pairings
 title: Round 16 Pairings
 published: '2010-08-01'
 column_slug: null

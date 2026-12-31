@@ -2,7 +2,6 @@
 id: 4zt5jhsb
 kind: event
 lang: en
-path: /en/events/2006/ptpra06/draft-recap-hoaens-pimp-hand-is-way-strong
 title: 'Draft Recap: Hoaen''s Pimp Hand is Way Strong'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1b9501bf
 kind: event
 lang: sna
-path: /sna/events/2011/gpsha11/grand-prix-shanghai-2011-round-5-results
 title: Grand Prix Shanghai 2011 - Round 5 Results
 published: '2011-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 4205x6sd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-30-pro-tour-chicago-report-kai-budde
 title: Pro Tour-Chicago Report – Kai Budde
 published: '2003-01-30'
 column_slug: event-coverage

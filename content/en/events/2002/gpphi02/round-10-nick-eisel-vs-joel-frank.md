@@ -2,7 +2,6 @@
 id: mkzz9bnh
 kind: event
 lang: en
-path: /en/events/2002/gpphi02/round-10-nick-eisel-vs-joel-frank
 title: 'Round 10: Nick Eisel vs. Joel Frank'
 published: null
 column_slug: null

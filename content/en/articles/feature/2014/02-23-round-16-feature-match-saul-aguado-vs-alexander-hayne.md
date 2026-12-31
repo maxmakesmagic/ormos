@@ -2,7 +2,6 @@
 id: 216r0nrx
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-23-round-16-feature-match-saul-aguado-vs-alexander-hayne
 title: 'ROUND 16 FEATURE MATCH: SAUL AGUADO VS. ALEXANDER HAYNE'
 published: '2014-02-23'
 column_slug: feature

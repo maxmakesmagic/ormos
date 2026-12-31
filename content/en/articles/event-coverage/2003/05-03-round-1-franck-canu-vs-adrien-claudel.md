@@ -2,7 +2,6 @@
 id: sbp5y52f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-03-round-1-franck-canu-vs-adrien-claudel
 title: 'Round 1: Franck Canu vs. Adrien Claudel'
 published: '2003-05-03'
 column_slug: event-coverage

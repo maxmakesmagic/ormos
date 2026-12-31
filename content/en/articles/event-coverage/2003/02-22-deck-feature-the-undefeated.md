@@ -2,7 +2,6 @@
 id: zran9x2v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/02-22-deck-feature-the-undefeated
 title: Deck Feature - The Undefeated
 published: '2003-02-22'
 column_slug: event-coverage

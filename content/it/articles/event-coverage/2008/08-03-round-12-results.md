@@ -2,7 +2,6 @@
 id: 2qav5dgr
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/08-03-round-12-results
 title: Round 12 Results
 published: '2008-08-03'
 column_slug: event-coverage

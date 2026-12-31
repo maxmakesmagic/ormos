@@ -2,7 +2,6 @@
 id: 3nf7kc10
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-22-pro-tour-shadows-over-innistrad-madrid
 title: Pro Tour Shadows over Innistrad (Madrid)
 published: '2016-04-22'
 column_slug: event-coverage

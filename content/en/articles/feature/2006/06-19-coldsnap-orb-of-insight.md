@@ -2,7 +2,6 @@
 id: 0cz48rpb
 kind: article
 lang: en
-path: /en/articles/feature/2006/06-19-coldsnap-orb-of-insight
 title: Coldsnap Orb of Insight
 published: '2006-06-19'
 column_slug: feature

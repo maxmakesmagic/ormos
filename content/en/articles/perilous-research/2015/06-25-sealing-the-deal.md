@@ -2,7 +2,6 @@
 id: bmkatdcc
 kind: article
 lang: en
-path: /en/articles/perilous-research/2015/06-25-sealing-the-deal
 title: Sealing the Deal
 published: '2015-06-25'
 column_slug: perilous-research

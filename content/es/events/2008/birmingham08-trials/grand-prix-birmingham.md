@@ -2,7 +2,6 @@
 id: 6cjbdqdg
 kind: event
 lang: es
-path: /es/events/2008/birmingham08-trials/grand-prix-birmingham
 title: Grand Prix – Birmingham
 published: null
 column_slug: null

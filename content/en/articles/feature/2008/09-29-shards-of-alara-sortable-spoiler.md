@@ -2,7 +2,6 @@
 id: 8fnm0qt9
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-29-shards-of-alara-sortable-spoiler
 title: Shards of Alara Sortable Spoiler
 published: '2008-09-29'
 column_slug: feature

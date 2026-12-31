@@ -2,7 +2,6 @@
 id: gccz14gq
 kind: event
 lang: en
-path: /en/events/2021/legacy-showcase-challenge-2020-03-02/legacy-showcase-challenge
 title: Legacy Showcase Challenge
 published: '2020-03-02'
 column_slug: null

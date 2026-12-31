@@ -2,7 +2,6 @@
 id: byscbf4t
 kind: event
 lang: nob
-path: /nob/events/2017/gpliv17/round-9-standings
 title: ROUND 9 STANDINGS
 published: '2017-10-28'
 column_slug: null

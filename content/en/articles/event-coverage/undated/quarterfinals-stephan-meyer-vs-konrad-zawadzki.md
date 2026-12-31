@@ -2,7 +2,6 @@
 id: nx9g75ze
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/quarterfinals-stephan-meyer-vs-konrad-zawadzki
 title: 'Quarterfinals: Stephan Meyer vs. Konrad Zawadzki'
 published: null
 column_slug: event-coverage

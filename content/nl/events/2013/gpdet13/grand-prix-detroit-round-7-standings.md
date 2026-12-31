@@ -2,7 +2,6 @@
 id: 716at8dg
 kind: event
 lang: nl
-path: /nl/events/2013/gpdet13/grand-prix-detroit-round-7-standings
 title: Grand Prix Detroit Round 7 Standings
 published: '2013-09-14'
 column_slug: null

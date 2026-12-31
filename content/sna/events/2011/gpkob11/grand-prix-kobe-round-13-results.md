@@ -2,7 +2,6 @@
 id: wvyt4qs6
 kind: event
 lang: sna
-path: /sna/events/2011/gpkob11/grand-prix-kobe-round-13-results
 title: Grand Prix Kobe Round 13 Results
 published: '2011-04-24'
 column_slug: null

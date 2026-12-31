@@ -2,7 +2,6 @@
 id: m8f3fctz
 kind: event
 lang: sna
-path: /sna/events/2011/jpnat11/japan-national-championship-round-12-standings
 title: Japan National Championship Round 12 Standings
 published: '2011-07-16'
 column_slug: null

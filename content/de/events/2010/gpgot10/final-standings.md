@@ -2,7 +2,6 @@
 id: z57p1sfc
 kind: event
 lang: de
-path: /de/events/2010/gpgot10/final-standings
 title: Final Standings
 published: '2010-08-29'
 column_slug: null

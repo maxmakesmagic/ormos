@@ -2,7 +2,6 @@
 id: a6cazk84
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-22-card-of-the-day-archive
 title: Card of the Day Archive
 published: '2009-01-22'
 column_slug: feature

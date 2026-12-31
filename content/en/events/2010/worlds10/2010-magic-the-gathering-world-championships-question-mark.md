@@ -2,7 +2,6 @@
 id: gzyb44dn
 kind: event
 lang: en
-path: /en/events/2010/worlds10/2010-magic-the-gathering-world-championships-question-mark
 title: '2010 Magic: The Gathering World Championships Question Mark'
 published: '2010-12-11'
 column_slug: null

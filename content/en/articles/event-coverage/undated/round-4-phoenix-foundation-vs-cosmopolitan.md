@@ -2,7 +2,6 @@
 id: fsnx6vq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-4-phoenix-foundation-vs-cosmopolitan
 title: 'Round 4: Phoenix Foundation vs. Cosmopolitan'
 published: null
 column_slug: event-coverage

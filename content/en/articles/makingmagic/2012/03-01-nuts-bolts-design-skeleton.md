@@ -2,7 +2,6 @@
 id: hw4k91th
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-01-nuts-bolts-design-skeleton
 title: 'Nuts & Bolts: Design Skeleton'
 published: '2012-03-01'
 column_slug: makingmagic

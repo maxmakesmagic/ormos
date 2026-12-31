@@ -2,7 +2,6 @@
 id: cnrrsrva
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-sao-paulo-2018
 title: Grand Prix São Paulo 2018
 published: null
 column_slug: event-coverage

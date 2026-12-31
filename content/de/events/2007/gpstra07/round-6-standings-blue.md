@@ -2,7 +2,6 @@
 id: dnxpasgg
 kind: event
 lang: de
-path: /de/events/2007/gpstra07/round-6-standings-blue
 title: Round 6 Standings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 39b6c9fq
 kind: article
 lang: en
-path: /en/articles/uncategorised/2018/03-23-its-time-to-brawl
 title: It's Time to Brawl
 published: '2018-03-23'
 column_slug: uncategorised

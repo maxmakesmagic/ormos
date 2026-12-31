@@ -2,7 +2,6 @@
 id: jdtc6713
 kind: event
 lang: it
-path: /it/events/2017/gpsa17/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2017-04-01'
 column_slug: null

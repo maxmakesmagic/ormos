@@ -2,7 +2,6 @@
 id: m6mreemh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-18-team-finals-felix-schneiders-germany-vs-eric-franz-united-states
 title: 'Team Finals: Felix Schneiders (Germany) vs. Eric Franz (United States)'
 published: '2002-08-18'
 column_slug: event-coverage

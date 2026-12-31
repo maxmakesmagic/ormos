@@ -2,7 +2,6 @@
 id: 3sfck813
 kind: article
 lang: en
-path: /en/articles/arcana/2009/11-30-coldsnap-cube
 title: Coldsnap Cube
 published: '2009-11-30'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: sqjywh5q
 kind: event
 lang: en
-path: /en/events/2003/gpgot03/draft-2-pod-2-overview
 title: Draft 2 Pod 2 Overview
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: bn98fw9t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-17-round-14-pairings
 title: Round 14 Pairings
 published: '2006-06-17'
 column_slug: event-coverage

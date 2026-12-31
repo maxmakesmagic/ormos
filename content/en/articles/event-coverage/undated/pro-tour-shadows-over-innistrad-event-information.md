@@ -2,7 +2,6 @@
 id: re6fwx7t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad-event-information
 title: Pro Tour Shadows Over Innistrad Event Information
 published: null
 column_slug: event-coverage

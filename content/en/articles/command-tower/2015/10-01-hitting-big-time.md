@@ -2,7 +2,6 @@
 id: q5s6q7be
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/10-01-hitting-big-time
 title: Hitting Big Time
 published: '2015-10-01'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: q3nctv3s
 kind: event
 lang: de
-path: /de/articles/event-coverage/2007/05-19-round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: '2007-05-19'
 column_slug: event-coverage

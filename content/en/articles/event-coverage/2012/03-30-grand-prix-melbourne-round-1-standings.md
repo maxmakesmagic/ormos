@@ -2,7 +2,6 @@
 id: svhte74q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-30-grand-prix-melbourne-round-1-standings
 title: Grand Prix Melbourne Round 1 Standings
 published: '2012-03-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a7k00vd8
 kind: article
 lang: en
-path: /en/articles/arcana/2009/03-31-igoogle-themes
 title: iGoogle Themes
 published: '2009-03-31'
 column_slug: arcana

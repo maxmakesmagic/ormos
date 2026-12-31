@@ -2,7 +2,6 @@
 id: ae89qejb
 kind: event
 lang: es
-path: /es/events/2005/gplisb05/grand-prix-lisbon-05-round-9-pairings-green
 title: Grand Prix Lisbon 05 - Round 9 Pairings (Green)
 published: null
 column_slug: null

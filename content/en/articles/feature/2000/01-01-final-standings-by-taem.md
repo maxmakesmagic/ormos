@@ -2,7 +2,6 @@
 id: 6c7fg0fd
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-final-standings-by-taem
 title: Final Standings (By Taem)
 published: '2000-01-01'
 column_slug: feature

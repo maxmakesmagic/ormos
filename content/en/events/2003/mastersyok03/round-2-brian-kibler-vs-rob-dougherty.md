@@ -2,7 +2,6 @@
 id: 8xpjqxse
 kind: event
 lang: en
-path: /en/events/2003/mastersyok03/round-2-brian-kibler-vs-rob-dougherty
 title: 'Round 2: Brian Kibler vs. Rob Dougherty'
 published: null
 column_slug: null

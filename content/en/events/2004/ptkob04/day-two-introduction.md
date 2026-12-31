@@ -2,7 +2,6 @@
 id: zmbtt0ra
 kind: event
 lang: en
-path: /en/events/2004/ptkob04/day-two-introduction
 title: 'Day Two: Introduction'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: vqskqbj9
 kind: event
 lang: lat
-path: /lat/events/2006/gphama06/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

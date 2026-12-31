@@ -2,7 +2,6 @@
 id: vttq8696
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/finals-maitland-cameron-vs-teruya-kakumae
 title: 'Finals: Maitland Cameron vs. Teruya Kakumae'
 published: '2015-03-15'
 column_slug: null

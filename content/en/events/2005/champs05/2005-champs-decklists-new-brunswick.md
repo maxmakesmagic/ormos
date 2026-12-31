@@ -2,7 +2,6 @@
 id: 9s9f1f5x
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-new-brunswick
 title: '2005 Champs Decklists: New Brunswick'
 published: null
 column_slug: null

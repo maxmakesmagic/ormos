@@ -2,7 +2,6 @@
 id: a6265xqa
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-26-friday-nights-the-ordeal
 title: 'Friday Nights: The Ordeal'
 published: '2014-02-26'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: k7pbpy6s
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb
 title: Feature Match Round Thirteen - Jacob Janoska vs Michael Krumb
 published: null
 column_slug: event-coverage

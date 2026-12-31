@@ -2,7 +2,6 @@
 id: 3aj34jaj
 kind: article
 lang: en
-path: /en/articles/feature/2005/04-26-grand-prix-taipei-trials
 title: Grand Prix - Taipei Trials
 published: '2005-04-26'
 column_slug: feature

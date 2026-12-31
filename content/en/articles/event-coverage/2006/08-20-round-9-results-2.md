@@ -2,7 +2,6 @@
 id: z67c0tpp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/08-20-round-9-results-2
 title: Round 9 Results
 published: '2006-08-20'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: y6qjqw27
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-15-pods-draft-1
 title: 'Pods: Draft 1'
 published: '2013-02-15'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: 3rwmdzq1
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2002/11-23-round-6-standings
 title: Round 6 Standings
 published: '2002-11-23'
 column_slug: event-coverage

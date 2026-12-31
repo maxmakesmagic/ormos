@@ -2,7 +2,6 @@
 id: nwr06sh9
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-03-07'
 column_slug: null

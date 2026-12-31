@@ -2,7 +2,6 @@
 id: 5e4g5yw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-11-scars-of-mirrodin-game-day-winners
 title: Scars of Mirrodin Game Day Winners
 published: '2010-11-11'
 column_slug: event-coverage

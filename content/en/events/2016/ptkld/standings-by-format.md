@@ -2,7 +2,6 @@
 id: 6rq6naxq
 kind: event
 lang: en
-path: /en/events/2016/ptkld/standings-by-format
 title: STANDINGS BY FORMAT
 published: '2016-10-16'
 column_slug: null

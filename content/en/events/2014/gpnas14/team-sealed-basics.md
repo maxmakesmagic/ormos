@@ -2,7 +2,6 @@
 id: yqz9hg2t
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/team-sealed-basics
 title: TEAM SEALED BASICS
 published: '2014-11-01'
 column_slug: null

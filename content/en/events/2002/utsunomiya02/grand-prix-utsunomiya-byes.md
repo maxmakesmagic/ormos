@@ -2,7 +2,6 @@
 id: gsxwg2g3
 kind: event
 lang: en
-path: /en/events/2002/utsunomiya02/grand-prix-utsunomiya-byes
 title: Grand Prix Utsunomiya Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5z76ymjt
 kind: article
 lang: en
-path: /en/articles/arcana/2011/10-28-wallpaper-of-the-week-paraselene
 title: 'Wallpaper of the Week: Paraselene'
 published: '2011-10-28'
 column_slug: arcana

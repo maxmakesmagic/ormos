@@ -2,7 +2,6 @@
 id: 0v253mjz
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/03-23-the-start-of-a-race
 title: The Start of a Race
 published: '2010-03-23'
 column_slug: limitedinformation

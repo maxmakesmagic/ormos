@@ -2,7 +2,6 @@
 id: rkxeqr8y
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2022/11-21-battle-in-the-brothers-brawl-on-mtg-arena-december-29
 title: Battle in The Brothers' Brawl on MTG Arena December 2–9!
 published: '2022-11-21'
 column_slug: mtg-arena

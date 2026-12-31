@@ -2,7 +2,6 @@
 id: 85c2n6z4
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2015/04-29-magic-origins-rptq-dusseldorf
 title: Magic Origins RPTQ Dusseldorf
 published: '2015-04-29'
 column_slug: rptq-top-8-decklists

@@ -2,7 +2,6 @@
 id: 56tmw8rp
 kind: article
 lang: en
-path: /en/articles/intotheaether/2005/03-31-new-directions-avatar-central-and-ssssnakes
 title: New Directions, Avatar Central and SsssnakeS!
 published: '2005-03-31'
 column_slug: intotheaether

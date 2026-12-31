@@ -2,7 +2,6 @@
 id: wfq179w3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-12-pairings
 title: Grand Prix Warsaw Round 12 Pairings
 published: '2013-08-11'
 column_slug: event-coverage

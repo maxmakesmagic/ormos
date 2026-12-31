@@ -2,7 +2,6 @@
 id: a1zgbrcp
 kind: article
 lang: en
-path: /en/articles/seriousfun/2015/12-01-te-i-am
 title: Te-i-am
 published: '2015-12-01'
 column_slug: seriousfun

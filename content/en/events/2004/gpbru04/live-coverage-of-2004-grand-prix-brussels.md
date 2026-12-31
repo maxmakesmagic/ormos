@@ -2,7 +2,6 @@
 id: 53tpbm32
 kind: event
 lang: en
-path: /en/events/2004/gpbru04/live-coverage-of-2004-grand-prix-brussels
 title: Live Coverage of 2004 Grand Prix Brussels
 published: null
 column_slug: null

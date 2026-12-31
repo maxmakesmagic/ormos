@@ -2,7 +2,6 @@
 id: z5n07vdq
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-07-time-spiral
 title: Time Spiral
 published: '2008-08-07'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: ewaste1v
 kind: event
 lang: en
-path: /en/events/2015/gpsd15/quick-questions-2
 title: 'Quick Questions #2'
 published: '2015-08-08'
 column_slug: null

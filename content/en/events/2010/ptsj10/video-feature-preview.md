@@ -2,7 +2,6 @@
 id: hsgrqrs7
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/video-feature-preview
 title: 'Video Feature: Preview'
 published: '2010-05-28'
 column_slug: null

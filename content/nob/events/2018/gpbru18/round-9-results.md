@@ -2,7 +2,6 @@
 id: 3st98ra4
 kind: event
 lang: nob
-path: /nob/events/2018/gpbru18/round-9-results
 title: Round 9 Results
 published: '2018-08-10'
 column_slug: null

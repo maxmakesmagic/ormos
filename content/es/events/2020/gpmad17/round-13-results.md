@@ -2,7 +2,6 @@
 id: 5pbs5zj8
 kind: event
 lang: es
-path: /es/events/2020/gpmad17/round-13-results
 title: ROUND 13 RESULTS
 published: '2017-12-10'
 column_slug: null

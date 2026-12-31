@@ -2,7 +2,6 @@
 id: n5z4dshf
 kind: event
 lang: en
-path: /en/events/2014/gpatl14/stern-stands-tall-in-atlanta
 title: Stern Stands Tall in Atlanta
 published: '2014-05-25'
 column_slug: null

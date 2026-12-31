@@ -2,7 +2,6 @@
 id: fw52y4z4
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/05-15-collected-four-color-aggression
 title: Collected (Four-Color) Aggression
 published: '2015-05-15'
 column_slug: daily-deck

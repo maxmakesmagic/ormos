@@ -2,7 +2,6 @@
 id: 6ng2yngc
 kind: event
 lang: en
-path: /en/events/2008/gpba08/braga-outlasts-record-competition-in-buenos-aires
 title: Braga Outlasts Record Competition in Buenos Aires!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: frmzdktm
 kind: event
 lang: it
-path: /it/events/2016/gpmad16/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2016-12-03'
 column_slug: null

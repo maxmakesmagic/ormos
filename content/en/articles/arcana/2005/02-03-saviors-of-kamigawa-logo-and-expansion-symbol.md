@@ -2,7 +2,6 @@
 id: casjd50g
 kind: article
 lang: en
-path: /en/articles/arcana/2005/02-03-saviors-of-kamigawa-logo-and-expansion-symbol
 title: Saviors of Kamigawa Logo and Expansion Symbol
 published: '2005-02-03'
 column_slug: arcana

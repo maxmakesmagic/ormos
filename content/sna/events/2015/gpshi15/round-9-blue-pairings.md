@@ -2,7 +2,6 @@
 id: 9c1fk6pr
 kind: event
 lang: sna
-path: /sna/events/2015/gpshi15/round-9-blue-pairings
 title: ROUND 9 BLUE PAIRINGS
 published: '2015-01-10'
 column_slug: null

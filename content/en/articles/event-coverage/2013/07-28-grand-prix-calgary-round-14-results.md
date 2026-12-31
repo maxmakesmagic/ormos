@@ -2,7 +2,6 @@
 id: 4n920sv2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/07-28-grand-prix-calgary-round-14-results
 title: Grand Prix Calgary Round 14 Results
 published: '2013-07-28'
 column_slug: event-coverage

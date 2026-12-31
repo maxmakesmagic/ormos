@@ -2,7 +2,6 @@
 id: e5vtmcvj
 kind: article
 lang: en
-path: /en/articles/magiconline/2011/01-04-magic-online-masters-edition-iv-prerelease-news
 title: Magic Online Masters Edition IV Prerelease News
 published: '2011-01-04'
 column_slug: magiconline

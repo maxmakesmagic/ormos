@@ -2,7 +2,6 @@
 id: 33p82re7
 kind: event
 lang: en
-path: /en/events/2014/gpott14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-11-24'
 column_slug: null

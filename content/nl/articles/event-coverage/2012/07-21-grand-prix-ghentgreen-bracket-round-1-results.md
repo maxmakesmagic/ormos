@@ -2,7 +2,6 @@
 id: ty67jmv7
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-ghentgreen-bracket-round-1-results
 title: Grand Prix GhentGreen Bracket Round 1 Results
 published: '2012-07-21'
 column_slug: event-coverage

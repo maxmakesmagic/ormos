@@ -2,7 +2,6 @@
 id: j9q2rfyy
 kind: deck
 lang: en
-path: /en/decks/top-16-decks-j9q2rfyy
 title: TOP 16 DECKS
 published: 2014-12-14
 event_code: null

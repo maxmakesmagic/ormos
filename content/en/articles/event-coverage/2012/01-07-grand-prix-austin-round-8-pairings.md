@@ -2,7 +2,6 @@
 id: 4esnqd35
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/01-07-grand-prix-austin-round-8-pairings
 title: Grand Prix Austin Round 8 Pairings
 published: '2012-01-07'
 column_slug: event-coverage

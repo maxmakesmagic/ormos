@@ -2,7 +2,6 @@
 id: 03j65q8j
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/09-15-mocs-winning-decklist
 title: MOCS Winning Decklist
 published: '2014-09-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 5mkam18m
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-5mkam18m
 title: Day 1 Undefeated Decklists
 published: 2015-01-11
 event_code: null

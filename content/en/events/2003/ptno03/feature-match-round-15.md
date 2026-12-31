@@ -2,7 +2,6 @@
 id: 2vpqk3xk
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-15
 title: 'Feature Match - Round 15:'
 published: null
 column_slug: null

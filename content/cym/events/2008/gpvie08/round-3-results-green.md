@@ -2,7 +2,6 @@
 id: kxpg2gyb
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-3-results-green
 title: Round 3 Results (Green)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: zys6bzr1
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-06-learning-new-skills
 title: Learning New Skills
 published: '2014-03-06'
 column_slug: feature

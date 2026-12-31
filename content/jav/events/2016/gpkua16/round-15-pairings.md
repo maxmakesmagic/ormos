@@ -2,7 +2,6 @@
 id: gk7a90zp
 kind: event
 lang: jav
-path: /jav/events/2016/gpkua16/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2016-10-23'
 column_slug: null

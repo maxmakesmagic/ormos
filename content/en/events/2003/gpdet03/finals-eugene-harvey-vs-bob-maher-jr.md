@@ -2,7 +2,6 @@
 id: 09pz76gq
 kind: event
 lang: en
-path: /en/events/2003/gpdet03/finals-eugene-harvey-vs-bob-maher-jr
 title: 'Finals: Eugene Harvey vs. Bob Maher, Jr.'
 published: null
 column_slug: null

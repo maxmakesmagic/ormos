@@ -2,7 +2,6 @@
 id: c0zyhhbg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-round-3-results-green
 title: Round 3 Results (Green)
 published: '2007-11-03'
 column_slug: event-coverage

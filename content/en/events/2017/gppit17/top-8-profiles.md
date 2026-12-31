@@ -2,7 +2,6 @@
 id: 9sfxnzb3
 kind: event
 lang: en
-path: /en/events/2017/gppit17/top-8-profiles
 title: TOP 8 PROFILES
 published: '2017-02-12'
 column_slug: null

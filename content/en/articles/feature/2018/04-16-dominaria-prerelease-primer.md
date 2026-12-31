@@ -2,7 +2,6 @@
 id: dyzdf9yh
 kind: article
 lang: en
-path: /en/articles/feature/2018/04-16-dominaria-prerelease-primer
 title: Dominaria Prerelease Primer
 published: '2018-04-16'
 column_slug: feature

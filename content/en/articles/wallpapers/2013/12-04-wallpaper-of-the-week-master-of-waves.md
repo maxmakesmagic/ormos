@@ -2,7 +2,6 @@
 id: 00hd837s
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/12-04-wallpaper-of-the-week-master-of-waves
 title: 'Wallpaper of the Week: Master of Waves'
 published: '2013-12-04'
 column_slug: wallpapers

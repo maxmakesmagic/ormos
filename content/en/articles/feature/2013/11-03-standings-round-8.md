@@ -2,7 +2,6 @@
 id: phn24ss1
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-03-standings-round-8
 title: Standings Round 8
 published: '2013-11-03'
 column_slug: feature

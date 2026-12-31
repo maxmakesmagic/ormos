@@ -2,7 +2,6 @@
 id: xw1q6k6y
 kind: event
 lang: it
-path: /it/events/2008/gprim08/pairings-round-15
 title: Pairings Round 15
 published: '2008-09-13'
 column_slug: null

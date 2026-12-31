@@ -2,7 +2,6 @@
 id: kczk6j6z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/06-04-coverage-of-2006-grand-prix-kuala-lumpur-7
 title: Coverage of 2006 Grand Prix-Kuala Lumpur
 published: '2006-06-04'
 column_slug: event-coverage

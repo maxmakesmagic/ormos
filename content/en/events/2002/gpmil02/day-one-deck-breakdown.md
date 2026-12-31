@@ -2,7 +2,6 @@
 id: myj36chz
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/day-one-deck-breakdown
 title: Day One Deck Breakdown
 published: null
 column_slug: null

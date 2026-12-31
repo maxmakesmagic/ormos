@@ -2,7 +2,6 @@
 id: pv76p64y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/11-13-name-dropping
 title: Name Dropping
 published: '2006-11-13'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: mmah6xy7
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-6-antonino-de-rosa-jeskai-control-vs-jon-stern-affinity
 title: 'Round 6: Antonino De Rosa (Jeskai Control) vs. Jon Stern (Affinity)'
 published: '2016-02-05'
 column_slug: null

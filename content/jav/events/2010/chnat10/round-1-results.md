@@ -2,7 +2,6 @@
 id: v2rfts4w
 kind: event
 lang: jav
-path: /jav/events/2010/chnat10/round-1-results
 title: Round 1 Results
 published: '2010-08-14'
 column_slug: null

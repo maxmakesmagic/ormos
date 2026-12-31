@@ -2,7 +2,6 @@
 id: 63crqpnf
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-20-doran-doran
 title: Doran Doran
 published: '2008-11-20'
 column_slug: feature

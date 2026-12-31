@@ -2,7 +2,6 @@
 id: gf06pm3w
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-20-experiment-one
 title: Experiment One
 published: '2013-02-20'
 column_slug: feature

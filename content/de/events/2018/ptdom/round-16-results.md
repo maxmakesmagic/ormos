@@ -2,7 +2,6 @@
 id: 24q9gkne
 kind: event
 lang: de
-path: /de/events/2018/ptdom/round-16-results
 title: Round 16 Results
 published: '2018-05-30'
 column_slug: null

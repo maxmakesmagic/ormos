@@ -2,7 +2,6 @@
 id: t2x834xb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-video-feature-inside-the-maze
 title: 'Video Feature: Inside the Maze'
 published: '2013-05-18'
 column_slug: event-coverage

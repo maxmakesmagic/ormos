@@ -2,7 +2,6 @@
 id: 1acrkrez
 kind: article
 lang: en
-path: /en/articles/feature/2002/12-16-december-16-20-2002-tempest-week
 title: 'December 16-20, 2002: Tempest Week'
 published: '2002-12-16'
 column_slug: feature

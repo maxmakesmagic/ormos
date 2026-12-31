@@ -2,7 +2,6 @@
 id: d0kb2575
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-13-round-three-feature-match
 title: 'Round Three Feature Match:'
 published: '2003-12-13'
 column_slug: event-coverage

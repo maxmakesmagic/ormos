@@ -2,7 +2,6 @@
 id: pvp5ecr5
 kind: event
 lang: en
-path: /en/events/2015/gpkra15/round-11-results
 title: ROUND 11 RESULTS
 published: '2015-04-19'
 column_slug: null

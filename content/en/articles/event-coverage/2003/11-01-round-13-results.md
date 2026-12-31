@@ -2,7 +2,6 @@
 id: qtzgdy7s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-01-round-13-results
 title: Round 13 Results
 published: '2003-11-01'
 column_slug: event-coverage

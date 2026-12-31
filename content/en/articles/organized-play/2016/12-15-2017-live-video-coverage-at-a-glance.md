@@ -2,7 +2,6 @@
 id: 0yn3s26g
 kind: article
 lang: en
-path: /en/articles/organized-play/2016/12-15-2017-live-video-coverage-at-a-glance
 title: 2017 Live Video Coverage at a Glance
 published: '2016-12-15'
 column_slug: organized-play

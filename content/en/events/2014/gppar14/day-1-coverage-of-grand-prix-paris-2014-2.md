@@ -2,7 +2,6 @@
 id: wg7rs5bd
 kind: event
 lang: en
-path: /en/events/2014/gppar14/day-1-coverage-of-grand-prix-paris-2014-2
 title: Day 1 Coverage of Grand Prix Paris 2014
 published: '2014-02-15'
 column_slug: null

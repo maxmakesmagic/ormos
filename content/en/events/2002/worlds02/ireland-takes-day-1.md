@@ -2,7 +2,6 @@
 id: 2b972a6v
 kind: event
 lang: en
-path: /en/events/2002/worlds02/ireland-takes-day-1
 title: Ireland Takes Day 1
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 8k3221dq
 kind: article
 lang: en
-path: /en/articles/arcana/2012/10-05-coloring-contest-winners
 title: Coloring Contest Winners
 published: '2012-10-05'
 column_slug: arcana

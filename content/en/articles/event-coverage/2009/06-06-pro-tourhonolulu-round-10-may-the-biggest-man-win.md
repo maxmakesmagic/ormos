@@ -2,7 +2,6 @@
 id: m1c45fp6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-round-10-may-the-biggest-man-win
 title: 'Pro Tour–Honolulu Round 10: May the Biggest Man Win'
 published: '2009-06-06'
 column_slug: event-coverage

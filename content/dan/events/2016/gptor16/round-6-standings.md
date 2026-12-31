@@ -2,7 +2,6 @@
 id: ny8ggtta
 kind: event
 lang: dan
-path: /dan/events/2016/gptor16/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2016-04-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: e3jxhxw6
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/mythic-championship-vi-invitations
 title: Mythic Championship VI Invitations
 published: null
 column_slug: event-coverage

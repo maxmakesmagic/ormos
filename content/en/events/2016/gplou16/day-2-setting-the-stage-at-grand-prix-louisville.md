@@ -2,7 +2,6 @@
 id: b7x031p4
 kind: event
 lang: en
-path: /en/events/2016/gplou16/day-2-setting-the-stage-at-grand-prix-louisville
 title: Day 2 - Setting the Stage at Grand Prix Louisville
 published: '2016-09-11'
 column_slug: null

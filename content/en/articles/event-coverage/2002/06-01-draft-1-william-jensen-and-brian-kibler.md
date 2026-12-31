@@ -2,7 +2,6 @@
 id: nqjbvshb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-draft-1-william-jensen-and-brian-kibler
 title: 'Draft 1: William Jensen and Brian Kibler'
 published: '2002-06-01'
 column_slug: event-coverage

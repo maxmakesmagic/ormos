@@ -2,7 +2,6 @@
 id: nttqpwj7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/05-10-building-the-duplicate-sealed-card-pool-2
 title: Building the Duplicate Sealed Card Pool
 published: '2006-05-10'
 column_slug: event-coverage

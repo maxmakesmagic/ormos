@@ -2,7 +2,6 @@
 id: cc3nfyr2
 kind: event
 lang: en
-path: /en/events/2002/gpbar02/round-11-raphael-levy-vs-christoph-lippert
 title: 'Round 11: Raphaël Lévy vs. Christoph Lippert'
 published: null
 column_slug: null

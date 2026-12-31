@@ -2,7 +2,6 @@
 id: dgrbzq23
 kind: event
 lang: en
-path: /en/events/2014/gpbal15/round-10-david-foster-vs-chris-pikula
 title: 'ROUND 10: DAVID FOSTER VS. CHRIS PIKULA'
 published: '2014-12-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7stc1ve9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-canada-national-championship-invitation-list
 title: 2009 Canada National Championship Invitation List
 published: null
 column_slug: event-coverage

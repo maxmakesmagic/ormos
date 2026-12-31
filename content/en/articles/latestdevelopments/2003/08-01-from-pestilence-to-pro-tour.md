@@ -2,7 +2,6 @@
 id: 03t2cxem
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/08-01-from-pestilence-to-pro-tour
 title: From Pestilence to Pro Tour
 published: '2003-08-01'
 column_slug: latestdevelopments

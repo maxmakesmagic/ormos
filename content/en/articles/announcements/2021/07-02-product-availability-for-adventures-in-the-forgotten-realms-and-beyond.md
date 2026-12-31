@@ -2,7 +2,6 @@
 id: ktcj0zpg
 kind: article
 lang: en
-path: /en/articles/announcements/2021/07-02-product-availability-for-adventures-in-the-forgotten-realms-and-beyond
 title: Product Availability for Adventures in the Forgotten Realms and Beyond
 published: '2021-07-02'
 column_slug: announcements

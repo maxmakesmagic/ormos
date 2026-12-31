@@ -2,7 +2,6 @@
 id: kr309ecx
 kind: article
 lang: en
-path: /en/articles/command-tower/2013/10-31-tricks-and-treats
 title: Tricks and Treats
 published: '2013-10-31'
 column_slug: command-tower

@@ -2,7 +2,6 @@
 id: hzrg88a2
 kind: event
 lang: en
-path: /en/events/2016/gpalb16/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2016-04-16'
 column_slug: null

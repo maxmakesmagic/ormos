@@ -2,7 +2,6 @@
 id: 2syyz62w
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-missouri-standard
 title: '2010 National Qualifiers: Missouri, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

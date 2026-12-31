@@ -2,7 +2,6 @@
 id: bm05b874
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-03-the-terrible-two-drop
 title: The Terrible Two-Drop
 published: '2008-07-03'
 column_slug: feature

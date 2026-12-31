@@ -2,7 +2,6 @@
 id: m5769j1v
 kind: event
 lang: en
-path: /en/events/2014/gpnas14/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2014-11-02'
 column_slug: null

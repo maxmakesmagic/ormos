@@ -2,7 +2,6 @@
 id: agrqqq2q
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/11-21-results-round-9
 title: Results Round 9
 published: '2008-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: zd0aqy23
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-feature-match-jim-herold-vs-antoine-ruel
 title: 'Finals Feature Match: Jim Herold vs. Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

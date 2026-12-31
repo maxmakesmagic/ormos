@@ -2,7 +2,6 @@
 id: fr2en2mm
 kind: event
 lang: en
-path: /en/events/2020/gpmad18/top-4-teams-of-grand-prix-madrid-2018
 title: Top 4 Teams of Grand Prix Madrid 2018
 published: '2018-03-11'
 column_slug: null

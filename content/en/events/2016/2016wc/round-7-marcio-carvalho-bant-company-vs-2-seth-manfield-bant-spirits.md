@@ -2,7 +2,6 @@
 id: tff79qdk
 kind: event
 lang: en
-path: /en/events/2016/2016wc/round-7-marcio-carvalho-bant-company-vs-2-seth-manfield-bant-spirits
 title: 'Round 7: Márcio Carvalho (Bant Company) vs. (2) Seth Manfield (Bant Spirits)'
 published: '2016-09-01'
 column_slug: null

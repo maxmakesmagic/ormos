@@ -2,7 +2,6 @@
 id: c09108ve
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/feature-is-dampen-dead
 title: 'Feature: Is Dampen Dead?'
 published: null
 column_slug: null

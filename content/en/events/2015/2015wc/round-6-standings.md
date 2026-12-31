@@ -2,7 +2,6 @@
 id: h7wyed1b
 kind: event
 lang: en
-path: /en/events/2015/2015wc/round-6-standings
 title: ROUND 6 STANDINGS
 published: '2015-08-27'
 column_slug: null

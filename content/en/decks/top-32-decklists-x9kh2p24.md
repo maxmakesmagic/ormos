@@ -2,7 +2,6 @@
 id: x9kh2p24
 kind: deck
 lang: en
-path: /en/decks/top-32-decklists-x9kh2p24
 title: Top 32 Decklists
 published: 2016-08-14
 event_code: null

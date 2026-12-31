@@ -2,7 +2,6 @@
 id: 0qz2j28a
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-grand-prix-kuala-lumpurquartefinals-recap
 title: Grand Prix-Kuala LumpurQuartefinals Recap
 published: '2000-01-01'
 column_slug: feature

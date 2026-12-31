@@ -2,7 +2,6 @@
 id: 7mdhtm5c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/06-22-top-8-profiles
 title: Top 8 Profiles
 published: '2008-06-22'
 column_slug: event-coverage

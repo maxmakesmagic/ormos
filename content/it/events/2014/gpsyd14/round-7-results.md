@@ -2,7 +2,6 @@
 id: s209h8x5
 kind: event
 lang: it
-path: /it/events/2014/gpsyd14/round-7-results
 title: ROUND 7 RESULTS
 published: '2014-08-23'
 column_slug: null

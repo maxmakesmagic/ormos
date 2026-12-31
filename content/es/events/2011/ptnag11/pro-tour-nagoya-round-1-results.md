@@ -2,7 +2,6 @@
 id: 5wq95ja6
 kind: event
 lang: es
-path: /es/events/2011/ptnag11/pro-tour-nagoya-round-1-results
 title: Pro Tour Nagoya Round 1 Results
 published: '2011-06-10'
 column_slug: null

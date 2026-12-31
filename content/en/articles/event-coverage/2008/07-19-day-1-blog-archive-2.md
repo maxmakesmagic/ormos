@@ -2,7 +2,6 @@
 id: ssk5prhd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-19-day-1-blog-archive-2
 title: Day 1 Blog Archive
 published: '2008-07-19'
 column_slug: event-coverage

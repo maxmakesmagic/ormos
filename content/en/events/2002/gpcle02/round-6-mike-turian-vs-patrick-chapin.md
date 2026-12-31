@@ -2,7 +2,6 @@
 id: dvjs7bmh
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-6-mike-turian-vs-patrick-chapin
 title: 'Round 6: Mike Turian vs. Patrick Chapin'
 published: null
 column_slug: null

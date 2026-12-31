@@ -2,7 +2,6 @@
 id: agq88nxn
 kind: deck
 lang: en
-path: /en/decks/trial-winning-decklists-of-grand-prix-sao-paulo-2018-agq88nxn
 title: Trial Winning Decklists of Grand Prix São Paulo 2018
 published: 2018-07-07
 event_code: null

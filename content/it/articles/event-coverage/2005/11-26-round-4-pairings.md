@@ -2,7 +2,6 @@
 id: xxs1wt0f
 kind: event
 lang: it
-path: /it/articles/event-coverage/2005/11-26-round-4-pairings
 title: Round 4 Pairings
 published: '2005-11-26'
 column_slug: event-coverage

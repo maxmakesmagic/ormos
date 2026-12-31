@@ -2,7 +2,6 @@
 id: myhrr3pd
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-25-player-profile-antoine-ruel
 title: 'Player Profile: Antoine Ruel'
 published: '2006-04-25'
 column_slug: olivierscorner

@@ -2,7 +2,6 @@
 id: m6yq3fsx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/01-29-round-13-pods
 title: 'Round 13: Pods'
 published: '2006-01-29'
 column_slug: event-coverage

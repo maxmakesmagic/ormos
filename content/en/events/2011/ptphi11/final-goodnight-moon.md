@@ -2,7 +2,6 @@
 id: wrzsaq88
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/final-goodnight-moon
 title: 'Final: Goodnight Moon'
 published: '2011-09-03'
 column_slug: null

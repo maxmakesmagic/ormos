@@ -2,7 +2,6 @@
 id: s4q1mcft
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/08-07-the-joy-of-decks
 title: The Joy of Decks
 published: '2003-08-07'
 column_slug: houseofcards

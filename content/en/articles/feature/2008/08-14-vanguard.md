@@ -2,7 +2,6 @@
 id: qryg3qza
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-14-vanguard
 title: Vanguard
 published: '2008-08-14'
 column_slug: feature

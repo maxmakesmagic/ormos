@@ -2,7 +2,6 @@
 id: 2zjbse4g
 kind: event
 lang: en
-path: /en/events/2016/gpmin16/esper-control-with-andrew-cuneo
 title: Esper Control with Andrew Cuneo
 published: '2016-05-28'
 column_slug: null

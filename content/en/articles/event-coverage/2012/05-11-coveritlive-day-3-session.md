@@ -2,7 +2,6 @@
 id: vmnz8phf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/05-11-coveritlive-day-3-session
 title: 'CoverItLive: Day 3 Session'
 published: '2012-05-11'
 column_slug: event-coverage

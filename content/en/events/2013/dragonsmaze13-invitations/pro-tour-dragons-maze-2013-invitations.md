@@ -2,7 +2,6 @@
 id: k99r2pkx
 kind: event
 lang: en
-path: /en/events/2013/dragonsmaze13-invitations/pro-tour-dragons-maze-2013-invitations
 title: Pro Tour Dragon’s Maze 2013 Invitations
 published: null
 column_slug: null

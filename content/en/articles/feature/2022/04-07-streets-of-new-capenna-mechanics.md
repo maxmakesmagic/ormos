@@ -2,7 +2,6 @@
 id: v5bh1w8p
 kind: article
 lang: en
-path: /en/articles/feature/2022/04-07-streets-of-new-capenna-mechanics
 title: Streets of New Capenna Mechanics
 published: '2022-04-07'
 column_slug: feature

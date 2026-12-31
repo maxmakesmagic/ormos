@@ -2,7 +2,6 @@
 id: enghbrz9
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-9-the-hubbsucker-proxy-vs-the-ancient-kavus
 title: 'Round 9: The Hubbsucker Proxy vs. The Ancient Kavus'
 published: '2000-01-01'
 column_slug: feature

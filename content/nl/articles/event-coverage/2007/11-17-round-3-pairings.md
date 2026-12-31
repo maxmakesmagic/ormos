@@ -2,7 +2,6 @@
 id: zqmbdfd2
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/11-17-round-3-pairings
 title: Round 3 Pairings
 published: '2007-11-17'
 column_slug: event-coverage

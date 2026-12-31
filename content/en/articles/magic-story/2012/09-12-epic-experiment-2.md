@@ -2,7 +2,6 @@
 id: 69dhj20a
 kind: article
 lang: en
-path: /en/articles/magic-story/2012/09-12-epic-experiment-2
 title: Epic Experiment
 published: '2012-09-12'
 column_slug: magic-story

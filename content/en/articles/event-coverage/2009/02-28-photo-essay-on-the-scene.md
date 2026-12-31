@@ -2,7 +2,6 @@
 id: g7hcswq1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/02-28-photo-essay-on-the-scene
 title: 'Photo Essay: On the Scene'
 published: '2009-02-28'
 column_slug: event-coverage

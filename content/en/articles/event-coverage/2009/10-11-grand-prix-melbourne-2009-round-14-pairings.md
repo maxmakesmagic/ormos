@@ -2,7 +2,6 @@
 id: q0jqw36g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-11-grand-prix-melbourne-2009-round-14-pairings
 title: 'Grand Prix Melbourne 2009: Round 14 Pairings'
 published: '2009-10-11'
 column_slug: event-coverage

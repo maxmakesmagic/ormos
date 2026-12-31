@@ -2,7 +2,6 @@
 id: xnghm17w
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-outer-planes-comics-and-games-santa-rosa-california
 title: 'Scars of Mirrodin Game Day: Outer Planes Comics and Games, Santa Rosa, California'
 published: null
 column_slug: null

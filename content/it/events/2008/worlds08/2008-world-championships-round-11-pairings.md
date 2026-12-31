@@ -2,7 +2,6 @@
 id: 198jd2w3
 kind: event
 lang: it
-path: /it/events/2008/worlds08/2008-world-championships-round-11-pairings
 title: '2008 World Championships: Round 11 Pairings'
 published: null
 column_slug: null

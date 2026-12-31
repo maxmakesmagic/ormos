@@ -2,7 +2,6 @@
 id: kccps12z
 kind: event
 lang: en
-path: /en/events/2002/euro02/round-3-sigurd-eskeland-vs-olivier-ruel
 title: 'Round 3: Sigurd Eskeland vs. Olivier Ruel'
 published: null
 column_slug: null

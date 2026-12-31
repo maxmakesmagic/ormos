@@ -2,7 +2,6 @@
 id: 9xbzz6gr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-15-obc-metagame-analysis
 title: OBC Metagame Analysis
 published: '2002-03-15'
 column_slug: event-coverage

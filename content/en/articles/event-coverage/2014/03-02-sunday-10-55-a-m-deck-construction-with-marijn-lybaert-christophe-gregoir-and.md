@@ -2,7 +2,6 @@
 id: 96z19qta
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/03-02-sunday-10-55-a-m-deck-construction-with-marijn-lybaert-christophe-gregoir-and
 title: Sunday, 10:55 a.m. – Deck Construction with Marijn Lybaert, Christophe Gregoir,
   and Zac Hill
 published: '2014-03-02'

@@ -2,7 +2,6 @@
 id: j1w421pr
 kind: event
 lang: tgl
-path: /tgl/events/2012/gpkob12/grand-prix-kobe-round-1-results
 title: Grand Prix Kobe Round 1 Results
 published: '2012-02-18'
 column_slug: null

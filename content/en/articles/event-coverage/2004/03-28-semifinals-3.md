@@ -2,7 +2,6 @@
 id: v1mazkym
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-28-semifinals-3
 title: 'Semifinals:'
 published: '2004-03-28'
 column_slug: event-coverage

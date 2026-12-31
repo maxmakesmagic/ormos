@@ -2,7 +2,6 @@
 id: neqnsv9h
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2016-08-22'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3ftneb02
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/05-22-green-round-3-results
 title: Green Round 3 Results
 published: '2010-05-22'
 column_slug: event-coverage

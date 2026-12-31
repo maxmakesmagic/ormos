@@ -2,7 +2,6 @@
 id: p7tnwx78
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2020/12-21-historic-shakeup
 title: Historic Shakeup
 published: '2020-12-21'
 column_slug: mtg-arena

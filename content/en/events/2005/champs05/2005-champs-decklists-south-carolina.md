@@ -2,7 +2,6 @@
 id: 6edg24q8
 kind: event
 lang: en
-path: /en/events/2005/champs05/2005-champs-decklists-south-carolina
 title: '2005 Champs Decklists: South Carolina'
 published: null
 column_slug: null

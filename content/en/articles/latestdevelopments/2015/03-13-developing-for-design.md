@@ -2,7 +2,6 @@
 id: n0jcd0qv
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/03-13-developing-for-design
 title: Developing for Design
 published: '2015-03-13'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: hsstm0x2
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/vs-6
 title: '決勝: 橋本玲 vs 中村修平'
 published: null
 column_slug: null

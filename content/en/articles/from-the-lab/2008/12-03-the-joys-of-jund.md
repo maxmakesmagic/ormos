@@ -2,7 +2,6 @@
 id: 6bdk2474
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2008/12-03-the-joys-of-jund
 title: The Joys of Jund
 published: '2008-12-03'
 column_slug: from-the-lab

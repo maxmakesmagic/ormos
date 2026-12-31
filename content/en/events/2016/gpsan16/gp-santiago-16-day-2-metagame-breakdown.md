@@ -2,7 +2,6 @@
 id: v381mkbm
 kind: event
 lang: en
-path: /en/events/2016/gpsan16/gp-santiago-16-day-2-metagame-breakdown
 title: GP Santiago 16 - Day 2 - Metagame Breakdown
 published: '2016-10-30'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7w80e4sd
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/preliminary-ptqs-for-pro-tour-amonkhet
 title: Preliminary PTQs for Pro Tour Amonkhet
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 949sy4jc
 kind: event
 lang: nob
-path: /nob/events/2014/eternalweekend14/legacy-round-7-standings
 title: LEGACY ROUND 7 STANDINGS
 published: '2014-10-26'
 column_slug: null

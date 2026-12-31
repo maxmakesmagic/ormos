@@ -2,7 +2,6 @@
 id: 0r5eww4x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-31-day-three-chat-archive
 title: Day Three Chat Archive
 published: '2012-08-31'
 column_slug: event-coverage

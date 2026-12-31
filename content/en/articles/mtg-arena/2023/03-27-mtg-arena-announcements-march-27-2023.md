@@ -2,7 +2,6 @@
 id: r5y20enw
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/03-27-mtg-arena-announcements-march-27-2023
 title: MTG Arena Announcements – March 27, 2023
 published: '2023-03-27'
 column_slug: mtg-arena

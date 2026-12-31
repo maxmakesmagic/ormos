@@ -2,7 +2,6 @@
 id: 67j2gw1e
 kind: article
 lang: en
-path: /en/articles/arcana/2012/07-18-changing-the-scale
 title: Changing the Scale
 published: '2012-07-18'
 column_slug: arcana

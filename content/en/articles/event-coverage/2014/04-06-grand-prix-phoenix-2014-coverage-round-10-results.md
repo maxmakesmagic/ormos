@@ -2,7 +2,6 @@
 id: jzs03703
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/04-06-grand-prix-phoenix-2014-coverage-round-10-results
 title: Grand Prix Phoenix 2014 Coverage Round 10 Results
 published: '2014-04-06'
 column_slug: event-coverage

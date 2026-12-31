@@ -2,7 +2,6 @@
 id: wdebx4g5
 kind: article
 lang: en
-path: /en/articles/feature/undated/midweek-magic-a-new-take-on-fnm-at-home-on-mtg-arena
 title: 'Midweek Magic: A New Take on FNM at Home on MTG Arena'
 published: null
 column_slug: feature

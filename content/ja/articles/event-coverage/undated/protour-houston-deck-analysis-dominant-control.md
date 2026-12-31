@@ -2,7 +2,6 @@
 id: hqgexh60
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/protour-houston-deck-analysis-dominant-control
 title: ProTour Houston Deck Analysis - Dominant Control
 published: null
 column_slug: event-coverage

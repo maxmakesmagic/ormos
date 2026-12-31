@@ -2,7 +2,6 @@
 id: j9g9ffm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/top-standard-decks-2
 title: Top Standard Decks
 published: null
 column_slug: event-coverage

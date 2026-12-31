@@ -2,7 +2,6 @@
 id: fh0sy8jk
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2010/11-20-top-8-decklists-of-grand-prix-nashville-2010
 title: Top 8 Decklists of Grand Prix Nashville 2010
 published: '2010-11-20'
 column_slug: event-coverage

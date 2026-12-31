@@ -2,7 +2,6 @@
 id: 98ct8vhs
 kind: event
 lang: nl
-path: /nl/events/2013/gpokc13/grand-prix-oklahoma-city-2013-round-13-results
 title: Grand Prix Oklahoma City 2013 Round 13 Results
 published: '2013-10-06'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vfst5dav
 kind: event
 lang: en
-path: /en/events/2016/ptogw/round-5-eric-froehlich-kiki-chord-vs-luis-scott-vargas-eldrazi
 title: 'Round 5: Eric Froehlich (Kiki-Chord) vs. Luis Scott-Vargas (Eldrazi)'
 published: '2016-02-05'
 column_slug: null

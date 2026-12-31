@@ -2,7 +2,6 @@
 id: 245t88fn
 kind: article
 lang: en
-path: /en/articles/level-one/2014/03-10-redundancy
 title: Redundancy
 published: '2014-03-10'
 column_slug: level-one

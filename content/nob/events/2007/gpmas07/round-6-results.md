@@ -2,7 +2,6 @@
 id: rp9wjhk9
 kind: event
 lang: nob
-path: /nob/events/2007/gpmas07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

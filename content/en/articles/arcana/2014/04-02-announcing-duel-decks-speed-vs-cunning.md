@@ -2,7 +2,6 @@
 id: jjxqr69h
 kind: article
 lang: en
-path: /en/articles/arcana/2014/04-02-announcing-duel-decks-speed-vs-cunning
 title: 'Announcing Duel Decks: Speed vs. Cunning'
 published: '2014-04-02'
 column_slug: arcana

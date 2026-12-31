@@ -2,7 +2,6 @@
 id: ca1dpqwq
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/01-17-blobbing-along
 title: Blobbing Along
 published: '2012-01-17'
 column_slug: seriousfun

@@ -2,7 +2,6 @@
 id: p7jd379j
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-01-races-of-abzan
 title: Races of Abzan
 published: '2014-10-01'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 2n2j2afj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/03-10-round-3-standings
 title: Round 3 Standings
 published: '2007-03-10'
 column_slug: event-coverage

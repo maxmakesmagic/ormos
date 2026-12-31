@@ -2,7 +2,6 @@
 id: 84s6hg8m
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/09-22-champions-first-impressions
 title: 'Champions: First Impressions'
 published: '2004-09-22'
 column_slug: swimmingwithsharks

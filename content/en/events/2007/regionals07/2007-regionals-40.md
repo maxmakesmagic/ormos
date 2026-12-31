@@ -2,7 +2,6 @@
 id: y5gaey28
 kind: event
 lang: en
-path: /en/events/2007/regionals07/2007-regionals-40
 title: 2007 Regionals
 published: null
 column_slug: null

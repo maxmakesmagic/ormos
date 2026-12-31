@@ -2,7 +2,6 @@
 id: 72dv2r9f
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpyok03/player-list
 title: Player List
 published: null
 column_slug: null

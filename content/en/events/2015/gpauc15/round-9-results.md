@@ -2,7 +2,6 @@
 id: hp74df6n
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-9-results
 title: ROUND 9 RESULTS
 published: '2015-03-13'
 column_slug: null

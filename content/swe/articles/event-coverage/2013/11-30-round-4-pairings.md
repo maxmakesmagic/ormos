@@ -2,7 +2,6 @@
 id: qp2j635a
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2013/11-30-round-4-pairings
 title: Round 4 Pairings
 published: '2013-11-30'
 column_slug: event-coverage

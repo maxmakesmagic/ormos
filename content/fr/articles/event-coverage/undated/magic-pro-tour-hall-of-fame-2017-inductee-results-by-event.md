@@ -2,7 +2,6 @@
 id: ntprqsxw
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/undated/magic-pro-tour-hall-of-fame-2017-inductee-results-by-event
 title: Magic Pro Tour Hall Of Fame 2017 Inductee Results By Event
 published: null
 column_slug: event-coverage

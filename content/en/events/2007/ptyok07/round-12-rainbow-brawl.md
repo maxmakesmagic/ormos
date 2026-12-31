@@ -2,7 +2,6 @@
 id: hqq1kn67
 kind: event
 lang: en
-path: /en/events/2007/ptyok07/round-12-rainbow-brawl
 title: 'Round 12: Rainbow Brawl'
 published: null
 column_slug: null

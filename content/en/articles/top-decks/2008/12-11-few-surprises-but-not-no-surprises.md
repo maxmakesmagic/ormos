@@ -2,7 +2,6 @@
 id: cwyq5jfp
 kind: article
 lang: en
-path: /en/articles/top-decks/2008/12-11-few-surprises-but-not-no-surprises
 title: Few Surprises ... But Not No Surprises
 published: '2008-12-11'
 column_slug: top-decks

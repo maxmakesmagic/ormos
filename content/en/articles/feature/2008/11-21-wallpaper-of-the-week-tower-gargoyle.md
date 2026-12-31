@@ -2,7 +2,6 @@
 id: j9haysx1
 kind: article
 lang: en
-path: /en/articles/feature/2008/11-21-wallpaper-of-the-week-tower-gargoyle
 title: 'Wallpaper of the Week: Tower Gargoyle'
 published: '2008-11-21'
 column_slug: feature

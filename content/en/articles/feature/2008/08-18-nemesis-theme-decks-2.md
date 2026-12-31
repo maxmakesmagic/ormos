@@ -2,7 +2,6 @@
 id: zyjsdsbg
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-nemesis-theme-decks-2
 title: Nemesis Theme Decks
 published: '2008-08-18'
 column_slug: feature

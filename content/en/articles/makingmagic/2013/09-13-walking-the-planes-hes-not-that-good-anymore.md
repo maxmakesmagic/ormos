@@ -2,7 +2,6 @@
 id: 49w2t857
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/09-13-walking-the-planes-hes-not-that-good-anymore
 title: 'Walking the Planes: He''s Not That Good Anymore'
 published: '2013-09-13'
 column_slug: makingmagic

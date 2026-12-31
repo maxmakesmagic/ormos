@@ -2,7 +2,6 @@
 id: ygc8xwvw
 kind: event
 lang: en
-path: /en/events/2005/usnat05/semifinals-drip-drip-droplet-antonino-de-rosa-vs-michael-patnik
 title: 'Semifinals: Drip, Drip, Droplet: Antonino De Rosa vs. Michael Patnik'
 published: null
 column_slug: null

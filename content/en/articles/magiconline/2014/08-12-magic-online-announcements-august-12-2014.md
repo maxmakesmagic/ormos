@@ -2,7 +2,6 @@
 id: wmmt6sxw
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/08-12-magic-online-announcements-august-12-2014
 title: Magic Online Announcements August 12, 2014
 published: '2014-08-12'
 column_slug: magiconline

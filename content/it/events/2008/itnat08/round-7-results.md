@@ -2,7 +2,6 @@
 id: tr0ywe7f
 kind: event
 lang: it
-path: /it/events/2008/itnat08/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

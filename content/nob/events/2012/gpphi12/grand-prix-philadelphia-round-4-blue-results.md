@@ -2,7 +2,6 @@
 id: h7wfe3zf
 kind: event
 lang: nob
-path: /nob/events/2012/gpphi12/grand-prix-philadelphia-round-4-blue-results
 title: Grand Prix Philadelphia Round 4 Blue Results
 published: '2012-10-27'
 column_slug: null

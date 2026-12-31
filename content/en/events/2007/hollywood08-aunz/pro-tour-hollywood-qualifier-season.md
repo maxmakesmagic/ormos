@@ -2,7 +2,6 @@
 id: z12h2keh
 kind: event
 lang: en
-path: /en/events/2007/hollywood08-aunz/pro-tour-hollywood-qualifier-season
 title: Pro Tour Hollywood Qualifier Season
 published: null
 column_slug: null

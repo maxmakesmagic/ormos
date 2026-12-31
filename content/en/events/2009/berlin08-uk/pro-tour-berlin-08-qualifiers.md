@@ -2,7 +2,6 @@
 id: dvmn2s1z
 kind: event
 lang: en
-path: /en/events/2009/berlin08-uk/pro-tour-berlin-08-qualifiers
 title: Pro Tour Berlin '08 - Qualifiers
 published: null
 column_slug: null

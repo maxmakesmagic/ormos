@@ -2,7 +2,6 @@
 id: d0rqc363
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2009/08-28-grand-prix-niigata-2009-round-15-pairings
 title: 'Grand Prix Niigata 2009: Round 15 Pairings'
 published: '2009-08-28'
 column_slug: event-coverage

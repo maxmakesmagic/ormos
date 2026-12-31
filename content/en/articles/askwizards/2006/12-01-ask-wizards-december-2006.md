@@ -2,7 +2,6 @@
 id: wjtp6asx
 kind: article
 lang: en
-path: /en/articles/askwizards/2006/12-01-ask-wizards-december-2006
 title: Ask Wizards - December, 2006
 published: '2006-12-01'
 column_slug: askwizards

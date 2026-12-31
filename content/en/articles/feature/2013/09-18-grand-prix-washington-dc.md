@@ -2,7 +2,6 @@
 id: f7k5rqvf
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-grand-prix-washington-dc
 title: 'Grand Prix: Washington DC'
 published: '2013-09-18'
 column_slug: feature

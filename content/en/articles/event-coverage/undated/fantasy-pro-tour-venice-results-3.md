@@ -2,7 +2,6 @@
 id: vemae43e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/fantasy-pro-tour-venice-results-3
 title: Fantasy Pro Tour Venice Results
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: wzta0snm
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/02-22-round-16-one-leg-at-a-time
 title: 'Round 16: One Leg at a Time'
 published: '2014-02-22'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: xs2rm52v
 kind: event
 lang: en
-path: /en/events/2016/ptsoi/three-ways-of-going-3-0-in-draft
 title: Three Ways of Going 3-0 in Draft
 published: '2016-04-23'
 column_slug: null

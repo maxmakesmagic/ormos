@@ -2,7 +2,6 @@
 id: khfyds60
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2013/01-18-nice-story-bro
 title: Nice Story, Bro
 published: '2013-01-18'
 column_slug: latestdevelopments

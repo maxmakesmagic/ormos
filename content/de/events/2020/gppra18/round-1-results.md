@@ -2,7 +2,6 @@
 id: 499tycsw
 kind: event
 lang: de
-path: /de/events/2020/gppra18/round-1-results
 title: Round 1 Results
 published: '2018-08-24'
 column_slug: null

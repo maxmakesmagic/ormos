@@ -2,7 +2,6 @@
 id: t56t2c8q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/02-03-who-is-the-resident-genius
 title: Who is the Resident Genius?
 published: '2006-02-03'
 column_slug: event-coverage

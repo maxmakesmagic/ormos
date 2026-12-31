@@ -2,7 +2,6 @@
 id: 27058j2g
 kind: event
 lang: de
-path: /de/events/2017/gpmet17/round-13-pairings
 title: ROUND 13 PAIRINGS
 published: '2017-08-27'
 column_slug: null

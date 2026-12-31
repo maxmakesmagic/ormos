@@ -2,7 +2,6 @@
 id: ve3by3am
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-22-coming-full-circle
 title: COMING FULL CIRCLE
 published: '2014-03-22'
 column_slug: feature

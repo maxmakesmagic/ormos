@@ -2,7 +2,6 @@
 id: wa1vbfv5
 kind: article
 lang: en
-path: /en/articles/how-to-build/2017/05-02-building-with-zombies
 title: Building with Zombies
 published: '2017-05-02'
 column_slug: how-to-build

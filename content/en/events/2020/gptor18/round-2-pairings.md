@@ -2,7 +2,6 @@
 id: 6bv6jakr
 kind: event
 lang: en
-path: /en/events/2020/gptor18/round-2-pairings
 title: Round 2 Pairings
 published: '2018-02-07'
 column_slug: null

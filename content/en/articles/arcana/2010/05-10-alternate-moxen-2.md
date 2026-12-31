@@ -2,7 +2,6 @@
 id: mqzgmqfe
 kind: article
 lang: en
-path: /en/articles/arcana/2010/05-10-alternate-moxen-2
 title: Alternate Moxen
 published: '2010-05-10'
 column_slug: arcana

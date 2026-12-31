@@ -2,7 +2,6 @@
 id: a2z05mjb
 kind: event
 lang: en
-path: /en/events/2020/legacy-preliminary-2020-12-12/legacy-preliminary
 title: Legacy Preliminary
 published: '2020-12-12'
 column_slug: null

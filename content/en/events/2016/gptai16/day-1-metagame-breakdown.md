@@ -2,7 +2,6 @@
 id: v696xa7z
 kind: event
 lang: en
-path: /en/events/2016/gptai16/day-1-metagame-breakdown
 title: Day 1 Metagame Breakdown
 published: '2016-06-25'
 column_slug: null

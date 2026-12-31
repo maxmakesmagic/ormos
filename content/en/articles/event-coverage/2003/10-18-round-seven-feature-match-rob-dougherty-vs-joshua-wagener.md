@@ -2,7 +2,6 @@
 id: k5tn0xm9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-18-round-seven-feature-match-rob-dougherty-vs-joshua-wagener
 title: 'Round Seven Feature Match: Rob Dougherty vs. Joshua Wagener'
 published: '2003-10-18'
 column_slug: event-coverage

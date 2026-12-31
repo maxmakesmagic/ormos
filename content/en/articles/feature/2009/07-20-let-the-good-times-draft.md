@@ -2,7 +2,6 @@
 id: bvny7b71
 kind: article
 lang: en
-path: /en/articles/feature/2009/07-20-let-the-good-times-draft
 title: Let the Good Times Draft
 published: '2009-07-20'
 column_slug: feature

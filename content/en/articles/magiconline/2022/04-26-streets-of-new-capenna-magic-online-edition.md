@@ -2,7 +2,6 @@
 id: m8drx4b4
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/04-26-streets-of-new-capenna-magic-online-edition
 title: 'Streets of New Capenna: Magic Online Edition'
 published: '2022-04-26'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: fjb9jzy7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/12-31-round-18-results
 title: Round 18 Results
 published: '2007-12-31'
 column_slug: event-coverage

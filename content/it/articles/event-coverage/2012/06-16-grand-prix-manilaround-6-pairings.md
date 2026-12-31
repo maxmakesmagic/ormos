@@ -2,7 +2,6 @@
 id: rncpntcn
 kind: event
 lang: it
-path: /it/articles/event-coverage/2012/06-16-grand-prix-manilaround-6-pairings
 title: Grand Prix ManilaRound 6 Pairings
 published: '2012-06-16'
 column_slug: event-coverage

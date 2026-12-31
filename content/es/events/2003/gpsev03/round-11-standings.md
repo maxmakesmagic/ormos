@@ -2,7 +2,6 @@
 id: kkrh61ag
 kind: event
 lang: es
-path: /es/events/2003/gpsev03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

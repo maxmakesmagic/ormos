@@ -2,7 +2,6 @@
 id: ww8t5b02
 kind: event
 lang: en
-path: /en/events/2002/gputs02/final-draft-report
 title: Final Draft Report
 published: null
 column_slug: null

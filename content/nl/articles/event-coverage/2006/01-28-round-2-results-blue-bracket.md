@@ -2,7 +2,6 @@
 id: ye53w44k
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2006/01-28-round-2-results-blue-bracket
 title: 'Round 2: Results (Blue Bracket)'
 published: '2006-01-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: sj8rv37w
 kind: event
 lang: en
-path: /en/events/2016/ptkld/round-12-results
 title: ROUND 12 RESULTS
 published: '2016-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: y674yxs4
 kind: event
 lang: de
-path: /de/events/2013/wc13/magic-world-championship-round-8-standings
 title: Magic World Championship Round 8 Standings
 published: '2013-08-01'
 column_slug: null

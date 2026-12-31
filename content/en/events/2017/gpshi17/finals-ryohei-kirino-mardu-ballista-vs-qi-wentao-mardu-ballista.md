@@ -2,7 +2,6 @@
 id: gkt6xz82
 kind: event
 lang: en
-path: /en/events/2017/gpshi17/finals-ryohei-kirino-mardu-ballista-vs-qi-wentao-mardu-ballista
 title: 'Finals: Ryohei Kirino (Mardu Ballista) vs. Qi Wentao (Mardu Ballista)'
 published: '2017-03-19'
 column_slug: null

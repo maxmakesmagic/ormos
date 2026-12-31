@@ -2,7 +2,6 @@
 id: 9x6zd4np
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-masters-series
 title: Pro Tour Chicago Masters Series
 published: '2000-01-01'
 column_slug: event-coverage

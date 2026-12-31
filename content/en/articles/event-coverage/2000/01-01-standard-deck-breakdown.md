@@ -2,7 +2,6 @@
 id: n182jbed
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-standard-deck-breakdown
 title: Standard Deck Breakdown
 published: '2000-01-01'
 column_slug: event-coverage

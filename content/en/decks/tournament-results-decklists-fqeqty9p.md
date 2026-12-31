@@ -2,7 +2,6 @@
 id: fqeqty9p
 kind: deck
 lang: en
-path: /en/decks/tournament-results-decklists-fqeqty9p
 title: Tournament Results & Decklists
 published: null
 event_code: null

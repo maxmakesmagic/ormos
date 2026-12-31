@@ -2,7 +2,6 @@
 id: s3v0rtsw
 kind: event
 lang: it
-path: /it/events/2020/gpmad17/round-6-pairings
 title: ROUND 6 PAIRINGS
 published: '2017-12-09'
 column_slug: null

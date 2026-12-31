@@ -2,7 +2,6 @@
 id: q8d2vnfd
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2005/08-28-final-standings
 title: Final Standings
 published: '2005-08-28'
 column_slug: event-coverage

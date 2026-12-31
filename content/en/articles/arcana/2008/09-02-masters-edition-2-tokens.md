@@ -2,7 +2,6 @@
 id: jg09w7f7
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-02-masters-edition-2-tokens
 title: Masters Edition 2 Tokens
 published: '2008-09-02'
 column_slug: arcana

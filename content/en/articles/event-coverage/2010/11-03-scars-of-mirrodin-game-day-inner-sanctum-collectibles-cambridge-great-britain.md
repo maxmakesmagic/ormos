@@ -2,7 +2,6 @@
 id: 18jq37ac
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-inner-sanctum-collectibles-cambridge-great-britain
 title: 'Scars of Mirrodin Game Day: Inner Sanctum Collectibles, Cambridge, Great Britain'
 published: '2010-11-03'
 column_slug: event-coverage

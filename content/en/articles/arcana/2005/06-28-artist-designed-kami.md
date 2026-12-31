@@ -2,7 +2,6 @@
 id: n90qj1q0
 kind: article
 lang: en
-path: /en/articles/arcana/2005/06-28-artist-designed-kami
 title: Artist-Designed Kami
 published: '2005-06-28'
 column_slug: arcana

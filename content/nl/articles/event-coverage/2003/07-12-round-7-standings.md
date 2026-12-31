@@ -2,7 +2,6 @@
 id: bwp17wcc
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2003/07-12-round-7-standings
 title: Round 7 Standings
 published: '2003-07-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: jh68nd9k
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2012/07-22-grand-prix-ghentround-12-results
 title: Grand Prix GhentRound 12 Results
 published: '2012-07-22'
 column_slug: event-coverage

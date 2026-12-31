@@ -2,7 +2,6 @@
 id: ydr09qt5
 kind: event
 lang: jav
-path: /jav/events/2015/gpsin15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-06-29'
 column_slug: null

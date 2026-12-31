@@ -2,7 +2,6 @@
 id: trchzeze
 kind: event
 lang: en
-path: /en/events/2018/gppor17/fact-sheet-grand-prix-portland-2017
 title: FACT SHEET GRAND PRIX PORTLAND 2017
 published: null
 column_slug: null

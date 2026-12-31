@@ -2,7 +2,6 @@
 id: ehz67702
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2001-grand-prix-montreal-coverage
 title: 2001 Grand Prix Montreal Coverage
 published: null
 column_slug: event-coverage

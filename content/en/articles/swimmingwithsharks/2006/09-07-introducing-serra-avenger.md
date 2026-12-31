@@ -2,7 +2,6 @@
 id: wf84jd5j
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2006/09-07-introducing-serra-avenger
 title: Introducing Serra Avenger
 published: '2006-09-07'
 column_slug: swimmingwithsharks

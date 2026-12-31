@@ -2,7 +2,6 @@
 id: nx5nqd7j
 kind: event
 lang: en
-path: /en/events/2014/gputr14/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-08-10'
 column_slug: null

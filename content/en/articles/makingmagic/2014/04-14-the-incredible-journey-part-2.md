@@ -2,7 +2,6 @@
 id: q3tazjs4
 kind: article
 lang: en
-path: /en/articles/makingmagic/2014/04-14-the-incredible-journey-part-2
 title: The Incredible Journey, Part 2
 published: '2014-04-14'
 column_slug: makingmagic

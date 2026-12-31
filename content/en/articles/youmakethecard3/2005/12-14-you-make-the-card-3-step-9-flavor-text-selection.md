@@ -2,7 +2,6 @@
 id: zs111d8e
 kind: article
 lang: en
-path: /en/articles/youmakethecard3/2005/12-14-you-make-the-card-3-step-9-flavor-text-selection
 title: You Make the Card 3 Step 9 - Flavor Text Selection
 published: '2005-12-14'
 column_slug: youmakethecard3

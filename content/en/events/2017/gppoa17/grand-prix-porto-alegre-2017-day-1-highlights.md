@@ -2,7 +2,6 @@
 id: npp0sseg
 kind: event
 lang: en
-path: /en/events/2017/gppoa17/grand-prix-porto-alegre-2017-day-1-highlights
 title: Grand Prix Porto Alegre 2017 Day 1 Highlights
 published: '2017-03-19'
 column_slug: null

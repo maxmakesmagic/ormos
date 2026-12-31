@@ -2,7 +2,6 @@
 id: 7tpvmh0y
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2015/07-31-introducing-the-2015-class-of-the-pro-tour-hall-of-fame
 title: Introducing the 2015 Class of the Pro Tour Hall of Fame
 published: '2015-07-31'
 column_slug: theweekthatwas

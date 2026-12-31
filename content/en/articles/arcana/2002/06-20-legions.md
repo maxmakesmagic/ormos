@@ -2,7 +2,6 @@
 id: 1y45n18p
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-20-legions
 title: Legions
 published: '2002-06-20'
 column_slug: arcana

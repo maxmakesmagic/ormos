@@ -2,7 +2,6 @@
 id: qxb91nam
 kind: event
 lang: en
-path: /en/events/2002/gpnap02/grand-prix-naples-top-8-decks
 title: Grand Prix Naples Top 8 Decks
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: b4692s3z
 kind: event
 lang: en
-path: /en/events/2002/2002regionals-ne/northeast-regionals
 title: Northeast Regionals
 published: null
 column_slug: null

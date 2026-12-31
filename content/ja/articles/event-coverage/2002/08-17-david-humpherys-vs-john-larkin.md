@@ -2,7 +2,6 @@
 id: 38v0j6w5
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2002/08-17-david-humpherys-vs-john-larkin
 title: '準々決勝: David Humpherys vs. John Larkin'
 published: '2002-08-17'
 column_slug: event-coverage

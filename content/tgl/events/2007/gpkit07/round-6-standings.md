@@ -2,7 +2,6 @@
 id: 87ar00md
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

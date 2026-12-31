@@ -2,7 +2,6 @@
 id: 7ze11b6g
 kind: article
 lang: en
-path: /en/articles/arcana/2011/01-26-mirrodin-besieged-videos
 title: Mirrodin Besieged Videos
 published: '2011-01-26'
 column_slug: arcana

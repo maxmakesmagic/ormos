@@ -2,7 +2,6 @@
 id: ps7wycts
 kind: article
 lang: en
-path: /en/articles/feature/2014/10-29-2014-world-championship-competitors-raphael-levy
 title: '2014 World Championship Competitors: Raphaël Lévy'
 published: '2014-10-29'
 column_slug: feature

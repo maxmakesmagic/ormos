@@ -2,7 +2,6 @@
 id: 2a30872h
 kind: event
 lang: en
-path: /en/events/2015/gpatl15/round-4-results
 title: ROUND 4 RESULTS
 published: '2015-11-15'
 column_slug: null

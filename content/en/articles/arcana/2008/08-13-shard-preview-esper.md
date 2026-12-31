@@ -2,7 +2,6 @@
 id: wnz8kcvc
 kind: article
 lang: en
-path: /en/articles/arcana/2008/08-13-shard-preview-esper
 title: 'Shard Preview: Esper'
 published: '2008-08-13'
 column_slug: arcana

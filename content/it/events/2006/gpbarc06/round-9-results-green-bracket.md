@@ -2,7 +2,6 @@
 id: 0d6q1gyz
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-9-results-green-bracket
 title: Round 9 Results (Green Bracket)
 published: null
 column_slug: null

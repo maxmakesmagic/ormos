@@ -2,7 +2,6 @@
 id: bfczf87q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/09-03-round-9-pods
 title: Round 9 Pods
 published: '2006-09-03'
 column_slug: event-coverage

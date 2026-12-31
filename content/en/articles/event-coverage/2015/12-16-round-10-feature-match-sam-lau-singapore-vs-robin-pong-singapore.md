@@ -2,7 +2,6 @@
 id: zyq5ef7p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-10-feature-match-sam-lau-singapore-vs-robin-pong-singapore
 title: 'Round 10 Feature Match: Sam Lau (Singapore) vs. Robin Pong (Singapore)'
 published: '2015-12-16'
 column_slug: event-coverage

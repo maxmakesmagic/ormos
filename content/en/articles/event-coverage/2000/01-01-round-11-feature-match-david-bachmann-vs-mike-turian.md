@@ -2,7 +2,6 @@
 id: wx03h04y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-11-feature-match-david-bachmann-vs-mike-turian
 title: 'Round 11 Feature Match: David Bachmann vs. Mike Turian'
 published: '2000-01-01'
 column_slug: event-coverage

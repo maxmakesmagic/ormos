@@ -2,7 +2,6 @@
 id: vwvv1xzh
 kind: article
 lang: ja
-path: /ja/articles/feature/undated/first-sealed-deck-www-alphabetaunlimited
 title: First Sealed Deck - www.AlphaBetaUnlimited
 published: null
 column_slug: feature

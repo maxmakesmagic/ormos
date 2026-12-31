@@ -2,7 +2,6 @@
 id: znrrd16j
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-1-standings-5
 title: Round 1 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mwmy0c8d
 kind: event
 lang: nob
-path: /nob/events/2019/gpatl18/round-5-standings
 title: Round 5 Standings
 published: '2018-10-31'
 column_slug: null

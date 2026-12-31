@@ -2,7 +2,6 @@
 id: kx4e6g4r
 kind: event
 lang: lat
-path: /lat/events/2007/worlds07/round-19-results
 title: Round 19 Results
 published: null
 column_slug: null

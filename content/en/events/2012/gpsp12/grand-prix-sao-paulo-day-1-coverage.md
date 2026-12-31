@@ -2,7 +2,6 @@
 id: 8x1kpg7m
 kind: event
 lang: en
-path: /en/events/2012/gpsp12/grand-prix-sao-paulo-day-1-coverage
 title: Grand Prix São Paulo Day 1 Coverage
 published: '2012-07-21'
 column_slug: null

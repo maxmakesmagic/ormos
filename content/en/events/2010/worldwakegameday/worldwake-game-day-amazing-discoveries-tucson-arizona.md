@@ -2,7 +2,6 @@
 id: 6m8w8sq6
 kind: event
 lang: en
-path: /en/events/2010/worldwakegameday/worldwake-game-day-amazing-discoveries-tucson-arizona
 title: 'Worldwake Game Day: Amazing Discoveries, Tucson, Arizona'
 published: null
 column_slug: null

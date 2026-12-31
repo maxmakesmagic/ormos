@@ -2,7 +2,6 @@
 id: jqejjj1k
 kind: event
 lang: nl
-path: /nl/events/2012/gpaus12/grand-prix-austin-round-2-pairings
 title: Grand Prix Austin Round 2 Pairings
 published: '2012-01-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 21fgmdjq
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-28-magic-2011-has-big-shoes-to-fill
 title: Magic 2011 Has Big Shoes to Fill
 published: '2010-06-28'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: zfmav8ck
 kind: event
 lang: en
-path: /en/events/2015/2010wc/player-list
 title: Player List
 published: '2010-12-10'
 column_slug: null

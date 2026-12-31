@@ -2,7 +2,6 @@
 id: 21q48dh6
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-21-scourge-logo
 title: Scourge logo
 published: '2003-02-21'
 column_slug: arcana

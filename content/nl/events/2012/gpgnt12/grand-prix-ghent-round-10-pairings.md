@@ -2,7 +2,6 @@
 id: hsyaybgr
 kind: event
 lang: nl
-path: /nl/events/2012/gpgnt12/grand-prix-ghent-round-10-pairings
 title: Grand Prix Ghent Round 10 Pairings
 published: '2012-07-22'
 column_slug: null

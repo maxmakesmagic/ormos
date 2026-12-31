@@ -2,7 +2,6 @@
 id: 18a0056a
 kind: story
 lang: en
-path: /story/multiverse/summaries
 title: Magic Expansion Story Summaries
 published: null
 authors: []

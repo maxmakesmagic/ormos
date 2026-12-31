@@ -2,7 +2,6 @@
 id: 2tkgv2nc
 kind: event
 lang: en
-path: /en/events/2019/modern-challenge-2018-11-25/modern-challenge
 title: Modern Challenge
 published: '2018-11-25'
 column_slug: null

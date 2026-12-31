@@ -2,7 +2,6 @@
 id: tqrkvnd7
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/07-29-where-in-the-worlds
 title: Where in the Worlds?
 published: '2013-07-29'
 column_slug: makingmagic

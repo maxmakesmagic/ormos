@@ -2,7 +2,6 @@
 id: 652706yd
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-21-pests-and-peasants
 title: Pests and Peasants
 published: '2012-08-21'
 column_slug: daily-deck

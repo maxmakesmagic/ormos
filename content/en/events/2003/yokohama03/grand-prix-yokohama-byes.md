@@ -2,7 +2,6 @@
 id: pjkczak9
 kind: event
 lang: en
-path: /en/events/2003/yokohama03/grand-prix-yokohama-byes
 title: Grand Prix Yokohama Byes
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: yc0h5af5
 kind: event
 lang: ind
-path: /ind/events/2018/gpsin18/round-6-standings
 title: Round 6 Standings
 published: '2018-06-21'
 column_slug: null

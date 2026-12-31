@@ -2,7 +2,6 @@
 id: bcdvcaaf
 kind: event
 lang: nob
-path: /nob/events/2006/gptoro06/live-coverage-of-2006-grand-prix-toronto-3
 title: Live Coverage of 2006 Grand Prix-Toronto
 published: null
 column_slug: null

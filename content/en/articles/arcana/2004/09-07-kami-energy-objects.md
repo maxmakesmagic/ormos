@@ -2,7 +2,6 @@
 id: qbhsbwts
 kind: article
 lang: en
-path: /en/articles/arcana/2004/09-07-kami-energy-objects
 title: Kami "Energy Objects"
 published: '2004-09-07'
 column_slug: arcana

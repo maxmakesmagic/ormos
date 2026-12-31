@@ -2,7 +2,6 @@
 id: 9xqsdyj2
 kind: event
 lang: en
-path: /en/events/2003/sd04/pro-tour-san-diego-artist-sam-wood
 title: 'Pro Tour San Diego Artist: Sam Wood'
 published: null
 column_slug: null

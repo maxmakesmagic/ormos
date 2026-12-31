@@ -2,7 +2,6 @@
 id: c1v5fsgt
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-7-pairings
 title: ROUND 7 PAIRINGS
 published: '2014-09-07'
 column_slug: null

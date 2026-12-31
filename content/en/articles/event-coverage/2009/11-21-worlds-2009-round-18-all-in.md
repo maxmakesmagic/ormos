@@ -2,7 +2,6 @@
 id: yfn5s91c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-21-worlds-2009-round-18-all-in
 title: 'Worlds 2009 Round 18: All In'
 published: '2009-11-21'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: f2w55tqm
 kind: article
 lang: en
-path: /en/articles/feature/2006/04-18-life-will-never-be-the-same
 title: Life Will Never Be The Same
 published: '2006-04-18'
 column_slug: feature

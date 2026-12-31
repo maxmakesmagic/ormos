@@ -2,7 +2,6 @@
 id: 2bb75cj3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/12-08-avatars-of-2010
 title: Avatars of 2010
 published: '2010-12-08'
 column_slug: arcana

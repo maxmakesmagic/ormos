@@ -2,7 +2,6 @@
 id: ty2g0xtp
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/10-23-grand-prix-kansas-city-champ
 title: Grand Prix Kansas City Champ
 published: '2008-10-23'
 column_slug: daily-deck

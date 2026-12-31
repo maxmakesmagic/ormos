@@ -2,7 +2,6 @@
 id: zwdeyez0
 kind: article
 lang: en
-path: /en/articles/feature/2017/06-13-june-13-2017-banned-and-restricted-announcement
 title: June 13, 2017 Banned and Restricted Announcement
 published: '2017-06-13'
 column_slug: feature

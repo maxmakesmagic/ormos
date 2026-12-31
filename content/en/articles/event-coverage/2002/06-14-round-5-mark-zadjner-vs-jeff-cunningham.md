@@ -2,7 +2,6 @@
 id: s4vtc9pe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-14-round-5-mark-zadjner-vs-jeff-cunningham
 title: 'Round 5: Mark Zadjner vs. Jeff Cunningham'
 published: '2002-06-14'
 column_slug: event-coverage

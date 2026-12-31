@@ -2,7 +2,6 @@
 id: rjw1c2xh
 kind: event
 lang: de
-path: /de/events/2016/gpdc16/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2016-03-14'
 column_slug: null

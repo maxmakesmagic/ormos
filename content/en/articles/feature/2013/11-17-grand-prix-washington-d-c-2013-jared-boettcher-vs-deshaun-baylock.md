@@ -2,7 +2,6 @@
 id: 41hy3xy3
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-17-grand-prix-washington-d-c-2013-jared-boettcher-vs-deshaun-baylock
 title: Grand Prix Washington D.C. 2013 - Jared Boettcher vs. Deshaun Baylock
 published: '2013-11-17'
 column_slug: feature

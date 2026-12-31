@@ -2,7 +2,6 @@
 id: n93se6sg
 kind: event
 lang: nl
-path: /nl/events/2016/gpbri17/final-standings
 title: Final Standings
 published: '2017-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: najtrjf8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-foyer-des-vieux-amis-st-nazaire-france
 title: 'Zendikar Game Day: Foyer des vieux amis, St-Nazaire, France'
 published: '2009-11-03'
 column_slug: event-coverage

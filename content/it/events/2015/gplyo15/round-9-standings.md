@@ -2,7 +2,6 @@
 id: dpbzdsk7
 kind: event
 lang: it
-path: /it/events/2015/gplyo15/round-9-standings
 title: Round 9 Standings
 published: '2015-10-31'
 column_slug: null

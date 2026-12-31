@@ -2,7 +2,6 @@
 id: h8fz7pn0
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2011/08-20-grand-prix-shanghai-2011-round-6-pairings
 title: Grand Prix Shanghai 2011 - Round 6 Pairings
 published: '2011-08-20'
 column_slug: event-coverage

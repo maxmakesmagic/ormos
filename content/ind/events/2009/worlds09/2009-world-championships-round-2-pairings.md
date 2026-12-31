@@ -2,7 +2,6 @@
 id: rh8js2d1
 kind: event
 lang: ind
-path: /ind/events/2009/worlds09/2009-world-championships-round-2-pairings
 title: '2009 World Championships: Round 2 Pairings'
 published: '2009-11-14'
 column_slug: null

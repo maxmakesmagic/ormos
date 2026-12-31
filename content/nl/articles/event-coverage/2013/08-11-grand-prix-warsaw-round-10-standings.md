@@ -2,7 +2,6 @@
 id: 9e63bg62
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/08-11-grand-prix-warsaw-round-10-standings
 title: Grand Prix Warsaw Round 10 Standings
 published: '2013-08-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: mpavfkj5
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/elves-with-14-reid-duke
 title: Elves with (14) Reid Duke
 published: '2016-06-12'
 column_slug: null

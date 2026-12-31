@@ -2,7 +2,6 @@
 id: 992zn4ec
 kind: event
 lang: jav
-path: /jav/events/2008/ptkl08/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

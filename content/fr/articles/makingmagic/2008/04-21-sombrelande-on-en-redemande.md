@@ -2,7 +2,6 @@
 id: f8h48he9
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2008/04-21-sombrelande-on-en-redemande
 title: Sombrelande, on en redemande !
 published: '2008-04-21'
 column_slug: makingmagic

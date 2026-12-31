@@ -2,7 +2,6 @@
 id: ytscm358
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-3-pairings-by-table-4
 title: Round 3 Pairings (by Table)
 published: null
 column_slug: event-coverage

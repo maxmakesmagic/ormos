@@ -2,7 +2,6 @@
 id: tjj6jsy6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-03-round-3-pairings
 title: Round 3 Pairings
 published: '2003-10-03'
 column_slug: event-coverage

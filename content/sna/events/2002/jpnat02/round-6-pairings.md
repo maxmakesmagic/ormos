@@ -2,7 +2,6 @@
 id: aknam8b2
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-6-pairings
 title: Round 6 Pairings
 published: '2002-05-31'
 column_slug: null

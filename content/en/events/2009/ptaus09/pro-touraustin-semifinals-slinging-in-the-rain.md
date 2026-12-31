@@ -2,7 +2,6 @@
 id: yebv0hyb
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-semifinals-slinging-in-the-rain
 title: 'Pro Tour–Austin Semifinals: Slinging in the Rain'
 published: '2009-10-18'
 column_slug: null

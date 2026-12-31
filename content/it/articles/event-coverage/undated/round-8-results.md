@@ -2,7 +2,6 @@
 id: pc3655jn
 kind: event
 lang: it
-path: /it/articles/event-coverage/undated/round-8-results
 title: Round 8 Results
 published: null
 column_slug: event-coverage

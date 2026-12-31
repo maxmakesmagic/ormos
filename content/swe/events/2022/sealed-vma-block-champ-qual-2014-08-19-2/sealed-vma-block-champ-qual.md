@@ -2,7 +2,6 @@
 id: w07md5qp
 kind: event
 lang: swe
-path: /swe/events/2022/sealed-vma-block-champ-qual-2014-08-19-2/sealed-vma-block-champ-qual
 title: Sealed VMA Block Champ Qual
 published: '2014-08-19'
 column_slug: null

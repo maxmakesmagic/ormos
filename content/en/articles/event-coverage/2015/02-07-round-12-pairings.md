@@ -2,7 +2,6 @@
 id: 3894dw6f
 kind: article
 lang: en
-path: /en/articles/event-coverage/2015/02-07-round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2015-02-07'
 column_slug: event-coverage

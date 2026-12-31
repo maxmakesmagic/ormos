@@ -2,7 +2,6 @@
 id: yvy144q9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-kaladesh
 title: PRO TOUR KALADESH
 published: null
 column_slug: event-coverage

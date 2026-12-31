@@ -2,7 +2,6 @@
 id: w4fq1kkr
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/10-21-dawn-of-development
 title: Dawn of Development
 published: '2005-10-21'
 column_slug: latestdevelopments

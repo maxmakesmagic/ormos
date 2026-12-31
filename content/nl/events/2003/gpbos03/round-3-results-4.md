@@ -2,7 +2,6 @@
 id: d48fb7b6
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-3-results-4
 title: Round 3 Results
 published: null
 column_slug: null

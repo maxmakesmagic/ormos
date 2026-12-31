@@ -2,7 +2,6 @@
 id: vd9nnnwr
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-01-04/pauper-challenge
 title: Pauper Challenge
 published: '2021-01-04'
 column_slug: null

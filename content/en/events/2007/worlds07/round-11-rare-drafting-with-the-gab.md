@@ -2,7 +2,6 @@
 id: 9nnnyv3f
 kind: event
 lang: en
-path: /en/events/2007/worlds07/round-11-rare-drafting-with-the-gab
 title: 'Round 11: Rare Drafting with the Gab'
 published: null
 column_slug: null

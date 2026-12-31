@@ -2,7 +2,6 @@
 id: qxn4rq0z
 kind: event
 lang: en
-path: /en/events/2017/2017natus/u-s-nationals-top-moments
 title: U.S. Nationals Top Moments
 published: '2017-10-15'
 column_slug: null

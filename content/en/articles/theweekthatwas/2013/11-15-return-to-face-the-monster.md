@@ -2,7 +2,6 @@
 id: e1vs8qxk
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2013/11-15-return-to-face-the-monster
 title: Return to Face the Monster
 published: '2013-11-15'
 column_slug: theweekthatwas

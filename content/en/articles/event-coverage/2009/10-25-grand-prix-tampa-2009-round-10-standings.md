@@ -2,7 +2,6 @@
 id: eqpjqqjx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/10-25-grand-prix-tampa-2009-round-10-standings
 title: 'Grand Prix Tampa 2009: Round 10 Standings'
 published: '2009-10-25'
 column_slug: event-coverage

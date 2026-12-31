@@ -2,7 +2,6 @@
 id: 8zt6a1vw
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/02-16-go-go-katana-blade
 title: Go Go Katana Blade!
 published: '2005-02-16'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: gkrw4txb
 kind: event
 lang: nl
-path: /nl/events/2015/gpliv15/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-03-08'
 column_slug: null

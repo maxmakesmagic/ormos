@@ -2,7 +2,6 @@
 id: 9yjmhyen
 kind: event
 lang: en
-path: /en/events/2005/ptphi05/round-6-julien-nuijten-vs-akira-asahara-elimination-rears-its-ugly-head
 title: 'Round 6: Julien Nuijten vs. Akira Asahara: Elimination Rears its Ugly Head'
 published: null
 column_slug: null

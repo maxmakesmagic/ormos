@@ -2,7 +2,6 @@
 id: a0qcx8p1
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/02-28-grand-prixmadrid-round-17-pairings
 title: 'Grand Prix–Madrid: Round 17 Pairings'
 published: '2010-02-28'
 column_slug: event-coverage

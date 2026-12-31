@@ -2,7 +2,6 @@
 id: k340xevn
 kind: event
 lang: en
-path: /en/events/2015/gpmia15/the-right-reasons-and-the-red-eye-flight
 title: The Right Reasons and the Red-Eye Flight
 published: '2015-03-07'
 column_slug: null

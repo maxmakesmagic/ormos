@@ -2,7 +2,6 @@
 id: 9tsk0tjx
 kind: event
 lang: en
-path: /en/events/2021/sealed-stx-block-champ-qual-2021-05-16/sealed-stx-block-champ-qual
 title: Sealed STX Block Champ Qual
 published: '2021-05-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nahwwr87
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/03-13-remoratog
 title: RemoraTog
 published: '2009-03-13'
 column_slug: daily-deck

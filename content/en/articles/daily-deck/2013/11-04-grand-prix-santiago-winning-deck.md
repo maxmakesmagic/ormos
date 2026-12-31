@@ -2,7 +2,6 @@
 id: hq4jhtqb
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-04-grand-prix-santiago-winning-deck
 title: Grand Prix Santiago Winning Deck
 published: '2013-11-04'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 9a2nv2wm
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/02-16-drafting-orzhov-with-ben-stark
 title: Drafting Orzhov with Ben Stark
 published: '2013-02-16'
 column_slug: event-coverage

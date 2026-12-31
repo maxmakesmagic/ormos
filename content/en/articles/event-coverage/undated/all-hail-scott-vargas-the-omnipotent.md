@@ -2,7 +2,6 @@
 id: tebmq5qn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/all-hail-scott-vargas-the-omnipotent
 title: All Hail Scott-Vargas the Omnipotent!
 published: null
 column_slug: event-coverage

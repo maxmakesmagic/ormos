@@ -2,7 +2,6 @@
 id: 7vbqmy9z
 kind: article
 lang: en
-path: /en/articles/arcana/2004/10-21-betrayers-of-kamigawa-logo
 title: Betrayers of Kamigawa Logo
 published: '2004-10-21'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 3ywx19rd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-event-recap
 title: Event Recap
 published: '2000-01-01'
 column_slug: event-coverage

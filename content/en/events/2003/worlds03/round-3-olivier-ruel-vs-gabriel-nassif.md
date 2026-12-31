@@ -2,7 +2,6 @@
 id: 4bmxpzs8
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-3-olivier-ruel-vs-gabriel-nassif
 title: 'Round 3: Olivier Ruel vs. Gabriel Nassif'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0afr45z5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-semifinals-courtneys-boys-vs-2020
 title: 'Semifinals: Courtney''s Boys vs. 2020'
 published: '2002-09-29'
 column_slug: event-coverage

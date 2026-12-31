@@ -2,7 +2,6 @@
 id: hdfv41gh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-4-pairings
 title: Round 4 Pairings
 published: '2000-01-01'
 column_slug: event-coverage

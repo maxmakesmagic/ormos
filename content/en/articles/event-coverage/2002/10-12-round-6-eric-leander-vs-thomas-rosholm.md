@@ -2,7 +2,6 @@
 id: rv3evkq9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-12-round-6-eric-leander-vs-thomas-rosholm
 title: 'Round 6: Eric Leander vs. Thomas Rosholm'
 published: '2002-10-12'
 column_slug: event-coverage

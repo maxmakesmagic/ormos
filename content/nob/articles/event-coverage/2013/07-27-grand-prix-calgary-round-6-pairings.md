@@ -2,7 +2,6 @@
 id: pg2zrse2
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/07-27-grand-prix-calgary-round-6-pairings
 title: Grand Prix Calgary Round 6 Pairings
 published: '2013-07-27'
 column_slug: event-coverage

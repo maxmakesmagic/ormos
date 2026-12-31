@@ -2,7 +2,6 @@
 id: ktp4810t
 kind: event
 lang: en
-path: /en/events/2014/d15/duels-of-the-planeswalkers
 title: Duels of the Planeswalkers
 published: null
 column_slug: null

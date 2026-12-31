@@ -2,7 +2,6 @@
 id: 4qpsgkj9
 kind: article
 lang: en
-path: /en/articles/feature/2013/10-07-2013-edition-card-image-gallery
 title: (2013 Edition) Card Image Gallery
 published: '2013-10-07'
 column_slug: feature

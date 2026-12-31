@@ -2,7 +2,6 @@
 id: 2n0dqwfm
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-03-2009-world-championships-public-event-information
 title: 2009 World Championships Public Event Information
 published: '2009-09-03'
 column_slug: feature

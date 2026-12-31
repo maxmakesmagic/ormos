@@ -2,7 +2,6 @@
 id: 6b6bnv1x
 kind: article
 lang: en
-path: /en/articles/magiconline/2004/12-14-christmas-holiday-events
 title: Christmas Holiday Events
 published: '2004-12-14'
 column_slug: magiconline

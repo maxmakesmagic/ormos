@@ -2,7 +2,6 @@
 id: jtpdr9sv
 kind: event
 lang: nob
-path: /nob/events/2013/gpcal13/grand-prix-calgary-round-4-results
 title: Grand Prix Calgary Round 4 Results
 published: '2013-07-27'
 column_slug: null

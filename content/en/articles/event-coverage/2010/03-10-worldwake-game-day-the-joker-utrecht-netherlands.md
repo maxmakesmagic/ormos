@@ -2,7 +2,6 @@
 id: 4qayddwe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/03-10-worldwake-game-day-the-joker-utrecht-netherlands
 title: 'Worldwake Game Day: The Joker, Utrecht, Netherlands'
 published: '2010-03-10'
 column_slug: event-coverage

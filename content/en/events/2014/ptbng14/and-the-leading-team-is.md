@@ -2,7 +2,6 @@
 id: 9ybcmsfn
 kind: event
 lang: en
-path: /en/events/2014/ptbng14/and-the-leading-team-is
 title: And the Leading Team Is...
 published: '2014-02-22'
 column_slug: null

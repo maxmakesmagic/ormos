@@ -2,7 +2,6 @@
 id: 26m9g5t7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/06-11-feature-suture-priest-beatdown-with-michael-jacob
 title: 'Feature: Suture Priest Beatdown with Michael Jacob'
 published: '2011-06-11'
 column_slug: event-coverage

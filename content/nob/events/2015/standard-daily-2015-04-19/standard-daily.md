@@ -2,7 +2,6 @@
 id: e1ax379j
 kind: event
 lang: nob
-path: /nob/events/2015/standard-daily-2015-04-19/standard-daily
 title: Standard Daily
 published: '2015-04-19'
 column_slug: null

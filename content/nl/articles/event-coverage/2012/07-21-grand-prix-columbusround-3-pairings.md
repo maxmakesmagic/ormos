@@ -2,7 +2,6 @@
 id: bdyq6jj3
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2012/07-21-grand-prix-columbusround-3-pairings
 title: Grand Prix ColumbusRound 3 Pairings
 published: '2012-07-21'
 column_slug: event-coverage

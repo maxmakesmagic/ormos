@@ -2,7 +2,6 @@
 id: 0vzbvze1
 kind: article
 lang: en
-path: /en/articles/makingmagic/2019/02-12-nuts-bolts-11-art
 title: 'Nuts & Bolts #11: Art'
 published: '2019-02-12'
 column_slug: makingmagic

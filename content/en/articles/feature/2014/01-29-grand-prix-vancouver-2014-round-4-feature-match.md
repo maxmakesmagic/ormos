@@ -2,7 +2,6 @@
 id: ejcqrd7d
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-29-grand-prix-vancouver-2014-round-4-feature-match
 title: GRAND PRIX VANCOUVER 2014 - ROUND 4 FEATURE MATCH
 published: '2014-01-29'
 column_slug: feature

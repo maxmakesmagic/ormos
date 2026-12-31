@@ -2,7 +2,6 @@
 id: j90w0b5h
 kind: event
 lang: es
-path: /es/events/2012/gpmex12/grand-prix-mexico-city-round-9-standings
 title: Grand Prix Mexico City Round 9 Standings
 published: '2012-03-25'
 column_slug: null

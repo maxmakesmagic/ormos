@@ -2,7 +2,6 @@
 id: 1zmkvkzj
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-16-1-eric-froehlich-blue-red-ensoul-artifact-vs-marc-tobiasch-jeskai
 title: 'Round 16: (1) Eric Froehlich (Blue-Red Ensoul Artifact) vs. Marc Tobiasch
   (Jeskai)'
 published: '2015-08-01'

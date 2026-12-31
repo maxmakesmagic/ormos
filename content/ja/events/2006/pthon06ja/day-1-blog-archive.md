@@ -2,7 +2,6 @@
 id: ktkxnf97
 kind: event
 lang: ja
-path: /ja/events/2006/pthon06ja/day-1-blog-archive
 title: Day 1 Blog Archive
 published: null
 column_slug: null

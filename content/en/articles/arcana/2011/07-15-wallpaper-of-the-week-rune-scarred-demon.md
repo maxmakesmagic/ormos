@@ -2,7 +2,6 @@
 id: w55a2spd
 kind: article
 lang: en
-path: /en/articles/arcana/2011/07-15-wallpaper-of-the-week-rune-scarred-demon
 title: 'Wallpaper of the Week: Rune-Scarred Demon'
 published: '2011-07-15'
 column_slug: arcana

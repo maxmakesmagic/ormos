@@ -2,7 +2,6 @@
 id: b9f42132
 kind: article
 lang: en
-path: /en/articles/duelist-features/1996/13-the-horizon-shimmers
 title: 'The Horizon Shimmers: The Making of Mirage'
 published: '1996'
 column_slug: duelist-features

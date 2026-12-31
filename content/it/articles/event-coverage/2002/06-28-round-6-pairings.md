@@ -2,7 +2,6 @@
 id: eht2sn0k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-28-round-6-pairings
 title: Round 6 Pairings
 published: '2002-06-28'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ezafnzp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-05-fantasy-pro-tour-nice-results
 title: Fantasy Pro Tour Nice Results
 published: '2002-05-05'
 column_slug: event-coverage

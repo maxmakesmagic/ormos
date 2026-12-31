@@ -2,7 +2,6 @@
 id: ct29e1m7
 kind: event
 lang: en
-path: /en/events/2020/gpdet18/highlights-from-day-1-grand-prix-detroit-2018
 title: Highlights from Day 1 Grand Prix Detroit 2018
 published: '2018-09-08'
 column_slug: null

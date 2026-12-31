@@ -2,7 +2,6 @@
 id: ds96sgr8
 kind: article
 lang: en
-path: /en/articles/makingmagic/2022/05-02-word-on-the-streets-of-new-capenna-part-3
 title: Word on the Streets of New Capenna, Part 3
 published: '2022-05-02'
 column_slug: makingmagic

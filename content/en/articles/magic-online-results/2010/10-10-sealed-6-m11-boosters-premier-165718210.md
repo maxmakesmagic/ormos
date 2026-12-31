@@ -2,7 +2,6 @@
 id: v37sqrrb
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/10-10-sealed-6-m11-boosters-premier-165718210
 title: 'Sealed 6 M11 boosters Premier #165718210'
 published: '2010-10-10'
 column_slug: magic-online-results

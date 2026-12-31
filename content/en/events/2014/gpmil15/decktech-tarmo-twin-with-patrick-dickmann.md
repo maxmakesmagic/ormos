@@ -2,7 +2,6 @@
 id: m1g2j97n
 kind: event
 lang: en
-path: /en/events/2014/gpmil15/decktech-tarmo-twin-with-patrick-dickmann
 title: 'DECKTECH: TARMO-TWIN WITH PATRICK DICKMANN'
 published: '2014-12-13'
 column_slug: null

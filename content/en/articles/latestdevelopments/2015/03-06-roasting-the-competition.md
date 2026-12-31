@@ -2,7 +2,6 @@
 id: 0mt9ehxd
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2015/03-06-roasting-the-competition
 title: Roasting the Competition
 published: '2015-03-06'
 column_slug: latestdevelopments

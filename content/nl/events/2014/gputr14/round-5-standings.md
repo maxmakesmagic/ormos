@@ -2,7 +2,6 @@
 id: yh3b71fd
 kind: event
 lang: nl
-path: /nl/events/2014/gputr14/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2014-08-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: vyamssgt
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/10-14-magic-online-announcements-october-14-2014
 title: Magic Online Announcements October 14, 2014
 published: '2014-10-14'
 column_slug: magiconline

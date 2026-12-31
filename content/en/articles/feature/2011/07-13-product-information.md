@@ -2,7 +2,6 @@
 id: 8jk91n6s
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-13-product-information
 title: Product Information
 published: '2011-07-13'
 column_slug: feature

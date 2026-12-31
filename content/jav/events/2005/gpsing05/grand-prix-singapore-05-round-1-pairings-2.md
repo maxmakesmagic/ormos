@@ -2,7 +2,6 @@
 id: e9bvek09
 kind: event
 lang: jav
-path: /jav/events/2005/gpsing05/grand-prix-singapore-05-round-1-pairings-2
 title: Grand Prix Singapore 05 - Round 1 Pairings
 published: null
 column_slug: null

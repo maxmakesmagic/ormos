@@ -2,7 +2,6 @@
 id: rt6vbkkr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-22-round-11-tomi-walamies-vs-diego-ostrovich
 title: 'Round 11: Tomi Walamies vs. Diego Ostrovich'
 published: '2003-03-22'
 column_slug: event-coverage

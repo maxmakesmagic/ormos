@@ -2,7 +2,6 @@
 id: 69he9avy
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-8-what-do-you-do-when-you-tap-a-fallowsage
 title: 'Round 8: What Do You Do When You Tap a Fallowsage?'
 published: null
 column_slug: event-coverage

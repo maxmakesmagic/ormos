@@ -2,7 +2,6 @@
 id: y6xr4dj9
 kind: event
 lang: it
-path: /it/events/2006/gptoul06/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

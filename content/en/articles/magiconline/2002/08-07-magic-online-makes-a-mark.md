@@ -2,7 +2,6 @@
 id: 44j4hcj5
 kind: article
 lang: en
-path: /en/articles/magiconline/2002/08-07-magic-online-makes-a-mark
 title: Magic Online Makes a Mark!
 published: '2002-08-07'
 column_slug: magiconline

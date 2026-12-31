@@ -2,7 +2,6 @@
 id: a94w62b9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-04-quarterfinals-antoine-menard-vs-farid-meraghni
 title: 'Quarterfinals: Antoine Menard vs. Farid Meraghni'
 published: '2003-05-04'
 column_slug: event-coverage

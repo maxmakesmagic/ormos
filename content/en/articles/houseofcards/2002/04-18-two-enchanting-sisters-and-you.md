@@ -2,7 +2,6 @@
 id: 302vhmva
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/04-18-two-enchanting-sisters-and-you
 title: Two Enchanting Sisters and You
 published: '2002-04-18'
 column_slug: houseofcards

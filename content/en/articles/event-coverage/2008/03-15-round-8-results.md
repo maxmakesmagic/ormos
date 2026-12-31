@@ -2,7 +2,6 @@
 id: apnw0zc2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/03-15-round-8-results
 title: Round 8 Results
 published: '2008-03-15'
 column_slug: event-coverage

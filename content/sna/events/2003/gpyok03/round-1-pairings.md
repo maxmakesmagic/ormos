@@ -2,7 +2,6 @@
 id: gvpfcdzf
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

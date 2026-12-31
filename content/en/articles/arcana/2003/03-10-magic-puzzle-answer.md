@@ -2,7 +2,6 @@
 id: 15d3h0p5
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-10-magic-puzzle-answer
 title: Magic puzzle answer
 published: '2003-03-10'
 column_slug: arcana

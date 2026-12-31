@@ -2,7 +2,6 @@
 id: 0w8nhn6a
 kind: event
 lang: tgl
-path: /tgl/events/2003/gpkyo03/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

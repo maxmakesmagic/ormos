@@ -2,7 +2,6 @@
 id: 94kjy68j
 kind: article
 lang: en
-path: /en/articles/feature/2004/11-05-grand-prix-yokohama-artist-nottsuo
 title: Grand Prix Yokohama Artist - Nottsuo
 published: '2004-11-05'
 column_slug: feature

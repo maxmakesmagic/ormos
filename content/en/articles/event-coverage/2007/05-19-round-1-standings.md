@@ -2,7 +2,6 @@
 id: mhs32dzy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-19-round-1-standings
 title: Round 1 Standings
 published: '2007-05-19'
 column_slug: event-coverage

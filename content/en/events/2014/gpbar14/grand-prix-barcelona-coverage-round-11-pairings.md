@@ -2,7 +2,6 @@
 id: jm7gb7gf
 kind: event
 lang: en
-path: /en/events/2014/gpbar14/grand-prix-barcelona-coverage-round-11-pairings
 title: Grand Prix Barcelona Coverage Round 11 Pairings
 published: '2014-03-02'
 column_slug: null

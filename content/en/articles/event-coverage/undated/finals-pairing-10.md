@@ -2,7 +2,6 @@
 id: c1115dny
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/finals-pairing-10
 title: Finals Pairing
 published: null
 column_slug: event-coverage

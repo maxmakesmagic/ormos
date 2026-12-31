@@ -2,7 +2,6 @@
 id: mn3vhzzd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-round-4-justin-greenslate-vs-melyssa-mansur
 title: 'Round 4: Justin Greenslate vs. Melyssa Mansur'
 published: '2002-06-01'
 column_slug: event-coverage

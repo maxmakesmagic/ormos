@@ -2,7 +2,6 @@
 id: nme5s9f5
 kind: event
 lang: en
-path: /en/events/2002/mastersosa02/round-1-panzer-hunter-vs-your-move-games
 title: 'Round 1: Panzer Hunter vs. Your Move Games'
 published: null
 column_slug: null

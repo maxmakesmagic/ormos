@@ -2,7 +2,6 @@
 id: en9gw3hc
 kind: event
 lang: nob
-path: /nob/events/2022/standard-league-2022-08-04/standard-league
 title: Standard League
 published: '2022-08-04'
 column_slug: null

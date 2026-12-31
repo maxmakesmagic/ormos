@@ -2,7 +2,6 @@
 id: h3r2d6mq
 kind: event
 lang: it
-path: /it/events/2016/gpsao16/round-8-pairings
 title: ROUND 8 PAIRINGS
 published: '2016-07-02'
 column_slug: null

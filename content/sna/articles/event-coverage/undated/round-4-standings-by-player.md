@@ -2,7 +2,6 @@
 id: bvzzvmt5
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/round-4-standings-by-player
 title: Round 4 Standings (by Player)
 published: null
 column_slug: event-coverage

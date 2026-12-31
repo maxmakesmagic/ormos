@@ -2,7 +2,6 @@
 id: vtcm0tyw
 kind: event
 lang: it
-path: /it/events/2014/gpmad14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-11-15'
 column_slug: null

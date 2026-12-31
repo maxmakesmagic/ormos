@@ -2,7 +2,6 @@
 id: czmjzyhq
 kind: article
 lang: en
-path: /en/articles/feature/2016/10-12-first-friday-kaladesh-at-friday-night-magic
 title: 'First Friday: Kaladesh at Friday Night Magic'
 published: '2016-10-12'
 column_slug: feature

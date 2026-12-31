@@ -2,7 +2,6 @@
 id: 5711343c
 kind: article
 lang: en
-path: /en/articles/arcana/2013/11-18-looking-ahead
 title: Looking Ahead
 published: '2013-11-18'
 column_slug: arcana

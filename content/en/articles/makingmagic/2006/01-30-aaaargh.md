@@ -2,7 +2,6 @@
 id: 956f4jy2
 kind: article
 lang: en
-path: /en/articles/makingmagic/2006/01-30-aaaargh
 title: Aaaargh!!!
 published: '2006-01-30'
 column_slug: makingmagic

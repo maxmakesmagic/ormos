@@ -2,7 +2,6 @@
 id: 41nfb7fg
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpoka08/pairings-round-11
 title: Pairings Round 11
 published: '2008-11-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: dvfkn6v8
 kind: article
 lang: en
-path: /en/articles/seriousfun/2002/11-05-mana-engineering-for-idiots
 title: Mana Engineering for Idiots
 published: '2002-11-05'
 column_slug: seriousfun

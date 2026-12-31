@@ -2,7 +2,6 @@
 id: p5b7f8v6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-14-draft-1-tom-van-de-logt-and-eugene-harvey
 title: 'Draft 1: Tom van de Logt and Eugene Harvey'
 published: '2002-08-14'
 column_slug: event-coverage

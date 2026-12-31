@@ -2,7 +2,6 @@
 id: b3774taj
 kind: event
 lang: en
-path: /en/events/2016/standard-daily-2016-02-03/standard-daily
 title: Standard Daily
 published: '2016-02-03'
 column_slug: null

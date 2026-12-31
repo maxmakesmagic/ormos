@@ -2,7 +2,6 @@
 id: h44qhf1s
 kind: article
 lang: en
-path: /en/articles/magiconline/2014/03-25-april-phools
 title: April Phool's!
 published: '2014-03-25'
 column_slug: magiconline

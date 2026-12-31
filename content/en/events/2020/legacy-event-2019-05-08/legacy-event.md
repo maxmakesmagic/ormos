@@ -2,7 +2,6 @@
 id: sfpz1rmw
 kind: event
 lang: en
-path: /en/events/2020/legacy-event-2019-05-08/legacy-event
 title: Legacy Event
 published: '2019-05-08'
 column_slug: null

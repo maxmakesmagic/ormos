@@ -2,7 +2,6 @@
 id: 40083kzx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-15-round-14-results
 title: Round 14 Results
 published: '2002-08-15'
 column_slug: event-coverage

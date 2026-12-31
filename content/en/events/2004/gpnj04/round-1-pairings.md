@@ -2,7 +2,6 @@
 id: bjddb89q
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

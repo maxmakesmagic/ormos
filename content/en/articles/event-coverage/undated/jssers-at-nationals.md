@@ -2,7 +2,6 @@
 id: 61pdzvmj
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/jssers-at-nationals
 title: JSS'ers at Nationals
 published: null
 column_slug: event-coverage

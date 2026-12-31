@@ -2,7 +2,6 @@
 id: scdn2a2s
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/03-06-magic-online-announcements-march-6-2018
 title: Magic Online Announcements, March 6, 2018
 published: '2018-03-06'
 column_slug: magiconline

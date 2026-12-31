@@ -2,7 +2,6 @@
 id: bpt7ehk0
 kind: article
 lang: en
-path: /en/articles/feature/2012/04-10-pro-tour-avacyn-restored-invitation-list-finalized
 title: Pro Tour Avacyn Restored Invitation List Finalized
 published: '2012-04-10'
 column_slug: feature

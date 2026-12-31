@@ -2,7 +2,6 @@
 id: yky70s0z
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/04-16-coming-soon-cube-4-booster-sealed-and-classic-product-drafts
 title: 'Coming Soon: Cube, 4-Booster Sealed, and Classic Product Drafts'
 published: '2013-04-16'
 column_slug: magiconline

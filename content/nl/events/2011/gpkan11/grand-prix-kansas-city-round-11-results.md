@@ -2,7 +2,6 @@
 id: 3edj4peg
 kind: event
 lang: nl
-path: /nl/events/2011/gpkan11/grand-prix-kansas-city-round-11-results
 title: Grand Prix Kansas City Round 11 Results
 published: '2011-06-19'
 column_slug: null

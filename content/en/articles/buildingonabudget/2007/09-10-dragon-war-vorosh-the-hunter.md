@@ -2,7 +2,6 @@
 id: 0xrdwvw0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2007/09-10-dragon-war-vorosh-the-hunter
 title: 'Dragon War: Vorosh, the Hunter'
 published: '2007-09-10'
 column_slug: buildingonabudget

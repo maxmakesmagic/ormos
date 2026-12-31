@@ -2,7 +2,6 @@
 id: kebhsrr4
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2010/02-13-grand-prixoakland-round-7-standings
 title: 'Grand Prix–Oakland: Round 7 Standings'
 published: '2010-02-13'
 column_slug: event-coverage

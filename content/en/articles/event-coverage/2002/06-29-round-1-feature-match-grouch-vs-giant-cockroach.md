@@ -2,7 +2,6 @@
 id: t9m4e1av
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-29-round-1-feature-match-grouch-vs-giant-cockroach
 title: 'Round 1 Feature Match: Grouch vs. Giant Cockroach'
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bkbp0pkt
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2011/10-19-stalking-stalkers
 title: Stalking Stalkers
 published: '2011-10-19'
 column_slug: buildingonabudget

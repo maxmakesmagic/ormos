@@ -2,7 +2,6 @@
 id: t12jn57b
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/11-28-followed-footsteps-dimirs-pitter-patter
 title: 'Followed Footsteps: Dimir’s Pitter-Patter'
 published: '2005-11-28'
 column_slug: buildingonabudget

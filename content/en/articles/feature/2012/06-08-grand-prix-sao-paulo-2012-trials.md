@@ -2,7 +2,6 @@
 id: mmznwn2d
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-08-grand-prix-sao-paulo-2012-trials
 title: Grand Prix Sao Paulo 2012 Trials
 published: '2012-06-08'
 column_slug: feature

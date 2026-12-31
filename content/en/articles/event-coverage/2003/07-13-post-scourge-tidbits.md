@@ -2,7 +2,6 @@
 id: nvk754z0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-post-scourge-tidbits
 title: Post-Scourge Tidbits
 published: '2003-07-13'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2m9xqyq4
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-round-9-number-one-card
 title: 'Pro Tour–Austin Round 9: Number One Card'
 published: '2009-10-17'
 column_slug: null

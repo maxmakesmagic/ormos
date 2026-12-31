@@ -2,7 +2,6 @@
 id: 12hrg2gt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/07-01-grand-prix-sao-paulo
 title: Grand Prix São Paulo
 published: '2016-07-01'
 column_slug: event-coverage

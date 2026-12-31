@@ -2,7 +2,6 @@
 id: y1dn0h6n
 kind: article
 lang: en
-path: /en/articles/arcana/2014/03-19-thats-all-catfolks
 title: That's All Catfolks
 published: '2014-03-19'
 column_slug: arcana

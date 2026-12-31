@@ -2,7 +2,6 @@
 id: yw74233c
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2005/06-10-poll-position
 title: Poll Position
 published: '2005-06-10'
 column_slug: latestdevelopments

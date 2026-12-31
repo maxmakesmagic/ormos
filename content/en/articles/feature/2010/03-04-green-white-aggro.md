@@ -2,7 +2,6 @@
 id: 4pbymszr
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-04-green-white-aggro
 title: Green-White Aggro
 published: '2010-03-04'
 column_slug: feature

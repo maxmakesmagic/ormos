@@ -2,7 +2,6 @@
 id: 900kheb3
 kind: article
 lang: en
-path: /en/articles/arcana/2010/04-28-rise-of-the-eldrazi-basic-lands
 title: Rise of the Eldrazi Basic Lands
 published: '2010-04-28'
 column_slug: arcana

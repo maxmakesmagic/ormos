@@ -2,7 +2,6 @@
 id: 3datc4v8
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-01-t-shirt-and-pin-promotion
 title: T-Shirt and Pin Promotion
 published: '2013-08-01'
 column_slug: arcana

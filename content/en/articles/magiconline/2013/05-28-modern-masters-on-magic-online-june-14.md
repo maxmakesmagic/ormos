@@ -2,7 +2,6 @@
 id: y9hhqwk9
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/05-28-modern-masters-on-magic-online-june-14
 title: Modern Masters on Magic Online June 14
 published: '2013-05-28'
 column_slug: magiconline

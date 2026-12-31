@@ -2,7 +2,6 @@
 id: 4vt66zhn
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-washington-d-c-game-empire-vs-thl-draft
 title: Pro Tour - Washington D.C.Game Empire vs. THL Draft
 published: '2000-01-01'
 column_slug: feature

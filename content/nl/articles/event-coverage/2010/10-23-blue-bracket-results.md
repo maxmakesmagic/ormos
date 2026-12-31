@@ -2,7 +2,6 @@
 id: 20v4h1sd
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/10-23-blue-bracket-results
 title: Blue Bracket - Results
 published: '2010-10-23'
 column_slug: event-coverage

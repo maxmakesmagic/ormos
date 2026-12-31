@@ -2,7 +2,6 @@
 id: r3g93ms4
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2000/01-01-gateway-round-3-results
 title: Gateway Round 3 Results
 published: '2000-01-01'
 column_slug: event-coverage

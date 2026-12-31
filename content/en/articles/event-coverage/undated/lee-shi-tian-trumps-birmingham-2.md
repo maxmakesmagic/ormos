@@ -2,7 +2,6 @@
 id: 8gtv0jmb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/lee-shi-tian-trumps-birmingham-2
 title: Lee Shi Tian Trumps Birmingham
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: vacmc9cm
 kind: event
 lang: de
-path: /de/events/2016/gplil16/round-5-standings
 title: ROUND 5 STANDINGS
 published: '2016-08-24'
 column_slug: null

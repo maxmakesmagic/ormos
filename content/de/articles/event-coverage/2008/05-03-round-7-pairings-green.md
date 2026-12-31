@@ -2,7 +2,6 @@
 id: nyy8dyyw
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/05-03-round-7-pairings-green
 title: Round 7 Pairings (Green)
 published: '2008-05-03'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pqkjxkr0
 kind: article
 lang: en
-path: /en/articles/selecting10e/2006/06-14-selecting-tenth-edition
 title: Selecting Tenth Edition
 published: '2006-06-14'
 column_slug: selecting10e

@@ -2,7 +2,6 @@
 id: akf7p5zd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-16-team-draft-round-1-germany-vs-argentina
 title: 'Team Draft Round 1: Germany vs. Argentina'
 published: '2002-08-16'
 column_slug: event-coverage

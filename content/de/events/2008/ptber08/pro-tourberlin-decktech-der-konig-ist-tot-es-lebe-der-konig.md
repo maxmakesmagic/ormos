@@ -2,7 +2,6 @@
 id: pngbb8kd
 kind: event
 lang: de
-path: /de/events/2008/ptber08/pro-tourberlin-decktech-der-konig-ist-tot-es-lebe-der-konig
 title: 'Pro Tour–Berlin Decktech: Der König ist tot, es lebe der König!'
 published: null
 column_slug: null

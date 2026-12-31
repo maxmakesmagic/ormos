@@ -2,7 +2,6 @@
 id: xfvjrvcs
 kind: event
 lang: en
-path: /en/events/2020/gplyo17/highlights-of-grand-prix-lyon
 title: Highlights of Grand Prix Lyon
 published: '2017-11-26'
 column_slug: null

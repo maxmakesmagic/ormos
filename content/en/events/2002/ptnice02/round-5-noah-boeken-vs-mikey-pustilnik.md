@@ -2,7 +2,6 @@
 id: n33fdt50
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-5-noah-boeken-vs-mikey-pustilnik
 title: 'Round 5: Noah Boeken vs. Mikey Pustilnik'
 published: null
 column_slug: null

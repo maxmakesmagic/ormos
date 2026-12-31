@@ -2,7 +2,6 @@
 id: 8n1svmd3
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/final-standings
 title: Final Standings
 published: '2010-08-22'
 column_slug: null

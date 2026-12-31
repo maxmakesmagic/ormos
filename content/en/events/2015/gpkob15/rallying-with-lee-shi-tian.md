@@ -2,7 +2,6 @@
 id: b03m0s4h
 kind: event
 lang: en
-path: /en/events/2015/gpkob15/rallying-with-lee-shi-tian
 title: Rallying with Lee Shi Tian
 published: '2015-11-22'
 column_slug: null

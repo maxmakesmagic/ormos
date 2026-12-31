@@ -2,7 +2,6 @@
 id: 1p3gvkrb
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2013/06-10-angry-angry-zombies
 title: Angry Angry Zombies
 published: '2013-06-10'
 column_slug: from-the-lab

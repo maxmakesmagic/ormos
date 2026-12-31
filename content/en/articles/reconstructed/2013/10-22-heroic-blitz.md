@@ -2,7 +2,6 @@
 id: 1jg2qqw1
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/10-22-heroic-blitz
 title: Heroic Blitz
 published: '2013-10-22'
 column_slug: reconstructed

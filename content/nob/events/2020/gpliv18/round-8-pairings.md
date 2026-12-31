@@ -2,7 +2,6 @@
 id: 3mp8zkw9
 kind: event
 lang: nob
-path: /nob/events/2020/gpliv18/round-8-pairings
 title: Round 8 Pairings
 published: '2018-12-06'
 column_slug: null

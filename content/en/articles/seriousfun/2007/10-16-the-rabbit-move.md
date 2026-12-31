@@ -2,7 +2,6 @@
 id: vvpbmzhv
 kind: article
 lang: en
-path: /en/articles/seriousfun/2007/10-16-the-rabbit-move
 title: The Rabbit Move
 published: '2007-10-16'
 column_slug: seriousfun

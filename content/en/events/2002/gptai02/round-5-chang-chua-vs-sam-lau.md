@@ -2,7 +2,6 @@
 id: zy654ebm
 kind: event
 lang: en
-path: /en/events/2002/gptai02/round-5-chang-chua-vs-sam-lau
 title: 'Round 5: Chang Chua vs. Sam Lau'
 published: null
 column_slug: null

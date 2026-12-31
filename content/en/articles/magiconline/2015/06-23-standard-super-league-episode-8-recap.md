@@ -2,7 +2,6 @@
 id: 2xwjz043
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/06-23-standard-super-league-episode-8-recap
 title: Standard Super League Episode 8 Recap
 published: '2015-06-23'
 column_slug: magiconline

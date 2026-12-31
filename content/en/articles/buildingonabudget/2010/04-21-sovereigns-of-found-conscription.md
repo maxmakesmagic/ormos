@@ -2,7 +2,6 @@
 id: q2448kks
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2010/04-21-sovereigns-of-found-conscription
 title: Sovereigns of Found Conscription
 published: '2010-04-21'
 column_slug: buildingonabudget

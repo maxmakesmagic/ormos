@@ -2,7 +2,6 @@
 id: c08r011m
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-28-round-2-standings
 title: ROUND 2 STANDINGS
 published: '2014-06-28'
 column_slug: feature

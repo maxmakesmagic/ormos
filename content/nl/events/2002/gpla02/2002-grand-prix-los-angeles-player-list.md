@@ -2,7 +2,6 @@
 id: a5khmvk9
 kind: event
 lang: nl
-path: /nl/events/2002/gpla02/2002-grand-prix-los-angeles-player-list
 title: 2002 Grand Prix Los Angeles Player List
 published: null
 column_slug: null

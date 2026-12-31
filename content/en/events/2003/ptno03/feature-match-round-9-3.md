@@ -2,7 +2,6 @@
 id: zd48xeaz
 kind: event
 lang: en
-path: /en/events/2003/ptno03/feature-match-round-9-3
 title: 'Feature Match - Round 9:'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: csg8kmxm
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-teams-round-3-germany-vs-united-states
 title: 'Teams Round 3: Germany vs. United States'
 published: '2000-01-01'
 column_slug: feature

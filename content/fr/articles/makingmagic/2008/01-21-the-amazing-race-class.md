@@ -2,7 +2,6 @@
 id: 82gnzb5s
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2008/01-21-the-amazing-race-class
 title: L’épique mise en place de l’efficace système race/classe
 published: '2008-01-21'
 column_slug: makingmagic

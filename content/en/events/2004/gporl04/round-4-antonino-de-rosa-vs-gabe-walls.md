@@ -2,7 +2,6 @@
 id: 2dabbm80
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-4-antonino-de-rosa-vs-gabe-walls
 title: 'Round 4: Antonino De Rosa vs. Gabe Walls'
 published: null
 column_slug: null

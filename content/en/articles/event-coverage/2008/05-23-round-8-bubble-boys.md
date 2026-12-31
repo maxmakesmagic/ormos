@@ -2,7 +2,6 @@
 id: 86mc8khk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-round-8-bubble-boys
 title: 'Round 8: Bubble Boys'
 published: '2008-05-23'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2bsv78yk
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-13-round-11-pairings-2
 title: Round 11 Pairings
 published: '2003-07-13'
 column_slug: event-coverage

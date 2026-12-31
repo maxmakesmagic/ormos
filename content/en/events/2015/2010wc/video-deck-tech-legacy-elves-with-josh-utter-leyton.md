@@ -2,7 +2,6 @@
 id: 07dmsd26
 kind: event
 lang: en
-path: /en/events/2015/2010wc/video-deck-tech-legacy-elves-with-josh-utter-leyton
 title: 'Video Deck Tech: Legacy Elves with Josh Utter-Leyton'
 published: '2010-12-11'
 column_slug: null

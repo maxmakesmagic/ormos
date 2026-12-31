@@ -2,7 +2,6 @@
 id: kbr9gbp0
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/04-06-community-cup-constructed-formats
 title: Community Cup Constructed Formats
 published: '2010-04-06'
 column_slug: magiconline

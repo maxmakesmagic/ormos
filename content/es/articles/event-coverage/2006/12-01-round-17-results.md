@@ -2,7 +2,6 @@
 id: zazcjsth
 kind: event
 lang: es
-path: /es/articles/event-coverage/2006/12-01-round-17-results
 title: Round 17 Results
 published: '2006-12-01'
 column_slug: event-coverage

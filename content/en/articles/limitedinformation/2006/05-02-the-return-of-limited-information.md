@@ -2,7 +2,6 @@
 id: ajtnj5ec
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2006/05-02-the-return-of-limited-information
 title: The Return of Limited Information
 published: '2006-05-02'
 column_slug: limitedinformation

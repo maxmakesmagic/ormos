@@ -2,7 +2,6 @@
 id: m527vn69
 kind: article
 lang: en
-path: /en/articles/arcana/2008/11-26-wallpaper-of-the-week-crumbling-necropolis
 title: 'Wallpaper of the Week: Crumbling Necropolis'
 published: '2008-11-26'
 column_slug: arcana

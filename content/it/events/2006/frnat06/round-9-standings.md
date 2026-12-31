@@ -2,7 +2,6 @@
 id: yavvy40k
 kind: event
 lang: it
-path: /it/events/2006/frnat06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

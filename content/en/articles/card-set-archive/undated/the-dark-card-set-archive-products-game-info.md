@@ -2,7 +2,6 @@
 id: 7fbyzem7
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/the-dark-card-set-archive-products-game-info
 title: THE DARK - CARD SET ARCHIVE – PRODUCTS – GAME INFO
 published: null
 column_slug: card-set-archive

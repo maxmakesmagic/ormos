@@ -2,7 +2,6 @@
 id: 149pkr8k
 kind: article
 lang: en
-path: /en/articles/magiconline/2005/12-05-mirage-a-new-era-for-magic-online
 title: Mirage – A New Era for Magic Online
 published: '2005-12-05'
 column_slug: magiconline

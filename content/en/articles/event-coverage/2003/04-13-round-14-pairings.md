@@ -2,7 +2,6 @@
 id: xyfy8jb1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/04-13-round-14-pairings
 title: Round 14 Pairings
 published: '2003-04-13'
 column_slug: event-coverage

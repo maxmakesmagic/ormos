@@ -2,7 +2,6 @@
 id: 4nhxfdfx
 kind: event
 lang: en
-path: /en/events/2019/2019mc6/mythic-championship-vi-final-standings
 title: Mythic Championship VI Final Standings
 published: '2019-11-13'
 column_slug: null

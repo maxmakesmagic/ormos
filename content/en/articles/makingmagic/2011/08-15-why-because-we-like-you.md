@@ -2,7 +2,6 @@
 id: 4tkeap0y
 kind: article
 lang: en
-path: /en/articles/makingmagic/2011/08-15-why-because-we-like-you
 title: Why? Because We Like You
 published: '2011-08-15'
 column_slug: makingmagic

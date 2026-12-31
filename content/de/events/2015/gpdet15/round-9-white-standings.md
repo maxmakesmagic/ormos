@@ -2,7 +2,6 @@
 id: c1v7mgtg
 kind: event
 lang: de
-path: /de/events/2015/gpdet15/round-9-white-standings
 title: ROUND 9 WHITE STANDINGS
 published: '2015-08-15'
 column_slug: null

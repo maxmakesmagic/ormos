@@ -2,7 +2,6 @@
 id: qax0zkg4
 kind: event
 lang: jav
-path: /jav/events/2007/ptgen07/day-2-player-list
 title: Day 2 Player List
 published: null
 column_slug: null

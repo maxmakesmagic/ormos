@@ -2,7 +2,6 @@
 id: jtkx84ea
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/05-29-round-6-results
 title: Round 6 Results
 published: '2004-05-29'
 column_slug: event-coverage

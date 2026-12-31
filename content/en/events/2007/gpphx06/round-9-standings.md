@@ -2,7 +2,6 @@
 id: j3nhct39
 kind: event
 lang: en
-path: /en/events/2007/gpphx06/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

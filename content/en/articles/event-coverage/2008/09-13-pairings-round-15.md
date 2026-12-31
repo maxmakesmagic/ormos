@@ -2,7 +2,6 @@
 id: kz2b5amf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/09-13-pairings-round-15
 title: Pairings Round 15
 published: '2008-09-13'
 column_slug: event-coverage

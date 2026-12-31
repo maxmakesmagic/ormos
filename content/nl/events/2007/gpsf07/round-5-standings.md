@@ -2,7 +2,6 @@
 id: n1akx8qp
 kind: event
 lang: nl
-path: /nl/events/2007/gpsf07/round-5-standings
 title: Round 5 Standings
 published: null
 column_slug: null

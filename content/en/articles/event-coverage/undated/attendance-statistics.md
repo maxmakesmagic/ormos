@@ -2,7 +2,6 @@
 id: r1c6pjge
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/attendance-statistics
 title: Attendance Statistics
 published: null
 column_slug: event-coverage

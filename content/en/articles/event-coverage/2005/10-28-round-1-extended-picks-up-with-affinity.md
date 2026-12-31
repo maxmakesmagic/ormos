@@ -2,7 +2,6 @@
 id: 2k8bvkzs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/10-28-round-1-extended-picks-up-with-affinity
 title: 'Round 1: Extended Picks Up With Affinity'
 published: '2005-10-28'
 column_slug: event-coverage

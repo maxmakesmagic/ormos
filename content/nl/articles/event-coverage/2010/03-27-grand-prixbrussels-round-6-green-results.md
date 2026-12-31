@@ -2,7 +2,6 @@
 id: 3mwrwkx4
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2010/03-27-grand-prixbrussels-round-6-green-results
 title: 'Grand Prix–Brussels: Round 6 Green Results'
 published: '2010-03-27'
 column_slug: event-coverage

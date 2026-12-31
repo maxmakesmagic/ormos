@@ -2,7 +2,6 @@
 id: gwekw5pk
 kind: event
 lang: en
-path: /en/events/2004/gporl04/round-12-milton-figueroa-vs-osyp-lebedowicz
 title: 'Round 12: Milton Figueroa vs. Osyp Lebedowicz'
 published: null
 column_slug: null

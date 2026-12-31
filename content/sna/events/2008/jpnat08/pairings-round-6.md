@@ -2,7 +2,6 @@
 id: c2e4t417
 kind: event
 lang: sna
-path: /sna/events/2008/jpnat08/pairings-round-6
 title: Pairings Round 6
 published: '2008-09-13'
 column_slug: null

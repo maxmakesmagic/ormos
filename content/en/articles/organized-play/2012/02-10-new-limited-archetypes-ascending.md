@@ -2,7 +2,6 @@
 id: ms8tqvtp
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/02-10-new-limited-archetypes-ascending
 title: New Limited Archetypes Ascending
 published: '2012-02-10'
 column_slug: organized-play

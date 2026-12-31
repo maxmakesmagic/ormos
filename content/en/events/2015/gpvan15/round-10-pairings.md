@@ -2,7 +2,6 @@
 id: ashqwccp
 kind: event
 lang: en
-path: /en/events/2015/gpvan15/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2015-02-23'
 column_slug: null

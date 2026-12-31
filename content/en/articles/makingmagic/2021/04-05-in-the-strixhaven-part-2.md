@@ -2,7 +2,6 @@
 id: pg11pggx
 kind: article
 lang: en
-path: /en/articles/makingmagic/2021/04-05-in-the-strixhaven-part-2
 title: In the Strixhaven, Part 2
 published: '2021-04-05'
 column_slug: makingmagic

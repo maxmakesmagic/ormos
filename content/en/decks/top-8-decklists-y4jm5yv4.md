@@ -2,7 +2,6 @@
 id: y4jm5yv4
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-y4jm5yv4
 title: TOP 8 DECKLISTS
 published: 2016-03-20
 event_code: null

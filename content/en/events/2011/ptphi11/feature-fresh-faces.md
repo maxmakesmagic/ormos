@@ -2,7 +2,6 @@
 id: smyqhy4d
 kind: event
 lang: en
-path: /en/events/2011/ptphi11/feature-fresh-faces
 title: 'Feature: Fresh Faces'
 published: '2011-09-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f3256pqr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/04-28-block-big-mana
 title: Block Big Mana
 published: '2009-04-28'
 column_slug: daily-deck

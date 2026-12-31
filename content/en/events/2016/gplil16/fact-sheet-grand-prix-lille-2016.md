@@ -2,7 +2,6 @@
 id: ycxrw58j
 kind: event
 lang: en
-path: /en/events/2016/gplil16/fact-sheet-grand-prix-lille-2016
 title: FACT SHEET GRAND PRIX LILLE 2016
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: had11vj8
 kind: event
 lang: en
-path: /en/events/2015/vintage-daily-2015-09-27/vintage-daily
 title: Vintage Daily
 published: '2015-09-27'
 column_slug: null

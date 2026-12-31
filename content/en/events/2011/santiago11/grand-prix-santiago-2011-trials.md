@@ -2,7 +2,6 @@
 id: ss2esqnm
 kind: event
 lang: en
-path: /en/events/2011/santiago11/grand-prix-santiago-2011-trials
 title: Grand Prix Santiago 2011 Trials
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rfmagffg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/06-01-top-8-profile-hiroki-okamoto
 title: Top 8 Profile：Hiroki Okamoto
 published: '2002-06-01'
 column_slug: event-coverage

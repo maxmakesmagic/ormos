@@ -2,7 +2,6 @@
 id: 7z12ynq3
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-tezzeret
 title: TEZZERET
 published: '2013-09-18'
 column_slug: feature

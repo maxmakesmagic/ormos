@@ -2,7 +2,6 @@
 id: v7993s9q
 kind: article
 lang: en
-path: /en/articles/arcana/2013/08-19-from-the-vault-twenty-packaging-2
 title: 'From The Vault: Twenty Packaging'
 published: '2013-08-19'
 column_slug: arcana

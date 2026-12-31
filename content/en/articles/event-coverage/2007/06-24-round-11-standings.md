@@ -2,7 +2,6 @@
 id: 8k36bnz6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-24-round-11-standings
 title: Round 11 Standings
 published: '2007-06-24'
 column_slug: event-coverage

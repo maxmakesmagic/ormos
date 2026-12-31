@@ -2,7 +2,6 @@
 id: s22e01nj
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/11-30-world-class
 title: World Class
 published: '2017-11-30'
 column_slug: magic-story

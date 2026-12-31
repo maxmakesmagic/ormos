@@ -2,7 +2,6 @@
 id: xbxjxnme
 kind: article
 lang: en
-path: /en/articles/makingmagic/2005/02-21-design-of-the-times
 title: Design of the Times
 published: '2005-02-21'
 column_slug: makingmagic

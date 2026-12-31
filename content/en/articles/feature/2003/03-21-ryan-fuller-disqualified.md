@@ -2,7 +2,6 @@
 id: s6v5g04p
 kind: article
 lang: en
-path: /en/articles/feature/2003/03-21-ryan-fuller-disqualified
 title: Ryan Fuller Disqualified
 published: '2003-03-21'
 column_slug: feature

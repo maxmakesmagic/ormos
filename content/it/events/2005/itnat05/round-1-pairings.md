@@ -2,7 +2,6 @@
 id: cbhqen1k
 kind: event
 lang: it
-path: /it/events/2005/itnat05/round-1-pairings
 title: Round 1 Pairings
 published: null
 column_slug: null

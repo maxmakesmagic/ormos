@@ -2,7 +2,6 @@
 id: 35669mjb
 kind: event
 lang: de
-path: /de/articles/event-coverage/2017/06-15-round-6-standings
 title: ROUND 6 STANDINGS
 published: '2017-06-15'
 column_slug: event-coverage

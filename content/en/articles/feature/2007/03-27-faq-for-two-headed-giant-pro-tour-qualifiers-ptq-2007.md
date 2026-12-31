@@ -2,7 +2,6 @@
 id: xnta411v
 kind: article
 lang: en
-path: /en/articles/feature/2007/03-27-faq-for-two-headed-giant-pro-tour-qualifiers-ptq-2007
 title: FAQ for Two-Headed Giant Pro Tour Qualifiers (PTQ) 2007
 published: '2007-03-27'
 column_slug: feature

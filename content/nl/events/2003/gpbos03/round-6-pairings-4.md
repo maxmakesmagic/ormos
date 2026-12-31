@@ -2,7 +2,6 @@
 id: px9xpn84
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-6-pairings-4
 title: Round 6 Pairings
 published: null
 column_slug: null

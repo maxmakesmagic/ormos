@@ -2,7 +2,6 @@
 id: kf9dctsf
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-semifinals-end-of-the-line
 title: 'Pro Tour–San Diego Semifinals: End of the Line'
 published: '2010-02-21'
 column_slug: null

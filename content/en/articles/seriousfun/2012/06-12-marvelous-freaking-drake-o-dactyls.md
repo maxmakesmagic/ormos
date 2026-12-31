@@ -2,7 +2,6 @@
 id: 0214empt
 kind: article
 lang: en
-path: /en/articles/seriousfun/2012/06-12-marvelous-freaking-drake-o-dactyls
 title: Marvelous Freaking Drake-o-dactyls
 published: '2012-06-12'
 column_slug: seriousfun

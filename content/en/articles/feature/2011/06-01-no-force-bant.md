@@ -2,7 +2,6 @@
 id: 2crkvbqa
 kind: article
 lang: en
-path: /en/articles/feature/2011/06-01-no-force-bant
 title: No-Force Bant
 published: '2011-06-01'
 column_slug: feature

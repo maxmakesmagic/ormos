@@ -2,7 +2,6 @@
 id: szav0mty
 kind: event
 lang: nob
-path: /nob/events/2019/competitive-standard-constructed-league-2019-02-14/competitive-standard-constructed-league
 title: Competitive Standard Constructed League
 published: '2019-02-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: btn4gsqj
 kind: article
 lang: en
-path: /en/articles/arcana/2004/02-16-the-symbol-of-phyrexia
 title: The symbol of Phyrexia
 published: '2004-02-16'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: 95b3wt2j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-benny-wong
 title: Benny Wong
 published: '2000-01-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: pypamr01
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-bursting-the-bubble
 title: BURSTING THE BUBBLE
 published: '2014-06-29'
 column_slug: feature

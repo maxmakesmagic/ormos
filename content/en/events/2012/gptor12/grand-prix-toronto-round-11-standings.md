@@ -2,7 +2,6 @@
 id: fkdq56yg
 kind: event
 lang: en
-path: /en/events/2012/gptor12/grand-prix-toronto-round-11-standings
 title: Grand Prix Toronto Round 11 Standings
 published: '2012-12-08'
 column_slug: null

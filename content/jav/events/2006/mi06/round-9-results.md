@@ -2,7 +2,6 @@
 id: s0y38s9z
 kind: event
 lang: jav
-path: /jav/events/2006/mi06/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

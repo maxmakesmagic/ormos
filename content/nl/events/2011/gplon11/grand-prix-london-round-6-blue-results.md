@@ -2,7 +2,6 @@
 id: f4e2h4qg
 kind: event
 lang: nl
-path: /nl/events/2011/gplon11/grand-prix-london-round-6-blue-results
 title: Grand Prix London Round 6 Blue Results
 published: '2011-04-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9ywnjs3a
 kind: event
 lang: en
-path: /en/events/2017/2017natus/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-10-15'
 column_slug: null

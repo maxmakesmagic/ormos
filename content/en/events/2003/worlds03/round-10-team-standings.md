@@ -2,7 +2,6 @@
 id: 0tzq0hdh
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-10-team-standings
 title: Round 10 Team Standings
 published: null
 column_slug: null

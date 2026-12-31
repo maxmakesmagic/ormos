@@ -2,7 +2,6 @@
 id: t4fc50jj
 kind: article
 lang: en
-path: /en/articles/deconstructing-famous-decks/2002/04-03-deconstructing-ponza
 title: Deconstructing Ponza
 published: '2002-04-03'
 column_slug: deconstructing-famous-decks

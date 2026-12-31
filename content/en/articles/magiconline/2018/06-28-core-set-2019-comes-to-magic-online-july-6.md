@@ -2,7 +2,6 @@
 id: 4cstyvc5
 kind: article
 lang: en
-path: /en/articles/magiconline/2018/06-28-core-set-2019-comes-to-magic-online-july-6
 title: Core Set 2019 Comes to Magic Online July 6
 published: '2018-06-28'
 column_slug: magiconline

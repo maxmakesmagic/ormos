@@ -2,7 +2,6 @@
 id: 79tqezx1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-pro-tour-chicago-top-8-decklists
 title: Pro Tour Chicago Top 8 Decklists
 published: '2000-01-01'
 column_slug: event-coverage

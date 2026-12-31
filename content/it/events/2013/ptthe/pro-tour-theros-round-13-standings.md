@@ -2,7 +2,6 @@
 id: 8ss49z8f
 kind: event
 lang: it
-path: /it/events/2013/ptthe/pro-tour-theros-round-13-standings
 title: Pro Tour Theros Round 13 Standings
 published: '2013-10-12'
 column_slug: null

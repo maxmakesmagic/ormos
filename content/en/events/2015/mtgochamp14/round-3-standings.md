@@ -2,7 +2,6 @@
 id: v73k7z3w
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-05-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: m3g5bw3m
 kind: article
 lang: en
-path: /en/articles/arcana/2008/09-09-wandering-headdress
 title: Wandering Headdress
 published: '2008-09-09'
 column_slug: arcana

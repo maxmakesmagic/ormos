@@ -2,7 +2,6 @@
 id: zxz4fyqd
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2014/06-02-card-of-the-day-june-2014
 title: Card of the Day - June, 2014
 published: '2014-06-02'
 column_slug: cardoftheday

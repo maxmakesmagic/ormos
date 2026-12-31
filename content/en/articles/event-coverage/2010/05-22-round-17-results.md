@@ -2,7 +2,6 @@
 id: m75yp0ge
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-22-round-17-results
 title: Round 17 Results
 published: '2010-05-22'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: bqrdy9ke
 kind: article
 lang: en
-path: /en/articles/feature/2005/10-10-urban-flavor
 title: Urban Flavor
 published: '2005-10-10'
 column_slug: feature

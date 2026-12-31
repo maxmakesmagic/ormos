@@ -2,7 +2,6 @@
 id: x22vj8bd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-03-round-6-results
 title: Round 6 Results
 published: '2010-09-03'
 column_slug: event-coverage

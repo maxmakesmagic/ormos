@@ -2,7 +2,6 @@
 id: tga598xq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/barberos-brutes-beat-down-brazil
 title: Barbero's Brutes Beat Down Brazil!
 published: null
 column_slug: event-coverage

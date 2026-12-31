@@ -2,7 +2,6 @@
 id: yf4sh57j
 kind: event
 lang: en
-path: /en/events/2020/gpokc17/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-12-10'
 column_slug: null

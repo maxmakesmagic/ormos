@@ -2,7 +2,6 @@
 id: bjmx4y66
 kind: deck
 lang: en
-path: /en/decks/day-1-undefeated-decklists-bjmx4y66
 title: Day 1 Undefeated Decklists
 published: 2016-05-01
 event_code: null

@@ -2,7 +2,6 @@
 id: x4tgac42
 kind: event
 lang: tgl
-path: /tgl/events/2016/gptok16/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2016-05-07'
 column_slug: null

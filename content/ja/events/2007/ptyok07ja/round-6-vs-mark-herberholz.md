@@ -2,7 +2,6 @@
 id: 9xkdb4vg
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/round-6-vs-mark-herberholz
 title: 'Round 6 : 有田 隆一（東京） vs. Mark Herberholz（アメリカ）'
 published: null
 column_slug: null

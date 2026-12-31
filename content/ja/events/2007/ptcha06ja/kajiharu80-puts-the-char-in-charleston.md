@@ -2,7 +2,6 @@
 id: n2msqcd3
 kind: event
 lang: ja
-path: /ja/events/2007/ptcha06ja/kajiharu80-puts-the-char-in-charleston
 title: Kajiharu80 puts the Char in Charleston!
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: fb427sj3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-01-2012-world-magic-cup-qualifier-top-8-standard-decklists
 title: 2012 World Magic Cup Qualifier Top 8 Standard Decklists
 published: '2012-08-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: qgsvjd32
 kind: article
 lang: en
-path: /en/articles/feature/2011/02-28-draft-simulator-02-28-2011
 title: 'Draft Simulator: 02/28/2011'
 published: '2011-02-28'
 column_slug: feature

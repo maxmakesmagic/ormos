@@ -2,7 +2,6 @@
 id: ex3rbkrf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/11-01-pro-tourberlin-round-14-legen-wait-for-it-dary
 title: 'Pro Tour–Berlin Round 14: Legen...wait for it...dary'
 published: '2008-11-01'
 column_slug: event-coverage

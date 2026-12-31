@@ -2,7 +2,6 @@
 id: vp8mn9zq
 kind: article
 lang: en
-path: /en/articles/feature/2002/04-23-grand-prix-sao-paulo
 title: Grand Prix - São Paulo
 published: '2002-04-23'
 column_slug: feature

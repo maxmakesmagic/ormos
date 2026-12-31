@@ -2,7 +2,6 @@
 id: qdz4d65w
 kind: event
 lang: nl
-path: /nl/events/2009/gprot09/grand-prix-rotterdam-round-3-pairings-green-bracket
 title: 'Grand-Prix Rotterdam: Round 3 Pairings (Green Bracket)'
 published: '2009-02-21'
 column_slug: null

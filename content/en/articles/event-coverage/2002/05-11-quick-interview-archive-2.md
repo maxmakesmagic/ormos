@@ -2,7 +2,6 @@
 id: m4kc4wrg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-11-quick-interview-archive-2
 title: Quick Interview Archive
 published: '2002-05-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: c76xqxxf
 kind: article
 lang: en
-path: /en/articles/feature/2017/05-23-whats-in-store-owning-your-own-lgs
 title: What's In Store? | Owning Your Own LGS
 published: '2017-05-23'
 column_slug: feature

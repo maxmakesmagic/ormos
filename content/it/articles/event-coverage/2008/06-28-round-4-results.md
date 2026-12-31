@@ -2,7 +2,6 @@
 id: 81kv1g0x
 kind: event
 lang: it
-path: /it/articles/event-coverage/2008/06-28-round-4-results
 title: Round 4 Results
 published: '2008-06-28'
 column_slug: event-coverage

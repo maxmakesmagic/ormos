@@ -2,7 +2,6 @@
 id: q624f64h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-top-8-interview-will-copeman
 title: 'Top 8 Interview: Will Copeman'
 published: '2015-12-16'
 column_slug: event-coverage

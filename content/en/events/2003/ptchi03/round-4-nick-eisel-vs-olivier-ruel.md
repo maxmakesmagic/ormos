@@ -2,7 +2,6 @@
 id: ybfgjjxp
 kind: event
 lang: en
-path: /en/events/2003/ptchi03/round-4-nick-eisel-vs-olivier-ruel
 title: 'Round 4: Nick Eisel vs. Olivier Ruel'
 published: null
 column_slug: null

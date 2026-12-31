@@ -2,7 +2,6 @@
 id: 7aj13vkm
 kind: event
 lang: en
-path: /en/events/2011/amsterdam11/grand-prix-amsterdam-event-information
 title: Grand Prix Amsterdam Event Information
 published: '2011-07-06'
 column_slug: null

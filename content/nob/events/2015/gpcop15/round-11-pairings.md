@@ -2,7 +2,6 @@
 id: cy9a8vas
 kind: event
 lang: nob
-path: /nob/events/2015/gpcop15/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2015-06-21'
 column_slug: null

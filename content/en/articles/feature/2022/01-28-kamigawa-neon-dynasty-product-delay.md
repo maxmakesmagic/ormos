@@ -2,7 +2,6 @@
 id: 0srsek84
 kind: article
 lang: en
-path: /en/articles/feature/2022/01-28-kamigawa-neon-dynasty-product-delay
 title: 'Kamigawa: Neon Dynasty Product Delay'
 published: '2022-01-28'
 column_slug: feature

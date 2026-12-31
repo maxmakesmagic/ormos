@@ -2,7 +2,6 @@
 id: e98qxdvx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/randy-buehler-hall-of-fame-top-players
 title: RANDY BUEHLER - HALL OF FAME - TOP PLAYERS
 published: null
 column_slug: event-coverage

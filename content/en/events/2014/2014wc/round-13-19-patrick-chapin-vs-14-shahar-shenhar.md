@@ -2,7 +2,6 @@
 id: x76z7xz2
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-13-19-patrick-chapin-vs-14-shahar-shenhar
 title: 'ROUND 13: (19) PATRICK CHAPIN VS. (14) SHAHAR SHENHAR'
 published: '2014-12-03'
 column_slug: null

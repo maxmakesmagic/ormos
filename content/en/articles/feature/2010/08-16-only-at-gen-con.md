@@ -2,7 +2,6 @@
 id: nxrme39g
 kind: article
 lang: en
-path: /en/articles/feature/2010/08-16-only-at-gen-con
 title: Only at Gen Con
 published: '2010-08-16'
 column_slug: feature

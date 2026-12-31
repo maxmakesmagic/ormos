@@ -2,7 +2,6 @@
 id: 8bs3d6s3
 kind: event
 lang: en
-path: /en/events/2012/ptavr12/feature-planeswalkers-in-innistrad-block-constructed
 title: 'Feature: Planeswalkers in Innistrad Block Constructed'
 published: '2012-05-11'
 column_slug: null

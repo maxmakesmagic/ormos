@@ -2,7 +2,6 @@
 id: ceg00kb2
 kind: article
 lang: en
-path: /en/articles/feature/2022/06-17-social-play-opportunities-in-d-d-and-magic-the-gathering
 title: 'Social Play Opportunities in D&D and Magic: The Gathering'
 published: '2022-06-17'
 column_slug: feature

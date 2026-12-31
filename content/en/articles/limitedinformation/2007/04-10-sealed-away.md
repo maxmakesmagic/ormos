@@ -2,7 +2,6 @@
 id: e8r8zn9q
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/04-10-sealed-away
 title: Sealed Away
 published: '2007-04-10'
 column_slug: limitedinformation

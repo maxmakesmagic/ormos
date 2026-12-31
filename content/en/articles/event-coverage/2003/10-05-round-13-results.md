@@ -2,7 +2,6 @@
 id: t8jf8qcf
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/10-05-round-13-results
 title: Round 13 Results
 published: '2003-10-05'
 column_slug: event-coverage

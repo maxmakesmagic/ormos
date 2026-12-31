@@ -2,7 +2,6 @@
 id: 5rrag3k5
 kind: event
 lang: en
-path: /en/events/2015/standard-champ-qual-2015-06-26-0/standard-champ-qual
 title: Standard Champ Qual
 published: '2015-06-26'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9rm5yqy9
 kind: event
 lang: es
-path: /es/events/2015/gpmex2015/round-5-results
 title: ROUND 5 RESULTS
 published: '2015-01-31'
 column_slug: null

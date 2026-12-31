@@ -2,7 +2,6 @@
 id: pmadgew6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-13-2002-magic-invitational-photo-coverage
 title: 2002 Magic Invitational Photo Coverage
 published: '2002-09-13'
 column_slug: event-coverage

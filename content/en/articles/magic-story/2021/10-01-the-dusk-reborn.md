@@ -2,7 +2,6 @@
 id: szrhr46p
 kind: article
 lang: en
-path: /en/articles/magic-story/2021/10-01-the-dusk-reborn
 title: The Dusk Reborn
 published: '2021-10-01'
 column_slug: magic-story

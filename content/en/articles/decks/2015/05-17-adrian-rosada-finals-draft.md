@@ -2,7 +2,6 @@
 id: 28r16bh5
 kind: article
 lang: en
-path: /en/articles/decks/2015/05-17-adrian-rosada-finals-draft
 title: Adrian Rosada - Finals Draft
 published: '2015-05-17'
 column_slug: decks

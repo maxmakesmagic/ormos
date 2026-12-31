@@ -2,7 +2,6 @@
 id: 5k6fgdp4
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-9-standings
 title: Round 9 Standings
 published: null
 column_slug: null

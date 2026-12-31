@@ -2,7 +2,6 @@
 id: 55280xh6
 kind: event
 lang: de
-path: /de/events/2011/gpsd11/2011-grand-prix-san-diego-white-bracket-round-4-results
 title: 2011 Grand Prix San Diego White Bracket Round 4 Results
 published: '2011-11-12'
 column_slug: null

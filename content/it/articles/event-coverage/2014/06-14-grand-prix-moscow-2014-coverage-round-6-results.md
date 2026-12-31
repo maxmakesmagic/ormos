@@ -2,7 +2,6 @@
 id: zae3ya4j
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/06-14-grand-prix-moscow-2014-coverage-round-6-results
 title: Grand Prix Moscow 2014 Coverage Round 6 Results
 published: '2014-06-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: a2agqhxy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/12-01-quarterfinal-ari-lax-vs-ben-moir
 title: Quarterfinal - Ari Lax vs. Ben Moir
 published: '2013-12-01'
 column_slug: event-coverage

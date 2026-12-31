@@ -2,7 +2,6 @@
 id: p8qcxmfp
 kind: article
 lang: en
-path: /en/articles/competitive-gaming/2019/05-30-nelson-vs-manfield-tops-mpl-week-4
 title: Nelson vs. Manfield Tops MPL Week 4
 published: '2019-05-30'
 column_slug: competitive-gaming

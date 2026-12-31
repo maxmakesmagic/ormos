@@ -2,7 +2,6 @@
 id: k4cxp4yz
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-13-born-of-the-gods-mechanics
 title: Born of the Gods Mechanics
 published: '2014-01-13'
 column_slug: feature

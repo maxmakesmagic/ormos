@@ -2,7 +2,6 @@
 id: qsmxk38c
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-02-pro-tour-nice-masters-gateway-round-3-pairings
 title: Pro Tour Nice Masters Gateway Round 3 Pairings
 published: '2002-05-02'
 column_slug: event-coverage

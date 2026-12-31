@@ -2,7 +2,6 @@
 id: 3926e952
 kind: event
 lang: de
-path: /de/events/2012/gpmin12/grand-prix-minneapolis-round-5-pairings
 title: Grand Prix Minneapolis Round 5 Pairings
 published: '2012-05-19'
 column_slug: null

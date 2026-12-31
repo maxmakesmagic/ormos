@@ -2,7 +2,6 @@
 id: tqjq2vgp
 kind: article
 lang: en
-path: /en/articles/feature/2006/05-23-grand-prixst-louis
 title: Grand Prix–St. Louis
 published: '2006-05-23'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: j92f135t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-12-round-7-standings
 title: Round 7 Standings
 published: '2005-08-12'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 7t23m2dd
 kind: event
 lang: it
-path: /it/events/2010/gpnas10/grand-prix-nashville-round-14-pairings
 title: Grand Prix-Nashville Round 14 Pairings
 published: '2010-11-20'
 column_slug: null

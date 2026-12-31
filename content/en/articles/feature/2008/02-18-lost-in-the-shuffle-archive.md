@@ -2,7 +2,6 @@
 id: 50kqwwsw
 kind: article
 lang: en
-path: /en/articles/feature/2008/02-18-lost-in-the-shuffle-archive
 title: Lost in the Shuffle Archive
 published: '2008-02-18'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: m86s5r6d
 kind: article
 lang: en
-path: /en/articles/feature/2006/01-27-grand-prix-manila
 title: Grand Prix - Manila
 published: '2006-01-27'
 column_slug: feature

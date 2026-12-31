@@ -2,7 +2,6 @@
 id: vkwt9xmh
 kind: event
 lang: cym
-path: /cym/events/2008/gpbir08/round-9-pairings
 title: Round 9 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 2yvd1691
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/its-a-brewers-world-at-grand-prix-orlando
 title: It's a Brewer's World at Grand Prix Orlando
 published: null
 column_slug: event-coverage

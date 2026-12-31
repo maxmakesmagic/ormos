@@ -2,7 +2,6 @@
 id: vg23qte4
 kind: event
 lang: en
-path: /en/events/2012/gpsea12/robert-smiths-cackling-counterpart-wins-gp-seattle
 title: Robert Smith's Cackling Counterpart Wins GP Seattle
 published: '2012-03-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 82v87pry
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-1-results-blue-bracket
 title: Round 1 Results (Blue Bracket)
 published: null
 column_slug: null

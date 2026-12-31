@@ -2,7 +2,6 @@
 id: gkr5vysg
 kind: event
 lang: swe
-path: /swe/events/2015/gpsj2015/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2015-01-31'
 column_slug: null

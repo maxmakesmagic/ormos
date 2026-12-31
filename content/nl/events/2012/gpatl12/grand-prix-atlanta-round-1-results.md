@@ -2,7 +2,6 @@
 id: f1fxnr7c
 kind: event
 lang: nl
-path: /nl/events/2012/gpatl12/grand-prix-atlanta-round-1-results
 title: Grand Prix Atlanta Round 1 Results
 published: '2012-06-30'
 column_slug: null

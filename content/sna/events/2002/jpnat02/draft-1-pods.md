@@ -2,7 +2,6 @@
 id: 2550xd86
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/draft-1-pods
 title: Draft 1 Pods
 published: '2002-06-01'
 column_slug: null

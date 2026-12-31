@@ -2,7 +2,6 @@
 id: dh01q37r
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2012/08-03-a-view-of-the-cup-from-the-hall
 title: A View of the Cup from the Hall
 published: '2012-08-03'
 column_slug: theweekthatwas

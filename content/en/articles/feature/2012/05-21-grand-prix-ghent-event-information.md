@@ -2,7 +2,6 @@
 id: 6yptj9r6
 kind: article
 lang: en
-path: /en/articles/feature/2012/05-21-grand-prix-ghent-event-information
 title: Grand Prix Ghent Event Information
 published: '2012-05-21'
 column_slug: feature

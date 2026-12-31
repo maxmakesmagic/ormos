@@ -2,7 +2,6 @@
 id: e48g2y07
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/dci-news-and-notes-april-11-2002
 title: DCI News and Notes - April 11, 2002
 published: null
 column_slug: event-coverage

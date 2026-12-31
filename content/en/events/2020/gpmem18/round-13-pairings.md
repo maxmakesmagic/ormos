@@ -2,7 +2,6 @@
 id: vyhbkw51
 kind: event
 lang: en
-path: /en/events/2020/gpmem18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-02-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 33yreq9v
 kind: event
 lang: en
-path: /en/events/2022/modern-challenge-2022-03-13/modern-challenge
 title: Modern Challenge
 published: '2022-03-13'
 column_slug: null

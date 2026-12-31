@@ -2,7 +2,6 @@
 id: 07vbbchh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/02-20-legends-playtest-cards
 title: Legends playtest cards
 published: '2003-02-20'
 column_slug: arcana

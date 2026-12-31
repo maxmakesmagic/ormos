@@ -2,7 +2,6 @@
 id: v181sg55
 kind: event
 lang: en
-path: /en/events/2017/gpnj17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-03-11'
 column_slug: null

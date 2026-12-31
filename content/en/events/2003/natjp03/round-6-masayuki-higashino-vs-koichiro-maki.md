@@ -2,7 +2,6 @@
 id: ave7yea9
 kind: event
 lang: en
-path: /en/events/2003/natjp03/round-6-masayuki-higashino-vs-koichiro-maki
 title: 'Round 6: Masayuki Higashino vs. Koichiro Maki'
 published: null
 column_slug: null

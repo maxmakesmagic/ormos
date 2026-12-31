@@ -2,7 +2,6 @@
 id: jeg7w9bt
 kind: event
 lang: it
-path: /it/events/2020/gplil18/round-6-standings
 title: Round 6 Standings
 published: '2018-10-25'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v33jvc6p
 kind: event
 lang: it
-path: /it/events/2020/gplyo18/round-14-results
 title: Round 14 Results
 published: '2018-02-14'
 column_slug: null

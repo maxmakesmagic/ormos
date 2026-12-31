@@ -2,7 +2,6 @@
 id: 5dgyn1fe
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-1-mom-has-the-kids-again-vs-6-degrees-of-kevin-bacon
 title: 'Round 1: Mom has the Kids . . . again vs. 6 Degrees of Kevin Bacon'
 published: '2000-01-01'
 column_slug: feature

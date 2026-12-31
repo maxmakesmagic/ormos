@@ -2,7 +2,6 @@
 id: deb1m6fr
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-3-green-pairings
 title: 'Grand Prix–Lyon: Round 3 Green Pairings'
 published: '2010-05-08'
 column_slug: null

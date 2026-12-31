@@ -2,7 +2,6 @@
 id: kxty8hkg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/01-28-born-of-the-gods-r-d-q-a
 title: "Born of the Gods R\x1AD Q\x1AA"
 published: '2014-01-28'
 column_slug: daily-deck

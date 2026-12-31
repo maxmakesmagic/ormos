@@ -2,7 +2,6 @@
 id: 963r0c88
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-21-ask-wizardstuesday-january-21
 title: Ask Wizards—Tuesday, January 21
 published: '2014-01-21'
 column_slug: feature

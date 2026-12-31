@@ -2,7 +2,6 @@
 id: yrdd48pp
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-top-8-decks
 title: Top 8 Decks
 published: '2003-06-21'
 column_slug: event-coverage

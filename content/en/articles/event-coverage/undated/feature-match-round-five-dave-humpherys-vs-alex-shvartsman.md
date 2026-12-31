@@ -2,7 +2,6 @@
 id: m6njtfkb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/feature-match-round-five-dave-humpherys-vs-alex-shvartsman
 title: Feature Match Round Five - Dave Humpherys vs Alex Shvartsman
 published: null
 column_slug: event-coverage

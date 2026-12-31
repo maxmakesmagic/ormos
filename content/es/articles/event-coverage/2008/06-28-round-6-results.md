@@ -2,7 +2,6 @@
 id: ratzry64
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/06-28-round-6-results
 title: Round 6 Results
 published: '2008-06-28'
 column_slug: event-coverage

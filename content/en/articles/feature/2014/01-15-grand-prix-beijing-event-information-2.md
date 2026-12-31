@@ -2,7 +2,6 @@
 id: wbdtz13t
 kind: article
 lang: en
-path: /en/articles/feature/2014/01-15-grand-prix-beijing-event-information-2
 title: Grand Prix Beijing Event Information
 published: '2014-01-15'
 column_slug: feature

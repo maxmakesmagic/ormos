@@ -2,7 +2,6 @@
 id: jfsdf96e
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2010/01-20-consortium-report-the-incident-at-the-eye
 title: 'Consortium Report: "The Incident at the Eye."'
 published: '2010-01-20'
 column_slug: savortheflavor

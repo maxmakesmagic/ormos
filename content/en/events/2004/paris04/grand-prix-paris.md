@@ -2,7 +2,6 @@
 id: kwxnd7d2
 kind: event
 lang: en
-path: /en/events/2004/paris04/grand-prix-paris
 title: Grand Prix - Paris
 published: null
 column_slug: null

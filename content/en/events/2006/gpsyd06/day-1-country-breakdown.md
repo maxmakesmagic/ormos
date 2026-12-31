@@ -2,7 +2,6 @@
 id: dpygjney
 kind: event
 lang: en
-path: /en/events/2006/gpsyd06/day-1-country-breakdown
 title: Day 1 Country Breakdown
 published: null
 column_slug: null

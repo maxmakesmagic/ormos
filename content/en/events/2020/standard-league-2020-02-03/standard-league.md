@@ -2,7 +2,6 @@
 id: 0y45hpep
 kind: event
 lang: en
-path: /en/events/2020/standard-league-2020-02-03/standard-league
 title: Standard League
 published: '2020-02-03'
 column_slug: null

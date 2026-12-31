@@ -2,7 +2,6 @@
 id: depcrkr2
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/12-16-round-7-results-by-player
 title: Round 7 Results (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

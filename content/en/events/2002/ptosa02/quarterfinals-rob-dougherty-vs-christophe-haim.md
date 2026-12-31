@@ -2,7 +2,6 @@
 id: sx4nsdkw
 kind: event
 lang: en
-path: /en/events/2002/ptosa02/quarterfinals-rob-dougherty-vs-christophe-haim
 title: 'Quarterfinals: Rob Dougherty vs. Christophe Haim'
 published: null
 column_slug: null

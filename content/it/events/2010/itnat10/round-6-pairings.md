@@ -2,7 +2,6 @@
 id: mkvqyta2
 kind: event
 lang: it
-path: /it/events/2010/itnat10/round-6-pairings
 title: Round 6 Pairings
 published: '2010-07-31'
 column_slug: null

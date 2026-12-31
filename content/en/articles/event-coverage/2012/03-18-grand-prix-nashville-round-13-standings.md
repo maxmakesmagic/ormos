@@ -2,7 +2,6 @@
 id: m0fdh9zv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-18-grand-prix-nashville-round-13-standings
 title: Grand Prix Nashville Round 13 Standings
 published: '2012-03-18'
 column_slug: event-coverage

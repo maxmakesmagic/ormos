@@ -2,7 +2,6 @@
 id: kja0es3j
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/02-27-day-1-deck-breakdown
 title: Day 1 Deck Breakdown
 published: '2004-02-27'
 column_slug: event-coverage

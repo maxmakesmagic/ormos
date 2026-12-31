@@ -2,7 +2,6 @@
 id: 1v36rnkb
 kind: event
 lang: en
-path: /en/events/2017/2017sssc/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2017-01-07'
 column_slug: null

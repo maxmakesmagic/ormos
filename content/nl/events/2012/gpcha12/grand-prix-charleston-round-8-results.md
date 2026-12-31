@@ -2,7 +2,6 @@
 id: 8z09jt0f
 kind: event
 lang: nl
-path: /nl/events/2012/gpcha12/grand-prix-charleston-round-8-results
 title: Grand Prix Charleston Round 8 Results
 published: '2012-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 1zx8daa2
 kind: event
 lang: en
-path: /en/events/2014/gpstr14/round-5-feature-match
 title: ROUND 5 FEATURE MATCH
 published: '2014-11-29'
 column_slug: null

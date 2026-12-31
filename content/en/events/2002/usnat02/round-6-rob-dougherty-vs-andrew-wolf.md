@@ -2,7 +2,6 @@
 id: akjsztkb
 kind: event
 lang: en
-path: /en/events/2002/usnat02/round-6-rob-dougherty-vs-andrew-wolf
 title: 'Round 6: Rob Dougherty vs. Andrew Wolf'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: q5z08k36
 kind: article
 lang: en
-path: /en/articles/arcana/2013/05-31-planeswalkerpoints-guild-winner
 title: PlaneswalkerPoints Guild Winner
 published: '2013-05-31'
 column_slug: arcana

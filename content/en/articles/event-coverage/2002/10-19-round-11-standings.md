@@ -2,7 +2,6 @@
 id: f8t3enjj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/10-19-round-11-standings
 title: Round 11 Standings
 published: '2002-10-19'
 column_slug: event-coverage

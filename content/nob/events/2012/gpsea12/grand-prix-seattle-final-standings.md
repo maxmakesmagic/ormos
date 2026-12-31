@@ -2,7 +2,6 @@
 id: 2508535x
 kind: event
 lang: nob
-path: /nob/events/2012/gpsea12/grand-prix-seattle-final-standings
 title: Grand Prix Seattle Final Standings
 published: '2012-03-04'
 column_slug: null

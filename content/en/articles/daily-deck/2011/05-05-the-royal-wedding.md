@@ -2,7 +2,6 @@
 id: wbrc6gfr
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/05-05-the-royal-wedding
 title: The Royal Wedding
 published: '2011-05-05'
 column_slug: daily-deck

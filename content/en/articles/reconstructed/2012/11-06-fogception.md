@@ -2,7 +2,6 @@
 id: 4x0ccswj
 kind: article
 lang: en
-path: /en/articles/reconstructed/2012/11-06-fogception
 title: Fogception
 published: '2012-11-06'
 column_slug: reconstructed

@@ -2,7 +2,6 @@
 id: g0s07znw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/08-13-round-3-zvi-mowshowitz-vs-scott-richards
 title: 'Round 3: Zvi Mowshowitz vs. Scott Richards'
 published: '2002-08-13'
 column_slug: event-coverage

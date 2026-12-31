@@ -2,7 +2,6 @@
 id: chf8vx82
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-27-round-11-standings
 title: Round 11 Standings
 published: '2008-07-27'
 column_slug: event-coverage

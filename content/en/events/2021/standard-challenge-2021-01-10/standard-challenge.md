@@ -2,7 +2,6 @@
 id: 3y2y42pd
 kind: event
 lang: en
-path: /en/events/2021/standard-challenge-2021-01-10/standard-challenge
 title: Standard Challenge
 published: '2021-01-10'
 column_slug: null

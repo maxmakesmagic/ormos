@@ -2,7 +2,6 @@
 id: 128gta4a
 kind: event
 lang: en
-path: /en/events/2006/toulouse06/grand-prix-toulouse
 title: Grand Prix - Toulouse
 published: null
 column_slug: null

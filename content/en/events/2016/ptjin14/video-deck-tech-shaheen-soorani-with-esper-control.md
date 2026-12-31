@@ -2,7 +2,6 @@
 id: 6sw2vwbb
 kind: event
 lang: en
-path: /en/events/2016/ptjin14/video-deck-tech-shaheen-soorani-with-esper-control
 title: 'Video Deck Tech: Shaheen Soorani with Esper Control'
 published: '2014-05-16'
 column_slug: null

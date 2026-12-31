@@ -2,7 +2,6 @@
 id: mqn4brnv
 kind: event
 lang: es
-path: /es/events/2005/worlds05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

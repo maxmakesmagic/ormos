@@ -2,7 +2,6 @@
 id: sgcsjxbv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/10-19-round-1-old-hands-new-faces
 title: 'Round 1: Old Hands, New Faces'
 published: '2006-10-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 6tra7sv8
 kind: event
 lang: en
-path: /en/events/2016/gplil16/deck-tech-its-a-ponza-scheme
 title: 'Deck Tech: It''s a Ponza Scheme!'
 published: '2016-08-28'
 column_slug: null

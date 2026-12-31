@@ -2,7 +2,6 @@
 id: khqchkbc
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-15-magic-story-podcast-ari-levitch
 title: 'Magic Story Podcast: Ari Levitch'
 published: '2017-03-15'
 column_slug: feature

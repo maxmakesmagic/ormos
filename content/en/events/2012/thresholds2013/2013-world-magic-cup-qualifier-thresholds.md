@@ -2,7 +2,6 @@
 id: 86mftdv7
 kind: event
 lang: en
-path: /en/events/2012/thresholds2013/2013-world-magic-cup-qualifier-thresholds
 title: 2013 World Magic Cup Qualifier Thresholds
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 3phwnk0f
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grand-prix-lyon-2017
 title: Grand Prix Lyon 2017
 published: null
 column_slug: event-coverage

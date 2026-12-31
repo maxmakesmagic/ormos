@@ -2,7 +2,6 @@
 id: pqg5hccr
 kind: article
 lang: en
-path: /en/articles/event-coverage/2013/10-13-pqg5hccr
 title: プロツアー「テーロス」成績優秀者デッキリスト（スタンダード）
 published: '2013-10-13'
 column_slug: event-coverage

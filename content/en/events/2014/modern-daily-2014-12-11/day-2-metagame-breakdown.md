@@ -2,7 +2,6 @@
 id: mm2591wr
 kind: event
 lang: en
-path: /en/events/2014/modern-daily-2014-12-11/day-2-metagame-breakdown
 title: Day 2 Metagame Breakdown
 published: '2014-11-30'
 column_slug: null

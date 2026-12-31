@@ -2,7 +2,6 @@
 id: jv2h613n
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/premium-deck-series-fire-lightning-card-set-archive-products-game-info
 title: 'PREMIUM DECK SERIES: FIRE & LIGHTNING - CARD SET ARCHIVE - PRODUCTS - GAME
   INFO'
 published: null

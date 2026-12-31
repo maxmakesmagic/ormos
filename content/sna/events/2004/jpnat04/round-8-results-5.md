@@ -2,7 +2,6 @@
 id: ygtsj2g1
 kind: event
 lang: sna
-path: /sna/events/2004/jpnat04/round-8-results-5
 title: Round 8 Results
 published: null
 column_slug: null

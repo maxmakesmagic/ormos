@@ -2,7 +2,6 @@
 id: evyemccm
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-round-2-pairings-green
 title: Grand Prix Leipzig 05 - Round 2 Pairings (Green)
 published: null
 column_slug: null

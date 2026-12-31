@@ -2,7 +2,6 @@
 id: e61sxhyg
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/10-11-state-of-magic-online-transition-to-daybreak
 title: 'State of Magic Online: Transition to Daybreak'
 published: '2022-10-11'
 column_slug: magiconline

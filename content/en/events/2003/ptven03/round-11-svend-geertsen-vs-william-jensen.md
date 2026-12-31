@@ -2,7 +2,6 @@
 id: z42g37bz
 kind: event
 lang: en
-path: /en/events/2003/ptven03/round-11-svend-geertsen-vs-william-jensen
 title: 'Round 11: Svend Geertsen vs. William Jensen'
 published: null
 column_slug: null

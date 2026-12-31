@@ -2,7 +2,6 @@
 id: e1fj7hs6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/01-16-country-breakdown
 title: Country Breakdown
 published: '2004-01-16'
 column_slug: event-coverage

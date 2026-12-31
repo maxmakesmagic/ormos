@@ -2,7 +2,6 @@
 id: 19fgq916
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/06-23-round-1-pairings
 title: Round 1 Pairings
 published: '2007-06-23'
 column_slug: event-coverage

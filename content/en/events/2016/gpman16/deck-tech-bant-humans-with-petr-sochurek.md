@@ -2,7 +2,6 @@
 id: q9jvfjxq
 kind: event
 lang: en
-path: /en/events/2016/gpman16/deck-tech-bant-humans-with-petr-sochurek
 title: 'Deck Tech: Bant Humans with Petr Sochůrek'
 published: '2016-05-28'
 column_slug: null

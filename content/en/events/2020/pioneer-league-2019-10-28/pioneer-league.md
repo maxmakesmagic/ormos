@@ -2,7 +2,6 @@
 id: bw7frw01
 kind: event
 lang: en
-path: /en/events/2020/pioneer-league-2019-10-28/pioneer-league
 title: Pioneer League
 published: '2019-10-28'
 column_slug: null

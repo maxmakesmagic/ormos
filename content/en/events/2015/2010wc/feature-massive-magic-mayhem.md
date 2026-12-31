@@ -2,7 +2,6 @@
 id: 9qdv59be
 kind: event
 lang: en
-path: /en/events/2015/2010wc/feature-massive-magic-mayhem
 title: 'Feature: Massive Magic Mayhem'
 published: '2010-12-12'
 column_slug: null

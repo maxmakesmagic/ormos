@@ -2,7 +2,6 @@
 id: s8xm4ars
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/04-06-legacy-cube
 title: Legacy Cube
 published: '2016-04-06'
 column_slug: event-coverage

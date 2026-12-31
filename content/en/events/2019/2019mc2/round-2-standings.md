@@ -2,7 +2,6 @@
 id: mqgtfsxr
 kind: event
 lang: en
-path: /en/events/2019/2019mc2/round-2-standings
 title: Round 2 Standings
 published: '2019-04-24'
 column_slug: null

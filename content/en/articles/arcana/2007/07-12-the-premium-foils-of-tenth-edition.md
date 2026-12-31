@@ -2,7 +2,6 @@
 id: n38zw34b
 kind: article
 lang: en
-path: /en/articles/arcana/2007/07-12-the-premium-foils-of-tenth-edition
 title: The Premium Foils of Tenth Edition
 published: '2007-07-12'
 column_slug: arcana

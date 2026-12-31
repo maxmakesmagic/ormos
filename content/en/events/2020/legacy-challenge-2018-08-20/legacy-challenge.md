@@ -2,7 +2,6 @@
 id: npnbcdc1
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2018-08-20/legacy-challenge
 title: Legacy Challenge
 published: '2018-08-20'
 column_slug: null

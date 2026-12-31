@@ -2,7 +2,6 @@
 id: 74c5j5eq
 kind: event
 lang: tgl
-path: /tgl/events/2008/jpnat08/pairings-round-12
 title: Pairings Round 12
 published: '2008-09-13'
 column_slug: null

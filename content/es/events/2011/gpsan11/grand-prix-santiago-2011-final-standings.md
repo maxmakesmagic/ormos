@@ -2,7 +2,6 @@
 id: 0tvtf56w
 kind: event
 lang: es
-path: /es/events/2011/gpsan11/grand-prix-santiago-2011-final-standings
 title: Grand Prix Santiago 2011 Final Standings
 published: '2011-10-23'
 column_slug: null

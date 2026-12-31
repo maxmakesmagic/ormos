@@ -2,7 +2,6 @@
 id: qya8596d
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/04-17-week-in-review-322-28
 title: 'Week in Review: ３月22日～28日'
 published: '2003-04-17'
 column_slug: event-coverage

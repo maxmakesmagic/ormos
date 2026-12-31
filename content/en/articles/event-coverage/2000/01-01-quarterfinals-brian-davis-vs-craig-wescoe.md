@@ -2,7 +2,6 @@
 id: svb7dmcr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-quarterfinals-brian-davis-vs-craig-wescoe
 title: Quarterfinals - Brian Davis vs Craig Wescoe
 published: '2000-01-01'
 column_slug: event-coverage

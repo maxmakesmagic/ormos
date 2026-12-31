@@ -2,7 +2,6 @@
 id: hs2gjx6j
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2008/05-04-round-15-standings
 title: Round 15 Standings
 published: '2008-05-04'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: th2sfvs5
 kind: event
 lang: nl
-path: /nl/events/2013/gpkc13/grand-prix-kansas-city-round-12-standings
 title: Grand Prix Kansas City Round 12 Standings
 published: '2013-07-07'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rmaddv83
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/01-24-round-8-pairings
 title: Round 8 Pairings
 published: '2004-01-24'
 column_slug: event-coverage

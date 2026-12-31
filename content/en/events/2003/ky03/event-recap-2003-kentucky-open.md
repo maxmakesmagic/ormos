@@ -2,7 +2,6 @@
 id: 2ssapj4z
 kind: event
 lang: en
-path: /en/events/2003/ky03/event-recap-2003-kentucky-open
 title: 'Event Recap: 2003 Kentucky Open'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: cq8z90cc
 kind: event
 lang: ja
-path: /ja/events/2002/gputs02/8-vs
 title: 'ラウンド 8: 岡本尋 vs. 大坪裕二'
 published: null
 column_slug: null

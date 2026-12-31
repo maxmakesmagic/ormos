@@ -2,7 +2,6 @@
 id: xqjdga6v
 kind: article
 lang: en
-path: /en/articles/magic-story/2024/02-14-murders-at-karlov-manor-episode-11-portents-and-omens
 title: 'Murders at Karlov Manor | Episode 11: Portents and Omens'
 published: '2024-02-14'
 column_slug: magic-story

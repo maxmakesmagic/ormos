@@ -2,7 +2,6 @@
 id: eng08vas
 kind: article
 lang: en
-path: /en/articles/feature/2011/01-11-magic-weekend-paris-spellslingers
 title: Magic Weekend Paris Spellslingers
 published: '2011-01-11'
 column_slug: feature

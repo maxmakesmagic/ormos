@@ -2,7 +2,6 @@
 id: q0espgwk
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-4-pairings
 title: Grand Prix Guadalajara Round 4 Pairings
 published: '2013-05-25'
 column_slug: null

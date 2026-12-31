@@ -2,7 +2,6 @@
 id: ww2z7m9g
 kind: event
 lang: nob
-path: /nob/events/2010/gbnat10/round-4-standings
 title: Round 4 Standings
 published: '2010-08-20'
 column_slug: null

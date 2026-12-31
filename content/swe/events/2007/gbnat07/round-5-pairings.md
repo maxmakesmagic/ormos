@@ -2,7 +2,6 @@
 id: 43snnpbj
 kind: event
 lang: swe
-path: /swe/events/2007/gbnat07/round-5-pairings
 title: Round 5 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: gbqyjhr4
 kind: deck
 lang: en
-path: /en/decks/mol73977-gbqyjhr4
 title: Magic Online Premiere Event Top 8 Decklists (mol73977)
 published: null
 event_code: null

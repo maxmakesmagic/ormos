@@ -2,7 +2,6 @@
 id: y4n6wmy1
 kind: article
 lang: en
-path: /en/articles/rptq-top-8-decklists/2017/03-05-amonkhet-rptq-decklists-santa-clara
 title: Amonkhet RPTQ Decklists Santa Clara
 published: '2017-03-05'
 column_slug: rptq-top-8-decklists

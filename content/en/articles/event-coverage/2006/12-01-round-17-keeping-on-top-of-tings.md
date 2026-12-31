@@ -2,7 +2,6 @@
 id: yc4we5h3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-round-17-keeping-on-top-of-tings
 title: 'Round 17: Keeping on Top of Tings'
 published: '2006-12-01'
 column_slug: event-coverage

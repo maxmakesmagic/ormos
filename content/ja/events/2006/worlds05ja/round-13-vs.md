@@ -2,7 +2,6 @@
 id: m0tm053g
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/round-13-vs
 title: 'Round 13: 森 勝洋(東京) vs. 中村 修平(大阪)'
 published: null
 column_slug: null

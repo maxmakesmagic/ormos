@@ -2,7 +2,6 @@
 id: enyb17mm
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-01-fat-pack-puzzle
 title: Fat Pack Puzzle
 published: '2002-03-01'
 column_slug: feature

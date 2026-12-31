@@ -2,7 +2,6 @@
 id: ex26njw4
 kind: event
 lang: en
-path: /en/events/2004/gpcol04/round-3-results
 title: Round 3 Results
 published: null
 column_slug: null

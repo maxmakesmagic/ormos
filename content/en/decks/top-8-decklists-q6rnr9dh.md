@@ -2,7 +2,6 @@
 id: q6rnr9dh
 kind: deck
 lang: en
-path: /en/decks/top-8-decklists-q6rnr9dh
 title: TOP 8 DECKLISTS
 published: 2016-08-28
 event_code: null

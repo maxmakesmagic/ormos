@@ -2,7 +2,6 @@
 id: b4xyw17t
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-08-round-8-feature-match-itaru-ishida-vs-yuusuke-sasaki
 title: 'Round 8 Feature Match: Itaru Ishida vs. Yuusuke Sasaki'
 published: '2003-11-08'
 column_slug: event-coverage

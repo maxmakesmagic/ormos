@@ -2,7 +2,6 @@
 id: 2gfqbj8k
 kind: event
 lang: en
-path: /en/events/2005/worlds05/round-8-standings
 title: Round 8 Standings
 published: null
 column_slug: null

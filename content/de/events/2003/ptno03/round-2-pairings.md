@@ -2,7 +2,6 @@
 id: r3psr740
 kind: event
 lang: de
-path: /de/events/2003/ptno03/round-2-pairings
 title: Round 2 Pairings
 published: null
 column_slug: null

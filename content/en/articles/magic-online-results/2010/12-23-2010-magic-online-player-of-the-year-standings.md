@@ -2,7 +2,6 @@
 id: 51qav68v
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/12-23-2010-magic-online-player-of-the-year-standings
 title: 2010 Magic Online Player of the Year Standings
 published: '2010-12-23'
 column_slug: magic-online-results

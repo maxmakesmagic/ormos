@@ -2,7 +2,6 @@
 id: ekvv0smw
 kind: deck
 lang: en
-path: /en/decks/9-32-decklists-ekvv0smw
 title: 9-32 DECKLISTS
 published: 2017-02-19
 event_code: null

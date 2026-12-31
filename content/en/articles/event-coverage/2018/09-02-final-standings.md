@@ -2,7 +2,6 @@
 id: mnzfv5m6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/09-02-final-standings
 title: Final Standings
 published: '2018-09-02'
 column_slug: event-coverage

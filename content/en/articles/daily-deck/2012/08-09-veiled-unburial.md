@@ -2,7 +2,6 @@
 id: m147gm4e
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/08-09-veiled-unburial
 title: Veiled Unburial
 published: '2012-08-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: f1fy5tbp
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-21-adding-a-little-flavor
 title: Adding a Little Flavor
 published: '2002-03-21'
 column_slug: feature

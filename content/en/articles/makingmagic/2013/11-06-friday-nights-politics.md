@@ -2,7 +2,6 @@
 id: ygdgtkzm
 kind: article
 lang: en
-path: /en/articles/makingmagic/2013/11-06-friday-nights-politics
 title: 'Friday Nights: "Politics"'
 published: '2013-11-06'
 column_slug: makingmagic

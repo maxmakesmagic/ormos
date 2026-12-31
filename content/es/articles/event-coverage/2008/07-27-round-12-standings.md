@@ -2,7 +2,6 @@
 id: 5q78cdas
 kind: event
 lang: es
-path: /es/articles/event-coverage/2008/07-27-round-12-standings
 title: Round 12 Standings
 published: '2008-07-27'
 column_slug: event-coverage

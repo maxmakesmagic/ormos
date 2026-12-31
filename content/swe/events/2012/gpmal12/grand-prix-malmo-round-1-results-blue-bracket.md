@@ -2,7 +2,6 @@
 id: xzqehnd8
 kind: event
 lang: swe
-path: /swe/events/2012/gpmal12/grand-prix-malmo-round-1-results-blue-bracket
 title: Grand Prix Malmo Round 1 Results Blue Bracket
 published: '2012-05-19'
 column_slug: null

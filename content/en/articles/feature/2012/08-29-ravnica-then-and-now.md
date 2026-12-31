@@ -2,7 +2,6 @@
 id: phg5ytyt
 kind: article
 lang: en
-path: /en/articles/feature/2012/08-29-ravnica-then-and-now
 title: Ravnica, Then and Now
 published: '2012-08-29'
 column_slug: feature

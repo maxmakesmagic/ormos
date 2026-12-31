@@ -2,7 +2,6 @@
 id: d3s3777j
 kind: event
 lang: en
-path: /en/events/2017/gpsyd17/round-6-results
 title: ROUND 6 RESULTS
 published: '2017-06-24'
 column_slug: null

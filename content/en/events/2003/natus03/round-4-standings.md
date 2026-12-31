@@ -2,7 +2,6 @@
 id: ywz1q48v
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 148bs83b
 kind: event
 lang: en
-path: /en/events/2018/ptrix/top-stories-of-pro-tour-rivals-of-ixalan
 title: Top Stories of Pro Tour Rivals of Ixalan
 published: '2018-02-04'
 column_slug: null

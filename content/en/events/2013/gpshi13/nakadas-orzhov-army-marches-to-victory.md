@@ -2,7 +2,6 @@
 id: kgmn1p07
 kind: event
 lang: en
-path: /en/events/2013/gpshi13/nakadas-orzhov-army-marches-to-victory
 title: Nakada's Orzhov Army Marches to Victory
 published: '2013-12-22'
 column_slug: null

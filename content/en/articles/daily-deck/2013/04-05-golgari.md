@@ -2,7 +2,6 @@
 id: 52jdwa0w
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/04-05-golgari
 title: Golgari
 published: '2013-04-05'
 column_slug: daily-deck

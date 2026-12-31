@@ -2,7 +2,6 @@
 id: kne8215x
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/05-25-the-grand-mana-tour
 title: The Grand Mana Tour
 published: '2011-05-25'
 column_slug: savortheflavor

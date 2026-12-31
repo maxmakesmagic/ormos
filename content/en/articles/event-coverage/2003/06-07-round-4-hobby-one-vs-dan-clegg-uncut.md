@@ -2,7 +2,6 @@
 id: x6w0zrfv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-round-4-hobby-one-vs-dan-clegg-uncut
 title: 'Round 4: Hobby One vs. Dan Clegg Uncut'
 published: '2003-06-07'
 column_slug: event-coverage

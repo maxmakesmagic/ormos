@@ -2,7 +2,6 @@
 id: g1bb6cw4
 kind: article
 lang: en
-path: /en/articles/arcana/2002/07-15-not-quite-real
 title: Not quite real
 published: '2002-07-15'
 column_slug: arcana

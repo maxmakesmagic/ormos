@@ -2,7 +2,6 @@
 id: nvw2c2wm
 kind: deck
 lang: en
-path: /en/decks/mol325308-nvw2c2wm
 title: Magic Online Premier Event Top 8 Decklists (mol325308)
 published: null
 event_code: null

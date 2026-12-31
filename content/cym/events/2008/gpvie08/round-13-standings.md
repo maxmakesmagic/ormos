@@ -2,7 +2,6 @@
 id: 732dzh4v
 kind: event
 lang: cym
-path: /cym/events/2008/gpvie08/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

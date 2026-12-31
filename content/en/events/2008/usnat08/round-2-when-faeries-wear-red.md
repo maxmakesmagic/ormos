@@ -2,7 +2,6 @@
 id: 177nyjwj
 kind: event
 lang: en
-path: /en/events/2008/usnat08/round-2-when-faeries-wear-red
 title: 'Round 2: When Faeries Wear Red'
 published: null
 column_slug: null

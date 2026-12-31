@@ -2,7 +2,6 @@
 id: v5m8ke7p
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2005/03-02-the-writers-ballot-and-more-of-those-top-8-things
 title: The Writer’s Ballot and More of Those Top 8 Things
 published: '2005-03-02'
 column_slug: swimmingwithsharks

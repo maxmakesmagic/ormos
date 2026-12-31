@@ -2,7 +2,6 @@
 id: tftzytbd
 kind: article
 lang: en
-path: /en/articles/feature/2013/02-01-grand-prix-pittsburgh-event-information
 title: Grand Prix Pittsburgh Event Information
 published: '2013-02-01'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: fgmp91nv
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-01-you-decided-mindslaver-is-banned
 title: You Decided -- Mindslaver is Banned!
 published: '2004-04-01'
 column_slug: feature

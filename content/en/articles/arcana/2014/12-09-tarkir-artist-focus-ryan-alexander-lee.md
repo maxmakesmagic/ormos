@@ -2,7 +2,6 @@
 id: 3x8bcq95
 kind: article
 lang: en
-path: /en/articles/arcana/2014/12-09-tarkir-artist-focus-ryan-alexander-lee
 title: 'Tarkir Artist Focus: Ryan Alexander Lee'
 published: '2014-12-09'
 column_slug: arcana

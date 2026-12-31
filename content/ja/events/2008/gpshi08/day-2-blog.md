@@ -2,7 +2,6 @@
 id: wb3x0wvf
 kind: event
 lang: ja
-path: /ja/events/2008/gpshi08/day-2-blog
 title: Day 2 Blog
 published: null
 column_slug: null

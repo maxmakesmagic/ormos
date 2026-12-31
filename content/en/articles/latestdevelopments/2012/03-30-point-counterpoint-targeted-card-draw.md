@@ -2,7 +2,6 @@
 id: qrb94wjs
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2012/03-30-point-counterpoint-targeted-card-draw
 title: 'Point/Counterpoint: Targeted Card Draw?'
 published: '2012-03-30'
 column_slug: latestdevelopments

@@ -2,7 +2,6 @@
 id: cgvj0kcp
 kind: event
 lang: en
-path: /en/events/2013/wmc13/stage-2-round-2-feature-match-business-and-fun
 title: 'Stage 2 Round 2 Feature Match: Business and Fun'
 published: '2013-08-03'
 column_slug: null

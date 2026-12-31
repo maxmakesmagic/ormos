@@ -2,7 +2,6 @@
 id: jcwsw9g3
 kind: article
 lang: en
-path: /en/articles/feature/2009/01-15-agents-of-artifice
 title: Agents of Artifice
 published: '2009-01-15'
 column_slug: feature

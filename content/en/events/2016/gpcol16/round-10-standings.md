@@ -2,7 +2,6 @@
 id: pf9pfwwg
 kind: event
 lang: en
-path: /en/events/2016/gpcol16/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2016-06-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: f442d43b
 kind: event
 lang: en
-path: /en/events/2009/singapore09/grand-prixsingapore-event-information
 title: Grand Prix–Singapore Event Information
 published: '2009-01-21'
 column_slug: null

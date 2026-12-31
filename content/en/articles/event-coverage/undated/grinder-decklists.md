@@ -2,7 +2,6 @@
 id: 137mxqg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/grinder-decklists
 title: Grinder Decklists
 published: null
 column_slug: event-coverage

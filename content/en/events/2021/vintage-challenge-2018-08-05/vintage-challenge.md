@@ -2,7 +2,6 @@
 id: 3159mern
 kind: event
 lang: en
-path: /en/events/2021/vintage-challenge-2018-08-05/vintage-challenge
 title: Vintage Challenge
 published: '2018-08-05'
 column_slug: null

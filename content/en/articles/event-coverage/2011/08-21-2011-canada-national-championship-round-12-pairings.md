@@ -2,7 +2,6 @@
 id: enmy93a6
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-21-2011-canada-national-championship-round-12-pairings
 title: 2011 Canada National Championship - Round 12 Pairings
 published: '2011-08-21'
 column_slug: event-coverage

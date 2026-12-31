@@ -2,7 +2,6 @@
 id: 2nezz8wb
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-9-tom-guevin-vs-noah-boeken
 title: 'Round 9: Tom Guevin vs. Noah Boeken'
 published: null
 column_slug: null

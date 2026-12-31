@@ -2,7 +2,6 @@
 id: s7q1r2tf
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/undated/vs-patrick-chapin-2
 title: 準々決勝：中野 圭貴(大阪) vs Patrick Chapin(アメリカ)
 published: null
 column_slug: event-coverage

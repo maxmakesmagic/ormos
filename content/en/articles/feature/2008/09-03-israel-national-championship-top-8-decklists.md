@@ -2,7 +2,6 @@
 id: bvhhjejf
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-03-israel-national-championship-top-8-decklists
 title: Israel National Championship Top 8 Decklists
 published: '2008-09-03'
 column_slug: feature

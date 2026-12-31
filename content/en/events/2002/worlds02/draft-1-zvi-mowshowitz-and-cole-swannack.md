@@ -2,7 +2,6 @@
 id: g5ew0pxw
 kind: event
 lang: en
-path: /en/events/2002/worlds02/draft-1-zvi-mowshowitz-and-cole-swannack
 title: 'Draft 1: Zvi Mowshowitz and Cole Swannack'
 published: null
 column_slug: null

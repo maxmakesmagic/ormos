@@ -2,7 +2,6 @@
 id: wsm72v7f
 kind: article
 lang: en
-path: /en/articles/play-design/2019/05-17-first-look-war-of-the-spark-future-future-league
 title: 'First Look: War of the Spark Future Future League'
 published: '2019-05-17'
 column_slug: play-design

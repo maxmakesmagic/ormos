@@ -2,7 +2,6 @@
 id: nakcz9qc
 kind: event
 lang: en
-path: /en/events/2016/gpdet16/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2016-03-06'
 column_slug: null

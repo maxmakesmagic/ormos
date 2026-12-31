@@ -2,7 +2,6 @@
 id: sj7m8xpe
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2003/08-08-15-robert-dougherty-vs-tomi-walamies
 title: 'ラウンド 15: Robert Dougherty vs. Tomi Walamies'
 published: '2003-08-08'
 column_slug: event-coverage

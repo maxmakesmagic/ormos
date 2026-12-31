@@ -2,7 +2,6 @@
 id: hfxbqa6y
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-5-results
 title: Round 5 Results
 published: '2004-06-26'
 column_slug: event-coverage

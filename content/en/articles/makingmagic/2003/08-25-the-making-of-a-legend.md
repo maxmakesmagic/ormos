@@ -2,7 +2,6 @@
 id: skds05n3
 kind: article
 lang: en
-path: /en/articles/makingmagic/2003/08-25-the-making-of-a-legend
 title: The Making of a Legend
 published: '2003-08-25'
 column_slug: makingmagic

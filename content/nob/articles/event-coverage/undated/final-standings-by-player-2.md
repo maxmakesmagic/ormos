@@ -2,7 +2,6 @@
 id: pc77xbsg
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/final-standings-by-player-2
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

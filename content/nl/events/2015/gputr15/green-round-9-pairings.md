@@ -2,7 +2,6 @@
 id: s8k4jgg0
 kind: event
 lang: nl
-path: /nl/events/2015/gputr15/green-round-9-pairings
 title: GREEN ROUND 9 PAIRINGS
 published: '2015-05-30'
 column_slug: null

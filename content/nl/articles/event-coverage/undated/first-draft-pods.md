@@ -2,7 +2,6 @@
 id: qzjv13sm
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/first-draft-pods
 title: First Draft Pods
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: af9fgqya
 kind: article
 lang: en
-path: /en/articles/magic-story/2023/05-01-march-of-the-machine-the-aftermath-she-who-breaks-the-world
 title: 'March of the Machine: The Aftermath | She Who Breaks the World'
 published: '2023-05-01'
 column_slug: magic-story

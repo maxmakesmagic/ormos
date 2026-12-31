@@ -2,7 +2,6 @@
 id: zk2w2153
 kind: event
 lang: jav
-path: /jav/events/2004/gpkl04/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

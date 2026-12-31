@@ -2,7 +2,6 @@
 id: s7dq3bhm
 kind: article
 lang: en
-path: /en/articles/announcements/2023/09-22-a-first-look-at-ravnica-remastered
 title: A First Look at Ravnica Remastered
 published: '2023-09-22'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: rg8t042p
 kind: event
 lang: it
-path: /it/events/2015/wc08/round-10-pairings
 title: ROUND 10 PAIRINGS
 published: '2008-12-13'
 column_slug: null

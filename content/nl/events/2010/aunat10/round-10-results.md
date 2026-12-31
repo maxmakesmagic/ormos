@@ -2,7 +2,6 @@
 id: ryev6aqy
 kind: event
 lang: nl
-path: /nl/events/2010/aunat10/round-10-results
 title: Round 10 Results
 published: '2010-07-23'
 column_slug: null

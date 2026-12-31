@@ -2,7 +2,6 @@
 id: n49rm8mh
 kind: event
 lang: en
-path: /en/events/2018/pt25a/modern-deck-tech-black-red-bridgevine
 title: 'Modern Deck Tech: Black-Red Bridgevine'
 published: '2018-08-05'
 column_slug: null

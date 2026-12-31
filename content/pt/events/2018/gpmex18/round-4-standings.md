@@ -2,7 +2,6 @@
 id: 2v66hxnh
 kind: event
 lang: pt
-path: /pt/events/2018/gpmex18/round-4-standings
 title: Round 4 Standings
 published: '2018-10-04'
 column_slug: null

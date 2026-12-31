@@ -2,7 +2,6 @@
 id: amchhtna
 kind: event
 lang: en
-path: /en/events/2003/gpatl03/round-6-eugene-harvey-vs-josh-wagener
 title: 'Round 6: Eugene Harvey vs. Josh Wagener'
 published: null
 column_slug: null

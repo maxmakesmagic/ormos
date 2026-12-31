@@ -2,7 +2,6 @@
 id: wk7vy1sj
 kind: event
 lang: en
-path: /en/events/2016/gpmil16/sealed-building-with-soorani-nelson-and-calcano
 title: Sealed Building with Soorani, Nelson and Calcano
 published: '2016-12-10'
 column_slug: null

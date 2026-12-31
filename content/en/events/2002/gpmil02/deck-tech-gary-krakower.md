@@ -2,7 +2,6 @@
 id: f4fkbmmx
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/deck-tech-gary-krakower
 title: 'Deck Tech: Gary Krakower'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: swjn4tz7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/11-16-armies-in-a-can
 title: Armies in a Can
 published: '2012-11-16'
 column_slug: daily-deck

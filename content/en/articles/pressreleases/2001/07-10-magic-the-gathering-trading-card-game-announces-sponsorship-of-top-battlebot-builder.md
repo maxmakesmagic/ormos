@@ -2,7 +2,6 @@
 id: 5f70ed21
 kind: article
 lang: en
-path: /en/articles/pressreleases/2001/07-10-magic-the-gathering-trading-card-game-announces-sponsorship-of-top-battlebot-builder
 title: 'Magic: The Gathering Trading Card Game Announces Sponsorship of Top BattleBot Builder'
 published: '2001-07-10'
 column_slug: pressreleases

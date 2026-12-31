@@ -2,7 +2,6 @@
 id: vqs2knz7
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-04-from-the-directors-chair-2010
 title: 'From the Director''s Chair: 2010'
 published: '2010-01-04'
 column_slug: feature

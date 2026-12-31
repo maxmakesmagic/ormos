@@ -2,7 +2,6 @@
 id: k93w8kbp
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/09-11-aura-ordeal
 title: Aura Ordeal
 published: '2013-09-11'
 column_slug: limitedinformation

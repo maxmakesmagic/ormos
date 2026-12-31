@@ -2,7 +2,6 @@
 id: rr3xbmr9
 kind: event
 lang: en
-path: /en/events/2011/worlds11/2011-world-championships-round-2-pairings
 title: 2011 World Championships Round 2 Pairings
 published: '2011-11-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nz2hft4w
 kind: event
 lang: en
-path: /en/events/2002/worlds02/quarterfinals-carlos-romao-vs-tuomas-kotiranta
 title: 'Quarterfinals: Carlos Romao vs. Tuomas Kotiranta'
 published: null
 column_slug: null

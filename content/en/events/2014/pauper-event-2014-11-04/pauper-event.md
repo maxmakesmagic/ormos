@@ -2,7 +2,6 @@
 id: 5vh6zk0j
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-11-04/pauper-event
 title: Pauper Event
 published: '2014-11-04'
 column_slug: null

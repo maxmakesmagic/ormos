@@ -2,7 +2,6 @@
 id: ww7jmm6b
 kind: event
 lang: en
-path: /en/events/2003/magicsingles03/round-2-pairings-2
 title: Round 2 Pairings
 published: null
 column_slug: null

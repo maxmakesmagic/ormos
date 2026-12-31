@@ -2,7 +2,6 @@
 id: 2kt65evh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-21-round-11-sam-lau-vs-josh-rider
 title: 'Round 11: Sam Lau vs. Josh Rider'
 published: '2003-06-21'
 column_slug: event-coverage

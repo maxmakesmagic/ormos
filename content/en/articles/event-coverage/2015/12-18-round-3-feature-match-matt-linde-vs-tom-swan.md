@@ -2,7 +2,6 @@
 id: mf0bbmy0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-feature-match-matt-linde-vs-tom-swan
 title: 'Round 3 Feature Match: Matt Linde vs. Tom Swan'
 published: '2015-12-18'
 column_slug: event-coverage

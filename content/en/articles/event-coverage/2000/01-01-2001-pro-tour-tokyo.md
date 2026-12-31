@@ -2,7 +2,6 @@
 id: yvgayq8e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-2001-pro-tour-tokyo
 title: 2001 Pro Tour Tokyo
 published: '2000-01-01'
 column_slug: event-coverage

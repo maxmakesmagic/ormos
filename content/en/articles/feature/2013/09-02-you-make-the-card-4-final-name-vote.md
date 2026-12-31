@@ -2,7 +2,6 @@
 id: rad9ezbk
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-02-you-make-the-card-4-final-name-vote
 title: You Make the Card 4 – Final Name Vote
 published: '2013-09-02'
 column_slug: feature

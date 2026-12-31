@@ -2,7 +2,6 @@
 id: 562z3jfz
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/06-04-grand-prix-singapore-round-9-pairings
 title: Grand Prix Singapore Round 9 Pairings
 published: '2011-06-04'
 column_slug: event-coverage

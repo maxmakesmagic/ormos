@@ -2,7 +2,6 @@
 id: x638cpft
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-14-round-2-feature-match-2
 title: 'Round 2 Feature Match:'
 published: '2004-05-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 2cfy7npn
 kind: article
 lang: en
-path: /en/articles/arcana/2008/12-02-guess-the-goblin
 title: Guess the Goblin!
 published: '2008-12-02'
 column_slug: arcana

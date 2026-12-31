@@ -2,7 +2,6 @@
 id: pq6ndbbe
 kind: event
 lang: it
-path: /it/events/2009/worlds09/coverage-of-2009-world-championships
 title: Coverage of 2009 World Championships
 published: null
 column_slug: null

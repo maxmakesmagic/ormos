@@ -2,7 +2,6 @@
 id: 93ceg3wn
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-4-results
 title: ROUND 4 RESULTS
 published: '2017-09-02'
 column_slug: null

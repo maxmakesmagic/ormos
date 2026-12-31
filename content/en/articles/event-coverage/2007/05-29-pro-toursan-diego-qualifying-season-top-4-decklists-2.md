@@ -2,7 +2,6 @@
 id: f0h3811z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/05-29-pro-toursan-diego-qualifying-season-top-4-decklists-2
 title: 'Pro Tour–San Diego Qualifying Season: Top 4 Decklists'
 published: '2007-05-29'
 column_slug: event-coverage

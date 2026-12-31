@@ -2,7 +2,6 @@
 id: 8b64b88e
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2005/09-02-round-6-results
 title: Round 6 Results
 published: '2005-09-02'
 column_slug: event-coverage

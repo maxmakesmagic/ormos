@@ -2,7 +2,6 @@
 id: 8y82h59p
 kind: event
 lang: it
-path: /it/events/2007/gpfir07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

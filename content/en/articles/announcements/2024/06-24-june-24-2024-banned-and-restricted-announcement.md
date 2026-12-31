@@ -2,7 +2,6 @@
 id: hntvcdm6
 kind: article
 lang: en
-path: /en/articles/announcements/2024/06-24-june-24-2024-banned-and-restricted-announcement
 title: June 24, 2024, Banned and Restricted Announcement
 published: '2024-06-24'
 column_slug: announcements

@@ -2,7 +2,6 @@
 id: 1n9xj3dh
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-10-stone-rain-art-quiz
 title: Stone Rain Art Quiz
 published: '2003-12-10'
 column_slug: arcana

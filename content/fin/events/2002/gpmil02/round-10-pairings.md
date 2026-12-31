@@ -2,7 +2,6 @@
 id: xcs0m0kn
 kind: event
 lang: fin
-path: /fin/events/2002/gpmil02/round-10-pairings
 title: Round 10 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: rhmpdhpy
 kind: article
 lang: en
-path: /en/articles/feature/2010/05-17-deck-builders-toolkit
 title: Deck Builder's Toolkit
 published: '2010-05-17'
 column_slug: feature

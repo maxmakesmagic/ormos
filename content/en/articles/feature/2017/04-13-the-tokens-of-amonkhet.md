@@ -2,7 +2,6 @@
 id: 9fvc7h0b
 kind: article
 lang: en
-path: /en/articles/feature/2017/04-13-the-tokens-of-amonkhet
 title: The Tokens of Amonkhet
 published: '2017-04-13'
 column_slug: feature

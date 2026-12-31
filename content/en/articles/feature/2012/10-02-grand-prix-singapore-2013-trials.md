@@ -2,7 +2,6 @@
 id: pc9n4a9e
 kind: article
 lang: en
-path: /en/articles/feature/2012/10-02-grand-prix-singapore-2013-trials
 title: Grand Prix Singapore 2013 Trials
 published: '2012-10-02'
 column_slug: feature

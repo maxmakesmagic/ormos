@@ -2,7 +2,6 @@
 id: wvzc8g4p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/12-14-round-twelve-feature-match
 title: 'Round Twelve Feature Match:'
 published: '2003-12-14'
 column_slug: event-coverage

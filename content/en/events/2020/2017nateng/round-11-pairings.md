@@ -2,7 +2,6 @@
 id: 7cvn9ggv
 kind: event
 lang: en
-path: /en/events/2020/2017nateng/round-11-pairings
 title: ROUND 11 PAIRINGS
 published: '2017-09-17'
 column_slug: null

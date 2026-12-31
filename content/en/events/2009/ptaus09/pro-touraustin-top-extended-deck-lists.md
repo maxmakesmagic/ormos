@@ -2,7 +2,6 @@
 id: wnzrngxj
 kind: event
 lang: en
-path: /en/events/2009/ptaus09/pro-touraustin-top-extended-deck-lists
 title: 'Pro Tour–Austin: Top Extended Deck Lists'
 published: '2009-10-18'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5552zejh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-23-final-draft-ps2-vs-2020
 title: 'Final Draft: PS2 vs. 2020'
 published: '2003-03-23'
 column_slug: event-coverage

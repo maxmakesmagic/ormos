@@ -2,7 +2,6 @@
 id: vaw0avme
 kind: article
 lang: en
-path: /en/articles/feature/2016/09-22-how-to-fabricate
 title: How to Fabricate
 published: '2016-09-22'
 column_slug: feature

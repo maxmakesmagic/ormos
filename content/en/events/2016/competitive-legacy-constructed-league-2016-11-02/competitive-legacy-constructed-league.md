@@ -2,7 +2,6 @@
 id: 18sxbtvd
 kind: event
 lang: en
-path: /en/events/2016/competitive-legacy-constructed-league-2016-11-02/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2016-11-02'
 column_slug: null

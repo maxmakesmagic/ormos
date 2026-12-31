@@ -2,7 +2,6 @@
 id: 5wsgwq3y
 kind: event
 lang: en
-path: /en/events/2015/ptori/whats-still-on-the-line
 title: What's Still on the Line
 published: '2015-08-01'
 column_slug: null

@@ -2,7 +2,6 @@
 id: b6bsffjs
 kind: event
 lang: it
-path: /it/events/2011/ptpar11/pro-tour-paris-round-9-standings
 title: Pro Tour Paris Round 9 Standings
 published: '2011-02-11'
 column_slug: null

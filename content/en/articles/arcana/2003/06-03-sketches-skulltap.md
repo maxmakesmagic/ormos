@@ -2,7 +2,6 @@
 id: ed2nrmb4
 kind: article
 lang: en
-path: /en/articles/arcana/2003/06-03-sketches-skulltap
 title: 'Sketches: Skulltap'
 published: '2003-06-03'
 column_slug: arcana

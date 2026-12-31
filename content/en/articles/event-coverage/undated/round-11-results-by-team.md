@@ -2,7 +2,6 @@
 id: 3yw68ayq
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-11-results-by-team
 title: Round 11 Results (by Team)
 published: null
 column_slug: event-coverage

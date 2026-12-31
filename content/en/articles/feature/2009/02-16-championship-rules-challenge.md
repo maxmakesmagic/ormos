@@ -2,7 +2,6 @@
 id: f35mx4x3
 kind: article
 lang: en
-path: /en/articles/feature/2009/02-16-championship-rules-challenge
 title: Championship Rules Challenge
 published: '2009-02-16'
 column_slug: feature

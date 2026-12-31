@@ -2,7 +2,6 @@
 id: gnfsx891
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/10-08-momir-basic-daily-289072311
 title: 'Momir Basic Daily #289072311'
 published: '2011-10-08'
 column_slug: magic-online-results

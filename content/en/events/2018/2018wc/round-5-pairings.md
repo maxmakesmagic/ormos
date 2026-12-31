@@ -2,7 +2,6 @@
 id: 41tv8pdz
 kind: event
 lang: en
-path: /en/events/2018/2018wc/round-5-pairings
 title: Round 5 Pairings
 published: '2018-09-19'
 column_slug: null

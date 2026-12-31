@@ -2,7 +2,6 @@
 id: 1c8n1hpq
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/03-05-topical-blend-4
 title: 'Topical Blend #4'
 published: '2012-03-05'
 column_slug: makingmagic

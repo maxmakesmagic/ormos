@@ -2,7 +2,6 @@
 id: zrvd1rw8
 kind: event
 lang: en
-path: /en/events/2014/gpslc14/round-1-results
 title: ROUND 1 RESULTS
 published: '2014-09-06'
 column_slug: null

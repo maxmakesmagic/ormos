@@ -2,7 +2,6 @@
 id: 8wp6b30b
 kind: event
 lang: en
-path: /en/events/2012/gpbal12/grand-prix-baltimore-round-12-results
 title: Grand Prix Baltimore Round 12 Results
 published: '2012-02-25'
 column_slug: null

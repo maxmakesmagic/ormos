@@ -2,7 +2,6 @@
 id: gec0nm4t
 kind: event
 lang: en
-path: /en/events/2014/gputr14/premier-play-improvements-a-pro-players-perspective
 title: 'PREMIER PLAY IMPROVEMENTS: A PRO PLAYER''S PERSPECTIVE'
 published: '2014-08-09'
 column_slug: null

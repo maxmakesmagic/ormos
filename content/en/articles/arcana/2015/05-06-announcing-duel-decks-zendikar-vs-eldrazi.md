@@ -2,7 +2,6 @@
 id: gbz45sxp
 kind: article
 lang: en
-path: /en/articles/arcana/2015/05-06-announcing-duel-decks-zendikar-vs-eldrazi
 title: 'Announcing Duel Decks: Zendikar vs. Eldrazi'
 published: '2015-05-06'
 column_slug: arcana

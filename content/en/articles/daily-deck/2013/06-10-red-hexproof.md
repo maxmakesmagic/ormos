@@ -2,7 +2,6 @@
 id: 0bjx8gzg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/06-10-red-hexproof
 title: Red Hexproof
 published: '2013-06-10'
 column_slug: daily-deck

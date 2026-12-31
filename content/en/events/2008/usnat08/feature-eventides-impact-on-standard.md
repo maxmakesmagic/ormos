@@ -2,7 +2,6 @@
 id: nm6esak3
 kind: event
 lang: en
-path: /en/events/2008/usnat08/feature-eventides-impact-on-standard
 title: 'Feature: Eventide''s Impact on Standard'
 published: null
 column_slug: null

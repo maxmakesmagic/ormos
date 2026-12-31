@@ -2,7 +2,6 @@
 id: 4c2xya4x
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/09-07-pax-prime-spellslinging-kor
 title: PAX Prime Spellslinging Kor
 published: '2015-09-07'
 column_slug: daily-deck

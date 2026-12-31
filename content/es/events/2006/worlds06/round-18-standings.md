@@ -2,7 +2,6 @@
 id: 0h3m089f
 kind: event
 lang: es
-path: /es/events/2006/worlds06/round-18-standings
 title: Round 18 Standings
 published: null
 column_slug: null

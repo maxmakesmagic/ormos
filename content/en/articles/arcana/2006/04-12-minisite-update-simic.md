@@ -2,7 +2,6 @@
 id: j2x5tk2b
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-12-minisite-update-simic
 title: 'Minisite Update: Simic'
 published: '2006-04-12'
 column_slug: arcana

@@ -2,7 +2,6 @@
 id: scsnfshs
 kind: event
 lang: it
-path: /it/events/2010/ptams10/round-13-standings
 title: Round 13 Standings
 published: '2010-09-04'
 column_slug: null

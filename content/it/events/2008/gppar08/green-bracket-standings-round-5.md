@@ -2,7 +2,6 @@
 id: 4vgybzc0
 kind: event
 lang: it
-path: /it/events/2008/gppar08/green-bracket-standings-round-5
 title: 'Green Bracket: Standings Round 5'
 published: '2008-10-18'
 column_slug: null

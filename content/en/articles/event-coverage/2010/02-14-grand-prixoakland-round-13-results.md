@@ -2,7 +2,6 @@
 id: 22gwdccs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-14-grand-prixoakland-round-13-results
 title: 'Grand Prix–Oakland: Round 13 Results'
 published: '2010-02-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 1zq69m72
 kind: event
 lang: en
-path: /en/events/2017/gpams17/round-15-pairings
 title: ROUND 15 PAIRINGS
 published: '2017-06-04'
 column_slug: null

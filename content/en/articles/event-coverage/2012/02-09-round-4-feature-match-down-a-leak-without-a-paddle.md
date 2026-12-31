@@ -2,7 +2,6 @@
 id: 453yk86z
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/02-09-round-4-feature-match-down-a-leak-without-a-paddle
 title: 'Round 4 Feature Match: Down a Leak, Without a Paddle'
 published: '2012-02-09'
 column_slug: event-coverage

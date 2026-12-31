@@ -2,7 +2,6 @@
 id: qsw1jak3
 kind: event
 lang: en
-path: /en/events/2007/gpmas07/round-12-standings
 title: Round 12 Standings
 published: null
 column_slug: null

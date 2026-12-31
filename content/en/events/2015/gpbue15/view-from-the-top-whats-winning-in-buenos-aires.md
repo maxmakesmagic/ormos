@@ -2,7 +2,6 @@
 id: t2js4tvb
 kind: event
 lang: en
-path: /en/events/2015/gpbue15/view-from-the-top-whats-winning-in-buenos-aires
 title: View from the Top - What’s Winning in Buenos Aires?
 published: '2015-06-27'
 column_slug: null

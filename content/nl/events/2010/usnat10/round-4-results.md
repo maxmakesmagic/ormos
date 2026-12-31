@@ -2,7 +2,6 @@
 id: ssrvqmme
 kind: event
 lang: nl
-path: /nl/events/2010/usnat10/round-4-results
 title: Round 4 Results
 published: '2010-08-20'
 column_slug: null

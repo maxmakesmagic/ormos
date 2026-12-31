@@ -2,7 +2,6 @@
 id: 8cjza21a
 kind: event
 lang: en
-path: /en/events/2003/worlds03/round-21-team-pairings
 title: Round 21 Team Pairings
 published: null
 column_slug: null

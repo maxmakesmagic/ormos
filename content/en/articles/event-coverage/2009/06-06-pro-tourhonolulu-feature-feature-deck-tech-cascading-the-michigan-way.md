@@ -2,7 +2,6 @@
 id: 8z6fecy3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/06-06-pro-tourhonolulu-feature-feature-deck-tech-cascading-the-michigan-way
 title: 'Pro Tour–Honolulu Feature: Feature: Deck Tech – Cascading the Michigan Way'
 published: '2009-06-06'
 column_slug: event-coverage

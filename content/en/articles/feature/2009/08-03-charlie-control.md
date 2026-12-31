@@ -2,7 +2,6 @@
 id: ej888dzk
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-03-charlie-control
 title: Charlie Control
 published: '2009-08-03'
 column_slug: feature

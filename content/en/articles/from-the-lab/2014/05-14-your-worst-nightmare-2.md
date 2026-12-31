@@ -2,7 +2,6 @@
 id: g8w2xypy
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2014/05-14-your-worst-nightmare-2
 title: Your Worst Nightmare
 published: '2014-05-14'
 column_slug: from-the-lab

@@ -2,7 +2,6 @@
 id: 9kw0ygqy
 kind: event
 lang: it
-path: /it/events/2011/frnat11/france-nationals-round-3-pairings
 title: 'France Nationals: Round 3 Pairings'
 published: '2011-07-22'
 column_slug: null

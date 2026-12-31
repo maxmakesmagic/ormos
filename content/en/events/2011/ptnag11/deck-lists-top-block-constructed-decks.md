@@ -2,7 +2,6 @@
 id: 29dgaj8n
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/deck-lists-top-block-constructed-decks
 title: 'Deck Lists: Top Block Constructed Decks'
 published: '2011-06-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 0z6za9d7
 kind: event
 lang: en
-path: /en/events/2003/gpshi03/round-12-feature-match-tomohide-sasagawa-vs-satoshi-harada
 title: 'Round 12 Feature Match: Tomohide Sasagawa vs. Satoshi Harada'
 published: null
 column_slug: null

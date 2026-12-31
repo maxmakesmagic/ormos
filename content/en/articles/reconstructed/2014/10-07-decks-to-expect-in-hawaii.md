@@ -2,7 +2,6 @@
 id: pz4083kw
 kind: article
 lang: en
-path: /en/articles/reconstructed/2014/10-07-decks-to-expect-in-hawaii
 title: Decks to Expect in Hawaii
 published: '2014-10-07'
 column_slug: reconstructed

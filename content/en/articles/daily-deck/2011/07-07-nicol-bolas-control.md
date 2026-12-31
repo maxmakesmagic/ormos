@@ -2,7 +2,6 @@
 id: m2x28yp7
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/07-07-nicol-bolas-control
 title: Nicol Bolas Control
 published: '2011-07-07'
 column_slug: daily-deck

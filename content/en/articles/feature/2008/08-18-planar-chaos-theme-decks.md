@@ -2,7 +2,6 @@
 id: yr1zk826
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-18-planar-chaos-theme-decks
 title: Planar Chaos Theme Decks
 published: '2008-08-18'
 column_slug: feature

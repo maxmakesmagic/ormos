@@ -2,7 +2,6 @@
 id: 4r6h2nmm
 kind: article
 lang: en
-path: /en/articles/feature/2015/09-03-prize-money-redistribution
 title: Prize Money Redistribution
 published: '2015-09-03'
 column_slug: feature

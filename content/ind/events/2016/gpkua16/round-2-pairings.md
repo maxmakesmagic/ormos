@@ -2,7 +2,6 @@
 id: qw9y33hm
 kind: event
 lang: ind
-path: /ind/events/2016/gpkua16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-10-22'
 column_slug: null

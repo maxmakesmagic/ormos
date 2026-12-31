@@ -2,7 +2,6 @@
 id: rh9yvm6s
 kind: article
 lang: en
-path: /en/articles/feature/2016/05-03-visualizing-pro-tour-shadows-over-innistrad
 title: Visualizing Pro Tour Shadows over Innistrad
 published: '2016-05-03'
 column_slug: feature

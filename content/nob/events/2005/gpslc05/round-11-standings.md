@@ -2,7 +2,6 @@
 id: fsf4ta3e
 kind: event
 lang: nob
-path: /nob/events/2005/gpslc05/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

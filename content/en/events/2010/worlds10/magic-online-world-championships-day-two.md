@@ -2,7 +2,6 @@
 id: npkt5dbq
 kind: event
 lang: en
-path: /en/events/2010/worlds10/magic-online-world-championships-day-two
 title: Magic Online World Championships Day Two
 published: '2010-12-11'
 column_slug: null

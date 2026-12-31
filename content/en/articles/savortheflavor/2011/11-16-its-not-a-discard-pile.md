@@ -2,7 +2,6 @@
 id: d5fpn98g
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2011/11-16-its-not-a-discard-pile
 title: It's Not a Discard Pile
 published: '2011-11-16'
 column_slug: savortheflavor

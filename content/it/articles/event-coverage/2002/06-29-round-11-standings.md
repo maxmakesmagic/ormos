@@ -2,7 +2,6 @@
 id: e6cp702c
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-11-standings
 title: Round 11 Standings
 published: '2002-06-29'
 column_slug: event-coverage

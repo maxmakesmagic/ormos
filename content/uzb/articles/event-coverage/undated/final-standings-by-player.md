@@ -2,7 +2,6 @@
 id: em69nxvw
 kind: event
 lang: uzb
-path: /uzb/articles/event-coverage/undated/final-standings-by-player
 title: Final Standings (By Player)
 published: null
 column_slug: event-coverage

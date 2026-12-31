@@ -2,7 +2,6 @@
 id: jgf3p26b
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-01-born-of-the-gods-in-standard
 title: BORN OF THE GODS IN STANDARD
 published: '2014-03-01'
 column_slug: feature

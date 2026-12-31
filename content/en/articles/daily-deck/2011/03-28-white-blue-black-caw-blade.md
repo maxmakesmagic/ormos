@@ -2,7 +2,6 @@
 id: nfgqc89b
 kind: article
 lang: en
-path: /en/articles/daily-deck/2011/03-28-white-blue-black-caw-blade
 title: White-Blue-Black Caw-Blade
 published: '2011-03-28'
 column_slug: daily-deck

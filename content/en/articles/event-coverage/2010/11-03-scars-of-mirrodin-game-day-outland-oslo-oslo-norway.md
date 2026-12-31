@@ -2,7 +2,6 @@
 id: gdzqb4n2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-03-scars-of-mirrodin-game-day-outland-oslo-oslo-norway
 title: 'Scars of Mirrodin Game Day: Outland Oslo, Oslo, Norway'
 published: '2010-11-03'
 column_slug: event-coverage

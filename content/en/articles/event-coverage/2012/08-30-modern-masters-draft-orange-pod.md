@@ -2,7 +2,6 @@
 id: bmza4k1p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-30-modern-masters-draft-orange-pod
 title: Modern Masters Draft Orange Pod
 published: '2012-08-30'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: tz1z68f3
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-05-classic-premier-204471611
 title: 'Classic Premier #204471611'
 published: '2011-02-05'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: gzpsq0yc
 kind: event
 lang: en
-path: /en/events/2022/standard-daily-2014-09-22/standard-daily
 title: Standard Daily
 published: '2014-09-22'
 column_slug: null

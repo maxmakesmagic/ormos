@@ -2,7 +2,6 @@
 id: sxdrn9qg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-semifinal-feature-match-benedikt-klauser-austria-vs-martin-zuercher-switzerland
 title: 'Semifinal Feature Match: Benedikt Klauser (Austria) vs. Martin Zuercher (Switzerland)'
 published: '2015-12-16'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: hmrexs2p
 kind: article
 lang: en
-path: /en/articles/feature/2013/08-15-foil-underlayers-for-magic-2014
 title: Foil Underlayers for Magic 2014
 published: '2013-08-15'
 column_slug: feature

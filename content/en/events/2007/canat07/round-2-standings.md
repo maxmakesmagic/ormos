@@ -2,7 +2,6 @@
 id: jjyq7z2e
 kind: event
 lang: en
-path: /en/events/2007/canat07/round-2-standings
 title: Round 2 Standings
 published: null
 column_slug: null

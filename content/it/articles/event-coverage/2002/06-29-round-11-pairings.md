@@ -2,7 +2,6 @@
 id: z51fj98k
 kind: event
 lang: it
-path: /it/articles/event-coverage/2002/06-29-round-11-pairings
 title: Round 11 Pairings
 published: '2002-06-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 5ef9y4tz
 kind: event
 lang: de
-path: /de/articles/event-coverage/2014/02-15-round-12-pairings
 title: Round 12 Pairings
 published: '2014-02-15'
 column_slug: event-coverage

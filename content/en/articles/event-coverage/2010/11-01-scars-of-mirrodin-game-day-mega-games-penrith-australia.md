@@ -2,7 +2,6 @@
 id: 6c1k8cr5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/11-01-scars-of-mirrodin-game-day-mega-games-penrith-australia
 title: 'Scars of Mirrodin Game Day: Mega Games, Penrith, Australia'
 published: '2010-11-01'
 column_slug: event-coverage

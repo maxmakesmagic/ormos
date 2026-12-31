@@ -2,7 +2,6 @@
 id: 6vxe8pv4
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2002/05-04-le-champion-de-france-contre-le-futur-champion-dangleterre
 title: Le Champion de France contre le futur Champion d’Angleterre...
 published: '2002-05-04'
 column_slug: event-coverage

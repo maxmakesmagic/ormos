@@ -2,7 +2,6 @@
 id: m55814w5
 kind: event
 lang: en
-path: /en/events/2016/gppit16/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2016-06-26'
 column_slug: null

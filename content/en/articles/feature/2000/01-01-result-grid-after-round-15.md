@@ -2,7 +2,6 @@
 id: sfe0kvhg
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-result-grid-after-round-15
 title: Result Grid (After Round 15)
 published: '2000-01-01'
 column_slug: feature

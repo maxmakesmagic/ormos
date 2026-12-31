@@ -2,7 +2,6 @@
 id: 7s823g5p
 kind: article
 lang: en
-path: /en/articles/saturdayschool/2005/07-02-regionals-wrapped-up
 title: Regionals Wrapped Up
 published: '2005-07-02'
 column_slug: saturdayschool

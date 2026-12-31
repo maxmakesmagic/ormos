@@ -2,7 +2,6 @@
 id: 8p3ajjjz
 kind: event
 lang: de
-path: /de/events/2016/gpmil16/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2016-12-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: gh0hr943
 kind: event
 lang: it
-path: /it/articles/event-coverage/2009/02-27-2009-pro-tourkyoto-round-13-results
 title: '2009 Pro Tour–Kyoto: Round 13 Results'
 published: '2009-02-27'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: z6vwxj5p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-three-players-disqualified
 title: Three Players Disqualified
 published: '2000-01-01'
 column_slug: event-coverage

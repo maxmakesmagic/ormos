@@ -2,7 +2,6 @@
 id: j790412k
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/08-08-never-mind-the-tech-do-you-have-any-cards
 title: Never mind the tech, do you have any cards?
 published: '2003-08-08'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: g96nkx4q
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-12-pairings
 title: Round 12 Pairings
 published: '2010-10-23'
 column_slug: null

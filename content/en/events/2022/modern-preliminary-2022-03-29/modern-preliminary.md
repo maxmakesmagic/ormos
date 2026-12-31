@@ -2,7 +2,6 @@
 id: 601nps8k
 kind: event
 lang: en
-path: /en/events/2022/modern-preliminary-2022-03-29/modern-preliminary
 title: Modern Preliminary
 published: '2022-03-29'
 column_slug: null

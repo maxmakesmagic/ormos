@@ -2,7 +2,6 @@
 id: m6skbsrw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-28-undefeated-decklists-from-day-1
 title: Undefeated Decklists from Day 1
 published: '2002-09-28'
 column_slug: event-coverage

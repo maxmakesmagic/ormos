@@ -2,7 +2,6 @@
 id: 6w9gkzae
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-4-standings-by-score
 title: Round 4 Standings by Score
 published: null
 column_slug: event-coverage

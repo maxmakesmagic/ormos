@@ -2,7 +2,6 @@
 id: 30dvh9e8
 kind: article
 lang: en
-path: /en/articles/magic-story/2017/09-06-jace-alone
 title: Jace, Alone
 published: '2017-09-06'
 column_slug: magic-story

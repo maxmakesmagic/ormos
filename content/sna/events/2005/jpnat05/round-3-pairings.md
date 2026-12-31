@@ -2,7 +2,6 @@
 id: 56j39v9d
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

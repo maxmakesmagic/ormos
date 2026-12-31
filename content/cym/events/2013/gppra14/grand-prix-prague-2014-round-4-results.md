@@ -2,7 +2,6 @@
 id: hceeva8n
 kind: event
 lang: cym
-path: /cym/events/2013/gppra14/grand-prix-prague-2014-round-4-results
 title: Grand Prix Prague 2014 Round 4 Results
 published: '2014-01-11'
 column_slug: null

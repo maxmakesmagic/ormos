@@ -2,7 +2,6 @@
 id: 3wtxegcp
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2011/08-11-supply-and-command
 title: Supply and Command
 published: '2011-08-11'
 column_slug: from-the-lab

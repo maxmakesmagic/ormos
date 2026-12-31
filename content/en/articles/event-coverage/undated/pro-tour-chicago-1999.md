@@ -2,7 +2,6 @@
 id: pr0wqek2
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/pro-tour-chicago-1999
 title: Pro Tour-Chicago 1999
 published: null
 column_slug: event-coverage

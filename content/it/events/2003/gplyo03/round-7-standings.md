@@ -2,7 +2,6 @@
 id: n847p0e6
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

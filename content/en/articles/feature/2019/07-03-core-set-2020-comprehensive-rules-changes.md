@@ -2,7 +2,6 @@
 id: 1sh2qbk8
 kind: article
 lang: en
-path: /en/articles/feature/2019/07-03-core-set-2020-comprehensive-rules-changes
 title: Core Set 2020 Comprehensive Rules Changes
 published: '2019-07-03'
 column_slug: feature

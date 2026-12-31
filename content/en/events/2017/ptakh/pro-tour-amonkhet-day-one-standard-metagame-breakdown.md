@@ -2,7 +2,6 @@
 id: 6q0qt6q0
 kind: event
 lang: en
-path: /en/events/2017/ptakh/pro-tour-amonkhet-day-one-standard-metagame-breakdown
 title: Pro Tour Amonkhet Day One Standard Metagame Breakdown
 published: '2017-05-12'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j0h1gxwv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-20-round-4-shuuhei-nakamura-vs-masashi-ooiso
 title: 'Round 4: Shuuhei Nakamura vs. Masashi Ooiso'
 published: '2003-06-20'
 column_slug: event-coverage

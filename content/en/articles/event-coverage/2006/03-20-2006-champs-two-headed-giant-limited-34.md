@@ -2,7 +2,6 @@
 id: mqrm4x38
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/03-20-2006-champs-two-headed-giant-limited-34
 title: '2006 Champs: Two-Headed Giant Limited'
 published: '2006-03-20'
 column_slug: event-coverage

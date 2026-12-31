@@ -2,7 +2,6 @@
 id: b9w5fn9s
 kind: article
 lang: en
-path: /en/articles/feature/2009/10-26-pro-touraustin-in-review
 title: Pro Tour–Austin in Review
 published: '2009-10-26'
 column_slug: feature

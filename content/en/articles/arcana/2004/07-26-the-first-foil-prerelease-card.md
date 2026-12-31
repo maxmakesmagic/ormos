@@ -2,7 +2,6 @@
 id: 2jw8m0nd
 kind: article
 lang: en
-path: /en/articles/arcana/2004/07-26-the-first-foil-prerelease-card
 title: The first foil prerelease card
 published: '2004-07-26'
 column_slug: arcana

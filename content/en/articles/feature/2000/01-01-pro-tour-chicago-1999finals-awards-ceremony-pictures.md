@@ -2,7 +2,6 @@
 id: 4fdq08cs
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-pro-tour-chicago-1999finals-awards-ceremony-pictures
 title: Pro Tour-Chicago 1999Finals/Awards Ceremony Pictures
 published: '2000-01-01'
 column_slug: feature

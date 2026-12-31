@@ -2,7 +2,6 @@
 id: 3wwnxvtt
 kind: article
 lang: en
-path: /en/articles/magic-lifestyle/2016/02-15-photo-essay-pro-tour-oath-of-the-gatewatch
 title: 'Photo Essay: Pro Tour Oath of the Gatewatch'
 published: '2016-02-15'
 column_slug: magic-lifestyle

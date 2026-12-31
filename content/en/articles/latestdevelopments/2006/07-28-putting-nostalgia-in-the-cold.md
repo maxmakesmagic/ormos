@@ -2,7 +2,6 @@
 id: xd4c7xnm
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2006/07-28-putting-nostalgia-in-the-cold
 title: Putting Nostalgia in the Cold
 published: '2006-07-28'
 column_slug: latestdevelopments

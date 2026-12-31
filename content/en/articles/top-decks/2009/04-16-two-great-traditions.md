@@ -2,7 +2,6 @@
 id: 4bdyavea
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/04-16-two-great-traditions
 title: Two Great Traditions
 published: '2009-04-16'
 column_slug: top-decks

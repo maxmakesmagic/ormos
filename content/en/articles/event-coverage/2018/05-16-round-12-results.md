@@ -2,7 +2,6 @@
 id: a4w0j4rx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2018/05-16-round-12-results
 title: Round 12 Results
 published: '2018-05-16'
 column_slug: event-coverage

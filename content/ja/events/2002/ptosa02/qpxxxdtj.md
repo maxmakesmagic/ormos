@@ -2,7 +2,6 @@
 id: qpxxxdtj
 kind: event
 lang: ja
-path: /ja/events/2002/ptosa02/qpxxxdtj
 title: デッキビルダーたちの選択
 published: null
 column_slug: null

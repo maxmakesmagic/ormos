@@ -2,7 +2,6 @@
 id: mxzfr8z5
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/round-12-land-battles
 title: 'Round 12: Land Battles'
 published: '2012-10-20'
 column_slug: null

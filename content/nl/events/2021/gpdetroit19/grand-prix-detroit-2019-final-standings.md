@@ -2,7 +2,6 @@
 id: c3n4fez3
 kind: event
 lang: nl
-path: /nl/events/2021/gpdetroit19/grand-prix-detroit-2019-final-standings
 title: Grand Prix Detroit 2019 Final Standings
 published: '2019-07-15'
 column_slug: null

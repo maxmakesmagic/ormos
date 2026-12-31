@@ -2,7 +2,6 @@
 id: mbenc032
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-round-13-standings
 title: Round 13 Standings
 published: '2004-05-13'
 column_slug: event-coverage

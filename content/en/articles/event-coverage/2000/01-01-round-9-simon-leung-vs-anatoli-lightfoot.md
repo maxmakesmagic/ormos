@@ -2,7 +2,6 @@
 id: en9zzq39
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-9-simon-leung-vs-anatoli-lightfoot
 title: 'Round 9: Simon Leung vs. Anatoli Lightfoot'
 published: '2000-01-01'
 column_slug: event-coverage

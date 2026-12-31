@@ -2,7 +2,6 @@
 id: 5emt3bp4
 kind: event
 lang: nob
-path: /nob/events/2021/pioneer-preliminary-2020-04-07/pioneer-preliminary
 title: Pioneer Preliminary
 published: '2020-04-07'
 column_slug: null

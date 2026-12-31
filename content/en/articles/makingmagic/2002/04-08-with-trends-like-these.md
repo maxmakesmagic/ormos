@@ -2,7 +2,6 @@
 id: v26pbdrv
 kind: article
 lang: en
-path: /en/articles/makingmagic/2002/04-08-with-trends-like-these
 title: With Trends Like These
 published: '2002-04-08'
 column_slug: makingmagic

@@ -2,7 +2,6 @@
 id: z06a29at
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-04-magic-the-gathering
 title: '| MAGIC: THE GATHERING'
 published: '2008-12-04'
 column_slug: event-coverage

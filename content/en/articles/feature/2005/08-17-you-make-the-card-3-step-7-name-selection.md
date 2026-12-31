@@ -2,7 +2,6 @@
 id: 22ywk03x
 kind: article
 lang: en
-path: /en/articles/feature/2005/08-17-you-make-the-card-3-step-7-name-selection
 title: You Make the Card 3 Step 7 - Name Selection
 published: '2005-08-17'
 column_slug: feature

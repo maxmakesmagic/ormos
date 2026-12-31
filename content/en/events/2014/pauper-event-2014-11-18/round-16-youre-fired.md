@@ -2,7 +2,6 @@
 id: 8dt3pmec
 kind: event
 lang: en
-path: /en/events/2014/pauper-event-2014-11-18/round-16-youre-fired
 title: 'Round 16: You''re Fired!'
 published: '2011-11-18'
 column_slug: null

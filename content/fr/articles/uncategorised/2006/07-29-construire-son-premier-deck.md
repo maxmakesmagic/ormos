@@ -2,7 +2,6 @@
 id: 1tbnytm4
 kind: article
 lang: fr
-path: /fr/articles/uncategorised/2006/07-29-construire-son-premier-deck
 title: Construire son premier deck
 published: '2006-07-29'
 column_slug: uncategorised

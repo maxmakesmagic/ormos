@@ -2,7 +2,6 @@
 id: rjk87f6w
 kind: article
 lang: en
-path: /en/articles/announcements/2020/04-06-timeless-wisdom
 title: Timeless Wisdom
 published: '2020-04-06'
 column_slug: announcements

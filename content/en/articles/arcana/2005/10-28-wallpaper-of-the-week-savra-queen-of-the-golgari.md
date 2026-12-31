@@ -2,7 +2,6 @@
 id: mdntk3ns
 kind: article
 lang: en
-path: /en/articles/arcana/2005/10-28-wallpaper-of-the-week-savra-queen-of-the-golgari
 title: 'Wallpaper of the Week: Savra, Queen of the Golgari'
 published: '2005-10-28'
 column_slug: arcana

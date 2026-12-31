@@ -2,7 +2,6 @@
 id: gtvbrc6n
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/02-15-the-zombie-extortion-ring
 title: The Zombie Extortion Ring
 published: '2013-02-15'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: q38gdggf
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2004/09-03-live-coverage-of-the-2004-world-championships
 title: Live Coverage of the 2004 World Championships
 published: '2004-09-03'
 column_slug: event-coverage

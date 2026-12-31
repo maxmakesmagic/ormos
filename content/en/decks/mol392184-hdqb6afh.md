@@ -2,7 +2,6 @@
 id: hdqb6afh
 kind: deck
 lang: en
-path: /en/decks/mol392184-hdqb6afh
 title: Magic Online Premier Event Top 8 Decklists (mol392184)
 published: null
 event_code: null

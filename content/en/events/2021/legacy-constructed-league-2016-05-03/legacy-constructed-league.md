@@ -2,7 +2,6 @@
 id: cctr9zfa
 kind: event
 lang: en
-path: /en/events/2021/legacy-constructed-league-2016-05-03/legacy-constructed-league
 title: Legacy Constructed League
 published: '2016-05-03'
 column_slug: null

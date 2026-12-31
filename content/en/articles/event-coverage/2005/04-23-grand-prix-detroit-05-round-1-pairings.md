@@ -2,7 +2,6 @@
 id: gz3vdv9p
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/04-23-grand-prix-detroit-05-round-1-pairings
 title: Grand Prix Detroit 05 - Round 1 Pairings
 published: '2005-04-23'
 column_slug: event-coverage

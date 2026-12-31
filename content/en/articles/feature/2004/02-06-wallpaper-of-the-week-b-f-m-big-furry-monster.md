@@ -2,7 +2,6 @@
 id: h885cm6a
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-06-wallpaper-of-the-week-b-f-m-big-furry-monster
 title: 'Wallpaper of the Week: B.F.M. (Big Furry Monster)'
 published: '2004-02-06'
 column_slug: feature

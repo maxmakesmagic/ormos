@@ -2,7 +2,6 @@
 id: kfsk6eje
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-21-zendikar-prerelease-primer
 title: Zendikar Prerelease Primer
 published: '2009-09-21'
 column_slug: feature

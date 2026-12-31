@@ -2,7 +2,6 @@
 id: h2qcrv2r
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/05-23-feature-day-1-metagame-breakdown
 title: 'Feature: Day 1 Metagame Breakdown'
 published: '2008-05-23'
 column_slug: event-coverage

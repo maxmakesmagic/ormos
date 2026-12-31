@@ -2,7 +2,6 @@
 id: d5jjw188
 kind: event
 lang: en
-path: /en/events/2015/ptori/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-07-31'
 column_slug: null

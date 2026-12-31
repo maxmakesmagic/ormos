@@ -2,7 +2,6 @@
 id: gha6gj0h
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-11-pairings
 title: Round 11 Pairings
 published: '2018-06-21'
 column_slug: null

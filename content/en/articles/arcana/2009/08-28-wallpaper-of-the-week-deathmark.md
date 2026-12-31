@@ -2,7 +2,6 @@
 id: 49mjrbc1
 kind: article
 lang: en
-path: /en/articles/arcana/2009/08-28-wallpaper-of-the-week-deathmark
 title: 'Wallpaper of the Week: Deathmark'
 published: '2009-08-28'
 column_slug: arcana

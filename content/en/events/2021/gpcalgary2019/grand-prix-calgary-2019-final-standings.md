@@ -2,7 +2,6 @@
 id: jdvnak05
 kind: event
 lang: en
-path: /en/events/2021/gpcalgary2019/grand-prix-calgary-2019-final-standings
 title: Grand Prix Calgary 2019 Final Standings
 published: '2019-04-02'
 column_slug: null

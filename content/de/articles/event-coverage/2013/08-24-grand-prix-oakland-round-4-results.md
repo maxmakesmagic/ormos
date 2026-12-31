@@ -2,7 +2,6 @@
 id: vdmjj7fc
 kind: event
 lang: de
-path: /de/articles/event-coverage/2013/08-24-grand-prix-oakland-round-4-results
 title: Grand Prix Oakland Round 4 Results
 published: '2013-08-24'
 column_slug: event-coverage

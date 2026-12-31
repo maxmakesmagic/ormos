@@ -2,7 +2,6 @@
 id: wfdpcv78
 kind: event
 lang: en
-path: /en/events/2006/champs06/2006-champs-standard-3
 title: '2006 Champs: Standard'
 published: null
 column_slug: null

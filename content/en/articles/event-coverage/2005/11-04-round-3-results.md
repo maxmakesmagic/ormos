@@ -2,7 +2,6 @@
 id: m6b5b8jg
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/11-04-round-3-results
 title: Round 3 Results
 published: '2005-11-04'
 column_slug: event-coverage

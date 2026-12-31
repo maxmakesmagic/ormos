@@ -2,7 +2,6 @@
 id: 2ykgb9xt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/03-03-grand-prix-seattleround-7-pairings
 title: Grand Prix SeattleRound 7 Pairings
 published: '2012-03-03'
 column_slug: event-coverage

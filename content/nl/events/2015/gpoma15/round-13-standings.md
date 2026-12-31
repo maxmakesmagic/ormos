@@ -2,7 +2,6 @@
 id: handbsep
 kind: event
 lang: nl
-path: /nl/events/2015/gpoma15/round-13-standings
 title: ROUND 13 STANDINGS
 published: '2015-01-11'
 column_slug: null

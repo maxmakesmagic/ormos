@@ -2,7 +2,6 @@
 id: 52277ksw
 kind: article
 lang: en
-path: /en/articles/arcana/2003/03-07-magic-puzzle
 title: Magic puzzle
 published: '2003-03-07'
 column_slug: arcana

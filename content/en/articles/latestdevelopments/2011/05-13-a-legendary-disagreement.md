@@ -2,7 +2,6 @@
 id: 25ja80f1
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/05-13-a-legendary-disagreement
 title: A Legendary Disagreement
 published: '2011-05-13'
 column_slug: latestdevelopments

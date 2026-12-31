@@ -2,7 +2,6 @@
 id: n9zr8gp2
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2004/07-21-furnace-of-rath
 title: Furnace of Rath
 published: '2004-07-21'
 column_slug: singlecardstrategies

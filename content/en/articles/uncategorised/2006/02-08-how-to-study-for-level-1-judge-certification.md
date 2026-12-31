@@ -2,7 +2,6 @@
 id: kf79dswg
 kind: article
 lang: en
-path: /en/articles/uncategorised/2006/02-08-how-to-study-for-level-1-judge-certification
 title: How To Study For Level 1 Judge Certification
 published: '2006-02-08'
 column_slug: uncategorised

@@ -2,7 +2,6 @@
 id: c99e3bvh
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/semifinals-masahiko-morita-vs-ryoma-shiozu
 title: 'Semifinals: Masahiko Morita vs. Ryoma Shiozu'
 published: null
 column_slug: event-coverage

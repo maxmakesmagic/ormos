@@ -2,7 +2,6 @@
 id: 7tfpzkbw
 kind: article
 lang: en
-path: /en/articles/top-decks/2003/05-02-2003-worlds-qualifier-tournament-3
 title: 2003 Worlds Qualifier Tournament
 published: '2003-05-02'
 column_slug: top-decks

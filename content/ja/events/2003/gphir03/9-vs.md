@@ -2,7 +2,6 @@
 id: 78dzjs5r
 kind: event
 lang: ja
-path: /ja/events/2003/gphir03/9-vs
 title: 'ラウンド 9: 東野将幸 vs. 中野圭貴'
 published: null
 column_slug: null

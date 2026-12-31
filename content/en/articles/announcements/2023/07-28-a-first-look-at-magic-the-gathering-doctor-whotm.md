@@ -2,7 +2,6 @@
 id: ww1ggxgk
 kind: article
 lang: en
-path: /en/articles/announcements/2023/07-28-a-first-look-at-magic-the-gathering-doctor-whotm
 title: 'A First Look at Magic: The Gathering® – Doctor Who™'
 published: '2023-07-28'
 column_slug: announcements

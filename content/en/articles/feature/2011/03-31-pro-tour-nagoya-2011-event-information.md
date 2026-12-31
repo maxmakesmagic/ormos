@@ -2,7 +2,6 @@
 id: vj66jsqm
 kind: article
 lang: en
-path: /en/articles/feature/2011/03-31-pro-tour-nagoya-2011-event-information
 title: Pro Tour Nagoya 2011 Event Information
 published: '2011-03-31'
 column_slug: feature

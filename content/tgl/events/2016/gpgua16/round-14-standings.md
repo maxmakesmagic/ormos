@@ -2,7 +2,6 @@
 id: z46hraaz
 kind: event
 lang: tgl
-path: /tgl/events/2016/gpgua16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-08-22'
 column_slug: null

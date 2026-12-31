@@ -2,7 +2,6 @@
 id: qn3cw0sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-03-round-21-team-results
 title: Round 21 (Team) Results
 published: '2005-12-03'
 column_slug: event-coverage

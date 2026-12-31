@@ -2,7 +2,6 @@
 id: c98vjnxf
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-11-the-veils-curse-part-iii
 title: The Veil's Curse, Part III
 published: '2009-08-11'
 column_slug: feature

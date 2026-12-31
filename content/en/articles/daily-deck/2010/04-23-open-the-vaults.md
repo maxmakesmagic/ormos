@@ -2,7 +2,6 @@
 id: cz8fhdhz
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/04-23-open-the-vaults
 title: Open the Vaults
 published: '2010-04-23'
 column_slug: daily-deck

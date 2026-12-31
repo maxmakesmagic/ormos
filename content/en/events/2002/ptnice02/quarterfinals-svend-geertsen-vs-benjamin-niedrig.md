@@ -2,7 +2,6 @@
 id: a6vd7hgp
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/quarterfinals-svend-geertsen-vs-benjamin-niedrig
 title: 'Quarterfinals: Svend Geertsen vs. Benjamin Niedrig'
 published: null
 column_slug: null

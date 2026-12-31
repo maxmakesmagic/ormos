@@ -2,7 +2,6 @@
 id: m21b8fn3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-13-feature-match-chris-demaci-vs-scott-johns
 title: 'Round 13 Feature Match: Chris Demaci vs. Scott Johns'
 published: '2015-12-16'
 column_slug: event-coverage

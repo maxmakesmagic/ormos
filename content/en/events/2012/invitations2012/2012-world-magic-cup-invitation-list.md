@@ -2,7 +2,6 @@
 id: yfbdmrbq
 kind: event
 lang: en
-path: /en/events/2012/invitations2012/2012-world-magic-cup-invitation-list
 title: 2012 World Magic Cup Invitation List
 published: null
 column_slug: null

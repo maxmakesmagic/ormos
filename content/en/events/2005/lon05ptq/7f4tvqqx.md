@@ -2,7 +2,6 @@
 id: 7f4tvqqx
 kind: event
 lang: en
-path: /en/events/2005/lon05ptq/7f4tvqqx
 title: Untitled document
 published: null
 column_slug: null

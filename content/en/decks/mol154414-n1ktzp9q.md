@@ -2,7 +2,6 @@
 id: n1ktzp9q
 kind: deck
 lang: en
-path: /en/decks/mol154414-n1ktzp9q
 title: Magic Online Premier Event Top 8 Decklists (mol154414)
 published: null
 event_code: null

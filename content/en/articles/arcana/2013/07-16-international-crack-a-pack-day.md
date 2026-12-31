@@ -2,7 +2,6 @@
 id: s86ypt8a
 kind: article
 lang: en
-path: /en/articles/arcana/2013/07-16-international-crack-a-pack-day
 title: International Crack-a-Pack Day
 published: '2013-07-16'
 column_slug: arcana

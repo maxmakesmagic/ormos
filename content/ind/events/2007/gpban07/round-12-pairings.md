@@ -2,7 +2,6 @@
 id: 3kgsxzjh
 kind: event
 lang: ind
-path: /ind/events/2007/gpban07/round-12-pairings
 title: Round 12 Pairings
 published: null
 column_slug: null

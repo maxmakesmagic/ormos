@@ -2,7 +2,6 @@
 id: d613vnwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/roux-rules-over-eindhoven
 title: Roux Rules over Eindhoven!
 published: null
 column_slug: event-coverage

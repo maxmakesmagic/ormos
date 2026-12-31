@@ -2,7 +2,6 @@
 id: sryh5sdh
 kind: event
 lang: tgl
-path: /tgl/events/2009/gpkit09/grand-prix-kitakyushu-2009-final-standings
 title: 'Grand Prix Kitakyushu 2009: Final Standings'
 published: '2009-10-24'
 column_slug: null

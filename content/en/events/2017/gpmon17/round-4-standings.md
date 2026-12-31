@@ -2,7 +2,6 @@
 id: 4tkshx5h
 kind: event
 lang: en
-path: /en/events/2017/gpmon17/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2017-05-20'
 column_slug: null

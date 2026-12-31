@@ -2,7 +2,6 @@
 id: xkvb2nph
 kind: event
 lang: en
-path: /en/events/2015/gpsyd15/top-8-player-profiles
 title: Top 8 Player Profiles
 published: '2015-10-11'
 column_slug: null

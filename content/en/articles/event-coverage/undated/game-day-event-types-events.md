@@ -2,7 +2,6 @@
 id: 4y8vjvjc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/game-day-event-types-events
 title: GAME DAY - EVENT TYPES - EVENTS
 published: null
 column_slug: event-coverage

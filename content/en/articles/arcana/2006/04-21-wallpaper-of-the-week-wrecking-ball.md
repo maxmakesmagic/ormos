@@ -2,7 +2,6 @@
 id: azpfhm2x
 kind: article
 lang: en
-path: /en/articles/arcana/2006/04-21-wallpaper-of-the-week-wrecking-ball
 title: 'Wallpaper of the Week: Wrecking Ball'
 published: '2006-04-21'
 column_slug: arcana

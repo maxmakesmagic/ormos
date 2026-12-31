@@ -2,7 +2,6 @@
 id: xmys4t72
 kind: event
 lang: en
-path: /en/events/2017/ptaer/round-14-results
 title: ROUND 14 RESULTS
 published: '2017-02-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: nnrt7yh3
 kind: event
 lang: en
-path: /en/events/2004/ptsd04/day-2-wrap-up
 title: Day 2 Wrap-Up
 published: null
 column_slug: null

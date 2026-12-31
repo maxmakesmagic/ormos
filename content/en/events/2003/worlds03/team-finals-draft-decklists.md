@@ -2,7 +2,6 @@
 id: kg99r2eg
 kind: event
 lang: en
-path: /en/events/2003/worlds03/team-finals-draft-decklists
 title: Team Finals Draft Decklists
 published: null
 column_slug: null

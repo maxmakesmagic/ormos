@@ -2,7 +2,6 @@
 id: pybj19n4
 kind: event
 lang: en
-path: /en/events/2006/gphass06/round-7-feature-match-2
 title: 'Round 7 Feature Match:'
 published: null
 column_slug: null

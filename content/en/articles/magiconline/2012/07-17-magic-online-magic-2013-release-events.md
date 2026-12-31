@@ -2,7 +2,6 @@
 id: v2t5bfv6
 kind: article
 lang: en
-path: /en/articles/magiconline/2012/07-17-magic-online-magic-2013-release-events
 title: Magic Online Magic 2013 Release Events
 published: '2012-07-17'
 column_slug: magiconline

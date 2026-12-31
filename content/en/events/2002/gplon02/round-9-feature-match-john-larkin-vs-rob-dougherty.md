@@ -2,7 +2,6 @@
 id: wcfhx0zh
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-9-feature-match-john-larkin-vs-rob-dougherty
 title: 'Round 9 Feature Match: John Larkin vs. Rob Dougherty'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 40z92zdh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-6-feature-match-brian-davis-vs-eugene-harvey
 title: 'Round 6 Feature Match: Brian Davis vs. Eugene Harvey'
 published: '2015-12-18'
 column_slug: event-coverage

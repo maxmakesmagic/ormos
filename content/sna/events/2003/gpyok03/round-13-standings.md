@@ -2,7 +2,6 @@
 id: qq5x82v3
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

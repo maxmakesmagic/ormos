@@ -2,7 +2,6 @@
 id: e2ne6565
 kind: article
 lang: en
-path: /en/articles/feature/2002/03-05-do-you-want-to-know-a-secret
 title: Do You Want to Know a Secret?
 published: '2002-03-05'
 column_slug: feature

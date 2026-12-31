@@ -2,7 +2,6 @@
 id: myfec5gs
 kind: event
 lang: de
-path: /de/articles/event-coverage/2015/09-02-round-3-results-by-table
 title: Round 3 Results (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

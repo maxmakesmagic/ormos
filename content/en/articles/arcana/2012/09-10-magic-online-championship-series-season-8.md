@@ -2,7 +2,6 @@
 id: 2pjjd2zp
 kind: article
 lang: en
-path: /en/articles/arcana/2012/09-10-magic-online-championship-series-season-8
 title: Magic Online Championship Series Season 8
 published: '2012-09-10'
 column_slug: arcana

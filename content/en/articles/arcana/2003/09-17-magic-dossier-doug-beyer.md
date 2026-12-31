@@ -2,7 +2,6 @@
 id: 10papzt8
 kind: article
 lang: en
-path: /en/articles/arcana/2003/09-17-magic-dossier-doug-beyer
 title: 'Magic Dossier: Doug Beyer'
 published: '2003-09-17'
 column_slug: arcana

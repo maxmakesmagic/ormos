@@ -2,7 +2,6 @@
 id: amhvhs6q
 kind: event
 lang: en
-path: /en/events/2012/taipei12/grand-prix-taipei-event-information
 title: Grand Prix Taipei Event Information
 published: null
 column_slug: null

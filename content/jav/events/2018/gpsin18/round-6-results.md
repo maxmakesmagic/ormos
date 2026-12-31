@@ -2,7 +2,6 @@
 id: f7h3n0hr
 kind: event
 lang: jav
-path: /jav/events/2018/gpsin18/round-6-results
 title: Round 6 Results
 published: '2018-06-21'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 71469vsf
 kind: event
 lang: en
-path: /en/events/2003/ptbos03/finals-the-brockafellars-vs-original-slackers
 title: 'Finals: The Brockafellars vs. Original Slackers'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 5a5yz0jj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/12-29-dci-homepage
 title: DCI Homepage
 published: '2002-12-29'
 column_slug: event-coverage

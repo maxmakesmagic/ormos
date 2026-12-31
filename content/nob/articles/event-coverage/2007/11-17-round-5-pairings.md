@@ -2,7 +2,6 @@
 id: ah8cssr0
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/11-17-round-5-pairings
 title: Round 5 Pairings
 published: '2007-11-17'
 column_slug: event-coverage

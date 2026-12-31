@@ -2,7 +2,6 @@
 id: 1aywv8q2
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-02-grand-prix-melbourne-2014-round-2-results
 title: GRAND PRIX MELBOURNE 2014 ROUND 2 RESULTS
 published: '2014-03-02'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: dancjp3x
 kind: event
 lang: en
-path: /en/events/2015/vintagechamp15/round-3-results
 title: ROUND 3 RESULTS
 published: '2015-08-23'
 column_slug: null

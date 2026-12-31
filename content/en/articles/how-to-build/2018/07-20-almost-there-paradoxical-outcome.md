@@ -2,7 +2,6 @@
 id: 5d3znja1
 kind: article
 lang: en
-path: /en/articles/how-to-build/2018/07-20-almost-there-paradoxical-outcome
 title: 'Almost There: Paradoxical Outcome'
 published: '2018-07-20'
 column_slug: how-to-build

@@ -2,7 +2,6 @@
 id: kzg2q1n4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/11-09-round-14-pairings
 title: Round 14 Pairings
 published: '2003-11-09'
 column_slug: event-coverage

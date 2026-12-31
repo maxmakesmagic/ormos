@@ -2,7 +2,6 @@
 id: 1mjrrn3p
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/friday-night-magic-event-types-events
 title: FRIDAY NIGHT MAGIC - EVENT TYPES - EVENTS
 published: null
 column_slug: uncategorised

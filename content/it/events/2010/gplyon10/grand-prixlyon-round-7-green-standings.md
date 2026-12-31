@@ -2,7 +2,6 @@
 id: f9yqefx3
 kind: event
 lang: it
-path: /it/events/2010/gplyon10/grand-prixlyon-round-7-green-standings
 title: 'Grand Prix–Lyon: Round 7 Green Standings'
 published: '2010-05-08'
 column_slug: null

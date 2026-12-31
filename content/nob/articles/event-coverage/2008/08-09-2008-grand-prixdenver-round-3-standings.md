@@ -2,7 +2,6 @@
 id: mfvjrhdh
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2008/08-09-2008-grand-prixdenver-round-3-standings
 title: 2008 Grand Prix–Denver Round 3 Standings
 published: '2008-08-09'
 column_slug: event-coverage

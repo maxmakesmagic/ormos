@@ -2,7 +2,6 @@
 id: jz2w60s2
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2010/04-20-rising-up
 title: Rising Up
 published: '2010-04-20'
 column_slug: limitedinformation

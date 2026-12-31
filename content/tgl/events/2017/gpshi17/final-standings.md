@@ -2,7 +2,6 @@
 id: m667z3ve
 kind: event
 lang: tgl
-path: /tgl/events/2017/gpshi17/final-standings
 title: Final Standings
 published: '2017-03-20'
 column_slug: null

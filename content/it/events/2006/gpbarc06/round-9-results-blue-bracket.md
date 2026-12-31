@@ -2,7 +2,6 @@
 id: rv24750g
 kind: event
 lang: it
-path: /it/events/2006/gpbarc06/round-9-results-blue-bracket
 title: Round 9 Results (Blue Bracket)
 published: null
 column_slug: null

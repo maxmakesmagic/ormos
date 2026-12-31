@@ -2,7 +2,6 @@
 id: 4j40eva3
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2004/03-19-round-5-pairings
 title: Round 5 Pairings
 published: '2004-03-19'
 column_slug: event-coverage

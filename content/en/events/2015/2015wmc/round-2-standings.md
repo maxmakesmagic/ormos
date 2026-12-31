@@ -2,7 +2,6 @@
 id: d4dm6fzx
 kind: event
 lang: en
-path: /en/events/2015/2015wmc/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-12-12'
 column_slug: null

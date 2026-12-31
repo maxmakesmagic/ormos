@@ -2,7 +2,6 @@
 id: bfq171da
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/04-13-pro-tour-dragons-of-tarkir-winning-decklist
 title: Pro Tour Dragons of Tarkir Winning Decklist
 published: '2015-04-13'
 column_slug: daily-deck

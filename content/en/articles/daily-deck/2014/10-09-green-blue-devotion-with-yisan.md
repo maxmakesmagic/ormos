@@ -2,7 +2,6 @@
 id: 66x0zb9q
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/10-09-green-blue-devotion-with-yisan
 title: Green-Blue Devotion with Yisan
 published: '2014-10-09'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: fc02hfge
 kind: event
 lang: de
-path: /de/events/2016/gppar16/round-2-pairings
 title: ROUND 2 PAIRINGS
 published: '2016-03-19'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xgk86mtk
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-11-mikael-magnusson-vs-timothee-simonot
 title: 'Round 11: Mikael Magnusson vs. Timothée Simonot'
 published: '2014-06-29'
 column_slug: feature

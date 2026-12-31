@@ -2,7 +2,6 @@
 id: pnmkgr59
 kind: event
 lang: ja
-path: /ja/events/2002/gpfuku02/feature-match-round-3-vs
 title: 'Feature Match Round 3: 上田直 vs. 小宮忠義'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: qbak9nc8
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2023/01-30-welcome-to-phyrexia-compleatly-outmatched
 title: 'Welcome to Phyrexia: Compleatly Outmatched'
 published: '2023-01-30'
 column_slug: mtg-arena

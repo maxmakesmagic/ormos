@@ -2,7 +2,6 @@
 id: 6enevfaa
 kind: event
 lang: en
-path: /en/events/2005/worlds05/quarterfinal-glare-mirror-no-match-at-all
 title: 'Quarterfinal: Glare Mirror No Match at All'
 published: null
 column_slug: null

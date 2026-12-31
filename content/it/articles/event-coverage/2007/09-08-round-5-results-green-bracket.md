@@ -2,7 +2,6 @@
 id: bsj3p6a0
 kind: event
 lang: it
-path: /it/articles/event-coverage/2007/09-08-round-5-results-green-bracket
 title: Round 5 Results (Green Bracket)
 published: '2007-09-08'
 column_slug: event-coverage

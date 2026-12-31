@@ -2,7 +2,6 @@
 id: 24kq54aw
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/undated/the-limits-2009-season-gateway-3-winners
 title: The Limits 2009 Season Gateway 3 Winners
 published: null
 column_slug: event-coverage

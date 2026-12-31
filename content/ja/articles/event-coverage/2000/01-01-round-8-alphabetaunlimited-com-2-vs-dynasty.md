@@ -2,7 +2,6 @@
 id: 1kdty0zg
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-8-alphabetaunlimited-com-2-vs-dynasty
 title: 'Round 8: AlphaBetaUnlimited.com/2 vs. Dynasty'
 published: '2000-01-01'
 column_slug: event-coverage

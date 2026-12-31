@@ -2,7 +2,6 @@
 id: sq0z7n77
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/07-04-round-5-nicolas-labarre-vs-helmut-summersberger
 title: 'Round 5: Nicolas Labarre vs. Helmut Summersberger'
 published: '2003-07-04'
 column_slug: event-coverage

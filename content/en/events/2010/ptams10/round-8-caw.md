@@ -2,7 +2,6 @@
 id: x8rf56mx
 kind: event
 lang: en
-path: /en/events/2010/ptams10/round-8-caw
 title: 'Round 8: "Caw!"'
 published: '2010-09-03'
 column_slug: null

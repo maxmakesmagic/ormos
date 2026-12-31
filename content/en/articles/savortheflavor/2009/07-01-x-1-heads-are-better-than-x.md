@@ -2,7 +2,6 @@
 id: 0rs422eq
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2009/07-01-x-1-heads-are-better-than-x
 title: X+1 Heads Are Better Than X
 published: '2009-07-01'
 column_slug: savortheflavor

@@ -2,7 +2,6 @@
 id: y18v2pak
 kind: event
 lang: ja
-path: /ja/events/2003/natjp03/vs-6
 title: '準々決勝: 田中 久也 vs 山本 遥平'
 published: null
 column_slug: null

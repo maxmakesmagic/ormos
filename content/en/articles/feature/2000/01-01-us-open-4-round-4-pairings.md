@@ -2,7 +2,6 @@
 id: t06dp7vc
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-us-open-4-round-4-pairings
 title: US Open 4 Round 4 Pairings
 published: '2000-01-01'
 column_slug: feature

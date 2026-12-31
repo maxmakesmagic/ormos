@@ -2,7 +2,6 @@
 id: mp3n4w7a
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-29-round-4-standings
 title: Round 4 Standings
 published: '2007-06-29'
 column_slug: event-coverage

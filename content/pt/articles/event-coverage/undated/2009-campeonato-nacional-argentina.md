@@ -2,7 +2,6 @@
 id: 472302cq
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/undated/2009-campeonato-nacional-argentina
 title: 2009 Campeonato Nacional Argentina
 published: null
 column_slug: event-coverage

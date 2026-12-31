@@ -2,7 +2,6 @@
 id: 99ve25ws
 kind: event
 lang: en
-path: /en/events/2010/ptsd10/pro-toursan-diego-blog-day-2
 title: 'Pro Tour–San Diego Blog: Day 2'
 published: '2010-02-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: fb93n767
 kind: event
 lang: de
-path: /de/articles/event-coverage/2008/03-15-round-9-pairings-green
 title: Round 9 Pairings (Green)
 published: '2008-03-15'
 column_slug: event-coverage

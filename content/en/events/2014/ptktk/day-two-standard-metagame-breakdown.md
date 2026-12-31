@@ -2,7 +2,6 @@
 id: tvryhvmq
 kind: event
 lang: en
-path: /en/events/2014/ptktk/day-two-standard-metagame-breakdown
 title: DAY TWO STANDARD METAGAME BREAKDOWN
 published: '2014-10-11'
 column_slug: null

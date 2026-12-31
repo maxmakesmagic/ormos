@@ -2,7 +2,6 @@
 id: 094702n4
 kind: article
 lang: en
-path: /en/articles/olivierscorner/2006/04-13-magic-gathering-information
 title: 'Magic: Gathering Information'
 published: '2006-04-13'
 column_slug: olivierscorner

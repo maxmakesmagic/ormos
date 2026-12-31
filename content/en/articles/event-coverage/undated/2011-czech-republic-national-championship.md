@@ -2,7 +2,6 @@
 id: 7grfwfxn
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2011-czech-republic-national-championship
 title: 2011 Czech Republic National Championship
 published: null
 column_slug: event-coverage

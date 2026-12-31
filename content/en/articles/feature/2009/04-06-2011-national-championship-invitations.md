@@ -2,7 +2,6 @@
 id: yjgmz4ds
 kind: article
 lang: en
-path: /en/articles/feature/2009/04-06-2011-national-championship-invitations
 title: 2011 National Championship Invitations
 published: '2009-04-06'
 column_slug: feature

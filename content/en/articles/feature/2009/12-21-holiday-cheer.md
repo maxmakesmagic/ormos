@@ -2,7 +2,6 @@
 id: 1xf7dqcg
 kind: article
 lang: en
-path: /en/articles/feature/2009/12-21-holiday-cheer
 title: Holiday Cheer
 published: '2009-12-21'
 column_slug: feature

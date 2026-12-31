@@ -2,7 +2,6 @@
 id: hgtm23ng
 kind: event
 lang: en
-path: /en/events/2017/2017wmc/semifinals-germany-vs-poland
 title: 'Semifinals: Germany vs. Poland'
 published: '2017-12-03'
 column_slug: null

@@ -2,7 +2,6 @@
 id: va8v62zb
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2015/09-02-round-5-pairings-by-table
 title: Round 5 Pairings (by Table)
 published: '2015-09-02'
 column_slug: event-coverage

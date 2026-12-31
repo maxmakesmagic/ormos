@@ -2,7 +2,6 @@
 id: k81b1h62
 kind: event
 lang: ja
-path: /ja/events/2007/ptyok07ja/mark-herberholz-vs-guillaume-wafo-tapa
 title: '準決勝 : Mark Herberholz（アメリカ）vs. Guillaume Wafo-Tapa（フランス）'
 published: null
 column_slug: null

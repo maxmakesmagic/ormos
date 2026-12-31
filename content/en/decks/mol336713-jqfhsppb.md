@@ -2,7 +2,6 @@
 id: jqfhsppb
 kind: deck
 lang: en
-path: /en/decks/mol336713-jqfhsppb
 title: Magic Online Premier Event Top 8 Decklists (mol336713)
 published: null
 event_code: null

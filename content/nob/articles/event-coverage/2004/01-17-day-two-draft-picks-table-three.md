@@ -2,7 +2,6 @@
 id: pg65sh60
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2004/01-17-day-two-draft-picks-table-three
 title: Day Two - Draft Picks - Table Three
 published: '2004-01-17'
 column_slug: event-coverage

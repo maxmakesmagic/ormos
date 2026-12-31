@@ -2,7 +2,6 @@
 id: ge4n3qpz
 kind: event
 lang: dan
-path: /dan/events/2015/standard-champs-2015-11-15/standard-champs
 title: Standard Champs
 published: '2015-11-15'
 column_slug: null

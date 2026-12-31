@@ -2,7 +2,6 @@
 id: w6be0t4p
 kind: event
 lang: en
-path: /en/events/2002/worlds02/round-18-pairings
 title: Round 18 Pairings
 published: null
 column_slug: null

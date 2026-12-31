@@ -2,7 +2,6 @@
 id: 9nqespks
 kind: article
 lang: en
-path: /en/articles/uncategorised/2015/05-17-top-16-decklists
 title: Top 16 Decklists
 published: '2015-05-17'
 column_slug: uncategorised

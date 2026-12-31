@@ -2,7 +2,6 @@
 id: 0rby1g50
 kind: article
 lang: en
-path: /en/articles/organized-play/2017/05-11-pro-tour-amonkhet-faq
 title: Pro Tour Amonkhet FAQ
 published: '2017-05-11'
 column_slug: organized-play

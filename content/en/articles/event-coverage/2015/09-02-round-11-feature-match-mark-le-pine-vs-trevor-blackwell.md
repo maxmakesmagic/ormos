@@ -2,7 +2,6 @@
 id: j6aagtpx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/09-02-round-11-feature-match-mark-le-pine-vs-trevor-blackwell
 title: 'Round 11 Feature Match: Mark Le Pine vs. Trevor Blackwell'
 published: '2015-09-02'
 column_slug: event-coverage

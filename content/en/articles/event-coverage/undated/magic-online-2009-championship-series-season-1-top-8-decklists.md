@@ -2,7 +2,6 @@
 id: 5hwydjd0
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/magic-online-2009-championship-series-season-1-top-8-decklists
 title: 'Magic Online 2009 Championship Series: Season 1 Top 8 Decklists'
 published: null
 column_slug: event-coverage

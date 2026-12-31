@@ -2,7 +2,6 @@
 id: 1n5tx33d
 kind: article
 lang: en
-path: /en/articles/houseofcards/2005/06-07-its-everyone-elses-fault
 title: It’s Everyone Else’s Fault
 published: '2005-06-07'
 column_slug: houseofcards

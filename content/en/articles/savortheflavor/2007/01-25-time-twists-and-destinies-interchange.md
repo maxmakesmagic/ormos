@@ -2,7 +2,6 @@
 id: axdaqz6r
 kind: article
 lang: en
-path: /en/articles/savortheflavor/2007/01-25-time-twists-and-destinies-interchange
 title: Time Twists and Destinies Interchange
 published: '2007-01-25'
 column_slug: savortheflavor

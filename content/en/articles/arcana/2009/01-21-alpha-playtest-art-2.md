@@ -2,7 +2,6 @@
 id: kn8gmk14
 kind: article
 lang: en
-path: /en/articles/arcana/2009/01-21-alpha-playtest-art-2
 title: Alpha Playtest Art
 published: '2009-01-21'
 column_slug: arcana

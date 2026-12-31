@@ -2,7 +2,6 @@
 id: a7gmp7s0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-11-round-1-standings
 title: Round 1 Standings
 published: '2005-03-11'
 column_slug: event-coverage

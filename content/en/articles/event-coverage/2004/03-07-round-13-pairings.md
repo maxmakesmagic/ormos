@@ -2,7 +2,6 @@
 id: zdvs2enj
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/03-07-round-13-pairings
 title: Round 13 Pairings
 published: '2004-03-07'
 column_slug: event-coverage

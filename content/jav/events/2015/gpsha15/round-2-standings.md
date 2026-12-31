@@ -2,7 +2,6 @@
 id: dgpakp2r
 kind: event
 lang: jav
-path: /jav/events/2015/gpsha15/round-2-standings
 title: ROUND 2 STANDINGS
 published: '2015-05-17'
 column_slug: null

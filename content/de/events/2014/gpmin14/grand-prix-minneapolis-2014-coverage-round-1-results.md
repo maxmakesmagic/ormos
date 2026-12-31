@@ -2,7 +2,6 @@
 id: 3z579t8k
 kind: event
 lang: de
-path: /de/events/2014/gpmin14/grand-prix-minneapolis-2014-coverage-round-1-results
 title: Grand Prix Minneapolis 2014 Coverage Round 1 Results
 published: '2014-05-10'
 column_slug: null

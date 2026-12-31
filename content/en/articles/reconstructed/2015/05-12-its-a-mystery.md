@@ -2,7 +2,6 @@
 id: jnmc7qcb
 kind: article
 lang: en
-path: /en/articles/reconstructed/2015/05-12-its-a-mystery
 title: It's a Mystery
 published: '2015-05-12'
 column_slug: reconstructed

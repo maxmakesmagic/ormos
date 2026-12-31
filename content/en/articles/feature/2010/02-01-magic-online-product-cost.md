@@ -2,7 +2,6 @@
 id: 5vh6xwzk
 kind: article
 lang: en
-path: /en/articles/feature/2010/02-01-magic-online-product-cost
 title: Magic Online Product Cost
 published: '2010-02-01'
 column_slug: feature

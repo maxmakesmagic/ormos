@@ -2,7 +2,6 @@
 id: eg328je8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-27-sealed-deck-3-phoenix-foundation
 title: 'Sealed Deck 3: Phoenix Foundation'
 published: '2002-09-27'
 column_slug: event-coverage

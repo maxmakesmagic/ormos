@@ -2,7 +2,6 @@
 id: c66tchs8
 kind: event
 lang: en
-path: /en/events/2003/natus03/round-4-michael-turian-vs-phil-freneau
 title: 'Round 4: Michael Turian vs. Phil Freneau'
 published: null
 column_slug: null

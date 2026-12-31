@@ -2,7 +2,6 @@
 id: fvvqrqxp
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2015/12-16-round-7-standings-by-score
 title: Round 7 Standings by Score
 published: '2015-12-16'
 column_slug: event-coverage

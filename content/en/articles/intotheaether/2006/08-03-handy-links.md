@@ -2,7 +2,6 @@
 id: dchshd4c
 kind: article
 lang: en
-path: /en/articles/intotheaether/2006/08-03-handy-links
 title: Handy Links
 published: '2006-08-03'
 column_slug: intotheaether

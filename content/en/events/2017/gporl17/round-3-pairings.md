@@ -2,7 +2,6 @@
 id: vew3crf2
 kind: event
 lang: en
-path: /en/events/2017/gporl17/round-3-pairings
 title: ROUND 3 PAIRINGS
 published: '2017-03-25'
 column_slug: null

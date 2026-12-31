@@ -2,7 +2,6 @@
 id: 4b83s3q1
 kind: event
 lang: tgl
-path: /tgl/events/2006/gphiro06/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: 00jp04c8
 kind: event
 lang: en
-path: /en/events/2016/gpcos16/fact-sheet-grand-prix-costa-rica-2016
 title: FACT SHEET GRAND PRIX COSTA RICA 2016
 published: null
 column_slug: null

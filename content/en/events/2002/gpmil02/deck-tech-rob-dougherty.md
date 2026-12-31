@@ -2,7 +2,6 @@
 id: m53z6zvf
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/deck-tech-rob-dougherty
 title: 'Deck Tech: Rob Dougherty'
 published: null
 column_slug: null

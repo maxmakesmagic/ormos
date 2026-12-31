@@ -2,7 +2,6 @@
 id: 22115nna
 kind: event
 lang: en
-path: /en/events/2016/gprim16/top-5-moments
 title: Top 5 Moments
 published: '2016-08-14'
 column_slug: null

@@ -2,7 +2,6 @@
 id: j7a3cesc
 kind: event
 lang: en
-path: /en/events/2020/legacy-challenge-2019-02-18/legacy-challenge
 title: Legacy Challenge
 published: '2019-02-18'
 column_slug: null

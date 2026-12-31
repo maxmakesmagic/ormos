@@ -2,7 +2,6 @@
 id: bymt1h10
 kind: event
 lang: de
-path: /de/events/2010/gernat10/round-4-results
 title: Round 4 Results
 published: '2010-08-20'
 column_slug: null

@@ -2,7 +2,6 @@
 id: rvksnstq
 kind: article
 lang: en
-path: /en/articles/command-tower/2014/11-13-level-one-hundred-building-decks
 title: 'Level One Hundred: Building Decks'
 published: '2014-11-13'
 column_slug: command-tower

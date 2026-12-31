@@ -2,7 +2,6 @@
 id: bpv4g3jf
 kind: article
 lang: en
-path: /en/articles/feature/2010/06-15-grand-prixnashville-moved-to-november-20-21
 title: Grand Prix–Nashville Moved to November 20-21
 published: '2010-06-15'
 column_slug: feature

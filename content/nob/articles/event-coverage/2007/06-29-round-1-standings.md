@@ -2,7 +2,6 @@
 id: 1058kh9r
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2007/06-29-round-1-standings
 title: Round 1 Standings
 published: '2007-06-29'
 column_slug: event-coverage

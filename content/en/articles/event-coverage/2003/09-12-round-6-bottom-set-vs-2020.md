@@ -2,7 +2,6 @@
 id: 7kvaj3dt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/09-12-round-6-bottom-set-vs-2020
 title: 'Round 6: Bottom Set vs. 2020'
 published: '2003-09-12'
 column_slug: event-coverage

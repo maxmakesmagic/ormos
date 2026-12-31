@@ -2,7 +2,6 @@
 id: yy1nxxj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-14-results-by-table-10
 title: Round 14 Results (by Table)
 published: null
 column_slug: event-coverage

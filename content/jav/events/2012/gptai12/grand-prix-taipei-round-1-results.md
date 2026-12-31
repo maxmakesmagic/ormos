@@ -2,7 +2,6 @@
 id: zksv0ds6
 kind: event
 lang: jav
-path: /jav/events/2012/gptai12/grand-prix-taipei-round-1-results
 title: Grand Prix Taipei Round 1 Results
 published: '2012-11-24'
 column_slug: null

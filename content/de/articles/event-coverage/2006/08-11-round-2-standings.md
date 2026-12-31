@@ -2,7 +2,6 @@
 id: rm4hejk4
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/08-11-round-2-standings
 title: Round 2 Standings
 published: '2006-08-11'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: awqk8q1p
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-08-party-in-the-s-e-a
 title: Party in the S.E.A.
 published: '2010-03-08'
 column_slug: feature

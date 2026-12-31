@@ -2,7 +2,6 @@
 id: bwqe0ema
 kind: event
 lang: en
-path: /en/articles/event-coverage/2006/12-01-deck-tech-take-a-walk-on-the-sunny-side
 title: 'Deck Tech: Take A Walk On The Sunny Side'
 published: '2006-12-01'
 column_slug: event-coverage

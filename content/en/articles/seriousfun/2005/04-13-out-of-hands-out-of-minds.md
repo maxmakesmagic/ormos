@@ -2,7 +2,6 @@
 id: 0m8ab0rj
 kind: article
 lang: en
-path: /en/articles/seriousfun/2005/04-13-out-of-hands-out-of-minds
 title: Out Of Hands, Out Of Minds
 published: '2005-04-13'
 column_slug: seriousfun

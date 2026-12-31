@@ -2,7 +2,6 @@
 id: 9jsv833f
 kind: event
 lang: en
-path: /en/events/2002/usnat02/finals-eric-franz-vs-eugene-harvey
 title: 'Finals: Eric Franz vs. Eugene Harvey'
 published: null
 column_slug: null

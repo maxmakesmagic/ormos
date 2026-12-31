@@ -2,7 +2,6 @@
 id: s0e737r4
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2014/02-12-theros-block-basics
 title: Theros Block Basics
 published: '2014-02-12'
 column_slug: limitedinformation

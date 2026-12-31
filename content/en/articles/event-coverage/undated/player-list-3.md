@@ -2,7 +2,6 @@
 id: 7n7vy26e
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/player-list-3
 title: Player List
 published: null
 column_slug: event-coverage

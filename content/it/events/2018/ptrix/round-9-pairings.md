@@ -2,7 +2,6 @@
 id: 9f0yyztj
 kind: event
 lang: it
-path: /it/events/2018/ptrix/round-9-pairings
 title: Round 9 Pairings
 published: '2018-02-03'
 column_slug: null

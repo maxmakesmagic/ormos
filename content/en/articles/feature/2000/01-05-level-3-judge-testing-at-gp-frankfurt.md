@@ -2,7 +2,6 @@
 id: 84ag78b1
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-05-level-3-judge-testing-at-gp-frankfurt
 title: Level 3 Judge Testing (at GP-Frankfurt)
 published: '2000-01-05'
 column_slug: feature

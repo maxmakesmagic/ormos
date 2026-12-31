@@ -2,7 +2,6 @@
 id: d0vvxyyr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-28-grand-prix-pittsburgh-2011-round-14-results
 title: Grand Prix Pittsburgh 2011 - Round 14 Results
 published: '2011-08-28'
 column_slug: event-coverage

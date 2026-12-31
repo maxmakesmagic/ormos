@@ -2,7 +2,6 @@
 id: 28b2rnm5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/07-27-day-one-blog-2008-grand-prixmadrid
 title: Day One Blog - 2008 Grand Prix–Madrid!
 published: '2008-07-27'
 column_slug: event-coverage

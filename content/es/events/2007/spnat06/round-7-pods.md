@@ -2,7 +2,6 @@
 id: jsnptznf
 kind: event
 lang: es
-path: /es/events/2007/spnat06/round-7-pods
 title: Round 7 Pods
 published: null
 column_slug: null

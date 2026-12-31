@@ -2,7 +2,6 @@
 id: ekc7f90g
 kind: event
 lang: en
-path: /en/articles/event-coverage/2009/11-03-zendikar-game-day-outpost-antwerpen-antwerpen-belgium
 title: 'Zendikar Game Day: Outpost Antwerpen, Antwerpen, Belgium'
 published: '2009-11-03'
 column_slug: event-coverage

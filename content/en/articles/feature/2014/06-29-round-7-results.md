@@ -2,7 +2,6 @@
 id: m012wkmc
 kind: article
 lang: en
-path: /en/articles/feature/2014/06-29-round-7-results
 title: ROUND 7 RESULTS
 published: '2014-06-29'
 column_slug: feature

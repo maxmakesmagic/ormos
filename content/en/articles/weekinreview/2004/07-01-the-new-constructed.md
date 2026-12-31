@@ -2,7 +2,6 @@
 id: cwjqkchx
 kind: article
 lang: en
-path: /en/articles/weekinreview/2004/07-01-the-new-constructed
 title: The New Constructed
 published: '2004-07-01'
 column_slug: weekinreview

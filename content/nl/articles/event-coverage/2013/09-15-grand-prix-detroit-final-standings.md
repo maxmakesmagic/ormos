@@ -2,7 +2,6 @@
 id: sh4fqwkx
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2013/09-15-grand-prix-detroit-final-standings
 title: Grand Prix Detroit Final Standings
 published: '2013-09-15'
 column_slug: event-coverage

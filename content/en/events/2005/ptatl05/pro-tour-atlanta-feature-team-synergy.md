@@ -2,7 +2,6 @@
 id: 4kcffvjj
 kind: event
 lang: en
-path: /en/events/2005/ptatl05/pro-tour-atlanta-feature-team-synergy
 title: 'Pro Tour Atlanta Feature: Team Synergy'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: kkgr71vf
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/04-14-grand-prix-strasbourg-round-14-pairings
 title: Grand Prix Strasbourg Round 14 Pairings
 published: '2013-04-14'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ek6tzt3y
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/05-18-2010-national-qualifiers-georgia-standard
 title: '2010 National Qualifiers: Georgia, Standard'
 published: '2010-05-18'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: ak1xn261
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-feature-match-round-thirteen-dan-clegg-vs-yannick-roussel
 title: Feature Match Round Thirteen - Dan Clegg vs. Yannick Roussel
 published: '2000-01-01'
 column_slug: event-coverage

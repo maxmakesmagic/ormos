@@ -2,7 +2,6 @@
 id: bpm438gh
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/02-14-momir-basic-daily-206460011
 title: 'Momir Basic Daily #206460011'
 published: '2011-02-14'
 column_slug: magic-online-results

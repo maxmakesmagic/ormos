@@ -2,7 +2,6 @@
 id: c74wzwkh
 kind: article
 lang: en
-path: /en/articles/reconstructed/2013/09-10-cool-whip
 title: Cool Whip
 published: '2013-09-10'
 column_slug: reconstructed

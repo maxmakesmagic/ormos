@@ -2,7 +2,6 @@
 id: skjy4k25
 kind: event
 lang: nob
-path: /nob/events/2016/gplou16/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2016-09-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: zx7wp6n3
 kind: article
 lang: en
-path: /en/articles/feature/2002/01-14-torment-art-gallery
 title: Torment Art Gallery
 published: '2002-01-14'
 column_slug: feature

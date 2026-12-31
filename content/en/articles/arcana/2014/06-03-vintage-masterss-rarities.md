@@ -2,7 +2,6 @@
 id: b21kgw6t
 kind: article
 lang: en
-path: /en/articles/arcana/2014/06-03-vintage-masterss-rarities
 title: Vintage Masters's Rarities
 published: '2014-06-03'
 column_slug: arcana

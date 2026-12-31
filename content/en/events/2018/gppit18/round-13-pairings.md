@@ -2,7 +2,6 @@
 id: 8xdty542
 kind: event
 lang: en
-path: /en/events/2018/gppit18/round-13-pairings
 title: Round 13 Pairings
 published: '2018-06-21'
 column_slug: null

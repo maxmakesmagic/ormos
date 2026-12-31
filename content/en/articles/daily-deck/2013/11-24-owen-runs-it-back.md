@@ -2,7 +2,6 @@
 id: 53v6zcde
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/11-24-owen-runs-it-back
 title: Owen Runs it Back!
 published: '2013-11-24'
 column_slug: daily-deck

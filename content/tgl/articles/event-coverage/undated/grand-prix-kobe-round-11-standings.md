@@ -2,7 +2,6 @@
 id: ee6w4ajw
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/grand-prix-kobe-round-11-standings
 title: 'Grand-Prix Kobe: Round 11 Standings'
 published: null
 column_slug: event-coverage

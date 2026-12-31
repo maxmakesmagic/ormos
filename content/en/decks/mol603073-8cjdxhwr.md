@@ -2,7 +2,6 @@
 id: 8cjdxhwr
 kind: deck
 lang: en
-path: /en/decks/mol603073-8cjdxhwr
 title: Magic Online Premier Event Top 8 Decklists (mol603073)
 published: null
 event_code: null

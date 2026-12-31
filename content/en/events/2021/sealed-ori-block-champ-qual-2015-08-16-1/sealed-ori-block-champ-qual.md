@@ -2,7 +2,6 @@
 id: sx1737ss
 kind: event
 lang: en
-path: /en/events/2021/sealed-ori-block-champ-qual-2015-08-16-1/sealed-ori-block-champ-qual
 title: Sealed ORI Block Champ Qual
 published: '2015-08-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: d8fepxjn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-30-round-14-feature-match-roelof-sasbrug-vs-tobias-henke
 title: 'Round 14 Feature Match: Roelof Sasbrug vs. Tobias Henke'
 published: '2004-05-30'
 column_slug: event-coverage

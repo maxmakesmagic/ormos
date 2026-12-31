@@ -2,7 +2,6 @@
 id: yjvyezb8
 kind: article
 lang: en
-path: /en/articles/cardoftheday/2008/02-01-card-of-the-day-february-2008-2
 title: Card of the Day - February, 2008
 published: '2008-02-01'
 column_slug: cardoftheday

@@ -2,7 +2,6 @@
 id: 5hn83xpt
 kind: event
 lang: en
-path: /en/events/2010/somgameday/scars-of-mirrodin-game-day-soir-jaa-evora-portugal
 title: 'Scars of Mirrodin Game Day: Soir Jaa, Evora, Portugal'
 published: null
 column_slug: null

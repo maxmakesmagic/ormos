@@ -2,7 +2,6 @@
 id: 8tk49qt3
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/09-16-round-5-feature-match-jonathan-melamed-vs-samuel-emidio
 title: 'Round 5: Feature Match - Jonathan Melamed vs. Samuel Emidio'
 published: '2011-09-16'
 column_slug: event-coverage

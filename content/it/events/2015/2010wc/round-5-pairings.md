@@ -2,7 +2,6 @@
 id: zkajcpmp
 kind: event
 lang: it
-path: /it/events/2015/2010wc/round-5-pairings
 title: Round 5 Pairings
 published: '2010-12-09'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9c4ek9c4
 kind: event
 lang: es
-path: /es/events/2011/gppra11/grand-prix-prague-round-9-blue-results
 title: Grand Prix Prague Round 9 Blue Results
 published: '2011-05-21'
 column_slug: null

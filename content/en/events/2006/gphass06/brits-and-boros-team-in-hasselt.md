@@ -2,7 +2,6 @@
 id: dncd9x81
 kind: event
 lang: en
-path: /en/events/2006/gphass06/brits-and-boros-team-in-hasselt
 title: Brits and Boros Team in Hasselt!
 published: null
 column_slug: null

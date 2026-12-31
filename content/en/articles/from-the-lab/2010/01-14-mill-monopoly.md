@@ -2,7 +2,6 @@
 id: 6m11dz7q
 kind: article
 lang: en
-path: /en/articles/from-the-lab/2010/01-14-mill-monopoly
 title: Mill Monopoly
 published: '2010-01-14'
 column_slug: from-the-lab

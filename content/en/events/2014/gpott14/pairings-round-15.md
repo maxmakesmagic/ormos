@@ -2,7 +2,6 @@
 id: h9bvh8mq
 kind: event
 lang: en
-path: /en/events/2014/gpott14/pairings-round-15
 title: Pairings Round 15
 published: '2011-11-19'
 column_slug: null

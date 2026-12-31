@@ -2,7 +2,6 @@
 id: 8ft559tc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/12-14-2008-worlds-photo-essay-towards-the-grand-finale
 title: '2008 Worlds Photo Essay: Towards the Grand Finale'
 published: '2008-12-14'
 column_slug: event-coverage

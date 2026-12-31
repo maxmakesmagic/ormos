@@ -2,7 +2,6 @@
 id: ecfe59g5
 kind: event
 lang: en
-path: /en/events/2003/gpkc03/round-twelve-feature-match-antonino-de-rosa-vs-nate-heiss
 title: 'Round Twelve Feature Match: Antonino De Rosa vs. Nate Heiss'
 published: null
 column_slug: null

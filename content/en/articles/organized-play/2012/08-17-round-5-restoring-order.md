@@ -2,7 +2,6 @@
 id: 4ndffp0p
 kind: article
 lang: en
-path: /en/articles/organized-play/2012/08-17-round-5-restoring-order
 title: 'Round 5: Restoring Order'
 published: '2012-08-17'
 column_slug: organized-play

@@ -2,7 +2,6 @@
 id: 1edhp3xt
 kind: article
 lang: en
-path: /en/articles/arcana/2006/03-15-a-morality-shifted
 title: A Morality Shifted
 published: '2006-03-15'
 column_slug: arcana

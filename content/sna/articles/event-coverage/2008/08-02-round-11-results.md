@@ -2,7 +2,6 @@
 id: dvbp2nmm
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-11-results
 title: Round 11 Results
 published: '2008-08-02'
 column_slug: event-coverage

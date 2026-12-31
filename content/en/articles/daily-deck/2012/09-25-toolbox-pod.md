@@ -2,7 +2,6 @@
 id: jv3gc1qq
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/09-25-toolbox-pod
 title: ToolBox Pod
 published: '2012-09-25'
 column_slug: daily-deck

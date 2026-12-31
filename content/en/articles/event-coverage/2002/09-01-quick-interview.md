@@ -2,7 +2,6 @@
 id: 82kxf2fn
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-01-quick-interview
 title: Quick Interview
 published: '2002-09-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 4bdk8h7t
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/undated/round-1-standings-by-player
 title: Round 1 Standings by Player
 published: null
 column_slug: event-coverage

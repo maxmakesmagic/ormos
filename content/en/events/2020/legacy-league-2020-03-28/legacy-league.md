@@ -2,7 +2,6 @@
 id: mpdttesq
 kind: event
 lang: en
-path: /en/events/2020/legacy-league-2020-03-28/legacy-league
 title: Legacy League
 published: '2020-03-28'
 column_slug: null

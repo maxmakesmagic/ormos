@@ -2,7 +2,6 @@
 id: kskh1ysk
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/nrgaard-withers-to-victory-in-madrid
 title: Nørgaard Withers to Victory in Madrid
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: xm1cx94s
 kind: event
 lang: it
-path: /it/events/2014/gpmil15/group-2-round-5-pairings
 title: GROUP 2, ROUND 5 PAIRINGS
 published: '2014-12-13'
 column_slug: null

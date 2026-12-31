@@ -2,7 +2,6 @@
 id: 3qc9w58b
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/12-21-how-to-solve-new-standard-formats
 title: How to Solve New Standard Formats
 published: '2016-12-21'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: esy0bmmx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/08-13-feature-dave-williams-at-nationals
 title: 'Feature: Dave Williams at Nationals'
 published: '2005-08-13'
 column_slug: event-coverage

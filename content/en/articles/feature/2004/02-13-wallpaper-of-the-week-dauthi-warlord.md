@@ -2,7 +2,6 @@
 id: hgr22687
 kind: article
 lang: en
-path: /en/articles/feature/2004/02-13-wallpaper-of-the-week-dauthi-warlord
 title: 'Wallpaper of the Week: Dauthi Warlord'
 published: '2004-02-13'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: sqxta7y8
 kind: event
 lang: en
-path: /en/events/2002/hamburg02/grand-prix-hamburg
 title: Grand Prix - Hamburg
 published: null
 column_slug: null

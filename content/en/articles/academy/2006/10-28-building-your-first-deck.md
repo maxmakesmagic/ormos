@@ -2,7 +2,6 @@
 id: 6sgwr27y
 kind: article
 lang: en
-path: /en/articles/academy/2006/10-28-building-your-first-deck
 title: Building Your First Deck
 published: '2006-10-28'
 column_slug: academy

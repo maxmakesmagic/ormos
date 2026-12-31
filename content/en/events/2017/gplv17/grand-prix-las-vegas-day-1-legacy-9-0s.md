@@ -2,7 +2,6 @@
 id: ntyqka4f
 kind: event
 lang: en
-path: /en/events/2017/gplv17/grand-prix-las-vegas-day-1-legacy-9-0s
 title: Grand Prix Las Vegas, Day 1 Legacy 9-0s
 published: '2017-06-16'
 column_slug: null

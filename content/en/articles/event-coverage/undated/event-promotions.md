@@ -2,7 +2,6 @@
 id: xe0gkrre
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/event-promotions
 title: Event Promotions
 published: null
 column_slug: event-coverage

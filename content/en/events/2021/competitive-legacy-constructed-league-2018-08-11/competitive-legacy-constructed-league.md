@@ -2,7 +2,6 @@
 id: s31hzssq
 kind: event
 lang: en
-path: /en/events/2021/competitive-legacy-constructed-league-2018-08-11/competitive-legacy-constructed-league
 title: Competitive Legacy Constructed League
 published: '2018-08-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 9dxxhrcv
 kind: deck
 lang: en
-path: /en/decks/mol348171-9dxxhrcv
 title: Magic Online Premier Event Top 8 Decklists (mol348171)
 published: null
 event_code: null

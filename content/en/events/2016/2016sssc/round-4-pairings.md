@@ -2,7 +2,6 @@
 id: vpztz3es
 kind: event
 lang: en
-path: /en/events/2016/2016sssc/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2016-01-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: v581k1tv
 kind: event
 lang: it
-path: /it/events/2012/gpman12/grand-prix-manchester-round-4-results-blue-bracket
 title: Grand Prix Manchester Round 4 Results Blue Bracket
 published: '2012-04-21'
 column_slug: null

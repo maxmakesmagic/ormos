@@ -2,7 +2,6 @@
 id: 6n1ewxp4
 kind: article
 lang: en
-path: /en/articles/feature/2009/05-05-green-white-creatures
 title: Green-White Creatures
 published: '2009-05-05'
 column_slug: feature

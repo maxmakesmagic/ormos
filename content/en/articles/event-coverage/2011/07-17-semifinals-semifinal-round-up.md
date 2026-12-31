@@ -2,7 +2,6 @@
 id: 5rzkjzt9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/07-17-semifinals-semifinal-round-up
 title: Semifinals – Semifinal Round-Up
 published: '2011-07-17'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: w166x4dj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2007/08-14-musings-on-aggression
 title: Musings on Aggression
 published: '2007-08-14'
 column_slug: limitedinformation

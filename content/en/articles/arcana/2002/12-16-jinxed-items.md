@@ -2,7 +2,6 @@
 id: xmqz516n
 kind: article
 lang: en
-path: /en/articles/arcana/2002/12-16-jinxed-items
 title: Jinxed items
 published: '2002-12-16'
 column_slug: arcana

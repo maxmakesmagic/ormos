@@ -2,7 +2,6 @@
 id: 0qb4bep8
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/01-24-meliras-return-to-modern
 title: Melira's Return to Modern
 published: '2013-01-24'
 column_slug: top-decks

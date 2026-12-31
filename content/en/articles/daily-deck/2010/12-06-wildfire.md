@@ -2,7 +2,6 @@
 id: 3tje7nyh
 kind: article
 lang: en
-path: /en/articles/daily-deck/2010/12-06-wildfire
 title: Wildfire
 published: '2010-12-06'
 column_slug: daily-deck

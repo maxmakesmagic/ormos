@@ -2,7 +2,6 @@
 id: 68nx2zk9
 kind: event
 lang: es
-path: /es/events/2008/gpmad08/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

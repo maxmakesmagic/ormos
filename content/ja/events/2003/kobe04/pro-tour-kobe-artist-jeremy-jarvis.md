@@ -2,7 +2,6 @@
 id: nn7hsb16
 kind: event
 lang: ja
-path: /ja/events/2003/kobe04/pro-tour-kobe-artist-jeremy-jarvis
 title: 'Pro Tour Kobe Artist: Jeremy Jarvis （ジェレミー・ジャーヴィス）'
 published: null
 column_slug: null

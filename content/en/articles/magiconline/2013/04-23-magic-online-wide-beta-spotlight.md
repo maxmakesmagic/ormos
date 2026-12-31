@@ -2,7 +2,6 @@
 id: ye04m04d
 kind: article
 lang: en
-path: /en/articles/magiconline/2013/04-23-magic-online-wide-beta-spotlight
 title: Magic Online Wide Beta Spotlight
 published: '2013-04-23'
 column_slug: magiconline

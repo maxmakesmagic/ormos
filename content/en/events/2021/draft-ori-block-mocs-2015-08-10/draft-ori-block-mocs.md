@@ -2,7 +2,6 @@
 id: bcm603fg
 kind: event
 lang: en
-path: /en/events/2021/draft-ori-block-mocs-2015-08-10/draft-ori-block-mocs
 title: Draft ORI Block MOCS
 published: '2015-08-10'
 column_slug: null

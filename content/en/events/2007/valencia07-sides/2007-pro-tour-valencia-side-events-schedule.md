@@ -2,7 +2,6 @@
 id: 2nmfeabm
 kind: event
 lang: en
-path: /en/events/2007/valencia07-sides/2007-pro-tour-valencia-side-events-schedule
 title: 2007 Pro Tour-Valencia Side Events Schedule
 published: null
 column_slug: null

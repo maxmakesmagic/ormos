@@ -2,7 +2,6 @@
 id: c8qqwb3d
 kind: article
 lang: en
-path: /en/articles/houseofcards/2002/08-22-extending-masques
 title: Extending Masques
 published: '2002-08-22'
 column_slug: houseofcards

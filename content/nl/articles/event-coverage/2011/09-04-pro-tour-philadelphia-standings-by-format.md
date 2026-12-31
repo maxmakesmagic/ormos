@@ -2,7 +2,6 @@
 id: bzakdaxk
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2011/09-04-pro-tour-philadelphia-standings-by-format
 title: Pro Tour Philadelphia Standings by Format
 published: '2011-09-04'
 column_slug: event-coverage

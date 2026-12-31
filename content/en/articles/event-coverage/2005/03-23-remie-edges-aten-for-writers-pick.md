@@ -2,7 +2,6 @@
 id: 3pnyeyyt
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/03-23-remie-edges-aten-for-writers-pick
 title: Remie Edges Aten for Writers’ Pick
 published: '2005-03-23'
 column_slug: event-coverage

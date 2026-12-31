@@ -2,7 +2,6 @@
 id: w0ch04qb
 kind: article
 lang: en
-path: /en/articles/magiconline/2010/09-29-magic-online-scars-of-mirrodin-prerelease-news
 title: Magic Online Scars of Mirrodin Prerelease News
 published: '2010-09-29'
 column_slug: magiconline

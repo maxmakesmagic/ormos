@@ -2,7 +2,6 @@
 id: fgh1fyrn
 kind: article
 lang: en
-path: /en/articles/arcana/2006/05-19-wallpaper-of-the-week-rakdos-pit-dragon
 title: 'Wallpaper of the Week: Rakdos Pit Dragon'
 published: '2006-05-19'
 column_slug: arcana

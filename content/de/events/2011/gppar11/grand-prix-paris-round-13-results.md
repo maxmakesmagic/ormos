@@ -2,7 +2,6 @@
 id: pq68pya5
 kind: event
 lang: de
-path: /de/events/2011/gppar11/grand-prix-paris-round-13-results
 title: Grand Prix Paris Round 13 Results
 published: '2011-02-13'
 column_slug: null

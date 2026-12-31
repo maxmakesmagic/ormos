@@ -2,7 +2,6 @@
 id: 3es7q5zh
 kind: article
 lang: en
-path: /en/articles/makingmagic/2023/01-30-mission-compleat-part-1
 title: Mission Compleat, Part 1
 published: '2023-01-30'
 column_slug: makingmagic

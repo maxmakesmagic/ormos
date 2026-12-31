@@ -2,7 +2,6 @@
 id: zedw5g70
 kind: article
 lang: en
-path: /en/articles/play-design/2017/06-30-designing-deserts-for-draft-and-standard
 title: Designing Deserts for Draft and Standard
 published: '2017-06-30'
 column_slug: play-design

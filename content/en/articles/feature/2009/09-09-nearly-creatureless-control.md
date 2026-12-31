@@ -2,7 +2,6 @@
 id: k2jqqh8b
 kind: article
 lang: en
-path: /en/articles/feature/2009/09-09-nearly-creatureless-control
 title: (Nearly) Creatureless Control
 published: '2009-09-09'
 column_slug: feature

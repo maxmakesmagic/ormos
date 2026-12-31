@@ -2,7 +2,6 @@
 id: 9tvpvqrw
 kind: event
 lang: en
-path: /en/events/2014/ptm15/round-12-raphael-levy-vs-patrick-dickmann
 title: 'ROUND 12: RAPHAEL LEVY VS. PATRICK DICKMANN'
 published: '2014-08-03'
 column_slug: null

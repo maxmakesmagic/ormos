@@ -2,7 +2,6 @@
 id: gczz3axp
 kind: event
 lang: en
-path: /en/events/2003/mastersven03/gateway-round-2-pairings
 title: Gateway Round 2 Pairings
 published: null
 column_slug: null

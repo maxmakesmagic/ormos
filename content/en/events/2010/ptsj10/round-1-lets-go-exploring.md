@@ -2,7 +2,6 @@
 id: erzcpqpb
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/round-1-lets-go-exploring
 title: 'Round 1: Let''s Go Exploring!'
 published: '2010-05-28'
 column_slug: null

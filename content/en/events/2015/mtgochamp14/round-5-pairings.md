@@ -2,7 +2,6 @@
 id: f0jwz30s
 kind: event
 lang: en
-path: /en/events/2015/mtgochamp14/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2015-05-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 59bhmq94
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/08-19-2011-great-britain-national-championship-day-2-blog
 title: 2011 Great Britain National Championship - Day 2 Blog
 published: '2011-08-19'
 column_slug: event-coverage

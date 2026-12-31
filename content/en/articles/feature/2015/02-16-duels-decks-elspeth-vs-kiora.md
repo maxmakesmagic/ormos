@@ -2,7 +2,6 @@
 id: cz0q3nde
 kind: article
 lang: en
-path: /en/articles/feature/2015/02-16-duels-decks-elspeth-vs-kiora
 title: 'Duels Decks: Elspeth vs. Kiora'
 published: '2015-02-16'
 column_slug: feature

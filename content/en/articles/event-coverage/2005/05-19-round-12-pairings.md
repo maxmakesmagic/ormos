@@ -2,7 +2,6 @@
 id: 4hz4pxbb
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/05-19-round-12-pairings
 title: Round 12 Pairings
 published: '2005-05-19'
 column_slug: event-coverage

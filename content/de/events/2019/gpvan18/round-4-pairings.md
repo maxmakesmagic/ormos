@@ -2,7 +2,6 @@
 id: fsqa1fr3
 kind: event
 lang: de
-path: /de/events/2019/gpvan18/round-4-pairings
 title: Round 4 Pairings
 published: '2018-12-28'
 column_slug: null

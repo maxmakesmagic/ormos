@@ -2,7 +2,6 @@
 id: 58rrj6af
 kind: event
 lang: en
-path: /en/events/2003/ausnat03/round-7-results
 title: Round 7 Results
 published: null
 column_slug: null

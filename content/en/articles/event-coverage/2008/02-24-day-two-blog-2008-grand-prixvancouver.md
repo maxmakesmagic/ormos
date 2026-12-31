@@ -2,7 +2,6 @@
 id: g0y1ahqa
 kind: event
 lang: en
-path: /en/articles/event-coverage/2008/02-24-day-two-blog-2008-grand-prixvancouver
 title: Day Two Blog - 2008 Grand Prix–Vancouver!
 published: '2008-02-24'
 column_slug: event-coverage

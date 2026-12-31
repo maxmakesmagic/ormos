@@ -2,7 +2,6 @@
 id: 07sb41fq
 kind: article
 lang: en
-path: /en/articles/feature/2012/06-21-grand-prix-yokohama-event-information
 title: Grand Prix Yokohama Event Information
 published: '2012-06-21'
 column_slug: feature

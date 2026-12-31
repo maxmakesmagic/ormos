@@ -2,7 +2,6 @@
 id: 17xsj1yw
 kind: event
 lang: en
-path: /en/events/2018/ptrix/round-3-results
 title: Round 3 Results
 published: '2018-02-02'
 column_slug: null

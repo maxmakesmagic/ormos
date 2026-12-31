@@ -2,7 +2,6 @@
 id: y8fbz180
 kind: article
 lang: en
-path: /en/articles/feature/2020/06-08-creating-basri-ket
 title: Creating Basri Ket
 published: '2020-06-08'
 column_slug: feature

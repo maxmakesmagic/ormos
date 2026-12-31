@@ -2,7 +2,6 @@
 id: py3kc0ch
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/fact-sheet-grand-prix-barcelona-2016
 title: FACT SHEET GRAND PRIX BARCELONA 2016
 published: null
 column_slug: uncategorised

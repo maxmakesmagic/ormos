@@ -2,7 +2,6 @@
 id: jyzvbvp4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-pierre-malherbaud-vs-laurent-pagorek-english
 title: Finals - Pierre Malherbaud vs. Laurent Pagorek (English)
 published: '2000-01-01'
 column_slug: event-coverage

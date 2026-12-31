@@ -2,7 +2,6 @@
 id: s72g277t
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/2009-new-zealand-national-championship-public-events
 title: 2009 New Zealand National Championship Public Events
 published: null
 column_slug: event-coverage

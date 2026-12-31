@@ -2,7 +2,6 @@
 id: n3bt2yx4
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2002/08-23-round-2-results
 title: Round 2 Results
 published: '2002-08-23'
 column_slug: event-coverage

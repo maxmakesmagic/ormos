@@ -2,7 +2,6 @@
 id: 8hk8ggyx
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/player-list
 title: Player List
 published: null
 column_slug: null

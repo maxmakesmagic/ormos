@@ -2,7 +2,6 @@
 id: 1g9peq04
 kind: event
 lang: de
-path: /de/events/2014/gpsto14/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2014-10-26'
 column_slug: null

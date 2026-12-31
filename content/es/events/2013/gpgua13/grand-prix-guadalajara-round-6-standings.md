@@ -2,7 +2,6 @@
 id: r4m8y3tc
 kind: event
 lang: es
-path: /es/events/2013/gpgua13/grand-prix-guadalajara-round-6-standings
 title: Grand Prix Guadalajara Round 6 Standings
 published: '2013-05-25'
 column_slug: null

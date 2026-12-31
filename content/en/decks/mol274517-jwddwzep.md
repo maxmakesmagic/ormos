@@ -2,7 +2,6 @@
 id: jwddwzep
 kind: deck
 lang: en
-path: /en/decks/mol274517-jwddwzep
 title: Magic Online Premier Event Top 8 Decklists (mol274517)
 published: null
 event_code: null

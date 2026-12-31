@@ -2,7 +2,6 @@
 id: 3fe9jvyz
 kind: event
 lang: es
-path: /es/events/2016/gpcos16/round-7-results
 title: ROUND 7 RESULTS
 published: '2016-06-04'
 column_slug: null

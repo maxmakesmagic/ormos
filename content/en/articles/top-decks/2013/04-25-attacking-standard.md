@@ -2,7 +2,6 @@
 id: rgqt3ht3
 kind: article
 lang: en
-path: /en/articles/top-decks/2013/04-25-attacking-standard
 title: Attacking Standard
 published: '2013-04-25'
 column_slug: top-decks

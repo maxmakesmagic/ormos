@@ -2,7 +2,6 @@
 id: 4ck5tc9d
 kind: event
 lang: es
-path: /es/events/2007/ptval07/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

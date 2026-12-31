@@ -2,7 +2,6 @@
 id: 8297d1da
 kind: event
 lang: en
-path: /en/articles/event-coverage/2004/05-13-round-15-pairings
 title: Round 15 Pairings
 published: '2004-05-13'
 column_slug: event-coverage

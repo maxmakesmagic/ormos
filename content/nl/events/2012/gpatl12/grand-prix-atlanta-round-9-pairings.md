@@ -2,7 +2,6 @@
 id: yk69p3hd
 kind: event
 lang: nl
-path: /nl/events/2012/gpatl12/grand-prix-atlanta-round-9-pairings
 title: Grand Prix Atlanta Round 9 Pairings
 published: '2012-06-30'
 column_slug: null

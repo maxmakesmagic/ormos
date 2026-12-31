@@ -2,7 +2,6 @@
 id: 5c4zh1hq
 kind: event
 lang: pt
-path: /pt/events/2015/gpsev15/round-3-standings
 title: ROUND 3 STANDINGS
 published: '2015-02-14'
 column_slug: null

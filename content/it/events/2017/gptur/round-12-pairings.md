@@ -2,7 +2,6 @@
 id: knyjyzhv
 kind: event
 lang: it
-path: /it/events/2017/gptur/round-12-pairings
 title: ROUND 12 PAIRINGS
 published: '2017-09-03'
 column_slug: null

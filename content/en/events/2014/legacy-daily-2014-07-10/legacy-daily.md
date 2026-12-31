@@ -2,7 +2,6 @@
 id: c626p32f
 kind: event
 lang: en
-path: /en/events/2014/legacy-daily-2014-07-10/legacy-daily
 title: Legacy Daily
 published: '2014-07-10'
 column_slug: null

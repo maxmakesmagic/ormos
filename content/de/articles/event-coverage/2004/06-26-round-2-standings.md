@@ -2,7 +2,6 @@
 id: h0r2bayy
 kind: event
 lang: de
-path: /de/articles/event-coverage/2004/06-26-round-2-standings
 title: Round 2 Standings
 published: '2004-06-26'
 column_slug: event-coverage

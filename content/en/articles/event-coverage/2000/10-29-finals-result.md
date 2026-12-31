@@ -2,7 +2,6 @@
 id: 1xnm90nw
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/10-29-finals-result
 title: Finals Result
 published: '2000-10-29'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 16e2h0ve
 kind: event
 lang: en
-path: /en/events/2019/gphk18/round-11-results
 title: Round 11 Results
 published: '2018-09-11'
 column_slug: null

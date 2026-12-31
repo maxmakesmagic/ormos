@@ -2,7 +2,6 @@
 id: jfqy2af6
 kind: event
 lang: nob
-path: /nob/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-8-pairings
 title: Grand Prix Atlanta 2011 White Round 8 Pairings
 published: '2011-01-22'
 column_slug: null

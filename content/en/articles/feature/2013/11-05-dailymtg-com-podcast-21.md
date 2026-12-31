@@ -2,7 +2,6 @@
 id: emczs42y
 kind: article
 lang: en
-path: /en/articles/feature/2013/11-05-dailymtg-com-podcast-21
 title: 'DailyMTG.com Podcast #21'
 published: '2013-11-05'
 column_slug: feature

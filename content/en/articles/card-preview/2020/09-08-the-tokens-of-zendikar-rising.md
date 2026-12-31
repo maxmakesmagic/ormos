@@ -2,7 +2,6 @@
 id: b3v5r061
 kind: article
 lang: en
-path: /en/articles/card-preview/2020/09-08-the-tokens-of-zendikar-rising
 title: The Tokens of Zendikar Rising
 published: '2020-09-08'
 column_slug: card-preview

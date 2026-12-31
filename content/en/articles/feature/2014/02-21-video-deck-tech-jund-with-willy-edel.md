@@ -2,7 +2,6 @@
 id: t71n2a3p
 kind: article
 lang: en
-path: /en/articles/feature/2014/02-21-video-deck-tech-jund-with-willy-edel
 title: 'VIDEO DECK TECH: JUND WITH WILLY EDEL'
 published: '2014-02-21'
 column_slug: feature

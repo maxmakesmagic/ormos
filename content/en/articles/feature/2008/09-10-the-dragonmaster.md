@@ -2,7 +2,6 @@
 id: d2e1180q
 kind: article
 lang: en
-path: /en/articles/feature/2008/09-10-the-dragonmaster
 title: The Dragonmaster
 published: '2008-09-10'
 column_slug: feature

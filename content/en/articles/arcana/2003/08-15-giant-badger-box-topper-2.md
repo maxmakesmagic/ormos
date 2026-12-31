@@ -2,7 +2,6 @@
 id: b818z6ce
 kind: article
 lang: en
-path: /en/articles/arcana/2003/08-15-giant-badger-box-topper-2
 title: Giant Badger box topper
 published: '2003-08-15'
 column_slug: arcana

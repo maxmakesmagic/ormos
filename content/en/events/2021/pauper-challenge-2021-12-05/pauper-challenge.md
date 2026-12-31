@@ -2,7 +2,6 @@
 id: e2t1k81n
 kind: event
 lang: en
-path: /en/events/2021/pauper-challenge-2021-12-05/pauper-challenge
 title: Pauper Challenge
 published: '2021-12-05'
 column_slug: null

@@ -2,7 +2,6 @@
 id: xd475dsz
 kind: event
 lang: sna
-path: /sna/events/2002/jpnat02/round-2-results
 title: Round 2 Results
 published: '2002-05-31'
 column_slug: null

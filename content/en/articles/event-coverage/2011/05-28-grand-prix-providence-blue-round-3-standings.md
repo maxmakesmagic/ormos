@@ -2,7 +2,6 @@
 id: veradfvc
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-3-standings
 title: Grand Prix Providence Blue Round 3 Standings
 published: '2011-05-28'
 column_slug: event-coverage

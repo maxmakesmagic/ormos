@@ -2,7 +2,6 @@
 id: dwcmx7mk
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/01-04-tapping-into-azors-gateway
 title: Tapping into Azor's Gateway
 published: '2018-01-04'
 column_slug: card-preview

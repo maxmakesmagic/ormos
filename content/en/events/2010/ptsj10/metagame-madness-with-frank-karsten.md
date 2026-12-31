@@ -2,7 +2,6 @@
 id: 00e8jeey
 kind: event
 lang: en
-path: /en/events/2010/ptsj10/metagame-madness-with-frank-karsten
 title: Metagame Madness with Frank Karsten
 published: '2010-05-29'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 43nqc8ar
 kind: article
 lang: en
-path: /en/articles/behind-the-canvas/2003/02-04-behind-the-canvas-arnie-swekel
 title: 'Behind the Canvas: Arnie Swekel'
 published: '2003-02-04'
 column_slug: behind-the-canvas

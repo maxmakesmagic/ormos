@@ -2,7 +2,6 @@
 id: gjv4ny2p
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/01-30-infect-at-gp-omaha
 title: Infect at GP Omaha
 published: '2015-01-30'
 column_slug: daily-deck

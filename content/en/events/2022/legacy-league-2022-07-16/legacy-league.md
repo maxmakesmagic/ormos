@@ -2,7 +2,6 @@
 id: 8pmx683r
 kind: event
 lang: en
-path: /en/events/2022/legacy-league-2022-07-16/legacy-league
 title: Legacy League
 published: '2022-07-16'
 column_slug: null

@@ -2,7 +2,6 @@
 id: z56kgqp1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2008/08-26-daily-deck-a-real-boonnoggle
 title: 'Daily Deck: A Real BoonNoggle'
 published: '2008-08-26'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: 385cfz9h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/06-14-day-1-coverage-of-grand-prix-moscow
 title: Day 1 Coverage of Grand Prix Moscow
 published: '2014-06-14'
 column_slug: event-coverage

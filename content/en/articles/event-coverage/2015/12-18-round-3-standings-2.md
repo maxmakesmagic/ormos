@@ -2,7 +2,6 @@
 id: q733ew49
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-3-standings-2
 title: Round 3 Standings
 published: '2015-12-18'
 column_slug: event-coverage

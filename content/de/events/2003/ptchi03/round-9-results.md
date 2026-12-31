@@ -2,7 +2,6 @@
 id: 7pedjrjv
 kind: event
 lang: de
-path: /de/events/2003/ptchi03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

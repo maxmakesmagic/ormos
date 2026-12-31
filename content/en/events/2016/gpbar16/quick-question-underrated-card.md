@@ -2,7 +2,6 @@
 id: bsnk8ww1
 kind: event
 lang: en
-path: /en/events/2016/gpbar16/quick-question-underrated-card
 title: 'Quick Question: Underrated Card?'
 published: '2016-04-16'
 column_slug: null

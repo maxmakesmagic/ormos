@@ -2,7 +2,6 @@
 id: vb9d88wt
 kind: event
 lang: de
-path: /de/events/2006/gphass06/round-9-results-green-bracket
 title: 'Round 9: Results (Green Bracket)'
 published: null
 column_slug: null

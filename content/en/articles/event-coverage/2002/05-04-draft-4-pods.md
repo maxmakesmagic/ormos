@@ -2,7 +2,6 @@
 id: ppzp8cqy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-04-draft-4-pods
 title: Draft 4 Pods
 published: '2002-05-04'
 column_slug: event-coverage

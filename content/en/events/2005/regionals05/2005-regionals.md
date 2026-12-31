@@ -2,7 +2,6 @@
 id: 1zk0zpa6
 kind: event
 lang: en
-path: /en/events/2005/regionals05/2005-regionals
 title: 2005 Regionals
 published: null
 column_slug: null

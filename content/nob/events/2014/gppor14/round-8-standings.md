@@ -2,7 +2,6 @@
 id: 63jy6bc2
 kind: event
 lang: nob
-path: /nob/events/2014/gppor14/round-8-standings
 title: ROUND 8 STANDINGS
 published: '2014-08-09'
 column_slug: null

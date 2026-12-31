@@ -2,7 +2,6 @@
 id: 4qksybxq
 kind: event
 lang: nl
-path: /nl/events/2013/gppra13/grand-prix-prague-round-8-results
 title: Grand Prix Prague Round 8 Results
 published: '2013-08-31'
 column_slug: null

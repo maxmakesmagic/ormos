@@ -2,7 +2,6 @@
 id: r3v5vkkz
 kind: event
 lang: en
-path: /en/events/2014/2014wmc/top-8-profiles
 title: TOP 8 PROFILES
 published: '2014-12-06'
 column_slug: null

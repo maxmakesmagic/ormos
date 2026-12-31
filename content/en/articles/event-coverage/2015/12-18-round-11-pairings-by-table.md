@@ -2,7 +2,6 @@
 id: 9f3vaqjr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-18-round-11-pairings-by-table
 title: Round 11 Pairings by Table
 published: '2015-12-18'
 column_slug: event-coverage

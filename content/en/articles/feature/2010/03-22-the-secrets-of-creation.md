@@ -2,7 +2,6 @@
 id: 8frcagn2
 kind: article
 lang: en
-path: /en/articles/feature/2010/03-22-the-secrets-of-creation
 title: The Secrets of Creation
 published: '2010-03-22'
 column_slug: feature

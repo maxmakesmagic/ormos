@@ -2,7 +2,6 @@
 id: cxkpe0xe
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-16-free-passes-to-the-gun-show
 title: 'Round 16: Free Passes to the Gun Show'
 published: null
 column_slug: event-coverage

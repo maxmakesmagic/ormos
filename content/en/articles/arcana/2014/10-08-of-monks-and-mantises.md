@@ -2,7 +2,6 @@
 id: pn1ct5bd
 kind: article
 lang: en
-path: /en/articles/arcana/2014/10-08-of-monks-and-mantises
 title: Of Monks and Mantises
 published: '2014-10-08'
 column_slug: arcana

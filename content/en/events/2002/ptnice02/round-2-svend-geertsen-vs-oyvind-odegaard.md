@@ -2,7 +2,6 @@
 id: crmvw0em
 kind: event
 lang: en
-path: /en/events/2002/ptnice02/round-2-svend-geertsen-vs-oyvind-odegaard
 title: 'Round 2: Svend Geertsen vs. Oyvind Odegaard'
 published: null
 column_slug: null

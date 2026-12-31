@@ -2,7 +2,6 @@
 id: 0hcqnvsq
 kind: article
 lang: en
-path: /en/articles/feature/2013/05-19-2013-rookie-of-the-year-felipe-tapia-becerra
 title: '2013 Rookie of the Year: Felipe Tapia Becerra'
 published: '2013-05-19'
 column_slug: feature

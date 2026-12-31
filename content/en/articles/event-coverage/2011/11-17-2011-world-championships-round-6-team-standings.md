@@ -2,7 +2,6 @@
 id: 4xjnwk1x
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/11-17-2011-world-championships-round-6-team-standings
 title: 2011 World Championships Round 6 Team Standings
 published: '2011-11-17'
 column_slug: event-coverage

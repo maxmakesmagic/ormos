@@ -2,7 +2,6 @@
 id: ha3g3p9x
 kind: article
 lang: en
-path: /en/articles/feature/2009/06-03-duels-of-the-planeswalkers-2014-decklists-and-card-unlocks
 title: Duels of the Planeswalkers 2014 Decklists and Card Unlocks
 published: '2009-06-03'
 column_slug: feature

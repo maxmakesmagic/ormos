@@ -2,7 +2,6 @@
 id: va1f9w5a
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2011/02-18-making-introductions
 title: Making Introductions
 published: '2011-02-18'
 column_slug: latestdevelopments

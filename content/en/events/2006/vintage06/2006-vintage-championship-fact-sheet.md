@@ -2,7 +2,6 @@
 id: jx4r5heq
 kind: event
 lang: en
-path: /en/events/2006/vintage06/2006-vintage-championship-fact-sheet
 title: 2006 Vintage Championship Fact Sheet
 published: null
 column_slug: null

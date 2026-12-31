@@ -2,7 +2,6 @@
 id: etrn8hdv
 kind: event
 lang: sna
-path: /sna/events/2010/jpnat10/round-8-results
 title: Round 8 Results
 published: '2010-07-03'
 column_slug: null

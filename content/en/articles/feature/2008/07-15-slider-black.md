@@ -2,7 +2,6 @@
 id: qgj1p555
 kind: article
 lang: en
-path: /en/articles/feature/2008/07-15-slider-black
 title: Slider Black
 published: '2008-07-15'
 column_slug: feature

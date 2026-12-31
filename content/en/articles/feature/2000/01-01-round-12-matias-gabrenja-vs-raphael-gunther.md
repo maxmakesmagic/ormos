@@ -2,7 +2,6 @@
 id: 4a6zqptp
 kind: article
 lang: en
-path: /en/articles/feature/2000/01-01-round-12-matias-gabrenja-vs-raphael-gunther
 title: 'Round 12: Matias Gabrenja vs. Raphael Gunther'
 published: '2000-01-01'
 column_slug: feature

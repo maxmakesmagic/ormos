@@ -2,7 +2,6 @@
 id: arv6q3c5
 kind: event
 lang: it
-path: /it/events/2012/gpmos12/grand-prix-moscow-round-7-results
 title: Grand Prix Moscow Round 7 Results
 published: '2012-09-15'
 column_slug: null

@@ -2,7 +2,6 @@
 id: q878xey1
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-13-results-2
 title: Round 13 Results
 published: null
 column_slug: null

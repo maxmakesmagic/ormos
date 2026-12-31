@@ -2,7 +2,6 @@
 id: rf6703hs
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/09-09-ev-machine
 title: EV Machine
 published: '2014-09-09'
 column_slug: seriousfun

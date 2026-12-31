@@ -2,7 +2,6 @@
 id: r6vhvypr
 kind: event
 lang: en
-path: /en/events/2003/gpno03/round-2-mauro-bongiovanni-vs-joey-siagian
 title: 'Round 2: Mauro Bongiovanni vs. Joey Siagian'
 published: null
 column_slug: null

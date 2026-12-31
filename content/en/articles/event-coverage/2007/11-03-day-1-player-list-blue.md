@@ -2,7 +2,6 @@
 id: 5za1hqat
 kind: event
 lang: en
-path: /en/articles/event-coverage/2007/11-03-day-1-player-list-blue
 title: Day 1 Player List (Blue)
 published: '2007-11-03'
 column_slug: event-coverage

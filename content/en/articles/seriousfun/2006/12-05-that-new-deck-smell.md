@@ -2,7 +2,6 @@
 id: t4bv4cab
 kind: article
 lang: en
-path: /en/articles/seriousfun/2006/12-05-that-new-deck-smell
 title: That New Deck Smell
 published: '2006-12-05'
 column_slug: seriousfun

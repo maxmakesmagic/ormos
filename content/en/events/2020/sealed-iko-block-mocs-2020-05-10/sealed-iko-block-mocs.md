@@ -2,7 +2,6 @@
 id: 14kp2gh9
 kind: event
 lang: en
-path: /en/events/2020/sealed-iko-block-mocs-2020-05-10/sealed-iko-block-mocs
 title: Sealed IKO Block MOCS
 published: '2020-05-10'
 column_slug: null

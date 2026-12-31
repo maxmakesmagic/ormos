@@ -2,7 +2,6 @@
 id: xwzky7we
 kind: article
 lang: en
-path: /en/articles/feature/2008/08-08-sneak-peek-from-the-vault-dragons
 title: 'Sneak Peek: From the Vault: Dragons'
 published: '2008-08-08'
 column_slug: feature

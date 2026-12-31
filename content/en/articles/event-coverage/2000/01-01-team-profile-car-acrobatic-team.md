@@ -2,7 +2,6 @@
 id: wh3shmz4
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-team-profile-car-acrobatic-team
 title: Team Profile - Car Acrobatic Team
 published: '2000-01-01'
 column_slug: event-coverage

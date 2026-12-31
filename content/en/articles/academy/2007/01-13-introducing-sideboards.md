@@ -2,7 +2,6 @@
 id: 1pm0rk52
 kind: article
 lang: en
-path: /en/articles/academy/2007/01-13-introducing-sideboards
 title: Introducing Sideboards
 published: '2007-01-13'
 column_slug: academy

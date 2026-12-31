@@ -2,7 +2,6 @@
 id: bgrj5q8q
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-14-michael-dove-vs-valentin-moskovich
 title: 'Round 14: Michael Dove vs. Valentin Moskovich'
 published: null
 column_slug: null

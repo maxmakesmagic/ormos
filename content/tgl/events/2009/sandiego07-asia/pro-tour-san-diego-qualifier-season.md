@@ -2,7 +2,6 @@
 id: ancjtwzs
 kind: event
 lang: tgl
-path: /tgl/events/2009/sandiego07-asia/pro-tour-san-diego-qualifier-season
 title: Pro Tour San Diego Qualifier Season
 published: null
 column_slug: null

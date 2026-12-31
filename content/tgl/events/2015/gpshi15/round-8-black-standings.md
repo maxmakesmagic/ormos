@@ -2,7 +2,6 @@
 id: py58meef
 kind: event
 lang: tgl
-path: /tgl/events/2015/gpshi15/round-8-black-standings
 title: ROUND 8 BLACK STANDINGS
 published: '2015-01-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: apek9wfh
 kind: event
 lang: en
-path: /en/articles/event-coverage/2014/01-25-sunday-2-50-p-m-drafting-with-shamsul-bahrin-zainuddin
 title: Sunday, 2:50 p.m. – Drafting with Shamsul Bahrin Zainuddin
 published: '2014-01-25'
 column_slug: event-coverage

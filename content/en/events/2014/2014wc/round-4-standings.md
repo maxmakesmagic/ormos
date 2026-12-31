@@ -2,7 +2,6 @@
 id: d4g2933z
 kind: event
 lang: en
-path: /en/events/2014/2014wc/round-4-standings
 title: ROUND 4 STANDINGS
 published: '2014-12-02'
 column_slug: null

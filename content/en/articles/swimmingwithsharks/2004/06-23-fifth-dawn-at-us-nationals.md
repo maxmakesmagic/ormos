@@ -2,7 +2,6 @@
 id: xby2pxey
 kind: article
 lang: en
-path: /en/articles/swimmingwithsharks/2004/06-23-fifth-dawn-at-us-nationals
 title: Fifth Dawn at US Nationals
 published: '2004-06-23'
 column_slug: swimmingwithsharks

@@ -2,7 +2,6 @@
 id: 19p6sqb0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-round-8-feature-match-mattias-jorstedt-vs-iwan-tan
 title: 'Round 8 Feature Match: Mattias Jorstedt vs. Iwan Tan'
 published: '2000-01-01'
 column_slug: event-coverage

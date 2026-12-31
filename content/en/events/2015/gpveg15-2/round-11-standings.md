@@ -2,7 +2,6 @@
 id: 4bsxqdmc
 kind: event
 lang: en
-path: /en/events/2015/gpveg15-2/round-11-standings
 title: ROUND 11 STANDINGS
 published: '2015-05-31'
 column_slug: null

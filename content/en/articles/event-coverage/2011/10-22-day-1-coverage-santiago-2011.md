@@ -2,7 +2,6 @@
 id: 4abzr5d5
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/10-22-day-1-coverage-santiago-2011
 title: Day 1 Coverage Santiago 2011
 published: '2011-10-22'
 column_slug: event-coverage

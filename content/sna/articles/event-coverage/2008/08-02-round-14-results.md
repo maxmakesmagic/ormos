@@ -2,7 +2,6 @@
 id: 3g07p8r4
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/08-02-round-14-results
 title: Round 14 Results
 published: '2008-08-02'
 column_slug: event-coverage

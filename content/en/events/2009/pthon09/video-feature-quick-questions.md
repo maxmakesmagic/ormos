@@ -2,7 +2,6 @@
 id: 689tkf5k
 kind: event
 lang: en
-path: /en/events/2009/pthon09/video-feature-quick-questions
 title: 'Video Feature: Quick Questions'
 published: '2009-06-06'
 column_slug: null

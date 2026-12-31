@@ -2,7 +2,6 @@
 id: ekp93ay9
 kind: event
 lang: nl
-path: /nl/events/2002/usnat02/round-6-pairings-4
 title: Round 6 Pairings
 published: null
 column_slug: null

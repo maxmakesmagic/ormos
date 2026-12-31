@@ -2,7 +2,6 @@
 id: zp4k24w9
 kind: event
 lang: en
-path: /en/events/2002/gpnj02/round-8-feature-match-the-ancient-kavus-vs-raw-dogs
 title: 'Round 8 Feature Match: The Ancient Kavus vs. Raw Dogs'
 published: null
 column_slug: null

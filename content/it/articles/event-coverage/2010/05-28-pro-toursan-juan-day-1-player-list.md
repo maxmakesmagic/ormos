@@ -2,7 +2,6 @@
 id: 3fe3xpn7
 kind: event
 lang: it
-path: /it/articles/event-coverage/2010/05-28-pro-toursan-juan-day-1-player-list
 title: Pro Tour–San Juan Day 1 Player List
 published: '2010-05-28'
 column_slug: event-coverage

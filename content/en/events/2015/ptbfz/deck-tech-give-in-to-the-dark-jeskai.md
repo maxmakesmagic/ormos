@@ -2,7 +2,6 @@
 id: 7gff6sxx
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/deck-tech-give-in-to-the-dark-jeskai
 title: 'Deck Tech: Give in to the Dark Jeskai'
 published: '2015-10-17'
 column_slug: null

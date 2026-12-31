@@ -2,7 +2,6 @@
 id: 97cqd3xe
 kind: article
 lang: en
-path: /en/articles/announcements/2023/04-05-statement-on-march-of-the-machine-artwork-for-furnace-host-charger
 title: Statement on March of the Machine Artwork for Furnace Host Charger
 published: '2023-04-05'
 column_slug: announcements

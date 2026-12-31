@@ -2,7 +2,6 @@
 id: 2qdjvqf3
 kind: event
 lang: en
-path: /en/events/2015/gpauc15/round-2-results
 title: ROUND 2 RESULTS
 published: '2015-03-13'
 column_slug: null

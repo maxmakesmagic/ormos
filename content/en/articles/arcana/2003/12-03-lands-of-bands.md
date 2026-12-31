@@ -2,7 +2,6 @@
 id: 3s17jmnk
 kind: article
 lang: en
-path: /en/articles/arcana/2003/12-03-lands-of-bands
 title: Lands of bands
 published: '2003-12-03'
 column_slug: arcana

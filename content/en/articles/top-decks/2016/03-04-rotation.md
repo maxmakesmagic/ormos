@@ -2,7 +2,6 @@
 id: faf2kt72
 kind: article
 lang: en
-path: /en/articles/top-decks/2016/03-04-rotation
 title: Rotation
 published: '2016-03-04'
 column_slug: top-decks

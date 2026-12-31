@@ -2,7 +2,6 @@
 id: 6c5bc1bv
 kind: event
 lang: en
-path: /en/events/2003/gphir03/round-7-katsuhiro-mori-vs-akira-asahara
 title: 'Round 7: Katsuhiro Mori vs. Akira Asahara'
 published: null
 column_slug: null

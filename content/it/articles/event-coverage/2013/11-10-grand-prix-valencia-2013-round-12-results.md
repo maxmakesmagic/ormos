@@ -2,7 +2,6 @@
 id: hye0b84n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/11-10-grand-prix-valencia-2013-round-12-results
 title: Grand Prix Valencia 2013 Round 12 Results
 published: '2013-11-10'
 column_slug: event-coverage

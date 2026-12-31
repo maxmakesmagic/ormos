@@ -2,7 +2,6 @@
 id: j4hcj3yx
 kind: event
 lang: it
-path: /it/articles/event-coverage/2011/07-31-quarti-di-finale-enrico-santinelli-vs-jacopo-bartollini
 title: Quarti di Finale – Enrico Santinelli vs. Jacopo Bartollini
 published: '2011-07-31'
 column_slug: event-coverage

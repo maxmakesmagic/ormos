@@ -2,7 +2,6 @@
 id: ya3ynazd
 kind: article
 lang: en
-path: /en/articles/feature/2009/08-13-you-decided
 title: You Decided!
 published: '2009-08-13'
 column_slug: feature

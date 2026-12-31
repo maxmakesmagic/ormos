@@ -2,7 +2,6 @@
 id: b8mw7zqg
 kind: article
 lang: en
-path: /en/articles/feature/2002/11-12-2010-national-qualifiers
 title: 2010 National Qualifiers
 published: '2002-11-12'
 column_slug: feature

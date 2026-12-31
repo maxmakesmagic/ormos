@@ -2,7 +2,6 @@
 id: pm5jw5j0
 kind: article
 lang: en
-path: /en/articles/uncategorised/2022/04-07-streets-of-new-capenna-mastery-details
 title: Streets of New Capenna Mastery Details
 published: '2022-04-07'
 column_slug: uncategorised

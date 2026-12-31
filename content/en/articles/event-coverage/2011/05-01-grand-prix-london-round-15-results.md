@@ -2,7 +2,6 @@
 id: 1caennyq
 kind: event
 lang: en
-path: /en/articles/event-coverage/2011/05-01-grand-prix-london-round-15-results
 title: Grand Prix London Round 15 Results
 published: '2011-05-01'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: s3grw49q
 kind: event
 lang: en
-path: /en/events/2005/ptlon05/round-8-french-leap-to-the-fore
 title: 'Round 8: French Leap to the Fore'
 published: null
 column_slug: null

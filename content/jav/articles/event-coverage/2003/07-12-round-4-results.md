@@ -2,7 +2,6 @@
 id: g1n3dwp6
 kind: event
 lang: jav
-path: /jav/articles/event-coverage/2003/07-12-round-4-results
 title: Round 4 Results
 published: '2003-07-12'
 column_slug: event-coverage

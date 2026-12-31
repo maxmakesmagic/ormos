@@ -2,7 +2,6 @@
 id: hyrr3s7c
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2005/10-25-getting-to-know-ravnica-better
 title: Getting to Know Ravnica Better
 published: '2005-10-25'
 column_slug: limitedinformation

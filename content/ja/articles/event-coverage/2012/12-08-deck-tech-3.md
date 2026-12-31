@@ -2,7 +2,6 @@
 id: sn247g3a
 kind: article
 lang: ja
-path: /ja/articles/event-coverage/2012/12-08-deck-tech-3
 title: 【戦略記事】 Deck Tech:佐藤 和真の赤単タッチ黒
 published: '2012-12-08'
 column_slug: event-coverage

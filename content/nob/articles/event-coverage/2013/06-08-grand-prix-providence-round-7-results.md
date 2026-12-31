@@ -2,7 +2,6 @@
 id: dzv534h5
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/2013/06-08-grand-prix-providence-round-7-results
 title: Grand Prix Providence Round 7 Results
 published: '2013-06-08'
 column_slug: event-coverage

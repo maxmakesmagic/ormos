@@ -2,7 +2,6 @@
 id: hntcqcg0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-the-color-poll
 title: The Color Poll
 published: '2000-01-01'
 column_slug: event-coverage

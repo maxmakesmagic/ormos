@@ -2,7 +2,6 @@
 id: 7stm7184
 kind: article
 lang: en
-path: /en/articles/feature/2022/08-15-where-to-find-dominaria-united-previews
 title: Where to Find Dominaria United Previews
 published: '2022-08-15'
 column_slug: feature

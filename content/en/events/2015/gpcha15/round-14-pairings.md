@@ -2,7 +2,6 @@
 id: kv1p4p41
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/round-14-pairings
 title: ROUND 14 PAIRINGS
 published: '2015-06-14'
 column_slug: null

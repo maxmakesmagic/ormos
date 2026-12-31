@@ -2,7 +2,6 @@
 id: fh1t8e6f
 kind: event
 lang: en
-path: /en/events/2014/gppor14/round-13-results
 title: ROUND 13 RESULTS
 published: '2014-08-10'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 21p9ztg6
 kind: event
 lang: it
-path: /it/events/2014/gpmel14/grand-prix-melbourne-coverage-round-10-pairings
 title: Grand Prix Melbourne Coverage Round 10 Pairings
 published: '2014-03-02'
 column_slug: null

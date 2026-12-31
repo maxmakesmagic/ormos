@@ -2,7 +2,6 @@
 id: 3aw21ch5
 kind: event
 lang: jav
-path: /jav/events/2002/gptai02/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

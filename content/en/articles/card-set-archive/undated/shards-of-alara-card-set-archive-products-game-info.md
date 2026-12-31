@@ -2,7 +2,6 @@
 id: btcj7pwr
 kind: article
 lang: en
-path: /en/articles/card-set-archive/undated/shards-of-alara-card-set-archive-products-game-info
 title: SHARDS OF ALARA - CARD SET ARCHIVE - PRODUCTS - GAME INFO
 published: null
 column_slug: card-set-archive

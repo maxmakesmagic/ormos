@@ -2,7 +2,6 @@
 id: bavx8qm7
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/07-02-there-can-be-only-five
 title: There Can Be Only...Five?
 published: '2003-07-02'
 column_slug: magiconline

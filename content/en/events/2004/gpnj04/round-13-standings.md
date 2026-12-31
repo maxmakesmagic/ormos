@@ -2,7 +2,6 @@
 id: f2w15s16
 kind: event
 lang: en
-path: /en/events/2004/gpnj04/round-13-standings
 title: Round 13 Standings
 published: null
 column_slug: null

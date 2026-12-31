@@ -2,7 +2,6 @@
 id: q6kzvqh3
 kind: event
 lang: de
-path: /de/articles/event-coverage/2006/02-19-round-11-pairings
 title: 'Round 11: Pairings'
 published: '2006-02-19'
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: 80yycqyn
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/undated/round-1-pairings-2
 title: Round 1 Pairings
 published: null
 column_slug: event-coverage

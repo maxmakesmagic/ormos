@@ -2,7 +2,6 @@
 id: 1y9sy63k
 kind: article
 lang: en
-path: /en/articles/uncategorised/2014/02-13-magic-2013-coming-home-to-flavor
 title: 'Magic 2013: Coming Home to Flavor'
 published: '2014-02-13'
 column_slug: uncategorised

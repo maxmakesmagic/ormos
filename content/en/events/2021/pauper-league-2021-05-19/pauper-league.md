@@ -2,7 +2,6 @@
 id: v7e3ftch
 kind: event
 lang: en
-path: /en/events/2021/pauper-league-2021-05-19/pauper-league
 title: Pauper League
 published: '2021-05-19'
 column_slug: null

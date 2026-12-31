@@ -2,7 +2,6 @@
 id: zdff4cg0
 kind: article
 lang: en
-path: /en/articles/magiconline/2003/10-10-avatars-cards-and-community
 title: Avatars, Cards, And Community
 published: '2003-10-10'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: j2r6c1k6
 kind: event
 lang: nl
-path: /nl/events/2003/gpbos03/round-11-standings
 title: Round 11 Standings
 published: null
 column_slug: null

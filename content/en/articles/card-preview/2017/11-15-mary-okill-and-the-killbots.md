@@ -2,7 +2,6 @@
 id: e8khqs0c
 kind: article
 lang: en
-path: /en/articles/card-preview/2017/11-15-mary-okill-and-the-killbots
 title: Mary O'Kill and the Killbots
 published: '2017-11-15'
 column_slug: card-preview

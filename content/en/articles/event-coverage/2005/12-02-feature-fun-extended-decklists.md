@@ -2,7 +2,6 @@
 id: mb02xym8
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-02-feature-fun-extended-decklists
 title: 'Feature: Fun Extended Decklists'
 published: '2005-12-02'
 column_slug: event-coverage

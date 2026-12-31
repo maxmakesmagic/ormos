@@ -2,7 +2,6 @@
 id: h78ph030
 kind: event
 lang: en
-path: /en/events/2015/gpcop15/semifinals-marcio-carvalho-vs-przemek-knocinski
 title: 'Semifinals: Marcio Carvalho vs. Przemek Knocinski'
 published: '2015-06-21'
 column_slug: null

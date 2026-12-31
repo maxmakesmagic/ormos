@@ -2,7 +2,6 @@
 id: y1v7x06h
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/02-13-grand-prixoakland-day-1-blog
 title: 'Grand Prix–Oakland: Day 1 Blog'
 published: '2010-02-13'
 column_slug: event-coverage

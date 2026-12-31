@@ -2,7 +2,6 @@
 id: qm63bqwz
 kind: event
 lang: nob
-path: /nob/events/2013/gpveg13/grand-prix-las-vegas-round-12-standings
 title: Grand Prix Las Vegas Round 12 Standings
 published: '2013-06-23'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 6nm9w2f0
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2005/03-04-charge-it
 title: Charge it!
 published: '2005-03-04'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: mbym8qqw
 kind: article
 lang: en
-path: /en/articles/houseofcards/2003/03-20-luck-of-the-draw
 title: Luck of the Draw
 published: '2003-03-20'
 column_slug: houseofcards

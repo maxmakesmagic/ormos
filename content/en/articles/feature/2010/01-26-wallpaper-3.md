@@ -2,7 +2,6 @@
 id: pttb72sz
 kind: article
 lang: en
-path: /en/articles/feature/2010/01-26-wallpaper-3
 title: Wallpaper 3
 published: '2010-01-26'
 column_slug: feature

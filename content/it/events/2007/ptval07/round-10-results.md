@@ -2,7 +2,6 @@
 id: vqm806cn
 kind: event
 lang: it
-path: /it/events/2007/ptval07/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

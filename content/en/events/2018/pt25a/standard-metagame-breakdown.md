@@ -2,7 +2,6 @@
 id: 1m5dqe7a
 kind: event
 lang: en
-path: /en/events/2018/pt25a/standard-metagame-breakdown
 title: Standard Metagame Breakdown
 published: '2018-08-03'
 column_slug: null

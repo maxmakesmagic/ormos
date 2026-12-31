@@ -2,7 +2,6 @@
 id: e6vrqt1f
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-2-standings-by-player-2
 title: Round 2 Standings (By Player)
 published: '2015-12-16'
 column_slug: event-coverage

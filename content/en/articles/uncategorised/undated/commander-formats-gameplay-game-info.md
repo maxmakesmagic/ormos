@@ -2,7 +2,6 @@
 id: vnkr80hf
 kind: article
 lang: en
-path: /en/articles/uncategorised/undated/commander-formats-gameplay-game-info
 title: COMMANDER - FORMATS - GAMEPLAY - GAME INFO
 published: null
 column_slug: uncategorised

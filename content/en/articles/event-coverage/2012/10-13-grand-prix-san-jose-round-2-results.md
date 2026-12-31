@@ -2,7 +2,6 @@
 id: 0wmxafsy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/10-13-grand-prix-san-jose-round-2-results
 title: Grand Prix San Jose Round 2 Results
 published: '2012-10-13'
 column_slug: event-coverage

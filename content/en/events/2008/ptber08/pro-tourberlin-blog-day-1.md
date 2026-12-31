@@ -2,7 +2,6 @@
 id: 7787y9yw
 kind: event
 lang: en
-path: /en/events/2008/ptber08/pro-tourberlin-blog-day-1
 title: 'Pro Tour–Berlin Blog: Day 1'
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nm0grgsj
 kind: event
 lang: en
-path: /en/events/2016/gplil16/deck-tech-deaths-shadow-aggro
 title: 'Deck Tech: Death’s Shadow Aggro'
 published: '2016-08-27'
 column_slug: null

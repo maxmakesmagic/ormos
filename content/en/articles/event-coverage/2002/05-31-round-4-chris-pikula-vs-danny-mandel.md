@@ -2,7 +2,6 @@
 id: 6y6s6ac1
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/05-31-round-4-chris-pikula-vs-danny-mandel
 title: 'Round 4: Chris Pikula vs. Danny Mandel'
 published: '2002-05-31'
 column_slug: event-coverage

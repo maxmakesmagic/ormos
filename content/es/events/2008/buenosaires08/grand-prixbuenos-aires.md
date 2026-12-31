@@ -2,7 +2,6 @@
 id: jcs47146
 kind: event
 lang: es
-path: /es/events/2008/buenosaires08/grand-prixbuenos-aires
 title: Grand Prix–Buenos Aires
 published: null
 column_slug: null

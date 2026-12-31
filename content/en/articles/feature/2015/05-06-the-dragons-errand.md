@@ -2,7 +2,6 @@
 id: w6wft1dq
 kind: article
 lang: en
-path: /en/articles/feature/2015/05-06-the-dragons-errand
 title: The Dragon's Errand
 published: '2015-05-06'
 column_slug: feature

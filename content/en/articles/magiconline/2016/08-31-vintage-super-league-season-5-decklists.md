@@ -2,7 +2,6 @@
 id: rbvg7z12
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/08-31-vintage-super-league-season-5-decklists
 title: Vintage Super League Season 5 Decklists
 published: '2016-08-31'
 column_slug: magiconline

@@ -2,7 +2,6 @@
 id: 5mapbs6q
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/09-29-semifinals-phoenix-foundation-vs-slay-pillage-gerard
 title: 'Semifinals: Phoenix Foundation vs. Slay Pillage Gerard'
 published: '2002-09-29'
 column_slug: event-coverage

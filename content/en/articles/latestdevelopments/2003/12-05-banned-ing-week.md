@@ -2,7 +2,6 @@
 id: 9yaghz3m
 kind: article
 lang: en
-path: /en/articles/latestdevelopments/2003/12-05-banned-ing-week
 title: Banned-ing Week
 published: '2003-12-05'
 column_slug: latestdevelopments

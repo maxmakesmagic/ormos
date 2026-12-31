@@ -2,7 +2,6 @@
 id: fvb7hnka
 kind: event
 lang: en
-path: /en/events/2002/gplon02/round-9-feature-match-gerard-garcia-vs-pedro-velhinho
 title: 'Round 9 Feature Match: Gérard Garcia vs Pedro Velhinho'
 published: null
 column_slug: null

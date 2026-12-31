@@ -2,7 +2,6 @@
 id: 50jryqfk
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2004/08-29-2004-grand-prix-nagoya-round-15-results
 title: 2004 Grand Prix Nagoya Round 15 Results
 published: '2004-08-29'
 column_slug: event-coverage

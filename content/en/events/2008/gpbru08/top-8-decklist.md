@@ -2,7 +2,6 @@
 id: ne300ywv
 kind: event
 lang: en
-path: /en/events/2008/gpbru08/top-8-decklist
 title: Top 8 Decklist
 published: null
 column_slug: null

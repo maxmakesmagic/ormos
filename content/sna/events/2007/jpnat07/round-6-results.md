@@ -2,7 +2,6 @@
 id: 5m75mdvz
 kind: event
 lang: sna
-path: /sna/events/2007/jpnat07/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

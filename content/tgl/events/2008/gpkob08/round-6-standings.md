@@ -2,7 +2,6 @@
 id: jn6gdwcz
 kind: event
 lang: tgl
-path: /tgl/events/2008/gpkob08/round-6-standings
 title: Round 6 Standings
 published: null
 column_slug: null

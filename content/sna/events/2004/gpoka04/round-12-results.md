@@ -2,7 +2,6 @@
 id: e7vae68y
 kind: event
 lang: sna
-path: /sna/events/2004/gpoka04/round-12-results
 title: Round 12 Results
 published: null
 column_slug: null

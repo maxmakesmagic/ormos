@@ -2,7 +2,6 @@
 id: mx02b8xd
 kind: event
 lang: nl
-path: /nl/events/2010/gptor10/round-16-results
 title: Round 16 Results
 published: '2010-10-23'
 column_slug: null

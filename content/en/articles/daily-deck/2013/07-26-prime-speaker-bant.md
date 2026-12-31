@@ -2,7 +2,6 @@
 id: p87hxde1
 kind: article
 lang: en
-path: /en/articles/daily-deck/2013/07-26-prime-speaker-bant
 title: Prime Speaker Bant
 published: '2013-07-26'
 column_slug: daily-deck

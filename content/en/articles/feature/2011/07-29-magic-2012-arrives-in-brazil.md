@@ -2,7 +2,6 @@
 id: as65s3y8
 kind: article
 lang: en
-path: /en/articles/feature/2011/07-29-magic-2012-arrives-in-brazil
 title: Magic 2012 Arrives in Brazil
 published: '2011-07-29'
 column_slug: feature

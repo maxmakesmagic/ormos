@@ -2,7 +2,6 @@
 id: yapkctnt
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2009/12-04-standard-singleton-challenge-74953209
 title: 'Standard Singleton Challenge #74953209'
 published: '2009-12-04'
 column_slug: magic-online-results

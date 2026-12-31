@@ -2,7 +2,6 @@
 id: 7kp072v6
 kind: event
 lang: es
-path: /es/events/2004/gpmad04/round-15-pairings
 title: Round 15 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: mecz9mkr
 kind: event
 lang: ja
-path: /ja/events/2006/worlds05ja/vs-antonino-de-rosa
 title: '団体戦決勝: 諸藤 拓馬(福岡) vs. Antonino De Rosa(アメリカ)'
 published: null
 column_slug: null

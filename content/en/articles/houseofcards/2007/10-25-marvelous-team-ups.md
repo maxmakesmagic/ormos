@@ -2,7 +2,6 @@
 id: 83hd5pwc
 kind: article
 lang: en
-path: /en/articles/houseofcards/2007/10-25-marvelous-team-ups
 title: Marvelous Team-Ups
 published: '2007-10-25'
 column_slug: houseofcards

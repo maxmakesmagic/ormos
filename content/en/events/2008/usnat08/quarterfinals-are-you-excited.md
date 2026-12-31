@@ -2,7 +2,6 @@
 id: ra279r05
 kind: event
 lang: en
-path: /en/events/2008/usnat08/quarterfinals-are-you-excited
 title: 'Quarterfinals: "Are You Excited?"'
 published: null
 column_slug: null

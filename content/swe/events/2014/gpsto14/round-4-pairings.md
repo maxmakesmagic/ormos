@@ -2,7 +2,6 @@
 id: j09da5ab
 kind: event
 lang: swe
-path: /swe/events/2014/gpsto14/round-4-pairings
 title: ROUND 4 PAIRINGS
 published: '2014-10-25'
 column_slug: null

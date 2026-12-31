@@ -2,7 +2,6 @@
 id: rtxvt5m3
 kind: event
 lang: en
-path: /en/events/2003/jss03/round-9-results
 title: Round 9 Results
 published: null
 column_slug: null

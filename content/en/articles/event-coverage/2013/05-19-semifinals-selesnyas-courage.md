@@ -2,7 +2,6 @@
 id: tpeeqdj9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-19-semifinals-selesnyas-courage
 title: 'Semifinals: Selesnya''s Courage'
 published: '2013-05-19'
 column_slug: event-coverage

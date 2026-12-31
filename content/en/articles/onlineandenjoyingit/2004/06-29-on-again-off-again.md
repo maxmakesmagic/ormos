@@ -2,7 +2,6 @@
 id: 5z91n7my
 kind: article
 lang: en
-path: /en/articles/onlineandenjoyingit/2004/06-29-on-again-off-again
 title: On Again Off Again
 published: '2004-06-29'
 column_slug: onlineandenjoyingit

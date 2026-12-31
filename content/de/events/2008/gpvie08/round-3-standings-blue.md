@@ -2,7 +2,6 @@
 id: e5h3rbnf
 kind: event
 lang: de
-path: /de/events/2008/gpvie08/round-3-standings-blue
 title: Round 3 Standings (Blue)
 published: null
 column_slug: null

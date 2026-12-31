@@ -2,7 +2,6 @@
 id: tahrr866
 kind: article
 lang: en
-path: /en/articles/feature/2004/04-23-magic-player-rewards-newsletter-issue-3
 title: Magic Player Rewards Newsletter Issue 3
 published: '2004-04-23'
 column_slug: feature

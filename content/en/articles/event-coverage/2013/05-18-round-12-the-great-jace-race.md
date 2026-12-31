@@ -2,7 +2,6 @@
 id: dztf90g7
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/05-18-round-12-the-great-jace-race
 title: 'Round 12: The Great Jace Race'
 published: '2013-05-18'
 column_slug: event-coverage

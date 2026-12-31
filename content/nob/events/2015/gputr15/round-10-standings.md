@@ -2,7 +2,6 @@
 id: 69s01ye3
 kind: event
 lang: nob
-path: /nob/events/2015/gputr15/round-10-standings
 title: ROUND 10 STANDINGS
 published: '2015-06-01'
 column_slug: null

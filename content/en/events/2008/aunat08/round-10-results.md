@@ -2,7 +2,6 @@
 id: 1hcpgzn9
 kind: event
 lang: en
-path: /en/events/2008/aunat08/round-10-results
 title: Round 10 Results
 published: null
 column_slug: null

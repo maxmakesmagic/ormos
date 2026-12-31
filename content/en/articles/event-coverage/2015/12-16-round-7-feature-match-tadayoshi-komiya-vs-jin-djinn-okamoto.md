@@ -2,7 +2,6 @@
 id: 4a5by74v
 kind: event
 lang: en
-path: /en/articles/event-coverage/2015/12-16-round-7-feature-match-tadayoshi-komiya-vs-jin-djinn-okamoto
 title: Round 7 Feature Match - Tadayoshi Komiya vs. Jin "Djinn" Okamoto
 published: '2015-12-16'
 column_slug: event-coverage

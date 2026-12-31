@@ -2,7 +2,6 @@
 id: qh9spq3h
 kind: event
 lang: ja
-path: /ja/events/2004/worlds04ja/live-coverage-of-the-2004-world-championships
 title: Live Coverage of the 2004 World Championships
 published: null
 column_slug: null

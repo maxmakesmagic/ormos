@@ -2,7 +2,6 @@
 id: pgkjs3er
 kind: article
 lang: en
-path: /en/articles/feature/2010/10-25-grand-prixatlanta-2011-trials
 title: Grand Prix–Atlanta 2011 Trials
 published: '2010-10-25'
 column_slug: feature

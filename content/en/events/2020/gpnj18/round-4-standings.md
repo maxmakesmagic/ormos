@@ -2,7 +2,6 @@
 id: wxwhg9a0
 kind: event
 lang: en
-path: /en/events/2020/gpnj18/round-4-standings
 title: Round 4 Standings
 published: '2018-10-25'
 column_slug: null

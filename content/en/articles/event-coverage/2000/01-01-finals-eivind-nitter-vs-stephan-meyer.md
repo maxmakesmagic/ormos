@@ -2,7 +2,6 @@
 id: aq0thrt2
 kind: event
 lang: en
-path: /en/articles/event-coverage/2000/01-01-finals-eivind-nitter-vs-stephan-meyer
 title: 'Finals: Eivind Nitter vs. Stephan Meyer'
 published: '2000-01-01'
 column_slug: event-coverage

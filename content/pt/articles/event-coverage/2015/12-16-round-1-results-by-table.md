@@ -2,7 +2,6 @@
 id: n5mdv5k1
 kind: event
 lang: pt
-path: /pt/articles/event-coverage/2015/12-16-round-1-results-by-table
 title: Round 1 Results by Table
 published: '2015-12-16'
 column_slug: event-coverage

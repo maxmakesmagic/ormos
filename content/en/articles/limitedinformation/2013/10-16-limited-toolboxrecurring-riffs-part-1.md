@@ -2,7 +2,6 @@
 id: c59e5skj
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/10-16-limited-toolboxrecurring-riffs-part-1
 title: Limited Toolbox—Recurring Riffs, Part 1
 published: '2013-10-16'
 column_slug: limitedinformation

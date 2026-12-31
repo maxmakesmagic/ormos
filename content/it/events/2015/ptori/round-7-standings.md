@@ -2,7 +2,6 @@
 id: g9w8sx47
 kind: event
 lang: it
-path: /it/events/2015/ptori/round-7-standings
 title: ROUND 7 STANDINGS
 published: '2015-07-31'
 column_slug: null

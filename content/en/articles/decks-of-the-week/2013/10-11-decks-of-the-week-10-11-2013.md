@@ -2,7 +2,6 @@
 id: a04a861j
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2013/10-11-decks-of-the-week-10-11-2013
 title: 'Decks of the Week: 10/11/2013'
 published: '2013-10-11'
 column_slug: decks-of-the-week

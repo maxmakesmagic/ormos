@@ -2,7 +2,6 @@
 id: g5b4v23b
 kind: event
 lang: nl
-path: /nl/events/2008/gpbru08/round-3-pairings-blue
 title: Round 3 Pairings (Blue)
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m126zemy
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-feature-pack-1-pick-1
 title: 'Video Feature: Pack 1, Pick 1'
 published: '2011-06-11'
 column_slug: null

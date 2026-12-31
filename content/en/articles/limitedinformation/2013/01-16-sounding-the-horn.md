@@ -2,7 +2,6 @@
 id: j70kmh29
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2013/01-16-sounding-the-horn
 title: Sounding the 'Horn
 published: '2013-01-16'
 column_slug: limitedinformation

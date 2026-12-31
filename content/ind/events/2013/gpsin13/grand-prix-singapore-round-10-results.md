@@ -2,7 +2,6 @@
 id: n4fsxazj
 kind: event
 lang: ind
-path: /ind/events/2013/gpsin13/grand-prix-singapore-round-10-results
 title: Grand Prix Singapore Round 10 Results
 published: '2013-01-13'
 column_slug: null

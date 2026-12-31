@@ -2,7 +2,6 @@
 id: kg07v34e
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-07-whos-who
 title: Who's Who
 published: '2003-06-07'
 column_slug: event-coverage

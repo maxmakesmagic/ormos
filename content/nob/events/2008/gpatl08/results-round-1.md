@@ -2,7 +2,6 @@
 id: gh3p69c8
 kind: event
 lang: nob
-path: /nob/events/2008/gpatl08/results-round-1
 title: Results Round 1
 published: '2008-10-18'
 column_slug: null

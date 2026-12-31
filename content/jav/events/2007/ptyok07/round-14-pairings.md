@@ -2,7 +2,6 @@
 id: 81zzn2tk
 kind: event
 lang: jav
-path: /jav/events/2007/ptyok07/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

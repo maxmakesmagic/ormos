@@ -2,7 +2,6 @@
 id: 2xc9cdkm
 kind: event
 lang: tgl
-path: /tgl/events/2007/gpkit07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: nwstzhhj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2007/08-25-round-3-results
 title: Round 3 Results
 published: '2007-08-25'
 column_slug: event-coverage

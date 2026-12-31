@@ -2,7 +2,6 @@
 id: 3t2nqj11
 kind: event
 lang: sna
-path: /sna/events/2007/gpkit07/round-3-pairings
 title: Round 3 Pairings
 published: null
 column_slug: null

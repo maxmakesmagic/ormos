@@ -2,7 +2,6 @@
 id: yfyez1kf
 kind: event
 lang: de
-path: /de/events/2004/gpboc04/2004-grand-prix-bochum-team-player-list-2
 title: 2004 Grand Prix Bochum Team/Player List
 published: null
 column_slug: null

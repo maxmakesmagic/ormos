@@ -2,7 +2,6 @@
 id: f38ehx9h
 kind: event
 lang: en
-path: /en/events/2016/gptok16/round-14-featured-match-shota-yasooka-esper-control-vs-yuuki-ichikawa-sultai
 title: 'Round 14 Featured Match: Shota Yasooka (Esper Control) vs. Yuuki Ichikawa
   (Sultai Seasons Past)'
 published: '2016-05-08'

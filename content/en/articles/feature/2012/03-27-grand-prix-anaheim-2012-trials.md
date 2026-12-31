@@ -2,7 +2,6 @@
 id: x3txtg0f
 kind: article
 lang: en
-path: /en/articles/feature/2012/03-27-grand-prix-anaheim-2012-trials
 title: Grand Prix Anaheim 2012 Trials
 published: '2012-03-27'
 column_slug: feature

@@ -2,7 +2,6 @@
 id: n00bgr95
 kind: article
 lang: en
-path: /en/articles/wallpapers/2013/08-21-wallpaper-of-the-week-venser-shaper-savant
 title: 'Wallpaper of the Week: Venser, Shaper Savant'
 published: '2013-08-21'
 column_slug: wallpapers

@@ -2,7 +2,6 @@
 id: j0sxv4p0
 kind: event
 lang: nl
-path: /nl/events/2005/ptlon05/round-11-pairings
 title: Round 11 Pairings
 published: null
 column_slug: null

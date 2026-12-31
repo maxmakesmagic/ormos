@@ -2,7 +2,6 @@
 id: cn7a1anj
 kind: article
 lang: en
-path: /en/articles/feature/2001/08-30-judge-points-banding
 title: 'JUDGE POINTS: Banding'
 published: '2001-08-30'
 column_slug: feature

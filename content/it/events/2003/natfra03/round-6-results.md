@@ -2,7 +2,6 @@
 id: 0b47fd6r
 kind: event
 lang: it
-path: /it/events/2003/natfra03/round-6-results
 title: Round 6 Results
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: drfj18kc
 kind: event
 lang: de
-path: /de/events/2011/gpatl11/grand-prix-atlanta-2011-white-round-6-standings
 title: Grand Prix Atlanta 2011 White Round 6 Standings
 published: '2011-01-22'
 column_slug: null

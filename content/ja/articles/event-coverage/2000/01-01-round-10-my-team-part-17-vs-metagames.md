@@ -2,7 +2,6 @@
 id: reas5s8m
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-10-my-team-part-17-vs-metagames
 title: 'Round 10: My Team Part 17 vs. Metagames'
 published: '2000-01-01'
 column_slug: event-coverage

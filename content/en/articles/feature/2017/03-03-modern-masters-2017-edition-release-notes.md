@@ -2,7 +2,6 @@
 id: pf9cj535
 kind: article
 lang: en
-path: /en/articles/feature/2017/03-03-modern-masters-2017-edition-release-notes
 title: Modern Masters 2017 Edition Release Notes
 published: '2017-03-03'
 column_slug: feature

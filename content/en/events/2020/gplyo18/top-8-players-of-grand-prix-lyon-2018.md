@@ -2,7 +2,6 @@
 id: exbp13mv
 kind: event
 lang: en
-path: /en/events/2020/gplyo18/top-8-players-of-grand-prix-lyon-2018
 title: Top 8 Players of Grand Prix Lyon 2018
 published: '2018-02-18'
 column_slug: null

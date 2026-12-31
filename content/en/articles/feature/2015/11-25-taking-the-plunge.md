@@ -2,7 +2,6 @@
 id: csxrzvdj
 kind: article
 lang: en
-path: /en/articles/feature/2015/11-25-taking-the-plunge
 title: Taking the Plunge
 published: '2015-11-25'
 column_slug: feature

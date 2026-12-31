@@ -2,7 +2,6 @@
 id: hyz4a0dn
 kind: event
 lang: de
-path: /de/events/2005/gpleip05/grand-prix-leipzig-05-final-standings
 title: Grand Prix Leipzig 05 - Final Standings
 published: null
 column_slug: null

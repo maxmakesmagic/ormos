@@ -2,7 +2,6 @@
 id: p3mqvved
 kind: event
 lang: en
-path: /en/events/2017/mtgochamp16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2017-03-04'
 column_slug: null

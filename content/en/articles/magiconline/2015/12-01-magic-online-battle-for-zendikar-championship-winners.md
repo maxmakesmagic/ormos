@@ -2,7 +2,6 @@
 id: s16x871p
 kind: article
 lang: en
-path: /en/articles/magiconline/2015/12-01-magic-online-battle-for-zendikar-championship-winners
 title: Magic Online Battle for Zendikar Championship Winners
 published: '2015-12-01'
 column_slug: magiconline

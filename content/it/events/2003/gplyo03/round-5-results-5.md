@@ -2,7 +2,6 @@
 id: me7124vg
 kind: event
 lang: it
-path: /it/events/2003/gplyo03/round-5-results-5
 title: Round 5 Results
 published: null
 column_slug: null

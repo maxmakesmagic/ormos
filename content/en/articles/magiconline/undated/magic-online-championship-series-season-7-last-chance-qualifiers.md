@@ -2,7 +2,6 @@
 id: jkfqk8kq
 kind: article
 lang: en
-path: /en/articles/magiconline/undated/magic-online-championship-series-season-7-last-chance-qualifiers
 title: Magic Online Championship Series -- Season 7 Last Chance Qualifiers
 published: null
 column_slug: magiconline

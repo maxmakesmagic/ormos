@@ -2,7 +2,6 @@
 id: 73gmdsg4
 kind: event
 lang: sna
-path: /sna/events/2006/gpkita05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

@@ -2,7 +2,6 @@
 id: m8nt3t4r
 kind: event
 lang: en
-path: /en/events/2011/ptnag11/video-draft-tech-luis-scott-vargas
 title: 'Video Draft Tech: Luis Scott-Vargas'
 published: '2011-06-10'
 column_slug: null

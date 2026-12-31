@@ -2,7 +2,6 @@
 id: gy8h69kc
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/round-1-feature-match-leong-felix-vs-tan-choon-han-chris
 title: 'Round 1 Feature Match: Leong, Felix vs. Tan, Choon Han, Chris'
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: dmhemze0
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-31-round-8-pairings
 title: Round 8 Pairings
 published: '2003-05-31'
 column_slug: event-coverage

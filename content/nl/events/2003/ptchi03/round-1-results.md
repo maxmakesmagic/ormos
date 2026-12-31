@@ -2,7 +2,6 @@
 id: c3jphsjs
 kind: event
 lang: nl
-path: /nl/events/2003/ptchi03/round-1-results
 title: Round 1 Results
 published: null
 column_slug: null

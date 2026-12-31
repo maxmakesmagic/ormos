@@ -2,7 +2,6 @@
 id: 694kzs9n
 kind: event
 lang: it
-path: /it/articles/event-coverage/2013/07-27-grand-prix-rimini-round-2-results
 title: Grand Prix Rimini Round 2 Results
 published: '2013-07-27'
 column_slug: event-coverage

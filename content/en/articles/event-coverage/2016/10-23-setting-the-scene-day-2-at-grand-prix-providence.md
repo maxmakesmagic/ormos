@@ -2,7 +2,6 @@
 id: 089f50hd
 kind: event
 lang: en
-path: /en/articles/event-coverage/2016/10-23-setting-the-scene-day-2-at-grand-prix-providence
 title: 'Setting the Scene: Day 2 at Grand Prix Providence'
 published: '2016-10-23'
 column_slug: event-coverage

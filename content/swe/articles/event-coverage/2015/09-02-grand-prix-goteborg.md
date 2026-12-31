@@ -2,7 +2,6 @@
 id: s4e0d1bm
 kind: event
 lang: swe
-path: /swe/articles/event-coverage/2015/09-02-grand-prix-goteborg
 title: Grand Prix Göteborg
 published: '2015-09-02'
 column_slug: event-coverage

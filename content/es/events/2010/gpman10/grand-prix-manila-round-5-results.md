@@ -2,7 +2,6 @@
 id: 6dq5ghz2
 kind: event
 lang: es
-path: /es/events/2010/gpman10/grand-prix-manila-round-5-results
 title: Grand Prix-Manila Round 5 Results
 published: '2010-06-12'
 column_slug: null

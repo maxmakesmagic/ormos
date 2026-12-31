@@ -2,7 +2,6 @@
 id: 589ynjzj
 kind: event
 lang: nl
-path: /nl/articles/event-coverage/2014/11-30-grand-prix-san-antonio-2014-round-2-results
 title: Grand Prix San Antonio 2014 Round 2 Results
 published: '2014-11-30'
 column_slug: event-coverage

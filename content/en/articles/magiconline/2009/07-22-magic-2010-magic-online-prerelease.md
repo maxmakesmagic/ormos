@@ -2,7 +2,6 @@
 id: xchadh4g
 kind: article
 lang: en
-path: /en/articles/magiconline/2009/07-22-magic-2010-magic-online-prerelease
 title: Magic 2010 Magic Online Prerelease
 published: '2009-07-22'
 column_slug: magiconline

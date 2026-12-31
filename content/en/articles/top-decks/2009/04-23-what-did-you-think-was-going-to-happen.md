@@ -2,7 +2,6 @@
 id: jfe2y6c7
 kind: article
 lang: en
-path: /en/articles/top-decks/2009/04-23-what-did-you-think-was-going-to-happen
 title: What Did You Think Was Going to Happen?
 published: '2009-04-23'
 column_slug: top-decks

@@ -2,7 +2,6 @@
 id: 2rqkmheq
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2003/03-30-round-14-standings
 title: Round 14 Standings
 published: '2003-03-30'
 column_slug: event-coverage

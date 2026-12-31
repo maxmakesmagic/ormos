@@ -2,7 +2,6 @@
 id: 44yms7hz
 kind: event
 lang: uzb
-path: /uzb/events/2012/gpmos12/grand-prix-moscow-round-15-standings
 title: Grand Prix Moscow Round 15 Standings
 published: '2012-09-16'
 column_slug: null

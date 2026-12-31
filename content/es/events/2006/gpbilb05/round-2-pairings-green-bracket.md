@@ -2,7 +2,6 @@
 id: awtdctr2
 kind: event
 lang: es
-path: /es/events/2006/gpbilb05/round-2-pairings-green-bracket
 title: Round 2 Pairings (Green Bracket)
 published: null
 column_slug: null

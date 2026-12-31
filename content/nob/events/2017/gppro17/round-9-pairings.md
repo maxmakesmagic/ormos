@@ -2,7 +2,6 @@
 id: e47qjvzr
 kind: event
 lang: nob
-path: /nob/events/2017/gppro17/round-9-pairings
 title: ROUND 9 PAIRINGS
 published: '2017-09-30'
 column_slug: null

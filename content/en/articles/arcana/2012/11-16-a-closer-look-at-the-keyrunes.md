@@ -2,7 +2,6 @@
 id: yn9adv1b
 kind: article
 lang: en
-path: /en/articles/arcana/2012/11-16-a-closer-look-at-the-keyrunes
 title: A Closer Look at the Keyrunes
 published: '2012-11-16'
 column_slug: arcana

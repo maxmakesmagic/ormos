@@ -2,7 +2,6 @@
 id: 439jszs9
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/06-22-hall-of-fame-one-mans-ballot
 title: 'Hall of Fame: One Man''s Ballot'
 published: '2005-06-22'
 column_slug: event-coverage

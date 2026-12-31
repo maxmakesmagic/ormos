@@ -2,7 +2,6 @@
 id: 27e1v0et
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2004/10-08-light-em-up
 title: Light ‘em up!
 published: '2004-10-08'
 column_slug: buildingonabudget

@@ -2,7 +2,6 @@
 id: 8y7qt8j2
 kind: event
 lang: en
-path: /en/events/2002/gpcle02/round-14-brian-davis-vs-eugene-harvey
 title: 'Round 14: Brian Davis vs. Eugene Harvey'
 published: null
 column_slug: null

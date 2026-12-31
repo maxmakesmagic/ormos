@@ -2,7 +2,6 @@
 id: 0w62np0m
 kind: article
 lang: en
-path: /en/articles/arcana/2002/06-19-sketches-breaking-point
 title: 'Sketches: Breaking Point'
 published: '2002-06-19'
 column_slug: arcana

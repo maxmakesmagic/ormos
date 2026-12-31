@@ -2,7 +2,6 @@
 id: q8s2765b
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/2008/03-08-round-10-pairings
 title: Round 10 Pairings
 published: '2008-03-08'
 column_slug: event-coverage

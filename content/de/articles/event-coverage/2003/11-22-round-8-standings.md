@@ -2,7 +2,6 @@
 id: fw94crrj
 kind: event
 lang: de
-path: /de/articles/event-coverage/2003/11-22-round-8-standings
 title: Round 8 Standings
 published: '2003-11-22'
 column_slug: event-coverage

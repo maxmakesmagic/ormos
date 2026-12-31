@@ -2,7 +2,6 @@
 id: s5jf4zs6
 kind: event
 lang: nob
-path: /nob/articles/event-coverage/undated/gateway-round-3-results
 title: Gateway Round 3 Results
 published: null
 column_slug: event-coverage

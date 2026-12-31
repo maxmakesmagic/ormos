@@ -2,7 +2,6 @@
 id: 0tc6ht11
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/hotsauce-games-2017-18-team-series
 title: Hotsauce Games | 2017-18 Team Series
 published: null
 column_slug: event-coverage

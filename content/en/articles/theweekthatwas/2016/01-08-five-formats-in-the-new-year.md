@@ -2,7 +2,6 @@
 id: 8p7bfjah
 kind: article
 lang: en
-path: /en/articles/theweekthatwas/2016/01-08-five-formats-in-the-new-year
 title: Five Formats in the New Year
 published: '2016-01-08'
 column_slug: theweekthatwas

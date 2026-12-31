@@ -2,7 +2,6 @@
 id: f0g1r078
 kind: event
 lang: ja
-path: /ja/events/2003/mastersyok03/bob-maher-vs-gabriel-nassif
 title: '決勝: Bob Maher vs Gabriel Nassif'
 published: null
 column_slug: null

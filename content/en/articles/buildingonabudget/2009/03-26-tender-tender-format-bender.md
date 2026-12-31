@@ -2,7 +2,6 @@
 id: 85k3v5by
 kind: article
 lang: en
-path: /en/articles/buildingonabudget/2009/03-26-tender-tender-format-bender
 title: Tender Tender Format Bender
 published: '2009-03-26'
 column_slug: buildingonabudget

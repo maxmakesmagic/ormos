@@ -2,7 +2,6 @@
 id: eqm06ath
 kind: event
 lang: en
-path: /en/events/2021/pauper-daily-2014-08-24/pauper-daily
 title: Pauper Daily
 published: '2014-08-24'
 column_slug: null

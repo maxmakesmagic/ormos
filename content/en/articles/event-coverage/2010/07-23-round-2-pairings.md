@@ -2,7 +2,6 @@
 id: xz8v4z4s
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/07-23-round-2-pairings
 title: Round 2 Pairings
 published: '2010-07-23'
 column_slug: event-coverage

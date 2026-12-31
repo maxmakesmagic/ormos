@@ -2,7 +2,6 @@
 id: xj6wz0et
 kind: article
 lang: en
-path: /en/articles/command-tower/2015/11-12-a-tricky-online-deck
 title: A Tricky Online Deck
 published: '2015-11-12'
 column_slug: command-tower

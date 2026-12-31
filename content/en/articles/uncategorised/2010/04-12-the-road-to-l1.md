@@ -2,7 +2,6 @@
 id: yk0mr7fw
 kind: article
 lang: en
-path: /en/articles/uncategorised/2010/04-12-the-road-to-l1
 title: The Road to L1
 published: '2010-04-12'
 column_slug: uncategorised

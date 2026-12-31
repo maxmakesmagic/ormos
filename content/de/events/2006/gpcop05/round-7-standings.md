@@ -2,7 +2,6 @@
 id: 2wwnpd5s
 kind: event
 lang: de
-path: /de/events/2006/gpcop05/round-7-standings
 title: Round 7 Standings
 published: null
 column_slug: null

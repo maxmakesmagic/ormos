@@ -2,7 +2,6 @@
 id: 2bnb5dvk
 kind: event
 lang: it
-path: /it/events/2007/itnat06/round-11-results
 title: Round 11 Results
 published: null
 column_slug: null

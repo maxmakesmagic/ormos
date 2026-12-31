@@ -2,7 +2,6 @@
 id: xvasmcwx
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/07-14-round-12-results
 title: Round 12 Results
 published: '2002-07-14'
 column_slug: event-coverage

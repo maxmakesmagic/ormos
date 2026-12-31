@@ -2,7 +2,6 @@
 id: crsk3m99
 kind: event
 lang: en
-path: /en/events/2019/modern-league-2019-07-16/modern-league
 title: Modern League
 published: '2019-07-16'
 column_slug: null

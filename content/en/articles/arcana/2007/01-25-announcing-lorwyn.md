@@ -2,7 +2,6 @@
 id: gw7t6w21
 kind: article
 lang: en
-path: /en/articles/arcana/2007/01-25-announcing-lorwyn
 title: Announcing Lorwyn
 published: '2007-01-25'
 column_slug: arcana

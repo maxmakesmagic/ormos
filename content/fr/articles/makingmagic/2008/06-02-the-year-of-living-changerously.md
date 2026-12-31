@@ -2,7 +2,6 @@
 id: 3e6x89mr
 kind: article
 lang: fr
-path: /fr/articles/makingmagic/2008/06-02-the-year-of-living-changerously
 title: L'année de tous les changements
 published: '2008-06-02'
 column_slug: makingmagic

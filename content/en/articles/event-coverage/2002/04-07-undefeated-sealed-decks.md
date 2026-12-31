@@ -2,7 +2,6 @@
 id: 7b9hak1d
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/04-07-undefeated-sealed-decks
 title: Undefeated Sealed Decks
 published: '2002-04-07'
 column_slug: event-coverage

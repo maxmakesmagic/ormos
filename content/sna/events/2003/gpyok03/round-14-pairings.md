@@ -2,7 +2,6 @@
 id: j3jrqcpp
 kind: event
 lang: sna
-path: /sna/events/2003/gpyok03/round-14-pairings
 title: Round 14 Pairings
 published: null
 column_slug: null

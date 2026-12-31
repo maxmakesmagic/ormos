@@ -2,7 +2,6 @@
 id: hrg60vyp
 kind: event
 lang: sna
-path: /sna/articles/event-coverage/2008/03-09-round-16-results
 title: Round 16 Results
 published: '2008-03-09'
 column_slug: event-coverage

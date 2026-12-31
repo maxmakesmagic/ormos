@@ -2,7 +2,6 @@
 id: 71fkz7sv
 kind: event
 lang: en
-path: /en/articles/event-coverage/2012/08-17-world-magic-cup-2012feature-wmc-more-than-just-experience-of-a-lifetime-to-south
 title: 'World Magic Cup 2012Feature: WMC More Than Just "Experience of a Lifetime"
   to South American Squads'
 published: '2012-08-17'

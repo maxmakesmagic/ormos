@@ -2,7 +2,6 @@
 id: 279mcjjs
 kind: article
 lang: ja
-path: /ja/articles/houseofcards/2004/09-09-gifts-rapt
 title: 恍惚の贈り物
 published: '2004-09-09'
 column_slug: houseofcards

@@ -2,7 +2,6 @@
 id: gz3gj50q
 kind: article
 lang: en
-path: /en/articles/magiconline/2022/09-06-magic-online-announcements-september-6-2022
 title: Magic Online Announcements, September 6, 2022
 published: '2022-09-06'
 column_slug: magiconline

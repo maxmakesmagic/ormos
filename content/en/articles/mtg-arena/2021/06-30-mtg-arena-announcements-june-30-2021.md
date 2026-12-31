@@ -2,7 +2,6 @@
 id: ed8263j9
 kind: article
 lang: en
-path: /en/articles/mtg-arena/2021/06-30-mtg-arena-announcements-june-30-2021
 title: MTG Arena Announcements, June 30, 2021
 published: '2021-06-30'
 column_slug: mtg-arena

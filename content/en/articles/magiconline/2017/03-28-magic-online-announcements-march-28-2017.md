@@ -2,7 +2,6 @@
 id: 0ysbyr1n
 kind: article
 lang: en
-path: /en/articles/magiconline/2017/03-28-magic-online-announcements-march-28-2017
 title: Magic Online Announcements March 28, 2017
 published: '2017-03-28'
 column_slug: magiconline

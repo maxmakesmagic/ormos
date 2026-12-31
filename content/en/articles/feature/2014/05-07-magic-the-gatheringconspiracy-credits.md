@@ -2,7 +2,6 @@
 id: q9vg18ak
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-07-magic-the-gatheringconspiracy-credits
 title: 'Magic: The Gathering—Conspiracy Credits'
 published: '2014-05-07'
 column_slug: feature

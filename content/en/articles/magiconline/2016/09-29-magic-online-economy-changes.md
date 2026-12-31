@@ -2,7 +2,6 @@
 id: gq0ka8fs
 kind: article
 lang: en
-path: /en/articles/magiconline/2016/09-29-magic-online-economy-changes
 title: Magic Online Economy Changes
 published: '2016-09-29'
 column_slug: magiconline

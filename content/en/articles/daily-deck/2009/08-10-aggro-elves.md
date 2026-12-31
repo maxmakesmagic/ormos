@@ -2,7 +2,6 @@
 id: pnh3ez5s
 kind: article
 lang: en
-path: /en/articles/daily-deck/2009/08-10-aggro-elves
 title: Aggro Elves
 published: '2009-08-10'
 column_slug: daily-deck

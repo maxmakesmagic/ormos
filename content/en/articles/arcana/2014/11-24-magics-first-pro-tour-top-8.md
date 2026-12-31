@@ -2,7 +2,6 @@
 id: jcfkr78v
 kind: article
 lang: en
-path: /en/articles/arcana/2014/11-24-magics-first-pro-tour-top-8
 title: Magic's First Pro Tour Top 8
 published: '2014-11-24'
 column_slug: arcana

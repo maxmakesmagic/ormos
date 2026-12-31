@@ -2,7 +2,6 @@
 id: j5dmrg8m
 kind: event
 lang: nl
-path: /nl/events/2014/eternalweekend14/legacy-round-5-results
 title: LEGACY ROUND 5 RESULTS
 published: '2014-10-25'
 column_slug: null

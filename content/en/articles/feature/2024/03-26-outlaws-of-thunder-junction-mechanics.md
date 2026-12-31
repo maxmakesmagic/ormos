@@ -2,7 +2,6 @@
 id: hvqqzvjh
 kind: article
 lang: en
-path: /en/articles/feature/2024/03-26-outlaws-of-thunder-junction-mechanics
 title: Outlaws of Thunder Junction Mechanics
 published: '2024-03-26'
 column_slug: feature

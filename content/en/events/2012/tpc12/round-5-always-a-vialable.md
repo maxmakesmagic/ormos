@@ -2,7 +2,6 @@
 id: vtxgzj2b
 kind: event
 lang: en
-path: /en/events/2012/tpc12/round-5-always-a-vialable
 title: 'Round 5: Always A-Vialable'
 published: '2012-08-29'
 column_slug: null

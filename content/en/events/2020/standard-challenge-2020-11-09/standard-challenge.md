@@ -2,7 +2,6 @@
 id: 0npe6pf9
 kind: event
 lang: en
-path: /en/events/2020/standard-challenge-2020-11-09/standard-challenge
 title: Standard Challenge
 published: '2020-11-09'
 column_slug: null

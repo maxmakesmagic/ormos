@@ -2,7 +2,6 @@
 id: qwjbdj6x
 kind: event
 lang: en
-path: /en/events/2014/gpla14/the-other-clans
 title: THE "OTHER" CLANS
 published: '2014-10-19'
 column_slug: null

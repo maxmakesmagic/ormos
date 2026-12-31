@@ -2,7 +2,6 @@
 id: kds7hd88
 kind: article
 lang: en
-path: /en/articles/makingmagic/2012/11-12-designing-for-izzet
 title: Designing for Izzet
 published: '2012-11-12'
 column_slug: makingmagic

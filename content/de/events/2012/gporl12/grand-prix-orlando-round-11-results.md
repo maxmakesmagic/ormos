@@ -2,7 +2,6 @@
 id: sy32e1fa
 kind: event
 lang: de
-path: /de/events/2012/gporl12/grand-prix-orlando-round-11-results
 title: Grand Prix Orlando Round 11 Results
 published: '2012-01-14'
 column_slug: null

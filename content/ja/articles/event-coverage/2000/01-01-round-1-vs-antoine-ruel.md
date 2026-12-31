@@ -2,7 +2,6 @@
 id: f6c62c1z
 kind: event
 lang: ja
-path: /ja/articles/event-coverage/2000/01-01-round-1-vs-antoine-ruel
 title: 'Round 1: 石田格 VS Antoine Ruel'
 published: '2000-01-01'
 column_slug: event-coverage

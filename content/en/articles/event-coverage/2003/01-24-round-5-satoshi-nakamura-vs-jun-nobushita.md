@@ -2,7 +2,6 @@
 id: hmy6g8xr
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/01-24-round-5-satoshi-nakamura-vs-jun-nobushita
 title: 'Round 5: Satoshi Nakamura vs. Jun Nobushita'
 published: '2003-01-24'
 column_slug: event-coverage

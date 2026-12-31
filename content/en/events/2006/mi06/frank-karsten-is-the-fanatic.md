@@ -2,7 +2,6 @@
 id: wgmbf3fg
 kind: event
 lang: en
-path: /en/events/2006/mi06/frank-karsten-is-the-fanatic
 title: Frank Karsten is The Fanatic!
 published: '2006-02-17'
 column_slug: null

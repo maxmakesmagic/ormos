@@ -2,7 +2,6 @@
 id: 3rpnw3b5
 kind: event
 lang: tgl
-path: /tgl/articles/event-coverage/undated/round-10-standings-by-score
 title: Round 10 Standings (by Score)
 published: null
 column_slug: event-coverage

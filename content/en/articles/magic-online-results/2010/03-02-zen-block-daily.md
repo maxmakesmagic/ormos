@@ -2,7 +2,6 @@
 id: 55k0dqty
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2010/03-02-zen-block-daily
 title: ZEN Block Daily
 published: '2010-03-02'
 column_slug: magic-online-results

@@ -2,7 +2,6 @@
 id: e1cb2gws
 kind: event
 lang: nob
-path: /nob/events/2020/gphou18/round-12-standings
 title: Round 12 Standings
 published: '2018-01-25'
 column_slug: null

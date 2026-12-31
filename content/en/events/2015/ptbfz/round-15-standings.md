@@ -2,7 +2,6 @@
 id: wgszzacb
 kind: event
 lang: en
-path: /en/events/2015/ptbfz/round-15-standings
 title: ROUND 15 STANDINGS
 published: '2015-10-17'
 column_slug: null

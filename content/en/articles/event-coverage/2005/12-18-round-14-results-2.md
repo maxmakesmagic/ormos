@@ -2,7 +2,6 @@
 id: va0qd6qe
 kind: event
 lang: en
-path: /en/articles/event-coverage/2005/12-18-round-14-results-2
 title: Round 14 Results
 published: '2005-12-18'
 column_slug: event-coverage

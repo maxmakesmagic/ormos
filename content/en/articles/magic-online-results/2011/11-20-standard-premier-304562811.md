@@ -2,7 +2,6 @@
 id: adg4p4js
 kind: article
 lang: en
-path: /en/articles/magic-online-results/2011/11-20-standard-premier-304562811
 title: 'Standard Premier #304562811'
 published: '2011-11-20'
 column_slug: magic-online-results

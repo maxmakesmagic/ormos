@@ -2,7 +2,6 @@
 id: jt2pms36
 kind: article
 lang: en
-path: /en/articles/card-preview/2018/05-24-arcane-artisan
 title: Arcane Artisan
 published: '2018-05-24'
 column_slug: card-preview

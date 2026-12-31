@@ -2,7 +2,6 @@
 id: 7sm0nn39
 kind: event
 lang: en
-path: /en/events/2002/gpmil02/ten-decks-you-might-not-have-playtested-against
 title: Ten Decks You Might Not Have Playtested Against
 published: null
 column_slug: null

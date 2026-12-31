@@ -2,7 +2,6 @@
 id: deq7mz1y
 kind: article
 lang: en
-path: /en/articles/daily-deck/2012/12-04-dead-or-alive
 title: Dead or Alive
 published: '2012-12-04'
 column_slug: daily-deck

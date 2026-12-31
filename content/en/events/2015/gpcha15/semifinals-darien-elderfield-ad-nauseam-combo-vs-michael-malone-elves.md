@@ -2,7 +2,6 @@
 id: wspmbxvk
 kind: event
 lang: en
-path: /en/events/2015/gpcha15/semifinals-darien-elderfield-ad-nauseam-combo-vs-michael-malone-elves
 title: 'Semifinals: Darien Elderfield (Ad Nauseam combo) vs. Michael Malone (Elves)'
 published: '2015-06-14'
 column_slug: null

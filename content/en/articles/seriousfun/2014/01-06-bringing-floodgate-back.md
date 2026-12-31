@@ -2,7 +2,6 @@
 id: ymr8t0kr
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/01-06-bringing-floodgate-back
 title: Bringing Floodgate Back!
 published: '2014-01-06'
 column_slug: seriousfun

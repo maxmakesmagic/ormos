@@ -2,7 +2,6 @@
 id: bszaxeyx
 kind: article
 lang: en
-path: /en/articles/card-image-gallery/2023/11-03-the-lost-caverns-of-ixalan-art-cards
 title: The Lost Caverns of Ixalan Art Cards
 published: '2023-11-03'
 column_slug: card-image-gallery

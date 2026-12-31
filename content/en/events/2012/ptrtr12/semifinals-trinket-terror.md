@@ -2,7 +2,6 @@
 id: gn0m8c3e
 kind: event
 lang: en
-path: /en/events/2012/ptrtr12/semifinals-trinket-terror
 title: 'Semifinals: Trinket Terror'
 published: '2012-10-21'
 column_slug: null

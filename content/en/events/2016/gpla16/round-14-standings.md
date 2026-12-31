@@ -2,7 +2,6 @@
 id: ms9pfcnf
 kind: event
 lang: en
-path: /en/events/2016/gpla16/round-14-standings
 title: ROUND 14 STANDINGS
 published: '2016-05-23'
 column_slug: null

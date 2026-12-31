@@ -2,7 +2,6 @@
 id: 4ata9gf3
 kind: event
 lang: ja
-path: /ja/events/2006/ptkob06ja/jan-moritz-merkel-vs-willy-edel
 title: '決勝 : Jan-Moritz Merkel(ドイツ) vs. Willy Edel(ブラジル)'
 published: null
 column_slug: null

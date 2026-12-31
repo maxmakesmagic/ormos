@@ -2,7 +2,6 @@
 id: 5xg4x4g3
 kind: event
 lang: es
-path: /es/events/2020/gpmc14/grand-prix-mexico-city-coverage-round-3-results
 title: Grand Prix Mexico City Coverage Round 3 Results
 published: '2014-02-15'
 column_slug: null

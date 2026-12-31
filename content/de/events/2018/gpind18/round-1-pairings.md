@@ -2,7 +2,6 @@
 id: 1cmcg7dn
 kind: event
 lang: de
-path: /de/events/2018/gpind18/round-1-pairings
 title: Round 1 Pairings
 published: '2018-01-17'
 column_slug: null

@@ -2,7 +2,6 @@
 id: 7qwq9152
 kind: article
 lang: en
-path: /en/articles/feature/2013/09-18-the-week-that-was
 title: THE WEEK THAT WAS
 published: '2013-09-18'
 column_slug: feature

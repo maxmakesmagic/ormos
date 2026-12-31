@@ -2,7 +2,6 @@
 id: q22fqk3k
 kind: event
 lang: en
-path: /en/events/2002/gpla02/round-8-nick-eisel-versus-ed-fear
 title: 'Round 8: Nick Eisel versus Ed Fear'
 published: null
 column_slug: null

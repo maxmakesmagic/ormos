@@ -2,7 +2,6 @@
 id: 314sv2mf
 kind: event
 lang: it
-path: /it/events/2017/gpwar17/round-5-pairings
 title: ROUND 5 PAIRINGS
 published: '2017-11-11'
 column_slug: null

@@ -2,7 +2,6 @@
 id: a3d86ddv
 kind: event
 lang: tgl
-path: /tgl/events/2006/jpnat06/round-14-standings
 title: Round 14 Standings
 published: null
 column_slug: null

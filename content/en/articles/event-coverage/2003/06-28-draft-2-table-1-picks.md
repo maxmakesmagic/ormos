@@ -2,7 +2,6 @@
 id: pf9zrs69
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/06-28-draft-2-table-1-picks
 title: 'Draft 2: Table 1 Picks'
 published: '2003-06-28'
 column_slug: event-coverage

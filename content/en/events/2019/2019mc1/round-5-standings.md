@@ -2,7 +2,6 @@
 id: jga5grg9
 kind: event
 lang: en
-path: /en/events/2019/2019mc1/round-5-standings
 title: Round 5 Standings
 published: '2019-02-19'
 column_slug: null

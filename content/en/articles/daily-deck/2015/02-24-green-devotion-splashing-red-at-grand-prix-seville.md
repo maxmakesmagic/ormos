@@ -2,7 +2,6 @@
 id: 4rn15gyw
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/02-24-green-devotion-splashing-red-at-grand-prix-seville
 title: Green Devotion (splashing Red) at Grand Prix Seville
 published: '2015-02-24'
 column_slug: daily-deck

@@ -2,7 +2,6 @@
 id: j6jp5zxk
 kind: article
 lang: en
-path: /en/articles/top-decks/2014/06-06-choosing-your-own-adventure
 title: Choosing Your Own Adventure
 published: '2014-06-06'
 column_slug: top-decks

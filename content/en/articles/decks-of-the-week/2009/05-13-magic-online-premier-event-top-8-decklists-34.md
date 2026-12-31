@@ -2,7 +2,6 @@
 id: vtg178q4
 kind: article
 lang: en
-path: /en/articles/decks-of-the-week/2009/05-13-magic-online-premier-event-top-8-decklists-34
 title: Magic Online Premier Event Top 8 Decklists
 published: '2009-05-13'
 column_slug: decks-of-the-week

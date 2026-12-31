@@ -2,7 +2,6 @@
 id: 934761v0
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/08-10-restock
 title: Restock
 published: '2005-08-10'
 column_slug: singlecardstrategies

@@ -2,7 +2,6 @@
 id: xvxr9a6v
 kind: article
 lang: en
-path: /en/articles/seriousfun/2014/09-30-abzan-clans-master-plan
 title: Abzan Clan's Master Plan
 published: '2014-09-30'
 column_slug: seriousfun

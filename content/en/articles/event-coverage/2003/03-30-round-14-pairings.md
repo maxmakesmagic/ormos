@@ -2,7 +2,6 @@
 id: 417c234n
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/03-30-round-14-pairings
 title: Round 14 Pairings
 published: '2003-03-30'
 column_slug: event-coverage

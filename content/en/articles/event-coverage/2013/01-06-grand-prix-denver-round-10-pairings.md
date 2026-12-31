@@ -2,7 +2,6 @@
 id: fk6s7sms
 kind: event
 lang: en
-path: /en/articles/event-coverage/2013/01-06-grand-prix-denver-round-10-pairings
 title: Grand Prix Denver Round 10 Pairings
 published: '2013-01-06'
 column_slug: event-coverage

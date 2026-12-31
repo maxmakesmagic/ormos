@@ -2,7 +2,6 @@
 id: wq08x25n
 kind: event
 lang: fr
-path: /fr/articles/event-coverage/2003/05-04-mais-qui-est-stephane-damizet
 title: Mais qui est Stéphane Damizet ?
 published: '2003-05-04'
 column_slug: event-coverage

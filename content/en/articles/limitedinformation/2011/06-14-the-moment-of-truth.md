@@ -2,7 +2,6 @@
 id: 3t8sd0cx
 kind: article
 lang: en
-path: /en/articles/limitedinformation/2011/06-14-the-moment-of-truth
 title: The Moment of Truth
 published: '2011-06-14'
 column_slug: limitedinformation

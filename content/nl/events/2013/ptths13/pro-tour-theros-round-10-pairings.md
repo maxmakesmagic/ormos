@@ -2,7 +2,6 @@
 id: wwy083wz
 kind: event
 lang: nl
-path: /nl/events/2013/ptths13/pro-tour-theros-round-10-pairings
 title: Pro Tour Theros Round 10 Pairings
 published: '2013-10-12'
 column_slug: null

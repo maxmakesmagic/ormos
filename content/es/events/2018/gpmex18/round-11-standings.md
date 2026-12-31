@@ -2,7 +2,6 @@
 id: cjhe6gmw
 kind: event
 lang: es
-path: /es/events/2018/gpmex18/round-11-standings
 title: Round 11 Standings
 published: '2018-10-04'
 column_slug: null

@@ -2,7 +2,6 @@
 id: mhsyhb9v
 kind: article
 lang: en
-path: /en/articles/feature/2014/05-10-round-4-tomoharu-saito-vs-lukas-jaklovsky
 title: 'ROUND 4: TOMOHARU SAITO VS. LUKAS JAKLOVSKY'
 published: '2014-05-10'
 column_slug: feature

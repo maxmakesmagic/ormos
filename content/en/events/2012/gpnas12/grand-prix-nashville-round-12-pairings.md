@@ -2,7 +2,6 @@
 id: ypjd5fzg
 kind: event
 lang: en
-path: /en/events/2012/gpnas12/grand-prix-nashville-round-12-pairings
 title: Grand Prix Nashville Round 12 Pairings
 published: '2012-03-18'
 column_slug: null

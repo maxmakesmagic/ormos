@@ -2,7 +2,6 @@
 id: wsrm7ev8
 kind: article
 lang: en
-path: /en/articles/daily-deck/2014/12-09-abzan-reanimator-at-grand-prix-santiago
 title: Abzan Reanimator at Grand Prix Santiago
 published: '2014-12-09'
 column_slug: daily-deck

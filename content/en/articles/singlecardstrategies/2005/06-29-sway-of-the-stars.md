@@ -2,7 +2,6 @@
 id: d1gfehz1
 kind: article
 lang: en
-path: /en/articles/singlecardstrategies/2005/06-29-sway-of-the-stars
 title: Sway of the Stars
 published: '2005-06-29'
 column_slug: singlecardstrategies

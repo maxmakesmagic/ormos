@@ -2,7 +2,6 @@
 id: k4cwm4jr
 kind: event
 lang: en
-path: /en/events/2007/gpdal07/round-4-standings
 title: Round 4 Standings
 published: null
 column_slug: null

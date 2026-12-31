@@ -2,7 +2,6 @@
 id: 397r4xjz
 kind: event
 lang: en
-path: /en/articles/event-coverage/2003/05-02-round-6-pairings
 title: Round 6 Pairings
 published: '2003-05-02'
 column_slug: event-coverage

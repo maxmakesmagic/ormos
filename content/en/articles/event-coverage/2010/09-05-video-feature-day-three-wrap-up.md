@@ -2,7 +2,6 @@
 id: e5f0cbvs
 kind: event
 lang: en
-path: /en/articles/event-coverage/2010/09-05-video-feature-day-three-wrap-up
 title: 'Video Feature: Day Three Wrap-up'
 published: '2010-09-05'
 column_slug: event-coverage

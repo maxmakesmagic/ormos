@@ -2,7 +2,6 @@
 id: vdwt0x8d
 kind: event
 lang: en
-path: /en/events/2007/usnat07/round-4-wait-what-year-is-it
 title: 'Round 4: Wait, What Year Is It?'
 published: null
 column_slug: null

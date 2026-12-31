@@ -2,7 +2,6 @@
 id: vzvgmhhb
 kind: event
 lang: en
-path: /en/articles/event-coverage/undated/gatecrash-booster-box-promotion-locations
 title: Gatecrash Booster Box Promotion Locations
 published: null
 column_slug: event-coverage

@@ -2,7 +2,6 @@
 id: rjyxnefq
 kind: event
 lang: sna
-path: /sna/events/2005/jpnat05/round-6-pairings
 title: Round 6 Pairings
 published: null
 column_slug: null

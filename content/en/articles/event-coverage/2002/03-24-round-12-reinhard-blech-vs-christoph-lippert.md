@@ -2,7 +2,6 @@
 id: 4bfbj2fy
 kind: event
 lang: en
-path: /en/articles/event-coverage/2002/03-24-round-12-reinhard-blech-vs-christoph-lippert
 title: 'Round 12: Reinhard Blech vs. Christoph Lippert'
 published: '2002-03-24'
 column_slug: event-coverage

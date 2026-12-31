@@ -2,7 +2,6 @@
 id: bk7059wh
 kind: article
 lang: en
-path: /en/articles/feature/2015/08-11-paulo-vitor-damo-da-rosas-origin-story
 title: Paulo Vitor Damo da Rosa's Origin Story
 published: '2015-08-11'
 column_slug: feature

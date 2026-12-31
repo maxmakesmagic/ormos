@@ -2,7 +2,6 @@
 id: e84tr0xd
 kind: event
 lang: it
-path: /it/articles/event-coverage/2014/03-03-pairings-results-and-standings
 title: Pairings, Results, and Standings
 published: '2014-03-03'
 column_slug: event-coverage

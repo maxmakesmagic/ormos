@@ -2,7 +2,6 @@
 id: htve6t0w
 kind: article
 lang: en
-path: /en/articles/feature/2014/03-23-round-13-christian-seibold-vs-petr-brozek
 title: 'ROUND 13: CHRISTIAN SEIBOLD VS. PETR BROZEK'
 published: '2014-03-23'
 column_slug: feature

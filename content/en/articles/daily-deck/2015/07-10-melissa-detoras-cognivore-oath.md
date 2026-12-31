@@ -2,7 +2,6 @@
 id: pspxtceg
 kind: article
 lang: en
-path: /en/articles/daily-deck/2015/07-10-melissa-detoras-cognivore-oath
 title: Melissa DeTora’s Cognivore Oath
 published: '2015-07-10'
 column_slug: daily-deck
